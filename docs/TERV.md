@@ -25,10 +25,11 @@
 ---
 
 ### Állapot: 0. fázis (2026-12-10)
-Kód: `C:\dev\party-games` (helyi git-repó, még nincs feltöltve GitHubra).
-- ✅ Kész: Gradle-váz convention pluginekkel, motor (házi szabály séma, visszajátszás), modell, kétnyelvű tartalom-pipeline, magyar toldalékolás, „Én még soha", CI-leíró, ADR.
-- ⏳ Hátravan a 0. fázisból: GitHub-feltöltés (ezzel indul a CI), detekt/ktlint, kipróbálás valódi telefonon.
-- Eltérés: Compose Multiplatform 1.11.1 és compileSdk 36, mert az újabb Compose Android SDK 37-et kér (később frissítjük).
+Kód: `C:\dev\party-games` (helyi git-repó, GitHubra még nincs feltöltve).
+- ✅ Kész: Gradle-váz convention pluginekkel, motor (házi szabály séma, visszajátszás), modell, kétnyelvű tartalom-pipeline, magyar toldalékolás, „Én még soha", design system v1, a játékosok és beállítások mentése, ktlint + detekt, CI-leíró, ADR.
+- ✅ Android Studio nem kell: `phone.cmd` buildel és telepít a telefonra.
+- Verziók: Compose Multiplatform 1.13.0, compileSdk 37.1, targetSdk 37.
+- ⏳ Hátravan: GitHub-feltöltés (ezzel indul a CI), kipróbálás valódi telefonon.
 
 ---
 

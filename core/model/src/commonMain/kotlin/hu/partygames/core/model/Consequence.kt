@@ -23,10 +23,7 @@ fun Consequence.toPenalty(profile: PartyProfile): Penalty = when (profile.drinki
 }
 
 @Serializable
-data class Scoreboard(
-    val sips: Map<PlayerId, Int> = emptyMap(),
-    val lostPoints: Map<PlayerId, Int> = emptyMap(),
-) {
+data class Scoreboard(val sips: Map<PlayerId, Int> = emptyMap(), val lostPoints: Map<PlayerId, Int> = emptyMap()) {
     fun apply(consequence: Consequence, profile: PartyProfile): Scoreboard =
         when (val penalty = consequence.toPenalty(profile)) {
             is Penalty.Sips -> copy(sips = sips.add(consequence.target, penalty.count))

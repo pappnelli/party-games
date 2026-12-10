@@ -1,5 +1,6 @@
 package hu.partygames.ui.designsystem
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -20,7 +21,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 
 /** Scrollable page with a title and actions pinned to the bottom (one-handed use). */
@@ -32,13 +33,12 @@ fun PartyScreen(
 ) {
     Surface(Modifier.fillMaxSize()) {
         Box(Modifier.fillMaxSize().safeDrawingPadding(), contentAlignment = Alignment.TopCenter) {
-            Column(Modifier.widthIn(max = 600.dp).fillMaxSize().padding(horizontal = 20.dp)) {
+            Column(Modifier.widthIn(max = 600.dp).fillMaxSize().padding(horizontal = Spacing.screen)) {
                 Text(
                     title,
                     style = MaterialTheme.typography.headlineMedium,
-                    fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.primary,
-                    modifier = Modifier.padding(vertical = 16.dp),
+                    modifier = Modifier.padding(vertical = Spacing.large),
                 )
                 Column(
                     Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
@@ -63,8 +63,12 @@ fun BigButton(text: String, onClick: () -> Unit, enabled: Boolean = true) {
 }
 
 @Composable
-fun SectionCard(content: @Composable ColumnScope.() -> Unit) {
-    Card(Modifier.fillMaxWidth()) {
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp), content = content)
+fun SectionCard(accent: Color? = null, content: @Composable ColumnScope.() -> Unit) {
+    Card(Modifier.fillMaxWidth(), border = accent?.let { BorderStroke(2.dp, it) }) {
+        Column(
+            Modifier.padding(Spacing.large),
+            verticalArrangement = Arrangement.spacedBy(Spacing.small),
+            content = content,
+        )
     }
 }

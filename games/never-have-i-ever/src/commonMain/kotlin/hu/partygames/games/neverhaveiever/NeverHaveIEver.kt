@@ -84,10 +84,17 @@ class NeverHaveIEver(private val deck: List<Card>) : GameDefinition<NhieState, N
         if (state.finished) return Transition(state)
         return when (action) {
             is NhieAction.ToggleConfessed -> Transition(toggle(state, action.player))
+
             NhieAction.FinishRound -> finishRound(state)
+
             NhieAction.SkipCard -> Transition(
-                state.copy(card = state.upcoming.firstOrNull(), upcoming = state.upcoming.drop(1), confessed = emptySet()),
+                state.copy(
+                    card = state.upcoming.firstOrNull(),
+                    upcoming = state.upcoming.drop(1),
+                    confessed = emptySet(),
+                ),
             )
+
             NhieAction.EndGame -> Transition(state.copy(card = null))
         }
     }

@@ -20,15 +20,17 @@ Built with Kotlin Multiplatform and Compose Multiplatform. The plan (in Hungaria
 
 ## Build
 
-Requires JDK 21 and the Android SDK (platform 36).
+Requires JDK 21 and the Android SDK (platform 37.1, downloaded by Gradle if missing). No IDE needed.
 
-```bash
-./gradlew jvmTest                     # unit tests
-./gradlew :apps:android:assembleDebug # APK in apps/android/build/outputs/apk/debug
-./gradlew :apps:android:installDebug  # install on a connected phone
+```powershell
+.\phone.cmd                              # build and run on a connected phone (see scripts/phone.ps1)
+.\gradlew.bat jvmTest                    # unit tests
+.\gradlew.bat spotlessApply              # format
+.\gradlew.bat spotlessCheck detekt       # style and static analysis
+.\gradlew.bat :apps:android:assembleDebug
 ```
 
-Or open the folder in Android Studio and press Run.
+Every push builds a debug APK on GitHub Actions (Actions tab, artifact `party-games-debug-apk`).
 
 If Gradle fails on Windows with `Unable to establish loopback connection`, set the user environment variable
 `JAVA_TOOL_OPTIONS=-Djdk.net.unixdomain.tmpdir=C:\dev\tmp` (any short, existing folder).

@@ -1,0 +1,16 @@
+# Only the deviations from detekt's defaults.
+complexity:
+  LongMethod:
+    # Compose screens are declarative and naturally long.
+    ignoreAnnotated: ['Composable']
+  LongParameterList:
+    ignoreAnnotated: ['Composable']
+  CyclomaticComplexMethod:
+    ignoreAnnotated: ['Composable']
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+style:
+  MagicNumber:
+    # Colour values, spacing and level numbers read better inline.
+    active: false

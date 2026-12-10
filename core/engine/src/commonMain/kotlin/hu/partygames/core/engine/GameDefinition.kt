@@ -8,12 +8,7 @@ import kotlin.random.Random
 
 data class GameMeta(val id: String, val minPlayers: Int, val maxPlayers: Int)
 
-data class SetupContext(
-    val players: List<Player>,
-    val profile: PartyProfile,
-    val rules: RuleSet,
-    val random: Random,
-)
+data class SetupContext(val players: List<Player>, val profile: PartyProfile, val rules: RuleSet, val random: Random)
 
 data class ReduceContext(val random: Random)
 

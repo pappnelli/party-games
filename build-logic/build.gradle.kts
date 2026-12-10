@@ -9,5 +9,9 @@ dependencies {
     implementation(libs.gradle.compose.compiler)
     implementation(libs.gradle.serialization)
     implementation(libs.snakeyaml)
-    implementation("org.jetbrains.kotlin.plugin.serialization:org.jetbrains.kotlin.plugin.serialization.gradle.plugin:${libs.versions.kotlin.get()}")
+    implementation(libs.gradle.spotless)
+    implementation(libs.gradle.detekt)
+    implementation(
+        "org.jetbrains.kotlin.plugin.serialization:org.jetbrains.kotlin.plugin.serialization.gradle.plugin:${libs.versions.kotlin.get()}",
+    )
 }

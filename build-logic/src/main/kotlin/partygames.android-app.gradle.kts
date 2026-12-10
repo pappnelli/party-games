@@ -10,7 +10,9 @@ val libs = extensions.getByType<VersionCatalogsExtension>().named("libs")
 fun version(name: String) = libs.findVersion(name).get().requiredVersion.toInt()
 
 android {
-    compileSdk = version("compileSdk")
+    compileSdk {
+        version = release(version("compileSdk")) { minorApiLevel = version("compileSdkMinor") }
+    }
     defaultConfig {
         minSdk = version("minSdk")
         targetSdk = version("targetSdk")

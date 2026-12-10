@@ -4,12 +4,7 @@ import kotlinx.serialization.Serializable
 
 /** "What is tonight about?" */
 @Serializable
-data class PartyProfile(
-    val drinking: Int = 1,
-    val intimacy: Int = 1,
-    val spice: Int = 1,
-    val competition: Int = 1,
-) {
+data class PartyProfile(val drinking: Int = 1, val intimacy: Int = 1, val spice: Int = 1, val competition: Int = 1) {
     init {
         require(drinking in 0..3 && intimacy in 0..3 && spice in 0..3) { "Levels must be 0..3" }
         require(competition in 0..2) { "Competition must be 0..2" }

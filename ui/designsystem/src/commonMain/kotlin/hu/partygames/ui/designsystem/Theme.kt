@@ -28,5 +28,10 @@ private val PartyColors = darkColorScheme(
 
 @Composable
 fun PartyTheme(content: @Composable () -> Unit) {
-    MaterialTheme(colorScheme = PartyColors, content = content)
+    MaterialTheme(
+        colorScheme = PartyColors,
+        typography = PartyTypography,
+        shapes = PartyShapes,
+        content = content,
+    )
 }

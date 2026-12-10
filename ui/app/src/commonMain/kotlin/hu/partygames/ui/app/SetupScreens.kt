@@ -10,7 +10,6 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Slider
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -28,9 +27,9 @@ import hu.partygames.core.model.Language
 import hu.partygames.core.model.ProfilePreset
 import hu.partygames.games.neverhaveiever.NhieRules
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.FamilyColors
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.SectionCard
-import kotlin.math.roundToInt
 
 @Composable
 internal fun HomeScreen(controller: AppController) {
@@ -46,7 +45,7 @@ internal fun HomeScreen(controller: AppController) {
             }
         }
         Text(s.whatShallWePlay, style = MaterialTheme.typography.titleLarge)
-        SectionCard {
+        SectionCard(accent = FamilyColors.questionDeck) {
             Text(s.nhieName, style = MaterialTheme.typography.titleLarge)
             Text(s.nhieSummary)
             BigButton(s.start, onClick = { controller.goTo(Screen.PARTY) })
@@ -107,28 +106,28 @@ internal fun PartySetupScreen(controller: AppController) {
         }
         SectionCard {
             val profile = controller.profile
-            LevelSlider("🍺 ${s.drinking}", s.drinkingLevels, profile.drinking) {
+            LevelPicker("🍺 ${s.drinking}", s.drinkingLevels, profile.drinking) {
                 controller.profile = profile.copy(drinking = it)
             }
-            LevelSlider("🤝 ${s.intimacy}", s.intimacyLevels, profile.intimacy) {
+            LevelPicker("🤝 ${s.intimacy}", s.intimacyLevels, profile.intimacy) {
                 controller.profile = profile.copy(intimacy = it)
             }
-            LevelSlider("🌶️ ${s.spice}", s.spiceLevels, profile.spice) {
+            LevelPicker("🌶️ ${s.spice}", s.spiceLevels, profile.spice) {
                 controller.profile = profile.copy(spice = it)
             }
         }
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun LevelSlider(title: String, levels: List<String>, value: Int, onChange: (Int) -> Unit) {
-    Text("$title: ${levels[value]}")
-    Slider(
-        value = value.toFloat(),
-        onValueChange = { onChange(it.roundToInt()) },
-        valueRange = 0f..(levels.size - 1).toFloat(),
-        steps = levels.size - 2,
-    )
+private fun LevelPicker(title: String, levels: List<String>, value: Int, onChange: (Int) -> Unit) {
+    Text(title, style = MaterialTheme.typography.titleMedium)
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        levels.forEachIndexed { level, name ->
+            FilterChip(selected = value == level, onClick = { onChange(level) }, label = { Text(name) })
+        }
+    }
 }
 
 @Composable
@@ -141,7 +140,13 @@ internal fun GameSetupScreen(controller: AppController) {
         bottomBar = {
             if (controller.noCards) Text(s.noCards, color = MaterialTheme.colorScheme.tertiary)
             BigButton(s.start, onClick = {
-                if (controller.profile.drinking > 0 && !controller.adultsConfirmed) askAge = true else controller.startGame()
+                if (controller.profile.drinking > 0 &&
+                    !controller.adultsConfirmed
+                ) {
+                    askAge = true
+                } else {
+                    controller.startGame()
+                }
             })
             TextButton(onClick = { controller.back() }) { Text(s.back) }
         },
@@ -189,8 +194,12 @@ private fun RuleEditor(controller: AppController, setting: RuleSetting, s: Strin
         when (setting) {
             is RuleSetting.Toggle -> Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 Text(label, Modifier.weight(1f))
-                Switch(checked = value == 1, onCheckedChange = { controller.ruleOverrides[setting.key] = if (it) 1 else 0 })
+                Switch(checked = value == 1, onCheckedChange = {
+                    controller.ruleOverrides[setting.key] =
+                        if (it) 1 else 0
+                })
             }
+
             is RuleSetting.Choice -> {
                 Text(label)
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

@@ -13,6 +13,8 @@ import hu.partygames.core.model.Language
 import hu.partygames.core.model.PartyProfile
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
+import hu.partygames.core.model.SavedPlayer
+import hu.partygames.core.model.SavedSetup
 import hu.partygames.games.neverhaveiever.NeverHaveIEver
 import hu.partygames.games.neverhaveiever.NhieAction
 import hu.partygames.games.neverhaveiever.NhieView
@@ -24,10 +26,7 @@ data class PlayerDraft(val name: String = "", val language: Language)
 
 /** App state and navigation. Survives configuration changes inside the platform's ViewModel. */
 @Stable
-class AppController(
-    deviceLanguage: Language,
-    neverHaveIEverDeck: List<Card>,
-) {
+class AppController(deviceLanguage: Language, neverHaveIEverDeck: List<Card>) {
     val game = NeverHaveIEver(neverHaveIEverDeck)
 
     var screen by mutableStateOf(Screen.HOME)
@@ -46,6 +45,24 @@ class AppController(
     val players: List<Player>
         get() = drafts.filter { it.name.isNotBlank() }
             .mapIndexed { index, draft -> Player(PlayerId("p$index"), draft.name.trim(), draft.language) }
+
+    fun snapshot() = SavedSetup(
+        language = language,
+        players = drafts.map { SavedPlayer(it.name, it.language) },
+        profile = profile,
+        houseRules = ruleOverrides.toMap(),
+    )
+
+    fun restore(saved: SavedSetup) {
+        language = saved.language
+        profile = saved.profile
+        ruleOverrides.clear()
+        ruleOverrides.putAll(saved.houseRules)
+        if (saved.players.size >= game.meta.minPlayers) {
+            drafts.clear()
+            drafts.addAll(saved.players.take(game.meta.maxPlayers).map { PlayerDraft(it.name, it.language) })
+        }
+    }
 
     /** Players who have not been named yet follow the app language. */
     fun chooseLanguage(chosen: Language) {

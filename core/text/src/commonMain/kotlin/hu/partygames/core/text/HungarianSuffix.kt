@@ -9,20 +9,20 @@ object HungarianSuffix {
     private val DIGRAPHS = listOf("cs", "dz", "gy", "ly", "ny", "sz", "ty", "zs")
 
     /** "-nak/-nek": Anna → Annának, Péter → Péternek. */
-    fun dative(name: String): String =
-        lengthenFinalVowel(name) + if (isBack(name)) "nak" else "nek"
+    fun dative(name: String): String = lengthenFinalVowel(name) + if (isBack(name)) "nak" else "nek"
 
     /** "-val/-vel" with assimilation: Anna → Annával, Péter → Péterrel, Balázs → Balázzsal. */
     fun instrumental(name: String): String {
         val lower = name.lowercase()
-        val vowel = if (isBack(name)) "a" else "e"
-        val last = lower.lastOrNull() ?: return name
-        if (last in VOWELS) return lengthenFinalVowel(name) + "v${vowel}l"
+        val ending = if (isBack(name)) "al" else "el"
+        val last = lower.lastOrNull()
         val digraph = DIGRAPHS.firstOrNull { lower.endsWith(it) }
         return when {
-            digraph != null -> name.dropLast(2) + name[name.length - 2] + name.takeLast(2) + "${vowel}l"
-            lower.length > 1 && lower[lower.length - 2] == last -> name + "${vowel}l"
-            else -> name + name.last() + "${vowel}l"
+            last == null -> name
+            last in VOWELS -> lengthenFinalVowel(name) + "v$ending"
+            digraph != null -> name.dropLast(2) + name[name.length - 2] + name.takeLast(2) + ending
+            lower.length > 1 && lower[lower.length - 2] == last -> name + ending
+            else -> name + name.last() + ending
         }
     }
 

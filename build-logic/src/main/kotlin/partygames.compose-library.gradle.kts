@@ -15,7 +15,9 @@ kotlin {
     jvmToolchain(21)
     android {
         namespace = "hu.partygames" + project.path.replace(":", ".").replace("-", "")
-        compileSdk = version("compileSdk")
+        compileSdk {
+            version = release(version("compileSdk")) { minorApiLevel = version("compileSdkMinor") }
+        }
         minSdk = version("minSdk")
     }
     @OptIn(ExperimentalWasmDsl::class)

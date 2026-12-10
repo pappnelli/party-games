@@ -9,10 +9,7 @@ value class DeviceId(val value: String)
 
 /** Who sits at which device, and whether there is a screen everyone can see (TERV 2.1). */
 @Serializable
-data class SeatingPlan(
-    val devices: Map<DeviceId, List<PlayerId>>,
-    val hasSharedScreen: Boolean,
-) {
+data class SeatingPlan(val devices: Map<DeviceId, List<PlayerId>>, val hasSharedScreen: Boolean) {
     init {
         val seated = devices.values.flatten()
         require(seated.size == seated.toSet().size) { "A player can only sit at one device" }
