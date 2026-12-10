@@ -29,7 +29,7 @@ Kód: `%USERPROFILE%\party-games` (helyi git-repó, GitHub: github.com/pappnelli
 - ✅ Kész: Gradle-váz convention pluginekkel, motor (házi szabály séma, visszajátszás), modell, kétnyelvű tartalom-pipeline, magyar toldalékolás, „Én még soha", design system v1, a játékosok és beállítások mentése, ktlint + detekt, CI-leíró, ADR.
 - ✅ Android Studio nem kell: `phone.cmd` buildel és telepít a telefonra.
 - Verziók: Compose Multiplatform 1.13.0, compileSdk 37.1, targetSdk 37.
-- ⏳ Hátravan: kipróbálás valódi telefonon.
+- ⏳ Hátravan: kipróbálás valódi telefonon. A CI a GitHubon zöld, és minden pushnál teszt-APK-t készít.
 
 ---
 
