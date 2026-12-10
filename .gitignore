@@ -1,5 +1,7 @@
 .gradle/
 build/
+# ...but not source packages that happen to be called "build"
+!**/src/**/build/
 .kotlin/
 local.properties
 .idea/
