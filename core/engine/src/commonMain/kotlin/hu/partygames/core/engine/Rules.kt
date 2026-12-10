@@ -1,0 +1,36 @@
+package hu.partygames.core.engine
+
+/** House rules are data, so the editor UI can be generated from the schema (TERV 3.4). */
+sealed interface RuleSetting {
+    val key: String
+    val default: Int
+
+    data class Toggle(override val key: String, val enabledByDefault: Boolean) : RuleSetting {
+        override val default: Int get() = if (enabledByDefault) 1 else 0
+    }
+
+    data class Choice(override val key: String, val options: List<Int>, override val default: Int) : RuleSetting {
+        init {
+            require(default in options) { "Default of '$key' must be one of the options" }
+        }
+    }
+}
+
+data class RuleSet(private val values: Map<String, Int>) {
+    fun number(key: String): Int = requireNotNull(values[key]) { "Unknown rule '$key'" }
+    fun flag(key: String): Boolean = number(key) == 1
+}
+
+data class RuleSchema(val settings: List<RuleSetting> = emptyList()) {
+    /** Fills in defaults and silently drops unknown or invalid values (e.g. from an old saved rule set). */
+    fun resolve(overrides: Map<String, Int> = emptyMap()): RuleSet = RuleSet(
+        settings.associate { setting ->
+            val value = overrides[setting.key]
+            val valid = when (setting) {
+                is RuleSetting.Toggle -> value == 0 || value == 1
+                is RuleSetting.Choice -> value in setting.options
+            }
+            setting.key to if (valid) value!! else setting.default
+        },
+    )
+}

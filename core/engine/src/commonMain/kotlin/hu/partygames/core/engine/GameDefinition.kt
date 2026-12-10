@@ -1,0 +1,42 @@
+package hu.partygames.core.engine
+
+import hu.partygames.core.model.Consequence
+import hu.partygames.core.model.PartyProfile
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+import kotlin.random.Random
+
+data class GameMeta(val id: String, val minPlayers: Int, val maxPlayers: Int)
+
+data class SetupContext(
+    val players: List<Player>,
+    val profile: PartyProfile,
+    val rules: RuleSet,
+    val random: Random,
+)
+
+data class ReduceContext(val random: Random)
+
+sealed interface Effect {
+    data class Penalize(val consequence: Consequence) : Effect
+}
+
+data class Transition<S>(val state: S, val effects: List<Effect> = emptyList())
+
+/**
+ * A game is a pure state machine: no I/O, all randomness comes from the context.
+ * The same code runs on the phone, on the server and in the browser.
+ *
+ * @param S full state, including secrets
+ * @param A actions players can send
+ * @param V the filtered view that is safe to show
+ */
+interface GameDefinition<S : Any, A : Any, V : Any> {
+    val meta: GameMeta
+    val rules: RuleSchema
+
+    fun setup(context: SetupContext): S
+    fun reduce(state: S, action: A, context: ReduceContext): Transition<S>
+    fun publicView(state: S): V
+    fun playerView(state: S, player: PlayerId): V
+}

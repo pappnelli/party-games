@@ -1,0 +1,39 @@
+# Party Games
+
+Android-first collection of drinking and ice-breaker party games, in Hungarian and English.
+Built with Kotlin Multiplatform and Compose Multiplatform. The plan (in Hungarian) is in [docs/TERV.md](docs/TERV.md).
+
+**Status:** early development. First playable game: *Never Have I Ever / Én még soha*.
+
+## Modules
+
+| Module | Contents |
+|---|---|
+| `core:model` | Players, party profile, consequences, seating plan |
+| `core:engine` | Pure game state machine, house-rule schema, local session |
+| `core:content` | Bilingual card decks |
+| `core:text` | Hungarian name suffixes and templates |
+| `games:*` | One module per game |
+| `ui:*` | Shared Compose UI |
+| `apps:android` | Android application |
+| `build-logic` | Gradle convention plugins and the content pipeline |
+
+## Build
+
+Requires JDK 21 and the Android SDK (platform 36).
+
+```bash
+./gradlew jvmTest                     # unit tests
+./gradlew :apps:android:assembleDebug # APK in apps/android/build/outputs/apk/debug
+./gradlew :apps:android:installDebug  # install on a connected phone
+```
+
+Or open the folder in Android Studio and press Run.
+
+If Gradle fails on Windows with `Unable to establish loopback connection`, set the user environment variable
+`JAVA_TOOL_OPTIONS=-Djdk.net.unixdomain.tmpdir=C:\dev\tmp` (any short, existing folder).
+
+## Content
+
+Decks are YAML files with both languages per card. The build validates them (unique ids, both languages,
+length, levels) and bundles them as JSON. `content/sample` holds a small public sample.
