@@ -24,12 +24,12 @@
 
 ---
 
-### Állapot: 0. fázis (2026-12-10)
-Kód: `%USERPROFILE%\party-games` (helyi git-repó, GitHub: github.com/pappnelli/party-games).
-- ✅ Kész: Gradle-váz convention pluginekkel, motor (házi szabály séma, visszajátszás), modell, kétnyelvű tartalom-pipeline, magyar toldalékolás, „Én még soha", design system v1, a játékosok és beállítások mentése, ktlint + detekt, CI-leíró, ADR.
-- ✅ Android Studio nem kell: `phone.cmd` buildel és telepít a telefonra.
-- Verziók: Compose Multiplatform 1.13.0, compileSdk 37.1, targetSdk 37.
-- ⏳ Hátravan: kipróbálás valódi telefonon. A CI a GitHubon zöld, és minden pushnál teszt-APK-t készít.
+### Állapot: 1a fázis (2026-12-10)
+Kód: `%USERPROFILE%\party-games` (GitHub: github.com/pappnelli/party-games).
+- ✅ 0. fázis kész, valódi telefonon is kipróbálva.
+- ✅ 1a: mind a 14 játék játszható egy telefonon, szerkeszthető házi szabályokkal (Királykupa: lapszabályok átírhatók). Egység- és bot-tesztek, emulátoron kipróbálva néhány játék.
+- ⏳ Hátravan: Firebase App Distribution béta (Firebase-fiók kell), több kártya a paklikba, a Királykupa „mini-játék indítása" szabálytípusa, a Homlokra! döntés és a Bomba hang/rezgés kipróbálása valódi telefonon.
+- ⏳ A fázis akkor „kész", ha egy valódi bulin 2 órán át csak ezt használjátok, és működik.
 
 ---
 

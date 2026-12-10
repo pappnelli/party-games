@@ -46,13 +46,15 @@ internal fun BombScreen(play: Play<BombAction, BombState>) {
     }
 
     GameFrame(play = play, title = "💣 ${view.round}/${view.totalRounds}", end = BombAction.End) {
-        Note(
-            if (view.mode == BombRules.SYLLABLE) {
-                play.t("Mondj egy szót, amiben benne van:", "Say a word containing:")
-            } else {
-                play.t("Mondj valamit ebben a témában:", "Name something in this category:")
-            },
-        )
+        if (view.phase != BombPhase.BOOM) {
+            Note(
+                if (view.mode == BombRules.SYLLABLE) {
+                    play.t("Mondj egy szót, amiben benne van:", "Say a word containing:")
+                } else {
+                    play.t("Mondj valamit ebben a témában:", "Name something in this category:")
+                },
+            )
+        }
         when (view.phase) {
             BombPhase.READY -> {
                 Headline("❓")

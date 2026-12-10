@@ -197,7 +197,17 @@ private fun RuleEditor(controller: AppController, setting: RuleSetting) {
     val value = rules.value(id, setting)
     val info = controller.game.ruleTexts[setting.key]
     val label = info?.label?.get(language) ?: setting.key
-    SectionCard {
+    // Rules with their own wording are long (13 playing cards), so they open on tap.
+    var open by remember(id, setting.key) { mutableStateOf(false) }
+    val foldable = setting is RuleSetting.Choice && setting.allowsText
+    SectionCard(onClick = if (foldable && !open) ({ open = true }) else null) {
+        if (foldable && !open) {
+            Text(label)
+            val own = rules.text(id, setting.key)
+            val chosen = info?.options?.get(value)?.get(language).orEmpty()
+            Text(if (own.isEmpty()) "✎ $chosen" else "✎ $chosen · $own", color = MaterialTheme.colorScheme.secondary)
+            return@SectionCard
+        }
         when (setting) {
             is RuleSetting.Toggle -> Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 Text(label, Modifier.weight(1f))
