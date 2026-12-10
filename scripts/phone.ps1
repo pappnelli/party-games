@@ -36,7 +36,7 @@ if (-not $env:JAVA_HOME) {
 }
 # Works around "Unable to establish loopback connection" seen with Java on some Windows setups.
 if (-not $env:JAVA_TOOL_OPTIONS) {
-    $tmp = "$env:SystemDrive\dev\tmp"
+    $tmp = "$env:USERPROFILE\.gradle\tmp"
     New-Item -ItemType Directory -Force $tmp | Out-Null
     $env:JAVA_TOOL_OPTIONS = "-Djdk.net.unixdomain.tmpdir=$tmp"
 }

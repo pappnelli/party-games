@@ -25,11 +25,11 @@
 ---
 
 ### Állapot: 0. fázis (2026-12-10)
-Kód: `C:\dev\party-games` (helyi git-repó, GitHubra még nincs feltöltve).
+Kód: `%USERPROFILE%\party-games` (helyi git-repó, GitHub: github.com/pappnelli/party-games).
 - ✅ Kész: Gradle-váz convention pluginekkel, motor (házi szabály séma, visszajátszás), modell, kétnyelvű tartalom-pipeline, magyar toldalékolás, „Én még soha", design system v1, a játékosok és beállítások mentése, ktlint + detekt, CI-leíró, ADR.
 - ✅ Android Studio nem kell: `phone.cmd` buildel és telepít a telefonra.
 - Verziók: Compose Multiplatform 1.13.0, compileSdk 37.1, targetSdk 37.
-- ⏳ Hátravan: GitHub-feltöltés (ezzel indul a CI), kipróbálás valódi telefonon.
+- ⏳ Hátravan: kipróbálás valódi telefonon.
 
 ---
 
@@ -657,17 +657,17 @@ Nincs kötelező fiók. Társaságok, házi szabályok, statisztikák helyben (R
 
 ### 10.13 Fejlesztői környezet ⚠️
 A jelenlegi mappa **OneDrive-ban** van, és az útvonalban **emoji (🔒)** és ékezet is szerepel. Ez az Android/Gradle buildnek rossz: az Android Gradle Plugin Windows-on gondot okoz nem ASCII karakteres útvonallal, a OneDrive pedig a több ezer build-fájlt próbálja szinkronizálni.
-**Döntés:** a kód git-repóban, `C:\dev\party-games` alatt lesz (a GitHub a mentés). A tervdokumentumok maradnak itt, és a repó `docs/` mappájába is bekerülnek.
+**Döntés:** a kód git-repóban, `%USERPROFILE%\party-games` alatt lesz (a GitHub a mentés). A tervdokumentumok maradnak itt, és a repó `docs/` mappájába is bekerülnek.
 
-Szükséges eszközök: **Android Studio** (benne JDK és Android SDK), Git, GitHub-fiók; a szerverhez később Docker.
+Szükséges eszközök: JDK 21, Android SDK, Git, GitHub-fiók; a szerverhez később Docker. **Android Studio nem kell** (döntés, 2026-12-10).
 
 ### 10.14 Helyi build és tesztelés Play-fiók nélkül 🆕
 Az **Expo** a React Native világ eszköze; natív Kotlin appnál nincs rá szükség, mert az Android eleve engedi a közvetlen telepítést. A lehetőségek:
 
 | Mire | Hogyan | Megjegyzés |
 |---|---|---|
-| **Saját telefon, fejlesztés közben** | Android Studio → **USB- vagy wifis hibakeresés** → „Run" gomb, és pár másodperc alatt fent van a telefonon. Kódváltozásnál újrafuttatod. | Egyszer be kell kapcsolni a telefonon a Fejlesztői beállításokat. Ez a leggyorsabb kör. |
-| **UI gyors iterálása** | Compose **Preview** és **Live Edit** az Android Studióban | A képernyő telefon nélkül is látszik |
+| **Saját telefon, fejlesztés közben** | `phone.cmd` → **USB- vagy wifis hibakeresés**; lefordítja, feltelepíti és elindítja. Kódváltozásnál újrafuttatod. | Egyszer be kell kapcsolni a telefonon a Fejlesztői beállításokat. Ez a leggyorsabb kör. |
+| **UI gyors iterálása** | Később: asztali/webes előnézet (Compose Multiplatform) | A képernyő telefon nélkül is látszik |
 | **Barátok telefonja (béta)** | **Firebase App Distribution**: ingyenes, e-mailes meghívó, a tesztelők appban kapják a frissítést | A Play-fiók előtti hivatalos „béta csatorna", nincs díja |
 | **Alternatíva** | **GitHub Releases**: a CI minden kiadásnál feltölti az APK-t, a barátok letöltik (vagy az Obtainium app automatikusan frissíti) | A telefonon engedélyezni kell az „ismeretlen forrásból telepítést" |
 | **Többeszközös próba** | A szerver a laptopodon fut, a telefonok ugyanazon a wifin csatlakoznak, böngészőből is | Fejlesztéshez nem kell felhő |
@@ -726,7 +726,7 @@ IARC-besorolás (várhatóan felnőtt/18+), a tartalmi szabályzat átnézése k
 A sorrend és a „kész" definíciója a fontos; minden fázis végén kipróbálható app van. A nyelvi támogatás (hu + en) **a 0. fázistól** be van építve, így később nem kell átírni semmit.
 
 ### 0. fázis – Alapok
-- Fejlesztői környezet (Android Studio, Git, GitHub), repó `C:\dev\party-games` alatt.
+- Fejlesztői környezet (Android Studio, Git, GitHub), repó `%USERPROFILE%\party-games` alatt.
 - Gradle-szerkezet, convention pluginek, CI (build + lint + teszt), automatikus teszt-APK.
 - Design system v1.
 - `:core:engine` (+ `RuleSchema`, `SeatingPlan`), `LocalGameSession`, egy próbajáték végig tesztelve.
@@ -809,7 +809,7 @@ A sorrend és a „kész" definíciója a fontos; minden fázis végén kiprób�
 | Play Store besorolás / szabályzat | Elutasítás | Korai teszt, óvatos tartalom, alkoholmentes mód |
 | Szerzői jog / védjegy | Eltávolítás | Saját nevek és tartalom, nincs dalszöveg és zene |
 | Wifi-problémák | Többeszközös mód akad | Újracsatlakozás, egytelefonos tartalék, LAN mód |
-| OneDrive + emoji az útvonalban | Build-hibák | Repó `C:\dev\` alatt |
+| OneDrive + emoji az útvonalban | Build-hibák | Repó a OneDrive-on kívül (`%USERPROFILE%\party-games`) |
 | Pontatlan magyar szóegyezés | Rossz pontozás | Bizonytalan esetben szavazás, tesztelt szabályok |
 
 ---
@@ -843,5 +843,5 @@ A sorrend és a „kész" definíciója a fontos; minden fázis végén kiprób�
 
 ## 17. Következő lépés
 
-1. Indul a **0. fázis**: fejlesztői környezet → repó `C:\dev\party-games` alatt → Gradle-váz, CI → motor + első pakli-játék (Pörgő vagy Én még soha) → első APK a telefonodon.
+1. Indul a **0. fázis**: fejlesztői környezet → repó `%USERPROFILE%\party-games` alatt → Gradle-váz, CI → motor + első pakli-játék (Pörgő vagy Én még soha) → első APK a telefonodon.
 2. Közben elindul a design irány (színek, kabalafigura) és az első kétnyelvű tartalomcsomag.
