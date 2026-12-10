@@ -26,6 +26,7 @@ class LocalGameSession<S : Any, A : Any, V : Any>(
     players: List<Player>,
     private val profile: PartyProfile,
     ruleOverrides: Map<String, Int> = emptyMap(),
+    ruleTexts: Map<String, String> = emptyMap(),
     seed: Long,
 ) : GameSession<A, V> {
     private val random = Random(seed)
@@ -40,7 +41,8 @@ class LocalGameSession<S : Any, A : Any, V : Any>(
             "${definition.meta.id} needs ${definition.meta.minPlayers}..${definition.meta.maxPlayers} players"
         }
         require(players.map { it.id }.toSet().size == players.size) { "Player ids must be unique" }
-        state = definition.setup(SetupContext(players, profile, definition.rules.resolve(ruleOverrides), random))
+        state =
+            definition.setup(SetupContext(players, profile, definition.rules.resolve(ruleOverrides, ruleTexts), random))
     }
 
     private val _view = MutableStateFlow(definition.publicView(state))

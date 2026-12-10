@@ -1,0 +1,22 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: tod-0001, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legcikibb pillanatod nyilvánosan?", en: "What was your most embarrassing moment in public?"}}
+- {id: tod-0002, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi a legfurcsább ételkombináció, amit szeretsz?", en: "What is the strangest food combination you love?"}}
+- {id: tod-0003, spice: 0, intimacy: 1, tags: [truth], text: {hu: "Mitől félsz irracionálisan?", en: "What is your irrational fear?"}}
+- {id: tod-0004, spice: 0, intimacy: 1, tags: [truth], text: {hu: "Mi volt a legnagyobb hazugságod a szüleidnek?", en: "What was the biggest lie you told your parents?"}}
+- {id: tod-0005, spice: 0, intimacy: 2, tags: [truth], text: {hu: "Mit változtatnál meg az elmúlt évedben?", en: "What would you change about your last year?"}}
+- {id: tod-0006, spice: 0, intimacy: 3, tags: [truth], text: {hu: "Mikor érezted magad utoljára igazán egyedül?", en: "When did you last feel truly lonely?"}}
+- {id: tod-0007, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Ki volt az első nagy szerelmed?", en: "Who was your first big love?"}}
+- {id: tod-0008, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Mi a leggázabb csajozós vagy pasizós szöveged?", en: "What is your worst pick-up line?"}}
+- {id: tod-0009, spice: 2, intimacy: 2, tags: [truth], text: {hu: "Mi volt a legemlékezetesebb csókod?", en: "What was your most memorable kiss?"}}
+- {id: tod-0010, spice: 2, intimacy: 2, tags: [truth], text: {hu: "Mi az, ami azonnal bejön neked valakiben?", en: "What instantly attracts you in someone?"}}
+- {id: tod-0011, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Beszélj robothangon a következő körödig.", en: "Talk like a robot until your next turn."}}
+- {id: tod-0012, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Csinálj tíz guggolást, miközben a nevedet énekled.", en: "Do ten squats while singing your name."}}
+- {id: tod-0013, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mutasd be egy állat mozgását, amíg ki nem találják.", en: "Act like an animal until someone guesses it."}}
+- {id: tod-0014, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj el egy nyelvtörőt háromszor, hibátlanul.", en: "Say a tongue twister three times without a mistake."}}
+- {id: tod-0015, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Tarts egy 20 másodperces beszédet a zoknidról.", en: "Give a 20-second speech about your socks."}}
+- {id: tod-0016, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Rajzolj önarcképet csukott szemmel.", en: "Draw a self-portrait with your eyes closed."}}
+- {id: tod-0017, spice: 0, intimacy: 1, tags: [dare], text: {hu: "Mondj valami kedveset mindenkinek a körben.", en: "Say something kind to everyone in the circle."}}
+- {id: tod-0018, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mutasd a legjobb csábító pillantásodat.", en: "Show your best seductive look."}}
+- {id: tod-0019, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Táncolj fél percig zene nélkül.", en: "Dance for half a minute with no music."}}
+- {id: tod-0020, spice: 1, intimacy: 2, tags: [dare], text: {hu: "Olvasd fel a legutóbbi elküldött üzenetedet.", en: "Read your last sent message out loud."}}
+- {id: tod-0021, spice: 2, intimacy: 2, tags: [dare], text: {hu: "Masszírozd a melletted ülő vállát egy percig, ha ő is akarja.", en: "Give your neighbour a one-minute shoulder rub, if they agree."}}

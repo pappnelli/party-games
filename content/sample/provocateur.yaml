@@ -1,0 +1,16 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: prov-0001, spice: 0, intimacy: 0, text: {hu: "Az ananász a pizzán teljesen rendben van.", en: "Pineapple on pizza is perfectly fine."}}
+- {id: prov-0002, spice: 0, intimacy: 0, text: {hu: "A reggeli a nap legtúlértékeltebb étkezése.", en: "Breakfast is the most overrated meal of the day."}}
+- {id: prov-0003, spice: 0, intimacy: 0, text: {hu: "A macskák jobb társak, mint a kutyák.", en: "Cats are better companions than dogs."}}
+- {id: prov-0004, spice: 0, intimacy: 0, text: {hu: "A nyár túlértékelt, az ősz a legjobb évszak.", en: "Summer is overrated, autumn is the best season."}}
+- {id: prov-0005, spice: 0, intimacy: 0, text: {hu: "A tejet a müzli előtt kell a tálba tölteni.", en: "Milk goes into the bowl before the cereal."}}
+- {id: prov-0006, spice: 0, intimacy: 0, text: {hu: "A hangüzenet küldését be kellene tiltani.", en: "Voice messages should be banned."}}
+- {id: prov-0007, spice: 0, intimacy: 0, text: {hu: "A könyvből készült film sokszor jobb, mint a könyv.", en: "The film is often better than the book."}}
+- {id: prov-0008, spice: 0, intimacy: 0, text: {hu: "Zokniban aludni teljesen normális.", en: "Sleeping in socks is completely normal."}}
+- {id: prov-0009, spice: 0, intimacy: 0, text: {hu: "A ketchup a tésztán elfogadható.", en: "Ketchup on pasta is acceptable."}}
+- {id: prov-0010, spice: 0, intimacy: 0, text: {hu: "A karácsonyi zenét novemberben is lehet hallgatni.", en: "Christmas music is fine in November."}}
+- {id: prov-0011, spice: 0, intimacy: 0, text: {hu: "A meglepetésbuli valójában kellemetlen.", en: "Surprise parties are actually unpleasant."}}
+- {id: prov-0012, spice: 0, intimacy: 0, text: {hu: "Az otthoni munka kevesebb munkát jelent.", en: "Working from home means less work."}}
+- {id: prov-0013, spice: 0, intimacy: 1, text: {hu: "Egy baráttól elvárható, hogy éjjel is felvegye a telefont.", en: "A friend must answer the phone even at night."}}
+- {id: prov-0014, spice: 1, intimacy: 1, text: {hu: "Az exekkel nem lehet barátságban maradni.", en: "You cannot stay friends with an ex."}}
+- {id: prov-0015, spice: 1, intimacy: 1, text: {hu: "Az első randin a számlát mindig meg kell felezni.", en: "The bill should always be split on a first date."}}

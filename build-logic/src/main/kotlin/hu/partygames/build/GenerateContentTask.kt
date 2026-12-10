@@ -51,9 +51,25 @@ abstract class GenerateContentTask : DefaultTask() {
                     if (card[key] !in 0..3) errors += "$where: '$key' must be 0..3"
                 }
             }
+            checkShape(file.nameWithoutExtension, cards, errors)
             out.resolve("${file.nameWithoutExtension}.json").writeText(JsonOutput.toJson(cards), Charsets.UTF_8)
         }
         if (errors.isNotEmpty()) throw GradleException("Invalid content:\n" + errors.joinToString("\n"))
+    }
+
+    /** Some games read structure out of the text; catch broken cards at build time. */
+    private fun checkShape(deck: String, cards: List<*>, errors: MutableList<String>) {
+        for (card in cards.filterIsInstance<Map<*, *>>()) {
+            val text = card["text"] as? Map<*, *> ?: continue
+            val values = listOf("hu", "en").map { text[it] as? String ?: "" }
+            val broken = when (deck) {
+                "frequency" -> values.any { it.split("|").size != 2 }
+                "chameleon" -> values.map { it.substringAfter(':', "").split(",").size }.distinct().size != 1 ||
+                    values.any { ':' !in it }
+                else -> false
+            }
+            if (broken) errors += "$deck: ${card["id"]}: wrong text format for this deck"
+        }
     }
 
     private companion object {

@@ -1,0 +1,201 @@
+package hu.partygames.ui.app
+
+import hu.partygames.core.content.Card
+import hu.partygames.core.content.LocalizedText
+import hu.partygames.games.cards.CardRuleType
+import hu.partygames.games.cards.KingsCup
+import hu.partygames.games.cards.KingsCupRules
+import hu.partygames.games.cards.PlayingCard
+import hu.partygames.games.deck.Paranoia
+import hu.partygames.games.deck.ParanoiaRules
+import hu.partygames.games.deck.Provocateur
+import hu.partygames.games.deck.ProvocateurRules
+import hu.partygames.games.deck.Spinner
+import hu.partygames.games.deck.SpinnerRules
+import hu.partygames.games.deck.TruthOrDare
+import hu.partygames.games.deck.TruthOrDareRules
+import hu.partygames.games.neverhaveiever.NeverHaveIEver
+import hu.partygames.games.neverhaveiever.NhieRules
+import hu.partygames.games.quick.Bomb
+import hu.partygames.games.quick.BombRules
+import hu.partygames.games.quick.Categories
+import hu.partygames.games.quick.CategoriesRules
+import hu.partygames.games.quick.FiveSeconds
+import hu.partygames.games.quick.FiveSecondsRules
+import hu.partygames.games.quick.HeadsUp
+import hu.partygames.games.quick.HeadsUpRules
+import hu.partygames.games.roles.Chameleon
+import hu.partygames.games.roles.ChameleonRules
+import hu.partygames.games.roles.Frequency
+import hu.partygames.games.roles.FrequencyRules
+import hu.partygames.games.roles.Lifeboat
+import hu.partygames.games.roles.LifeboatRules
+
+private fun text(hu: String, en: String) = LocalizedText(hu, en)
+
+private val Rounds = RuleText(text("Körök száma", "Number of rounds"))
+private val TurnsEach = RuleText(text("Körök száma játékosonként", "Rounds per player"))
+private val Seconds = RuleText(text("Idő (másodperc)", "Time (seconds)"))
+
+/** All games of the app. [deck] loads a bundled deck by its file name. */
+fun gameCatalog(deck: (String) -> List<Card>): List<GameEntry<*, *, *>> =
+    questionGames(deck) + quickGames(deck) + performanceGames(deck) + cardGames()
+
+@Suppress("LongMethod")
+private fun questionGames(deck: (String) -> List<Card>) = listOf(
+    GameEntry(
+        Spinner(deck("spinner")),
+        GameFamily.QUESTIONS,
+        text("Pörgő", "Spinner"),
+        text(
+            "A telefon diktál: igyál, ha… csináld meg… új szabály!",
+            "The phone calls the shots: drinks, dares, rules!",
+        ),
+        mapOf(
+            SpinnerRules.ROUNDS to Rounds,
+            SpinnerRules.RULE_LENGTH to RuleText(text("Szabályok hossza (kör)", "Rules last (rounds)")),
+        ),
+    ) { SpinnerScreen(it) },
+    GameEntry(
+        NeverHaveIEver(deck("never-have-i-ever")),
+        GameFamily.QUESTIONS,
+        text("Én még soha", "Never Have I Ever"),
+        text("Elhangzik egy állítás. Aki már csinálta, bevallja.", "A statement is read. Whoever did it, owns up."),
+        mapOf(
+            NhieRules.ROUNDS to Rounds,
+            NhieRules.WEIGHT to RuleText(text("A büntetés súlya", "Penalty weight")),
+            NhieRules.STORY to RuleText(text("Aki csinálta, elmeséli", "Tell the story if you did it")),
+        ),
+    ) { PickDeckScreen(it, text("Ki csinálta már?", "Who has done it?")) },
+    GameEntry(
+        NeverHaveIEver(deck("most-likely"), id = "most-likely", minPlayers = 3),
+        GameFamily.QUESTIONS,
+        text("Ki a legvalószínűbb?", "Most Likely To"),
+        text("3, 2, 1, mutass rá! Akire mutatnak, az fizet.", "3, 2, 1, point! The chosen one pays."),
+        mapOf(
+            NhieRules.ROUNDS to Rounds,
+            NhieRules.WEIGHT to RuleText(text("A büntetés súlya", "Penalty weight")),
+            NhieRules.STORY to RuleText(text("Meg is kell indokolni", "Explain your choice")),
+        ),
+    ) { PickDeckScreen(it, text("Kire mutattak a legtöbben?", "Who got the most fingers?")) },
+    GameEntry(
+        TruthOrDare(deck("truth-or-dare")),
+        GameFamily.QUESTIONS,
+        text("Felelsz vagy mersz", "Truth or Dare"),
+        text("A klasszikus, a beállított pikantériával.", "The classic, as spicy as you set it."),
+        mapOf(TruthOrDareRules.ROUNDS to TurnsEach),
+    ) { TruthOrDareScreen(it) },
+    GameEntry(
+        Paranoia(deck("paranoia")),
+        GameFamily.QUESTIONS,
+        text("Paranoia", "Paranoia"),
+        text("Titkos kérdés, hangos válasz. Megtudod, mi volt?", "Secret question, public answer. Will you find out?"),
+        mapOf(ParanoiaRules.ROUNDS to Rounds),
+    ) { ParanoiaScreen(it) },
+    GameEntry(
+        Provocateur(deck("provocateur")),
+        GameFamily.QUESTIONS,
+        text("Provokátor", "Provocateur"),
+        text("Védj meg egy megosztó állítást, és húzd fel a többieket!", "Defend a hot take and wind the others up!"),
+        mapOf(ProvocateurRules.ROUNDS to Rounds, ProvocateurRules.SECONDS to Seconds),
+    ) { ProvocateurScreen(it) },
+)
+
+@Suppress("LongMethod")
+private fun quickGames(deck: (String) -> List<Card>) = listOf(
+    GameEntry(
+        Bomb(deck("bomb")),
+        GameFamily.QUICK,
+        text("Bomba", "Bomb"),
+        text("Mondj egyet és passzold, mielőtt robban!", "Say one and pass it on before it blows!"),
+        mapOf(
+            BombRules.MODE to RuleText(
+                text("Mód", "Mode"),
+                mapOf(
+                    BombRules.CATEGORY to text("kategória", "category"),
+                    BombRules.SYLLABLE to text("szótag", "letters"),
+                ),
+            ),
+            BombRules.FUSE to RuleText(
+                text("Kanóc", "Fuse"),
+                mapOf(0 to text("rövid", "short"), 1 to text("közepes", "medium"), 2 to text("hosszú", "long")),
+            ),
+            BombRules.ROUNDS to Rounds,
+        ),
+    ) { BombScreen(it) },
+    GameEntry(
+        FiveSeconds(deck("five-seconds")),
+        GameFamily.QUICK,
+        text("5 másodperc", "5 Seconds"),
+        text("Mondj 3-at, mielőtt lejár az idő!", "Name 3 before time runs out!"),
+        mapOf(FiveSecondsRules.SECONDS to Seconds, FiveSecondsRules.ROUNDS to TurnsEach),
+    ) { FiveSecondsScreen(it) },
+    GameEntry(
+        Categories(deck("categories")),
+        GameFamily.QUICK,
+        text("Kategóriák", "Categories"),
+        text("Körben soroltok; aki elakad, kiesik.", "Go round naming things; get stuck and you're out."),
+        mapOf(
+            CategoriesRules.SECONDS to RuleText(
+                text("Gondolkodási idő (mp)", "Thinking time (s)"),
+                mapOf(0 to text("nincs", "none")),
+            ),
+            CategoriesRules.ROUNDS to Rounds,
+        ),
+    ) { CategoriesScreen(it) },
+    GameEntry(
+        HeadsUp(deck("heads-up")),
+        GameFamily.QUICK,
+        text("Homlokra!", "Heads Up!"),
+        text("A szó a homlokodon, a többiek körülírják.", "The word is on your forehead, others describe it."),
+        mapOf(HeadsUpRules.SECONDS to Seconds, HeadsUpRules.ROUNDS to TurnsEach),
+    ) { HeadsUpScreen(it) },
+)
+
+private fun performanceGames(deck: (String) -> List<Card>) = listOf(
+    GameEntry(
+        Chameleon(deck("chameleon")),
+        GameFamily.ROLES,
+        text("Kakukktojás", "Chameleon"),
+        text("Egy valaki nem tudja a titkos szót. Ki az?", "One of you doesn't know the secret word. Who?"),
+        mapOf(ChameleonRules.ROUNDS to Rounds),
+    ) { ChameleonScreen(it) },
+    GameEntry(
+        Lifeboat(deck("lifeboat")),
+        GameFamily.ROLES,
+        text("Mentsd meg a bőröd!", "Save Your Skin!"),
+        text("Egy hely maradt. Győzd meg a többieket!", "One seat left. Convince the others!"),
+        mapOf(LifeboatRules.SECONDS to Seconds, LifeboatRules.ROUNDS to Rounds),
+    ) { LifeboatScreen(it) },
+    GameEntry(
+        Frequency(deck("frequency")),
+        GameFamily.SCALE,
+        text("Frekvencia", "Frequency"),
+        text("Egy kulcsszóból találjátok el a célt a skálán!", "Hit the target on the scale from one clue!"),
+        mapOf(
+            FrequencyRules.ROUNDS to Rounds,
+            FrequencyRules.ZONES to RuleText(
+                text("Pontozási zónák", "Scoring zones"),
+                mapOf(0 to text("szűk", "narrow"), 1 to text("normál", "normal"), 2 to text("tág", "wide")),
+            ),
+        ),
+    ) { FrequencyScreen(it) },
+)
+
+private fun cardGames() = listOf(
+    GameEntry(
+        KingsCup(),
+        GameFamily.CARDS,
+        text("Királykupa", "Kings Cup"),
+        text("Húzz lapot, kövesd a szabályt, amit ti írtatok.", "Draw a card, follow the rule you wrote."),
+        PlayingCard.RANKS.indices.associate { index ->
+            KingsCupRules.key(index + 1) to RuleText(
+                text(
+                    "${PlayingCard.RANKS[index]}: ${CardTexts[index].hu}",
+                    "${PlayingCard.RANKS[index]}: ${CardTexts[index].en}",
+                ),
+                CardRuleType.entries.associate { it.ordinal to CardRuleNames.getValue(it) },
+            )
+        },
+    ) { KingsCupScreen(it) },
+)

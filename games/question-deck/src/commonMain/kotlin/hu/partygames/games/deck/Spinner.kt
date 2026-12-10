@@ -1,0 +1,111 @@
+package hu.partygames.games.deck
+
+import hu.partygames.core.content.Card
+import hu.partygames.core.content.fitting
+import hu.partygames.core.engine.GameDefinition
+import hu.partygames.core.engine.GameMeta
+import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.ReduceContext
+import hu.partygames.core.engine.RuleSchema
+import hu.partygames.core.engine.RuleSetting
+import hu.partygames.core.engine.SetupContext
+import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.penalties
+import hu.partygames.core.engine.plusPoints
+import hu.partygames.core.engine.toggle
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+
+object SpinnerRules {
+    const val ROUNDS = "rounds"
+    const val RULE_LENGTH = "ruleLength"
+}
+
+/** A temporary rule that stays on screen for a few rounds. */
+data class ActiveRule(val card: Card, val names: List<String>, val roundsLeft: Int)
+
+data class SpinnerState(
+    override val players: List<Player>,
+    val deck: List<Card>,
+    val round: Int,
+    val totalRounds: Int,
+    /** Random players who fill the {1}, {2} places of the card. */
+    val cast: List<Player>,
+    val selected: Set<PlayerId> = emptySet(),
+    val activeRules: List<ActiveRule> = emptyList(),
+    val ruleLength: Int,
+    override val finished: Boolean = false,
+) : GameView {
+    val card: Card? get() = deck.firstOrNull()
+}
+
+sealed interface SpinnerAction {
+    data class Toggle(val player: PlayerId) : SpinnerAction
+    data object Next : SpinnerAction
+    data object Skip : SpinnerAction
+    data object End : SpinnerAction
+}
+
+/** The host screen dictates the pace: drink-ifs, dares, short rules and lightning rounds. */
+class Spinner(private val cards: List<Card>) : GameDefinition<SpinnerState, SpinnerAction, SpinnerState> {
+    override val meta = GameMeta(id = "spinner", minPlayers = 2, maxPlayers = 20)
+
+    override val rules = RuleSchema(
+        listOf(
+            RuleSetting.Choice(SpinnerRules.ROUNDS, listOf(15, 30, 50), default = 30),
+            RuleSetting.Choice(SpinnerRules.RULE_LENGTH, listOf(2, 3, 5), default = 3),
+        ),
+    )
+
+    override fun setup(context: SetupContext): SpinnerState {
+        val deck = cards.fitting(context.profile).shuffled(context.random)
+        return SpinnerState(
+            players = context.players,
+            deck = deck,
+            round = 1,
+            totalRounds = minOf(context.rules.number(SpinnerRules.ROUNDS), deck.size),
+            cast = context.players.shuffled(context.random),
+            ruleLength = context.rules.number(SpinnerRules.RULE_LENGTH),
+            finished = deck.isEmpty(),
+        )
+    }
+
+    override fun reduce(state: SpinnerState, action: SpinnerAction, context: ReduceContext): Transition<SpinnerState> {
+        if (state.finished) return Transition(state)
+        return when (action) {
+            is SpinnerAction.Toggle -> Transition(state.copy(selected = state.selected.toggle(action.player)))
+
+            SpinnerAction.Next -> next(state, context)
+
+            SpinnerAction.Skip -> Transition(
+                state.copy(deck = state.deck.drop(1), selected = emptySet(), finished = state.deck.size <= 1),
+            )
+
+            SpinnerAction.End -> Transition(state.copy(finished = true))
+        }
+    }
+
+    private fun next(state: SpinnerState, context: ReduceContext): Transition<SpinnerState> {
+        val card = state.card ?: return Transition(state.copy(finished = true))
+        val older = state.activeRules.map { it.copy(roundsLeft = it.roundsLeft - 1) }.filter { it.roundsLeft > 0 }
+        val started = if ("rule" in card.tags) {
+            listOf(ActiveRule(card, state.cast.map { it.name }, state.ruleLength))
+        } else {
+            emptyList()
+        }
+        val rest = state.deck.drop(1)
+        val next = state.copy(
+            deck = rest,
+            round = minOf(state.round + 1, state.totalRounds),
+            cast = state.players.shuffled(context.random),
+            selected = emptySet(),
+            activeRules = older + started,
+            finished = state.round >= state.totalRounds || rest.isEmpty(),
+        )
+        return Transition(next, penalties(state.selected, 2))
+    }
+
+    override fun publicView(state: SpinnerState) = state
+
+    override fun playerView(state: SpinnerState, player: PlayerId) = state
+}

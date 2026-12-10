@@ -24,7 +24,7 @@ class NeverHaveIEverTest {
         profile: PartyProfile = PartyProfile(drinking = 2, spice = 3),
         rules: Map<String, Int> = mapOf(NhieRules.ROUNDS to 10),
         seed: Long = 1,
-    ) = LocalGameSession(NeverHaveIEver(deck), players, profile, rules, seed)
+    ) = LocalGameSession(NeverHaveIEver(deck), players, profile, rules, seed = seed)
 
     @Test
     fun confessingPlayersDrinkAndTheReaderRotates() {

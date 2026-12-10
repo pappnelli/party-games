@@ -28,9 +28,9 @@ private val SETUP = stringPreferencesKey("setup")
 class PartyViewModel(application: Application) : AndroidViewModel(application) {
     val controller = AppController(
         deviceLanguage = if (Locale.getDefault().language == "hu") Language.HU else Language.EN,
-        neverHaveIEverDeck = Decks.parse(
-            application.assets.open("decks/never-have-i-ever.json").bufferedReader().use { it.readText() },
-        ),
+        deck = { name ->
+            Decks.parse(application.assets.open("decks/$name.json").bufferedReader().use { it.readText() })
+        },
     )
 
     init {

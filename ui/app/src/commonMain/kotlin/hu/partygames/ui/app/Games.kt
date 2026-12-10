@@ -1,0 +1,82 @@
+package hu.partygames.ui.app
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.graphics.Color
+import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.engine.GameDefinition
+import hu.partygames.core.engine.GameSession
+import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.LocalGameSession
+import hu.partygames.core.model.Language
+import hu.partygames.core.model.PartyProfile
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+import hu.partygames.ui.designsystem.FamilyColors
+
+enum class GameFamily(val title: LocalizedText, val color: Color) {
+    QUESTIONS(LocalizedText("Kérdés-pakli", "Question decks"), FamilyColors.questionDeck),
+    QUICK(LocalizedText("Gyors és passzold", "Quick and pass"), FamilyColors.quick),
+    ROLES(LocalizedText("Szerep és előadás", "Roles and speeches"), FamilyColors.hiddenRole),
+    SCALE(LocalizedText("Skála", "Scale"), FamilyColors.writeAndVote),
+    CARDS(LocalizedText("Kártyás", "Card games"), FamilyColors.cards),
+}
+
+/** How a house rule is shown in the editor. */
+data class RuleText(val label: LocalizedText, val options: Map<Int, LocalizedText> = emptyMap())
+
+/** Everything a game screen needs. */
+class Play<A : Any, V : Any>(
+    val view: V,
+    /** Language of buttons and instructions on the shared screen. */
+    val language: Language,
+    val profile: PartyProfile,
+    val thirsty: Set<PlayerId>,
+    val send: (A) -> Unit,
+) {
+    fun t(hu: String, en: String): String = LocalizedText(hu, en)[language]
+}
+
+class GameEntry<S : Any, A : Any, V : GameView>(
+    val definition: GameDefinition<S, A, V>,
+    val family: GameFamily,
+    val name: LocalizedText,
+    val summary: LocalizedText,
+    val ruleTexts: Map<String, RuleText>,
+    private val screen: @Composable (Play<A, V>) -> Unit,
+) {
+    val id: String get() = definition.meta.id
+    val minPlayers: Int get() = definition.meta.minPlayers
+    val maxPlayers: Int get() = definition.meta.maxPlayers
+
+    fun start(
+        players: List<Player>,
+        profile: PartyProfile,
+        rules: Map<String, Int>,
+        texts: Map<String, String>,
+        seed: Long,
+    ): Running<A, V> = Running(LocalGameSession(definition, players, profile, rules, texts, seed), profile, screen)
+}
+
+/** A game in progress, with its types kept together. */
+class Running<A : Any, V : GameView>(
+    val session: GameSession<A, V>,
+    private val profile: PartyProfile,
+    private val screen: @Composable (Play<A, V>) -> Unit,
+) {
+    val finished: Boolean get() = session.view.value.finished
+
+    @Composable
+    fun Content(language: Language, onFinished: () -> Unit) {
+        val view by session.view.collectAsState()
+        val thirsty by session.thirsty.collectAsState()
+        if (view.finished) return
+        screen(
+            Play(view, language, profile, thirsty) { action ->
+                session.send(action)
+                if (finished) onFinished()
+            },
+        )
+    }
+}

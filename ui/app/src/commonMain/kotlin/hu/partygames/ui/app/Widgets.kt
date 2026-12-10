@@ -1,0 +1,148 @@
+package hu.partygames.ui.app
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.engine.GameView
+import hu.partygames.core.model.Language
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.PartyScreen
+import hu.partygames.ui.designsystem.SectionCard
+import kotlinx.coroutines.delay
+
+/**
+ * Common frame of every game screen: content, main actions and "end game".
+ * Water reminders appear under the content.
+ */
+@Composable
+internal fun <A : Any, V : GameView> GameFrame(
+    play: Play<A, V>,
+    title: String,
+    end: A,
+    actions: @Composable ColumnScope.() -> Unit = {},
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    PartyScreen(
+        title = title,
+        bottomBar = {
+            actions()
+            TextButton(onClick = { play.send(end) }) { Text(play.t("Játék vége", "End game")) }
+        },
+    ) {
+        content()
+        play.view.players.filter { it.id in play.thirsty }.forEach {
+            val water = LocalizedText("Jöhet egy pohár víz", "Time for a glass of water")[it.language]
+            Text("💧 ${it.name}: $water", color = MaterialTheme.colorScheme.secondary)
+        }
+    }
+}
+
+/** Big text in the main language, with the group's other languages below. */
+@Composable
+internal fun BilingualCard(players: List<Player>, main: Language, text: (Language) -> String) {
+    val others = players.map { it.language }.distinct() - main
+    SectionCard {
+        Text(
+            text(main),
+            style = MaterialTheme.typography.headlineMedium,
+            textAlign = TextAlign.Center,
+            modifier = Modifier.fillMaxWidth(),
+        )
+        others.forEach { language ->
+            Text(
+                text(language),
+                style = MaterialTheme.typography.titleMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth(),
+            )
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun PlayerChips(players: List<Player>, selected: Set<PlayerId>, onClick: (PlayerId) -> Unit) {
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        players.forEach { player ->
+            FilterChip(
+                selected = player.id in selected,
+                onClick = { onClick(player.id) },
+                label = { Text(player.name, style = MaterialTheme.typography.titleMedium) },
+            )
+        }
+    }
+}
+
+@Composable
+internal fun SecondaryButton(text: String, onClick: () -> Unit) {
+    OutlinedButton(onClick = onClick, modifier = Modifier.fillMaxWidth()) { Text(text) }
+}
+
+@Composable
+internal fun Headline(text: String) {
+    Text(
+        text,
+        style = MaterialTheme.typography.headlineLarge,
+        textAlign = TextAlign.Center,
+        modifier = Modifier.fillMaxWidth(),
+    )
+}
+
+@Composable
+internal fun Note(text: String) {
+    Text(text, color = MaterialTheme.colorScheme.onSurfaceVariant)
+}
+
+/** "Pass the phone to X" before showing something only they may see. */
+@Composable
+internal fun HandOver(player: Player, onShow: () -> Unit) {
+    val language = player.language
+    Headline(LocalizedText("Add a telefont neki:", "Pass the phone to:")[language])
+    Headline(player.name)
+    Note(LocalizedText("A többiek ne nézzenek ide!", "Everyone else, look away!")[language])
+    BigButton(LocalizedText("Én vagyok, mutasd", "It's me, show it")[language], onClick = onShow)
+}
+
+/** Counts down from [seconds]; restarts whenever [key] changes. */
+@Composable
+internal fun Countdown(seconds: Int, key: Any, onDone: () -> Unit) {
+    var left by remember(key) { mutableStateOf(seconds) }
+    val done by rememberUpdatedState(onDone)
+    val platform = LocalPlatform.current
+    LaunchedEffect(key) {
+        while (left > 0) {
+            delay(1_000)
+            left--
+        }
+        platform.alarm()
+        done()
+    }
+    Text(
+        "⏱ $left",
+        style = MaterialTheme.typography.headlineLarge,
+        color = MaterialTheme.colorScheme.tertiary,
+        textAlign = TextAlign.Center,
+        modifier = Modifier.fillMaxWidth(),
+    )
+}

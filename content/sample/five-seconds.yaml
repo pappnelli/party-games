@@ -1,0 +1,19 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: five-0001, spice: 0, intimacy: 0, text: {hu: "Mondj 3 fagyiízt!", en: "Name 3 ice cream flavours!"}}
+- {id: five-0002, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, ami ragad!", en: "Name 3 sticky things!"}}
+- {id: five-0003, spice: 0, intimacy: 0, text: {hu: "Mondj 3 magyar várost!", en: "Name 3 Hungarian towns!"}}
+- {id: five-0004, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, amit sosem adnál kölcsön!", en: "Name 3 things you would never lend!"}}
+- {id: five-0005, spice: 0, intimacy: 0, text: {hu: "Mondj 3 állatot, ami tud úszni!", en: "Name 3 animals that can swim!"}}
+- {id: five-0006, spice: 0, intimacy: 0, text: {hu: "Mondj 3 okot, amiért elkéshetsz!", en: "Name 3 reasons for being late!"}}
+- {id: five-0007, spice: 0, intimacy: 0, text: {hu: "Mondj 3 piros dolgot!", en: "Name 3 red things!"}}
+- {id: five-0008, spice: 0, intimacy: 0, text: {hu: "Mondj 3 társasjátékot!", en: "Name 3 board games!"}}
+- {id: five-0009, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot egy fürdőszobából!", en: "Name 3 things found in a bathroom!"}}
+- {id: five-0010, spice: 0, intimacy: 0, text: {hu: "Mondj 3 szuperhőst!", en: "Name 3 superheroes!"}}
+- {id: five-0011, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hideg ételt!", en: "Name 3 cold dishes!"}}
+- {id: five-0012, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, ami zajos!", en: "Name 3 noisy things!"}}
+- {id: five-0013, spice: 0, intimacy: 0, text: {hu: "Mondj 3 filmet, aminek van folytatása!", en: "Name 3 films that have a sequel!"}}
+- {id: five-0014, spice: 0, intimacy: 0, text: {hu: "Mondj 3 virágot!", en: "Name 3 flowers!"}}
+- {id: five-0015, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, amit egy ovis mond!", en: "Name 3 things a toddler says!"}}
+- {id: five-0016, spice: 1, intimacy: 0, text: {hu: "Mondj 3 szót, amit részegen nehéz kimondani!", en: "Name 3 words that are hard to say when drunk!"}}
+- {id: five-0017, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dolgot, ami elrontja a randit!", en: "Name 3 things that ruin a date!"}}
+- {id: five-0018, spice: 1, intimacy: 1, text: {hu: "Mondj 3 becenevet, amit egy pár használ!", en: "Name 3 pet names couples use!"}}

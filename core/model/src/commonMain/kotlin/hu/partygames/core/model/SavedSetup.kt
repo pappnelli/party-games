@@ -13,6 +13,7 @@ data class SavedSetup(
     val players: List<SavedPlayer> = emptyList(),
     val profile: PartyProfile = PartyProfile(),
     val houseRules: Map<String, Int> = emptyMap(),
+    val houseTexts: Map<String, String> = emptyMap(),
 ) {
     fun encode(): String = json.encodeToString(serializer(), this)
 

@@ -1,0 +1,41 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: head-0001, spice: 0, intimacy: 0, text: {hu: "Zsiráf", en: "Giraffe"}}
+- {id: head-0002, spice: 0, intimacy: 0, text: {hu: "Porszívó", en: "Vacuum cleaner"}}
+- {id: head-0003, spice: 0, intimacy: 0, text: {hu: "Karácsonyfa", en: "Christmas tree"}}
+- {id: head-0004, spice: 0, intimacy: 0, text: {hu: "Fogorvos", en: "Dentist"}}
+- {id: head-0005, spice: 0, intimacy: 0, text: {hu: "Pingvin", en: "Penguin"}}
+- {id: head-0006, spice: 0, intimacy: 0, text: {hu: "Hóember", en: "Snowman"}}
+- {id: head-0007, spice: 0, intimacy: 0, text: {hu: "Esernyő", en: "Umbrella"}}
+- {id: head-0008, spice: 0, intimacy: 0, text: {hu: "Tűzoltó", en: "Firefighter"}}
+- {id: head-0009, spice: 0, intimacy: 0, text: {hu: "Bicikli", en: "Bicycle"}}
+- {id: head-0010, spice: 0, intimacy: 0, text: {hu: "Palacsinta", en: "Pancake"}}
+- {id: head-0011, spice: 0, intimacy: 0, text: {hu: "Vulkán", en: "Volcano"}}
+- {id: head-0012, spice: 0, intimacy: 0, text: {hu: "Gitár", en: "Guitar"}}
+- {id: head-0013, spice: 0, intimacy: 0, text: {hu: "Szemüveg", en: "Glasses"}}
+- {id: head-0014, spice: 0, intimacy: 0, text: {hu: "Repülőtér", en: "Airport"}}
+- {id: head-0015, spice: 0, intimacy: 0, text: {hu: "Kenguru", en: "Kangaroo"}}
+- {id: head-0016, spice: 0, intimacy: 0, text: {hu: "Búvár", en: "Diver"}}
+- {id: head-0017, spice: 0, intimacy: 0, text: {hu: "Piramis", en: "Pyramid"}}
+- {id: head-0018, spice: 0, intimacy: 0, text: {hu: "Robot", en: "Robot"}}
+- {id: head-0019, spice: 0, intimacy: 0, text: {hu: "Kaktusz", en: "Cactus"}}
+- {id: head-0020, spice: 0, intimacy: 0, text: {hu: "Hullámvasút", en: "Roller coaster"}}
+- {id: head-0021, spice: 0, intimacy: 0, text: {hu: "Varázsló", en: "Wizard"}}
+- {id: head-0022, spice: 0, intimacy: 0, text: {hu: "Mikrohullámú sütő", en: "Microwave oven"}}
+- {id: head-0023, spice: 0, intimacy: 0, text: {hu: "Űrhajós", en: "Astronaut"}}
+- {id: head-0024, spice: 0, intimacy: 0, text: {hu: "Sárkány", en: "Dragon"}}
+- {id: head-0025, spice: 0, intimacy: 0, text: {hu: "Lift", en: "Lift"}}
+- {id: head-0026, spice: 0, intimacy: 0, text: {hu: "Szelfi", en: "Selfie"}}
+- {id: head-0027, spice: 0, intimacy: 0, text: {hu: "Kemping", en: "Camping"}}
+- {id: head-0028, spice: 0, intimacy: 0, text: {hu: "Pókháló", en: "Spider web"}}
+- {id: head-0029, spice: 0, intimacy: 0, text: {hu: "Bohóc", en: "Clown"}}
+- {id: head-0030, spice: 0, intimacy: 0, text: {hu: "Tengeralattjáró", en: "Submarine"}}
+- {id: head-0031, spice: 0, intimacy: 0, text: {hu: "Hajszárító", en: "Hair dryer"}}
+- {id: head-0032, spice: 0, intimacy: 0, text: {hu: "Foci-VB", en: "World Cup"}}
+- {id: head-0033, spice: 0, intimacy: 0, text: {hu: "Lángos", en: "Fried dough"}}
+- {id: head-0034, spice: 0, intimacy: 0, text: {hu: "Esküvő", en: "Wedding"}}
+- {id: head-0035, spice: 0, intimacy: 0, text: {hu: "Másnaposság", en: "Hangover"}}
+- {id: head-0036, spice: 0, intimacy: 0, text: {hu: "Influenszer", en: "Influencer"}}
+- {id: head-0037, spice: 0, intimacy: 0, text: {hu: "Szauna", en: "Sauna"}}
+- {id: head-0038, spice: 0, intimacy: 0, text: {hu: "Denevér", en: "Bat"}}
+- {id: head-0039, spice: 0, intimacy: 0, text: {hu: "Orgonasíp", en: "Organ pipe"}}
+- {id: head-0040, spice: 0, intimacy: 0, text: {hu: "Traktor", en: "Tractor"}}

@@ -6,6 +6,7 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.Effect
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
+import hu.partygames.core.engine.GameView
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
@@ -43,19 +44,21 @@ sealed interface NhieAction {
 }
 
 data class NhieView(
-    val players: List<Player>,
+    override val players: List<Player>,
     val statement: LocalizedText?,
     val reader: Player,
     val round: Int,
     val totalRounds: Int,
     val confessed: Set<PlayerId>,
     val storyMode: Boolean,
-) {
-    val finished: Boolean get() = statement == null
+) : GameView {
+    override val finished: Boolean get() = statement == null
 }
 
-class NeverHaveIEver(private val deck: List<Card>) : GameDefinition<NhieState, NhieAction, NhieView> {
-    override val meta = GameMeta(id = "never-have-i-ever", minPlayers = 2, maxPlayers = 20)
+/** Also drives other "pick the players who..." decks, e.g. "Who is most likely to". */
+class NeverHaveIEver(private val deck: List<Card>, id: String = "never-have-i-ever", minPlayers: Int = 2) :
+    GameDefinition<NhieState, NhieAction, NhieView> {
+    override val meta = GameMeta(id = id, minPlayers = minPlayers, maxPlayers = 20)
 
     override val rules = RuleSchema(
         listOf(

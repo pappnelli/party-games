@@ -25,30 +25,33 @@ import androidx.compose.ui.unit.dp
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.ProfilePreset
-import hu.partygames.games.neverhaveiever.NhieRules
 import hu.partygames.ui.designsystem.BigButton
-import hu.partygames.ui.designsystem.FamilyColors
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.SectionCard
 
 @Composable
 internal fun HomeScreen(controller: AppController) {
-    val s = strings(controller.language)
+    val language = controller.language
+    val s = strings(language)
     PartyScreen(s.appName) {
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Language.entries.forEach { language ->
+            Language.entries.forEach { option ->
                 FilterChip(
-                    selected = controller.language == language,
-                    onClick = { controller.chooseLanguage(language) },
-                    label = { Text(language.name) },
+                    selected = language == option,
+                    onClick = { controller.chooseLanguage(option) },
+                    label = { Text(option.name) },
                 )
             }
         }
         Text(s.whatShallWePlay, style = MaterialTheme.typography.titleLarge)
-        SectionCard(accent = FamilyColors.questionDeck) {
-            Text(s.nhieName, style = MaterialTheme.typography.titleLarge)
-            Text(s.nhieSummary)
-            BigButton(s.start, onClick = { controller.goTo(Screen.PARTY) })
+        GameFamily.entries.forEach { family ->
+            Text(family.title[language], style = MaterialTheme.typography.titleMedium, color = family.color)
+            controller.games.filter { it.family == family }.forEach { game ->
+                SectionCard(accent = family.color, onClick = { controller.choose(game) }) {
+                    Text(game.name[language], style = MaterialTheme.typography.titleLarge)
+                    Text(game.summary[language])
+                }
+            }
         }
     }
 }
@@ -57,12 +60,17 @@ internal fun HomeScreen(controller: AppController) {
 @Composable
 internal fun PartySetupScreen(controller: AppController) {
     val s = strings(controller.language)
-    val enough = controller.players.size >= controller.game.meta.minPlayers
+    val game = controller.game
     PartyScreen(
         title = s.players,
         bottomBar = {
-            if (!enough) Text(s.needMorePlayers, color = MaterialTheme.colorScheme.tertiary)
-            BigButton(s.next, onClick = { controller.goTo(Screen.GAME_SETUP) }, enabled = enough)
+            if (!controller.enoughPlayers) {
+                Text(
+                    "${game.name[controller.language]}. ${s.needPlayers}: ${game.minPlayers}–${game.maxPlayers}",
+                    color = MaterialTheme.colorScheme.tertiary,
+                )
+            }
+            BigButton(s.next, onClick = { controller.goTo(Screen.GAME_SETUP) }, enabled = controller.enoughPlayers)
         },
     ) {
         controller.drafts.forEachIndexed { index, draft ->
@@ -88,7 +96,7 @@ internal fun PartySetupScreen(controller: AppController) {
                 }
             }
         }
-        if (controller.drafts.size < controller.game.meta.maxPlayers) {
+        if (controller.drafts.size < MAX_PLAYERS) {
             TextButton(onClick = { controller.drafts.add(PlayerDraft(language = controller.language)) }) {
                 Text("+ ${s.addPlayer}")
             }
@@ -133,16 +141,15 @@ private fun LevelPicker(title: String, levels: List<String>, value: Int, onChang
 @Composable
 internal fun GameSetupScreen(controller: AppController) {
     val s = strings(controller.language)
+    val game = controller.game
     var askAge by remember { mutableStateOf(false) }
 
     PartyScreen(
-        title = s.nhieName,
+        title = game.name[controller.language],
         bottomBar = {
             if (controller.noCards) Text(s.noCards, color = MaterialTheme.colorScheme.tertiary)
             BigButton(s.start, onClick = {
-                if (controller.profile.drinking > 0 &&
-                    !controller.adultsConfirmed
-                ) {
+                if (controller.profile.drinking > 0 && !controller.adultsConfirmed) {
                     askAge = true
                 } else {
                     controller.startGame()
@@ -151,10 +158,11 @@ internal fun GameSetupScreen(controller: AppController) {
             TextButton(onClick = { controller.back() }) { Text(s.back) }
         },
     ) {
-        Text(s.nhieSummary)
+        Text(game.summary[controller.language])
         Text(s.houseRules, style = MaterialTheme.typography.titleLarge)
         // Generated from the game's rule schema: new rules show up without new screens.
-        controller.game.rules.settings.forEach { setting -> RuleEditor(controller, setting, s) }
+        game.definition.rules.settings.forEach { setting -> RuleEditor(controller, setting) }
+        TextButton(onClick = { controller.houseRules.reset(game.id) }) { Text(s.defaults) }
     }
 
     if (askAge) {
@@ -182,21 +190,19 @@ internal fun GameSetupScreen(controller: AppController) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun RuleEditor(controller: AppController, setting: RuleSetting, s: Strings) {
-    val value = controller.ruleOverrides[setting.key] ?: setting.default
-    val label = when (setting.key) {
-        NhieRules.ROUNDS -> s.rounds
-        NhieRules.WEIGHT -> s.weight
-        NhieRules.STORY -> s.storyMode
-        else -> setting.key
-    }
+private fun RuleEditor(controller: AppController, setting: RuleSetting) {
+    val language = controller.language
+    val rules = controller.houseRules
+    val id = controller.game.id
+    val value = rules.value(id, setting)
+    val info = controller.game.ruleTexts[setting.key]
+    val label = info?.label?.get(language) ?: setting.key
     SectionCard {
         when (setting) {
             is RuleSetting.Toggle -> Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 Text(label, Modifier.weight(1f))
                 Switch(checked = value == 1, onCheckedChange = {
-                    controller.ruleOverrides[setting.key] =
-                        if (it) 1 else 0
+                    rules.set(id, setting.key, if (it) 1 else 0)
                 })
             }
 
@@ -206,12 +212,24 @@ private fun RuleEditor(controller: AppController, setting: RuleSetting, s: Strin
                     setting.options.forEach { option ->
                         FilterChip(
                             selected = value == option,
-                            onClick = { controller.ruleOverrides[setting.key] = option },
-                            label = { Text(option.toString()) },
+                            onClick = { rules.set(id, setting.key, option) },
+                            label = { Text(info?.options?.get(option)?.get(language) ?: option.toString()) },
                         )
                     }
+                }
+                if (setting.allowsText) {
+                    OutlinedTextField(
+                        value = rules.text(id, setting.key),
+                        onValueChange = {
+                            rules.setText(id, setting.key, it.take(120))
+                        },
+                        label = { Text(strings(language).ownWording) },
+                        modifier = Modifier.fillMaxWidth(),
+                    )
                 }
             }
         }
     }
 }
+
+private const val MAX_PLAYERS = 20

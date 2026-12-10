@@ -1,0 +1,11 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: cham-0001, spice: 0, intimacy: 0, text: {hu: "Állatok: elefánt, zsiráf, pingvin, delfin, bagoly, krokodil, nyúl, cápa", en: "Animals: elephant, giraffe, penguin, dolphin, owl, crocodile, rabbit, shark"}}
+- {id: cham-0002, spice: 0, intimacy: 0, text: {hu: "Ételek: pizza, gulyás, szusi, palacsinta, hamburger, rántott hús, leves, saláta", en: "Food: pizza, goulash, sushi, pancake, burger, schnitzel, soup, salad"}}
+- {id: cham-0003, spice: 0, intimacy: 0, text: {hu: "Helyek: strand, iskola, kórház, repülőtér, mozi, piac, templom, edzőterem", en: "Places: beach, school, hospital, airport, cinema, market, church, gym"}}
+- {id: cham-0004, spice: 0, intimacy: 0, text: {hu: "Foglalkozások: orvos, szakács, pilóta, tanár, rendőr, festő, kertész, bíró", en: "Jobs: doctor, chef, pilot, teacher, police officer, painter, gardener, judge"}}
+- {id: cham-0005, spice: 0, intimacy: 0, text: {hu: "Sportok: foci, úszás, sakk, tenisz, síelés, boksz, golf, evezés", en: "Sports: football, swimming, chess, tennis, skiing, boxing, golf, rowing"}}
+- {id: cham-0006, spice: 0, intimacy: 0, text: {hu: "Járművek: busz, hajó, helikopter, villamos, motor, traktor, vonat, roller", en: "Vehicles: bus, ship, helicopter, tram, motorbike, tractor, train, scooter"}}
+- {id: cham-0007, spice: 0, intimacy: 0, text: {hu: "Ünnepek: karácsony, húsvét, szilveszter, szülinap, esküvő, farsang, névnap, ballagás", en: "Celebrations: Christmas, Easter, New Year, birthday, wedding, carnival, name day, graduation"}}
+- {id: cham-0008, spice: 0, intimacy: 0, text: {hu: "Otthon: kanapé, hűtő, tükör, ágy, mosógép, könyvespolc, kád, függöny", en: "At home: sofa, fridge, mirror, bed, washing machine, bookshelf, bathtub, curtain"}}
+- {id: cham-0009, spice: 0, intimacy: 0, text: {hu: "Természet: hegy, sivatag, vízesés, barlang, erdő, sziget, gleccser, mocsár", en: "Nature: mountain, desert, waterfall, cave, forest, island, glacier, swamp"}}
+- {id: cham-0010, spice: 0, intimacy: 0, text: {hu: "Hangszerek: gitár, zongora, dob, hegedű, trombita, fuvola, harmonika, hárfa", en: "Instruments: guitar, piano, drums, violin, trumpet, flute, accordion, harp"}}

@@ -1,0 +1,15 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: cat-0001, spice: 0, intimacy: 0, text: {hu: "Fagyiízek", en: "Ice cream flavours"}}
+- {id: cat-0002, spice: 0, intimacy: 0, text: {hu: "Kutyafajták", en: "Dog breeds"}}
+- {id: cat-0003, spice: 0, intimacy: 0, text: {hu: "Afrikai országok", en: "African countries"}}
+- {id: cat-0004, spice: 0, intimacy: 0, text: {hu: "Pizzafeltétek", en: "Pizza toppings"}}
+- {id: cat-0005, spice: 0, intimacy: 0, text: {hu: "Keresztnevek M betűvel", en: "First names starting with M"}}
+- {id: cat-0006, spice: 0, intimacy: 0, text: {hu: "Disney-filmek", en: "Disney films"}}
+- {id: cat-0007, spice: 0, intimacy: 0, text: {hu: "Ruhadarabok", en: "Items of clothing"}}
+- {id: cat-0008, spice: 0, intimacy: 0, text: {hu: "Zöldségek", en: "Vegetables"}}
+- {id: cat-0009, spice: 0, intimacy: 0, text: {hu: "Amit egy iskolatáskában találsz", en: "Things in a school bag"}}
+- {id: cat-0010, spice: 0, intimacy: 0, text: {hu: "Folyók", en: "Rivers"}}
+- {id: cat-0011, spice: 0, intimacy: 0, text: {hu: "Telefonos alkalmazások", en: "Phone apps"}}
+- {id: cat-0012, spice: 0, intimacy: 0, text: {hu: "Csokimárkák", en: "Chocolate brands"}}
+- {id: cat-0013, spice: 1, intimacy: 0, text: {hu: "Sörmárkák", en: "Beer brands"}}
+- {id: cat-0014, spice: 1, intimacy: 1, text: {hu: "Dolgok, amiket az exek mondanak", en: "Things exes say"}}

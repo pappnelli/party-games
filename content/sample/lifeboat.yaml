@@ -1,0 +1,23 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: boat-0001, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Süllyed a hajó, és a mentőcsónakban egyetlen hely maradt.", en: "The ship is sinking and there is one seat left in the lifeboat."}}
+- {id: boat-0002, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Zuhan a hőlégballon, valaki maradhat a kosárban.", en: "The balloon is falling and only one can stay in the basket."}}
+- {id: boat-0003, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Zombik jönnek, a bunkerbe már csak egy ember fér be.", en: "Zombies are coming and the bunker has room for one more."}}
+- {id: boat-0004, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Az utolsó mentőrakéta indul a Marsra, egy hely szabad.", en: "The last rocket to Mars is leaving with one free seat."}}
+- {id: boat-0005, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Lakatlan szigeten vagytok, a mentőhelikopter csak egy főt visz.", en: "You are on a desert island and the rescue helicopter takes one."}}
+- {id: boat-0006, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Hóvihar a hegyen: a hütte tulaja egyvalakit enged be.", en: "Blizzard on the mountain: the hut owner lets one person in."}}
+- {id: boat-0007, spice: 0, intimacy: 0, tags: [role], text: {hu: "nyugdíjas bűvész", en: "a retired magician"}}
+- {id: boat-0008, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy doboz zsírkrétával érkezett óvónő", en: "a nursery teacher with a box of crayons"}}
+- {id: boat-0009, spice: 0, intimacy: 0, tags: [role], text: {hu: "profi hot dog-evő bajnok", en: "a hot dog eating champion"}}
+- {id: boat-0010, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy túlzottan optimista biztosítási ügynök", en: "an overly optimistic insurance agent"}}
+- {id: boat-0011, spice: 0, intimacy: 0, tags: [role], text: {hu: "harmonikás, aki sosem hagyja abba", en: "an accordion player who never stops"}}
+- {id: boat-0012, spice: 0, intimacy: 0, tags: [role], text: {hu: "influenszer 12 követővel", en: "an influencer with 12 followers"}}
+- {id: boat-0013, spice: 0, intimacy: 0, tags: [role], text: {hu: "amatőr gombaszakértő", en: "an amateur mushroom expert"}}
+- {id: boat-0014, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy guriga ragasztószalag büszke tulajdonosa", en: "the proud owner of a roll of duct tape"}}
+- {id: boat-0015, spice: 0, intimacy: 0, tags: [role], text: {hu: "aki folyékonyan beszél delfinül", en: "someone fluent in dolphin"}}
+- {id: boat-0016, spice: 0, intimacy: 0, tags: [role], text: {hu: "középkori lovagjelmezes könyvelő", en: "an accountant dressed as a medieval knight"}}
+- {id: boat-0017, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kecske gondozója, a kecskével együtt", en: "a goat keeper, goat included"}}
+- {id: boat-0018, spice: 0, intimacy: 0, tags: [role], text: {hu: "aki mindig tudja, merre van észak", en: "someone who always knows where north is"}}
+- {id: boat-0019, spice: 0, intimacy: 0, tags: [role], text: {hu: "világrekorder horkoló", en: "a world record snorer"}}
+- {id: boat-0020, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy szakács só nélkül", en: "a chef without any salt"}}
+- {id: boat-0021, spice: 0, intimacy: 0, tags: [role], text: {hu: "hivatásos sorban álló", en: "a professional queue stander"}}
+- {id: boat-0022, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy törött ukulele művésze", en: "a virtuoso of the broken ukulele"}}

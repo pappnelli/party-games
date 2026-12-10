@@ -1,0 +1,20 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: freq-0001, spice: 0, intimacy: 0, text: {hu: "Hideg|Forró", en: "Cold|Hot"}}
+- {id: freq-0002, spice: 0, intimacy: 0, text: {hu: "Haszontalan találmány|Zseniális találmány", en: "Useless invention|Brilliant invention"}}
+- {id: freq-0003, spice: 0, intimacy: 0, text: {hu: "Rossz ajándék|Álomajándék", en: "Bad present|Dream present"}}
+- {id: freq-0004, spice: 0, intimacy: 0, text: {hu: "Unalmas hobbi|Izgalmas hobbi", en: "Boring hobby|Exciting hobby"}}
+- {id: freq-0005, spice: 0, intimacy: 0, text: {hu: "Egészségtelen|Egészséges", en: "Unhealthy|Healthy"}}
+- {id: freq-0006, spice: 0, intimacy: 0, text: {hu: "Olcsó|Drága", en: "Cheap|Expensive"}}
+- {id: freq-0007, spice: 0, intimacy: 0, text: {hu: "Rossz szuperképesség|Jó szuperképesség", en: "Bad superpower|Good superpower"}}
+- {id: freq-0008, spice: 0, intimacy: 0, text: {hu: "Gyerekeknek való|Felnőtteknek való", en: "For children|For adults"}}
+- {id: freq-0009, spice: 0, intimacy: 0, text: {hu: "Cuki állat|Félelmetes állat", en: "Cute animal|Scary animal"}}
+- {id: freq-0010, spice: 0, intimacy: 0, text: {hu: "Alulértékelt film|Túlértékelt film", en: "Underrated film|Overrated film"}}
+- {id: freq-0011, spice: 0, intimacy: 0, text: {hu: "Reggeli étel|Éjszakai étel", en: "Breakfast food|Midnight food"}}
+- {id: freq-0012, spice: 0, intimacy: 0, text: {hu: "Könnyű munka|Nehéz munka", en: "Easy job|Hard job"}}
+- {id: freq-0013, spice: 0, intimacy: 0, text: {hu: "Menő|Ciki", en: "Cool|Cringe"}}
+- {id: freq-0014, spice: 0, intimacy: 0, text: {hu: "Csendes hely|Zajos hely", en: "Quiet place|Noisy place"}}
+- {id: freq-0015, spice: 0, intimacy: 1, text: {hu: "Apró bosszúság|Világvége", en: "Minor annoyance|End of the world"}}
+- {id: freq-0016, spice: 0, intimacy: 1, text: {hu: "Jó tanács|Rossz tanács", en: "Good advice|Bad advice"}}
+- {id: freq-0017, spice: 0, intimacy: 2, text: {hu: "Nem fontos egy barátságban|Nagyon fontos egy barátságban", en: "Unimportant in a friendship|Essential in a friendship"}}
+- {id: freq-0018, spice: 1, intimacy: 1, text: {hu: "Rossz randihelyszín|Tökéletes randihelyszín", en: "Bad date spot|Perfect date spot"}}
+- {id: freq-0019, spice: 1, intimacy: 1, text: {hu: "Ártatlan|Gyanús", en: "Innocent|Suspicious"}}

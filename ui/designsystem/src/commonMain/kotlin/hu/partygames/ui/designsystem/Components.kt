@@ -63,12 +63,18 @@ fun BigButton(text: String, onClick: () -> Unit, enabled: Boolean = true) {
 }
 
 @Composable
-fun SectionCard(accent: Color? = null, content: @Composable ColumnScope.() -> Unit) {
-    Card(Modifier.fillMaxWidth(), border = accent?.let { BorderStroke(2.dp, it) }) {
+fun SectionCard(accent: Color? = null, onClick: (() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
+    val border = accent?.let { BorderStroke(2.dp, it) }
+    val body: @Composable ColumnScope.() -> Unit = {
         Column(
             Modifier.padding(Spacing.large),
             verticalArrangement = Arrangement.spacedBy(Spacing.small),
             content = content,
         )
+    }
+    if (onClick == null) {
+        Card(Modifier.fillMaxWidth(), border = border, content = body)
+    } else {
+        Card(onClick = onClick, modifier = Modifier.fillMaxWidth(), border = border, content = body)
     }
 }

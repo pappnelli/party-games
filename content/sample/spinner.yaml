@@ -1,0 +1,27 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: spin-0001, spice: 0, intimacy: 0, text: {hu: "Igyon, aki ma kávét ivott!", en: "Drink if you had coffee today!"}}
+- {id: spin-0002, spice: 0, intimacy: 0, text: {hu: "Igyon, aki fekete ruhát visel!", en: "Drink if you are wearing black!"}}
+- {id: spin-0003, spice: 0, intimacy: 0, text: {hu: "Igyon, akinek 30% alatt van a telefonja!", en: "Drink if your phone is below 30%!"}}
+- {id: spin-0004, spice: 0, intimacy: 0, text: {hu: "{1} és {2}, cseréljetek helyet! Aki lassabb, iszik.", en: "{1} and {2}, swap seats! The slower one drinks."}}
+- {id: spin-0005, spice: 0, intimacy: 0, text: {hu: "{1}, mondj egy bókot {2:dat}! Ha nem megy, igyál.", en: "{1}, give {2} a compliment! Drink if you can't."}}
+- {id: spin-0006, spice: 0, intimacy: 0, text: {hu: "{1}, utánozd {2:inst} az egyik mozdulatát, amíg valaki ki nem találja.", en: "{1}, imitate a gesture of {2} until someone recognises it."}}
+- {id: spin-0007, spice: 0, intimacy: 0, text: {hu: "Villámkör! Körben autómárkák. Aki elakad, iszik.", en: "Lightning round! Car brands, in turn. Whoever gets stuck drinks."}}
+- {id: spin-0008, spice: 0, intimacy: 0, text: {hu: "Villámkör! Körben fővárosok. Aki ismétel, iszik.", en: "Lightning round! Capital cities, in turn. Whoever repeats drinks."}}
+- {id: spin-0009, spice: 0, intimacy: 0, text: {hu: "Mindenki mutasson a legjobb táncosra! A legtöbb szavazatot kapó oszt kortyot.", en: "Point at the best dancer! The one with most fingers hands out sips."}}
+- {id: spin-0010, spice: 0, intimacy: 0, text: {hu: "Szavazás: kávé vagy tea? A kisebbség iszik.", en: "Vote: coffee or tea? The minority drinks."}}
+- {id: spin-0011, spice: 0, intimacy: 0, text: {hu: "Aki utoljára ér az orrához, iszik!", en: "The last one to touch their nose drinks!"}}
+- {id: spin-0012, spice: 0, intimacy: 0, text: {hu: "{1} párbaja {2:inst}: kő-papír-olló, a vesztes iszik.", en: "{1} duels {2}: rock paper scissors, the loser drinks."}}
+- {id: spin-0013, spice: 0, intimacy: 0, tags: [rule], text: {hu: "{1} mostantól a pincér: ő tölt mindenkinek.", en: "{1} is now the waiter and pours for everyone."}}
+- {id: spin-0014, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Tilos kimondani, hogy „nem”. Aki mégis, iszik.", en: "Nobody may say the word “no”. Whoever does, drinks."}}
+- {id: spin-0015, spice: 0, intimacy: 0, tags: [rule], text: {hu: "{1} csak énekelve beszélhet.", en: "{1} may only speak by singing."}}
+- {id: spin-0016, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki csak a gyengébbik kezével ihat.", en: "Everyone drinks with the weaker hand only."}}
+- {id: spin-0017, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Tilos mást a keresztnevén szólítani.", en: "Nobody may call anyone by their first name."}}
+- {id: spin-0018, spice: 0, intimacy: 1, text: {hu: "Igyon, aki ebben a hónapban sírt filmen!", en: "Drink if a film made you cry this month!"}}
+- {id: spin-0019, spice: 0, intimacy: 1, text: {hu: "{1}, mesélj el egy ciki gyerekkori emléket, vagy igyál kettőt.", en: "{1}, tell an embarrassing childhood memory, or drink twice."}}
+- {id: spin-0020, spice: 0, intimacy: 2, text: {hu: "{1}, mondd meg, mit irigyelsz {2:dat}!", en: "{1}, say what you envy about {2}!"}}
+- {id: spin-0021, spice: 1, intimacy: 0, text: {hu: "Igyon, aki írt már részegen üzenetet az exének!", en: "Drink if you ever drunk-texted an ex!"}}
+- {id: spin-0022, spice: 1, intimacy: 1, text: {hu: "{1}, mutasd meg a legutóbbi fotódat, vagy igyál.", en: "{1}, show your latest photo, or drink."}}
+- {id: spin-0023, spice: 1, intimacy: 1, text: {hu: "Igyon, aki most éppen belezúgott valakibe!", en: "Drink if you have a crush right now!"}}
+- {id: spin-0024, spice: 1, intimacy: 1, text: {hu: "{1} és {2}, nézzetek egymás szemébe. Aki előbb nevet, iszik.", en: "{1} and {2}, stare at each other. First to laugh drinks."}}
+- {id: spin-0025, spice: 2, intimacy: 1, text: {hu: "{1}, melyik testrészed a kedvenced? Mondd el, vagy igyál.", en: "{1}, which body part of yours do you like best? Say it or drink."}}
+- {id: spin-0026, spice: 2, intimacy: 2, text: {hu: "Igyon, aki randizott már egyszerre két emberrel!", en: "Drink if you have ever dated two people at once!"}}

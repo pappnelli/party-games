@@ -1,0 +1,25 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: bomb-0001, spice: 0, intimacy: 0, tags: [category], text: {hu: "Gyümölcsök", en: "Fruits"}}
+- {id: bomb-0002, spice: 0, intimacy: 0, tags: [category], text: {hu: "Állatok az állatkertben", en: "Animals in a zoo"}}
+- {id: bomb-0003, spice: 0, intimacy: 0, tags: [category], text: {hu: "Európai országok", en: "European countries"}}
+- {id: bomb-0004, spice: 0, intimacy: 0, tags: [category], text: {hu: "Sportágak", en: "Sports"}}
+- {id: bomb-0005, spice: 0, intimacy: 0, tags: [category], text: {hu: "Konyhai eszközök", en: "Kitchen utensils"}}
+- {id: bomb-0006, spice: 0, intimacy: 0, tags: [category], text: {hu: "Autómárkák", en: "Car brands"}}
+- {id: bomb-0007, spice: 0, intimacy: 0, tags: [category], text: {hu: "Foglalkozások", en: "Jobs"}}
+- {id: bomb-0008, spice: 0, intimacy: 0, tags: [category], text: {hu: "Amit a hűtőben találsz", en: "Things in a fridge"}}
+- {id: bomb-0009, spice: 0, intimacy: 0, tags: [category], text: {hu: "Mesehősök", en: "Cartoon characters"}}
+- {id: bomb-0010, spice: 0, intimacy: 0, tags: [category], text: {hu: "Zöld dolgok", en: "Green things"}}
+- {id: bomb-0011, spice: 0, intimacy: 0, tags: [category], text: {hu: "Hangszerek", en: "Musical instruments"}}
+- {id: bomb-0012, spice: 0, intimacy: 0, tags: [category], text: {hu: "Amit a strandra viszel", en: "Things you take to the beach"}}
+- {id: bomb-0013, spice: 1, intimacy: 0, tags: [category], text: {hu: "Koktélok és italok", en: "Cocktails and drinks"}}
+- {id: bomb-0014, spice: 1, intimacy: 1, tags: [category], text: {hu: "Kifogások egy randi lemondására", en: "Excuses to cancel a date"}}
+- {id: bomb-0015, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "KA", en: "AT"}}
+- {id: bomb-0016, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "TE", en: "IN"}}
+- {id: bomb-0017, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "AL", en: "ER"}}
+- {id: bomb-0018, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "OR", en: "ON"}}
+- {id: bomb-0019, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "MA", en: "ST"}}
+- {id: bomb-0020, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "ES", en: "CH"}}
+- {id: bomb-0021, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "IK", en: "ING"}}
+- {id: bomb-0022, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "RA", en: "PL"}}
+- {id: bomb-0023, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "SZ", en: "TR"}}
+- {id: bomb-0024, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "ÉL", en: "OU"}}

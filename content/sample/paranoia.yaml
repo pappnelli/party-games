@@ -1,0 +1,16 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: para-0001, spice: 0, intimacy: 0, text: {hu: "Ki az a körben, aki a legtöbbet telefonozik?", en: "Who here is on their phone the most?"}}
+- {id: para-0002, spice: 0, intimacy: 0, text: {hu: "Kire bíznád rá a kutyádat egy hétre?", en: "Who would you trust with your dog for a week?"}}
+- {id: para-0003, spice: 0, intimacy: 0, text: {hu: "Ki főzne a legrosszabbul egy lakatlan szigeten?", en: "Who would be the worst cook on a desert island?"}}
+- {id: para-0004, spice: 0, intimacy: 0, text: {hu: "Ki a legrosszabb sofőr a társaságban?", en: "Who is the worst driver here?"}}
+- {id: para-0005, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legjobb titkos ügynök?", en: "Who would make the best secret agent?"}}
+- {id: para-0006, spice: 0, intimacy: 0, text: {hu: "Kinek van a legfurcsább humora?", en: "Who has the weirdest sense of humour?"}}
+- {id: para-0007, spice: 0, intimacy: 1, text: {hu: "Kit hívnál fel először, ha bajban lennél?", en: "Who would you call first if you were in trouble?"}}
+- {id: para-0008, spice: 0, intimacy: 1, text: {hu: "Ki változott a legtöbbet, amióta ismered?", en: "Who has changed the most since you met them?"}}
+- {id: para-0009, spice: 0, intimacy: 2, text: {hu: "Kinek az életét cserélnéd el egy hétre a sajátodra?", en: "Whose life would you swap with for a week?"}}
+- {id: para-0010, spice: 0, intimacy: 2, text: {hu: "Kivel beszélgetnél szívesen reggelig?", en: "Who would you happily talk to until sunrise?"}}
+- {id: para-0011, spice: 1, intimacy: 1, text: {hu: "Ki öltözik a legjobban ma este?", en: "Who is dressed best tonight?"}}
+- {id: para-0012, spice: 1, intimacy: 1, text: {hu: "Ki hazudik a legügyesebben?", en: "Who is the best liar here?"}}
+- {id: para-0013, spice: 1, intimacy: 1, text: {hu: "Kivel mennél el egy álrandira?", en: "Who would you take on a fake date?"}}
+- {id: para-0014, spice: 2, intimacy: 1, text: {hu: "Ki csókolhat a legjobban a körben?", en: "Who here is probably the best kisser?"}}
+- {id: para-0015, spice: 2, intimacy: 2, text: {hu: "Kinek lehet a legvadabb titka?", en: "Who probably has the wildest secret?"}}
