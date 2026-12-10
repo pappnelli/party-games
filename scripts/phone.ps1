@@ -1,10 +1,12 @@
 ﻿# Build the app and put it on a phone, without Android Studio.
 #   phone.cmd                               USB (or an already connected phone)
+#   phone.cmd -Device emulator-5554         pick one when several are connected
 #   phone.cmd -Pair 192.168.1.20:37123      first time over Wi-Fi: "Pair device with pairing code"
 #   phone.cmd -Connect 192.168.1.20:41555   over Wi-Fi: the address on the "Wireless debugging" screen
 param(
     [string]$Pair,
-    [string]$Connect
+    [string]$Connect,
+    [string]$Device
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
@@ -28,7 +30,17 @@ Wi-Fi-n is megy: "Vezeték nélküli hibakeresés", majd phone.cmd -Pair ... és
 "@ -ForegroundColor Yellow
     exit 1
 }
-if ($devices.Count -gt 1) { throw "Több eszköz is csatlakozik, hagyj meg egyet. (adb devices)" }
+# With several devices connected, a real phone wins over emulators.
+$serials = @($devices | ForEach-Object { ($_.Line -split '\t')[0] })
+if (-not $Device) {
+    $phones = @($serials | Where-Object { $_ -notlike 'emulator-*' })
+    if ($serials.Count -eq 1) { $Device = $serials[0] }
+    elseif ($phones.Count -eq 1) { $Device = $phones[0] }
+    else { throw "Több eszköz is csatlakozik. Válassz egyet: phone.cmd -Device <név>  ($($serials -join ', '))" }
+}
+# Both adb and Gradle install only to this device.
+$env:ANDROID_SERIAL = $Device
+Write-Host "Telepítés ide: $Device"
 
 if (-not $env:JAVA_HOME) {
     $jdk = Get-ChildItem "$env:ProgramFiles\Eclipse Adoptium\jdk-21*" -ErrorAction SilentlyContinue | Select-Object -Last 1
