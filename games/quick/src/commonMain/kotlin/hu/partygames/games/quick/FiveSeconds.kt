@@ -44,12 +44,16 @@ sealed interface FiveAction {
 }
 
 /** "Name three of ... in five seconds"; the others are the jury. */
-class FiveSeconds(private val cards: List<Card>) : GameDefinition<FiveState, FiveAction, FiveState> {
-    override val meta = GameMeta(id = "five-seconds", minPlayers = 2, maxPlayers = 20)
+class FiveSeconds(
+    private val cards: List<Card>,
+    private val id: String = "five-seconds",
+    private val defaultSeconds: Int = 5,
+) : GameDefinition<FiveState, FiveAction, FiveState> {
+    override val meta = GameMeta(id = id, minPlayers = 2, maxPlayers = 20)
 
     override val rules = RuleSchema(
         listOf(
-            RuleSetting.Choice(FiveSecondsRules.SECONDS, listOf(5, 7, 10), default = 5),
+            RuleSetting.Choice(FiveSecondsRules.SECONDS, listOf(5, 7, 10, 15), default = defaultSeconds),
             RuleSetting.Choice(FiveSecondsRules.ROUNDS, listOf(1, 3, 5), default = 3),
         ),
     )

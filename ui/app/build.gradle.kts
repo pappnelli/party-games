@@ -7,6 +7,8 @@ kotlin {
         api(project(":games:quick"))
         api(project(":games:roles"))
         api(project(":games:cards"))
+        api(project(":games:writing"))
+        api(project(":games:drawing"))
         implementation(project(":ui:designsystem"))
         implementation(project(":core:text"))
     }

@@ -1,0 +1,21 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: song-0001, spice: 0, intimacy: 0, text: {hu: "szerelem", en: "love"}}
+- {id: song-0002, spice: 0, intimacy: 0, text: {hu: "éjszaka", en: "night"}}
+- {id: song-0003, spice: 0, intimacy: 0, text: {hu: "nyár", en: "summer"}}
+- {id: song-0004, spice: 0, intimacy: 0, text: {hu: "szív", en: "heart"}}
+- {id: song-0005, spice: 0, intimacy: 0, text: {hu: "eső", en: "rain"}}
+- {id: song-0006, spice: 0, intimacy: 0, text: {hu: "tánc", en: "dance"}}
+- {id: song-0007, spice: 0, intimacy: 0, text: {hu: "álom", en: "dream"}}
+- {id: song-0008, spice: 0, intimacy: 0, text: {hu: "tűz", en: "fire"}}
+- {id: song-0009, spice: 0, intimacy: 0, text: {hu: "tenger", en: "sea"}}
+- {id: song-0010, spice: 0, intimacy: 0, text: {hu: "barát", en: "friend"}}
+- {id: song-0011, spice: 0, intimacy: 0, text: {hu: "nap", en: "sun"}}
+- {id: song-0012, spice: 0, intimacy: 0, text: {hu: "út", en: "road"}}
+- {id: song-0013, spice: 0, intimacy: 0, text: {hu: "virág", en: "flower"}}
+- {id: song-0014, spice: 0, intimacy: 0, text: {hu: "csillag", en: "star"}}
+- {id: song-0015, spice: 0, intimacy: 0, text: {hu: "haza", en: "home"}}
+- {id: song-0016, spice: 0, intimacy: 0, text: {hu: "könny", en: "tear"}}
+- {id: song-0017, spice: 0, intimacy: 0, text: {hu: "zene", en: "music"}}
+- {id: song-0018, spice: 0, intimacy: 0, text: {hu: "holnap", en: "tomorrow"}}
+- {id: song-0019, spice: 0, intimacy: 0, text: {hu: "arany", en: "gold"}}
+- {id: song-0020, spice: 0, intimacy: 0, text: {hu: "szél", en: "wind"}}

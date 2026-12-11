@@ -1,0 +1,13 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: sf-0001, spice: 0, intimacy: 0, text: {hu: "Mi volt a legjobb dolog, ami a héten történt veled?", en: "What was the best thing that happened to you this week?"}}
+- {id: sf-0002, spice: 0, intimacy: 0, text: {hu: "Ha holnap bárhová utazhatnál, hova mennél?", en: "If you could travel anywhere tomorrow, where would you go?"}}
+- {id: sf-0003, spice: 0, intimacy: 0, text: {hu: "Mi volt gyerekként az álommunkád?", en: "What was your dream job as a child?"}}
+- {id: sf-0004, spice: 0, intimacy: 0, text: {hu: "Mivel töltöd a legszívesebben a szabad szombatot?", en: "How do you like to spend a free Saturday?"}}
+- {id: sf-0005, spice: 0, intimacy: 0, text: {hu: "Melyik filmet tudod fejből?", en: "Which film do you know by heart?"}}
+- {id: sf-0006, spice: 0, intimacy: 0, text: {hu: "Mit tanultál meg mostanában?", en: "What have you learned recently?"}}
+- {id: sf-0007, spice: 0, intimacy: 0, text: {hu: "Mi az, amiben meglepően jó vagy?", en: "What are you surprisingly good at?"}}
+- {id: sf-0008, spice: 0, intimacy: 0, text: {hu: "Mi volt az eddigi legnagyobb kalandod?", en: "What has been your biggest adventure?"}}
+- {id: sf-0009, spice: 0, intimacy: 0, text: {hu: "Kit hívnál meg vacsorára, élőt vagy holtat?", en: "Whom would you invite to dinner, living or dead?"}}
+- {id: sf-0010, spice: 0, intimacy: 0, text: {hu: "Mitől lesz jó napod?", en: "What makes a day good for you?"}}
+- {id: sf-0011, spice: 0, intimacy: 0, text: {hu: "Milyen szokásodon változtatnál?", en: "Which habit would you change?"}}
+- {id: sf-0012, spice: 0, intimacy: 0, text: {hu: "Mi a kedvenc családi történeted?", en: "What is your favourite family story?"}}

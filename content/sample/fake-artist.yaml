@@ -1,0 +1,15 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: fa-0001, spice: 0, intimacy: 0, text: {hu: "Állatok: zsiráf", en: "Animals: giraffe"}}
+- {id: fa-0002, spice: 0, intimacy: 0, text: {hu: "Állatok: bálna", en: "Animals: whale"}}
+- {id: fa-0003, spice: 0, intimacy: 0, text: {hu: "Járművek: helikopter", en: "Vehicles: helicopter"}}
+- {id: fa-0004, spice: 0, intimacy: 0, text: {hu: "Járművek: vitorlás", en: "Vehicles: sailboat"}}
+- {id: fa-0005, spice: 0, intimacy: 0, text: {hu: "Ételek: hamburger", en: "Food: burger"}}
+- {id: fa-0006, spice: 0, intimacy: 0, text: {hu: "Ételek: ananász", en: "Food: pineapple"}}
+- {id: fa-0007, spice: 0, intimacy: 0, text: {hu: "Épületek: világítótorony", en: "Buildings: lighthouse"}}
+- {id: fa-0008, spice: 0, intimacy: 0, text: {hu: "Épületek: kastély", en: "Buildings: castle"}}
+- {id: fa-0009, spice: 0, intimacy: 0, text: {hu: "Természet: vulkán", en: "Nature: volcano"}}
+- {id: fa-0010, spice: 0, intimacy: 0, text: {hu: "Természet: pálmafa", en: "Nature: palm tree"}}
+- {id: fa-0011, spice: 0, intimacy: 0, text: {hu: "Hangszerek: gitár", en: "Instruments: guitar"}}
+- {id: fa-0012, spice: 0, intimacy: 0, text: {hu: "Tárgyak: esernyő", en: "Objects: umbrella"}}
+- {id: fa-0013, spice: 0, intimacy: 0, text: {hu: "Tárgyak: szemüveg", en: "Objects: glasses"}}
+- {id: fa-0014, spice: 0, intimacy: 0, text: {hu: "Sport: kosárlabda", en: "Sport: basketball"}}

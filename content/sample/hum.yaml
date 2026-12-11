@@ -1,0 +1,17 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: hum-0001, spice: 0, intimacy: 0, text: {hu: "Boldog születésnapot", en: "Happy Birthday"}}
+- {id: hum-0002, spice: 0, intimacy: 0, text: {hu: "Jingle Bells", en: "Jingle Bells"}}
+- {id: hum-0003, spice: 0, intimacy: 0, text: {hu: "Csendes éj", en: "Silent Night"}}
+- {id: hum-0004, spice: 0, intimacy: 0, text: {hu: "Örömóda", en: "Ode to Joy"}}
+- {id: hum-0005, spice: 0, intimacy: 0, text: {hu: "Für Elise", en: "Für Elise"}}
+- {id: hum-0006, spice: 0, intimacy: 0, text: {hu: "Star Wars főcímzene", en: "Star Wars main theme"}}
+- {id: hum-0007, spice: 0, intimacy: 0, text: {hu: "Harry Potter főcímzene", en: "Harry Potter theme"}}
+- {id: hum-0008, spice: 0, intimacy: 0, text: {hu: "Rózsaszín párduc", en: "The Pink Panther"}}
+- {id: hum-0009, spice: 0, intimacy: 0, text: {hu: "Mission: Impossible", en: "Mission: Impossible theme"}}
+- {id: hum-0010, spice: 0, intimacy: 0, text: {hu: "Super Mario", en: "Super Mario theme"}}
+- {id: hum-0011, spice: 0, intimacy: 0, text: {hu: "Tavaszi szél vizet áraszt", en: "Twinkle, Twinkle, Little Star"}}
+- {id: hum-0012, spice: 0, intimacy: 0, text: {hu: "Boci, boci tarka", en: "Frère Jacques"}}
+- {id: hum-0013, spice: 0, intimacy: 0, text: {hu: "Radetzky-induló", en: "Radetzky March"}}
+- {id: hum-0014, spice: 0, intimacy: 0, text: {hu: "Kék Duna keringő", en: "The Blue Danube"}}
+- {id: hum-0015, spice: 0, intimacy: 0, text: {hu: "Indiana Jones", en: "Indiana Jones theme"}}
+- {id: hum-0016, spice: 0, intimacy: 0, text: {hu: "A Simpson család", en: "The Simpsons theme"}}

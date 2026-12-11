@@ -1,0 +1,11 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: chaos-0001, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „nem”.", en: "Nobody may say “no”."}}
+- {id: chaos-0002, spice: 0, intimacy: 0, text: {hu: "Tilos mutogatni ujjal.", en: "No pointing with fingers."}}
+- {id: chaos-0003, spice: 0, intimacy: 0, text: {hu: "Mindenki a beceneved helyett „Főnök”-nek szólít mindenkit.", en: "Call everyone “Boss” instead of their name."}}
+- {id: chaos-0004, spice: 0, intimacy: 0, text: {hu: "Csak bal kézzel lehet inni.", en: "Drink only with your left hand."}}
+- {id: chaos-0005, spice: 0, intimacy: 0, text: {hu: "Minden mondat végén: „...a bulin”.", en: "End every sentence with “...at the party”."}}
+- {id: chaos-0006, spice: 0, intimacy: 0, text: {hu: "Tilos a telefonod nézni (kivéve a játékot).", en: "No checking your own phone."}}
+- {id: chaos-0007, spice: 0, intimacy: 0, text: {hu: "Aki nevet, tapsol egyet.", en: "Whoever laughs has to clap once."}}
+- {id: chaos-0008, spice: 0, intimacy: 0, text: {hu: "Tilos angol szavakat használni.", en: "No words borrowed from another language."}}
+- {id: chaos-0009, spice: 0, intimacy: 0, text: {hu: "Beszéd előtt emeld fel a kezed.", en: "Raise your hand before speaking."}}
+- {id: chaos-0010, spice: 0, intimacy: 0, text: {hu: "Mindenki suttog.", en: "Everyone whispers."}}

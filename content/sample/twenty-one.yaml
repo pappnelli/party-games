@@ -1,0 +1,11 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: tw-0001, spice: 0, intimacy: 0, text: {hu: "A 7 helyett tapsolj egyet.", en: "Clap once instead of saying 7."}}
+- {id: tw-0002, spice: 0, intimacy: 0, text: {hu: "A 3 helyett mondd: bumm.", en: "Say boom instead of 3."}}
+- {id: tw-0003, spice: 0, intimacy: 0, text: {hu: "A 11 után megfordul az irány.", en: "The direction reverses after 11."}}
+- {id: tw-0004, spice: 0, intimacy: 0, text: {hu: "Az 5 helyett mondj egy gyümölcsöt.", en: "Say a fruit instead of 5."}}
+- {id: tw-0005, spice: 0, intimacy: 0, text: {hu: "A 14 angolul hangzik el.", en: "Say 14 in a foreign language."}}
+- {id: tw-0006, spice: 0, intimacy: 0, text: {hu: "A 9-nél állj fel.", en: "Stand up when you say 9."}}
+- {id: tw-0007, spice: 0, intimacy: 0, text: {hu: "A páros számokat suttogni kell.", en: "Whisper the even numbers."}}
+- {id: tw-0008, spice: 0, intimacy: 0, text: {hu: "A 17 helyett kacsints a következőre.", en: "Wink at the next player instead of 17."}}
+- {id: tw-0009, spice: 0, intimacy: 0, text: {hu: "A 2 és a 12 helyet cserél.", en: "2 and 12 swap places."}}
+- {id: tw-0010, spice: 0, intimacy: 0, text: {hu: "A 20-nál mindenki integet.", en: "Everyone waves on 20."}}

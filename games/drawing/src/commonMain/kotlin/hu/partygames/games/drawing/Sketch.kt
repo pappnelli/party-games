@@ -1,0 +1,159 @@
+package hu.partygames.games.drawing
+
+import hu.partygames.core.content.Card
+import hu.partygames.core.content.fitting
+import hu.partygames.core.engine.GameDefinition
+import hu.partygames.core.engine.GameMeta
+import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.ReduceContext
+import hu.partygames.core.engine.RuleSchema
+import hu.partygames.core.engine.RuleSetting
+import hu.partygames.core.engine.SetupContext
+import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.penalties
+import hu.partygames.core.engine.plusPoints
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+
+object SketchRules {
+    const val ROUNDS = "rounds"
+    const val SECONDS = "seconds"
+
+    /** Number of lines allowed; 0 means no limit. */
+    const val LINES = "lines"
+}
+
+/** How the word has to be shown. */
+enum class Technique { DRAW, MIME, DESCRIBE }
+
+enum class SketchPhase { PASS, SECRET, PERFORM, JUDGE }
+
+data class SketchState(
+    override val players: List<Player>,
+    val deck: List<Card>,
+    val technique: Technique,
+    val teams: Boolean,
+    val strokes: List<Stroke> = emptyList(),
+    val seconds: Int,
+    val lines: Int,
+    val turn: Int = 0,
+    val totalTurns: Int,
+    val phase: SketchPhase = SketchPhase.PASS,
+    override val scores: Map<PlayerId, Int> = emptyMap(),
+    override val finished: Boolean = false,
+) : GameView {
+    val card: Card? get() = deck.firstOrNull()
+    val performer: Player get() = players[turn % players.size]
+    val linesLeft: Int? get() = if (lines == 0) null else lines - strokes.size
+
+    /** Two teams, alternating around the table (used by Activity). */
+    fun team(player: Player): Int = players.indexOf(player) % 2
+}
+
+sealed interface SketchAction {
+    data object Show : SketchAction
+    data object Start : SketchAction
+    data class Draw(val stroke: Stroke) : SketchAction
+    data object TimeUp : SketchAction
+
+    /** Who guessed it; null if nobody did. */
+    data class Guessed(val player: PlayerId?) : SketchAction
+    data object End : SketchAction
+}
+
+/**
+ * Quick doodles (a few lines, a few seconds, everyone for themselves) and, with [teams],
+ * an Activity-like game where the word is drawn, mimed or described for your own team.
+ */
+class Sketch(private val cards: List<Card>, private val teams: Boolean) :
+    GameDefinition<SketchState, SketchAction, SketchState> {
+    override val meta = GameMeta(
+        id = if (teams) "activity" else "quick-sketch",
+        minPlayers = if (teams) 4 else 2,
+        maxPlayers = 20,
+    )
+
+    override val rules = RuleSchema(
+        listOf(
+            RuleSetting.Choice(
+                SketchRules.SECONDS,
+                if (teams) listOf(30, 60, 90) else listOf(10, 20, 30),
+                default = if (teams) 60 else 10,
+            ),
+            RuleSetting.Choice(SketchRules.LINES, listOf(0, 3, 5, 8), default = if (teams) 0 else 5),
+            RuleSetting.Choice(SketchRules.ROUNDS, listOf(1, 2, 3), default = 2),
+        ),
+    )
+
+    override fun setup(context: SetupContext): SketchState {
+        val deck = cards.fitting(context.profile).shuffled(context.random)
+        return SketchState(
+            players = context.players,
+            deck = deck,
+            technique = technique(context.random),
+            teams = teams,
+            seconds = context.rules.number(SketchRules.SECONDS),
+            lines = context.rules.number(SketchRules.LINES),
+            totalTurns = context.players.size * context.rules.number(SketchRules.ROUNDS),
+            finished = deck.isEmpty(),
+        )
+    }
+
+    private fun technique(random: kotlin.random.Random) =
+        if (teams) Technique.entries.random(random) else Technique.DRAW
+
+    // A flat table of "this action in this phase"; splitting it would only hide the rules.
+    @Suppress("CyclomaticComplexMethod")
+    override fun reduce(state: SketchState, action: SketchAction, context: ReduceContext): Transition<SketchState> {
+        if (state.finished) return Transition(state)
+        val phase = state.phase
+        return when {
+            action == SketchAction.End -> Transition(state.copy(finished = true))
+
+            action == SketchAction.Show && phase == SketchPhase.PASS ->
+                Transition(state.copy(phase = SketchPhase.SECRET))
+
+            action == SketchAction.Start && phase == SketchPhase.SECRET ->
+                Transition(state.copy(phase = SketchPhase.PERFORM))
+
+            action is SketchAction.Draw && phase == SketchPhase.PERFORM -> Transition(draw(state, action.stroke))
+
+            action == SketchAction.TimeUp && phase == SketchPhase.PERFORM ->
+                Transition(state.copy(phase = SketchPhase.JUDGE))
+
+            action is SketchAction.Guessed && (phase == SketchPhase.PERFORM || phase == SketchPhase.JUDGE) ->
+                guessed(state, action.player, context)
+
+            else -> Transition(state)
+        }
+    }
+
+    private fun draw(state: SketchState, stroke: Stroke) =
+        if (state.linesLeft == 0) state else state.copy(strokes = state.strokes + stroke)
+
+    private fun guessed(state: SketchState, guesser: PlayerId?, context: ReduceContext): Transition<SketchState> {
+        val performer = state.performer
+        val winners = when {
+            guesser == null -> emptyList()
+
+            // In teams the whole team of the performer scores.
+            teams -> state.players.filter { state.team(it) == state.team(performer) }.map { it.id }
+
+            else -> listOf(guesser, performer.id)
+        }
+        val next = state.copy(
+            deck = state.deck.drop(1) + state.deck.take(1),
+            technique = technique(context.random),
+            strokes = emptyList(),
+            turn = state.turn + 1,
+            phase = SketchPhase.PASS,
+            scores = winners.fold(state.scores) { scores, id -> scores.plusPoints(id, 1) },
+            finished = state.turn + 1 >= state.totalTurns,
+        )
+        return Transition(next, if (guesser == null) penalties(listOf(performer.id), 1) else emptyList())
+    }
+
+    override fun publicView(state: SketchState) = state
+
+    override fun playerView(state: SketchState, player: PlayerId) = state
+}

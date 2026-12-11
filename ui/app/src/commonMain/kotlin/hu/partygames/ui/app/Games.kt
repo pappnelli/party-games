@@ -20,6 +20,10 @@ enum class GameFamily(val title: LocalizedText, val color: Color) {
     QUICK(LocalizedText("Gyors és passzold", "Quick and pass"), FamilyColors.quick),
     ROLES(LocalizedText("Szerep és előadás", "Roles and speeches"), FamilyColors.hiddenRole),
     SCALE(LocalizedText("Skála", "Scale"), FamilyColors.writeAndVote),
+    WRITING(LocalizedText("Írj és szavazz", "Write and vote"), FamilyColors.writeAndVote),
+    DRAWING(LocalizedText("Rajzos", "Drawing"), FamilyColors.drawing),
+    MUSIC(LocalizedText("Zenés", "Music"), FamilyColors.quick),
+    SOCIAL(LocalizedText("Ismerkedős", "Getting to know"), FamilyColors.hiddenRole),
     CARDS(LocalizedText("Kártyás", "Card games"), FamilyColors.cards),
 }
 

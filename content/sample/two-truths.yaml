@@ -1,0 +1,7 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: two-0001, spice: 0, intimacy: 0, text: {hu: "Gyerekkori sztorik", en: "Childhood stories"}}
+- {id: two-0002, spice: 0, intimacy: 0, text: {hu: "Utazás és nyaralás", en: "Travel and holidays"}}
+- {id: two-0003, spice: 0, intimacy: 0, text: {hu: "Munka és iskola", en: "Work and school"}}
+- {id: two-0004, spice: 0, intimacy: 0, text: {hu: "Titkos tehetségek", en: "Hidden talents"}}
+- {id: two-0005, spice: 0, intimacy: 0, text: {hu: "Kínos pillanatok", en: "Awkward moments"}}
+- {id: two-0006, spice: 0, intimacy: 0, text: {hu: "Bármi, amit még nem tudnak rólad", en: "Anything they don't know about you"}}

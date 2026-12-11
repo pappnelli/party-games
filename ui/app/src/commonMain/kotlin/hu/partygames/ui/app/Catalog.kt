@@ -39,15 +39,17 @@ import hu.partygames.games.roles.MurdererRules
 import hu.partygames.games.roles.Spy
 import hu.partygames.games.roles.SpyRules
 
-private fun text(hu: String, en: String) = LocalizedText(hu, en)
+internal fun text(hu: String, en: String) = LocalizedText(hu, en)
 
-private val Rounds = RuleText(text("Körök száma", "Number of rounds"))
-private val TurnsEach = RuleText(text("Körök száma játékosonként", "Rounds per player"))
-private val Seconds = RuleText(text("Idő (másodperc)", "Time (seconds)"))
+internal val Rounds = RuleText(text("Körök száma", "Number of rounds"))
+internal val TurnsEach = RuleText(text("Körök száma játékosonként", "Rounds per player"))
+internal val Seconds = RuleText(text("Idő (másodperc)", "Time (seconds)"))
 
 /** All games of the app. [deck] loads a bundled deck by its file name. */
 fun gameCatalog(deck: (String) -> List<Card>): List<GameEntry<*, *, *>> =
-    questionGames(deck) + quickGames(deck) + secretGames(deck) + performanceGames(deck) + cardGames()
+    questionGames(deck) + quickGames(deck) + secretGames(deck) + performanceGames(deck) + writingGames(deck) +
+        drawingGames(deck) +
+        musicGames(deck) + socialGames(deck) + cardGames() + tableGames(deck)
 
 @Suppress("LongMethod")
 private fun questionGames(deck: (String) -> List<Card>) = listOf(

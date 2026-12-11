@@ -159,6 +159,7 @@ internal fun GameSetupScreen(controller: AppController) {
         },
     ) {
         Text(game.summary[controller.language])
+        if (game.definition.rules.settings.isEmpty()) return@PartyScreen
         Text(s.houseRules, style = MaterialTheme.typography.titleLarge)
         // Generated from the game's rule schema: new rules show up without new screens.
         game.definition.rules.settings.forEach { setting -> RuleEditor(controller, setting) }

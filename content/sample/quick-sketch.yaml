@@ -1,0 +1,16 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: qs-0001, spice: 0, intimacy: 0, text: {hu: "Egy pingvin, aki adóbevallást tölt ki", en: "A penguin filling in a tax return"}}
+- {id: qs-0002, spice: 0, intimacy: 0, text: {hu: "Egy macska, aki porszívózik", en: "A cat doing the vacuuming"}}
+- {id: qs-0003, spice: 0, intimacy: 0, text: {hu: "Zsiráf a liftben", en: "A giraffe in a lift"}}
+- {id: qs-0004, spice: 0, intimacy: 0, text: {hu: "Űrhajós a strandon", en: "An astronaut on the beach"}}
+- {id: qs-0005, spice: 0, intimacy: 0, text: {hu: "Egy kaktusz, aki ölelést kér", en: "A cactus asking for a hug"}}
+- {id: qs-0006, spice: 0, intimacy: 0, text: {hu: "Polip, aki dobol", en: "An octopus playing drums"}}
+- {id: qs-0007, spice: 0, intimacy: 0, text: {hu: "Hóember a szaunában", en: "A snowman in a sauna"}}
+- {id: qs-0008, spice: 0, intimacy: 0, text: {hu: "Dinoszaurusz biciklin", en: "A dinosaur on a bicycle"}}
+- {id: qs-0009, spice: 0, intimacy: 0, text: {hu: "Egy hal, aki horgászik", en: "A fish going fishing"}}
+- {id: qs-0010, spice: 0, intimacy: 0, text: {hu: "Kísértet, aki fél a sötétben", en: "A ghost afraid of the dark"}}
+- {id: qs-0011, spice: 0, intimacy: 0, text: {hu: "Egy pizza, aki menekül", en: "A pizza running away"}}
+- {id: qs-0012, spice: 0, intimacy: 0, text: {hu: "Elefánt a porcelánboltban", en: "An elephant in a china shop"}}
+- {id: qs-0013, spice: 0, intimacy: 0, text: {hu: "Béka, aki esküvőre készül", en: "A frog getting ready for a wedding"}}
+- {id: qs-0014, spice: 0, intimacy: 0, text: {hu: "Robot, aki palacsintát süt", en: "A robot making pancakes"}}
+- {id: qs-0015, spice: 0, intimacy: 0, text: {hu: "Medve egy függőágyban", en: "A bear in a hammock"}}

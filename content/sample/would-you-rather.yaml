@@ -1,0 +1,16 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: wyr-0001, spice: 0, intimacy: 0, text: {hu: "Tudj repülni|Légy láthatatlan", en: "Be able to fly|Be invisible"}}
+- {id: wyr-0002, spice: 0, intimacy: 0, text: {hu: "Mindig 10 percet késs|Mindig 20 perccel korábban érj oda", en: "Always be 10 minutes late|Always be 20 minutes early"}}
+- {id: wyr-0003, spice: 0, intimacy: 0, text: {hu: "Soha többé pizza|Soha többé csoki", en: "Never eat pizza again|Never eat chocolate again"}}
+- {id: wyr-0004, spice: 0, intimacy: 0, text: {hu: "Élj a tengerparton|Élj a hegyekben", en: "Live by the sea|Live in the mountains"}}
+- {id: wyr-0005, spice: 0, intimacy: 0, text: {hu: "Beszélj minden nyelven|Játssz minden hangszeren", en: "Speak every language|Play every instrument"}}
+- {id: wyr-0006, spice: 0, intimacy: 0, text: {hu: "Egy évig internet nélkül|Egy évig zene nélkül", en: "A year without internet|A year without music"}}
+- {id: wyr-0007, spice: 0, intimacy: 0, text: {hu: "Harcolj egy ló méretű kacsával|Harcolj száz kacsa méretű lóval", en: "Fight one horse-sized duck|Fight a hundred duck-sized horses"}}
+- {id: wyr-0008, spice: 0, intimacy: 0, text: {hu: "Tudd, mit gondolnak mások|Tudd, mi lesz holnap", en: "Read minds|Know what happens tomorrow"}}
+- {id: wyr-0009, spice: 0, intimacy: 0, text: {hu: "Mindig énekelve beszélj|Mindig táncolva járj", en: "Always sing when you talk|Always dance when you walk"}}
+- {id: wyr-0010, spice: 0, intimacy: 0, text: {hu: "Legyél híres, de szegény|Legyél gazdag, de ismeretlen", en: "Be famous but poor|Be rich but unknown"}}
+- {id: wyr-0011, spice: 0, intimacy: 0, text: {hu: "Csak nyár legyen|Csak tél legyen", en: "Only summer|Only winter"}}
+- {id: wyr-0012, spice: 0, intimacy: 0, text: {hu: "Újrakezdeni 10 évesen mindent tudva|Kapni 50 milliót most", en: "Restart at 10 knowing it all|Get a fortune right now"}}
+- {id: wyr-0013, spice: 0, intimacy: 0, text: {hu: "Mindig igazat mondj|Soha ne tudd meg, ha hazudnak neked", en: "Always tell the truth|Never know when you are lied to"}}
+- {id: wyr-0014, spice: 0, intimacy: 0, text: {hu: "Teleportálj, de pucéran érkezz|Járj mindenhová gyalog", en: "Teleport but arrive naked|Walk everywhere"}}
+- {id: wyr-0015, spice: 0, intimacy: 0, text: {hu: "Egy hétig főzz mindenkire|Egy hétig takaríts mindenki után", en: "Cook for everyone for a week|Clean up after everyone for a week"}}

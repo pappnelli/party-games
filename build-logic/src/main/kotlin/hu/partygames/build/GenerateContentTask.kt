@@ -63,8 +63,8 @@ abstract class GenerateContentTask : DefaultTask() {
             val text = card["text"] as? Map<*, *> ?: continue
             val values = listOf("hu", "en").map { text[it] as? String ?: "" }
             val broken = when (deck) {
-                "frequency" -> values.any { it.split("|").size != 2 }
-                "chameleon", "spy" -> values.map { it.substringAfter(':', "").split(",").size }.distinct().size != 1 ||
+                "frequency", "would-you-rather", "emoji" -> values.any { it.split("|").size != 2 }
+                "chameleon", "spy", "fake-artist" -> values.map { it.substringAfter(':', "").split(",").size }.distinct().size != 1 ||
                     values.any { ':' !in it }
                 else -> false
             }

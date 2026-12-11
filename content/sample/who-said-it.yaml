@@ -1,0 +1,7 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: who-0001, spice: 0, intimacy: 0, text: {hu: "Írj egy furcsa véleményt, amit tényleg gondolsz.", en: "Write a weird opinion you really hold."}}
+- {id: who-0002, spice: 0, intimacy: 0, text: {hu: "Írd le a tipikus mondatod.", en: "Write the sentence you say all the time."}}
+- {id: who-0003, spice: 0, intimacy: 0, text: {hu: "Mi lenne a sírfeliratod?", en: "What would your epitaph be?"}}
+- {id: who-0004, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amitől irracionálisan félsz.", en: "Write something you are irrationally afraid of."}}
+- {id: who-0005, spice: 0, intimacy: 0, text: {hu: "Milyen szuperképességet kérnél, és mire használnád?", en: "Which superpower would you take, and what for?"}}
+- {id: who-0006, spice: 0, intimacy: 0, text: {hu: "Írj egy aranyköpést, mintha híres lennél.", en: "Write a quote as if you were famous."}}

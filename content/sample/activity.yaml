@@ -1,0 +1,21 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: act-0001, spice: 0, intimacy: 0, text: {hu: "Fogmosás", en: "Brushing teeth"}}
+- {id: act-0002, spice: 0, intimacy: 0, text: {hu: "Esküvő", en: "Wedding"}}
+- {id: act-0003, spice: 0, intimacy: 0, text: {hu: "Villanyszerelő", en: "Electrician"}}
+- {id: act-0004, spice: 0, intimacy: 0, text: {hu: "Szörfözés", en: "Surfing"}}
+- {id: act-0005, spice: 0, intimacy: 0, text: {hu: "Karmester", en: "Conductor"}}
+- {id: act-0006, spice: 0, intimacy: 0, text: {hu: "Kenguru", en: "Kangaroo"}}
+- {id: act-0007, spice: 0, intimacy: 0, text: {hu: "Parkolás", en: "Parking"}}
+- {id: act-0008, spice: 0, intimacy: 0, text: {hu: "Hópehely", en: "Snowflake"}}
+- {id: act-0009, spice: 0, intimacy: 0, text: {hu: "Zsonglőr", en: "Juggler"}}
+- {id: act-0010, spice: 0, intimacy: 0, text: {hu: "Mosógép", en: "Washing machine"}}
+- {id: act-0011, spice: 0, intimacy: 0, text: {hu: "Hőlégballon", en: "Hot air balloon"}}
+- {id: act-0012, spice: 0, intimacy: 0, text: {hu: "Alvajáró", en: "Sleepwalker"}}
+- {id: act-0013, spice: 0, intimacy: 0, text: {hu: "Horgászat", en: "Fishing"}}
+- {id: act-0014, spice: 0, intimacy: 0, text: {hu: "Tűzijáték", en: "Fireworks"}}
+- {id: act-0015, spice: 0, intimacy: 0, text: {hu: "Lámpaláz", en: "Stage fright"}}
+- {id: act-0016, spice: 0, intimacy: 0, text: {hu: "Időutazás", en: "Time travel"}}
+- {id: act-0017, spice: 0, intimacy: 0, text: {hu: "Fodrász", en: "Hairdresser"}}
+- {id: act-0018, spice: 0, intimacy: 0, text: {hu: "Hegymászás", en: "Mountain climbing"}}
+- {id: act-0019, spice: 0, intimacy: 0, text: {hu: "Szúnyog", en: "Mosquito"}}
+- {id: act-0020, spice: 0, intimacy: 0, text: {hu: "Piknik", en: "Picnic"}}
