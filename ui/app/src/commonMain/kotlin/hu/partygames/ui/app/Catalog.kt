@@ -24,12 +24,20 @@ import hu.partygames.games.quick.FiveSeconds
 import hu.partygames.games.quick.FiveSecondsRules
 import hu.partygames.games.quick.HeadsUp
 import hu.partygames.games.quick.HeadsUpRules
+import hu.partygames.games.roles.Alibi
+import hu.partygames.games.roles.AlibiRules
 import hu.partygames.games.roles.Chameleon
 import hu.partygames.games.roles.ChameleonRules
 import hu.partygames.games.roles.Frequency
 import hu.partygames.games.roles.FrequencyRules
+import hu.partygames.games.roles.Insider
+import hu.partygames.games.roles.InsiderRules
 import hu.partygames.games.roles.Lifeboat
 import hu.partygames.games.roles.LifeboatRules
+import hu.partygames.games.roles.Murderer
+import hu.partygames.games.roles.MurdererRules
+import hu.partygames.games.roles.Spy
+import hu.partygames.games.roles.SpyRules
 
 private fun text(hu: String, en: String) = LocalizedText(hu, en)
 
@@ -39,7 +47,7 @@ private val Seconds = RuleText(text("Idő (másodperc)", "Time (seconds)"))
 
 /** All games of the app. [deck] loads a bundled deck by its file name. */
 fun gameCatalog(deck: (String) -> List<Card>): List<GameEntry<*, *, *>> =
-    questionGames(deck) + quickGames(deck) + performanceGames(deck) + cardGames()
+    questionGames(deck) + quickGames(deck) + secretGames(deck) + performanceGames(deck) + cardGames()
 
 @Suppress("LongMethod")
 private fun questionGames(deck: (String) -> List<Card>) = listOf(
@@ -198,4 +206,46 @@ private fun cardGames() = listOf(
             )
         },
     ) { KingsCupScreen(it) },
+)
+
+private fun secretGames(deck: (String) -> List<Card>) = listOf(
+    GameEntry(
+        Insider(deck("insider")),
+        GameFamily.ROLES,
+        text("Beépített ember", "Insider"),
+        text("Találjátok ki a szót, de valaki titokban terel.", "Find the word while someone secretly steers you."),
+        mapOf(InsiderRules.ROUNDS to Rounds, InsiderRules.SECONDS to Seconds),
+    ) { InsiderScreen(it) },
+    GameEntry(
+        Spy(deck("spy")),
+        GameFamily.ROLES,
+        text("Kém", "Spy"),
+        text("Mindenki tudja, hol vagytok, kivéve a kémet.", "Everyone knows where you are, except the spy."),
+        mapOf(SpyRules.ROUNDS to Rounds, SpyRules.SECONDS to Seconds),
+    ) { SpyScreen(it) },
+    GameEntry(
+        Murderer(),
+        GameFamily.ROLES,
+        text("Gyilkosos", "Murder in the Dark"),
+        text("A telefon a mesélő. Ki a gyilkos?", "The phone narrates. Who is the murderer?"),
+        mapOf(
+            MurdererRules.MURDERERS to RuleText(text("Gyilkosok száma", "Number of murderers")),
+            MurdererRules.DOCTOR to RuleText(text("Van orvos", "There is a doctor")),
+            MurdererRules.DETECTIVE to RuleText(text("Van nyomozó", "There is a detective")),
+        ),
+    ) { MurdererScreen(it) },
+    GameEntry(
+        Alibi(deck("alibi")),
+        GameFamily.ROLES,
+        text("Alibi", "Alibi"),
+        text(
+            "Két gyanúsított, ugyanazok a kérdések. Egyezik a sztori?",
+            "Two suspects, same questions. Do they match?",
+        ),
+        mapOf(
+            AlibiRules.PREPARE to RuleText(text("Egyeztetési idő (mp)", "Time to prepare (s)")),
+            AlibiRules.QUESTIONS to RuleText(text("Kérdések száma", "Number of questions")),
+            AlibiRules.TOLERANCE to RuleText(text("Ennyi eltérés még belefér", "Mismatches allowed")),
+        ),
+    ) { AlibiScreen(it) },
 )

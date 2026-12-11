@@ -1,0 +1,21 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: ins-0001, spice: 0, intimacy: 0, text: {hu: "Hűtőszekrény", en: "Fridge"}}
+- {id: ins-0002, spice: 0, intimacy: 0, text: {hu: "Szivárvány", en: "Rainbow"}}
+- {id: ins-0003, spice: 0, intimacy: 0, text: {hu: "Fogorvos", en: "Dentist"}}
+- {id: ins-0004, spice: 0, intimacy: 0, text: {hu: "Repülőgép", en: "Aeroplane"}}
+- {id: ins-0005, spice: 0, intimacy: 0, text: {hu: "Palacsinta", en: "Pancake"}}
+- {id: ins-0006, spice: 0, intimacy: 0, text: {hu: "Tengeralattjáró", en: "Submarine"}}
+- {id: ins-0007, spice: 0, intimacy: 0, text: {hu: "Vulkán", en: "Volcano"}}
+- {id: ins-0008, spice: 0, intimacy: 0, text: {hu: "Esernyő", en: "Umbrella"}}
+- {id: ins-0009, spice: 0, intimacy: 0, text: {hu: "Karácsonyfa", en: "Christmas tree"}}
+- {id: ins-0010, spice: 0, intimacy: 0, text: {hu: "Mikrofon", en: "Microphone"}}
+- {id: ins-0011, spice: 0, intimacy: 0, text: {hu: "Sivatag", en: "Desert"}}
+- {id: ins-0012, spice: 0, intimacy: 0, text: {hu: "Kaktusz", en: "Cactus"}}
+- {id: ins-0013, spice: 0, intimacy: 0, text: {hu: "Lift", en: "Lift"}}
+- {id: ins-0014, spice: 0, intimacy: 0, text: {hu: "Pizzafutár", en: "Pizza courier"}}
+- {id: ins-0015, spice: 0, intimacy: 0, text: {hu: "Hóember", en: "Snowman"}}
+- {id: ins-0016, spice: 0, intimacy: 0, text: {hu: "Könyvtár", en: "Library"}}
+- {id: ins-0017, spice: 0, intimacy: 0, text: {hu: "Robotporszívó", en: "Robot vacuum"}}
+- {id: ins-0018, spice: 0, intimacy: 0, text: {hu: "Függőágy", en: "Hammock"}}
+- {id: ins-0019, spice: 0, intimacy: 0, text: {hu: "Tűzoltó", en: "Firefighter"}}
+- {id: ins-0020, spice: 0, intimacy: 0, text: {hu: "Labirintus", en: "Maze"}}

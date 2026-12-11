@@ -139,7 +139,7 @@ internal fun Countdown(seconds: Int, key: Any, onDone: () -> Unit) {
         done()
     }
     Text(
-        "⏱ $left",
+        if (left < 60) "⏱ $left" else "⏱ ${left / 60}:${(left % 60).toString().padStart(2, '0')}",
         style = MaterialTheme.typography.headlineLarge,
         color = MaterialTheme.colorScheme.tertiary,
         textAlign = TextAlign.Center,

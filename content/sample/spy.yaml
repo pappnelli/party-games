@@ -1,0 +1,13 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: spy-0001, spice: 0, intimacy: 0, text: {hu: "Strand: vízimentő, turista, fagyiárus, szörfös, napozó, büfés", en: "Beach: lifeguard, tourist, ice cream seller, surfer, sunbather, bartender"}}
+- {id: spy-0002, spice: 0, intimacy: 0, text: {hu: "Repülőgép: pilóta, utaskísérő, utas, síró gyerek, másodpilóta, potyautas", en: "Aeroplane: pilot, flight attendant, passenger, crying child, co-pilot, stowaway"}}
+- {id: spy-0003, spice: 0, intimacy: 0, text: {hu: "Kórház: sebész, ápoló, beteg, látogató, portás, rezidens", en: "Hospital: surgeon, nurse, patient, visitor, porter, junior doctor"}}
+- {id: spy-0004, spice: 0, intimacy: 0, text: {hu: "Iskola: igazgató, tanár, diák, takarító, szülő, tornatanár", en: "School: headteacher, teacher, pupil, cleaner, parent, PE teacher"}}
+- {id: spy-0005, spice: 0, intimacy: 0, text: {hu: "Étterem: szakács, pincér, vendég, kritikus, mosogató, üzletvezető", en: "Restaurant: chef, waiter, guest, food critic, dishwasher, manager"}}
+- {id: spy-0006, spice: 0, intimacy: 0, text: {hu: "Cirkusz: bohóc, akrobata, porondmester, néző, bűvész, állatidomár", en: "Circus: clown, acrobat, ringmaster, spectator, magician, animal trainer"}}
+- {id: spy-0007, spice: 0, intimacy: 0, text: {hu: "Űrállomás: parancsnok, mérnök, orvos, űrturista, kutató, robotkezelő", en: "Space station: commander, engineer, doctor, space tourist, scientist, robot operator"}}
+- {id: spy-0008, spice: 0, intimacy: 0, text: {hu: "Esküvő: menyasszony, vőlegény, tanú, nagymama, fotós, zenész", en: "Wedding: bride, groom, witness, grandma, photographer, musician"}}
+- {id: spy-0009, spice: 0, intimacy: 0, text: {hu: "Bank: pénztáros, biztonsági őr, ügyfél, igazgató, rabló, tanácsadó", en: "Bank: teller, security guard, customer, director, robber, adviser"}}
+- {id: spy-0010, spice: 0, intimacy: 0, text: {hu: "Edzőterem: edző, testépítő, kezdő, recepciós, takarító, jógaoktató", en: "Gym: coach, bodybuilder, beginner, receptionist, cleaner, yoga teacher"}}
+- {id: spy-0011, spice: 0, intimacy: 0, text: {hu: "Mozi: jegyszedő, popcornárus, néző, gépész, randizó, rendező", en: "Cinema: usher, popcorn seller, viewer, projectionist, person on a date, director"}}
+- {id: spy-0012, spice: 0, intimacy: 0, text: {hu: "Kalózhajó: kapitány, kormányos, szakács, fogoly, fedélzetmester, papagájgazda", en: "Pirate ship: captain, helmsman, cook, prisoner, boatswain, parrot keeper"}}

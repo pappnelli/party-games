@@ -64,7 +64,7 @@ abstract class GenerateContentTask : DefaultTask() {
             val values = listOf("hu", "en").map { text[it] as? String ?: "" }
             val broken = when (deck) {
                 "frequency" -> values.any { it.split("|").size != 2 }
-                "chameleon" -> values.map { it.substringAfter(':', "").split(",").size }.distinct().size != 1 ||
+                "chameleon", "spy" -> values.map { it.substringAfter(':', "").split(",").size }.distinct().size != 1 ||
                     values.any { ':' !in it }
                 else -> false
             }

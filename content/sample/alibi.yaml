@@ -1,0 +1,19 @@
+# Sample deck for the public repository. The full content lives in a private one.
+- {id: alibi-0001, spice: 0, intimacy: 0, tags: [case], text: {hu: "Tegnap este 8 és 11 között eltűnt a torta a hűtőből.", en: "Last night between 8 and 11 the cake vanished from the fridge."}}
+- {id: alibi-0002, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szombat éjjel valaki átfestette rózsaszínre a szomszéd kerti törpéjét.", en: "On Saturday night someone painted the neighbour's garden gnome pink."}}
+- {id: alibi-0003, spice: 0, intimacy: 0, tags: [case], text: {hu: "Péntek délután eltűnt a főnök kedvenc bögréje.", en: "On Friday afternoon the boss's favourite mug disappeared."}}
+- {id: alibi-0004, spice: 0, intimacy: 0, tags: [case], text: {hu: "Vasárnap hajnalban valaki elkötötte a bevásárlókocsit a bolt elől.", en: "At dawn on Sunday someone took a shopping trolley from outside the shop."}}
+- {id: alibi-0005, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hol találkoztatok először aznap este?", en: "Where did you first meet that evening?"}}
+- {id: alibi-0006, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit ettetek?", en: "What did you eat?"}}
+- {id: alibi-0007, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki fizetett?", en: "Who paid?"}}
+- {id: alibi-0008, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit viselt a másik?", en: "What was the other one wearing?"}}
+- {id: alibi-0009, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hogyan mentetek haza?", en: "How did you get home?"}}
+- {id: alibi-0010, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen zene szólt?", en: "What music was playing?"}}
+- {id: alibi-0011, spice: 0, intimacy: 0, tags: [question], text: {hu: "Kivel beszéltetek még?", en: "Who else did you talk to?"}}
+- {id: alibi-0012, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mikor váltatok el?", en: "When did you part?"}}
+- {id: alibi-0013, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen volt az idő?", en: "What was the weather like?"}}
+- {id: alibi-0014, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miről beszélgettetek a legtöbbet?", en: "What did you talk about most?"}}
+- {id: alibi-0015, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt a nap legfurcsább pillanata?", en: "What was the strangest moment?"}}
+- {id: alibi-0016, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki nézte meg többször a telefonját?", en: "Who checked their phone more?"}}
+- {id: alibi-0017, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit ittatok?", en: "What did you drink?"}}
+- {id: alibi-0018, spice: 0, intimacy: 0, tags: [question], text: {hu: "Merre ment a másik, amikor elbúcsúztatok?", en: "Which way did the other one go?"}}
