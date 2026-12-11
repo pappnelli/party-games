@@ -58,8 +58,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
-          docker push "ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/party-games-server:latest"
+          if ! { echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin &&
+            docker push "ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/party-games-server:latest"; } > push.log 2>&1; then
+            cat push.log
+            echo "::error title=Publishing the server image failed::$(tail -n 5 push.log | tr "\n" " " | head -c 1000)"
+            exit 1
+          fi
 
   deploy:
     # Add a required reviewer to the "production" environment to approve each deployment by hand.
