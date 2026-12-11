@@ -17,7 +17,12 @@ const val DEFAULT_PORT = 8080
 
 /** A person at a device. One device may seat several (they pass it around) or none (a big screen). */
 @Serializable
-data class Seat(val name: String, val language: Language)
+data class Seat(
+    val name: String,
+    val language: Language,
+    /** The optional profile card: question key to answer. */
+    val facts: Map<String, String> = emptyMap(),
+)
 
 @Serializable
 sealed interface ClientMessage {
@@ -51,6 +56,11 @@ sealed interface ClientMessage {
     @Serializable
     @SerialName("leave")
     data object Leave : ClientMessage
+
+    /** Asks for the server's time; [sent] comes back so the round trip can be measured. */
+    @Serializable
+    @SerialName("ping")
+    data class Ping(val sent: Long) : ClientMessage
 }
 
 @Serializable
@@ -82,4 +92,8 @@ sealed interface ServerMessage {
     @Serializable
     @SerialName("failed")
     data class Failed(val reason: NetError) : ServerMessage
+
+    @Serializable
+    @SerialName("pong")
+    data class Pong(val sent: Long, val server: Long) : ServerMessage
 }

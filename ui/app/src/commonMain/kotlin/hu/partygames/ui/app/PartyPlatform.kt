@@ -20,6 +20,12 @@ interface PartyPlatform {
     val tilt: Flow<Float> get() = emptyFlow()
 
     fun forceLandscape(enabled: Boolean) = Unit
+
+    /** Whether the device can read a QR code with its camera. */
+    val canScan: Boolean get() = false
+
+    /** Opens the scanner and hands over the code's text; nothing happens if the person gives up. */
+    fun scan(onText: (String) -> Unit) = Unit
 }
 
 val LocalPlatform = staticCompositionLocalOf<PartyPlatform> { object : PartyPlatform {} }

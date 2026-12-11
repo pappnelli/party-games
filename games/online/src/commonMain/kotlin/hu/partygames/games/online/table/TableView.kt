@@ -1,0 +1,116 @@
+package hu.partygames.games.online.table
+
+import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.engine.GameView
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+
+/** What a player is asked to do. Whatever it is, the reply is a list of strings. */
+@Serializable
+sealed interface Task {
+    /** Fill in text fields; the reply holds one entry per field. [optional] fields may stay empty. */
+    @Serializable
+    @SerialName("write")
+    data class Write(val fields: List<LocalizedText>, val maxLength: Int = 80, val optional: Boolean = false) : Task
+
+    /** Choose [count] of the options; the reply holds their indices. */
+    @Serializable
+    @SerialName("pick")
+    data class Pick(val options: List<LocalizedText>, val count: Int = 1) : Task
+
+    /** A number from [min] to [max]. */
+    @Serializable
+    @SerialName("rate")
+    data class Rate(val min: Int, val max: Int) : Task
+
+    /** Tap a cell of the colour grid; the reply is its index. */
+    @Serializable
+    @SerialName("colour")
+    data class Colour(val grid: ColourGrid) : Task
+
+    /** Press as soon as the server's clock passes [goAt]. */
+    @Serializable
+    @SerialName("buzz")
+    data class Buzz(val goAt: Long) : Task
+
+    /** A bingo card; a reply is ["cell", index, person] or ["answer", request, "yes" or "no"]. */
+    @Serializable
+    @SerialName("bingo")
+    data class Bingo(val cells: List<BingoCell>, val people: List<String>, val requests: List<LocalizedText>) : Task
+}
+
+@Serializable
+data class BingoCell(val text: LocalizedText, val signedBy: String? = null, val asked: String? = null)
+
+/** @param target the cell to describe or the answer; null for those who must not see it. */
+@Serializable
+data class ColourGrid(
+    val columns: Int,
+    val rows: Int,
+    val labels: Boolean,
+    val target: Int? = null,
+    /** Names of the players who chose each cell. */
+    val marks: Map<Int, String> = emptyMap(),
+)
+
+/** One line of the shared board. */
+@Serializable
+data class Line(val text: LocalizedText, val notes: List<LocalizedText> = emptyList(), val strong: Boolean = false)
+
+@Serializable
+data class TableView(
+    override val players: List<Player>,
+    val round: Int,
+    val totalRounds: Int,
+    /** Changes whenever the game moves on, so a screen knows when to clear what was typed. */
+    val step: String,
+    /** The big card everyone looks at. */
+    val title: LocalizedText? = null,
+    val info: LocalizedText? = null,
+    /** Only ever filled in the view of the player it belongs to. */
+    val secret: List<LocalizedText> = emptyList(),
+    val task: Task? = null,
+    val expected: Set<PlayerId> = emptySet(),
+    val done: Set<PlayerId> = emptySet(),
+    val board: List<Line> = emptyList(),
+    val grid: ColourGrid? = null,
+    /** A countdown to show; at zero the screen sends what it has. */
+    val seconds: Int? = null,
+    override val scores: Map<PlayerId, Int> = emptyMap(),
+    override val teamScore: Int? = null,
+    override val finished: Boolean = false,
+) : GameView {
+    /** Nobody is being waited for, so the host moves the game on. */
+    val resting: Boolean get() = expected.isEmpty()
+}
+
+@Serializable
+sealed interface TableAction {
+    /** @param at when the player pressed, on the server's clock; only buzzers care. */
+    @Serializable
+    @SerialName("send")
+    data class Send(val player: PlayerId, val values: List<String>, val at: Long = 0) : TableAction
+
+    /** The host moves on without those who are still thinking. */
+    @Serializable
+    @SerialName("close")
+    data object Close : TableAction
+
+    @Serializable
+    @SerialName("next")
+    data object Next : TableAction
+
+    @Serializable
+    @SerialName("end")
+    data object End : TableAction
+}
+
+val TableAction.actor: PlayerId?
+    get() = (this as? TableAction.Send)?.player
+
+fun text(hu: String, en: String) = LocalizedText(hu, en)
+
+/** Something a player typed, or a name: the same in every language. */
+fun same(value: String) = LocalizedText(value, value)

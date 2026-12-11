@@ -1,0 +1,21 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: darkp-0001, spice: 0, intimacy: 0, text: {hu: "Az esküvőmet tönkretette ___.", en: "My wedding was ruined by ___."}}
+- {id: darkp-0002, spice: 0, intimacy: 0, text: {hu: "A nagymamám titkos hobbija: ___.", en: "My grandma's secret hobby: ___."}}
+- {id: darkp-0003, spice: 0, intimacy: 0, text: {hu: "Az állásinterjún véletlenül megemlítettem: ___.", en: "At the job interview I accidentally mentioned ___."}}
+- {id: darkp-0004, spice: 0, intimacy: 0, text: {hu: "A világvégét végül ___ okozza.", en: "The world will finally end because of ___."}}
+- {id: darkp-0005, spice: 0, intimacy: 0, text: {hu: "A legrosszabb randim akkor kezdődött, amikor előkerült ___.", en: "My worst date began when ___ showed up."}}
+- {id: darkp-0006, spice: 0, intimacy: 0, text: {hu: "Az űrlények elmenekültek, amikor meglátták: ___.", en: "The aliens fled when they saw ___."}}
+- {id: darkp-0007, spice: 0, intimacy: 0, text: {hu: "A házibuli fénypontja kétségkívül ___ volt.", en: "The highlight of the house party was clearly ___."}}
+- {id: darkp-0008, spice: 0, intimacy: 0, text: {hu: "A főnököm szerint a siker titka: ___.", en: "My boss says the secret of success is ___."}}
+- {id: darkp-0009, spice: 0, intimacy: 0, text: {hu: "Amit sosem teszek ki a közösségi oldalra: ___.", en: "What I will never post online: ___."}}
+- {id: darkp-0010, spice: 0, intimacy: 0, text: {hu: "Az orvos komoly arccal azt mondta: „Önnek ___ van.”", en: "The doctor said gravely: “You have ___.”"}}
+- {id: darkp-0011, spice: 0, intimacy: 0, text: {hu: "A múzeum új kiállítása: „___ rövid története”.", en: "The museum's new show: “A brief history of ___”."}}
+- {id: darkp-0012, spice: 0, intimacy: 0, text: {hu: "Reggel arra ébredtem, hogy mellettem ___.", en: "I woke up next to ___."}}
+- {id: darkp-0013, spice: 0, intimacy: 0, text: {hu: "A bankot végül ___ segítségével raboltuk ki.", en: "In the end we robbed the bank using ___."}}
+- {id: darkp-0014, spice: 0, intimacy: 0, text: {hu: "Az új diéta lényege: csak ___.", en: "The new diet is simple: only ___."}}
+- {id: darkp-0015, spice: 0, intimacy: 0, text: {hu: "A szomszéd azért hívta ki a rendőröket, mert ___.", en: "The neighbour called the police because of ___."}}
+- {id: darkp-0016, spice: 0, intimacy: 0, text: {hu: "A végrendeletemben mindenkire ___ marad.", en: "In my will everybody gets ___."}}
+- {id: darkp-0017, spice: 0, intimacy: 0, text: {hu: "Az IT-s válasza minden problémára: ___.", en: "The IT guy's answer to everything: ___."}}
+- {id: darkp-0018, spice: 0, intimacy: 0, text: {hu: "A repülőn a pilóta bemondta: „Elfelejtettük ___.”", en: "The pilot announced: “We forgot ___.”"}}
+- {id: darkp-0019, spice: 0, intimacy: 0, text: {hu: "A csapatépítőn kötelező program volt: ___.", en: "The mandatory team-building activity: ___."}}
+- {id: darkp-0020, spice: 0, intimacy: 0, text: {hu: "Gyerekként azt hittem, a felnőttek titka ___.", en: "As a child I thought the grown-ups' secret was ___."}}

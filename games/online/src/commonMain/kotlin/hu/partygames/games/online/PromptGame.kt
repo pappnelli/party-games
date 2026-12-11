@@ -54,9 +54,15 @@ data class PromptState(
     /** Players with something to choose between: not their own answer, and not already knowing the truth. */
     val voters: List<PlayerId>
         get() = players.map { it.id }.filter { id ->
-            options.any { id !in it.authors } && options.none { it.truth && id in it.authors }
+            id != about && options.any { id !in it.authors } && options.none { it.truth && id in it.authors }
         }
+
+    /** The player the card is about: they know the answer, so they sit this round out. */
+    val about: PlayerId? get() = deck.firstOrNull()?.tags?.firstOrNull { it.startsWith(ABOUT) }
+        ?.let { PlayerId(it.removePrefix(ABOUT)) }
 }
+
+internal const val ABOUT = "about:"
 
 @Serializable
 data class OptionView(
@@ -83,6 +89,7 @@ data class PromptView(
     val options: List<OptionView>,
     override val scores: Map<PlayerId, Int>,
     override val finished: Boolean,
+    val about: PlayerId? = null,
 ) : GameView
 
 @Serializable
@@ -126,7 +133,8 @@ class PromptGame(private val id: String, private val mode: PromptMode, private v
     override val rules = RuleSchema(listOf(RuleSetting.Choice(PromptRules.ROUNDS, listOf(3, 5, 8), default = 5)))
 
     override fun setup(context: SetupContext): PromptState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val general = cards.fitting(context.profile).shuffled(context.random)
+        val deck = if (mode == PromptMode.BLUFF) mixed(general, personalCards(context)) else general
         return PromptState(
             players = context.players,
             deck = deck,
@@ -153,9 +161,11 @@ class PromptGame(private val id: String, private val mode: PromptMode, private v
     ): Transition<PromptState> {
         val text = action.text.trim().take(MAX_ANSWER)
         val known = state.players.any { it.id == action.player }
-        if (state.phase != PromptPhase.WRITE || !known || text.isEmpty()) return Transition(state)
+        val allowed = state.phase == PromptPhase.WRITE && known && action.player != state.about
+        if (!allowed || text.isEmpty()) return Transition(state)
         val updated = state.copy(answers = state.answers + (action.player to text))
-        return if (updated.answers.size == state.players.size) close(updated, context) else Transition(updated)
+        val writers = state.players.size - if (state.about == null) 0 else 1
+        return if (updated.answers.size == writers) close(updated, context) else Transition(updated)
     }
 
     private fun vote(state: PromptState, action: PromptAction.Vote): Transition<PromptState> {
@@ -248,6 +258,7 @@ class PromptGame(private val id: String, private val mode: PromptMode, private v
             },
             scores = state.scores,
             finished = state.finished,
+            about = state.about,
         )
     }
 }

@@ -11,7 +11,11 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.MixCandidate
 import hu.partygames.core.model.NightRecord
 import hu.partygames.core.model.PartyProfile
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+import hu.partygames.core.model.Scoreboard
 import hu.partygames.core.model.planMix
+import hu.partygames.core.model.plusGame
 import kotlin.random.Random
 
 /** Starts a short game on top of the current one (e.g. from a Kings Cup card). */
@@ -54,6 +58,12 @@ class Evening {
 
     val mixing: Boolean get() = step > 0
 
+    /** Adds a finished game to the evening, and to the running mix. */
+    fun record(game: String, players: List<Player>, board: Scoreboard, points: Map<PlayerId, Int>) {
+        night = night.plusGame(game, players, board, points)
+        if (mixing) mix = mix.plusGame(game, players, board, points)
+    }
+
     fun offer(games: List<MixCandidate>) {
         stopMix()
         plan = games
@@ -79,7 +89,8 @@ private val Minutes = mapOf(
     "insider" to 12, "spy" to 20, "murderer" to 15, "alibi" to 10, "chameleon" to 12, "lifeboat" to 10,
     "frequency" to 10, "who-said-it" to 10, "two-truths" to 12, "would-you-rather" to 6, "quick-sketch" to 6,
     "activity" to 12, "fake-artist" to 12, "song-association" to 5, "hum" to 8, "emoji" to 6,
-    "speed-friending" to 12, "kings-cup" to 15, "bus" to 12, "horse-race" to 5,
+    "speed-friending" to 12, "kings-cup" to 15, "bus" to 12, "horse-race" to 5, "just-one" to 10, "shades" to 10,
+    "ten-but" to 8, "know-me" to 8,
 )
 
 /** Drinking card games are left out of an alcohol-free mix. */

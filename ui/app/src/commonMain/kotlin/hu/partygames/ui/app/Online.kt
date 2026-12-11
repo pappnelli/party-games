@@ -10,7 +10,9 @@ import hu.partygames.core.net.ClientMessage
 import hu.partygames.core.net.NetJson
 import hu.partygames.core.net.RoomClient
 import hu.partygames.core.net.Seat
+import hu.partygames.core.net.parseJoinLink
 import hu.partygames.games.online.PromptAction
+import hu.partygames.games.online.table.TableAction
 import kotlinx.coroutines.MainScope
 
 /** Playing over several phones: what was typed into the join form, and the connection. */
@@ -28,10 +30,15 @@ class Online(deviceLanguage: Language) {
     /** The people who share this phone. */
     val seats = mutableStateListOf(PlayerDraft(language = deviceLanguage))
 
+    /** The finished game on screen is already in the evening's tally. */
+    var recorded = false
+
     // Created on first use, so a phone that never goes online never touches the network stack.
     val client: RoomClient by lazy { RoomClient(MainScope()) }
 
-    val named: List<Seat> get() = seats.filter { it.name.isNotBlank() }.map { Seat(it.name.trim(), it.language) }
+    val named: List<Seat> get() = seats.filter {
+        it.name.isNotBlank()
+    }.map { Seat(it.name.trim(), it.language, it.facts) }
 
     fun create() = client.connect(address, ClientMessage.Create(named))
 
@@ -42,6 +49,16 @@ class Online(deviceLanguage: Language) {
 
     fun act(action: PromptAction) =
         client.send(ClientMessage.Act(NetJson.encodeToJsonElement(PromptAction.serializer(), action)))
+
+    fun act(action: TableAction) =
+        client.send(ClientMessage.Act(NetJson.encodeToJsonElement(TableAction.serializer(), action)))
+
+    /** Fills the form from the link a scanned QR code holds; anything else is ignored. */
+    fun invited(link: String) {
+        val (server, room) = parseJoinLink(link) ?: return
+        address = server
+        code = room
+    }
 
     fun leave() {
         client.send(ClientMessage.Leave)

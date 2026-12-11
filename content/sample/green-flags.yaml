@@ -1,0 +1,41 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: green-0001, spice: 0, intimacy: 0, text: {hu: "isteni a főztje", en: "cooks like a dream"}}
+- {id: green-0002, spice: 0, intimacy: 0, text: {hu: "mindig felveszi a telefont", en: "always picks up the phone"}}
+- {id: green-0003, spice: 0, intimacy: 0, text: {hu: "szereti a barátaidat", en: "loves your friends"}}
+- {id: green-0004, spice: 0, intimacy: 0, text: {hu: "saját háza van a Balatonnál", en: "owns a lake house"}}
+- {id: green-0005, spice: 0, intimacy: 0, text: {hu: "remek hallgatóság", en: "is a great listener"}}
+- {id: green-0006, spice: 0, intimacy: 0, text: {hu: "sosem késik", en: "is never late"}}
+- {id: green-0007, spice: 0, intimacy: 0, text: {hu: "tud masszírozni", en: "gives great massages"}}
+- {id: green-0008, spice: 0, intimacy: 0, text: {hu: "imádja az állatokat", en: "adores animals"}}
+- {id: green-0009, spice: 0, intimacy: 0, text: {hu: "mindent megjavít", en: "can fix anything"}}
+- {id: green-0010, spice: 0, intimacy: 0, text: {hu: "fantasztikus a humora", en: "is hilarious"}}
+- {id: green-0011, spice: 0, intimacy: 0, text: {hu: "reggel kávét hoz az ágyba", en: "brings you coffee in bed"}}
+- {id: green-0012, spice: 0, intimacy: 0, text: {hu: "öt nyelven beszél", en: "speaks five languages"}}
+- {id: green-0013, spice: 0, intimacy: 0, text: {hu: "gyönyörűen énekel", en: "sings beautifully"}}
+- {id: green-0014, spice: 0, intimacy: 0, text: {hu: "sosem nézi a telefonját vacsora közben", en: "never checks the phone at dinner"}}
+- {id: green-0015, spice: 0, intimacy: 0, text: {hu: "szeret takarítani", en: "enjoys cleaning"}}
+- {id: green-0016, spice: 0, intimacy: 0, text: {hu: "spontán utazásokat szervez", en: "plans surprise trips"}}
+- {id: green-0017, spice: 0, intimacy: 0, text: {hu: "emlékszik minden évfordulóra", en: "remembers every anniversary"}}
+- {id: green-0018, spice: 0, intimacy: 0, text: {hu: "remekül táncol", en: "is a great dancer"}}
+- {id: green-0019, spice: 0, intimacy: 0, text: {hu: "gazdag, de szerény", en: "is rich but modest"}}
+- {id: green-0020, spice: 0, intimacy: 0, text: {hu: "kiválóan vezet", en: "is an excellent driver"}}
+- {id: green-0021, spice: 0, intimacy: 0, text: {hu: "a szüleid imádják", en: "your parents adore them"}}
+- {id: green-0022, spice: 0, intimacy: 0, text: {hu: "mindig van nála nasi", en: "always has snacks"}}
+- {id: green-0023, spice: 0, intimacy: 0, text: {hu: "tud bánni a gyerekekkel", en: "is great with kids"}}
+- {id: green-0024, spice: 0, intimacy: 0, text: {hu: "sosem sértődik meg", en: "never takes offence"}}
+- {id: green-0025, spice: 0, intimacy: 0, text: {hu: "híres, de otthonülő", en: "is famous but loves staying in"}}
+- {id: green-0026, spice: 0, intimacy: 0, text: {hu: "orvos", en: "is a doctor"}}
+- {id: green-0027, spice: 0, intimacy: 0, text: {hu: "őszinte és kedves", en: "is honest and kind"}}
+- {id: green-0028, spice: 0, intimacy: 0, text: {hu: "tökéletes ajándékokat ad", en: "gives perfect presents"}}
+- {id: green-0029, spice: 0, intimacy: 0, text: {hu: "jó illata van", en: "smells amazing"}}
+- {id: green-0030, spice: 0, intimacy: 0, text: {hu: "imád mosogatni", en: "loves doing the dishes"}}
+- {id: green-0031, spice: 0, intimacy: 0, text: {hu: "ismeri a legjobb helyeket", en: "knows all the best places"}}
+- {id: green-0032, spice: 0, intimacy: 0, text: {hu: "mindenben támogat", en: "supports you in everything"}}
+- {id: green-0033, spice: 0, intimacy: 0, text: {hu: "sosem horkol", en: "never snores"}}
+- {id: green-0034, spice: 0, intimacy: 0, text: {hu: "bátor, ha pók van a lakásban", en: "bravely handles spiders"}}
+- {id: green-0035, spice: 0, intimacy: 0, text: {hu: "tud csendben lenni veled", en: "is comfortable in silence with you"}}
+- {id: green-0036, spice: 0, intimacy: 0, text: {hu: "mindig megosztja a desszertet", en: "always shares dessert"}}
+- {id: green-0037, spice: 0, intimacy: 0, text: {hu: "kertész zseni", en: "has a magic touch with plants"}}
+- {id: green-0038, spice: 0, intimacy: 0, text: {hu: "profi masnikötő", en: "wraps presents like a pro"}}
+- {id: green-0039, spice: 0, intimacy: 0, text: {hu: "előre nézi az időjárást", en: "checks the weather for you"}}
+- {id: green-0040, spice: 0, intimacy: 0, text: {hu: "a kedvenc sorozatodat nézi veled", en: "watches your favourite show with you"}}

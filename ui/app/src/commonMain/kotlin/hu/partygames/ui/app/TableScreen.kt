@@ -1,0 +1,127 @@
+@file:Suppress("MatchingDeclarationName")
+
+package hu.partygames.ui.app
+
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.model.Language
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+import hu.partygames.games.online.table.TableAction
+import hu.partygames.games.online.table.TableView
+import hu.partygames.games.online.table.Task
+import hu.partygames.ui.designsystem.SectionCard
+
+/** What the table screens need, whether the game runs on a server or on this phone. */
+internal class Seats(
+    val shared: TableView,
+    /** The players holding this device; empty on a big screen. */
+    val mine: List<Player>,
+    val viewFor: (PlayerId) -> TableView,
+    val language: Language,
+    val send: (TableAction) -> Unit,
+    /** The time the game runs on. */
+    val now: () -> Long,
+)
+
+/** The body of every table game: the common table, or one player's own move. */
+@Composable
+internal fun TableBody(seats: Seats) {
+    val shared = seats.shared
+    when {
+        // A phone of one's own always shows that player's view, secret included.
+        seats.mine.size == 1 -> Own(seats, seats.mine.single())
+
+        else -> {
+            val waiting = seats.mine.filter { it.id in shared.expected && it.id !in shared.done }
+            if (waiting.isEmpty()) Common(seats) else Passed(seats, waiting)
+        }
+    }
+}
+
+/** Several players share the phone: ask for the right one before showing anything. */
+@Composable
+private fun Passed(seats: Seats, waiting: List<Player>) {
+    // Bingo never finishes a turn, so the players choose who holds the phone.
+    var chosen by remember(seats.shared.step) { mutableStateOf<PlayerId?>(null) }
+    val player = waiting.firstOrNull { it.id == chosen } ?: waiting.first()
+    var shown by remember(player.id, seats.shared.step) { mutableStateOf(false) }
+    if (shown) {
+        if (seats.viewFor(player.id).task is Task.Bingo) {
+            PlayerChips(waiting, setOf(player.id)) { chosen = it }
+        }
+        Own(seats, player)
+    } else {
+        HandOver(player) { shown = true }
+    }
+}
+
+@Composable
+private fun Own(seats: Seats, player: Player) {
+    val view = seats.viewFor(player.id)
+    val language = player.language
+    val players = listOf(player)
+    view.title?.let { title -> BilingualCard(players, language) { title[it] } }
+    view.info?.let { Note(it[language]) }
+    Secret(view.secret, language)
+    view.grid?.let { ColourBoard(it) }
+    view.seconds?.takeIf { view.task == null }?.let { Countdown(it, view.step) {} }
+    val task = view.task
+    if (task == null) {
+        if (view.expected.isNotEmpty()) Progress(view, seats.language)
+        BoardLines(view, players, language)
+    } else {
+        TaskInput(task, view, player, seats)
+    }
+}
+
+@Composable
+private fun Common(seats: Seats) {
+    val view = seats.shared
+    val players = view.players
+    view.title?.let { title -> BilingualCard(players, seats.language) { title[it] } }
+    view.info?.let { info -> Note(shared(players, seats.language) { info[it] }) }
+    view.grid?.let { ColourBoard(it) }
+    view.seconds?.let { Countdown(it, view.step) {} }
+    if (view.expected.isNotEmpty()) Progress(view, seats.language)
+    BoardLines(view, players, seats.language)
+    seats.mine.forEach { player ->
+        val secret = seats.viewFor(player.id).secret
+        if (secret.isNotEmpty()) {
+            var open by remember(player.id, view.step) { mutableStateOf(false) }
+            SecondaryButton("${player.name}: ${LocalizedText("titok", "secret")[player.language]}") { open = !open }
+            if (open) Secret(secret, player.language)
+        }
+    }
+}
+
+@Composable
+private fun Secret(lines: List<LocalizedText>, language: Language) {
+    if (lines.isEmpty()) return
+    SectionCard(accent = MaterialTheme.colorScheme.tertiary) {
+        lines.forEach { Text(it[language], style = MaterialTheme.typography.titleMedium) }
+    }
+}
+
+@Composable
+private fun Progress(view: TableView, language: Language) {
+    Headline("${view.done.intersect(view.expected).size}/${view.expected.size}")
+    val waiting = LocalizedText("Várunk még…", "Still waiting…")
+    Note(shared(view.players, language) { waiting[it] })
+}
+
+@Composable
+private fun BoardLines(view: TableView, players: List<Player>, language: Language) {
+    view.board.forEach { line ->
+        SectionCard(accent = if (line.strong) MaterialTheme.colorScheme.primary else null) {
+            Text(shared(players, language) { line.text[it] }, style = MaterialTheme.typography.titleMedium)
+            line.notes.forEach { note -> Note(shared(players, language) { note[it] }) }
+        }
+    }
+}

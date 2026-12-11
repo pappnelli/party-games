@@ -17,6 +17,9 @@ import android.os.Vibrator
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.core.content.FileProvider
+import com.google.mlkit.vision.barcode.common.Barcode
+import com.google.mlkit.vision.codescanner.GmsBarcodeScannerOptions
+import com.google.mlkit.vision.codescanner.GmsBarcodeScanning
 import hu.partygames.ui.app.PartyPlatform
 import java.io.File
 import kotlinx.coroutines.channels.awaitClose
@@ -82,6 +85,15 @@ class AndroidPlatform(private val activity: Activity) : PartyPlatform {
         } else {
             ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED
         }
+    }
+
+    override val canScan: Boolean get() = true
+
+    /** Google's own scanner screen, so the app needs no camera permission. */
+    override fun scan(onText: (String) -> Unit) {
+        val options = GmsBarcodeScannerOptions.Builder().setBarcodeFormats(Barcode.FORMAT_QR_CODE).build()
+        GmsBarcodeScanning.getClient(activity, options).startScan()
+            .addOnSuccessListener { code -> code.rawValue?.let(onText) }
     }
 
     fun release() {

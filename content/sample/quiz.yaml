@@ -1,0 +1,21 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: quiz-0001, spice: 0, intimacy: 0, text: {hu: "Melyik a legnagyobb óceán?|Csendes-óceán|Atlanti-óceán|Indiai-óceán|Jeges-tenger", en: "Which is the largest ocean?|Pacific|Atlantic|Indian|Arctic"}}
+- {id: quiz-0002, spice: 0, intimacy: 0, text: {hu: "Hány lába van egy póknak?|8|6|10|12", en: "How many legs does a spider have?|8|6|10|12"}}
+- {id: quiz-0003, spice: 0, intimacy: 0, text: {hu: "Mi Ausztrália fővárosa?|Canberra|Sydney|Melbourne|Perth", en: "What is the capital of Australia?|Canberra|Sydney|Melbourne|Perth"}}
+- {id: quiz-0004, spice: 0, intimacy: 0, text: {hu: "Melyik bolygó van legközelebb a Naphoz?|Merkúr|Vénusz|Mars|Föld", en: "Which planet is closest to the Sun?|Mercury|Venus|Mars|Earth"}}
+- {id: quiz-0005, spice: 0, intimacy: 0, text: {hu: "Hány húrja van egy klasszikus gitárnak?|6|4|5|7", en: "How many strings does a classical guitar have?|6|4|5|7"}}
+- {id: quiz-0006, spice: 0, intimacy: 0, text: {hu: "Miből készül a guacamole?|avokádóból|borsóból|uborkából|cukkiniből", en: "What is guacamole made of?|avocado|peas|cucumber|courgette"}}
+- {id: quiz-0007, spice: 0, intimacy: 0, text: {hu: "Ki festette a Mona Lisát?|Leonardo da Vinci|Michelangelo|Raffaello|Rembrandt", en: "Who painted the Mona Lisa?|Leonardo da Vinci|Michelangelo|Raphael|Rembrandt"}}
+- {id: quiz-0008, spice: 0, intimacy: 0, text: {hu: "Melyik a leggyorsabb szárazföldi állat?|gepárd|oroszlán|strucc|antilop", en: "Which is the fastest land animal?|cheetah|lion|ostrich|antelope"}}
+- {id: quiz-0009, spice: 0, intimacy: 0, text: {hu: "Hány játékos van egy futballcsapatban a pályán?|11|10|9|12", en: "How many players per football team on the pitch?|11|10|9|12"}}
+- {id: quiz-0010, spice: 0, intimacy: 0, text: {hu: "Mi a víz vegyjele?|H2O|CO2|O2|NaCl", en: "What is the chemical formula of water?|H2O|CO2|O2|NaCl"}}
+- {id: quiz-0011, spice: 0, intimacy: 0, text: {hu: "Melyik országból származik a szusi?|Japán|Kína|Thaiföld|Korea", en: "Which country is sushi from?|Japan|China|Thailand|Korea"}}
+- {id: quiz-0012, spice: 0, intimacy: 0, text: {hu: "Hány napos a szökőév?|366|365|364|367", en: "How many days has a leap year?|366|365|364|367"}}
+- {id: quiz-0013, spice: 0, intimacy: 0, text: {hu: "Melyik a leghosszabb folyó Európában?|Volga|Duna|Rajna|Dnyeper", en: "What is the longest river in Europe?|Volga|Danube|Rhine|Dnieper"}}
+- {id: quiz-0014, spice: 0, intimacy: 0, text: {hu: "Mit eszik főleg a panda?|bambuszt|halat|gyümölcsöt|rovarokat", en: "What do pandas mainly eat?|bamboo|fish|fruit|insects"}}
+- {id: quiz-0015, spice: 0, intimacy: 0, text: {hu: "Melyik évben lépett ember először a Holdra?|1969|1959|1975|1981", en: "In which year did people first walk on the Moon?|1969|1959|1975|1981"}}
+- {id: quiz-0016, spice: 0, intimacy: 0, text: {hu: "Hány szíve van egy polipnak?|3|1|2|4", en: "How many hearts does an octopus have?|3|1|2|4"}}
+- {id: quiz-0017, spice: 0, intimacy: 0, text: {hu: "Melyik fém folyékony szobahőmérsékleten?|higany|ólom|ón|cink", en: "Which metal is liquid at room temperature?|mercury|lead|tin|zinc"}}
+- {id: quiz-0018, spice: 0, intimacy: 0, text: {hu: "Mi a magyar forint váltópénze volt?|fillér|garas|krajcár|pengő", en: "What was the small change of the Hungarian forint?|fillér|garas|krajcár|pengő"}}
+- {id: quiz-0019, spice: 0, intimacy: 0, text: {hu: "Hány fekete mező van egy sakktáblán?|32|30|36|64", en: "How many black squares on a chessboard?|32|30|36|64"}}
+- {id: quiz-0020, spice: 0, intimacy: 0, text: {hu: "Melyik gyümölcsből készül a mazsola?|szőlő|szilva|datolya|füge", en: "Raisins are dried…|grapes|plums|dates|figs"}}

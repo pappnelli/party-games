@@ -25,6 +25,9 @@ import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.SectionCard
 
+/** The games where everyone writes, then votes; the rest are table games. */
+internal val PromptGameIds = setOf("punchline", "bluff", "herd")
+
 /** Everything the pieces of the online game screen need. */
 private class Table(val controller: AppController, val room: ServerMessage.Room, val state: ClientState) {
     val online = controller.online
@@ -45,7 +48,7 @@ private class Table(val controller: AppController, val room: ServerMessage.Room,
     /** The first player of this phone who still has something to do. */
     val next: Player?
         get() = when (view.phase) {
-            PromptPhase.WRITE -> mine.firstOrNull { it.id !in view.answered }
+            PromptPhase.WRITE -> mine.firstOrNull { it.id !in view.answered && it.id != view.about }
             PromptPhase.VOTE -> mine.firstOrNull { it.id in view.voters && it.id !in view.voted }
             PromptPhase.REVEAL -> null
         }
@@ -57,11 +60,12 @@ internal fun OnlineGameScreen(controller: AppController, state: ClientState, roo
     val view = table.view
     val title = "${onlineGameName(table.snapshot.game)[table.language]} · ${view.round}/${view.totalRounds}"
 
+    RecordResult(controller, table.snapshot.game, view.finished, view.players, table.snapshot.board, view.scores)
     PartyScreen(title = title, bottomBar = { HostButtons(table) }) {
         if (!state.online) Note(table.t("Újracsatlakozás…", "Reconnecting…"))
         val player = table.next
         when {
-            view.finished -> Standings(table)
+            view.finished -> Results(table)
 
             player != null -> Turn(table, player)
 
@@ -123,7 +127,10 @@ private fun Turn(table: Table, player: Player) {
 private fun Waiting(table: Table) {
     val view = table.view
     if (view.phase == PromptPhase.WRITE) {
-        Headline("${view.answered.size}/${view.players.size}")
+        view.players.firstOrNull { it.id == view.about }?.let {
+            Note(table.both("${it.name} most kimarad: róla szól a kérdés.", "${it.name} sits out: it is about them."))
+        }
+        Headline("${view.answered.size}/${view.players.size - if (view.about == null) 0 else 1}")
         Note(table.both("Írnak még…", "Still writing…"))
     } else {
         view.options.forEach { option ->
@@ -166,22 +173,12 @@ private fun Reveal(table: Table) {
             }
         }
     }
-    if (!table.online.screenOnly) Standings(table)
+    if (!table.online.screenOnly) Results(table)
 }
 
 @Composable
-private fun Standings(table: Table) {
-    val view = table.view
-    val board = table.snapshot.board
-    SectionCard {
-        view.players.sortedByDescending { view.scores[it.id] ?: 0 }.forEach { player ->
-            val lost = board.lostPoints[player.id] ?: 0
-            val sips = board.sips[player.id] ?: 0
-            val penalty = if (lost > 0) "−$lost" else table.t("$sips korty", plural(sips, "sip"))
-            val score = view.scores[player.id] ?: 0
-            Text("${player.name} · ${table.t("$score pont", plural(score, "point"))} · $penalty")
-        }
-    }
+private fun Results(table: Table) {
+    Standings(table.view.players, table.view.scores, null, table.snapshot.board, table.language)
 }
 
 @Composable

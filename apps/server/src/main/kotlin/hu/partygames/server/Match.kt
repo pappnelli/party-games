@@ -17,9 +17,12 @@ class Match<S : Any, A : Any, V : GameView>(
     players: List<Player>,
     profile: PartyProfile,
     rules: Map<String, Int>,
+    facts: Map<PlayerId, Map<String, String>> = emptyMap(),
+    clock: () -> Long = System::currentTimeMillis,
     seed: Long = Random.nextLong(),
 ) {
-    private val session = LocalGameSession(game.definition, players, profile, rules, seed = seed)
+    private val session =
+        LocalGameSession(game.definition, players, profile, rules, seed = seed, clock = clock, facts = facts)
     private val seated = players.map { it.id }.toSet()
 
     /** Without a single fitting card a game is over before it starts. */

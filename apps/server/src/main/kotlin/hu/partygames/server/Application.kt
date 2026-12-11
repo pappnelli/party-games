@@ -26,10 +26,10 @@ import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.launch
 import kotlinx.serialization.SerializationException
 
-private const val MAX_FRAME = 4096L
+private const val MAX_FRAME = 4096L * 2
 private const val BACKLOG = 64
 
-private fun bundledDeck(name: String) = Decks.parse(
+internal fun bundledDeck(name: String) = Decks.parse(
     requireNotNull(Hub::class.java.getResource("/decks/$name.json")) { "Missing deck: $name" }.readText(),
 )
 

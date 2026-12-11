@@ -1,0 +1,17 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: cc-0001, spice: 0, intimacy: 0, text: {hu: "Ország", en: "Country"}}
+- {id: cc-0002, spice: 0, intimacy: 0, text: {hu: "Város", en: "City"}}
+- {id: cc-0003, spice: 0, intimacy: 0, text: {hu: "Állat", en: "Animal"}}
+- {id: cc-0004, spice: 0, intimacy: 0, text: {hu: "Növény", en: "Plant"}}
+- {id: cc-0005, spice: 0, intimacy: 0, text: {hu: "Keresztnév", en: "First name"}}
+- {id: cc-0006, spice: 0, intimacy: 0, text: {hu: "Étel", en: "Food"}}
+- {id: cc-0007, spice: 0, intimacy: 0, text: {hu: "Ital", en: "Drink"}}
+- {id: cc-0008, spice: 0, intimacy: 0, text: {hu: "Foglalkozás", en: "Job"}}
+- {id: cc-0009, spice: 0, intimacy: 0, text: {hu: "Tárgy a lakásban", en: "Household object"}}
+- {id: cc-0010, spice: 0, intimacy: 0, text: {hu: "Márka", en: "Brand"}}
+- {id: cc-0011, spice: 0, intimacy: 0, text: {hu: "Film vagy sorozat", en: "Film or series"}}
+- {id: cc-0012, spice: 0, intimacy: 0, text: {hu: "Sport", en: "Sport"}}
+- {id: cc-0013, spice: 0, intimacy: 0, text: {hu: "Ruhadarab", en: "Piece of clothing"}}
+- {id: cc-0014, spice: 0, intimacy: 0, text: {hu: "Jármű", en: "Vehicle"}}
+- {id: cc-0015, spice: 0, intimacy: 0, text: {hu: "Híres ember", en: "Famous person"}}
+- {id: cc-0016, spice: 0, intimacy: 0, text: {hu: "Hangszer", en: "Instrument"}}

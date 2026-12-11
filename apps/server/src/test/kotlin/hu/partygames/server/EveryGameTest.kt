@@ -1,0 +1,150 @@
+package hu.partygames.server
+
+import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.LocalGameSession
+import hu.partygames.core.model.Language
+import hu.partygames.core.model.PartyProfile
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+import hu.partygames.core.net.NetGame
+import hu.partygames.core.net.NetJson
+import hu.partygames.games.online.PromptAction
+import hu.partygames.games.online.PromptPhase
+import hu.partygames.games.online.PromptView
+import hu.partygames.games.online.onlineGames
+import hu.partygames.games.online.table.TableAction
+import hu.partygames.games.online.table.TableView
+import hu.partygames.games.online.table.Task
+import kotlin.random.Random
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertTrue
+
+private const val MAX_MOVES = 3000
+private const val SEEDS = 12
+
+/** Robots play every game the server offers, with valid replies and with an impatient host. */
+class EveryGameTest {
+    private val games = onlineGames(::bundledDeck)
+
+    private fun players(count: Int) = (0 until count).map {
+        Player(PlayerId("p$it"), "Player$it", if (it % 2 == 0) Language.HU else Language.EN)
+    }
+
+    private val facts = (0 until 6).associate {
+        PlayerId("p$it") to mapOf("food" to "food$it", "place" to "place$it", "job" to "job$it")
+    }
+
+    @Test
+    fun everyGameCanBePlayedToTheEnd() {
+        games.forEach { game ->
+            val meta = game.definition.meta
+            listOf(meta.minPlayers, meta.maxPlayers).forEach { count ->
+                repeat(SEEDS) { seed -> play(game, count, seed, impatient = seed % 3 == 0) }
+            }
+        }
+    }
+
+    private fun <S : Any, A : Any, V : GameView> play(
+        game: NetGame<S, A, V>,
+        count: Int,
+        seed: Int,
+        impatient: Boolean,
+    ) {
+        var time = 1000L
+        val session = LocalGameSession(
+            game.definition,
+            players(count),
+            PartyProfile(spice = 1, intimacy = 1),
+            seed = seed.toLong(),
+            clock = { time },
+            facts = facts,
+        )
+        val label = "${game.id} with $count players, seed $seed"
+        assertTrue(!session.view.value.finished, "$label did not start")
+        val random = Random(seed)
+        var moves = 0
+        while (!session.view.value.finished) {
+            assertTrue(moves++ < MAX_MOVES, "$label never ends")
+            time += 500
+            // Everything a client gets must survive the trip.
+            val shared = NetJson.encodeToString(game.views, session.view.value)
+            NetJson.decodeFromString(game.views, shared)
+            @Suppress("UNCHECKED_CAST")
+            val actions = moves(session.view.value, { session.viewFor(it) }, random, time, impatient) as List<A>
+            actions.forEach { session.send(it) }
+        }
+        assertEquals(count, session.view.value.players.size)
+    }
+
+    private fun moves(
+        view: GameView,
+        viewFor: (PlayerId) -> GameView,
+        random: Random,
+        now: Long,
+        impatient: Boolean,
+    ): List<Any> = when (view) {
+        is TableView -> table(view, viewFor, random, now, impatient)
+        is PromptView -> prompt(view, viewFor, random, impatient)
+        else -> error("unknown view")
+    }
+
+    private fun table(
+        view: TableView,
+        viewFor: (PlayerId) -> GameView,
+        random: Random,
+        now: Long,
+        impatient: Boolean,
+    ): List<TableAction> {
+        assertTrue(view.secret.isEmpty() && view.task == null, "the shared screen shows something private")
+        if (view.resting) return listOf(TableAction.Next)
+        val replies = view.expected.mapNotNull { player ->
+            val task = (viewFor(player) as TableView).task ?: return@mapNotNull null
+            reply(task, random)?.let { TableAction.Send(player, it, at = now) }
+        }
+        val closes = replies.isEmpty() || (impatient && random.nextInt(3) == 0)
+        // The impatient host sometimes cuts a step short after a few replies.
+        return if (closes) replies.take(1) + TableAction.Close else replies
+    }
+
+    private fun reply(task: Task, random: Random): List<String>? = when (task) {
+        is Task.Write -> task.fields.map { listOf("alma", "banán", "citrom", "dió")[random.nextInt(4)] }
+
+        is Task.Pick -> if (task.options.isEmpty()) {
+            emptyList()
+        } else {
+            task.options.indices.shuffled(random).take(maxOf(1, task.count)).map { "$it" }
+        }
+
+        is Task.Rate -> listOf("${random.nextInt(task.min, task.max + 1)}")
+
+        is Task.Colour -> listOf("${random.nextInt(task.grid.columns * task.grid.rows)}")
+
+        is Task.Buzz -> listOf("buzz")
+
+        is Task.Bingo -> if (task.requests.isNotEmpty()) {
+            listOf("answer", "0", "yes")
+        } else {
+            val free = task.cells.indices.filter { task.cells[it].signedBy == null && task.cells[it].asked == null }
+            free.randomOrNull(random)?.let { listOf("cell", "$it", "${random.nextInt(task.people.size)}") }
+        }
+    }
+
+    private fun prompt(
+        view: PromptView,
+        viewFor: (PlayerId) -> GameView,
+        random: Random,
+        impatient: Boolean,
+    ): List<PromptAction> = when (view.phase) {
+        PromptPhase.WRITE -> view.players.filter { it.id != view.about }
+            .map { PromptAction.Answer(it.id, "answer ${random.nextInt(4)}") } +
+            if (impatient) listOf(PromptAction.Close) else emptyList()
+
+        PromptPhase.VOTE -> view.voters.mapNotNull { voter ->
+            val options = (viewFor(voter) as PromptView).options
+            options.indices.filter { !options[it].mine }.randomOrNull(random)?.let { PromptAction.Vote(voter, it) }
+        } + PromptAction.Close
+
+        PromptPhase.REVEAL -> listOf(PromptAction.Next)
+    }
+}

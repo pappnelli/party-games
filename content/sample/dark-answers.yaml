@@ -1,0 +1,81 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: darka-0001, spice: 0, intimacy: 0, text: {hu: "egy sértett pingvin", en: "an offended penguin"}}
+- {id: darka-0002, spice: 0, intimacy: 0, text: {hu: "a lejárt májkrém", en: "expired liver paste"}}
+- {id: darka-0003, spice: 0, intimacy: 0, text: {hu: "a harmadik pohár bor", en: "the third glass of wine"}}
+- {id: darka-0004, spice: 0, intimacy: 0, text: {hu: "egy félbehagyott tetoválás", en: "a half-finished tattoo"}}
+- {id: darka-0005, spice: 0, intimacy: 0, text: {hu: "anyám Facebook-kommentjei", en: "my mum's Facebook comments"}}
+- {id: darka-0006, spice: 0, intimacy: 0, text: {hu: "a nyitva maradt mikrofon", en: "the microphone left on"}}
+- {id: darka-0007, spice: 0, intimacy: 0, text: {hu: "egy zsák nedves zokni", en: "a bag of wet socks"}}
+- {id: darka-0008, spice: 0, intimacy: 0, text: {hu: "a kötelező karaoke", en: "compulsory karaoke"}}
+- {id: darka-0009, spice: 0, intimacy: 0, text: {hu: "egy túl őszinte horoszkóp", en: "an overly honest horoscope"}}
+- {id: darka-0010, spice: 0, intimacy: 0, text: {hu: "az ex lejátszási listája", en: "my ex's playlist"}}
+- {id: darka-0011, spice: 0, intimacy: 0, text: {hu: "egy haragos liba", en: "an angry goose"}}
+- {id: darka-0012, spice: 0, intimacy: 0, text: {hu: "a reply-all gomb", en: "the reply-all button"}}
+- {id: darka-0013, spice: 0, intimacy: 0, text: {hu: "három nap alvás nélkül", en: "three days without sleep"}}
+- {id: darka-0014, spice: 0, intimacy: 0, text: {hu: "egy gyanúsan olcsó szusi", en: "suspiciously cheap sushi"}}
+- {id: darka-0015, spice: 0, intimacy: 0, text: {hu: "a családi csoportchat", en: "the family group chat"}}
+- {id: darka-0016, spice: 0, intimacy: 0, text: {hu: "egy elszabadult robotporszívó", en: "a runaway robot vacuum"}}
+- {id: darka-0017, spice: 0, intimacy: 0, text: {hu: "a hétfő reggeli értekezlet", en: "the Monday morning meeting"}}
+- {id: darka-0018, spice: 0, intimacy: 0, text: {hu: "nagypapa titkos TikTok-fiókja", en: "grandpa's secret TikTok"}}
+- {id: darka-0019, spice: 0, intimacy: 0, text: {hu: "egy rossz helyre küldött hangüzenet", en: "a voice note sent to the wrong person"}}
+- {id: darka-0020, spice: 0, intimacy: 0, text: {hu: "a Crocs és zokni kombináció", en: "socks with Crocs"}}
+- {id: darka-0021, spice: 0, intimacy: 0, text: {hu: "egy motivációs idézet", en: "a motivational quote"}}
+- {id: darka-0022, spice: 0, intimacy: 0, text: {hu: "a lefagyott nyomtató", en: "the frozen printer"}}
+- {id: darka-0023, spice: 0, intimacy: 0, text: {hu: "egy váratlan flashmob", en: "a surprise flash mob"}}
+- {id: darka-0024, spice: 0, intimacy: 0, text: {hu: "a megmaradt halászlé", en: "leftover fish soup"}}
+- {id: darka-0025, spice: 0, intimacy: 0, text: {hu: "egy kitömött mókus", en: "a stuffed squirrel"}}
+- {id: darka-0026, spice: 0, intimacy: 0, text: {hu: "a „majd holnap” mentalitás", en: "the “tomorrow will do” attitude"}}
+- {id: darka-0027, spice: 0, intimacy: 0, text: {hu: "egy túlbuzgó kertitörpe", en: "an overeager garden gnome"}}
+- {id: darka-0028, spice: 0, intimacy: 0, text: {hu: "az utolsó szelet pizza", en: "the last slice of pizza"}}
+- {id: darka-0029, spice: 0, intimacy: 0, text: {hu: "egy kriptovaluta-guru", en: "a crypto guru"}}
+- {id: darka-0030, spice: 0, intimacy: 0, text: {hu: "a rosszul beállított szelfikamera", en: "the front camera at the wrong angle"}}
+- {id: darka-0031, spice: 0, intimacy: 0, text: {hu: "egy kisebb tűzeset", en: "a small fire"}}
+- {id: darka-0032, spice: 0, intimacy: 0, text: {hu: "a nem várt adóellenőrzés", en: "a surprise tax audit"}}
+- {id: darka-0033, spice: 0, intimacy: 0, text: {hu: "egy félreértett integetés", en: "a misunderstood wave"}}
+- {id: darka-0034, spice: 0, intimacy: 0, text: {hu: "a nagy semmi", en: "a great big nothing"}}
+- {id: darka-0035, spice: 0, intimacy: 0, text: {hu: "egy bérelt barát", en: "a rented friend"}}
+- {id: darka-0036, spice: 0, intimacy: 0, text: {hu: "a kollégiumi hűtő tartalma", en: "the contents of a dorm fridge"}}
+- {id: darka-0037, spice: 0, intimacy: 0, text: {hu: "egy láthatatlan kutya", en: "an invisible dog"}}
+- {id: darka-0038, spice: 0, intimacy: 0, text: {hu: "a túl hosszú ölelés", en: "a hug that lasts too long"}}
+- {id: darka-0039, spice: 0, intimacy: 0, text: {hu: "egy érzelmes targoncás", en: "an emotional forklift driver"}}
+- {id: darka-0040, spice: 0, intimacy: 0, text: {hu: "a lemerült telefon", en: "a dead phone"}}
+- {id: darka-0041, spice: 0, intimacy: 0, text: {hu: "egy kosár fonnyadt saláta", en: "a basket of wilted lettuce"}}
+- {id: darka-0042, spice: 0, intimacy: 0, text: {hu: "a gimis évkönyvfotóm", en: "my school yearbook photo"}}
+- {id: darka-0043, spice: 0, intimacy: 0, text: {hu: "egy önjelölt influenszer", en: "a self-appointed influencer"}}
+- {id: darka-0044, spice: 0, intimacy: 0, text: {hu: "a lift, ami két emelet közt áll meg", en: "a lift stuck between floors"}}
+- {id: darka-0045, spice: 0, intimacy: 0, text: {hu: "egy gyanús kínai süti", en: "a suspicious fortune cookie"}}
+- {id: darka-0046, spice: 0, intimacy: 0, text: {hu: "a „beszélnünk kell” üzenet", en: "the “we need to talk” text"}}
+- {id: darka-0047, spice: 0, intimacy: 0, text: {hu: "egy nindzsa nyugdíjas", en: "a ninja pensioner"}}
+- {id: darka-0048, spice: 0, intimacy: 0, text: {hu: "a bekapcsolva felejtett vasaló", en: "the iron left on"}}
+- {id: darka-0049, spice: 0, intimacy: 0, text: {hu: "egy dobozolt levegő", en: "canned air"}}
+- {id: darka-0050, spice: 0, intimacy: 0, text: {hu: "a túl magabiztos amatőr", en: "an overconfident amateur"}}
+- {id: darka-0051, spice: 0, intimacy: 0, text: {hu: "egy kecske az irodában", en: "a goat in the office"}}
+- {id: darka-0052, spice: 0, intimacy: 0, text: {hu: "a véletlenül lájkolt hétéves fotó", en: "accidentally liking a seven-year-old photo"}}
+- {id: darka-0053, spice: 0, intimacy: 0, text: {hu: "egy PowerPoint 140 diával", en: "a 140-slide PowerPoint"}}
+- {id: darka-0054, spice: 0, intimacy: 0, text: {hu: "a rejtélyes folt a plafonon", en: "the mysterious stain on the ceiling"}}
+- {id: darka-0055, spice: 0, intimacy: 0, text: {hu: "egy duzzogó sakkbajnok", en: "a sulking chess champion"}}
+- {id: darka-0056, spice: 0, intimacy: 0, text: {hu: "a konyhai dugihely", en: "the secret kitchen stash"}}
+- {id: darka-0057, spice: 0, intimacy: 0, text: {hu: "egy rosszul fordított étlap", en: "a badly translated menu"}}
+- {id: darka-0058, spice: 0, intimacy: 0, text: {hu: "a nulla forintos egyenleg", en: "a zero bank balance"}}
+- {id: darka-0059, spice: 0, intimacy: 0, text: {hu: "egy énekelő hűtőszekrény", en: "a singing fridge"}}
+- {id: darka-0060, spice: 0, intimacy: 0, text: {hu: "a szomszéd fúrója vasárnap reggel", en: "the neighbour's drill on Sunday morning"}}
+- {id: darka-0061, spice: 0, intimacy: 0, text: {hu: "egy tál hideg főzelék", en: "a bowl of cold vegetable stew"}}
+- {id: darka-0062, spice: 0, intimacy: 0, text: {hu: "a titkos második vacsora", en: "a secret second dinner"}}
+- {id: darka-0063, spice: 0, intimacy: 0, text: {hu: "egy elveszett turistacsoport", en: "a lost tour group"}}
+- {id: darka-0064, spice: 0, intimacy: 0, text: {hu: "a hamis bajusz", en: "a fake moustache"}}
+- {id: darka-0065, spice: 0, intimacy: 0, text: {hu: "egy érettségi tétel", en: "an exam question"}}
+- {id: darka-0066, spice: 0, intimacy: 0, text: {hu: "a váratlan bőgés a moziban", en: "sudden sobbing at the cinema"}}
+- {id: darka-0067, spice: 0, intimacy: 0, text: {hu: "egy kiszáradt kaktusz", en: "a dried-out cactus"}}
+- {id: darka-0068, spice: 0, intimacy: 0, text: {hu: "a vécépapír vége", en: "the end of the toilet roll"}}
+- {id: darka-0069, spice: 0, intimacy: 0, text: {hu: "egy lelkes pantomimes", en: "an enthusiastic mime"}}
+- {id: darka-0070, spice: 0, intimacy: 0, text: {hu: "a jelszó: „jelszo123”", en: "the password “password123”"}}
+- {id: darka-0071, spice: 0, intimacy: 0, text: {hu: "egy kamionnyi gumikacsa", en: "a truckload of rubber ducks"}}
+- {id: darka-0072, spice: 0, intimacy: 0, text: {hu: "a hétvégi lelkiismeret-furdalás", en: "weekend guilt"}}
+- {id: darka-0073, spice: 0, intimacy: 0, text: {hu: "egy sértődött kenyérpirító", en: "a resentful toaster"}}
+- {id: darka-0074, spice: 0, intimacy: 0, text: {hu: "a nagynéném tanácsai", en: "my aunt's advice"}}
+- {id: darka-0075, spice: 0, intimacy: 0, text: {hu: "egy félálomban kötött házasság", en: "a marriage made half asleep"}}
+- {id: darka-0076, spice: 0, intimacy: 0, text: {hu: "a kínos csend", en: "an awkward silence"}}
+- {id: darka-0077, spice: 0, intimacy: 0, text: {hu: "egy túlárazott avokádó", en: "an overpriced avocado"}}
+- {id: darka-0078, spice: 1, intimacy: 0, text: {hu: "a rúdtánc-tanfolyam", en: "a pole-dancing class"}}
+- {id: darka-0079, spice: 1, intimacy: 0, text: {hu: "a rosszul időzített puki", en: "a badly timed fart"}}
+- {id: darka-0080, spice: 1, intimacy: 0, text: {hu: "egy kölcsönkért alsónadrág", en: "borrowed underpants"}}

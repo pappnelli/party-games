@@ -4,7 +4,7 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 
 @Serializable
-data class SavedPlayer(val name: String, val language: Language)
+data class SavedPlayer(val name: String, val language: Language, val facts: Map<String, String> = emptyMap())
 
 /** What we remember between two parties, so nobody has to type the names again. */
 @Serializable

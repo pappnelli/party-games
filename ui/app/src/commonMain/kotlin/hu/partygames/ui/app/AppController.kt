@@ -13,12 +13,16 @@ import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
 import hu.partygames.core.model.SavedPlayer
 import hu.partygames.core.model.SavedSetup
-import hu.partygames.core.model.plusGame
 import kotlin.random.Random
 
 enum class Screen { HOME, PARTY, GAME_SETUP, PLAYING, RESULTS, AWARDS, CHAOS, MIX, ONLINE }
 
-data class PlayerDraft(val name: String = "", val language: Language)
+data class PlayerDraft(
+    val name: String = "",
+    val language: Language,
+    /** The profile card, filled in only for playing over several phones. */
+    val facts: Map<String, String> = emptyMap(),
+)
 
 /** App state and navigation. Survives configuration changes inside the platform's ViewModel. */
 @Stable
@@ -70,7 +74,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         chaosOn = chaos.on,
         bilingual = bilingual,
         serverAddress = online.address,
-        onlineSeats = online.seats.map { SavedPlayer(it.name, it.language) },
+        onlineSeats = online.seats.map { SavedPlayer(it.name, it.language, it.facts) },
         ownChaos = chaos.own.toList(),
     )
 
@@ -84,7 +88,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         online.address = saved.serverAddress
         if (saved.onlineSeats.isNotEmpty()) {
             online.seats.clear()
-            online.seats.addAll(saved.onlineSeats.map { PlayerDraft(it.name, it.language) })
+            online.seats.addAll(saved.onlineSeats.map { PlayerDraft(it.name, it.language, it.facts) })
         }
         chaos.own.clear()
         chaos.own.addAll(saved.ownChaos)
@@ -169,8 +173,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     private fun record(finished: Running<*, *>, gameId: String) {
         val view = finished.session.view.value
         val board = finished.session.scoreboard.value
-        evening.night = evening.night.plusGame(gameId, view.players, board, view.scores)
-        if (evening.mixing) evening.mix = evening.mix.plusGame(gameId, view.players, board, view.scores)
+        evening.record(gameId, view.players, board, view.scores)
     }
 
     fun startSide(id: String) {

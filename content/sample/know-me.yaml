@@ -1,0 +1,19 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: know-0001, spice: 0, intimacy: 0, text: {hu: "Mit választana egy szabad estére?|buli|filmezés|vacsora kettesben", en: "A free evening would go to…|a party|films at home|dinner for two"}}
+- {id: know-0002, spice: 0, intimacy: 0, text: {hu: "Hova utazna legszívesebben?|tengerpart|hegyek|nagyváros", en: "Where would they rather travel?|the beach|the mountains|a big city"}}
+- {id: know-0003, spice: 0, intimacy: 0, text: {hu: "Mi lenne az utolsó vacsorája?|pizza|rántott hús|szusi", en: "Their last meal would be…|pizza|schnitzel|sushi"}}
+- {id: know-0004, spice: 0, intimacy: 0, text: {hu: "Milyen reggel?|korán kelő|szundi gombos|éjszakai bagoly", en: "What are they in the morning?|up early|snooze button|night owl"}}
+- {id: know-0005, spice: 0, intimacy: 0, text: {hu: "Lottónyereményből először mit venne?|házat|utazást|autót", en: "First buy after winning the lottery?|a house|a trip|a car"}}
+- {id: know-0006, spice: 0, intimacy: 0, text: {hu: "Zombiapokalipszisben ő lenne…|a vezér|az ötletgyár|az első áldozat", en: "In a zombie apocalypse they would be…|the leader|the brains|the first to go"}}
+- {id: know-0007, spice: 0, intimacy: 0, text: {hu: "Mitől borul ki leginkább?|késéstől|rendetlenségtől|éhségtől", en: "What upsets them most?|lateness|mess|hunger"}}
+- {id: know-0008, spice: 0, intimacy: 0, text: {hu: "Melyik szuperképességet választaná?|repülés|láthatatlanság|gondolatolvasás", en: "Which superpower would they pick?|flying|invisibility|mind reading"}}
+- {id: know-0009, spice: 0, intimacy: 0, text: {hu: "Hogyan vitatkozik?|hangosan|csendben duzzog|érvekkel", en: "How do they argue?|loudly|silent sulking|with logic"}}
+- {id: know-0010, spice: 0, intimacy: 0, text: {hu: "Mit csinál először, ha stresszes?|eszik|sportol|alszik", en: "What do they do first when stressed?|eat|exercise|sleep"}}
+- {id: know-0011, spice: 0, intimacy: 0, text: {hu: "Milyen háziállat illik hozzá?|kutya|macska|semmilyen", en: "Which pet suits them?|a dog|a cat|none"}}
+- {id: know-0012, spice: 0, intimacy: 0, text: {hu: "Egy lakatlan szigetre mit vinne?|kést|könyvet|barátot", en: "What would they take to a desert island?|a knife|a book|a friend"}}
+- {id: know-0013, spice: 0, intimacy: 0, text: {hu: "Mi a gyengéje?|édesség|sorozatok|vásárlás", en: "What is their weakness?|sweets|series|shopping"}}
+- {id: know-0014, spice: 0, intimacy: 0, text: {hu: "Hogyan készül egy útra?|listát ír|az utolsó percben pakol|más pakol helyette", en: "How do they pack?|with a list|at the last minute|someone else does it"}}
+- {id: know-0015, spice: 0, intimacy: 0, text: {hu: "Melyik évszaka a kedvenc?|nyár|ősz|tél", en: "Their favourite season?|summer|autumn|winter"}}
+- {id: know-0016, spice: 0, intimacy: 0, text: {hu: "Mit tenne, ha rossz ételt hoznak ki?|szól|megeszi csendben|más kéri helyette", en: "Wrong dish arrives. They…|speak up|eat it quietly|get someone else to say"}}
+- {id: know-0017, spice: 0, intimacy: 0, text: {hu: "Hogy telik a vasárnapja?|kirándulás|kanapé|takarítás", en: "Their Sunday is…|a hike|the sofa|cleaning"}}
+- {id: know-0018, spice: 0, intimacy: 0, text: {hu: "Mi akart lenni gyerekként?|állatorvos|énekes|űrhajós", en: "As a child they wanted to be…|a vet|a singer|an astronaut"}}

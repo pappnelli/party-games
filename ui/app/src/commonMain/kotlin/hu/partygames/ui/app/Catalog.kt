@@ -49,7 +49,7 @@ internal val Seconds = RuleText(text("Idő (másodperc)", "Time (seconds)"))
 fun gameCatalog(deck: (String) -> List<Card>): List<GameEntry<*, *, *>> =
     questionGames(deck) + quickGames(deck) + secretGames(deck) + performanceGames(deck) + writingGames(deck) +
         drawingGames(deck) +
-        musicGames(deck) + socialGames(deck) + cardGames() + tableGames(deck)
+        musicGames(deck) + socialGames(deck) + cardGames() + tableGames(deck) + passAroundGames(deck)
 
 @Suppress("LongMethod")
 private fun questionGames(deck: (String) -> List<Card>) = listOf(

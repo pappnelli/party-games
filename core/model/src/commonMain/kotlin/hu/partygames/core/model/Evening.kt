@@ -18,7 +18,8 @@ enum class AwardKind { CHAMPION, BLUFFER, ARTIST, THIRSTIEST, CLEAR_HEAD, UNLUCK
 
 data class Award(val kind: AwardKind, val names: List<String>, val value: Int)
 
-private val BluffGames = setOf("chameleon", "spy", "insider", "fake-artist", "two-truths", "alibi", "who-said-it")
+private val BluffGames =
+    setOf("chameleon", "spy", "insider", "fake-artist", "two-truths", "alibi", "who-said-it", "bluff")
 private val ArtGames = setOf("quick-sketch", "activity", "fake-artist")
 
 /** Records are kept by name, so they survive adding or removing players between games. */

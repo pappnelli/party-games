@@ -23,4 +23,5 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel)
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.compose.runtime)
+    implementation(libs.play.code.scanner)
 }

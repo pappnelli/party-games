@@ -10,6 +10,7 @@ import hu.partygames.core.net.NetJson
 import hu.partygames.core.net.RoomClient
 import hu.partygames.core.net.Seat
 import hu.partygames.core.net.joinLink
+import hu.partygames.core.net.parseJoinLink
 import hu.partygames.games.online.PromptAction
 import hu.partygames.games.online.PromptPhase
 import hu.partygames.games.online.PromptView
@@ -19,6 +20,7 @@ import io.ktor.server.engine.embeddedServer
 import io.ktor.server.netty.Netty
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertNull
 import kotlin.test.assertTrue
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
@@ -132,6 +134,10 @@ class ServerTest {
     fun theInvitationLinkPointsAtTheSameServer() {
         assertEquals("http://192.168.1.5:8080/?room=ABCD", joinLink("192.168.1.5", "ABCD"))
         assertEquals("https://example.org/?room=ABCD", joinLink("wss://example.org", "ABCD"))
+        listOf("192.168.1.5:8080", "wss://example.org").forEach {
+            assertEquals(it to "ABCD", parseJoinLink(joinLink(it, "ABCD")))
+        }
+        assertNull(parseJoinLink("https://example.org/buy?room=ABCD"))
     }
 
     @Test

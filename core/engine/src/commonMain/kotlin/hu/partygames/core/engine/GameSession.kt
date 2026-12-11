@@ -17,6 +17,9 @@ interface GameSession<A : Any, V : Any> {
     /** Players whose latest penalty crossed a water-break threshold. */
     val thirsty: StateFlow<Set<PlayerId>>
 
+    /** What one player may see, secrets of their own included. */
+    fun viewFor(player: PlayerId): V
+
     fun send(action: A)
 }
 
@@ -28,6 +31,8 @@ class LocalGameSession<S : Any, A : Any, V : Any>(
     ruleOverrides: Map<String, Int> = emptyMap(),
     ruleTexts: Map<String, String> = emptyMap(),
     seed: Long,
+    private val clock: () -> Long = { 0 },
+    facts: Map<PlayerId, Map<String, String>> = emptyMap(),
 ) : GameSession<A, V> {
     private val random = Random(seed)
     private var state: S
@@ -42,7 +47,16 @@ class LocalGameSession<S : Any, A : Any, V : Any>(
         }
         require(players.map { it.id }.toSet().size == players.size) { "Player ids must be unique" }
         state =
-            definition.setup(SetupContext(players, profile, definition.rules.resolve(ruleOverrides, ruleTexts), random))
+            definition.setup(
+                SetupContext(
+                    players,
+                    profile,
+                    definition.rules.resolve(ruleOverrides, ruleTexts),
+                    random,
+                    clock(),
+                    facts,
+                ),
+            )
     }
 
     private val _view = MutableStateFlow(definition.publicView(state))
@@ -53,12 +67,11 @@ class LocalGameSession<S : Any, A : Any, V : Any>(
     override val scoreboard: StateFlow<Scoreboard> = _scoreboard.asStateFlow()
     override val thirsty: StateFlow<Set<PlayerId>> = _thirsty.asStateFlow()
 
-    /** What one player may see, secrets of their own included. */
-    fun viewFor(player: PlayerId): V = definition.playerView(state, player)
+    override fun viewFor(player: PlayerId): V = definition.playerView(state, player)
 
     override fun send(action: A) {
         _actionLog += action
-        val transition = definition.reduce(state, action, ReduceContext(random))
+        val transition = definition.reduce(state, action, ReduceContext(random, clock()))
         state = transition.state
 
         val before = _scoreboard.value

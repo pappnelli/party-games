@@ -4,5 +4,6 @@ kotlin {
     sourceSets.commonMain.dependencies {
         api(project(":core:net"))
         api(project(":core:content"))
+        implementation(project(":core:text"))
     }
 }

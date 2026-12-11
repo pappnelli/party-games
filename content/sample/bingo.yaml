@@ -1,0 +1,25 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: bingo-0001, spice: 0, intimacy: 0, text: {hu: "Aki járt már Ázsiában", en: "Who has been to Asia"}}
+- {id: bingo-0002, spice: 0, intimacy: 0, text: {hu: "Akinek van testvére", en: "Who has a sibling"}}
+- {id: bingo-0003, spice: 0, intimacy: 0, text: {hu: "Aki játszik hangszeren", en: "Who plays an instrument"}}
+- {id: bingo-0004, spice: 0, intimacy: 0, text: {hu: "Aki három nyelven tud köszönni", en: "Who can say hello in three languages"}}
+- {id: bingo-0005, spice: 0, intimacy: 0, text: {hu: "Aki ma reggel kávézott", en: "Who had coffee this morning"}}
+- {id: bingo-0006, spice: 0, intimacy: 0, text: {hu: "Akinek van háziállata", en: "Who has a pet"}}
+- {id: bingo-0007, spice: 0, intimacy: 0, text: {hu: "Aki futott már maratont vagy félmaratont", en: "Who has run a marathon or half"}}
+- {id: bingo-0008, spice: 0, intimacy: 0, text: {hu: "Aki szereti az ananászos pizzát", en: "Who likes pineapple on pizza"}}
+- {id: bingo-0009, spice: 0, intimacy: 0, text: {hu: "Aki ugyanabban a hónapban született, mint te", en: "Who was born in your birth month"}}
+- {id: bingo-0010, spice: 0, intimacy: 0, text: {hu: "Aki szerepelt már a tévében", en: "Who has been on TV"}}
+- {id: bingo-0011, spice: 0, intimacy: 0, text: {hu: "Aki tud zsonglőrködni", en: "Who can juggle"}}
+- {id: bingo-0012, spice: 0, intimacy: 0, text: {hu: "Akinek volt már eltört csontja", en: "Who has broken a bone"}}
+- {id: bingo-0013, spice: 0, intimacy: 0, text: {hu: "Aki balkezes", en: "Who is left-handed"}}
+- {id: bingo-0014, spice: 0, intimacy: 0, text: {hu: "Aki olvasott könyvet ebben a hónapban", en: "Who read a book this month"}}
+- {id: bingo-0015, spice: 0, intimacy: 0, text: {hu: "Aki ugrott már ejtőernyővel vagy bungee-t", en: "Who has skydived or bungee jumped"}}
+- {id: bingo-0016, spice: 0, intimacy: 0, text: {hu: "Aki főzött már tíz embernek", en: "Who has cooked for ten people"}}
+- {id: bingo-0017, spice: 0, intimacy: 0, text: {hu: "Aki alszik zokniban", en: "Who sleeps in socks"}}
+- {id: bingo-0018, spice: 0, intimacy: 0, text: {hu: "Aki találkozott már hírességgel", en: "Who has met a celebrity"}}
+- {id: bingo-0019, spice: 0, intimacy: 0, text: {hu: "Aki lakott már külföldön", en: "Who has lived abroad"}}
+- {id: bingo-0020, spice: 0, intimacy: 0, text: {hu: "Aki tud fütyülni két ujjal", en: "Who can whistle with two fingers"}}
+- {id: bingo-0021, spice: 0, intimacy: 0, text: {hu: "Aki elaludt már moziban", en: "Who has fallen asleep at the cinema"}}
+- {id: bingo-0022, spice: 0, intimacy: 0, text: {hu: "Aki gyűjt valamit", en: "Who collects something"}}
+- {id: bingo-0023, spice: 0, intimacy: 0, text: {hu: "Aki fél a magasban", en: "Who is afraid of heights"}}
+- {id: bingo-0024, spice: 0, intimacy: 0, text: {hu: "Aki táncolt ezen a héten", en: "Who danced this week"}}

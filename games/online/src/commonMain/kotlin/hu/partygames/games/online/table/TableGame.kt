@@ -1,0 +1,156 @@
+package hu.partygames.games.online.table
+
+import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.engine.Effect
+import hu.partygames.core.engine.GameDefinition
+import hu.partygames.core.engine.ReduceContext
+import hu.partygames.core.engine.SetupContext
+import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.plusPoints
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+
+/** What every table game keeps; [data] is the game's own part. */
+data class TableState<D : Any>(
+    val players: List<Player>,
+    val data: D,
+    val step: String,
+    val round: Int = 1,
+    val totalRounds: Int,
+    /** What has been sent in the current step. */
+    val inputs: Map<PlayerId, List<String>> = emptyMap(),
+    /** When each of those arrived, on the server's clock. */
+    val times: Map<PlayerId, Long> = emptyMap(),
+    val scores: Map<PlayerId, Int> = emptyMap(),
+    val teamScore: Int? = null,
+    val finished: Boolean = false,
+) {
+    val ids: List<PlayerId> get() = players.map { it.id }
+
+    /** Whose turn it is when a game goes round the table. */
+    val turn: Player get() = players[(round - 1) % players.size]
+
+    fun name(id: PlayerId): String = players.first { it.id == id }.name
+
+    fun names(ids: Iterable<PlayerId>): String = ids.joinToString { name(it) }
+
+    fun plus(points: Map<PlayerId, Int>): TableState<D> =
+        copy(scores = points.entries.fold(scores) { all, (player, value) -> all.plusPoints(player, value) })
+}
+
+/** The result of a step: the new state and who has to drink. */
+fun <D : Any> TableState<D>.becomes(effects: List<Effect> = emptyList()) = Transition(this, effects)
+
+/** A game's first step: its data and the name of the step. */
+data class Opening<D : Any>(val data: D, val step: String)
+
+/**
+ * Rounds made of steps. In each step some players are asked for something; when all of them have
+ * answered (or the host stops waiting) the game resolves the step. A step that asks nobody waits for
+ * the host to move on.
+ */
+// The functions are the steps of the template; every game overrides only a few of them.
+@Suppress("TooManyFunctions")
+abstract class TableGame<D : Any> : GameDefinition<TableState<D>, TableAction, TableView> {
+    /** The game's data and number of rounds; zero rounds if no cards fit the party. */
+    protected abstract fun deal(context: SetupContext): Pair<D, Int>
+
+    /** Prepares a round: the step it starts with and what is new in the data. */
+    protected abstract fun open(state: TableState<D>, context: ReduceContext): Opening<D>
+
+    /** Who is asked for something in this step. */
+    abstract fun expected(state: TableState<D>): Set<PlayerId>
+
+    /** Everyone has answered, or the host closed the step. */
+    protected abstract fun resolve(state: TableState<D>, context: ReduceContext): Transition<TableState<D>>
+
+    /** The host moves on from a resting step: the next step of the round, or null to end the round. */
+    protected open fun proceed(state: TableState<D>, context: ReduceContext): Transition<TableState<D>>? = null
+
+    /** What [viewer] (null: the shared screen) sees; the common fields are filled in by the caller. */
+    protected abstract fun render(state: TableState<D>, viewer: PlayerId?): TableView
+
+    /** A reply that does not fit the step is ignored. */
+    protected open fun accepts(state: TableState<D>, player: PlayerId, values: List<String>): Boolean =
+        values.isNotEmpty()
+
+    /** Stores the reply and resolves the step once the last one is in. */
+    protected open fun receive(
+        state: TableState<D>,
+        send: TableAction.Send,
+        context: ReduceContext,
+    ): Transition<TableState<D>> {
+        val allowed = send.player in expected(state) && send.player !in state.inputs
+        if (!allowed || !accepts(state, send.player, send.values)) return Transition(state)
+        val at = if (send.at > 0) minOf(send.at, context.now) else context.now
+        val updated = state.copy(
+            inputs = state.inputs + (send.player to send.values),
+            times = state.times + (send.player to at),
+        )
+        return if (updated.inputs.keys.containsAll(expected(updated))) settle(updated, context) else Transition(updated)
+    }
+
+    private fun settle(state: TableState<D>, context: ReduceContext) =
+        resolve(state, context).let { Transition(fresh(state, it.state), it.effects) }
+
+    /** A new step starts with an empty table. */
+    private fun fresh(before: TableState<D>, after: TableState<D>) =
+        if (before.step == after.step) after else after.copy(inputs = emptyMap(), times = emptyMap())
+
+    private fun round(state: TableState<D>, context: ReduceContext): TableState<D> {
+        val opening = open(state, context)
+        return state.copy(data = opening.data, step = opening.step, inputs = emptyMap(), times = emptyMap())
+    }
+
+    override fun setup(context: SetupContext): TableState<D> {
+        val (data, rounds) = deal(context)
+        val state = TableState(context.players, data, step = "", totalRounds = rounds, finished = rounds == 0)
+        return if (state.finished) state else round(state, ReduceContext(context.random, context.now))
+    }
+
+    override fun reduce(state: TableState<D>, action: TableAction, context: ReduceContext): Transition<TableState<D>> {
+        if (state.finished) return Transition(state)
+        return when (action) {
+            is TableAction.Send -> receive(state, action, context)
+            TableAction.Close -> if (expected(state).isEmpty()) Transition(state) else settle(state, context)
+            TableAction.Next -> next(state, context)
+            TableAction.End -> Transition(state.copy(finished = true))
+        }
+    }
+
+    private fun next(state: TableState<D>, context: ReduceContext): Transition<TableState<D>> {
+        if (expected(state).isNotEmpty()) return Transition(state)
+        val within = proceed(state, context)
+        return when {
+            within != null -> Transition(fresh(state, within.state), within.effects)
+            state.round >= state.totalRounds -> Transition(state.copy(finished = true))
+            else -> Transition(round(state.copy(round = state.round + 1), context))
+        }
+    }
+
+    override fun publicView(state: TableState<D>) = view(state, null)
+
+    override fun playerView(state: TableState<D>, player: PlayerId) = view(state, player)
+
+    private fun view(state: TableState<D>, viewer: PlayerId?): TableView {
+        val expected = if (state.finished) emptySet() else expected(state)
+        // A finished game has nothing left to show but the scores, and may have run out of cards.
+        val own = if (state.finished) table(state) else render(state, viewer)
+        val asked = viewer != null && viewer in expected && viewer !in state.inputs
+        return own.copy(
+            round = state.round,
+            step = "${state.round}-${state.step}",
+            task = own.task.takeIf { asked },
+            secret = if (viewer == null) emptyList() else own.secret,
+            expected = expected,
+            done = state.inputs.keys,
+            scores = state.scores,
+            teamScore = state.teamScore,
+            finished = state.finished,
+        )
+    }
+
+    /** The starting point of [render]. */
+    protected fun table(state: TableState<D>, title: LocalizedText? = null, info: LocalizedText? = null) =
+        TableView(state.players, state.round, state.totalRounds, state.step, title, info)
+}

@@ -8,9 +8,18 @@ import kotlin.random.Random
 
 data class GameMeta(val id: String, val minPlayers: Int, val maxPlayers: Int)
 
-data class SetupContext(val players: List<Player>, val profile: PartyProfile, val rules: RuleSet, val random: Random)
+/** @param now milliseconds on the clock of whoever runs the game; only timing games read it. */
+data class SetupContext(
+    val players: List<Player>,
+    val profile: PartyProfile,
+    val rules: RuleSet,
+    val random: Random,
+    val now: Long = 0,
+    /** What players wrote on their profile cards: question key to answer. */
+    val facts: Map<PlayerId, Map<String, String>> = emptyMap(),
+)
 
-data class ReduceContext(val random: Random)
+data class ReduceContext(val random: Random, val now: Long = 0)
 
 sealed interface Effect {
     data class Penalize(val consequence: Consequence) : Effect

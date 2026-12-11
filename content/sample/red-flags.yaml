@@ -1,0 +1,37 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: red-0001, spice: 0, intimacy: 0, text: {hu: "a saját anyjával jár randizni", en: "brings their mum on dates"}}
+- {id: red-0002, spice: 0, intimacy: 0, text: {hu: "csak babanyelven beszél", en: "only talks in baby voice"}}
+- {id: red-0003, spice: 0, intimacy: 0, text: {hu: "a körmét a vacsoraasztalnál vágja", en: "clips nails at the dinner table"}}
+- {id: red-0004, spice: 0, intimacy: 0, text: {hu: "minden mondata „az exem is…”", en: "starts every sentence with “my ex also…”"}}
+- {id: red-0005, spice: 0, intimacy: 0, text: {hu: "sosem húzza le a vécét", en: "never flushes"}}
+- {id: red-0006, spice: 0, intimacy: 0, text: {hu: "20 görényt tart a hálószobában", en: "keeps 20 ferrets in the bedroom"}}
+- {id: red-0007, spice: 0, intimacy: 0, text: {hu: "a pincérekkel mindig gorombán beszél", en: "is always rude to waiters"}}
+- {id: red-0008, spice: 0, intimacy: 0, text: {hu: "egy hétig hordja ugyanazt a zoknit", en: "wears the same socks all week"}}
+- {id: red-0009, spice: 0, intimacy: 0, text: {hu: "titokban influenszer rólad", en: "secretly runs an account about you"}}
+- {id: red-0010, spice: 0, intimacy: 0, text: {hu: "spoilerezi a filmeket", en: "spoils every film"}}
+- {id: red-0011, spice: 0, intimacy: 0, text: {hu: "a jelszavadat „csak úgy” kéri", en: "asks for your password “just because”"}}
+- {id: red-0012, spice: 0, intimacy: 0, text: {hu: "kanállal eszi a ketchupot", en: "eats ketchup with a spoon"}}
+- {id: red-0013, spice: 0, intimacy: 0, text: {hu: "mindenhova rollerrel megy, a mosdóba is", en: "rides a scooter everywhere, even to the loo"}}
+- {id: red-0014, spice: 0, intimacy: 0, text: {hu: "hangos videókat néz a buszon", en: "watches videos on speaker on the bus"}}
+- {id: red-0015, spice: 0, intimacy: 0, text: {hu: "sosem ad borravalót", en: "never leaves a tip"}}
+- {id: red-0016, spice: 0, intimacy: 0, text: {hu: "a nevedet rendszeresen eltéveszti", en: "keeps getting your name wrong"}}
+- {id: red-0017, spice: 0, intimacy: 0, text: {hu: "babákat gyűjt, és mindnek megteríti", en: "collects dolls and sets the table for them"}}
+- {id: red-0018, spice: 0, intimacy: 0, text: {hu: "a fogkeféjét megosztja", en: "shares their toothbrush"}}
+- {id: red-0019, spice: 0, intimacy: 0, text: {hu: "három órát késik, és nem szól", en: "shows up three hours late without a word"}}
+- {id: red-0020, spice: 0, intimacy: 0, text: {hu: "csak rímekben veszekszik", en: "only argues in rhymes"}}
+- {id: red-0021, spice: 1, intimacy: 0, text: {hu: "a csalását „kísérletnek” hívja", en: "calls cheating “an experiment”"}}
+- {id: red-0022, spice: 0, intimacy: 0, text: {hu: "minden éjjel hajnalig dobol", en: "drums until dawn every night"}}
+- {id: red-0023, spice: 0, intimacy: 0, text: {hu: "a gyorskaját fotózza fél órán át", en: "photographs fast food for half an hour"}}
+- {id: red-0024, spice: 0, intimacy: 0, text: {hu: "kölcsönkér, és „elfelejti”", en: "borrows money and “forgets”"}}
+- {id: red-0025, spice: 0, intimacy: 0, text: {hu: "szerinte a Föld lapos", en: "thinks the Earth is flat"}}
+- {id: red-0026, spice: 0, intimacy: 0, text: {hu: "a lábát az öledbe teszi idegenek előtt", en: "puts bare feet on your lap in public"}}
+- {id: red-0027, spice: 0, intimacy: 0, text: {hu: "minden bulin zsonglőrködni kezd", en: "starts juggling at every party"}}
+- {id: red-0028, spice: 0, intimacy: 0, text: {hu: "a saját nevét tetováltatta a homlokára", en: "has their own name tattooed on their forehead"}}
+- {id: red-0029, spice: 0, intimacy: 0, text: {hu: "sosem mosdik, mert „az bőrkárosító”", en: "never washes because “it harms the skin”"}}
+- {id: red-0030, spice: 0, intimacy: 0, text: {hu: "egy bábun keresztül kommunikál", en: "communicates through a puppet"}}
+- {id: red-0031, spice: 0, intimacy: 0, text: {hu: "az első randin lánykérést tervez", en: "plans a proposal on the first date"}}
+- {id: red-0032, spice: 0, intimacy: 0, text: {hu: "a telefonodat éjjel átnézi", en: "goes through your phone at night"}}
+- {id: red-0033, spice: 0, intimacy: 0, text: {hu: "kutyaeledelt kóstol „kíváncsiságból”", en: "tastes dog food “out of curiosity”"}}
+- {id: red-0034, spice: 0, intimacy: 0, text: {hu: "nevet a saját viccein percekig", en: "laughs at their own jokes for minutes"}}
+- {id: red-0035, spice: 0, intimacy: 0, text: {hu: "a kuponjaihoz választ éttermet", en: "picks restaurants by coupon only"}}
+- {id: red-0036, spice: 0, intimacy: 0, text: {hu: "alvás közben telefonál", en: "makes phone calls while asleep"}}

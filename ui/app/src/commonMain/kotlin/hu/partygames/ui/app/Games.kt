@@ -38,6 +38,8 @@ class Play<A : Any, V : Any>(
     val profile: PartyProfile,
     val thirsty: Set<PlayerId>,
     val send: (A) -> Unit,
+    /** For games where some players know more than others. */
+    val viewFor: (PlayerId) -> V = { view },
 ) {
     fun t(hu: String, en: String): String = LocalizedText(hu, en)[language]
 }
@@ -76,11 +78,10 @@ class Running<A : Any, V : GameView>(
         val view by session.view.collectAsState()
         val thirsty by session.thirsty.collectAsState()
         if (view.finished) return
-        screen(
-            Play(view, language, profile, thirsty) { action ->
-                session.send(action)
-                if (finished) onFinished()
-            },
-        )
+        val send = { action: A ->
+            session.send(action)
+            if (finished) onFinished()
+        }
+        screen(Play(view, language, profile, thirsty, send, session::viewFor))
     }
 }

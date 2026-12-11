@@ -16,6 +16,8 @@ private const val MAX_DEVICES = 30
 private const val MAX_PLAYERS = 20
 private const val MAX_NAME = 20
 private const val CODE_LENGTH = 4
+private const val MAX_FACTS = 8
+private const val MAX_FACT = 40
 
 /** No vowels and no look-alikes, so a code is easy to read out and spells nothing. */
 private const val CODE_LETTERS = "BCDFGHJKLMNPQRSTVWXZ"
@@ -42,6 +44,7 @@ internal class Room(val code: String) {
     val devices = mutableListOf<Device>()
     var match: Match<*, *, *>? = null
     var nextPlayer = 0
+    val facts = mutableMapOf<PlayerId, Map<String, String>>()
     var emptySince: Long? = null
 
     /** The first connected device with players runs the room, so it survives the creator leaving. */
@@ -65,6 +68,7 @@ class Hub(private val games: List<NetGame<*, *, *>>, private val now: () -> Long
             is ClientMessage.Create -> create(from, message.seats)
             is ClientMessage.Join -> join(from, message.code, message.seats)
             is ClientMessage.Rejoin -> rejoin(from, message.code, message.token)
+            is ClientMessage.Ping -> null.also { from.push(ServerMessage.Pong(message.sent, now())) }
             else -> inRoom(from, message)
         }
         if (error != null) from.push(ServerMessage.Failed(error))
@@ -102,17 +106,25 @@ class Hub(private val games: List<NetGame<*, *, *>>, private val now: () -> Long
 
     private fun enter(from: Connection, room: Room, seats: List<Seat>): NetError? {
         val named = seats.filter { it.name.isNotBlank() }
-        val players = room.devices.sumOf { it.players.size }
-        if (room.devices.size >= MAX_DEVICES || players + named.size > MAX_PLAYERS) return NetError.ROOM_FULL
+        val seated = room.devices.sumOf { it.players.size }
+        if (room.devices.size >= MAX_DEVICES || seated + named.size > MAX_PLAYERS) return NetError.ROOM_FULL
         leave(from)
-        val device = Device(
-            UUID.randomUUID().toString(),
-            named.map { Player(PlayerId("p${room.nextPlayer++}"), it.name.trim().take(MAX_NAME), it.language) },
-        )
+        val players = named.map { seat ->
+            val player = Player(PlayerId("p${room.nextPlayer++}"), seat.name.trim().take(MAX_NAME), seat.language)
+            room.facts[player.id] = card(seat)
+            player
+        }
+        val device = Device(UUID.randomUUID().toString(), players)
         room.devices += device
         attach(from, room, device)
         return null
     }
+
+    /** What a client may tell about a player: a few short answers. */
+    private fun card(seat: Seat): Map<String, String> = seat.facts.entries.take(MAX_FACTS)
+        .map { it.key to it.value.trim().replace('|', '/').take(MAX_FACT) }
+        .filter { it.second.isNotEmpty() }
+        .toMap()
 
     private fun rejoin(from: Connection, code: String, token: String): NetError? {
         val room = rooms[code]
@@ -167,7 +179,8 @@ class Hub(private val games: List<NetGame<*, *, *>>, private val now: () -> Long
             players.size !in limits.minPlayers..limits.maxPlayers -> NetError.WRONG_PLAYER_COUNT
 
             else -> {
-                val match = Match(game, players, message.profile, message.rules)
+                val facts = room.facts.filterKeys { id -> players.any { it.id == id } }
+                val match = Match(game, players, message.profile, message.rules, facts, now)
                 if (match.playable) room.match = match
                 if (match.playable) null else NetError.NO_CARDS
             }

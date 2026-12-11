@@ -1,0 +1,19 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: ten-0001, spice: 0, intimacy: 0, text: {hu: "csak harmadik személyben beszél magáról", en: "only talks about themselves in the third person"}}
+- {id: ten-0002, spice: 0, intimacy: 0, text: {hu: "minden ételre majonézt tesz", en: "puts mayonnaise on everything"}}
+- {id: ten-0003, spice: 0, intimacy: 0, text: {hu: "még mindig a szüleivel alszik viharban", en: "still sleeps with their parents during storms"}}
+- {id: ten-0004, spice: 0, intimacy: 0, text: {hu: "sosem néz a szemedbe", en: "never looks you in the eye"}}
+- {id: ten-0005, spice: 0, intimacy: 0, text: {hu: "mindenhova viszi a plüssmaciját", en: "takes a teddy bear everywhere"}}
+- {id: ten-0006, spice: 0, intimacy: 0, text: {hu: "a filmek alatt végig kérdez", en: "asks questions all through films"}}
+- {id: ten-0007, spice: 0, intimacy: 0, text: {hu: "szívószállal eszi a levest", en: "eats soup through a straw"}}
+- {id: ten-0008, spice: 0, intimacy: 0, text: {hu: "úgy nevet, mint egy fóka", en: "laughs like a seal"}}
+- {id: ten-0009, spice: 0, intimacy: 0, text: {hu: "minden mondata végén kacsint", en: "winks after every sentence"}}
+- {id: ten-0010, spice: 0, intimacy: 0, text: {hu: "mezítláb jár a boltba", en: "goes shopping barefoot"}}
+- {id: ten-0011, spice: 0, intimacy: 0, text: {hu: "sosem tölti fel a telefonját", en: "never charges their phone"}}
+- {id: ten-0012, spice: 0, intimacy: 0, text: {hu: "karaokézik, ha ideges", en: "sings karaoke when nervous"}}
+- {id: ten-0013, spice: 0, intimacy: 0, text: {hu: "a macskájával egyezteti a döntéseit", en: "consults the cat on every decision"}}
+- {id: ten-0014, spice: 0, intimacy: 0, text: {hu: "hangosan olvassa a feliratokat", en: "reads subtitles out loud"}}
+- {id: ten-0015, spice: 0, intimacy: 0, text: {hu: "bármit megkóstol a földről", en: "eats anything off the floor"}}
+- {id: ten-0016, spice: 0, intimacy: 0, text: {hu: "csak vonattal hajlandó utazni", en: "will only travel by train"}}
+- {id: ten-0017, spice: 0, intimacy: 0, text: {hu: "a pizzát késsel-villával eszi", en: "eats pizza with a knife and fork"}}
+- {id: ten-0018, spice: 0, intimacy: 0, text: {hu: "éjjel háromkor porszívózik", en: "hoovers at 3 a.m."}}
