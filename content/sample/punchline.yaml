@@ -1,0 +1,21 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: punch-0001, spice: 0, intimacy: 0, text: {hu: "A legrosszabb mondat egy első randin:", en: "The worst line on a first date:"}}
+- {id: punch-0002, spice: 0, intimacy: 0, text: {hu: "Új ízű chips, amit senki nem kért:", en: "A new crisp flavour nobody asked for:"}}
+- {id: punch-0003, spice: 0, intimacy: 0, text: {hu: "Mit mond a macskád, amikor nem vagy otthon?", en: "What does your cat say when you are out?"}}
+- {id: punch-0004, spice: 0, intimacy: 0, text: {hu: "A legfurcsább ok, amiért elkésel:", en: "The strangest reason for being late:"}}
+- {id: punch-0005, spice: 0, intimacy: 0, text: {hu: "Egy önsegítő könyv címe, amit nem vennél meg:", en: "A self-help book you would never buy:"}}
+- {id: punch-0006, spice: 0, intimacy: 0, text: {hu: "A nagyi titkos hobbija:", en: "Grandma's secret hobby:"}}
+- {id: punch-0007, spice: 0, intimacy: 0, text: {hu: "Amit egy pilótától nem akarsz hallani:", en: "Something you never want to hear from a pilot:"}}
+- {id: punch-0008, spice: 0, intimacy: 0, text: {hu: "Az új olimpiai sportág:", en: "The newest Olympic sport:"}}
+- {id: punch-0009, spice: 0, intimacy: 0, text: {hu: "A legrosszabb ajándék egy esküvőre:", en: "The worst wedding present:"}}
+- {id: punch-0010, spice: 0, intimacy: 0, text: {hu: "Egy űrlény első kérdése:", en: "An alien's first question:"}}
+- {id: punch-0011, spice: 0, intimacy: 0, text: {hu: "Mi van tényleg a főnök fiókjában?", en: "What is really in the boss's drawer?"}}
+- {id: punch-0012, spice: 0, intimacy: 0, text: {hu: "A világ legunalmasabb szuperhősének képessége:", en: "The power of the world's dullest superhero:"}}
+- {id: punch-0013, spice: 0, intimacy: 0, text: {hu: "Egy reklámszlogen a hétfőhöz:", en: "An advertising slogan for Mondays:"}}
+- {id: punch-0014, spice: 0, intimacy: 0, text: {hu: "Amit a hűtőd gondol rólad:", en: "What your fridge thinks of you:"}}
+- {id: punch-0015, spice: 0, intimacy: 0, text: {hu: "A következő nagy diétatrend:", en: "The next big diet craze:"}}
+- {id: punch-0016, spice: 0, intimacy: 0, text: {hu: "Mit kiáltanál egy könyvtárban?", en: "What would you shout in a library?"}}
+- {id: punch-0017, spice: 0, intimacy: 0, text: {hu: "Egy rossz név egy kutyaszalonnak:", en: "A bad name for a dog salon:"}}
+- {id: punch-0018, spice: 0, intimacy: 0, text: {hu: "Mivel kezdődne a saját horrorfilmed?", en: "How would your own horror film begin?"}}
+- {id: punch-0019, spice: 0, intimacy: 0, text: {hu: "Az utolsó dolog, amit a navigációtól hallani akarsz:", en: "The last thing you want your satnav to say:"}}
+- {id: punch-0020, spice: 0, intimacy: 0, text: {hu: "Miért tiltottak ki az állatkertből?", en: "Why were you banned from the zoo?"}}

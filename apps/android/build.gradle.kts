@@ -19,6 +19,7 @@ android {
 dependencies {
     implementation(project(":ui:app"))
     implementation(libs.androidx.activity.compose)
+    implementation(libs.ktor.client.okhttp)
     implementation(libs.androidx.lifecycle.viewmodel)
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.compose.runtime)

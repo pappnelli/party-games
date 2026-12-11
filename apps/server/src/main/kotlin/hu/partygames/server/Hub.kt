@@ -1,0 +1,193 @@
+package hu.partygames.server
+
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+import hu.partygames.core.net.ClientMessage
+import hu.partygames.core.net.Member
+import hu.partygames.core.net.NetError
+import hu.partygames.core.net.NetGame
+import hu.partygames.core.net.Seat
+import hu.partygames.core.net.ServerMessage
+import java.security.SecureRandom
+import java.util.UUID
+
+private const val MAX_ROOMS = 200
+private const val MAX_DEVICES = 30
+private const val MAX_PLAYERS = 20
+private const val MAX_NAME = 20
+private const val CODE_LENGTH = 4
+
+/** No vowels and no look-alikes, so a code is easy to read out and spells nothing. */
+private const val CODE_LETTERS = "BCDFGHJKLMNPQRSTVWXZ"
+
+/** How long an empty room waits for somebody to come back. */
+private const val IDLE_MILLIS = 60 * 60 * 1000L
+
+/** One connection of one device. */
+class Connection internal constructor(private val hub: Hub, internal val push: (ServerMessage) -> Unit) {
+    internal var room: Room? = null
+    internal var device: Device? = null
+
+    fun receive(message: ClientMessage) = hub.handle(this, message)
+
+    fun close() = hub.closed(this)
+}
+
+internal class Device(val token: String, val players: List<Player>) {
+    var connection: Connection? = null
+    val seats: Set<PlayerId> get() = players.map { it.id }.toSet()
+}
+
+internal class Room(val code: String) {
+    val devices = mutableListOf<Device>()
+    var match: Match<*, *, *>? = null
+    var nextPlayer = 0
+    var emptySince: Long? = null
+
+    /** The first connected device with players runs the room, so it survives the creator leaving. */
+    val host: Device?
+        get() = devices.firstOrNull { it.connection != null && it.players.isNotEmpty() }
+            ?: devices.firstOrNull { it.connection != null }
+}
+
+/** All rooms, in memory. Every entry point is synchronised; each message is tiny work. */
+// One small function per message kind; they share the room map and its lock.
+@Suppress("TooManyFunctions")
+class Hub(private val games: List<NetGame<*, *, *>>, private val now: () -> Long = System::currentTimeMillis) {
+    private val rooms = mutableMapOf<String, Room>()
+    private val random = SecureRandom()
+
+    fun connect(push: (ServerMessage) -> Unit) = Connection(this, push)
+
+    @Synchronized
+    internal fun handle(from: Connection, message: ClientMessage) {
+        val error = when (message) {
+            is ClientMessage.Create -> create(from, message.seats)
+            is ClientMessage.Join -> join(from, message.code, message.seats)
+            is ClientMessage.Rejoin -> rejoin(from, message.code, message.token)
+            else -> inRoom(from, message)
+        }
+        if (error != null) from.push(ServerMessage.Failed(error))
+    }
+
+    private fun create(from: Connection, seats: List<Seat>): NetError? {
+        rooms.values.removeAll { room -> room.emptySince?.let { now() - it > IDLE_MILLIS } == true }
+        if (rooms.size >= MAX_ROOMS) return NetError.ROOM_FULL
+        val room = Room(generateSequence { newCode() }.first { it !in rooms })
+        rooms[room.code] = room
+        return enter(from, room, seats)
+    }
+
+    private fun newCode() = (1..CODE_LENGTH).map { CODE_LETTERS[random.nextInt(CODE_LETTERS.length)] }.joinToString("")
+
+    private fun join(from: Connection, code: String, seats: List<Seat>): NetError? {
+        val room = rooms[code.trim().uppercase()] ?: return NetError.NO_SUCH_ROOM
+        return enter(from, room, seats)
+    }
+
+    private fun enter(from: Connection, room: Room, seats: List<Seat>): NetError? {
+        val named = seats.filter { it.name.isNotBlank() }
+        val players = room.devices.sumOf { it.players.size }
+        if (room.devices.size >= MAX_DEVICES || players + named.size > MAX_PLAYERS) return NetError.ROOM_FULL
+        leave(from)
+        val device = Device(
+            UUID.randomUUID().toString(),
+            named.map { Player(PlayerId("p${room.nextPlayer++}"), it.name.trim().take(MAX_NAME), it.language) },
+        )
+        room.devices += device
+        attach(from, room, device)
+        return null
+    }
+
+    private fun rejoin(from: Connection, code: String, token: String): NetError? {
+        val room = rooms[code]
+        val device = room?.devices?.firstOrNull { it.token == token }
+        if (room == null || device == null) return NetError.NO_SUCH_ROOM
+        device.connection?.room = null
+        attach(from, room, device)
+        return null
+    }
+
+    private fun attach(from: Connection, room: Room, device: Device) {
+        from.room = room
+        from.device = device
+        device.connection = from
+        room.emptySince = null
+        from.push(ServerMessage.Welcome(room.code, device.token, device.players.map { it.id }))
+        publish(room)
+    }
+
+    private fun inRoom(from: Connection, message: ClientMessage): NetError? {
+        val room = from.room
+        val device = from.device
+        if (room == null || device == null) return NetError.NOT_ALLOWED
+        val host = room.host === device
+        val error = when {
+            message is ClientMessage.Leave -> null.also { leave(from) }
+            message is ClientMessage.Act -> act(room, device, message, host)
+            !host -> NetError.NOT_ALLOWED
+            message is ClientMessage.Start -> start(room, message)
+            else -> null.also { room.match = null }
+        }
+        if (error == null) publish(room)
+        return error
+    }
+
+    private fun act(room: Room, device: Device, message: ClientMessage.Act, host: Boolean): NetError? {
+        val match = room.match ?: return NetError.NOT_ALLOWED
+        return try {
+            if (match.act(message.action, device.seats, host)) null else NetError.NOT_ALLOWED
+        } catch (@Suppress("SwallowedException") e: IllegalArgumentException) {
+            NetError.BAD_MESSAGE
+        }
+    }
+
+    private fun start(room: Room, message: ClientMessage.Start): NetError? {
+        val game = games.firstOrNull { it.id == message.game }
+        val players = room.devices.flatMap { it.players }
+        val limits = game?.definition?.meta
+        return when {
+            game == null || limits == null -> NetError.BAD_MESSAGE
+
+            players.size !in limits.minPlayers..limits.maxPlayers -> NetError.WRONG_PLAYER_COUNT
+
+            else -> {
+                val match = Match(game, players, message.profile, message.rules)
+                if (match.playable) room.match = match
+                if (match.playable) null else NetError.NO_CARDS
+            }
+        }
+    }
+
+    /** Leaving on purpose gives up the seats, unless a running game still counts on them. */
+    private fun leave(from: Connection) {
+        val room = from.room ?: return
+        val device = from.device ?: return
+        from.room = null
+        from.device = null
+        device.connection = null
+        if (room.match == null) room.devices -= device
+        if (room.devices.none { it.connection != null }) room.emptySince = now()
+    }
+
+    @Synchronized
+    internal fun closed(from: Connection) {
+        val room = from.room ?: return
+        from.device?.connection = null
+        from.room = null
+        if (room.devices.none { it.connection != null }) room.emptySince = now()
+        publish(room)
+    }
+
+    private fun publish(room: Room) {
+        val members = room.devices.flatMap { device ->
+            device.players.map { Member(it, device.connection != null) }
+        }
+        val host = room.host
+        room.devices.forEach { device ->
+            device.connection?.push?.invoke(
+                ServerMessage.Room(members, device === host, room.match?.snapshot(device.seats)),
+            )
+        }
+    }
+}

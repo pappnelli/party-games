@@ -40,6 +40,7 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
                     Screen.AWARDS -> AwardsScreen(controller)
                     Screen.CHAOS -> ChaosScreen(controller)
                     Screen.MIX -> MixScreen(controller)
+                    Screen.ONLINE -> OnlineScreen(controller)
                 }
             }
         }

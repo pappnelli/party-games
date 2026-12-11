@@ -81,6 +81,10 @@ internal fun EveningButtons(controller: AppController) {
 
     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         AssistChip(
+            onClick = { controller.goTo(Screen.ONLINE) },
+            label = { Text("📡 ${t("Több telefon", "Several phones")}") },
+        )
+        AssistChip(
             onClick = { needNames = !controller.offerMix() },
             label = { Text("🎲 ${t("Buli-mix", "Party mix")}") },
         )

@@ -1,0 +1,17 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: herd-0001, spice: 0, intimacy: 0, text: {hu: "Mondj egy pizzafeltétet!", en: "Name a pizza topping!"}}
+- {id: herd-0002, spice: 0, intimacy: 0, text: {hu: "Mondj egy színt!", en: "Name a colour!"}}
+- {id: herd-0003, spice: 0, intimacy: 0, text: {hu: "Mondj egy állatot a farmon!", en: "Name a farm animal!"}}
+- {id: herd-0004, spice: 0, intimacy: 0, text: {hu: "Hova mész nyaralni?", en: "Where do you go on holiday?"}}
+- {id: herd-0005, spice: 0, intimacy: 0, text: {hu: "Mondj egy gyümölcsöt!", en: "Name a fruit!"}}
+- {id: herd-0006, spice: 0, intimacy: 0, text: {hu: "Mi van minden konyhában?", en: "What is in every kitchen?"}}
+- {id: herd-0007, spice: 0, intimacy: 0, text: {hu: "Mondj egy labdás sportot!", en: "Name a ball sport!"}}
+- {id: herd-0008, spice: 0, intimacy: 0, text: {hu: "Mi az első, amit reggel csinálsz?", en: "What is the first thing you do in the morning?"}}
+- {id: herd-0009, spice: 0, intimacy: 0, text: {hu: "Mondj egy európai fővárost!", en: "Name a European capital!"}}
+- {id: herd-0010, spice: 0, intimacy: 0, text: {hu: "Mondj egy hangszert!", en: "Name an instrument!"}}
+- {id: herd-0011, spice: 0, intimacy: 0, text: {hu: "Mit viszel egy házibuliba?", en: "What do you bring to a house party?"}}
+- {id: herd-0012, spice: 0, intimacy: 0, text: {hu: "Mondj egy fagyiízt!", en: "Name an ice cream flavour!"}}
+- {id: herd-0013, spice: 0, intimacy: 0, text: {hu: "Mi a legijesztőbb állat?", en: "What is the scariest animal?"}}
+- {id: herd-0014, spice: 0, intimacy: 0, text: {hu: "Mondj egy ünnepet!", en: "Name a holiday!"}}
+- {id: herd-0015, spice: 0, intimacy: 0, text: {hu: "Mondj egy márkát, amit mindenki ismer!", en: "Name a brand everyone knows!"}}
+- {id: herd-0016, spice: 0, intimacy: 0, text: {hu: "Mit felejtenek otthon a leggyakrabban?", en: "What do people forget at home most often?"}}

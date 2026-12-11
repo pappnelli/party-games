@@ -1,0 +1,44 @@
+package hu.partygames.ui.app
+
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import hu.partygames.core.model.Language
+import hu.partygames.core.net.ClientMessage
+import hu.partygames.core.net.NetJson
+import hu.partygames.core.net.RoomClient
+import hu.partygames.core.net.Seat
+import hu.partygames.games.online.PromptAction
+import kotlinx.coroutines.MainScope
+
+/** Playing over several phones: what was typed into the join form, and the connection. */
+@Stable
+class Online(deviceLanguage: Language) {
+    var address by mutableStateOf("")
+    var code by mutableStateOf("")
+
+    /** The people who share this phone. */
+    val seats = mutableStateListOf(PlayerDraft(language = deviceLanguage))
+
+    // Created on first use, so a phone that never goes online never touches the network stack.
+    val client: RoomClient by lazy { RoomClient(MainScope()) }
+
+    val named: List<Seat> get() = seats.filter { it.name.isNotBlank() }.map { Seat(it.name.trim(), it.language) }
+
+    fun create() = client.connect(address, ClientMessage.Create(named))
+
+    fun join() = client.connect(address, ClientMessage.Join(code, named))
+
+    /** A device with no players shows only what everybody may see, e.g. on a TV. */
+    fun watch() = client.connect(address, ClientMessage.Join(code, emptyList()))
+
+    fun act(action: PromptAction) =
+        client.send(ClientMessage.Act(NetJson.encodeToJsonElement(PromptAction.serializer(), action)))
+
+    fun leave() {
+        client.send(ClientMessage.Leave)
+        client.disconnect()
+    }
+}

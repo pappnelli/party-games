@@ -16,7 +16,7 @@ import hu.partygames.core.model.SavedSetup
 import hu.partygames.core.model.plusGame
 import kotlin.random.Random
 
-enum class Screen { HOME, PARTY, GAME_SETUP, PLAYING, RESULTS, AWARDS, CHAOS, MIX }
+enum class Screen { HOME, PARTY, GAME_SETUP, PLAYING, RESULTS, AWARDS, CHAOS, MIX, ONLINE }
 
 data class PlayerDraft(val name: String = "", val language: Language)
 
@@ -44,6 +44,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     val evening = Evening()
 
     var bilingual by mutableStateOf(true)
+    val online = Online(deviceLanguage)
 
     private var sideId = ""
 
@@ -68,6 +69,8 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         night = evening.night,
         chaosOn = chaos.on,
         bilingual = bilingual,
+        serverAddress = online.address,
+        onlineSeats = online.seats.map { SavedPlayer(it.name, it.language) },
         ownChaos = chaos.own.toList(),
     )
 
@@ -78,6 +81,11 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         evening.night = saved.night
         chaos.on = saved.chaosOn
         bilingual = saved.bilingual
+        online.address = saved.serverAddress
+        if (saved.onlineSeats.isNotEmpty()) {
+            online.seats.clear()
+            online.seats.addAll(saved.onlineSeats.map { PlayerDraft(it.name, it.language) })
+        }
         chaos.own.clear()
         chaos.own.addAll(saved.ownChaos)
         if (saved.players.size >= 2) {

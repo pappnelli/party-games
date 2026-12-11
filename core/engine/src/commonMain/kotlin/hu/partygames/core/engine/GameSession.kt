@@ -53,6 +53,9 @@ class LocalGameSession<S : Any, A : Any, V : Any>(
     override val scoreboard: StateFlow<Scoreboard> = _scoreboard.asStateFlow()
     override val thirsty: StateFlow<Set<PlayerId>> = _thirsty.asStateFlow()
 
+    /** What one player may see, secrets of their own included. */
+    fun viewFor(player: PlayerId): V = definition.playerView(state, player)
+
     override fun send(action: A) {
         _actionLog += action
         val transition = definition.reduce(state, action, ReduceContext(random))

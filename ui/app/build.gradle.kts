@@ -9,6 +9,7 @@ kotlin {
         api(project(":games:cards"))
         api(project(":games:writing"))
         api(project(":games:drawing"))
+        api(project(":games:online"))
         implementation(project(":ui:designsystem"))
         implementation(project(":core:text"))
     }

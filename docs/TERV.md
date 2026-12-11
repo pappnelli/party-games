@@ -24,13 +24,13 @@
 
 ---
 
-### Állapot: 1b fázis (2026-12-11)
+### Állapot: 2a fázis (2026-12-11)
 Kód: `%USERPROFILE%\party-games` (GitHub: github.com/pappnelli/party-games).
-- ✅ 0. fázis kész, valódi telefonon is kipróbálva.
-- ✅ 1a: 14 játék, szerkeszthető házi szabályokkal.
-- ✅ 1b: további 18 játék (összesen 32), szabálykártyák, 45 perces buli-mix saját pontállással, díjátadó megosztható képpel, kétnyelvű közös képernyő (kikapcsolható), Királykupa „mini-játék" lapszabály, nagyobb paklik.
-- ⏳ Hátravan az 1a-ból: Firebase-béta; a Homlokra! döntés és a Bomba hang/rezgés kipróbálása valódi telefonon.
-- ⏳ Hátravan az 1b-ből: végigjátszás valódi társasággal (emulátoron a legtöbb játék csak elindítva volt). A későbbre hagyott részletek a PARKOLO.md-ben.
+- ✅ 0., 1a. és 1b. fázis: 32 egytelefonos játék. Nyitott részletek a PARKOLO.md-ben.
+- ✅ 2a: Ktor szerver, szobák, csatlakozás kóddal az appból, több játékos egy telefonon, kijelző (TV) mód, újracsatlakozás; Poénpárbaj, Blöffölő, Csordaszellem. A szerver a laptopon fut (`server.cmd`).
+- ⏳ 2b: webes kliens (böngészős csatlakozás és TV-nézet), QR-kód.
+- ⏳ 2c: további játékok (Fekete humor, Egyetlen szó, Vörös zászló, Tízes de…, Árnyalat, Ismerkedős bingó, Ki ismer jobban?, Ország-város, Bulikvíz), az 1. fázis játékainak több telefonos változatai, órajel-szinkron.
+- ⏳ 2d: felhős telepítés, v1.0.
 
 ---
 

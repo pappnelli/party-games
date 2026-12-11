@@ -1,0 +1,17 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: bluff-0001, spice: 0, intimacy: 0, text: {hu: "Hány szíve van a polipnak?|három", en: "How many hearts does an octopus have?|three"}}
+- {id: bluff-0002, spice: 0, intimacy: 0, text: {hu: "Melyik gyümölcs magjai vannak kívül?|eper", en: "Which fruit wears its seeds on the outside?|strawberry"}}
+- {id: bluff-0003, spice: 0, intimacy: 0, text: {hu: "Mi Ausztrália fővárosa?|Canberra", en: "What is the capital of Australia?|Canberra"}}
+- {id: bluff-0004, spice: 0, intimacy: 0, text: {hu: "Melyik állat ürüléke kocka alakú?|vombat", en: "Which animal has cube-shaped droppings?|wombat"}}
+- {id: bluff-0005, spice: 0, intimacy: 0, text: {hu: "Hány csontja van egy felnőtt embernek?|206", en: "How many bones does an adult human have?|206"}}
+- {id: bluff-0006, spice: 0, intimacy: 0, text: {hu: "Melyik bolygón hosszabb egy nap, mint egy év?|Vénusz", en: "On which planet is a day longer than a year?|Venus"}}
+- {id: bluff-0007, spice: 0, intimacy: 0, text: {hu: "Milyen színű a jegesmedve bőre?|fekete", en: "What colour is a polar bear's skin?|black"}}
+- {id: bluff-0008, spice: 0, intimacy: 0, text: {hu: "Ki festette a Mona Lisát?|Leonardo da Vinci", en: "Who painted the Mona Lisa?|Leonardo da Vinci"}}
+- {id: bluff-0009, spice: 0, intimacy: 0, text: {hu: "Ki találta fel a modern golyóstollat?|Bíró László", en: "Who invented the modern ballpoint pen?|László Bíró"}}
+- {id: bluff-0010, spice: 0, intimacy: 0, text: {hu: "Melyik országban van a legtöbb piramis?|Szudán", en: "Which country has the most pyramids?|Sudan"}}
+- {id: bluff-0011, spice: 0, intimacy: 0, text: {hu: "Mi a Föld legnagyobb sivataga?|Antarktisz", en: "What is the largest desert on Earth?|Antarctica"}}
+- {id: bluff-0012, spice: 0, intimacy: 0, text: {hu: "Hány évig tartott a százéves háború?|116", en: "How many years did the Hundred Years' War last?|116"}}
+- {id: bluff-0013, spice: 0, intimacy: 0, text: {hu: "Melyik emlős tud valóban repülni?|denevér", en: "Which mammal can truly fly?|bat"}}
+- {id: bluff-0014, spice: 0, intimacy: 0, text: {hu: "Mi a leghosszabb csont az emberi testben?|combcsont", en: "What is the longest bone in the human body?|femur"}}
+- {id: bluff-0015, spice: 0, intimacy: 0, text: {hu: "Hány billentyűje van egy zongorának?|88", en: "How many keys does a piano have?|88"}}
+- {id: bluff-0016, spice: 0, intimacy: 0, text: {hu: "Melyik évben járt először ember a Holdon?|1969", en: "In which year did people first walk on the Moon?|1969"}}

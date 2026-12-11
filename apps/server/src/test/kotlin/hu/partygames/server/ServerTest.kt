@@ -1,0 +1,121 @@
+package hu.partygames.server
+
+import hu.partygames.core.model.Language
+import hu.partygames.core.model.PartyProfile
+import hu.partygames.core.model.PlayerId
+import hu.partygames.core.net.ClientMessage
+import hu.partygames.core.net.ClientState
+import hu.partygames.core.net.NetError
+import hu.partygames.core.net.NetJson
+import hu.partygames.core.net.RoomClient
+import hu.partygames.core.net.Seat
+import hu.partygames.games.online.PromptAction
+import hu.partygames.games.online.PromptPhase
+import hu.partygames.games.online.PromptView
+import io.ktor.client.HttpClient
+import io.ktor.client.engine.cio.CIO
+import io.ktor.server.engine.embeddedServer
+import io.ktor.server.netty.Netty
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertTrue
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeout
+
+/** A real server and real clients over a local socket: the same path a phone takes. */
+class ServerTest {
+    private class Party(val address: String, val scope: CoroutineScope) {
+        fun device() = RoomClient(scope, HttpClient(CIO))
+    }
+
+    private fun party(test: suspend Party.() -> Unit) = runBlocking {
+        val server = embeddedServer(Netty, port = 0, host = "127.0.0.1") { partyServer() }.start()
+        val scope = CoroutineScope(coroutineContext + Job())
+        try {
+            val port = server.engine.resolvedConnectors().first().port
+            withTimeout(30_000) { Party("127.0.0.1:$port", scope).test() }
+        } finally {
+            scope.cancel()
+            server.stop(0, 0)
+        }
+    }
+
+    private fun seat(name: String) = Seat(name, Language.EN)
+
+    private suspend fun RoomClient.await(condition: (ClientState) -> Boolean) = state.first(condition)
+
+    private fun ClientState.view(): PromptView? =
+        room?.game?.let { NetJson.decodeFromJsonElement(PromptView.serializer(), it.shared) }
+
+    private fun RoomClient.answer(player: PlayerId, text: String) = send(
+        ClientMessage.Act(
+            NetJson.encodeToJsonElement(PromptAction.serializer(), PromptAction.Answer(player, text)),
+        ),
+    )
+
+    @Test
+    fun aMixedRoomPlaysARound() = party {
+        // A phone with one player, a shared phone with two, and a big screen with none.
+        val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")))) }
+        val code = host.await { it.welcome != null }.welcome!!.code
+        val shared = device().apply { connect(address, ClientMessage.Join(code, listOf(seat("Bob"), seat("Cid")))) }
+        shared.await { it.welcome != null }
+        val screen = device().apply { connect(address, ClientMessage.Join(code.lowercase(), emptyList())) }
+        screen.await { it.room != null }
+        host.await { it.room?.members?.size == 3 }
+
+        host.send(ClientMessage.Start("punchline", PartyProfile()))
+        val mine = host.await { it.view() != null }.welcome!!.seats.single()
+        val theirs = shared.await { it.view() != null }.welcome!!.seats
+
+        host.answer(mine, "first")
+        theirs.forEachIndexed { index, player -> shared.answer(player, "answer $index") }
+
+        val voting = screen.await { it.view()?.phase == PromptPhase.VOTE }
+        assertEquals(3, voting.view()!!.options.size)
+        assertTrue(voting.view()!!.options.all { it.authors.isEmpty() && !it.mine })
+        assertTrue(voting.room!!.game!!.seats.isEmpty())
+    }
+
+    @Test
+    fun nobodyCanPlayForSomebodyElse() = party {
+        val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")))) }
+        val code = host.await { it.welcome != null }.welcome!!.code
+        val guest = device().apply { connect(address, ClientMessage.Join(code, listOf(seat("Bob"), seat("Cid")))) }
+        val ann = host.await { it.room?.members?.size == 3 }.welcome!!.seats.single()
+
+        guest.await { it.room != null }
+        guest.send(ClientMessage.Start("herd", PartyProfile()))
+        assertEquals(NetError.NOT_ALLOWED, guest.await { it.error != null }.error)
+
+        host.send(ClientMessage.Start("herd", PartyProfile()))
+        guest.await { it.view() != null }
+        guest.answer(ann, "forged")
+        assertEquals(NetError.NOT_ALLOWED, guest.await { it.error != null }.error)
+        assertTrue(host.await { it.view() != null }.view()!!.answered.isEmpty())
+    }
+
+    @Test
+    fun aReturningDeviceGetsItsSeatBack() = party {
+        val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")))) }
+        val code = host.await { it.welcome != null }.welcome!!.code
+        val guest = device().apply { connect(address, ClientMessage.Join(code, listOf(seat("Bob")))) }
+        val bob = guest.await { it.welcome != null }.welcome!!
+        guest.disconnect()
+        host.await { state -> state.room?.members?.any { !it.connected } == true }
+
+        val back = device().apply { connect(address, ClientMessage.Rejoin(code, bob.token)) }
+        assertEquals(bob.seats, back.await { it.welcome != null }.welcome!!.seats)
+        host.await { state -> state.room?.members?.all { it.connected } == true }
+    }
+
+    @Test
+    fun anUnknownRoomIsRefused() = party {
+        val lost = device().apply { connect(address, ClientMessage.Join("NOPE", listOf(seat("Ann")))) }
+        assertEquals(NetError.NO_SUCH_ROOM, lost.await { it.error != null }.error)
+    }
+}

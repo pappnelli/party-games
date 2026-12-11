@@ -1,0 +1,85 @@
+package hu.partygames.core.net
+
+import hu.partygames.core.model.Language
+import hu.partygames.core.model.PartyProfile
+import hu.partygames.core.model.Player
+import hu.partygames.core.model.PlayerId
+import hu.partygames.core.model.Scoreboard
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonElement
+
+/** The one JSON setup both ends use. */
+val NetJson = Json { ignoreUnknownKeys = true }
+
+const val DEFAULT_PORT = 8080
+
+/** A person at a device. One device may seat several (they pass it around) or none (a big screen). */
+@Serializable
+data class Seat(val name: String, val language: Language)
+
+@Serializable
+sealed interface ClientMessage {
+    @Serializable
+    @SerialName("create")
+    data class Create(val seats: List<Seat>) : ClientMessage
+
+    @Serializable
+    @SerialName("join")
+    data class Join(val code: String, val seats: List<Seat>) : ClientMessage
+
+    /** Takes back the same seats after the connection dropped. */
+    @Serializable
+    @SerialName("rejoin")
+    data class Rejoin(val code: String, val token: String) : ClientMessage
+
+    @Serializable
+    @SerialName("start")
+    data class Start(val game: String, val profile: PartyProfile, val rules: Map<String, Int> = emptyMap()) :
+        ClientMessage
+
+    @Serializable
+    @SerialName("act")
+    data class Act(val action: JsonElement) : ClientMessage
+
+    /** Back to the lobby. */
+    @Serializable
+    @SerialName("endGame")
+    data object EndGame : ClientMessage
+
+    @Serializable
+    @SerialName("leave")
+    data object Leave : ClientMessage
+}
+
+@Serializable
+data class Member(val player: Player, val connected: Boolean)
+
+/** What one device may know about the running game. */
+@Serializable
+data class GameSnapshot(
+    val game: String,
+    val shared: JsonElement,
+    /** A private view for every seat of this device. */
+    val seats: Map<PlayerId, JsonElement>,
+    val board: Scoreboard,
+)
+
+enum class NetError { NO_SUCH_ROOM, ROOM_FULL, NOT_ALLOWED, WRONG_PLAYER_COUNT, NO_CARDS, BAD_MESSAGE }
+
+@Serializable
+sealed interface ServerMessage {
+    @Serializable
+    @SerialName("welcome")
+    data class Welcome(val code: String, val token: String, val seats: List<PlayerId>) : ServerMessage
+
+    /** The whole state of the room, sent after every change, so a late or returning device needs nothing else. */
+    @Serializable
+    @SerialName("room")
+    data class Room(val members: List<Member>, val host: Boolean, val game: GameSnapshot? = null) : ServerMessage
+
+    @Serializable
+    @SerialName("failed")
+    data class Failed(val reason: NetError) : ServerMessage
+}
