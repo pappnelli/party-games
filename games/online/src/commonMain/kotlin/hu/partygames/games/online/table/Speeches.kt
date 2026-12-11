@@ -195,6 +195,7 @@ class LifeboatNet(private val cards: List<Card>) : TableGame<BoatData>() {
             state.step == "vote" -> view.copy(
                 info = text("Kit mentesz meg?", "Who do you save?"),
                 task = viewer?.let { voter -> Task.Pick(others(state, voter).map { line(state, it).text }) },
+                board = state.ids.map { line(state, it) },
             )
 
             else -> view.copy(

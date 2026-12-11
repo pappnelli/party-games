@@ -14,6 +14,7 @@ import android.media.AudioManager
 import android.media.ToneGenerator
 import android.os.VibrationEffect
 import android.os.Vibrator
+import android.widget.Toast
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.core.content.FileProvider
@@ -94,6 +95,10 @@ class AndroidPlatform(private val activity: Activity) : PartyPlatform {
         val options = GmsBarcodeScannerOptions.Builder().setBarcodeFormats(Barcode.FORMAT_QR_CODE).build()
         GmsBarcodeScanning.getClient(activity, options).startScan()
             .addOnSuccessListener { code -> code.rawValue?.let(onText) }
+            .addOnFailureListener {
+                val text = "Nincs QR-olvasó, írd be a kódot. / No scanner, type the code."
+                Toast.makeText(activity, text, Toast.LENGTH_LONG).show()
+            }
     }
 
     fun release() {

@@ -54,6 +54,9 @@ private val NetRuleLabels = mapOf(
     QuizRules.OWN to LocalizedText("Saját kérdések", "Players write the questions"),
 )
 
+/** These hinge on players typing the same words. */
+private val LanguageSensitive = setOf("just-one", "herd", "country-city")
+
 /** House rules of the online variants are stored apart from the single-phone ones. */
 private fun key(game: String) = "net:$game"
 
@@ -92,7 +95,7 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
         OnlineGroups.forEach { (group, games) ->
             Text(group[language], style = MaterialTheme.typography.titleLarge)
             games.forEach { game ->
-                GameRow(controller, game, players.size, game.id == chosen) {
+                GameRow(controller, game, players, game.id == chosen) {
                     chosen = if (chosen == game.id) null else game.id
                 }
             }
@@ -138,12 +141,18 @@ private fun Presets(controller: AppController) {
 
 /** One game of the list; once chosen it shows its house rules. */
 @Composable
-private fun GameRow(controller: AppController, game: OnlineGame, players: Int, open: Boolean, onClick: () -> Unit) {
+private fun GameRow(
+    controller: AppController,
+    game: OnlineGame,
+    players: List<Player>,
+    open: Boolean,
+    onClick: () -> Unit,
+) {
     val language = controller.language
     // Only the rules are needed here, so no deck has to be loaded.
     val definition = remember(game.id) { game.create { emptyList() }.definition }
     val meta = definition.meta
-    val fits = players in meta.minPlayers..meta.maxPlayers
+    val fits = players.size in meta.minPlayers..meta.maxPlayers
     SectionCard(
         accent = if (open) MaterialTheme.colorScheme.primary else null,
         onClick = if (fits) onClick else null,
@@ -152,6 +161,9 @@ private fun GameRow(controller: AppController, game: OnlineGame, players: Int, o
         if (!fits) {
             val range = "${meta.minPlayers}–${meta.maxPlayers}"
             Note(LocalizedText("$range játékos kell", "Needs $range players")[language])
+        }
+        if (game.id in LanguageSensitive && players.map { it.language }.distinct().size > 1) {
+            Note(LocalizedText("Egy nyelven érdemes játszani.", "Best played in one language.")[language])
         }
         if (open && fits) definition.rules.settings.forEach { RuleChips(controller, game.id, it, language) }
     }

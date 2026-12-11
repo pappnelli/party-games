@@ -2,6 +2,10 @@
 
 package hu.partygames.ui.app
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -9,10 +13,13 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
+import hu.partygames.games.online.table.Line
 import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.Task
@@ -28,6 +35,8 @@ internal class Seats(
     val send: (TableAction) -> Unit,
     /** The time the game runs on. */
     val now: () -> Long,
+    /** A TV cannot be scrolled, so lists are laid out more tightly there. */
+    val bigScreen: Boolean = false,
 )
 
 /** The body of every table game: the common table, or one player's own move. */
@@ -89,8 +98,12 @@ private fun Common(seats: Seats) {
     view.info?.let { info -> Note(shared(players, seats.language) { info[it] }) }
     view.grid?.let { ColourBoard(it) }
     view.seconds?.let { Countdown(it, view.step) {} }
+    if (seats.bigScreen && view.board.size > 2) {
+        TwoColumns(view, players, seats.language)
+    } else {
+        BoardLines(view, players, seats.language)
+    }
     if (view.expected.isNotEmpty()) Progress(view, seats.language)
-    BoardLines(view, players, seats.language)
     seats.mine.forEach { player ->
         val secret = seats.viewFor(player.id).secret
         if (secret.isNotEmpty()) {
@@ -118,10 +131,22 @@ private fun Progress(view: TableView, language: Language) {
 
 @Composable
 private fun BoardLines(view: TableView, players: List<Player>, language: Language) {
-    view.board.forEach { line ->
-        SectionCard(accent = if (line.strong) MaterialTheme.colorScheme.primary else null) {
-            Text(shared(players, language) { line.text[it] }, style = MaterialTheme.typography.titleMedium)
-            line.notes.forEach { note -> Note(shared(players, language) { note[it] }) }
+    view.board.forEach { BoardLine(it, players, language) }
+}
+
+@Composable
+private fun TwoColumns(view: TableView, players: List<Player>, language: Language) {
+    view.board.chunked(2).forEach { pair ->
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            pair.forEach { Box(Modifier.weight(1f)) { BoardLine(it, players, language) } }
         }
+    }
+}
+
+@Composable
+private fun BoardLine(line: Line, players: List<Player>, language: Language) {
+    SectionCard(accent = if (line.strong) MaterialTheme.colorScheme.primary else null) {
+        Text(shared(players, language) { line.text[it] }, style = MaterialTheme.typography.titleMedium)
+        line.notes.forEach { note -> Note(shared(players, language) { note[it] }) }
     }
 }

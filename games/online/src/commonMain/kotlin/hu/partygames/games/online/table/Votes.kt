@@ -46,7 +46,10 @@ abstract class VoteGame(private val cards: List<Card>) : TableGame<VoteData>() {
 
     override fun render(state: TableState<VoteData>, viewer: PlayerId?): TableView {
         val view = table(state, title = card(state))
-        if (state.step == "vote") return view.copy(task = Task.Pick(options(state)))
+        if (state.step == "vote") {
+            val choices = options(state)
+            return view.copy(task = Task.Pick(choices), board = choices.map { Line(it) })
+        }
         val replies = state.data.replies
         return view.copy(
             board = options(state).mapIndexed { index, option ->

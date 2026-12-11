@@ -49,15 +49,22 @@
 | Még nagyobb paklik (most játékonként 16–60 lap) | folyamatos | YAML-fájlok bővítése; a magyar és angol szöveg átolvasása |
 | Külön, privát tartalom-repó a teljes paklikhoz | 2 | Most minden lap a nyilvános repóban van |
 | Dúdold el!: évtized szerinti szűrő | 2 | Most műfaj/nyelv szerinti csomagok vannak |
-| Kétnyelvű gombok az egytelefonos játékok közös képernyőin | 2c | A több telefonos közös képernyő és TV magyarázatai már kétnyelvűek; a gombok a fő nyelven maradnak |
-| QR-kód beolvasása az appból | 2c | Most a telefon saját kamerája nyitja meg a böngészőt; az appban a kódot kell beírni |
+| Kétnyelvű gombok az egytelefonos játékok közös képernyőin | 2d | A több telefonos közös képernyő és TV magyarázatai már kétnyelvűek; a gombok a fő nyelven maradnak |
 | QR-kódos csatlakozás kipróbálása valódi telefonnal és TV-vel | 2b (ellenőrizendő) | Android + iPhone böngésző, okos-TV böngésző (régi TV-n a WebAssembly hiányozhat) |
 | Kisebb webes letöltés, gyorsítótárazás | 2d | Most tömörítve kb. 4,5 MB; felhőben fog számítani |
 | Egytelefonos játékok a böngészőben | 5 | A webes kliens most csak a több telefonos játékot tudja (iPhone-on is ez megy) |
 | Buli-mix az eszközök (TV, több telefon) figyelembevételével | 2 | Most játékosszám és este-profil alapján válogat |
 | Több telefonos mód kipróbálása valódi telefonokkal, wifin | 2a (ellenőrizendő) | Windows tűzfal: a Java engedélyezése magánhálózaton |
-| Több telefonos játékok pontjai a díjátadóban és a buli-mixben | 2c | Most csak a szobán belül látszanak |
-| Házi szabályok és buli-profil beállítása a váróban | 2c | Most a körök száma állítható; a profil a telefon mentett profilja |
+| Több telefonos / TV-s változat: Pörgő, Királykupa, Busz | 3 | A terv TV-t is jelöl hozzájuk; most csak egy telefonon mennek |
+| Emojirejtvény több telefonon (saját rejtvény összerakása) | 3 | A böngésző emoji-megjelenítése nem megbízható |
+| Fekete humor, Vörös zászló, Ország-város stb. egy telefonon | 3 | Egy telefonon a négy új játék megy: Egyetlen szó, Árnyalat, Tízes de…, Ki ismer jobban? |
+| Profilkártya a Két igaz egy kamuban, a Körforgó beszélgetésben és a díjátadóban | 3 | Most a Blöffölő, a bingó és a Ki ismer jobban? használja |
+| „Tízes, de…" döntő (kieséses ágrajz) | 3–4 | A Bajnokság építőkockájával együtt |
+| Több telefonos pontok a buli-mix állásában | 2d | A díjátadóba bekerülnek (minden telefonon külön); a buli-mix csak egytelefonos játékokból áll |
+| Idő előtti befejezés a Poénpárbajban, Blöffölőben, Csordaszellemben | 2d | A többi 24 több telefonos játékban a házigazda bármikor befejezheti |
+| 2c játékok végigjátszása valódi társasággal | 2c (ellenőrizendő) | Robotjátékosokkal mind a 27 végigfut; élőben csak Árnyalat, Gyorsabb kéz, bingó, kvíz, Ki ismer jobban? volt kipróbálva, azok is csak egy-egy körig |
+| QR-olvasás az appból valódi telefonon | 2c (ellenőrizendő) | Emulátoron a Google-szkenner nem töltődik le, ott csak a hibaüzenet látszott |
+| Hosszú listák a TV-n (sok játékosnál) | 2c (ellenőrizendő) | A TV nem görgethető; 4–6 játékosra van méretezve |
 | Titkosított kapcsolat (wss) | 2d | Otthoni hálózaton titkosítatlan; ezért engedi az app a „cleartext” forgalmat |
 | Homlokra!: a döntés irányának ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Előre = talált, hátra = passz |
 | Bomba: hang és rezgés ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Emulátoron nem volt ellenőrizhető |

@@ -101,6 +101,7 @@ class KnowMe(private val cards: List<Card>) : TableGame<KnowData>() {
                     text("Mit válaszol $subject?", "What will $subject say?")
                 },
                 task = Task.Pick(question.options),
+                board = question.options.map { Line(it) },
             )
 
             else -> view.copy(

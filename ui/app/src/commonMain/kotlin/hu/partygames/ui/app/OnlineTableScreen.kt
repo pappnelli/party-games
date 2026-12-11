@@ -38,6 +38,7 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
         language = language,
         send = { online.act(it) },
         now = { state.serverNow() },
+        bigScreen = online.screenOnly,
     )
     val count = if (view.finished) "" else " · ${view.round}/${view.totalRounds}"
 
@@ -47,6 +48,9 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
         bottomBar = {
             if (room.host) {
                 TableButtons(view, language, online::act) { online.client.send(ClientMessage.EndGame) }
+                if (!view.finished) {
+                    TextButton(onClick = { online.act(TableAction.End) }) { Text(t("Játék vége", "End game")) }
+                }
             }
             TextButton(onClick = { online.leave() }) { Text(t("Kilépés a szobából", "Leave the room")) }
         },

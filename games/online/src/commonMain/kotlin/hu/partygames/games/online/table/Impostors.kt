@@ -112,9 +112,16 @@ abstract class ImpostorGame(private val cards: List<Card>) : TableGame<ImpostorD
             .becomes(penalty)
     }
 
+    private fun listed(state: TableState<ImpostorData>): LocalizedText {
+        val options = guesses(state).first
+        return LocalizedText(options.joinToString { it.hu }, options.joinToString { it.en })
+    }
+
     override fun render(state: TableState<ImpostorData>, viewer: PlayerId?): TableView {
         val impostor = state.data.impostor!!
-        val view = table(state).copy(secret = viewer?.let { secretOf(state, it) }.orEmpty())
+        // The list of possible secrets is public: the big screen shows it while people talk.
+        val public = if (viewer == null && state.step != "reveal") listOf(Line(listed(state))) else emptyList()
+        val view = table(state).copy(secret = viewer?.let { secretOf(state, it) }.orEmpty(), board = public)
         return when (state.step) {
             "read" -> view.copy(title = text("Olvasd el titokban!", "Read it in secret!"), task = Ready)
 

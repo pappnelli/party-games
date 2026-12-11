@@ -3,7 +3,7 @@
 Android-first collection of drinking and ice-breaker party games, in Hungarian and English.
 Built with Kotlin Multiplatform and Compose Multiplatform. The plan (in Hungarian) is in [docs/TERV.md](docs/TERV.md).
 
-**Status:** phase 2b. Thirty-two single-phone games, plus three games over several phones through a small Ktor server (`server.cmd`): rooms with a code and a QR code, joining from the app or any modern browser (Compose for Web), a TV view at `/tv`, shared phones and reconnection.
+**Status:** phase 2c. Thirty-six single-phone games, plus twenty-seven games over several phones through a small server-authoritative Ktor server (`server.cmd`): rooms with a code and a QR code, joining from the app or any modern browser (Compose for Web), a TV view at `/tv`, shared phones, reconnection and a synchronised clock for the buzzer.
 
 ## Modules
 
