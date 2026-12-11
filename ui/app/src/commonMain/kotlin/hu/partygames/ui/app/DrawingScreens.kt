@@ -163,7 +163,7 @@ internal fun FakeArtistScreen(play: Play<FakeArtistAction, FakeArtistState>) {
             FakePhase.DRAW -> {
                 Headline(view.artist.name)
                 Note(
-                    "${card.text[play.language].substringBefore(':')} · " +
+                    "${shared(view.players, play.language) { card.text[it].substringBefore(':') }} · " +
                         play.t("húzz egyetlen vonalat!", "draw a single line!"),
                 )
                 DrawingBoard(view.strokes, ink = view.strokes.size % view.players.size) {
@@ -188,7 +188,7 @@ internal fun FakeArtistScreen(play: Play<FakeArtistAction, FakeArtistState>) {
             FakePhase.RESULT -> {
                 DrawingBoard(view.strokes)
                 Headline("🎭 ${view.players.firstOrNull { it.id == view.fake }?.name}")
-                Note(card.text[play.language])
+                Note(shared(view.players, play.language) { card.text[it] })
                 Note(
                     if (view.fakeWon) {
                         play.t("A hamis művész nyert!", "The fake wins!")

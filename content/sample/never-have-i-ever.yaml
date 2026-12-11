@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: nhie-0001, spice: 0, intimacy: 0, text: {hu: "Én még soha nem aludtam el moziban.", en: "Never have I ever fallen asleep in a cinema."}}
 - {id: nhie-0002, spice: 0, intimacy: 0, text: {hu: "Én még soha nem küldtem üzenetet rossz embernek.", en: "Never have I ever sent a message to the wrong person."}}
 - {id: nhie-0003, spice: 0, intimacy: 0, text: {hu: "Én még soha nem késtem le repülőt vagy vonatot.", en: "Never have I ever missed a flight or a train."}}

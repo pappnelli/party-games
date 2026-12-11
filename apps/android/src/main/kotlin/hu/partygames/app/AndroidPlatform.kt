@@ -1,9 +1,11 @@
 package hu.partygames.app
 
 import android.app.Activity
+import android.content.ClipData
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ActivityInfo
+import android.graphics.Bitmap
 import android.hardware.Sensor
 import android.hardware.SensorEvent
 import android.hardware.SensorEventListener
@@ -12,7 +14,11 @@ import android.media.AudioManager
 import android.media.ToneGenerator
 import android.os.VibrationEffect
 import android.os.Vibrator
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.core.content.FileProvider
 import hu.partygames.ui.app.PartyPlatform
+import java.io.File
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.callbackFlow
@@ -26,8 +32,16 @@ class AndroidPlatform(private val activity: Activity) : PartyPlatform {
     // Creating a ToneGenerator can fail when the audio system is busy.
     private val tones = runCatching { ToneGenerator(AudioManager.STREAM_MUSIC, VOLUME) }.getOrNull()
 
-    override fun share(text: String) {
-        val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text)
+    override fun share(picture: ImageBitmap) {
+        val folder = File(activity.cacheDir, "shared").apply { mkdirs() }
+        val file = File(folder, "awards.png")
+        // The captured bitmap may live on the GPU; a software copy can always be compressed.
+        val bitmap = picture.asAndroidBitmap().copy(Bitmap.Config.ARGB_8888, false)
+        file.outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        val uri = FileProvider.getUriForFile(activity, "${activity.packageName}.shared", file)
+        val send = Intent(Intent.ACTION_SEND).setType("image/png").putExtra(Intent.EXTRA_STREAM, uri)
+        send.clipData = ClipData.newRawUri(null, uri)
+        send.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         activity.startActivity(Intent.createChooser(send, null))
     }
 

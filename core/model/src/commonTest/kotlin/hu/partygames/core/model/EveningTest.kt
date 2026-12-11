@@ -11,8 +11,8 @@ class EveningTest {
     fun resultsAddUpAcrossGames() {
         val board = Scoreboard(sips = mapOf(bob.id to 3))
         val night = emptyMap<String, NightRecord>()
-            .plusGame(listOf(anna, bob), board, mapOf(anna.id to 2))
-            .plusGame(listOf(anna, bob), board, emptyMap())
+            .plusGame("spy", listOf(anna, bob), board, mapOf(anna.id to 2))
+            .plusGame("spy", listOf(anna, bob), board, emptyMap())
 
         assertEquals(NightRecord(sips = 6, games = 2), night["Bob"])
         val awards = night.awards().associateBy { it.kind }

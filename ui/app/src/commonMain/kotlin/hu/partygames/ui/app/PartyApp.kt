@@ -24,6 +24,7 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
     PartyTheme {
         CompositionLocalProvider(
             LocalPlatform provides platform,
+            LocalBilingual provides controller.bilingual,
             LocalChaos provides card,
             LocalSideGame provides controller::startSide,
         ) {
@@ -38,6 +39,7 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
                     Screen.RESULTS -> ResultsScreen(controller)
                     Screen.AWARDS -> AwardsScreen(controller)
                     Screen.CHAOS -> ChaosScreen(controller)
+                    Screen.MIX -> MixScreen(controller)
                 }
             }
         }

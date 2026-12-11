@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: spin-0001, spice: 0, intimacy: 0, text: {hu: "Igyon, aki ma kávét ivott!", en: "Drink if you had coffee today!"}}
 - {id: spin-0002, spice: 0, intimacy: 0, text: {hu: "Igyon, aki fekete ruhát visel!", en: "Drink if you are wearing black!"}}
 - {id: spin-0003, spice: 0, intimacy: 0, text: {hu: "Igyon, akinek 30% alatt van a telefonja!", en: "Drink if your phone is below 30%!"}}

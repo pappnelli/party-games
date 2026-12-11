@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: ins-0001, spice: 0, intimacy: 0, text: {hu: "Hűtőszekrény", en: "Fridge"}}
 - {id: ins-0002, spice: 0, intimacy: 0, text: {hu: "Szivárvány", en: "Rainbow"}}
 - {id: ins-0003, spice: 0, intimacy: 0, text: {hu: "Fogorvos", en: "Dentist"}}
@@ -19,3 +19,18 @@
 - {id: ins-0018, spice: 0, intimacy: 0, text: {hu: "Függőágy", en: "Hammock"}}
 - {id: ins-0019, spice: 0, intimacy: 0, text: {hu: "Tűzoltó", en: "Firefighter"}}
 - {id: ins-0020, spice: 0, intimacy: 0, text: {hu: "Labirintus", en: "Maze"}}
+- {id: ins-0021, spice: 0, intimacy: 0, text: {hu: "Ejtőernyő", en: "Parachute"}}
+- {id: ins-0022, spice: 0, intimacy: 0, text: {hu: "Világítótorony", en: "Lighthouse"}}
+- {id: ins-0023, spice: 0, intimacy: 0, text: {hu: "Zongora", en: "Piano"}}
+- {id: ins-0024, spice: 0, intimacy: 0, text: {hu: "Jégkrém", en: "Ice cream"}}
+- {id: ins-0025, spice: 0, intimacy: 0, text: {hu: "Postás", en: "Postman"}}
+- {id: ins-0026, spice: 0, intimacy: 0, text: {hu: "Akvárium", en: "Aquarium"}}
+- {id: ins-0027, spice: 0, intimacy: 0, text: {hu: "Hátizsák", en: "Backpack"}}
+- {id: ins-0028, spice: 0, intimacy: 0, text: {hu: "Mozijegy", en: "Cinema ticket"}}
+- {id: ins-0029, spice: 0, intimacy: 0, text: {hu: "Szemüveg", en: "Glasses"}}
+- {id: ins-0030, spice: 0, intimacy: 0, text: {hu: "Lakókocsi", en: "Caravan"}}
+- {id: ins-0031, spice: 0, intimacy: 0, text: {hu: "Tőzsde", en: "Stock market"}}
+- {id: ins-0032, spice: 0, intimacy: 0, text: {hu: "Árnyék", en: "Shadow"}}
+- {id: ins-0033, spice: 0, intimacy: 0, text: {hu: "Horgony", en: "Anchor"}}
+- {id: ins-0034, spice: 0, intimacy: 0, text: {hu: "Piramis", en: "Pyramid"}}
+- {id: ins-0035, spice: 0, intimacy: 0, text: {hu: "Kémény", en: "Chimney"}}

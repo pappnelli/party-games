@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: alibi-0001, spice: 0, intimacy: 0, tags: [case], text: {hu: "Tegnap este 8 és 11 között eltűnt a torta a hűtőből.", en: "Last night between 8 and 11 the cake vanished from the fridge."}}
 - {id: alibi-0002, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szombat éjjel valaki átfestette rózsaszínre a szomszéd kerti törpéjét.", en: "On Saturday night someone painted the neighbour's garden gnome pink."}}
 - {id: alibi-0003, spice: 0, intimacy: 0, tags: [case], text: {hu: "Péntek délután eltűnt a főnök kedvenc bögréje.", en: "On Friday afternoon the boss's favourite mug disappeared."}}
@@ -17,3 +17,15 @@
 - {id: alibi-0016, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki nézte meg többször a telefonját?", en: "Who checked their phone more?"}}
 - {id: alibi-0017, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit ittatok?", en: "What did you drink?"}}
 - {id: alibi-0018, spice: 0, intimacy: 0, tags: [question], text: {hu: "Merre ment a másik, amikor elbúcsúztatok?", en: "Which way did the other one go?"}}
+- {id: alibi-0019, spice: 0, intimacy: 0, tags: [case], text: {hu: "Hétfő reggel valaki kicserélte a tanári székét egy gumimatracra.", en: "On Monday morning someone swapped the teacher's chair for an air bed."}}
+- {id: alibi-0020, spice: 0, intimacy: 0, tags: [case], text: {hu: "Kedd éjjel eltűnt a szökőkútból az összes aprópénz.", en: "On Tuesday night every coin vanished from the fountain."}}
+- {id: alibi-0021, spice: 0, intimacy: 0, tags: [case], text: {hu: "Csütörtökön valaki 40 pizzát rendelt a szomszéd nevére.", en: "On Thursday someone ordered 40 pizzas in the neighbour's name."}}
+- {id: alibi-0022, spice: 0, intimacy: 0, tags: [case], text: {hu: "Az éjszaka a város szobrára valaki fürdősapkát húzott.", en: "Overnight someone put a swimming cap on the town statue."}}
+- {id: alibi-0023, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szerdán eltűnt az irodából a kávéfőző.", en: "On Wednesday the office coffee machine disappeared."}}
+- {id: alibi-0024, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szombaton valaki kiengedte a kölcsönkecskét a kertből.", en: "On Saturday someone let the borrowed goat out of the garden."}}
+- {id: alibi-0025, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt az első dolog, amit mondtál a másiknak?", en: "What was the first thing you said to each other?"}}
+- {id: alibi-0026, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hány emberrel találkoztatok útközben?", en: "How many people did you meet on the way?"}}
+- {id: alibi-0027, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki javasolta, hogy találkozzatok?", en: "Whose idea was it to meet?"}}
+- {id: alibi-0028, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen színű volt az asztal vagy a pad, ahol ültetek?", en: "What colour was the table or bench you sat on?"}}
+- {id: alibi-0029, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt a másik kezében?", en: "What was the other one holding?"}}
+- {id: alibi-0030, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki nevetett többet, és min?", en: "Who laughed more, and at what?"}}

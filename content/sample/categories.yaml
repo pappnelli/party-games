@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: cat-0001, spice: 0, intimacy: 0, text: {hu: "Fagyiízek", en: "Ice cream flavours"}}
 - {id: cat-0002, spice: 0, intimacy: 0, text: {hu: "Kutyafajták", en: "Dog breeds"}}
 - {id: cat-0003, spice: 0, intimacy: 0, text: {hu: "Afrikai országok", en: "African countries"}}

@@ -28,9 +28,9 @@
 Kód: `%USERPROFILE%\party-games` (GitHub: github.com/pappnelli/party-games).
 - ✅ 0. fázis kész, valódi telefonon is kipróbálva.
 - ✅ 1a: 14 játék, szerkeszthető házi szabályokkal.
-- ✅ 1b: további 18 játék (összesen 32), szabálykártyák, buli-mix, díjátadó (szöveges megosztással), Királykupa „mini-játék" lapszabály, nagyobb paklik az alapjátékokhoz.
+- ✅ 1b: további 18 játék (összesen 32), szabálykártyák, 45 perces buli-mix saját pontállással, díjátadó megosztható képpel, kétnyelvű közös képernyő (kikapcsolható), Királykupa „mini-játék" lapszabály, nagyobb paklik.
 - ⏳ Hátravan az 1a-ból: Firebase-béta; a Homlokra! döntés és a Bomba hang/rezgés kipróbálása valódi telefonon.
-- ⏳ Hátravan az 1b-ből: végigjátszás valódi társasággal (emulátoron a legtöbb új játék csak elindítva volt); a díjátadó megosztható képe; az új paklik bővítése (6–20 lap).
+- ⏳ Hátravan az 1b-ből: végigjátszás valódi társasággal (emulátoron a legtöbb játék csak elindítva volt). A későbbre hagyott részletek a PARKOLO.md-ben.
 
 ---
 

@@ -4,26 +4,47 @@ import kotlinx.serialization.Serializable
 
 /** What one person did over the whole evening, across games. */
 @Serializable
-data class NightRecord(val sips: Int = 0, val lostPoints: Int = 0, val points: Int = 0, val games: Int = 0)
+data class NightRecord(
+    val sips: Int = 0,
+    val lostPoints: Int = 0,
+    val points: Int = 0,
+    val games: Int = 0,
+    /** Points from games of bluffing and from drawing games, which have their own awards. */
+    val bluff: Int = 0,
+    val art: Int = 0,
+)
 
-enum class AwardKind { CHAMPION, THIRSTIEST, CLEAR_HEAD, UNLUCKY, REGULAR }
+enum class AwardKind { CHAMPION, BLUFFER, ARTIST, THIRSTIEST, CLEAR_HEAD, UNLUCKY, REGULAR }
 
 data class Award(val kind: AwardKind, val names: List<String>, val value: Int)
 
+private val BluffGames = setOf("chameleon", "spy", "insider", "fake-artist", "two-truths", "alibi", "who-said-it")
+private val ArtGames = setOf("quick-sketch", "activity", "fake-artist")
+
 /** Records are kept by name, so they survive adding or removing players between games. */
 fun Map<String, NightRecord>.plusGame(
+    game: String,
     players: List<Player>,
     board: Scoreboard,
     points: Map<PlayerId, Int>,
 ): Map<String, NightRecord> = this + players.associate { player ->
     val old = this[player.name] ?: NightRecord()
+    val earned = points[player.id] ?: 0
     player.name to NightRecord(
         sips = old.sips + (board.sips[player.id] ?: 0),
         lostPoints = old.lostPoints + (board.lostPoints[player.id] ?: 0),
-        points = old.points + (points[player.id] ?: 0),
+        points = old.points + earned,
         games = old.games + 1,
+        bluff = old.bluff + if (game in BluffGames) earned else 0,
+        art = old.art + if (game in ArtGames) earned else 0,
     )
 }
+
+/** Best first: most points, then the fewest penalties. */
+fun Map<String, NightRecord>.standings(): List<Pair<String, NightRecord>> = toList().sortedWith(
+    compareByDescending<Pair<String, NightRecord>> { it.second.points }
+        .thenBy { it.second.sips + it.second.lostPoints },
+)
 
 /** The end-of-night ceremony. An award nobody earned is left out. */
 fun Map<String, NightRecord>.awards(): List<Award> {
@@ -35,6 +56,8 @@ fun Map<String, NightRecord>.awards(): List<Award> {
     val anyDrank = values.any { it.sips > leastSips }
     return listOfNotNull(
         best(AwardKind.CHAMPION) { it.points },
+        best(AwardKind.BLUFFER) { it.bluff },
+        best(AwardKind.ARTIST) { it.art },
         best(AwardKind.THIRSTIEST) { it.sips },
         Award(AwardKind.CLEAR_HEAD, filterValues { it.sips == leastSips }.keys.toList(), leastSips)
             .takeIf { anyDrank },

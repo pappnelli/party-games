@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: qs-0001, spice: 0, intimacy: 0, text: {hu: "Egy pingvin, aki adóbevallást tölt ki", en: "A penguin filling in a tax return"}}
 - {id: qs-0002, spice: 0, intimacy: 0, text: {hu: "Egy macska, aki porszívózik", en: "A cat doing the vacuuming"}}
 - {id: qs-0003, spice: 0, intimacy: 0, text: {hu: "Zsiráf a liftben", en: "A giraffe in a lift"}}
@@ -14,3 +14,18 @@
 - {id: qs-0013, spice: 0, intimacy: 0, text: {hu: "Béka, aki esküvőre készül", en: "A frog getting ready for a wedding"}}
 - {id: qs-0014, spice: 0, intimacy: 0, text: {hu: "Robot, aki palacsintát süt", en: "A robot making pancakes"}}
 - {id: qs-0015, spice: 0, intimacy: 0, text: {hu: "Medve egy függőágyban", en: "A bear in a hammock"}}
+- {id: qs-0016, spice: 0, intimacy: 0, text: {hu: "Egy zsiráf, aki sálat köt", en: "A giraffe knitting a scarf"}}
+- {id: qs-0017, spice: 0, intimacy: 0, text: {hu: "Cápa a fogorvosnál", en: "A shark at the dentist"}}
+- {id: qs-0018, spice: 0, intimacy: 0, text: {hu: "Egy fa, aki kutyát sétáltat", en: "A tree walking a dog"}}
+- {id: qs-0019, spice: 0, intimacy: 0, text: {hu: "Teknős versenyautóban", en: "A turtle in a race car"}}
+- {id: qs-0020, spice: 0, intimacy: 0, text: {hu: "Egy lámpa, aki fél a sötétben", en: "A lamp afraid of the dark"}}
+- {id: qs-0021, spice: 0, intimacy: 0, text: {hu: "Krokodil, aki manikűröztet", en: "A crocodile getting a manicure"}}
+- {id: qs-0022, spice: 0, intimacy: 0, text: {hu: "Egy brokkoli szuperhőst játszik", en: "A broccoli playing superhero"}}
+- {id: qs-0023, spice: 0, intimacy: 0, text: {hu: "Mókus a banknál", en: "A squirrel at the bank"}}
+- {id: qs-0024, spice: 0, intimacy: 0, text: {hu: "Pingvin napozóágyon", en: "A penguin on a sun lounger"}}
+- {id: qs-0025, spice: 0, intimacy: 0, text: {hu: "Egy telefon, aki aludni akar", en: "A phone that wants to sleep"}}
+- {id: qs-0026, spice: 0, intimacy: 0, text: {hu: "Nindzsa, aki bevásárol", en: "A ninja doing the shopping"}}
+- {id: qs-0027, spice: 0, intimacy: 0, text: {hu: "Tehén a Holdon", en: "A cow on the Moon"}}
+- {id: qs-0028, spice: 0, intimacy: 0, text: {hu: "Egy porszem nyaralása", en: "A speck of dust on holiday"}}
+- {id: qs-0029, spice: 0, intimacy: 0, text: {hu: "Sündisznó, aki léggömböt tart", en: "A hedgehog holding a balloon"}}
+- {id: qs-0030, spice: 0, intimacy: 0, text: {hu: "Kalóz, aki jógázik", en: "A pirate doing yoga"}}

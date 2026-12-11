@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: tod-0001, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legcikibb pillanatod nyilvánosan?", en: "What was your most embarrassing moment in public?"}}
 - {id: tod-0002, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi a legfurcsább ételkombináció, amit szeretsz?", en: "What is the strangest food combination you love?"}}
 - {id: tod-0003, spice: 0, intimacy: 1, tags: [truth], text: {hu: "Mitől félsz irracionálisan?", en: "What is your irrational fear?"}}

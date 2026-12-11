@@ -16,7 +16,7 @@ import hu.partygames.core.model.SavedSetup
 import hu.partygames.core.model.plusGame
 import kotlin.random.Random
 
-enum class Screen { HOME, PARTY, GAME_SETUP, PLAYING, RESULTS, AWARDS, CHAOS }
+enum class Screen { HOME, PARTY, GAME_SETUP, PLAYING, RESULTS, AWARDS, CHAOS, MIX }
 
 data class PlayerDraft(val name: String = "", val language: Language)
 
@@ -43,6 +43,10 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     val chaos = Chaos { deck("chaos") }
     val evening = Evening()
 
+    var bilingual by mutableStateOf(true)
+
+    private var sideId = ""
+
     /** A short game played on top of the current one. */
     var side by mutableStateOf<Running<*, *>?>(null)
         private set
@@ -63,6 +67,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         houseTexts = houseRules.allTexts(),
         night = evening.night,
         chaosOn = chaos.on,
+        bilingual = bilingual,
         ownChaos = chaos.own.toList(),
     )
 
@@ -72,6 +77,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         houseRules.load(saved.houseRules, saved.houseTexts)
         evening.night = saved.night
         chaos.on = saved.chaosOn
+        bilingual = saved.bilingual
         chaos.own.clear()
         chaos.own.addAll(saved.ownChaos)
         if (saved.players.size >= 2) {
@@ -119,7 +125,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
 
     /** Plays with the saved house rules; a party mix also picks the shortest game length. */
     fun startGame() {
-        val rules = houseRules.numbersOf(game.id) + if (evening.mixSize > 0) shortest(game) else emptyMap()
+        val rules = houseRules.numbersOf(game.id) + if (evening.mixing) shortest(game) else emptyMap()
         val started = game.start(players, profile, rules, houseRules.textsOf(game.id), Random.nextLong())
         if (started.finished) {
             noCards = true
@@ -138,45 +144,47 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
 
     /** Adds the game to the evening's tally. */
     fun finishGame() {
-        running?.let(::record)
+        running?.let { record(it, game.id) }
         goTo(Screen.RESULTS)
     }
 
-    private fun record(finished: Running<*, *>) {
+    private fun record(finished: Running<*, *>, gameId: String) {
         val view = finished.session.view.value
         val board = finished.session.scoreboard.value
-        evening.night = evening.night.plusGame(view.players, board, view.scores)
+        evening.night = evening.night.plusGame(gameId, view.players, board, view.scores)
+        if (evening.mixing) evening.mix = evening.mix.plusGame(gameId, view.players, board, view.scores)
     }
 
     fun startSide(id: String) {
         val entry = games.firstOrNull { it.id == id } ?: return
         if (players.size !in entry.minPlayers..entry.maxPlayers) return
         val rules = houseRules.numbersOf(id) + shortest(entry)
+        sideId = id
         side = entry.start(players, profile, rules, houseRules.textsOf(id), Random.nextLong())
             .takeUnless { it.finished }
     }
 
     fun finishSide() {
-        side?.let(::record)
+        side?.let { record(it, sideId) }
         side = null
     }
 
-    fun startMix(): Boolean {
-        val mix = partyMix(games, players.size, profile.drinking, Random)
+    /** Plans a mix for the named players and shows it; false when there is nobody to plan for. */
+    fun offerMix(): Boolean {
+        val mix = partyMix(games, players.size, profile, Random)
         if (mix.isEmpty()) return false
-        evening.startMix(mix)
-        playNextInMix()
+        evening.offer(mix)
+        goTo(Screen.MIX)
         return true
     }
 
-    /** Opens the setup of the next game of the mix, or the awards when it is over. */
+    /** Opens the setup of the next game of the mix, or the final standings when it is over. */
     fun playNextInMix() {
-        val next = games.firstOrNull { it.id == evening.queue.firstOrNull() }
+        val id = evening.advance()
+        val next = games.firstOrNull { it.id == id }
         if (next == null) {
-            evening.stopMix()
             goTo(Screen.AWARDS)
         } else {
-            evening.queue = evening.queue.drop(1)
             game = next
             goTo(Screen.GAME_SETUP)
         }

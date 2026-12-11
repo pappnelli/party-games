@@ -17,6 +17,7 @@ data class SavedSetup(
     val night: Map<String, NightRecord> = emptyMap(),
     val chaosOn: Boolean = false,
     val ownChaos: List<String> = emptyList(),
+    val bilingual: Boolean = true,
 ) {
     fun encode(): String = json.encodeToString(serializer(), this)
 

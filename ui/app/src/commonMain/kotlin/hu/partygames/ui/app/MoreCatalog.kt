@@ -64,19 +64,40 @@ internal fun musicGames(deck: (String) -> List<Card>) = listOf(
         mapOf(FiveSecondsRules.SECONDS to Seconds, FiveSecondsRules.ROUNDS to TurnsEach),
     ) { SongScreen(it) },
     GameEntry(
-        Riddle("hum", deck("hum"), hasPerformer = true),
+        Riddle("hum", deck("hum"), true, listOf("screen", "classic", "kids", "hungarian")),
         GameFamily.MUSIC,
         text("Dúdold el!", "Hum It!"),
         text("Dúdolsz, a többiek kitalálják a dalt.", "You hum, the others name the tune."),
-        mapOf(RiddleRules.ROUNDS to Rounds),
+        mapOf(RiddleRules.ROUNDS to Rounds, RiddleRules.PACK to HumPacks),
     ) { RiddleScreen(it) },
     GameEntry(
-        Riddle("emoji", deck("emoji"), hasPerformer = false),
+        Riddle("emoji", deck("emoji"), false, listOf("film", "saying", "song")),
         GameFamily.MUSIC,
         text("Emojirejtvény", "Emoji Puzzle"),
         text("Film vagy közmondás emojikból.", "A film or a saying in emojis."),
-        mapOf(RiddleRules.ROUNDS to Rounds),
+        mapOf(RiddleRules.ROUNDS to Rounds, RiddleRules.PACK to EmojiPacks),
     ) { RiddleScreen(it) },
+)
+
+private val HumPacks = RuleText(
+    text("Dalok", "Songs"),
+    mapOf(
+        0 to text("Vegyes", "Mixed"),
+        1 to text("Film és sorozat", "Film and TV"),
+        2 to text("Klasszikus", "Classical"),
+        3 to text("Gyerekdal, ünnep", "Kids and holidays"),
+        4 to text("Magyar", "Hungarian"),
+    ),
+)
+
+private val EmojiPacks = RuleText(
+    text("Rejtvények", "Puzzles"),
+    mapOf(
+        0 to text("Vegyes", "Mixed"),
+        1 to text("Filmek", "Films"),
+        2 to text("Közmondások", "Sayings"),
+        3 to text("Dalok", "Songs"),
+    ),
 )
 
 internal fun socialGames(deck: (String) -> List<Card>) = listOf(

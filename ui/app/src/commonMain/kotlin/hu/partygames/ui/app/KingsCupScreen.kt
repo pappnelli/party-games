@@ -57,7 +57,9 @@ internal fun KingsCupScreen(play: Play<KingsCupAction, KingsCupState>) {
     val view = play.view
     val card = view.card
     var newRule by remember(view.turn) { mutableStateOf("") }
-    fun wording(rank: Int) = view.texts[rank] ?: CardTexts[rank - 1][play.language]
+    val others = otherLanguages(view.players, play.language)
+    fun wording(rank: Int) = view.texts[rank]
+        ?: (listOf(play.language) + others).joinToString("\n") { CardTexts[rank - 1][it] }
 
     GameFrame(
         play = play,

@@ -1,7 +1,8 @@
 package hu.partygames.ui.app
 
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
@@ -18,6 +19,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.model.Player
 import hu.partygames.games.deck.FriendingAction
@@ -88,7 +90,12 @@ internal fun RiddleScreen(play: Play<RiddleAction, RiddleState>) {
 
             RiddlePhase.SOLVE -> {
                 if (!view.hasPerformer) Headline(card.text[play.language].substringBefore('|'))
-                BilingualCard(view.players, play.language) { card.text[it].substringAfter('|') }
+                // Some sayings have a different puzzle per language; their answers do not translate.
+                val puzzle = card.text[play.language].substringBefore('|')
+                val same = view.players.filter {
+                    view.hasPerformer || card.text[it.language].substringBefore('|') == puzzle
+                }
+                BilingualCard(same, play.language) { card.text[it].substringAfter('|') }
                 Note(play.t("Ki találta ki először?", "Who got it first?"))
                 val guessers = if (view.hasPerformer) view.players - performer else view.players
                 PlayerChips(guessers, emptySet()) { play.send(RiddleAction.Solved(it)) }
@@ -117,7 +124,12 @@ internal fun FastestHandScreen(play: Play<FastestAction, FastestState>) {
     fun Zone(player: Player, color: Color, modifier: Modifier) {
         Box(
             modifier.height(180.dp).clip(RoundedCornerShape(24.dp)).background(color)
-                .clickable { play.send(FastestAction.Tap(player.id)) },
+                .pointerInput(player.id) {
+                    awaitEachGesture {
+                        awaitFirstDown()
+                        send(FastestAction.Tap(player.id))
+                    }
+                },
             contentAlignment = Alignment.Center,
         ) {
             Text(player.name, style = MaterialTheme.typography.headlineMedium, color = Color.White)

@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: wyr-0001, spice: 0, intimacy: 0, text: {hu: "Tudj repülni|Légy láthatatlan", en: "Be able to fly|Be invisible"}}
 - {id: wyr-0002, spice: 0, intimacy: 0, text: {hu: "Mindig 10 percet késs|Mindig 20 perccel korábban érj oda", en: "Always be 10 minutes late|Always be 20 minutes early"}}
 - {id: wyr-0003, spice: 0, intimacy: 0, text: {hu: "Soha többé pizza|Soha többé csoki", en: "Never eat pizza again|Never eat chocolate again"}}
@@ -14,3 +14,18 @@
 - {id: wyr-0013, spice: 0, intimacy: 0, text: {hu: "Mindig igazat mondj|Soha ne tudd meg, ha hazudnak neked", en: "Always tell the truth|Never know when you are lied to"}}
 - {id: wyr-0014, spice: 0, intimacy: 0, text: {hu: "Teleportálj, de pucéran érkezz|Járj mindenhová gyalog", en: "Teleport but arrive naked|Walk everywhere"}}
 - {id: wyr-0015, spice: 0, intimacy: 0, text: {hu: "Egy hétig főzz mindenkire|Egy hétig takaríts mindenki után", en: "Cook for everyone for a week|Clean up after everyone for a week"}}
+- {id: wyr-0016, spice: 0, intimacy: 0, text: {hu: "Csak suttogva beszélj|Csak kiabálva beszélj", en: "Only whisper|Only shout"}}
+- {id: wyr-0017, spice: 0, intimacy: 0, text: {hu: "Legyen kutyafarkad|Legyen macskafüled", en: "Have a dog's tail|Have cat ears"}}
+- {id: wyr-0018, spice: 0, intimacy: 0, text: {hu: "Soha ne kelljen aludnod|Soha ne kelljen enned", en: "Never need sleep|Never need food"}}
+- {id: wyr-0019, spice: 0, intimacy: 0, text: {hu: "Élj a múltban|Élj a jövőben", en: "Live in the past|Live in the future"}}
+- {id: wyr-0020, spice: 0, intimacy: 0, text: {hu: "Mindig meleged legyen|Mindig fázz", en: "Always be too hot|Always be too cold"}}
+- {id: wyr-0021, spice: 0, intimacy: 0, text: {hu: "Elveszíted a telefonod|Elveszíted a pénztárcád", en: "Lose your phone|Lose your wallet"}}
+- {id: wyr-0022, spice: 0, intimacy: 0, text: {hu: "Csak egy filmet nézhess|Csak egy dalt hallgathass", en: "Watch only one film|Hear only one song"}}
+- {id: wyr-0023, spice: 0, intimacy: 0, text: {hu: "Beszélj az állatokkal|Beszélj a halottakkal", en: "Talk to animals|Talk to the dead"}}
+- {id: wyr-0024, spice: 0, intimacy: 0, text: {hu: "Dolgozz a legjobb barátoddal|Lakj a legjobb barátoddal", en: "Work with your best friend|Live with your best friend"}}
+- {id: wyr-0025, spice: 0, intimacy: 0, text: {hu: "Ingyen utazás örökre|Ingyen étterem örökre", en: "Free travel forever|Free restaurants forever"}}
+- {id: wyr-0026, spice: 0, intimacy: 0, text: {hu: "Mindig te vezess|Mindig te főzz", en: "Always drive|Always cook"}}
+- {id: wyr-0027, spice: 0, intimacy: 0, text: {hu: "Egy napig légy gyerek|Egy napig légy nyugdíjas", en: "Be a child for a day|Be retired for a day"}}
+- {id: wyr-0028, spice: 0, intimacy: 0, text: {hu: "Tudd a halálod dátumát|Tudd a halálod okát", en: "Know the date of your death|Know the cause of it"}}
+- {id: wyr-0029, spice: 0, intimacy: 0, text: {hu: "Soha többé közösségi média|Soha többé sorozat", en: "No more social media|No more series"}}
+- {id: wyr-0030, spice: 0, intimacy: 0, text: {hu: "Lassíthasd az időt|Visszatekerhesd 10 másodperccel", en: "Slow down time|Rewind ten seconds"}}

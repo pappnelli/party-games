@@ -102,7 +102,9 @@ internal fun WouldYouRatherScreen(play: Play<RatherAction, RatherState>) {
             }
 
             RatherPhase.RESULT -> {
-                val options = card.text[play.language].split('|')
+                val options = (0..1).map { side ->
+                    shared(view.players, play.language) { card.text[it].split('|')[side] }
+                }
                 listOf(true to view.first, false to view.second).forEach { (first, count) ->
                     SectionCard {
                         Text(options[if (first) 0 else 1], style = MaterialTheme.typography.titleLarge)

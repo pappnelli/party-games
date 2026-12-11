@@ -1,6 +1,7 @@
 package hu.partygames.ui.app
 
 import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.graphics.ImageBitmap
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.emptyFlow
 
@@ -9,8 +10,8 @@ interface PartyPlatform {
     /** Short tick of the bomb. */
     fun tick() = Unit
 
-    /** Hands a text to another app, if the person chooses one. */
-    fun share(text: String) = Unit
+    /** Hands a picture to another app, if the person chooses one. */
+    fun share(picture: ImageBitmap) = Unit
 
     /** Time is up. */
     fun alarm() = Unit

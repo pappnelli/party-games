@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: song-0001, spice: 0, intimacy: 0, text: {hu: "szerelem", en: "love"}}
 - {id: song-0002, spice: 0, intimacy: 0, text: {hu: "éjszaka", en: "night"}}
 - {id: song-0003, spice: 0, intimacy: 0, text: {hu: "nyár", en: "summer"}}
@@ -19,3 +19,23 @@
 - {id: song-0018, spice: 0, intimacy: 0, text: {hu: "holnap", en: "tomorrow"}}
 - {id: song-0019, spice: 0, intimacy: 0, text: {hu: "arany", en: "gold"}}
 - {id: song-0020, spice: 0, intimacy: 0, text: {hu: "szél", en: "wind"}}
+- {id: song-0021, spice: 0, intimacy: 0, text: {hu: "hold", en: "moon"}}
+- {id: song-0022, spice: 0, intimacy: 0, text: {hu: "város", en: "city"}}
+- {id: song-0023, spice: 0, intimacy: 0, text: {hu: "kék", en: "blue"}}
+- {id: song-0024, spice: 0, intimacy: 0, text: {hu: "angyal", en: "angel"}}
+- {id: song-0025, spice: 0, intimacy: 0, text: {hu: "folyó", en: "river"}}
+- {id: song-0026, spice: 0, intimacy: 0, text: {hu: "hó", en: "snow"}}
+- {id: song-0027, spice: 0, intimacy: 0, text: {hu: "mosoly", en: "smile"}}
+- {id: song-0028, spice: 0, intimacy: 0, text: {hu: "vonat", en: "train"}}
+- {id: song-0029, spice: 0, intimacy: 0, text: {hu: "király", en: "king"}}
+- {id: song-0030, spice: 0, intimacy: 0, text: {hu: "madár", en: "bird"}}
+- {id: song-0031, spice: 0, intimacy: 0, text: {hu: "tükör", en: "mirror"}}
+- {id: song-0032, spice: 0, intimacy: 0, text: {hu: "szabad", en: "free"}}
+- {id: song-0033, spice: 0, intimacy: 0, text: {hu: "pénz", en: "money"}}
+- {id: song-0034, spice: 0, intimacy: 0, text: {hu: "baby", en: "baby"}}
+- {id: song-0035, spice: 0, intimacy: 0, text: {hu: "ég", en: "sky"}}
+- {id: song-0036, spice: 0, intimacy: 0, text: {hu: "rózsa", en: "rose"}}
+- {id: song-0037, spice: 0, intimacy: 0, text: {hu: "party", en: "party"}}
+- {id: song-0038, spice: 0, intimacy: 0, text: {hu: "autó", en: "car"}}
+- {id: song-0039, spice: 0, intimacy: 0, text: {hu: "gyerek", en: "child"}}
+- {id: song-0040, spice: 0, intimacy: 0, text: {hu: "könyv", en: "book"}}

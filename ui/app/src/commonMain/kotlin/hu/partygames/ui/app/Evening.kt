@@ -8,7 +8,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import hu.partygames.core.content.Card
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.model.MixCandidate
 import hu.partygames.core.model.NightRecord
+import hu.partygames.core.model.PartyProfile
+import hu.partygames.core.model.planMix
 import kotlin.random.Random
 
 /** Starts a short game on top of the current one (e.g. from a Kings Cup card). */
@@ -33,41 +36,68 @@ class Chaos(private val bundled: () -> List<Card>) {
     }
 }
 
-/** What happens across games: the awards and the running party mix. */
+/** What happens across games: the awards and the party mix. */
 @Stable
 class Evening {
     var night by mutableStateOf(emptyMap<String, NightRecord>())
 
-    /** Ids of the games still to come in the party mix. */
-    var queue by mutableStateOf(emptyList<String>())
-    var mixSize by mutableStateOf(0)
+    /** The mix being offered or played, with the estimated minutes of each game. */
+    var plan by mutableStateOf(emptyList<MixCandidate>())
         private set
 
-    fun startMix(games: List<GameEntry<*, *, *>>) {
-        queue = games.map { it.id }
-        mixSize = games.size
+    /** Standings of the running mix only. */
+    var mix by mutableStateOf(emptyMap<String, NightRecord>())
+
+    /** How many games of the mix have been opened; 0 when no mix is running. */
+    var step by mutableStateOf(0)
+        private set
+
+    val mixing: Boolean get() = step > 0
+
+    fun offer(games: List<MixCandidate>) {
+        stopMix()
+        plan = games
+        mix = emptyMap()
+    }
+
+    /** Id of the next game, or null when the mix is over. */
+    fun advance(): String? {
+        val next = plan.getOrNull(step)?.id
+        if (next == null) stopMix() else step++
+        return next
     }
 
     fun stopMix() {
-        queue = emptyList()
-        mixSize = 0
+        step = 0
     }
 }
 
-/** Drinking card games are left out of an alcohol-free mix. */
-private val DrinkingGames = setOf("kings-cup", "bus", "horse-race", "twenty-one")
+/** Usual length of a short game in minutes. Twenty-one never ends by itself, so it has none. */
+private val Minutes = mapOf(
+    "spinner" to 8, "never-have-i-ever" to 6, "most-likely" to 6, "truth-or-dare" to 8, "paranoia" to 6,
+    "provocateur" to 8, "bomb" to 6, "five-seconds" to 5, "categories" to 8, "heads-up" to 8, "fastest-hand" to 3,
+    "insider" to 12, "spy" to 20, "murderer" to 15, "alibi" to 10, "chameleon" to 12, "lifeboat" to 10,
+    "frequency" to 10, "who-said-it" to 10, "two-truths" to 12, "would-you-rather" to 6, "quick-sketch" to 6,
+    "activity" to 12, "fake-artist" to 12, "song-association" to 5, "hum" to 8, "emoji" to 6,
+    "speed-friending" to 12, "kings-cup" to 15, "bus" to 12, "horse-race" to 5,
+)
 
-/** A varied evening: at most one game of each family that suits the group. */
+/** Drinking card games are left out of an alcohol-free mix. */
+private val DrinkingGames = setOf("kings-cup", "bus", "horse-race")
+
+/** About three quarters of an hour of games that suit this group. */
 fun partyMix(
     games: List<GameEntry<*, *, *>>,
     players: Int,
-    drinking: Int,
+    profile: PartyProfile,
     random: Random,
-    size: Int = 5,
-): List<GameEntry<*, *, *>> = games
-    .filter { players in it.minPlayers..it.maxPlayers && (drinking > 0 || it.id !in DrinkingGames) }
-    .groupBy { it.family }
-    .values
-    .map { it.random(random) }
-    .shuffled(random)
-    .take(size)
+): List<MixCandidate> {
+    val candidates = games
+        .filter { players in it.minPlayers..it.maxPlayers }
+        .filterNot { profile.drinking == 0 && it.id in DrinkingGames }
+        .filterNot { profile.intimacy == 0 && it.family == GameFamily.SOCIAL }
+        .mapNotNull { game -> Minutes[game.id]?.let { MixCandidate(game.id, game.family.name, it) } }
+    // People who want to get to know each other start with exactly that.
+    val preferred = if (profile.intimacy >= 2) setOf(GameFamily.SOCIAL.name) else emptySet()
+    return planMix(candidates, random, preferred)
+}

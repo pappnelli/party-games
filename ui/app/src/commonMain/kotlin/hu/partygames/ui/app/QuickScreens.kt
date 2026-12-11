@@ -179,7 +179,7 @@ internal fun HeadsUpScreen(play: Play<HeadsUpAction, HeadsUpState>) {
 
             HeadsUpPhase.PLAYING -> {
                 Headline(word.text[language])
-                (view.players.map { it.language }.distinct() - language).forEach { Headline(word.text[it]) }
+                otherLanguages(view.players, language).forEach { Headline(word.text[it]) }
                 Countdown(view.seconds, view.turn) { play.send(HeadsUpAction.TimeUp) }
                 BigButton(t("Talált ✔ (${view.guessed})", "Got it ✔ (${view.guessed})"), onClick = {
                     play.send(HeadsUpAction.Correct)

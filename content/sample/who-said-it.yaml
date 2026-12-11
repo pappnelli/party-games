@@ -1,7 +1,19 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: who-0001, spice: 0, intimacy: 0, text: {hu: "Írj egy furcsa véleményt, amit tényleg gondolsz.", en: "Write a weird opinion you really hold."}}
 - {id: who-0002, spice: 0, intimacy: 0, text: {hu: "Írd le a tipikus mondatod.", en: "Write the sentence you say all the time."}}
 - {id: who-0003, spice: 0, intimacy: 0, text: {hu: "Mi lenne a sírfeliratod?", en: "What would your epitaph be?"}}
 - {id: who-0004, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amitől irracionálisan félsz.", en: "Write something you are irrationally afraid of."}}
 - {id: who-0005, spice: 0, intimacy: 0, text: {hu: "Milyen szuperképességet kérnél, és mire használnád?", en: "Which superpower would you take, and what for?"}}
 - {id: who-0006, spice: 0, intimacy: 0, text: {hu: "Írj egy aranyköpést, mintha híres lennél.", en: "Write a quote as if you were famous."}}
+- {id: who-0007, spice: 0, intimacy: 0, text: {hu: "Mi a legfurcsább dolog, amit gyűjtenél?", en: "What is the oddest thing you would collect?"}}
+- {id: who-0008, spice: 0, intimacy: 0, text: {hu: "Írd le a tökéletes vasárnapodat egy mondatban.", en: "Describe your perfect Sunday in one sentence."}}
+- {id: who-0009, spice: 0, intimacy: 0, text: {hu: "Mi lenne a könyved címe, ha az életedről szólna?", en: "What would the book about your life be called?"}}
+- {id: who-0010, spice: 0, intimacy: 0, text: {hu: "Mit vinnél magaddal egy lakatlan szigetre?", en: "What would you take to a desert island?"}}
+- {id: who-0011, spice: 0, intimacy: 0, text: {hu: "Írj egy törvényt, amit azonnal bevezetnél.", en: "Write a law you would pass today."}}
+- {id: who-0012, spice: 0, intimacy: 0, text: {hu: "Mi a legrosszabb ajándék, amit adni lehet?", en: "What is the worst possible present?"}}
+- {id: who-0013, spice: 0, intimacy: 0, text: {hu: "Milyen illat juttatja eszedbe a gyerekkorodat?", en: "Which smell takes you back to childhood?"}}
+- {id: who-0014, spice: 0, intimacy: 0, text: {hu: "Mi az a dolog, amit mindenki szeret, te viszont nem?", en: "What does everyone love that you don't?"}}
+- {id: who-0015, spice: 0, intimacy: 0, text: {hu: "Ha lenne egy saját boltod, mit árulnál?", en: "If you had a shop, what would it sell?"}}
+- {id: who-0016, spice: 0, intimacy: 0, text: {hu: "Írj egy mondatot, amit soha nem hallanának tőled.", en: "Write a sentence nobody would ever hear from you."}}
+- {id: who-0017, spice: 0, intimacy: 0, text: {hu: "Milyen állat lennél egy hétre?", en: "Which animal would you be for a week?"}}
+- {id: who-0018, spice: 0, intimacy: 0, text: {hu: "Mi a titkos fegyvered a konyhában?", en: "What is your secret weapon in the kitchen?"}}

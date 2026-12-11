@@ -17,6 +17,9 @@ import hu.partygames.core.model.PlayerId
 
 object RiddleRules {
     const val ROUNDS = "rounds"
+
+    /** 0 mixes everything; n takes only the n-th pack. */
+    const val PACK = "pack"
 }
 
 enum class RiddlePhase { PASS, SHOW, SOLVE }
@@ -46,16 +49,28 @@ sealed interface RiddleAction {
 }
 
 /** A card to be guessed: a hummed song or an emoji puzzle. */
-class Riddle(private val id: String, private val cards: List<Card>, private val hasPerformer: Boolean) :
-    GameDefinition<RiddleState, RiddleAction, RiddleState> {
+class Riddle(
+    private val id: String,
+    private val cards: List<Card>,
+    private val hasPerformer: Boolean,
+    private val packs: List<String> = emptyList(),
+) : GameDefinition<RiddleState, RiddleAction, RiddleState> {
     override val meta = GameMeta(id = id, minPlayers = if (hasPerformer) 3 else 2, maxPlayers = 20)
 
-    override val rules = RuleSchema(listOf(RuleSetting.Choice(RiddleRules.ROUNDS, listOf(5, 10, 15), default = 10)))
+    override val rules = RuleSchema(
+        listOfNotNull(
+            RuleSetting.Choice(RiddleRules.ROUNDS, listOf(5, 10, 15), default = 10),
+            RuleSetting.Choice(RiddleRules.PACK, (0..packs.size).toList(), default = 0).takeIf { packs.isNotEmpty() },
+        ),
+    )
 
     private val first = if (hasPerformer) RiddlePhase.PASS else RiddlePhase.SHOW
 
     override fun setup(context: SetupContext): RiddleState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val pack = if (packs.isEmpty()) null else packs.getOrNull(context.rules.number(RiddleRules.PACK) - 1)
+        val deck = cards.filter { pack == null || pack in it.tags }
+            .fitting(context.profile)
+            .shuffled(context.random)
         return RiddleState(
             players = context.players,
             deck = deck,

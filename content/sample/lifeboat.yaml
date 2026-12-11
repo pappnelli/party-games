@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: boat-0001, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Süllyed a hajó, és a mentőcsónakban egyetlen hely maradt.", en: "The ship is sinking and there is one seat left in the lifeboat."}}
 - {id: boat-0002, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Zuhan a hőlégballon, valaki maradhat a kosárban.", en: "The balloon is falling and only one can stay in the basket."}}
 - {id: boat-0003, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Zombik jönnek, a bunkerbe már csak egy ember fér be.", en: "Zombies are coming and the bunker has room for one more."}}

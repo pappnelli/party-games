@@ -1,21 +1,44 @@
-# Sample deck for the public repository. The full content lives in a private one.
-- {id: emo-0001, spice: 0, intimacy: 0, text: {hu: "🦁👑|Az oroszlánkirály", en: "🦁👑|The Lion King"}}
-- {id: emo-0002, spice: 0, intimacy: 0, text: {hu: "🚢🧊💔|Titanic", en: "🚢🧊💔|Titanic"}}
-- {id: emo-0003, spice: 0, intimacy: 0, text: {hu: "🕷️🧑|Pókember", en: "🕷️🧑|Spider-Man"}}
-- {id: emo-0004, spice: 0, intimacy: 0, text: {hu: "❄️👸⛄|Jégvarázs", en: "❄️👸⛄|Frozen"}}
-- {id: emo-0005, spice: 0, intimacy: 0, text: {hu: "🐠🔍🌊|Némó nyomában", en: "🐠🔍🌊|Finding Nemo"}}
-- {id: emo-0006, spice: 0, intimacy: 0, text: {hu: "🧙‍♂️💍🌋|A Gyűrűk Ura", en: "🧙‍♂️💍🌋|The Lord of the Rings"}}
-- {id: emo-0007, spice: 0, intimacy: 0, text: {hu: "👻🚫🔫|Szellemirtók", en: "👻🚫🔫|Ghostbusters"}}
-- {id: emo-0008, spice: 0, intimacy: 0, text: {hu: "🦖🏝️|Jurassic Park", en: "🦖🏝️|Jurassic Park"}}
-- {id: emo-0009, spice: 0, intimacy: 0, text: {hu: "🐭👨‍🍳🇫🇷|L'ecsó", en: "🐭👨‍🍳🇫🇷|Ratatouille"}}
-- {id: emo-0010, spice: 0, intimacy: 0, text: {hu: "🎈🏠👴|Fel!", en: "🎈🏠👴|Up"}}
-- {id: emo-0011, spice: 0, intimacy: 0, text: {hu: "🦇🌃🦸|Batman", en: "🦇🌃🦸|Batman"}}
-- {id: emo-0012, spice: 0, intimacy: 0, text: {hu: "⚡👓🧙|Harry Potter", en: "⚡👓🧙|Harry Potter"}}
-- {id: emo-0013, spice: 0, intimacy: 0, text: {hu: "🏴‍☠️🚢💀|A Karib-tenger kalózai", en: "🏴‍☠️🚢💀|Pirates of the Caribbean"}}
-- {id: emo-0014, spice: 0, intimacy: 0, text: {hu: "🤖🌱🚀|WALL-E", en: "🤖🌱🚀|WALL-E"}}
-- {id: emo-0015, spice: 0, intimacy: 0, text: {hu: "🥊🇮🇹🏃|Rocky", en: "🥊🇮🇹🏃|Rocky"}}
-- {id: emo-0016, spice: 0, intimacy: 0, text: {hu: "🍫🏭🎫|Charlie és a csokigyár", en: "🍫🏭🎫|Charlie and the Chocolate Factory"}}
-- {id: emo-0017, spice: 0, intimacy: 0, text: {hu: "🧸🍯🐝|Micimackó", en: "🧸🍯🐝|Winnie the Pooh"}}
-- {id: emo-0018, spice: 0, intimacy: 0, text: {hu: "👽📞🏠|E. T.", en: "👽📞🏠|E.T."}}
-- {id: emo-0019, spice: 0, intimacy: 0, text: {hu: "🌅⏰🥇|Ki korán kel, aranyat lel", en: "🐦⏰🪱|The early bird catches the worm"}}
-- {id: emo-0020, spice: 0, intimacy: 0, text: {hu: "🍎📅👨‍⚕️🚫|Napi egy alma az orvost távol tartja", en: "🍎📅👨‍⚕️🚫|An apple a day keeps the doctor away"}}
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: emo-0001, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦁👑|Az oroszlánkirály", en: "🦁👑|The Lion King"}}
+- {id: emo-0002, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚢🧊💔|Titanic", en: "🚢🧊💔|Titanic"}}
+- {id: emo-0003, spice: 0, intimacy: 0, tags: [film], text: {hu: "🕷️🧑|Pókember", en: "🕷️🧑|Spider-Man"}}
+- {id: emo-0004, spice: 0, intimacy: 0, tags: [film], text: {hu: "❄️👸⛄|Jégvarázs", en: "❄️👸⛄|Frozen"}}
+- {id: emo-0005, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐠🔍🌊|Némó nyomában", en: "🐠🔍🌊|Finding Nemo"}}
+- {id: emo-0006, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧙‍♂️💍🌋|A Gyűrűk Ura", en: "🧙‍♂️💍🌋|The Lord of the Rings"}}
+- {id: emo-0007, spice: 0, intimacy: 0, tags: [film], text: {hu: "👻🚫🔫|Szellemirtók", en: "👻🚫🔫|Ghostbusters"}}
+- {id: emo-0008, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦖🏝️|Jurassic Park", en: "🦖🏝️|Jurassic Park"}}
+- {id: emo-0009, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐭👨‍🍳🇫🇷|L'ecsó", en: "🐭👨‍🍳🇫🇷|Ratatouille"}}
+- {id: emo-0010, spice: 0, intimacy: 0, tags: [film], text: {hu: "🎈🏠👴|Fel!", en: "🎈🏠👴|Up"}}
+- {id: emo-0011, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦇🌃🦸|Batman", en: "🦇🌃🦸|Batman"}}
+- {id: emo-0012, spice: 0, intimacy: 0, tags: [film], text: {hu: "⚡👓🧙|Harry Potter", en: "⚡👓🧙|Harry Potter"}}
+- {id: emo-0013, spice: 0, intimacy: 0, tags: [film], text: {hu: "🏴‍☠️🚢💀|A Karib-tenger kalózai", en: "🏴‍☠️🚢💀|Pirates of the Caribbean"}}
+- {id: emo-0014, spice: 0, intimacy: 0, tags: [film], text: {hu: "🤖🌱🚀|WALL-E", en: "🤖🌱🚀|WALL-E"}}
+- {id: emo-0015, spice: 0, intimacy: 0, tags: [film], text: {hu: "🥊🇮🇹🏃|Rocky", en: "🥊🇮🇹🏃|Rocky"}}
+- {id: emo-0016, spice: 0, intimacy: 0, tags: [film], text: {hu: "🍫🏭🎫|Charlie és a csokigyár", en: "🍫🏭🎫|Charlie and the Chocolate Factory"}}
+- {id: emo-0017, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧸🍯🐝|Micimackó", en: "🧸🍯🐝|Winnie the Pooh"}}
+- {id: emo-0018, spice: 0, intimacy: 0, tags: [film], text: {hu: "👽📞🏠|E. T.", en: "👽📞🏠|E.T."}}
+- {id: emo-0019, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🌅⏰🥇|Ki korán kel, aranyat lel", en: "🐦⏰🪱|The early bird catches the worm"}}
+- {id: emo-0020, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🍎📅👨‍⚕️🚫|Napi egy alma az orvost távol tartja", en: "🍎📅👨‍⚕️🚫|An apple a day keeps the doctor away"}}
+- {id: emo-0021, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦈🌊😱|A cápa", en: "🦈🌊😱|Jaws"}}
+- {id: emo-0022, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚗⚡⏰|Vissza a jövőbe", en: "🚗⚡⏰|Back to the Future"}}
+- {id: emo-0023, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐼🥋🍜|Kung Fu Panda", en: "🐼🥋🍜|Kung Fu Panda"}}
+- {id: emo-0024, spice: 0, intimacy: 0, tags: [film], text: {hu: "👦🏠🪤🎄|Reszkessetek, betörők!", en: "👦🏠🪤🎄|Home Alone"}}
+- {id: emo-0025, spice: 0, intimacy: 0, tags: [film], text: {hu: "🤠🚀🧸|Toy Story", en: "🤠🚀🧸|Toy Story"}}
+- {id: emo-0026, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧊🐘🐿️|Jégkorszak", en: "🧊🐘🐿️|Ice Age"}}
+- {id: emo-0027, spice: 0, intimacy: 0, tags: [film], text: {hu: "👹🧅🐴|Shrek", en: "👹🧅🐴|Shrek"}}
+- {id: emo-0028, spice: 0, intimacy: 0, tags: [film], text: {hu: "💊🕶️🐇|Mátrix", en: "💊🕶️🐇|The Matrix"}}
+- {id: emo-0029, spice: 0, intimacy: 0, tags: [film], text: {hu: "🕵️🍸🔫|James Bond", en: "🕵️🍸🔫|James Bond"}}
+- {id: emo-0030, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐕🗣️🚫🦷|Amelyik kutya ugat, az nem harap", en: "🐕🗣️🚫🦷|A barking dog never bites"}}
+- {id: emo-0031, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🍎🌳📏|Nem esik messze az alma a fájától", en: "🍎🌳📏|The apple doesn't fall far from the tree"}}
+- {id: emo-0032, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👥👥🍲🔥|Sok szakács elsózza a levest", en: "👨‍🍳👨‍🍳👨‍🍳🍲|Too many cooks spoil the broth"}}
+- {id: emo-0033, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐢🏁🥇|Lassan járj, tovább érsz", en: "🐢🏁🥇|Slow and steady wins the race"}}
+- {id: emo-0034, spice: 0, intimacy: 0, tags: [saying], text: {hu: "✨≠🥇|Nem mind arany, ami fénylik", en: "✨≠🥇|All that glitters is not gold"}}
+- {id: emo-0035, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🤝🆘👬|Bajban ismerszik meg a barát", en: "🤝🆘👬|A friend in need is a friend indeed"}}
+- {id: emo-0036, spice: 0, intimacy: 0, tags: [song], text: {hu: "👑🎤🌌|Bohemian Rhapsody", en: "👑🎤🌌|Bohemian Rhapsody"}}
+- {id: emo-0037, spice: 0, intimacy: 0, tags: [song], text: {hu: "💛🌊⚓|Yellow Submarine", en: "💛🌊⚓|Yellow Submarine"}}
+- {id: emo-0038, spice: 0, intimacy: 0, tags: [song], text: {hu: "☂️🌧️👩|Umbrella", en: "☂️🌧️👩|Umbrella"}}
+- {id: emo-0039, spice: 0, intimacy: 0, tags: [song], text: {hu: "👁️🐯🥊|Eye of the Tiger", en: "👁️🐯🥊|Eye of the Tiger"}}
+- {id: emo-0040, spice: 0, intimacy: 0, tags: [song], text: {hu: "🧟🌙🕺|Thriller", en: "🧟🌙🕺|Thriller"}}
+- {id: emo-0041, spice: 0, intimacy: 0, tags: [song], text: {hu: "🔔🔔🛷|Jingle Bells", en: "🔔🔔🛷|Jingle Bells"}}
+- {id: emo-0042, spice: 0, intimacy: 0, tags: [song], text: {hu: "💜🌧️|Purple Rain", en: "💜🌧️|Purple Rain"}}
+- {id: emo-0043, spice: 0, intimacy: 0, tags: [song], text: {hu: "👋👋👶|Bye Bye Bye", en: "👋👋👶|Bye Bye Bye"}}

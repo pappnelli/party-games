@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: most-0001, spice: 0, intimacy: 0, text: {hu: "Ki a legvalószínűbb, hogy elalszik a buli közepén?", en: "Who is most likely to fall asleep in the middle of the party?"}}
 - {id: most-0002, spice: 0, intimacy: 0, text: {hu: "Ki a legvalószínűbb, hogy híres lesz?", en: "Who is most likely to become famous?"}}
 - {id: most-0003, spice: 0, intimacy: 0, text: {hu: "Ki a legvalószínűbb, hogy eltéved a saját városában?", en: "Who is most likely to get lost in their own city?"}}

@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: prov-0001, spice: 0, intimacy: 0, text: {hu: "Az ananász a pizzán teljesen rendben van.", en: "Pineapple on pizza is perfectly fine."}}
 - {id: prov-0002, spice: 0, intimacy: 0, text: {hu: "A reggeli a nap legtúlértékeltebb étkezése.", en: "Breakfast is the most overrated meal of the day."}}
 - {id: prov-0003, spice: 0, intimacy: 0, text: {hu: "A macskák jobb társak, mint a kutyák.", en: "Cats are better companions than dogs."}}

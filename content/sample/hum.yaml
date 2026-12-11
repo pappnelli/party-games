@@ -1,17 +1,36 @@
-# Sample deck for the public repository. The full content lives in a private one.
-- {id: hum-0001, spice: 0, intimacy: 0, text: {hu: "Boldog születésnapot", en: "Happy Birthday"}}
-- {id: hum-0002, spice: 0, intimacy: 0, text: {hu: "Jingle Bells", en: "Jingle Bells"}}
-- {id: hum-0003, spice: 0, intimacy: 0, text: {hu: "Csendes éj", en: "Silent Night"}}
-- {id: hum-0004, spice: 0, intimacy: 0, text: {hu: "Örömóda", en: "Ode to Joy"}}
-- {id: hum-0005, spice: 0, intimacy: 0, text: {hu: "Für Elise", en: "Für Elise"}}
-- {id: hum-0006, spice: 0, intimacy: 0, text: {hu: "Star Wars főcímzene", en: "Star Wars main theme"}}
-- {id: hum-0007, spice: 0, intimacy: 0, text: {hu: "Harry Potter főcímzene", en: "Harry Potter theme"}}
-- {id: hum-0008, spice: 0, intimacy: 0, text: {hu: "Rózsaszín párduc", en: "The Pink Panther"}}
-- {id: hum-0009, spice: 0, intimacy: 0, text: {hu: "Mission: Impossible", en: "Mission: Impossible theme"}}
-- {id: hum-0010, spice: 0, intimacy: 0, text: {hu: "Super Mario", en: "Super Mario theme"}}
-- {id: hum-0011, spice: 0, intimacy: 0, text: {hu: "Tavaszi szél vizet áraszt", en: "Twinkle, Twinkle, Little Star"}}
-- {id: hum-0012, spice: 0, intimacy: 0, text: {hu: "Boci, boci tarka", en: "Frère Jacques"}}
-- {id: hum-0013, spice: 0, intimacy: 0, text: {hu: "Radetzky-induló", en: "Radetzky March"}}
-- {id: hum-0014, spice: 0, intimacy: 0, text: {hu: "Kék Duna keringő", en: "The Blue Danube"}}
-- {id: hum-0015, spice: 0, intimacy: 0, text: {hu: "Indiana Jones", en: "Indiana Jones theme"}}
-- {id: hum-0016, spice: 0, intimacy: 0, text: {hu: "A Simpson család", en: "The Simpsons theme"}}
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: hum-0001, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Boldog születésnapot", en: "Happy Birthday"}}
+- {id: hum-0002, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Jingle Bells", en: "Jingle Bells"}}
+- {id: hum-0003, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Csendes éj", en: "Silent Night"}}
+- {id: hum-0004, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Örömóda", en: "Ode to Joy"}}
+- {id: hum-0005, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Für Elise", en: "Für Elise"}}
+- {id: hum-0006, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Star Wars főcímzene", en: "Star Wars main theme"}}
+- {id: hum-0007, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Harry Potter főcímzene", en: "Harry Potter theme"}}
+- {id: hum-0008, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Rózsaszín párduc", en: "The Pink Panther"}}
+- {id: hum-0009, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Mission: Impossible", en: "Mission: Impossible theme"}}
+- {id: hum-0010, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Super Mario", en: "Super Mario theme"}}
+- {id: hum-0011, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Tavaszi szél vizet áraszt", en: "Twinkle, Twinkle, Little Star"}}
+- {id: hum-0012, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Boci, boci tarka", en: "Frère Jacques"}}
+- {id: hum-0013, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Radetzky-induló", en: "Radetzky March"}}
+- {id: hum-0014, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Kék Duna keringő", en: "The Blue Danube"}}
+- {id: hum-0015, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Indiana Jones", en: "Indiana Jones theme"}}
+- {id: hum-0016, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Simpson család", en: "The Simpsons theme"}}
+- {id: hum-0017, spice: 0, intimacy: 0, tags: [screen], text: {hu: "James Bond főcímzene", en: "James Bond theme"}}
+- {id: hum-0018, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Trónok harca", en: "Game of Thrones theme"}}
+- {id: hum-0019, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Jóbarátok főcímdal", en: "Friends theme"}}
+- {id: hum-0020, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Titanic betétdal", en: "Titanic theme song"}}
+- {id: hum-0021, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Karib-tenger kalózai", en: "Pirates of the Caribbean theme"}}
+- {id: hum-0022, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Kis éji zene", en: "Eine kleine Nachtmusik"}}
+- {id: hum-0023, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Az V. szimfónia (Beethoven)", en: "Beethoven's Fifth"}}
+- {id: hum-0024, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Magyar tánc (Brahms)", en: "Hungarian Dance (Brahms)"}}
+- {id: hum-0025, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Wilhelm Tell nyitány", en: "William Tell Overture"}}
+- {id: hum-0026, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Süss fel nap", en: "Itsy Bitsy Spider"}}
+- {id: hum-0027, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Kiskarácsony, nagykarácsony", en: "We Wish You a Merry Christmas"}}
+- {id: hum-0028, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Hull a pelyhes fehér hó", en: "Let It Snow"}}
+- {id: hum-0029, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Egy megérett a meggy", en: "Old MacDonald"}}
+- {id: hum-0030, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Debrecenbe kéne menni", en: "Baa Baa Black Sheep"}}
+- {id: hum-0031, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "A csitári hegyek alatt", en: "A csitári hegyek alatt"}}
+- {id: hum-0032, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Hull a szilva a fáról", en: "Hull a szilva a fáról"}}
+- {id: hum-0033, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Az a szép, az a szép", en: "Az a szép, az a szép"}}
+- {id: hum-0034, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Érik a szőlő", en: "Érik a szőlő"}}
+- {id: hum-0035, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Himnusz", en: "Hungarian national anthem"}}

@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: para-0001, spice: 0, intimacy: 0, text: {hu: "Ki az a körben, aki a legtöbbet telefonozik?", en: "Who here is on their phone the most?"}}
 - {id: para-0002, spice: 0, intimacy: 0, text: {hu: "Kire bíznád rá a kutyádat egy hétre?", en: "Who would you trust with your dog for a week?"}}
 - {id: para-0003, spice: 0, intimacy: 0, text: {hu: "Ki főzne a legrosszabbul egy lakatlan szigeten?", en: "Who would be the worst cook on a desert island?"}}

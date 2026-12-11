@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: freq-0001, spice: 0, intimacy: 0, text: {hu: "Hideg|Forró", en: "Cold|Hot"}}
 - {id: freq-0002, spice: 0, intimacy: 0, text: {hu: "Haszontalan találmány|Zseniális találmány", en: "Useless invention|Brilliant invention"}}
 - {id: freq-0003, spice: 0, intimacy: 0, text: {hu: "Rossz ajándék|Álomajándék", en: "Bad present|Dream present"}}

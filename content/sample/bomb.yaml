@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: bomb-0001, spice: 0, intimacy: 0, tags: [category], text: {hu: "Gyümölcsök", en: "Fruits"}}
 - {id: bomb-0002, spice: 0, intimacy: 0, tags: [category], text: {hu: "Állatok az állatkertben", en: "Animals in a zoo"}}
 - {id: bomb-0003, spice: 0, intimacy: 0, tags: [category], text: {hu: "Európai országok", en: "European countries"}}

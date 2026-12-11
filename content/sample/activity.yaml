@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: act-0001, spice: 0, intimacy: 0, text: {hu: "Fogmosás", en: "Brushing teeth"}}
 - {id: act-0002, spice: 0, intimacy: 0, text: {hu: "Esküvő", en: "Wedding"}}
 - {id: act-0003, spice: 0, intimacy: 0, text: {hu: "Villanyszerelő", en: "Electrician"}}
@@ -19,3 +19,23 @@
 - {id: act-0018, spice: 0, intimacy: 0, text: {hu: "Hegymászás", en: "Mountain climbing"}}
 - {id: act-0019, spice: 0, intimacy: 0, text: {hu: "Szúnyog", en: "Mosquito"}}
 - {id: act-0020, spice: 0, intimacy: 0, text: {hu: "Piknik", en: "Picnic"}}
+- {id: act-0021, spice: 0, intimacy: 0, text: {hu: "Palacsintasütés", en: "Making pancakes"}}
+- {id: act-0022, spice: 0, intimacy: 0, text: {hu: "Mozdonyvezető", en: "Train driver"}}
+- {id: act-0023, spice: 0, intimacy: 0, text: {hu: "Jetlag", en: "Jet lag"}}
+- {id: act-0024, spice: 0, intimacy: 0, text: {hu: "Szelfibot", en: "Selfie stick"}}
+- {id: act-0025, spice: 0, intimacy: 0, text: {hu: "Korcsolyázás", en: "Ice skating"}}
+- {id: act-0026, spice: 0, intimacy: 0, text: {hu: "Varázsló", en: "Wizard"}}
+- {id: act-0027, spice: 0, intimacy: 0, text: {hu: "Lebukás", en: "Getting caught"}}
+- {id: act-0028, spice: 0, intimacy: 0, text: {hu: "Pávián", en: "Baboon"}}
+- {id: act-0029, spice: 0, intimacy: 0, text: {hu: "Hangyaboly", en: "Anthill"}}
+- {id: act-0030, spice: 0, intimacy: 0, text: {hu: "Bungee jumping", en: "Bungee jumping"}}
+- {id: act-0031, spice: 0, intimacy: 0, text: {hu: "Ablakpucolás", en: "Cleaning windows"}}
+- {id: act-0032, spice: 0, intimacy: 0, text: {hu: "Fogadalom", en: "New Year's resolution"}}
+- {id: act-0033, spice: 0, intimacy: 0, text: {hu: "Kaszkadőr", en: "Stunt double"}}
+- {id: act-0034, spice: 0, intimacy: 0, text: {hu: "Naplemente", en: "Sunset"}}
+- {id: act-0035, spice: 0, intimacy: 0, text: {hu: "Költözés", en: "Moving house"}}
+- {id: act-0036, spice: 0, intimacy: 0, text: {hu: "Árverés", en: "Auction"}}
+- {id: act-0037, spice: 0, intimacy: 0, text: {hu: "Lótuszülés", en: "Lotus position"}}
+- {id: act-0038, spice: 0, intimacy: 0, text: {hu: "Dugó a körforgalomban", en: "Traffic jam"}}
+- {id: act-0039, spice: 0, intimacy: 0, text: {hu: "Súlyemelés", en: "Weightlifting"}}
+- {id: act-0040, spice: 0, intimacy: 0, text: {hu: "Titok", en: "Secret"}}

@@ -22,9 +22,10 @@ internal fun ResultsScreen(controller: AppController) {
         title = s.results,
         bottomBar = {
             val evening = controller.evening
-            if (evening.mixSize > 0) {
-                val done = evening.mixSize - evening.queue.size
-                BigButton("🎲 ${s.next} ($done/${evening.mixSize})", onClick = { controller.playNextInMix() })
+            if (evening.mixing) {
+                BigButton("🎲 ${s.next} (${evening.step}/${evening.plan.size})", onClick = {
+                    controller.playNextInMix()
+                })
             } else {
                 BigButton(s.playAgain, onClick = { controller.startGame() })
             }
@@ -32,6 +33,7 @@ internal fun ResultsScreen(controller: AppController) {
         },
     ) {
         view.teamScore?.let { Text("${s.together}: $it ★", style = MaterialTheme.typography.headlineMedium) }
+        if (controller.evening.mixing) MixStandings(controller)
         view.players
             .sortedWith(
                 compareByDescending<Player> { view.scores[it.id] ?: 0 }

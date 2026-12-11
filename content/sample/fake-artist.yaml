@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: fa-0001, spice: 0, intimacy: 0, text: {hu: "Állatok: zsiráf", en: "Animals: giraffe"}}
 - {id: fa-0002, spice: 0, intimacy: 0, text: {hu: "Állatok: bálna", en: "Animals: whale"}}
 - {id: fa-0003, spice: 0, intimacy: 0, text: {hu: "Járművek: helikopter", en: "Vehicles: helicopter"}}
@@ -13,3 +13,15 @@
 - {id: fa-0012, spice: 0, intimacy: 0, text: {hu: "Tárgyak: esernyő", en: "Objects: umbrella"}}
 - {id: fa-0013, spice: 0, intimacy: 0, text: {hu: "Tárgyak: szemüveg", en: "Objects: glasses"}}
 - {id: fa-0014, spice: 0, intimacy: 0, text: {hu: "Sport: kosárlabda", en: "Sport: basketball"}}
+- {id: fa-0015, spice: 0, intimacy: 0, text: {hu: "Állatok: teknős", en: "Animals: turtle"}}
+- {id: fa-0016, spice: 0, intimacy: 0, text: {hu: "Állatok: pillangó", en: "Animals: butterfly"}}
+- {id: fa-0017, spice: 0, intimacy: 0, text: {hu: "Járművek: traktor", en: "Vehicles: tractor"}}
+- {id: fa-0018, spice: 0, intimacy: 0, text: {hu: "Ételek: fagyi", en: "Food: ice cream"}}
+- {id: fa-0019, spice: 0, intimacy: 0, text: {hu: "Ételek: pizzaszelet", en: "Food: pizza slice"}}
+- {id: fa-0020, spice: 0, intimacy: 0, text: {hu: "Épületek: szélmalom", en: "Buildings: windmill"}}
+- {id: fa-0021, spice: 0, intimacy: 0, text: {hu: "Természet: szivárvány", en: "Nature: rainbow"}}
+- {id: fa-0022, spice: 0, intimacy: 0, text: {hu: "Hangszerek: dob", en: "Instruments: drum"}}
+- {id: fa-0023, spice: 0, intimacy: 0, text: {hu: "Tárgyak: kulcs", en: "Objects: key"}}
+- {id: fa-0024, spice: 0, intimacy: 0, text: {hu: "Tárgyak: villanykörte", en: "Objects: light bulb"}}
+- {id: fa-0025, spice: 0, intimacy: 0, text: {hu: "Sport: síelés", en: "Sport: skiing"}}
+- {id: fa-0026, spice: 0, intimacy: 0, text: {hu: "Ruha: kalap", en: "Clothing: hat"}}

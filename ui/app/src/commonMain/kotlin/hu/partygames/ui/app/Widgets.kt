@@ -17,6 +17,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -51,7 +52,12 @@ internal fun <A : Any, V : GameView> GameFrame(
     ) {
         LocalChaos.current?.let { chaos ->
             SectionCard(onClick = chaos.another) {
-                Text("🌀 ${chaos.text[play.language]}", color = MaterialTheme.colorScheme.tertiary)
+                Text(
+                    "🌀 ${shared(play.view.players, play.language) {
+                        chaos.text[it]
+                    }}",
+                    color = MaterialTheme.colorScheme.tertiary,
+                )
             }
         }
         content()
@@ -62,10 +68,22 @@ internal fun <A : Any, V : GameView> GameFrame(
     }
 }
 
+/** Whether a mixed group sees shared cards in both languages. */
+val LocalBilingual = staticCompositionLocalOf { true }
+
+@Composable
+internal fun otherLanguages(players: List<Player>, main: Language): List<Language> =
+    if (LocalBilingual.current) players.map { it.language }.distinct() - main else emptyList()
+
+/** A short shared text on one line: the main language first, then the others. */
+@Composable
+internal fun shared(players: List<Player>, main: Language, text: (Language) -> String): String =
+    (listOf(main) + otherLanguages(players, main)).map(text).distinct().joinToString(" / ")
+
 /** Big text in the main language, with the group's other languages below. */
 @Composable
 internal fun BilingualCard(players: List<Player>, main: Language, text: (Language) -> String) {
-    val others = players.map { it.language }.distinct() - main
+    val others = otherLanguages(players, main)
     SectionCard {
         Text(
             text(main),

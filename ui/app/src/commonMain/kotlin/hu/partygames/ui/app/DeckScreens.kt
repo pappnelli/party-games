@@ -40,7 +40,7 @@ internal fun PickDeckScreen(play: Play<NhieAction, NhieView>, question: Localize
     ) {
         Text("${play.t("Felolvassa", "Reading")}: ${view.reader.name}", color = MaterialTheme.colorScheme.secondary)
         BilingualCard(view.players, view.reader.language) { statement[it] }
-        Text(question[play.language], style = MaterialTheme.typography.titleLarge)
+        Text(shared(view.players, play.language) { question[it] }, style = MaterialTheme.typography.titleLarge)
         PlayerChips(view.players, view.confessed) { play.send(NhieAction.ToggleConfessed(it)) }
         if (view.storyMode && view.confessed.isNotEmpty()) {
             Text(play.t("Meséljétek el! (30 mp)", "Tell the story! (30 s)"), color = MaterialTheme.colorScheme.tertiary)

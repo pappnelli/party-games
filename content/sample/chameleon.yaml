@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: cham-0001, spice: 0, intimacy: 0, text: {hu: "Állatok: elefánt, zsiráf, pingvin, delfin, bagoly, krokodil, nyúl, cápa", en: "Animals: elephant, giraffe, penguin, dolphin, owl, crocodile, rabbit, shark"}}
 - {id: cham-0002, spice: 0, intimacy: 0, text: {hu: "Ételek: pizza, gulyás, szusi, palacsinta, hamburger, rántott hús, leves, saláta", en: "Food: pizza, goulash, sushi, pancake, burger, schnitzel, soup, salad"}}
 - {id: cham-0003, spice: 0, intimacy: 0, text: {hu: "Helyek: strand, iskola, kórház, repülőtér, mozi, piac, templom, edzőterem", en: "Places: beach, school, hospital, airport, cinema, market, church, gym"}}
@@ -9,3 +9,10 @@
 - {id: cham-0008, spice: 0, intimacy: 0, text: {hu: "Otthon: kanapé, hűtő, tükör, ágy, mosógép, könyvespolc, kád, függöny", en: "At home: sofa, fridge, mirror, bed, washing machine, bookshelf, bathtub, curtain"}}
 - {id: cham-0009, spice: 0, intimacy: 0, text: {hu: "Természet: hegy, sivatag, vízesés, barlang, erdő, sziget, gleccser, mocsár", en: "Nature: mountain, desert, waterfall, cave, forest, island, glacier, swamp"}}
 - {id: cham-0010, spice: 0, intimacy: 0, text: {hu: "Hangszerek: gitár, zongora, dob, hegedű, trombita, fuvola, harmonika, hárfa", en: "Instruments: guitar, piano, drums, violin, trumpet, flute, accordion, harp"}}
+- {id: cham-0011, spice: 0, intimacy: 0, text: {hu: "Italok: kávé, limonádé, tea, kakaó, szörp, turmix, ásványvíz, forralt bor", en: "Drinks: coffee, lemonade, tea, cocoa, squash, smoothie, sparkling water, mulled wine"}}
+- {id: cham-0012, spice: 0, intimacy: 0, text: {hu: "Ruhák: sál, kabát, szandál, nyakkendő, pizsama, kesztyű, szoknya, fürdőruha", en: "Clothes: scarf, coat, sandals, tie, pyjamas, gloves, skirt, swimsuit"}}
+- {id: cham-0013, spice: 0, intimacy: 0, text: {hu: "Mesék: Piroska, Hófehérke, Pinokkió, Hamupipőke, Jancsi és Juliska, A rút kiskacsa, Csipkerózsika, A három kismalac", en: "Tales: Red Riding Hood, Snow White, Pinocchio, Cinderella, Hansel and Gretel, The Ugly Duckling, Sleeping Beauty, The Three Little Pigs"}}
+- {id: cham-0014, spice: 0, intimacy: 0, text: {hu: "Időjárás: hó, vihar, köd, kánikula, jégeső, szivárvány, szél, ónos eső", en: "Weather: snow, storm, fog, heatwave, hail, rainbow, wind, freezing rain"}}
+- {id: cham-0015, spice: 0, intimacy: 0, text: {hu: "Szerszámok: kalapács, fűrész, csavarhúzó, létra, fúró, ecset, ásó, mérőszalag", en: "Tools: hammer, saw, screwdriver, ladder, drill, paintbrush, spade, tape measure"}}
+- {id: cham-0016, spice: 0, intimacy: 0, text: {hu: "Gyümölcsök: alma, banán, eper, dinnye, szőlő, citrom, barack, kiwi", en: "Fruit: apple, banana, strawberry, melon, grape, lemon, peach, kiwi"}}
+- {id: cham-0017, spice: 0, intimacy: 0, text: {hu: "Kütyük: telefon, laptop, fülhallgató, okosóra, drón, nyomtató, projektor, e-olvasó", en: "Gadgets: phone, laptop, headphones, smartwatch, drone, printer, projector, e-reader"}}

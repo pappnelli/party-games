@@ -40,9 +40,13 @@ internal fun ChameleonScreen(play: Play<ChameleonAction, ChameleonState>) {
 
     @Composable
     fun WordList(language: Language, highlight: Int?) {
+        val others = if (language == play.language) otherLanguages(view.players, language) else emptyList()
+        fun joined(pick: (String) -> String) =
+            (listOf(language) + others).map { pick(topic.text[it]) }.distinct().joinToString(" / ")
         SectionCard {
-            Text(topic.text[language].topicName(), style = MaterialTheme.typography.titleLarge)
-            topic.text[language].topicWords().forEachIndexed { index, word ->
+            Text(joined { it.topicName() }, style = MaterialTheme.typography.titleLarge)
+            topic.text[language].topicWords().indices.forEach { index ->
+                val word = joined { it.topicWords()[index] }
                 Text(
                     if (index == highlight) "👉 $word" else word,
                     style = MaterialTheme.typography.titleMedium,
@@ -149,7 +153,8 @@ internal fun LifeboatScreen(play: Play<LifeboatAction, LifeboatState>) {
             LifeboatPhase.VOTE -> {
                 Headline(play.t("Kit mentetek meg?", "Who do you save?"))
                 view.players.forEachIndexed { index, player ->
-                    SecondaryButton("${player.name}: ${view.roleOf(index).text[play.language]}") {
+                    val role = shared(view.players, play.language) { view.roleOf(index).text[it] }
+                    SecondaryButton("${player.name}: $role") {
                         play.send(LifeboatAction.Save(player.id))
                     }
                 }
@@ -170,7 +175,11 @@ internal fun FrequencyScreen(play: Play<FrequencyAction, FrequencyState>) {
 
     @Composable
     fun Ends(language: Language) {
-        val (left, right) = spectrum.text[language].split('|')
+        val ends = spectrum.text[language].split('|')
+        val others = if (language == play.language) otherLanguages(view.players, language) else emptyList()
+        val (left, right) = ends.indices.map { side ->
+            (listOf(ends[side]) + others.map { spectrum.text[it].split('|')[side] }).joinToString(" / ")
+        }
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             Text("◀ $left", Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
             Text("$right ▶", style = MaterialTheme.typography.titleMedium)

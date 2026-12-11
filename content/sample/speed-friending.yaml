@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: sf-0001, spice: 0, intimacy: 0, text: {hu: "Mi volt a legjobb dolog, ami a héten történt veled?", en: "What was the best thing that happened to you this week?"}}
 - {id: sf-0002, spice: 0, intimacy: 0, text: {hu: "Ha holnap bárhová utazhatnál, hova mennél?", en: "If you could travel anywhere tomorrow, where would you go?"}}
 - {id: sf-0003, spice: 0, intimacy: 0, text: {hu: "Mi volt gyerekként az álommunkád?", en: "What was your dream job as a child?"}}
@@ -11,3 +11,19 @@
 - {id: sf-0010, spice: 0, intimacy: 0, text: {hu: "Mitől lesz jó napod?", en: "What makes a day good for you?"}}
 - {id: sf-0011, spice: 0, intimacy: 0, text: {hu: "Milyen szokásodon változtatnál?", en: "Which habit would you change?"}}
 - {id: sf-0012, spice: 0, intimacy: 0, text: {hu: "Mi a kedvenc családi történeted?", en: "What is your favourite family story?"}}
+- {id: sf-0013, spice: 0, intimacy: 0, text: {hu: "Melyik dalra nem tudsz nem táncolni?", en: "Which song makes you dance every time?"}}
+- {id: sf-0014, spice: 0, intimacy: 0, text: {hu: "Mi volt a legjobb ajándék, amit valaha kaptál?", en: "What is the best present you ever got?"}}
+- {id: sf-0015, spice: 0, intimacy: 0, text: {hu: "Reggeli vagy esti ember vagy, és honnan látszik?", en: "Are you a morning or evening person, and how does it show?"}}
+- {id: sf-0016, spice: 0, intimacy: 0, text: {hu: "Mi az, amit mindenképp ki akarsz próbálni?", en: "What do you definitely want to try?"}}
+- {id: sf-0017, spice: 0, intimacy: 0, text: {hu: "Ki tanította neked a legfontosabb dolgot?", en: "Who taught you the most important thing?"}}
+- {id: sf-0018, spice: 0, intimacy: 0, text: {hu: "Mi a legjobb étel, amit el tudsz készíteni?", en: "What is the best dish you can make?"}}
+- {id: sf-0019, spice: 0, intimacy: 0, text: {hu: "Min nevettél utoljára nagyot?", en: "What made you laugh out loud recently?"}}
+- {id: sf-0020, spice: 0, intimacy: 0, text: {hu: "Melyik helyre mennél vissza szívesen?", en: "Which place would you gladly go back to?"}}
+- {id: sf-0021, spice: 0, intimacy: 0, text: {hu: "Mi volt a legfurcsább munkád vagy feladatod?", en: "What was your strangest job or task?"}}
+- {id: sf-0022, spice: 0, intimacy: 0, text: {hu: "Mit szoktál csinálni, amikor elakadsz valamiben?", en: "What do you do when you get stuck?"}}
+- {id: sf-0023, spice: 0, intimacy: 0, text: {hu: "Melyik kitalált világban élnél?", en: "Which fictional world would you live in?"}}
+- {id: sf-0024, spice: 0, intimacy: 0, text: {hu: "Mire vagy büszke az elmúlt évből?", en: "What from the past year are you proud of?"}}
+- {id: sf-0025, spice: 0, intimacy: 2, text: {hu: "Mikor érezted utoljára, hogy valaki igazán figyel rád?", en: "When did you last feel truly listened to?"}}
+- {id: sf-0026, spice: 0, intimacy: 2, text: {hu: "Mit szeretnél, hogy mások hamarabb megtudjanak rólad?", en: "What do you wish people knew about you sooner?"}}
+- {id: sf-0027, spice: 0, intimacy: 2, text: {hu: "Mi változott benned a legtöbbet az elmúlt öt évben?", en: "What has changed most in you over five years?"}}
+- {id: sf-0028, spice: 0, intimacy: 2, text: {hu: "Miért vagy most hálás?", en: "What are you grateful for right now?"}}

@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: chaos-0001, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „nem”.", en: "Nobody may say “no”."}}
 - {id: chaos-0002, spice: 0, intimacy: 0, text: {hu: "Tilos mutogatni ujjal.", en: "No pointing with fingers."}}
 - {id: chaos-0003, spice: 0, intimacy: 0, text: {hu: "Mindenki a beceneved helyett „Főnök”-nek szólít mindenkit.", en: "Call everyone “Boss” instead of their name."}}
@@ -9,3 +9,13 @@
 - {id: chaos-0008, spice: 0, intimacy: 0, text: {hu: "Tilos angol szavakat használni.", en: "No words borrowed from another language."}}
 - {id: chaos-0009, spice: 0, intimacy: 0, text: {hu: "Beszéd előtt emeld fel a kezed.", en: "Raise your hand before speaking."}}
 - {id: chaos-0010, spice: 0, intimacy: 0, text: {hu: "Mindenki suttog.", en: "Everyone whispers."}}
+- {id: chaos-0011, spice: 0, intimacy: 0, text: {hu: "Mindenki egy kézzel játszik, a másik a háta mögött.", en: "Play one-handed, the other behind your back."}}
+- {id: chaos-0012, spice: 0, intimacy: 0, text: {hu: "Tilos keresztbe tenni a lábad.", en: "No crossing your legs."}}
+- {id: chaos-0013, spice: 0, intimacy: 0, text: {hu: "Aki kérdez, előbb koccint.", en: "Clink glasses before asking anything."}}
+- {id: chaos-0014, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani bárki nevét.", en: "Nobody may say anyone's name."}}
+- {id: chaos-0015, spice: 0, intimacy: 0, text: {hu: "Minden válasz előtt: „Őszintén szólva…”.", en: "Start every answer with “Honestly…”."}}
+- {id: chaos-0016, spice: 0, intimacy: 0, text: {hu: "Aki feláll, meghajol.", en: "Whoever stands up takes a bow."}}
+- {id: chaos-0017, spice: 0, intimacy: 0, text: {hu: "Tilos az asztalra könyökölni.", en: "No elbows on the table."}}
+- {id: chaos-0018, spice: 0, intimacy: 0, text: {hu: "Mindenki magázódik.", en: "Everyone talks very formally."}}
+- {id: chaos-0019, spice: 0, intimacy: 0, text: {hu: "Aki iszik, előtte kacsint valakire.", en: "Wink at someone before you drink."}}
+- {id: chaos-0020, spice: 0, intimacy: 0, text: {hu: "Tilos mondani, hogy „igen”.", en: "Nobody may say “yes”."}}

@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: spy-0001, spice: 0, intimacy: 0, text: {hu: "Strand: vízimentő, turista, fagyiárus, szörfös, napozó, büfés", en: "Beach: lifeguard, tourist, ice cream seller, surfer, sunbather, bartender"}}
 - {id: spy-0002, spice: 0, intimacy: 0, text: {hu: "Repülőgép: pilóta, utaskísérő, utas, síró gyerek, másodpilóta, potyautas", en: "Aeroplane: pilot, flight attendant, passenger, crying child, co-pilot, stowaway"}}
 - {id: spy-0003, spice: 0, intimacy: 0, text: {hu: "Kórház: sebész, ápoló, beteg, látogató, portás, rezidens", en: "Hospital: surgeon, nurse, patient, visitor, porter, junior doctor"}}
@@ -11,3 +11,11 @@
 - {id: spy-0010, spice: 0, intimacy: 0, text: {hu: "Edzőterem: edző, testépítő, kezdő, recepciós, takarító, jógaoktató", en: "Gym: coach, bodybuilder, beginner, receptionist, cleaner, yoga teacher"}}
 - {id: spy-0011, spice: 0, intimacy: 0, text: {hu: "Mozi: jegyszedő, popcornárus, néző, gépész, randizó, rendező", en: "Cinema: usher, popcorn seller, viewer, projectionist, person on a date, director"}}
 - {id: spy-0012, spice: 0, intimacy: 0, text: {hu: "Kalózhajó: kapitány, kormányos, szakács, fogoly, fedélzetmester, papagájgazda", en: "Pirate ship: captain, helmsman, cook, prisoner, boatswain, parrot keeper"}}
+- {id: spy-0013, spice: 0, intimacy: 0, text: {hu: "Múzeum: teremőr, idegenvezető, látogató, restaurátor, diákcsoport tanára, műtárgytolvaj", en: "Museum: guard, tour guide, visitor, restorer, school group teacher, art thief"}}
+- {id: spy-0014, spice: 0, intimacy: 0, text: {hu: "Vonat: kalauz, mozdonyvezető, ingázó, hátizsákos, büfés, bliccelő", en: "Train: conductor, driver, commuter, backpacker, snack seller, fare dodger"}}
+- {id: spy-0015, spice: 0, intimacy: 0, text: {hu: "Tengeralattjáró: kapitány, szonárkezelő, szakács, gépész, búvár, kutató", en: "Submarine: captain, sonar operator, cook, engineer, diver, researcher"}}
+- {id: spy-0016, spice: 0, intimacy: 0, text: {hu: "Karácsonyi vásár: forraltboros, kézműves, turista, zsebtolvaj, mikulás, kürtőskalácsos", en: "Christmas market: mulled wine seller, crafter, tourist, pickpocket, Santa, cake baker"}}
+- {id: spy-0017, spice: 0, intimacy: 0, text: {hu: "Filmforgatás: rendező, színész, operatőr, sminkes, kaszkadőr, statiszta", en: "Film set: director, actor, camera operator, make-up artist, stunt double, extra"}}
+- {id: spy-0018, spice: 0, intimacy: 0, text: {hu: "Kemping: sátorozó, gondnok, horgász, gyerektáboros, grillmester, szúnyogirtó", en: "Campsite: camper, warden, angler, camp leader, grill master, pest controller"}}
+- {id: spy-0019, spice: 0, intimacy: 0, text: {hu: "Fodrászat: fodrász, vendég, tanuló, recepciós, kozmetikus, türelmetlen várakozó", en: "Hair salon: hairdresser, client, trainee, receptionist, beautician, impatient waiter"}}
+- {id: spy-0020, spice: 0, intimacy: 0, text: {hu: "Stadion: bíró, szurkoló, edző, játékos, kommentátor, hot dog árus", en: "Stadium: referee, fan, coach, player, commentator, hot dog seller"}}

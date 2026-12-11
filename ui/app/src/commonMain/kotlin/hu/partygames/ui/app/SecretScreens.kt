@@ -105,7 +105,8 @@ internal fun SpyScreen(play: Play<SpyAction, SpyState>) {
     fun Places() {
         SectionCard {
             Text(play.t("Lehetséges helyszínek", "Possible places"), style = MaterialTheme.typography.titleMedium)
-            Text(view.places.joinToString(" · ") { it.text[play.language].topicName() })
+            val places = view.places.map { place -> shared(view.players, play.language) { place.text[it].topicName() } }
+            Text(places.joinToString(" · "))
         }
     }
 
@@ -304,7 +305,7 @@ internal fun AlibiScreen(play: Play<AlibiAction, AlibiState>) {
                 Note(play.t("Koppintsatok, ahol eltért a két válasz:", "Tap where the answers differed:"))
                 view.questions.forEachIndexed { index, question ->
                     val mark = if (index in view.mismatches) "❌" else "✔"
-                    SecondaryButton("$mark ${question.text[play.language]}") {
+                    SecondaryButton("$mark ${shared(view.players, play.language) { question.text[it] }}") {
                         play.send(AlibiAction.Mismatch(index))
                     }
                 }

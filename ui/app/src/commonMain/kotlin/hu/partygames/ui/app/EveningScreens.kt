@@ -20,62 +20,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
-import hu.partygames.core.model.Award
-import hu.partygames.core.model.AwardKind
-import hu.partygames.core.model.Language
-import hu.partygames.core.model.awards
-import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.SectionCard
-
-private fun Award.title(language: Language): String = when (kind) {
-    AwardKind.CHAMPION -> LocalizedText("🏆 Az este bajnoka", "🏆 Champion of the night")
-    AwardKind.THIRSTIEST -> LocalizedText("🍻 A legszomjasabb", "🍻 The thirstiest")
-    AwardKind.CLEAR_HEAD -> LocalizedText("🧠 A tiszta fejű", "🧠 The clear head")
-    AwardKind.UNLUCKY -> LocalizedText("🍀 A legpechesebb", "🍀 The unluckiest")
-    AwardKind.REGULAR -> LocalizedText("🎲 A legkitartóbb", "🎲 The most dedicated")
-}[language]
-
-private fun Award.detail(language: Language): String = when (kind) {
-    AwardKind.CHAMPION -> LocalizedText("$value pont", "$value points")
-    AwardKind.THIRSTIEST, AwardKind.CLEAR_HEAD -> LocalizedText("$value korty", "$value sips")
-    AwardKind.UNLUCKY -> LocalizedText("$value elveszített pont", "$value points lost")
-    AwardKind.REGULAR -> LocalizedText("$value játék", "$value games")
-}[language]
-
-@Composable
-internal fun AwardsScreen(controller: AppController) {
-    val language = controller.language
-    val s = strings(language)
-    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    val awards = controller.evening.night.awards()
-    val platform = LocalPlatform.current
-
-    PartyScreen(
-        title = t("Díjátadó", "Awards"),
-        bottomBar = {
-            if (awards.isNotEmpty()) {
-                BigButton(t("Megosztás", "Share"), onClick = {
-                    val lines = awards.joinToString("\n") {
-                        "${it.title(language)}: ${it.names.joinToString()} (${it.detail(language)})"
-                    }
-                    platform.share("Party Games\n$lines")
-                })
-                TextButton(onClick = { controller.evening.night = emptyMap() }) { Text(t("Új este", "New night")) }
-            }
-            TextButton(onClick = { controller.goTo(Screen.HOME) }) { Text(s.mainMenu) }
-        },
-    ) {
-        if (awards.isEmpty()) Text(t("Még nem játszottatok semmit.", "You haven't played anything yet."))
-        awards.forEach { award ->
-            SectionCard {
-                Text(award.title(language), style = MaterialTheme.typography.titleMedium)
-                Text(award.names.joinToString(), style = MaterialTheme.typography.headlineMedium)
-                Text(award.detail(language))
-            }
-        }
-    }
-}
 
 @Composable
 internal fun ChaosScreen(controller: AppController) {
@@ -135,7 +81,7 @@ internal fun EveningButtons(controller: AppController) {
 
     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         AssistChip(
-            onClick = { needNames = !controller.startMix() },
+            onClick = { needNames = !controller.offerMix() },
             label = { Text("🎲 ${t("Buli-mix", "Party mix")}") },
         )
         AssistChip(onClick = { controller.goTo(Screen.AWARDS) }, label = { Text("🏆 ${t("Díjak", "Awards")}") })

@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: five-0001, spice: 0, intimacy: 0, text: {hu: "Mondj 3 fagyiízt!", en: "Name 3 ice cream flavours!"}}
 - {id: five-0002, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, ami ragad!", en: "Name 3 sticky things!"}}
 - {id: five-0003, spice: 0, intimacy: 0, text: {hu: "Mondj 3 magyar várost!", en: "Name 3 Hungarian towns!"}}

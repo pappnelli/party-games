@@ -1,4 +1,4 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: tw-0001, spice: 0, intimacy: 0, text: {hu: "A 7 helyett tapsolj egyet.", en: "Clap once instead of saying 7."}}
 - {id: tw-0002, spice: 0, intimacy: 0, text: {hu: "A 3 helyett mondd: bumm.", en: "Say boom instead of 3."}}
 - {id: tw-0003, spice: 0, intimacy: 0, text: {hu: "A 11 után megfordul az irány.", en: "The direction reverses after 11."}}
@@ -9,3 +9,13 @@
 - {id: tw-0008, spice: 0, intimacy: 0, text: {hu: "A 17 helyett kacsints a következőre.", en: "Wink at the next player instead of 17."}}
 - {id: tw-0009, spice: 0, intimacy: 0, text: {hu: "A 2 és a 12 helyet cserél.", en: "2 and 12 swap places."}}
 - {id: tw-0010, spice: 0, intimacy: 0, text: {hu: "A 20-nál mindenki integet.", en: "Everyone waves on 20."}}
+- {id: tw-0011, spice: 0, intimacy: 0, text: {hu: "A 4 helyett koppints az asztalra.", en: "Tap the table instead of saying 4."}}
+- {id: tw-0012, spice: 0, intimacy: 0, text: {hu: "A 6 helyett mondj egy állatot.", en: "Name an animal instead of 6."}}
+- {id: tw-0013, spice: 0, intimacy: 0, text: {hu: "A 8-nál a következő kimarad.", en: "At 8 the next player is skipped."}}
+- {id: tw-0014, spice: 0, intimacy: 0, text: {hu: "A 10 helyett mondd a saját neved.", en: "Say your own name instead of 10."}}
+- {id: tw-0015, spice: 0, intimacy: 0, text: {hu: "A 13-at nem szabad kimondani, csak mutatni.", en: "13 may only be shown, not said."}}
+- {id: tw-0016, spice: 0, intimacy: 0, text: {hu: "A 15-nél mindenki iszik egy korty vizet.", en: "At 15 everyone sips some water."}}
+- {id: tw-0017, spice: 0, intimacy: 0, text: {hu: "A 16 helyett énekelj egy hangot.", en: "Sing a note instead of 16."}}
+- {id: tw-0018, spice: 0, intimacy: 0, text: {hu: "A 18-nál mindenki a levegőbe emeli a kezét.", en: "At 18 everyone raises a hand."}}
+- {id: tw-0019, spice: 0, intimacy: 0, text: {hu: "A 19 helyett mutass a plafonra.", en: "Point at the ceiling instead of 19."}}
+- {id: tw-0020, spice: 0, intimacy: 0, text: {hu: "A 21 után a számolás visszafelé indul.", en: "After 21 count backwards."}}

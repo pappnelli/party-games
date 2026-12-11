@@ -22,6 +22,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.unit.dp
+import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.ProfilePreset
@@ -100,6 +101,14 @@ internal fun PartySetupScreen(controller: AppController) {
         if (controller.drafts.size < MAX_PLAYERS) {
             TextButton(onClick = { controller.drafts.add(PlayerDraft(language = controller.language)) }) {
                 Text("+ ${s.addPlayer}")
+            }
+        }
+
+        if (controller.drafts.map { it.language }.distinct().size > 1) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                val label = LocalizedText("Kétnyelvű közös képernyő", "Bilingual shared screen")
+                Text(label[controller.language], Modifier.weight(1f))
+                Switch(checked = controller.bilingual, onCheckedChange = { controller.bilingual = it })
             }
         }
 

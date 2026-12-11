@@ -1,7 +1,17 @@
-# Sample deck for the public repository. The full content lives in a private one.
+# Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: two-0001, spice: 0, intimacy: 0, text: {hu: "Gyerekkori sztorik", en: "Childhood stories"}}
 - {id: two-0002, spice: 0, intimacy: 0, text: {hu: "Utazás és nyaralás", en: "Travel and holidays"}}
 - {id: two-0003, spice: 0, intimacy: 0, text: {hu: "Munka és iskola", en: "Work and school"}}
 - {id: two-0004, spice: 0, intimacy: 0, text: {hu: "Titkos tehetségek", en: "Hidden talents"}}
 - {id: two-0005, spice: 0, intimacy: 0, text: {hu: "Kínos pillanatok", en: "Awkward moments"}}
 - {id: two-0006, spice: 0, intimacy: 0, text: {hu: "Bármi, amit még nem tudnak rólad", en: "Anything they don't know about you"}}
+- {id: two-0007, spice: 0, intimacy: 0, text: {hu: "Állatos történetek", en: "Animal stories"}}
+- {id: two-0008, spice: 0, intimacy: 0, text: {hu: "Ételek, amiket kipróbáltál", en: "Things you have eaten"}}
+- {id: two-0009, spice: 0, intimacy: 0, text: {hu: "Találkozások híres emberekkel", en: "Meeting famous people"}}
+- {id: two-0010, spice: 0, intimacy: 0, text: {hu: "Balesetek és sérülések", en: "Accidents and injuries"}}
+- {id: two-0011, spice: 0, intimacy: 0, text: {hu: "Hobbik, amiket feladtál", en: "Hobbies you gave up"}}
+- {id: two-0012, spice: 0, intimacy: 0, text: {hu: "A családod", en: "Your family"}}
+- {id: two-0013, spice: 0, intimacy: 0, text: {hu: "Amit gyűjtöttél", en: "Things you collected"}}
+- {id: two-0014, spice: 0, intimacy: 0, text: {hu: "Éjszakai kalandok", en: "Night-time adventures"}}
+- {id: two-0015, spice: 0, intimacy: 0, text: {hu: "Közlekedés és járművek", en: "Transport and vehicles"}}
+- {id: two-0016, spice: 0, intimacy: 0, text: {hu: "Sport és verseny", en: "Sport and contests"}}
