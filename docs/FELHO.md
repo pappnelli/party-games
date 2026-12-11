@@ -5,8 +5,7 @@ A webes felületek feliratai kicsit eltérhetnek az itt leírtaktól.
 
 ## A. Szerver a felhőben (Render, ingyenes csomag)
 
-1. **A szerver-image legyen nyilvános.** GitHub → a profilod → *Packages* → `party-games-server` →
-   *Package settings* → *Change visibility* → *Public*. (A csomag az első sikeres CI-futás után jelenik meg.)
+1. A szerver-image-et a CI építi és tölti fel (`ghcr.io/pappnelli/party-games-server`), már nyilvánosan letölthető.
 2. **Render-fiók:** [render.com](https://render.com), belépés GitHubbal.
 3. *New* → *Blueprint* → válaszd a `party-games` repót. A [render.yaml](../render.yaml) alapján létrejön a szolgáltatás
    (frankfurti régió, ingyenes csomag). Ha bankkártyát kér, állj meg, és szólj.
