@@ -9,8 +9,10 @@ import hu.partygames.core.net.NetError
 import hu.partygames.core.net.NetJson
 import hu.partygames.core.net.RoomClient
 import hu.partygames.core.net.Seat
+import hu.partygames.core.net.ServerMessage
 import hu.partygames.core.net.joinLink
 import hu.partygames.core.net.parseJoinLink
+import hu.partygames.core.net.serverUrl
 import hu.partygames.games.online.PromptAction
 import hu.partygames.games.online.PromptPhase
 import hu.partygames.games.online.PromptView
@@ -138,6 +140,30 @@ class ServerTest {
             assertEquals(it to "ABCD", parseJoinLink(joinLink(it, "ABCD")))
         }
         assertNull(parseJoinLink("https://example.org/buy?room=ABCD"))
+    }
+
+    @Test
+    fun anOldAppIsToldToUpdate() = party {
+        val old = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")), version = 0)) }
+        assertEquals(NetError.OUTDATED, old.await { it.error != null }.error)
+    }
+
+    @Test
+    fun guessingRoomCodesIsStopped() {
+        val replies = mutableListOf<ServerMessage>()
+        val hub = Hub(emptyList())
+        val guesser = hub.connect("10.0.0.1") { replies += it }
+        repeat(100) { guesser.receive(ClientMessage.Join("NOPE", listOf(seat("Eve")))) }
+        assertEquals(ServerMessage.Failed(NetError.TOO_MANY), replies.last())
+    }
+
+    @Test
+    fun addressesAtHomeAndOnTheInternetAreToldApart() {
+        assertEquals("ws://192.168.1.5:8080/ws", serverUrl("192.168.1.5"))
+        assertEquals("ws://localhost:8080/ws", serverUrl("localhost"))
+        assertEquals("ws://laptop.local:8080/ws", serverUrl("laptop.local"))
+        assertEquals("wss://party.example.org/ws", serverUrl("party.example.org"))
+        assertEquals("wss://party.example.org/ws", serverUrl("https://party.example.org/"))
     }
 
     @Test

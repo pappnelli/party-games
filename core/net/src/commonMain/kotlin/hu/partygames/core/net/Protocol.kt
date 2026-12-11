@@ -5,6 +5,8 @@ import hu.partygames.core.model.PartyProfile
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
 import hu.partygames.core.model.Scoreboard
+import kotlinx.serialization.EncodeDefault
+import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
@@ -15,6 +17,9 @@ val NetJson = Json { ignoreUnknownKeys = true }
 
 const val DEFAULT_PORT = 8080
 
+/** Raise it whenever an older app could no longer play with a newer server, or the other way round. */
+const val PROTOCOL_VERSION = 1
+
 /** A person at a device. One device may seat several (they pass it around) or none (a big screen). */
 @Serializable
 data class Seat(
@@ -24,15 +29,17 @@ data class Seat(
     val facts: Map<String, String> = emptyMap(),
 )
 
+@OptIn(ExperimentalSerializationApi::class)
 @Serializable
 sealed interface ClientMessage {
     @Serializable
     @SerialName("create")
-    data class Create(val seats: List<Seat>) : ClientMessage
+    data class Create(val seats: List<Seat>, @EncodeDefault val version: Int = PROTOCOL_VERSION) : ClientMessage
 
     @Serializable
     @SerialName("join")
-    data class Join(val code: String, val seats: List<Seat>) : ClientMessage
+    data class Join(val code: String, val seats: List<Seat>, @EncodeDefault val version: Int = PROTOCOL_VERSION) :
+        ClientMessage
 
     /** Takes back the same seats after the connection dropped. */
     @Serializable
@@ -76,7 +83,16 @@ data class GameSnapshot(
     val board: Scoreboard,
 )
 
-enum class NetError { NO_SUCH_ROOM, ROOM_FULL, NOT_ALLOWED, WRONG_PLAYER_COUNT, NO_CARDS, BAD_MESSAGE }
+enum class NetError {
+    NO_SUCH_ROOM,
+    ROOM_FULL,
+    NOT_ALLOWED,
+    WRONG_PLAYER_COUNT,
+    NO_CARDS,
+    BAD_MESSAGE,
+    OUTDATED,
+    TOO_MANY,
+}
 
 @Serializable
 sealed interface ServerMessage {

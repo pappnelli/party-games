@@ -5,8 +5,12 @@ import hu.partygames.core.net.ClientMessage
 import hu.partygames.core.net.NetJson
 import hu.partygames.core.net.ServerMessage
 import hu.partygames.games.online.onlineGames
+import io.ktor.http.CacheControl
 import io.ktor.server.application.Application
+import io.ktor.server.application.ApplicationCallPipeline
+import io.ktor.server.application.call
 import io.ktor.server.application.install
+import io.ktor.server.http.content.CompressedFileType
 import io.ktor.server.http.content.staticFiles
 import io.ktor.server.plugins.compression.Compression
 import io.ktor.server.response.respondFile
@@ -28,13 +32,22 @@ import kotlinx.serialization.SerializationException
 
 private const val MAX_FRAME = 4096L * 2
 private const val BACKLOG = 64
+private const val YEAR_SECONDS = 365 * 24 * 60 * 60
 
 internal fun bundledDeck(name: String) = Decks.parse(
     requireNotNull(Hub::class.java.getResource("/decks/$name.json")) { "Missing deck: $name" }.readText(),
 )
 
-/** @param web folder of the built browser client; without it only the app can join. */
-fun Application.partyServer(hub: Hub = Hub(onlineGames(::bundledDeck)), web: File? = null) {
+/**
+ * @param web folder of the built browser client; without it only the app can join.
+ * @param proxied whether a hosting provider's proxy sits in front and tells who the client is.
+ */
+fun Application.partyServer(hub: Hub = Hub(onlineGames(::bundledDeck)), web: File? = null, proxied: Boolean = false) {
+    intercept(ApplicationCallPipeline.Plugins) {
+        call.response.headers.append("X-Content-Type-Options", "nosniff")
+        call.response.headers.append("X-Frame-Options", "DENY")
+        call.response.headers.append("Referrer-Policy", "no-referrer")
+    }
     // The browser client is about 13 MB; compressed it is a third of that.
     install(Compression)
     install(WebSockets) {
@@ -44,24 +57,41 @@ fun Application.partyServer(hub: Hub = Hub(onlineGames(::bundledDeck)), web: Fil
     }
     routing {
         get("/health") { call.respondText("ok") }
-        webSocket("/ws") { serve(hub) }
+        webSocket("/ws") {
+            val forwarded = call.request.headers["X-Forwarded-For"]?.substringBefore(',')?.trim()
+            serve(hub, forwarded?.takeIf { proxied } ?: call.request.local.remoteAddress)
+        }
         if (web != null && web.resolve("index.html").isFile) {
             get("/tv") { call.respondFile(web.resolve("index.html")) }
-            staticFiles("/", web)
+            staticFiles("/", web) {
+                // The container image carries compressed copies, so a small machine need not compress.
+                preCompressed(CompressedFileType.BROTLI, CompressedFileType.GZIP)
+                cacheControl { listOf(caching(it.name)) }
+            }
         }
     }
 }
 
-private suspend fun DefaultWebSocketServerSession.serve(hub: Hub) {
+/** The big files are named after their content, so a browser may keep them for good. */
+private fun caching(file: String): CacheControl = if (HashedName.containsMatchIn(file)) {
+    CacheControl.MaxAge(maxAgeSeconds = YEAR_SECONDS)
+} else {
+    CacheControl.NoCache(null)
+}
+
+private val HashedName = Regex("^[0-9a-f]{16,}\\.wasm")
+
+private suspend fun DefaultWebSocketServerSession.serve(hub: Hub, client: String) {
     val outbox = Channel<ServerMessage>(BACKLOG)
     val writer = launch {
         for (message in outbox) send(Frame.Text(NetJson.encodeToString(ServerMessage.serializer(), message)))
     }
-    val connection = hub.connect { outbox.trySend(it) }
+    val connection = hub.connect(client) { outbox.trySend(it) }
+    val budget = MessageBudget()
     try {
         for (frame in incoming) {
             if (frame is Frame.Text) {
-                val message = decode(frame.readText()) ?: break
+                val message = decode(frame.readText()).takeIf { budget.spend() } ?: break
                 connection.receive(message)
             }
         }

@@ -62,7 +62,7 @@ private fun OnePhoneTable(play: Play<TableAction, TableView>) {
         play = play,
         title = "${view.round}/${view.totalRounds}",
         end = TableAction.End,
-        actions = { TableButtons(view, play.language, play.send) {} },
+        actions = { TableButtons(view, play::t, play.send) {} },
     ) {
         TableBody(seats)
         if (view.resting && (view.scores.isNotEmpty() || view.teamScore != null)) {

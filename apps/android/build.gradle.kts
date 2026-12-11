@@ -1,16 +1,30 @@
 plugins { id("partygames.android-app") }
 
+// The release key is not in the repository: CI gets it from a secret (scripts/release-key.ps1 makes it).
+val keystorePath: String? = System.getenv("SIGNING_KEYSTORE_FILE")
+
 android {
     namespace = "hu.partygames.app"
     defaultConfig {
         applicationId = "hu.partygames.app"
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 100
+        versionName = "1.0.0"
+    }
+    signingConfigs {
+        if (keystorePath != null) {
+            create("release") {
+                storeFile = file(keystorePath)
+                storePassword = System.getenv("SIGNING_PASSWORD")
+                keyAlias = System.getenv("SIGNING_ALIAS") ?: "partygames"
+                keyPassword = System.getenv("SIGNING_PASSWORD")
+            }
+        }
     }
     buildTypes {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
+            signingConfig = signingConfigs.findByName("release")
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
         }
     }

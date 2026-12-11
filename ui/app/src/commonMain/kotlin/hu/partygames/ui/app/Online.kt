@@ -15,10 +15,16 @@ import hu.partygames.games.online.PromptAction
 import hu.partygames.games.online.table.TableAction
 import kotlinx.coroutines.MainScope
 
+/**
+ * The public server on the internet, e.g. "partygames.onrender.com" (docs/FELHO.md). Empty until there is one;
+ * then the app offers it, and people at home can still type their laptop's address.
+ */
+const val CLOUD_SERVER = ""
+
 /** Playing over several phones: what was typed into the join form, and the connection. */
 @Stable
 class Online(deviceLanguage: Language) {
-    var address by mutableStateOf("")
+    var address by mutableStateOf(CLOUD_SERVER)
     var code by mutableStateOf("")
 
     /** In a browser the server is the page's own, so nobody types an address. */
@@ -32,6 +38,9 @@ class Online(deviceLanguage: Language) {
 
     /** The finished game on screen is already in the evening's tally. */
     var recorded = false
+
+    /** The host is running a party mix in this room. */
+    var mixing by mutableStateOf(false)
 
     // Created on first use, so a phone that never goes online never touches the network stack.
     val client: RoomClient by lazy { RoomClient(MainScope()) }
@@ -61,6 +70,7 @@ class Online(deviceLanguage: Language) {
     }
 
     fun leave() {
+        mixing = false
         client.send(ClientMessage.Leave)
         client.disconnect()
     }

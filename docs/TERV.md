@@ -1,6 +1,6 @@
 # Party Games app – részletes terv (v0.3)
 
-> Állapot: **v0.3 – a terv lezárva, indulhat a 0. fázis**. Kód még nincs. A ❓ jelölésű pontoknál a te döntésed kell.
+> Állapot: **v0.3 – a terv lezárva, indulhat a 0. fázis**. A ❓ jelölésű pontoknál a te döntésed kell.
 > Az app neve egyelőre: **Party Games** (a végleges nevet később választod).
 > A jegelt ötletek és a későbbre hagyott témák külön fájlban vannak: [PARKOLO.md](PARKOLO.md). Ezt folyamatosan frissítem.
 
@@ -24,13 +24,13 @@
 
 ---
 
-### Állapot: 2c fázis (2026-12-11)
+### Állapot: 2d fázis, a kód kész (2026-12-11)
 Kód: `%USERPROFILE%\party-games` (GitHub: github.com/pappnelli/party-games).
 - ✅ 0., 1a. és 1b. fázis: 32 egytelefonos játék. Nyitott részletek a PARKOLO.md-ben.
 - ✅ 2a: Ktor szerver, szobák, csatlakozás kóddal az appból, több játékos egy telefonon, kijelző (TV) mód, újracsatlakozás; Poénpárbaj, Blöffölő, Csordaszellem. A szerver a laptopon fut (`server.cmd`).
 - ✅ 2b: webes kliens (Compose for Web): böngészős csatlakozás, TV-nézet (`/tv`), QR-kód a váróban, azonos névvel visszaülés. A szerver adja ki az oldalt. A PoC alapján maradunk a Compose for Webnél (tömörítve kb. 4,5 MB; régi TV-böngésző még nincs kipróbálva).
 - ✅ 2c: kilenc új játék (Fekete humor, Egyetlen szó, Vörös zászló, Tízes de…, Árnyalat, Ismerkedős bingó, Ki ismer jobban?, Ország-város, Bulikvíz), személyes Blöffölő, 15 korábbi játék több telefonos változata (összesen 27 több telefonos játék), órajel-szinkron, profilkártya, házi szabályok és buli-profil a váróban, pontok a díjátadóban, QR-olvasás az appból. Négy játék egy telefonon is megy (összesen 36). Ami kimaradt: PARKOLO.md.
-- ⏳ 2d: felhős telepítés, v1.0.
+- 🔶 2d: a kód kész: internetre felkészített szerver (protokollverzió, korlátozások, tömörített és gyorsítótárazott webes kliens, 2 órás szoba-lejárat), Docker image a CI-ból, kiadási workflow aláírt APK-hoz, több telefonos buli-mix, évtizedes dalcsomagok, kétnyelvű közös gombok. **Rád vár:** Render-fiók, aláíró kulcs, v1.0.0 címke ([FELHO.md](FELHO.md)).
 
 ---
 
@@ -505,7 +505,7 @@ Ezek nem önálló játékok, hanem az egész appot átfogó funkciók:
 | Többnyelvűség | Compose Multiplatform resources (UI), kétnyelvű tartalommodell, **ML Kit on-device fordítás** (opcionális) | 3.5 |
 | Hálózat | **Ktor client** (WebSocket) | |
 | Szerver | **Ktor server** (JVM), WebSocket | Memóriában tartott szobák |
-| Hosting | **Fly.io** (frankfurti régió) vagy **Google Cloud Run**, Dockerből | Havi pár dollár |
+| Hosting | **Render** (frankfurti régió, ingyenes csomag), Dockerből; a konténer máshova is vihető | 0 Ft, de tétlenség után elalszik |
 | Opcionális backend | **Supabase**: tartalomfrissítés app-kiadás nélkül, megosztott paklik/szabálykészletek | Az MVP-hez nem kell |
 | Kamera / AR | CameraX + **MediaPipe Hand Landmarker** | Légrajz |
 | Hang | SoundPool (effektek), később Media3 | |
@@ -604,7 +604,7 @@ data class Transition<S>(
 ### 10.6 Hálózat és protokoll
 - WebSocket, JSON, sealed class üzenetek, `protocolVersion`.
 - Szoba: 4 betűs kód (csúnya szavak kiszűrve), QR-link. Memóriában él, 2 óra inaktivitás után törlődik.
-- Csatlakozáskor snapshot, utána inkrementális frissítések, sorszámozott üzenetek.
+- Minden változás után a szoba teljes állapota megy ki (a megvalósításban egyszerűbb az eredeti inkrementális tervnél: a visszatérő eszköznek nem kell pótolnia semmit).
 - **Eszköz és játékos szétválasztva:** egy kapcsolat (eszköz) több helyi játékost is képviselhet (vegyes felállás).
 - Újracsatlakozás session tokennel; idempotens akciók; órajel-szinkron; rate limiting és szerveroldali validálás.
 

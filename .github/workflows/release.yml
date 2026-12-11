@@ -1,0 +1,51 @@
+name: Release
+
+# Pushing a tag such as v1.0.0 publishes a signed APK on the Releases page.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check for private decks
+        id: decks
+        env:
+          TOKEN: ${{ secrets.CONTENT_TOKEN }}
+        run: echo "found=${TOKEN:+yes}" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v5
+        if: steps.decks.outputs.found == 'yes'
+        with:
+          repository: ${{ vars.CONTENT_REPO }}
+          token: ${{ secrets.CONTENT_TOKEN }}
+          path: content/private
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v5
+      - name: Restore the signing key
+        env:
+          KEYSTORE: ${{ secrets.SIGNING_KEYSTORE }}
+        run: |
+          if [ -z "$KEYSTORE" ]; then
+            echo "::error::The secret SIGNING_KEYSTORE is missing, see docs/FELHO.md"
+            exit 1
+          fi
+          echo "$KEYSTORE" | tr -d '\r\n ' | base64 -d > "$RUNNER_TEMP/release.keystore"
+      - name: Build the signed app
+        env:
+          SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
+        run: |
+          export SIGNING_KEYSTORE_FILE="$RUNNER_TEMP/release.keystore"
+          ./gradlew jvmTest :apps:android:assembleRelease
+          cp apps/android/build/outputs/apk/release/android-release.apk "party-games-$GITHUB_REF_NAME.apk"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" "party-games-$GITHUB_REF_NAME.apk" --title "Party Games $GITHUB_REF_NAME" --generate-notes

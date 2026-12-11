@@ -1,0 +1,13 @@
+# Render "Blueprint": New > Blueprint > pick this repository. See docs/FELHO.md.
+services:
+  - type: web
+    name: partygames
+    runtime: image
+    image:
+      url: ghcr.io/pappnelli/party-games-server:latest
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    envVars:
+      - key: TRUST_PROXY
+        value: "1"

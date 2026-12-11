@@ -40,8 +40,13 @@ class Play<A : Any, V : Any>(
     val send: (A) -> Unit,
     /** For games where some players know more than others. */
     val viewFor: (PlayerId) -> V = { view },
+    /** The other languages at the table; their texts follow the main one. */
+    private val others: List<Language> = emptyList(),
 ) {
-    fun t(hu: String, en: String): String = LocalizedText(hu, en)[language]
+    fun t(hu: String, en: String): String {
+        val text = LocalizedText(hu, en)
+        return (listOf(language) + others).map { text[it] }.distinct().joinToString(" / ")
+    }
 }
 
 class GameEntry<S : Any, A : Any, V : GameView>(
@@ -82,6 +87,7 @@ class Running<A : Any, V : GameView>(
             session.send(action)
             if (finished) onFinished()
         }
-        screen(Play(view, language, profile, thirsty, send, session::viewFor))
+        val others = otherLanguages(view.players, language)
+        screen(Play(view, language, profile, thirsty, send, session::viewFor, others))
     }
 }

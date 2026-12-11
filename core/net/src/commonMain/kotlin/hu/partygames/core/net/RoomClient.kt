@@ -21,6 +21,9 @@ import kotlinx.coroutines.launch
 private const val RETRY_MILLIS = 2000L
 private const val PINGS = 5
 
+/** A sleeping cloud server needs about a minute to wake up. */
+private const val WAKE_MILLIS = 100_000L
+
 data class ClientState(
     val online: Boolean = false,
     /** True while a connection is wanted, even if it is not there at the moment. */
@@ -30,6 +33,8 @@ data class ClientState(
     val error: NetError? = null,
     /** The server could not be reached at all. */
     val unreachable: Boolean = false,
+    /** A server on the internet did not answer at once; it is probably still starting. */
+    val waking: Boolean = false,
     /** Add this to the device's time to get the server's time. */
     val clockOffset: Long = 0,
     /** Round trip of the measurement behind [clockOffset]; the shorter, the more exact. */
@@ -41,12 +46,19 @@ fun deviceNow(): Long = Clock.System.now().toEpochMilliseconds()
 /** The server's time on this device's clock. */
 fun ClientState.serverNow(): Long = deviceNow() + clockOffset
 
-/** "192.168.1.5", "192.168.1.5:9000" or a full ws/wss address. */
+/**
+ * "192.168.1.5" and "192.168.1.5:9000" are a computer at home; a name like "games.example.org" is a server
+ * on the internet, which is reached encrypted. Full ws, wss, http and https addresses work too.
+ */
 fun serverUrl(address: String): String {
     val typed = address.trim().trimEnd('/')
-    if ("://" in typed) return "$typed/ws"
-    val withPort = if (':' in typed) typed else "$typed:$DEFAULT_PORT"
-    return "ws://$withPort/ws"
+    if ("://" in typed) return typed.replaceFirst("http", "ws") + "/ws"
+    val internet = ':' !in typed && '.' in typed && !typed.endsWith(".local") && typed.any { it.isLetter() }
+    return when {
+        internet -> "wss://$typed/ws"
+        ':' in typed -> "ws://$typed/ws"
+        else -> "ws://$typed:$DEFAULT_PORT/ws"
+    }
 }
 
 /** The web page that puts a phone straight into the room; this is what the QR code holds. */
@@ -76,11 +88,13 @@ class RoomClient(private val scope: CoroutineScope, client: HttpClient = HttpCli
         disconnect()
         outbox = Channel(Channel.BUFFERED)
         _state.value = ClientState(connecting = true)
+        val url = serverUrl(address)
+        val giveUp = deviceNow() + if (url.startsWith("wss")) WAKE_MILLIS else 0
         job = scope.launch {
             var opening = first
             while (true) {
                 try {
-                    http.webSocket(serverUrl(address)) { converse(opening) }
+                    http.webSocket(url) { converse(opening) }
                 } catch (e: CancellationException) {
                     throw e
                 } catch (
@@ -90,9 +104,15 @@ class RoomClient(private val scope: CoroutineScope, client: HttpClient = HttpCli
                     _state.update { it.copy(online = false) }
                 }
                 _state.update { it.copy(online = false) }
-                // Without a seat there is nothing to return to.
-                val welcome = _state.value.welcome ?: break
-                opening = ClientMessage.Rejoin(welcome.code, welcome.token)
+                val welcome = _state.value.welcome
+                if (welcome != null) {
+                    opening = ClientMessage.Rejoin(welcome.code, welcome.token)
+                } else if (_state.value.error == null && deviceNow() < giveUp) {
+                    _state.update { it.copy(waking = true) }
+                } else {
+                    // Without a seat there is nothing to return to.
+                    break
+                }
                 delay(RETRY_MILLIS)
             }
             _state.update { it.copy(connecting = false, unreachable = it.error == null) }
@@ -119,7 +139,7 @@ class RoomClient(private val scope: CoroutineScope, client: HttpClient = HttpCli
     private fun handle(message: ServerMessage) {
         _state.update {
             when (message) {
-                is ServerMessage.Welcome -> it.copy(online = true, welcome = message, error = null)
+                is ServerMessage.Welcome -> it.copy(online = true, welcome = message, error = null, waking = false)
 
                 is ServerMessage.Room -> it.copy(online = true, room = message, error = null)
 

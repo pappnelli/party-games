@@ -8,8 +8,22 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
     steps:
       - uses: actions/checkout@v5
+      - name: Check for private decks
+        id: decks
+        env:
+          TOKEN: ${{ secrets.CONTENT_TOKEN }}
+        run: echo "found=${TOKEN:+yes}" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v5
+        if: steps.decks.outputs.found == 'yes'
+        with:
+          repository: ${{ vars.CONTENT_REPO }}
+          token: ${{ secrets.CONTENT_TOKEN }}
+          path: content/private
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
@@ -18,7 +32,7 @@ jobs:
       - name: Style, analysis, test, lint and build
         run: |
           set -o pipefail
-          ./gradlew spotlessCheck detekt jvmTest :apps:android:lintDebug :apps:android:assembleDebug :apps:web:wasmJsBrowserDistribution 2>&1 | tee build.log
+          ./gradlew spotlessCheck detekt jvmTest :apps:android:lintDebug :apps:android:assembleDebug :apps:android:assembleRelease :apps:web:wasmJsBrowserDistribution :apps:server:installDist 2>&1 | tee build.log
       - name: Summarise the failure
         if: failure()
         run: |
@@ -29,3 +43,35 @@ jobs:
         with:
           name: party-games-debug-apk
           path: apps/android/build/outputs/apk/debug/*.apk
+      - name: Build the server image
+        run: docker build -t "ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/party-games-server:latest" .
+      - name: Check that the server image starts
+        run: |
+          docker run -d --name smoke -p 8080:8080 "ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/party-games-server:latest"
+          for i in $(seq 1 30); do curl -sf localhost:8080/health && curl -sf localhost:8080/tv > /dev/null && exit 0; sleep 2; done
+          docker logs smoke
+          exit 1
+      - name: Publish the server image
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker push "ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/party-games-server:latest"
+
+  deploy:
+    # Add a required reviewer to the "production" environment to approve each deployment by hand.
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Ask Render to take the new image
+        env:
+          HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "No RENDER_DEPLOY_HOOK secret yet, nothing to deploy (docs/FELHO.md)."
+          else
+            curl -fsS -X POST "$HOOK" > /dev/null
+          fi

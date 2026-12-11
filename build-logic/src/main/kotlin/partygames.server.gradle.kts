@@ -14,7 +14,9 @@ kotlin {
 }
 
 val generateContent = tasks.register<GenerateContentTask>("generateContent") {
-    sourceDir.set(rootProject.layout.projectDirectory.dir("content/sample"))
+    // The full decks live in a private repository; when they are checked out here they replace the samples.
+    val content = rootProject.layout.projectDirectory.dir("content")
+    sourceDir.set(content.dir("private").takeIf { it.asFile.isDirectory } ?: content.dir("sample"))
     outputDir.set(layout.buildDirectory.dir("generated/content"))
 }
 

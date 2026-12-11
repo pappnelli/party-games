@@ -6,6 +6,7 @@ import hu.partygames.core.net.ClientMessage
 import hu.partygames.core.net.Member
 import hu.partygames.core.net.NetError
 import hu.partygames.core.net.NetGame
+import hu.partygames.core.net.PROTOCOL_VERSION
 import hu.partygames.core.net.Seat
 import hu.partygames.core.net.ServerMessage
 import java.security.SecureRandom
@@ -23,10 +24,14 @@ private const val MAX_FACT = 40
 private const val CODE_LETTERS = "BCDFGHJKLMNPQRSTVWXZ"
 
 /** How long an empty room waits for somebody to come back. */
-private const val IDLE_MILLIS = 60 * 60 * 1000L
+private const val IDLE_MILLIS = 2 * 60 * 60 * 1000L
 
 /** One connection of one device. */
-class Connection internal constructor(private val hub: Hub, internal val push: (ServerMessage) -> Unit) {
+class Connection internal constructor(
+    private val hub: Hub,
+    internal val client: String,
+    internal val push: (ServerMessage) -> Unit,
+) {
     internal var room: Room? = null
     internal var device: Device? = null
 
@@ -59,19 +64,35 @@ internal class Room(val code: String) {
 class Hub(private val games: List<NetGame<*, *, *>>, private val now: () -> Long = System::currentTimeMillis) {
     private val rooms = mutableMapOf<String, Room>()
     private val random = SecureRandom()
+    private val attempts = Attempts(now)
 
-    fun connect(push: (ServerMessage) -> Unit) = Connection(this, push)
+    /** @param client the address the connection comes from. */
+    fun connect(client: String = "", push: (ServerMessage) -> Unit) = Connection(this, client, push)
 
     @Synchronized
     internal fun handle(from: Connection, message: ClientMessage) {
         val error = when (message) {
-            is ClientMessage.Create -> create(from, message.seats)
-            is ClientMessage.Join -> join(from, message.code, message.seats)
-            is ClientMessage.Rejoin -> rejoin(from, message.code, message.token)
+            is ClientMessage.Create -> entrance(from, message.version) { create(from, message.seats) }
+            is ClientMessage.Join -> entrance(from, message.version) { join(from, message.code, message.seats) }
+            is ClientMessage.Rejoin -> entrance(from) { rejoin(from, message.code, message.token) }
             is ClientMessage.Ping -> null.also { from.push(ServerMessage.Pong(message.sent, now())) }
             else -> inRoom(from, message)
         }
         if (error != null) from.push(ServerMessage.Failed(error))
+    }
+
+    /** Everything that gets somebody into a room goes through here. */
+    private fun entrance(from: Connection, version: Int = PROTOCOL_VERSION, enter: () -> NetError?): NetError? {
+        val before = rooms.size
+        return when {
+            version != PROTOCOL_VERSION -> NetError.OUTDATED
+
+            attempts.blocked(from.client) -> NetError.TOO_MANY
+
+            else -> enter().also {
+                if (it == NetError.NO_SUCH_ROOM || rooms.size > before) attempts.count(from.client)
+            }
+        }
     }
 
     private fun create(from: Connection, seats: List<Seat>): NetError? {

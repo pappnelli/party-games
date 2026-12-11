@@ -92,6 +92,7 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
             return@PartyScreen
         }
         Presets(controller)
+        RoomMix(controller, players)
         OnlineGroups.forEach { (group, games) ->
             Text(group[language], style = MaterialTheme.typography.titleLarge)
             games.forEach { game ->

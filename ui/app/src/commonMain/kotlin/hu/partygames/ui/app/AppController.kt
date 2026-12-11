@@ -85,7 +85,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         evening.night = saved.night
         chaos.on = saved.chaosOn
         bilingual = saved.bilingual
-        online.address = saved.serverAddress
+        online.address = saved.serverAddress.ifBlank { CLOUD_SERVER }
         if (saved.onlineSeats.isNotEmpty()) {
             online.seats.clear()
             online.seats.addAll(saved.onlineSeats.map { PlayerDraft(it.name, it.language, it.facts) })

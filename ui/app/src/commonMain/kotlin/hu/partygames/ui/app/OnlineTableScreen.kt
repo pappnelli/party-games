@@ -47,7 +47,7 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
         title = onlineGameName(snapshot.game)[language] + count,
         bottomBar = {
             if (room.host) {
-                TableButtons(view, language, online::act) { online.client.send(ClientMessage.EndGame) }
+                TableButtons(view, ::t, online::act) { online.client.send(ClientMessage.EndGame) }
                 if (!view.finished) {
                     TextButton(onClick = { online.act(TableAction.End) }) { Text(t("Játék vége", "End game")) }
                 }
@@ -68,8 +68,12 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
 
 /** Next, or moving on without the stragglers. */
 @Composable
-internal fun TableButtons(view: TableView, language: Language, send: (TableAction) -> Unit, leaveGame: () -> Unit) {
-    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+internal fun TableButtons(
+    view: TableView,
+    t: (String, String) -> String,
+    send: (TableAction) -> Unit,
+    leaveGame: () -> Unit,
+) {
     when {
         view.finished -> BigButton(t("Vissza a váróba", "Back to the lobby"), onClick = leaveGame)
 

@@ -200,5 +200,8 @@ private fun HostButtons(table: Table) {
             }
         }
     }
+    if (table.room.host && !view.finished) {
+        TextButton(onClick = { table.online.act(PromptAction.End) }) { Text(table.t("Játék vége", "End game")) }
+    }
     TextButton(onClick = { table.online.leave() }) { Text(table.t("Kilépés a szobából", "Leave the room")) }
 }

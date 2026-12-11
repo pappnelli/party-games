@@ -34,3 +34,35 @@
 - {id: hum-0033, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Az a szép, az a szép", en: "Az a szép, az a szép"}}
 - {id: hum-0034, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Érik a szőlő", en: "Érik a szőlő"}}
 - {id: hum-0035, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Himnusz", en: "Hungarian national anthem"}}
+- {id: hum-0036, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Take On Me", en: "Take On Me"}}
+- {id: hum-0037, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Billie Jean", en: "Billie Jean"}}
+- {id: hum-0038, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "The Final Countdown", en: "The Final Countdown"}}
+- {id: hum-0039, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Girls Just Want to Have Fun", en: "Girls Just Want to Have Fun"}}
+- {id: hum-0040, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Eye of the Tiger", en: "Eye of the Tiger"}}
+- {id: hum-0041, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Don't Worry, Be Happy", en: "Don't Worry, Be Happy"}}
+- {id: hum-0042, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Livin' on a Prayer", en: "Livin' on a Prayer"}}
+- {id: hum-0043, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Wake Me Up Before You Go-Go", en: "Wake Me Up Before You Go-Go"}}
+- {id: hum-0044, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Wannabe", en: "Wannabe"}}
+- {id: hum-0045, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Macarena", en: "Macarena"}}
+- {id: hum-0046, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "...Baby One More Time", en: "...Baby One More Time"}}
+- {id: hum-0047, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Smells Like Teen Spirit", en: "Smells Like Teen Spirit"}}
+- {id: hum-0048, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Barbie Girl", en: "Barbie Girl"}}
+- {id: hum-0049, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Wonderwall", en: "Wonderwall"}}
+- {id: hum-0050, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "What Is Love", en: "What Is Love"}}
+- {id: hum-0051, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Blue (Da Ba Dee)", en: "Blue (Da Ba Dee)"}}
+- {id: hum-0052, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Toxic", en: "Toxic"}}
+- {id: hum-0053, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Seven Nation Army", en: "Seven Nation Army"}}
+- {id: hum-0054, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Umbrella", en: "Umbrella"}}
+- {id: hum-0055, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Hey Ya!", en: "Hey Ya!"}}
+- {id: hum-0056, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "I Gotta Feeling", en: "I Gotta Feeling"}}
+- {id: hum-0057, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Poker Face", en: "Poker Face"}}
+- {id: hum-0058, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Dragostea Din Tei", en: "Dragostea Din Tei"}}
+- {id: hum-0059, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Viva la Vida", en: "Viva la Vida"}}
+- {id: hum-0060, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Shape of You", en: "Shape of You"}}
+- {id: hum-0061, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Despacito", en: "Despacito"}}
+- {id: hum-0062, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Uptown Funk", en: "Uptown Funk"}}
+- {id: hum-0063, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Gangnam Style", en: "Gangnam Style"}}
+- {id: hum-0064, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Let It Go", en: "Let It Go"}}
+- {id: hum-0065, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Happy", en: "Happy"}}
+- {id: hum-0066, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Call Me Maybe", en: "Call Me Maybe"}}
+- {id: hum-0067, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Shake It Off", en: "Shake It Off"}}

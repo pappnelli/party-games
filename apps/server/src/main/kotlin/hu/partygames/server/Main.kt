@@ -20,6 +20,7 @@ fun main() {
     val host = System.getenv("HOST") ?: "0.0.0.0"
     println("Party Games server on port $port. In the app type one of: ${localAddresses().joinToString()}")
     localAddresses().forEach { println("  browser: http://$it:$port/     TV: http://$it:$port/tv") }
-    embeddedServer(Netty, port = port, host = host) { partyServer(web = System.getenv("WEB_DIR")?.let(::File)) }
-        .start(wait = true)
+    val web = System.getenv("WEB_DIR")?.let(::File)
+    val proxied = System.getenv("TRUST_PROXY") == "1"
+    embeddedServer(Netty, port = port, host = host) { partyServer(web = web, proxied = proxied) }.start(wait = true)
 }

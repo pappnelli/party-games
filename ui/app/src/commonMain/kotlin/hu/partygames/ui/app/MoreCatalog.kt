@@ -64,7 +64,7 @@ internal fun musicGames(deck: (String) -> List<Card>) = listOf(
         mapOf(FiveSecondsRules.SECONDS to Seconds, FiveSecondsRules.ROUNDS to TurnsEach),
     ) { SongScreen(it) },
     GameEntry(
-        Riddle("hum", deck("hum"), true, listOf("screen", "classic", "kids", "hungarian")),
+        Riddle("hum", deck("hum"), true, HumTags),
         GameFamily.MUSIC,
         text("Dúdold el!", "Hum It!"),
         text("Dúdolsz, a többiek kitalálják a dalt.", "You hum, the others name the tune."),
@@ -79,6 +79,9 @@ internal fun musicGames(deck: (String) -> List<Card>) = listOf(
     ) { RiddleScreen(it) },
 )
 
+/** In the order of the pack choices below; 0 there means every song. */
+private val HumTags = listOf("screen", "classic", "kids", "hungarian", "80s", "90s", "2000s", "2010s")
+
 private val HumPacks = RuleText(
     text("Dalok", "Songs"),
     mapOf(
@@ -87,6 +90,10 @@ private val HumPacks = RuleText(
         2 to text("Klasszikus", "Classical"),
         3 to text("Gyerekdal, ünnep", "Kids and holidays"),
         4 to text("Magyar", "Hungarian"),
+        5 to text("80-as évek", "The 80s"),
+        6 to text("90-es évek", "The 90s"),
+        7 to text("2000-es évek", "The 2000s"),
+        8 to text("2010-es évek", "The 2010s"),
     ),
 )
 

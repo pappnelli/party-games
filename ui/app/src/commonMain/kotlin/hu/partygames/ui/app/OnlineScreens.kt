@@ -43,6 +43,13 @@ internal fun NetError.text() = when (this) {
     NetError.NO_CARDS -> LocalizedText("Nincs a profilhoz illő lap.", "No cards fit this profile.")
 
     NetError.BAD_MESSAGE -> LocalizedText("A szerver nem értette a kérést.", "The server did not understand.")
+
+    NetError.OUTDATED -> LocalizedText(
+        "Más verziójú az app és a szerver. Frissítsd az appot.",
+        "The app and the server differ in version. Update the app.",
+    )
+
+    NetError.TOO_MANY -> LocalizedText("Túl sok próbálkozás, várj pár percet.", "Too many tries, wait a few minutes.")
 }
 
 @Composable
@@ -82,6 +89,9 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
             )
         }
         if (state.connecting) Note(t("Csatlakozás…", "Connecting…"))
+        if (state.waking) {
+            Note(t("A szerver ébred, ez akár egy percig is tarthat.", "The server is waking up; give it a minute."))
+        }
         if (!online.browser) {
             OutlinedTextField(
                 value = online.address,
@@ -90,6 +100,11 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
                 singleLine = true,
                 modifier = Modifier.fillMaxWidth(),
             )
+        }
+        if (!online.browser && CLOUD_SERVER.isNotEmpty() && online.address != CLOUD_SERVER) {
+            SecondaryButton(t("Internetes szerver használata", "Use the internet server")) {
+                online.address = CLOUD_SERVER
+            }
         }
         val platform = LocalPlatform.current
         if (!online.browser && platform.canScan) {
