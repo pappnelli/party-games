@@ -14,6 +14,9 @@ data class SavedSetup(
     val profile: PartyProfile = PartyProfile(),
     val houseRules: Map<String, Int> = emptyMap(),
     val houseTexts: Map<String, String> = emptyMap(),
+    val night: Map<String, NightRecord> = emptyMap(),
+    val chaosOn: Boolean = false,
+    val ownChaos: List<String> = emptyList(),
 ) {
     fun encode(): String = json.encodeToString(serializer(), this)
 

@@ -21,7 +21,13 @@ internal fun ResultsScreen(controller: AppController) {
     PartyScreen(
         title = s.results,
         bottomBar = {
-            BigButton(s.playAgain, onClick = { controller.startGame() })
+            val evening = controller.evening
+            if (evening.mixSize > 0) {
+                val done = evening.mixSize - evening.queue.size
+                BigButton("🎲 ${s.next} ($done/${evening.mixSize})", onClick = { controller.playNextInMix() })
+            } else {
+                BigButton(s.playAgain, onClick = { controller.startGame() })
+            }
             TextButton(onClick = { controller.goTo(Screen.HOME) }) { Text(s.mainMenu) }
         },
     ) {

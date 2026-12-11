@@ -22,6 +22,7 @@ enum class CardRuleType {
     LASTING_ROLE,
     NEW_RULE,
     KINGS_CUP,
+    MINI_GAME,
 }
 
 data class PlayingCard(val rank: Int, val suit: Int) {

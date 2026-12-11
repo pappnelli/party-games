@@ -49,6 +49,11 @@ internal fun <A : Any, V : GameView> GameFrame(
             TextButton(onClick = { play.send(end) }) { Text(play.t("Játék vége", "End game")) }
         },
     ) {
+        LocalChaos.current?.let { chaos ->
+            SectionCard(onClick = chaos.another) {
+                Text("🌀 ${chaos.text[play.language]}", color = MaterialTheme.colorScheme.tertiary)
+            }
+        }
         content()
         play.view.players.filter { it.id in play.thirsty }.forEach {
             val water = LocalizedText("Jöhet egy pohár víz", "Time for a glass of water")[it.language]

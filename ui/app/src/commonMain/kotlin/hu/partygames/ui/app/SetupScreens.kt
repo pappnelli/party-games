@@ -43,6 +43,7 @@ internal fun HomeScreen(controller: AppController) {
                 )
             }
         }
+        EveningButtons(controller)
         Text(s.whatShallWePlay, style = MaterialTheme.typography.titleLarge)
         GameFamily.entries.forEach { family ->
             Text(family.title[language], style = MaterialTheme.typography.titleMedium, color = family.color)

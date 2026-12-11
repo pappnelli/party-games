@@ -6,21 +6,25 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import hu.partygames.core.content.Card
+import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.PartyProfile
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
 import hu.partygames.core.model.SavedPlayer
 import hu.partygames.core.model.SavedSetup
+import hu.partygames.core.model.plusGame
 import kotlin.random.Random
 
-enum class Screen { HOME, PARTY, GAME_SETUP, PLAYING, RESULTS }
+enum class Screen { HOME, PARTY, GAME_SETUP, PLAYING, RESULTS, AWARDS, CHAOS }
 
 data class PlayerDraft(val name: String = "", val language: Language)
 
 /** App state and navigation. Survives configuration changes inside the platform's ViewModel. */
 @Stable
-class AppController(deviceLanguage: Language, deck: (String) -> List<Card>) {
+// The one place where navigation happens; its pieces live in HouseRules, Chaos and Evening.
+@Suppress("TooManyFunctions")
+class AppController(deviceLanguage: Language, private val deck: (String) -> List<Card>) {
     val games = gameCatalog(deck)
 
     var game by mutableStateOf(games.first())
@@ -36,6 +40,12 @@ class AppController(deviceLanguage: Language, deck: (String) -> List<Card>) {
     val drafts = mutableStateListOf(PlayerDraft(language = deviceLanguage), PlayerDraft(language = deviceLanguage))
 
     val houseRules = HouseRules()
+    val chaos = Chaos { deck("chaos") }
+    val evening = Evening()
+
+    /** A short game played on top of the current one. */
+    var side by mutableStateOf<Running<*, *>?>(null)
+        private set
     var running by mutableStateOf<Running<*, *>?>(null)
         private set
 
@@ -51,12 +61,19 @@ class AppController(deviceLanguage: Language, deck: (String) -> List<Card>) {
         profile = profile,
         houseRules = houseRules.allNumbers(),
         houseTexts = houseRules.allTexts(),
+        night = evening.night,
+        chaosOn = chaos.on,
+        ownChaos = chaos.own.toList(),
     )
 
     fun restore(saved: SavedSetup) {
         language = saved.language
         profile = saved.profile
         houseRules.load(saved.houseRules, saved.houseTexts)
+        evening.night = saved.night
+        chaos.on = saved.chaosOn
+        chaos.own.clear()
+        chaos.own.addAll(saved.ownChaos)
         if (saved.players.size >= 2) {
             drafts.clear()
             drafts.addAll(saved.players.map { PlayerDraft(it.name, it.language) })
@@ -71,6 +88,7 @@ class AppController(deviceLanguage: Language, deck: (String) -> List<Card>) {
     }
 
     fun choose(chosen: GameEntry<*, *, *>) {
+        evening.stopMix()
         game = chosen
         goTo(Screen.PARTY)
     }
@@ -82,30 +100,85 @@ class AppController(deviceLanguage: Language, deck: (String) -> List<Card>) {
 
     /** Returns false when there is nowhere to go back to, so the platform can close the app. */
     fun back(): Boolean {
-        val target = when (screen) {
-            Screen.HOME -> return false
-            Screen.PARTY -> Screen.HOME
-            Screen.GAME_SETUP -> Screen.PARTY
-            Screen.PLAYING, Screen.RESULTS -> Screen.GAME_SETUP
+        val target = when {
+            // Leaving a side game returns to the game underneath.
+            side != null -> Screen.PLAYING
+
+            screen == Screen.HOME -> return false
+
+            screen == Screen.GAME_SETUP -> Screen.PARTY
+
+            screen == Screen.PLAYING || screen == Screen.RESULTS -> Screen.GAME_SETUP
+
+            else -> Screen.HOME
         }
+        side = null
         goTo(target)
         return true
     }
 
+    /** Plays with the saved house rules; a party mix also picks the shortest game length. */
     fun startGame() {
-        val started = game.start(
-            players,
-            profile,
-            houseRules.numbersOf(game.id),
-            houseRules.textsOf(game.id),
-            Random.nextLong(),
-        )
+        val rules = houseRules.numbersOf(game.id) + if (evening.mixSize > 0) shortest(game) else emptyMap()
+        val started = game.start(players, profile, rules, houseRules.textsOf(game.id), Random.nextLong())
         if (started.finished) {
             noCards = true
             screen = Screen.GAME_SETUP
         } else {
             running = started
+            if (chaos.on && chaos.current == null) chaos.next()
             goTo(Screen.PLAYING)
+        }
+    }
+
+    private fun shortest(entry: GameEntry<*, *, *>): Map<String, Int> = entry.definition.rules.settings
+        .filterIsInstance<RuleSetting.Choice>()
+        .filter { it.key == "rounds" }
+        .associate { it.key to it.options.min() }
+
+    /** Adds the game to the evening's tally. */
+    fun finishGame() {
+        running?.let(::record)
+        goTo(Screen.RESULTS)
+    }
+
+    private fun record(finished: Running<*, *>) {
+        val view = finished.session.view.value
+        val board = finished.session.scoreboard.value
+        evening.night = evening.night.plusGame(view.players, board, view.scores)
+    }
+
+    fun startSide(id: String) {
+        val entry = games.firstOrNull { it.id == id } ?: return
+        if (players.size !in entry.minPlayers..entry.maxPlayers) return
+        val rules = houseRules.numbersOf(id) + shortest(entry)
+        side = entry.start(players, profile, rules, houseRules.textsOf(id), Random.nextLong())
+            .takeUnless { it.finished }
+    }
+
+    fun finishSide() {
+        side?.let(::record)
+        side = null
+    }
+
+    fun startMix(): Boolean {
+        val mix = partyMix(games, players.size, profile.drinking, Random)
+        if (mix.isEmpty()) return false
+        evening.startMix(mix)
+        playNextInMix()
+        return true
+    }
+
+    /** Opens the setup of the next game of the mix, or the awards when it is over. */
+    fun playNextInMix() {
+        val next = games.firstOrNull { it.id == evening.queue.firstOrNull() }
+        if (next == null) {
+            evening.stopMix()
+            goTo(Screen.AWARDS)
+        } else {
+            evening.queue = evening.queue.drop(1)
+            game = next
+            goTo(Screen.GAME_SETUP)
         }
     }
 }

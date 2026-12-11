@@ -9,6 +9,9 @@ interface PartyPlatform {
     /** Short tick of the bomb. */
     fun tick() = Unit
 
+    /** Hands a text to another app, if the person chooses one. */
+    fun share(text: String) = Unit
+
     /** Time is up. */
     fun alarm() = Unit
 

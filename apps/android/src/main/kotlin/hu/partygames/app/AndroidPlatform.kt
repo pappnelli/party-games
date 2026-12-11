@@ -2,6 +2,7 @@ package hu.partygames.app
 
 import android.app.Activity
 import android.content.Context
+import android.content.Intent
 import android.content.pm.ActivityInfo
 import android.hardware.Sensor
 import android.hardware.SensorEvent
@@ -24,6 +25,11 @@ class AndroidPlatform(private val activity: Activity) : PartyPlatform {
 
     // Creating a ToneGenerator can fail when the audio system is busy.
     private val tones = runCatching { ToneGenerator(AudioManager.STREAM_MUSIC, VOLUME) }.getOrNull()
+
+    override fun share(text: String) {
+        val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text)
+        activity.startActivity(Intent.createChooser(send, null))
+    }
 
     override fun tick() {
         tones?.startTone(ToneGenerator.TONE_PROP_BEEP, TICK_MS)

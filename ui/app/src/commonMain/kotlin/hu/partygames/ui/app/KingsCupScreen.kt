@@ -26,6 +26,7 @@ internal val CardRuleNames: Map<CardRuleType, LocalizedText> = mapOf(
     CardRuleType.LASTING_ROLE to LocalizedText("tartós szerep", "lasting role"),
     CardRuleType.NEW_RULE to LocalizedText("új szabály", "new rule"),
     CardRuleType.KINGS_CUP to LocalizedText("királykupa", "king's cup"),
+    CardRuleType.MINI_GAME to LocalizedText("mini-játék", "mini game"),
 )
 
 /** Default wording of each rank, A first. */
@@ -94,6 +95,12 @@ internal fun KingsCupScreen(play: Play<KingsCupAction, KingsCupState>) {
 
                 CardRuleType.KINGS_CUP -> if (view.kings >= 4) {
                     Headline(play.t("🍷 A kupa a tiéd!", "🍷 The cup is yours!"))
+                }
+
+                CardRuleType.MINI_GAME -> {
+                    val side = LocalSideGame.current
+                    SecondaryButton(play.t("💣 Bomba most", "💣 Play Bomb now")) { side("bomb") }
+                    SecondaryButton(play.t("🗂 Kategóriák most", "🗂 Play Categories now")) { side("categories") }
                 }
 
                 else -> Unit
