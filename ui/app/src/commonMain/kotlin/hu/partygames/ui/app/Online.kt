@@ -19,6 +19,12 @@ class Online(deviceLanguage: Language) {
     var address by mutableStateOf("")
     var code by mutableStateOf("")
 
+    /** In a browser the server is the page's own, so nobody types an address. */
+    var browser = false
+
+    /** This device is only a big screen. */
+    var screenOnly = false
+
     /** The people who share this phone. */
     val seats = mutableStateListOf(PlayerDraft(language = deviceLanguage))
 

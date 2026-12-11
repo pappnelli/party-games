@@ -2,7 +2,7 @@
 
 > Ide kerül minden, amit **jegeltünk** vagy **későbbre hagytunk**, hogy ne vesszen el. Folyamatosan frissül.
 > A fő terv: [TERV.md](TERV.md)
-> Utolsó frissítés: 2026-12-10 (TERV v0.3)
+> Utolsó frissítés: 2026-12-11
 
 ---
 
@@ -44,6 +44,23 @@
 | Android TV app | 5+ | Opcionális |
 | iOS változat | 5+ | Ugyanabból a kódbázisból |
 | LAN mód (szerver a host telefonján) | 5 | |
+| Firebase App Distribution béta a barátoknak | 1a (halasztva) | Firebase-fiók kell hozzá; addig a GitHub-ról letölthető APK |
+| 1b játékok végigjátszása valódi társasággal | 1b (ellenőrizendő) | Különösen: Gyilkosos, Busz, Alibi, Királykupa mini-játék, díjkép elküldése valódi appba |
+| Még nagyobb paklik (most játékonként 16–60 lap) | folyamatos | YAML-fájlok bővítése; a magyar és angol szöveg átolvasása |
+| Külön, privát tartalom-repó a teljes paklikhoz | 2 | Most minden lap a nyilvános repóban van |
+| Dúdold el!: évtized szerinti szűrő | 2 | Most műfaj/nyelv szerinti csomagok vannak |
+| Kétnyelvű gombok az egytelefonos játékok közös képernyőin | 2c | A több telefonos közös képernyő és TV magyarázatai már kétnyelvűek; a gombok a fő nyelven maradnak |
+| QR-kód beolvasása az appból | 2c | Most a telefon saját kamerája nyitja meg a böngészőt; az appban a kódot kell beírni |
+| QR-kódos csatlakozás kipróbálása valódi telefonnal és TV-vel | 2b (ellenőrizendő) | Android + iPhone böngésző, okos-TV böngésző (régi TV-n a WebAssembly hiányozhat) |
+| Kisebb webes letöltés, gyorsítótárazás | 2d | Most tömörítve kb. 4,5 MB; felhőben fog számítani |
+| Egytelefonos játékok a böngészőben | 5 | A webes kliens most csak a több telefonos játékot tudja (iPhone-on is ez megy) |
+| Buli-mix az eszközök (TV, több telefon) figyelembevételével | 2 | Most játékosszám és este-profil alapján válogat |
+| Több telefonos mód kipróbálása valódi telefonokkal, wifin | 2a (ellenőrizendő) | Windows tűzfal: a Java engedélyezése magánhálózaton |
+| Több telefonos játékok pontjai a díjátadóban és a buli-mixben | 2c | Most csak a szobán belül látszanak |
+| Házi szabályok és buli-profil beállítása a váróban | 2c | Most a körök száma állítható; a profil a telefon mentett profilja |
+| Titkosított kapcsolat (wss) | 2d | Otthoni hálózaton titkosítatlan; ezért engedi az app a „cleartext” forgalmat |
+| Homlokra!: a döntés irányának ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Előre = talált, hátra = passz |
+| Bomba: hang és rezgés ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Emulátoron nem volt ellenőrizhető |
 | Párbaj (Bang!-szerű) digitális változat | 5 | Addig kísérő mód |
 | Távoli tartalomfrissítés app-kiadás nélkül | 2+ | Supabase / CDN |
 | Nyilvánosan megosztható közösségi paklik | 4+ | Moderálás és jelentés kell hozzá |

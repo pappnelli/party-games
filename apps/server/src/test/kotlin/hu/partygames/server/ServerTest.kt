@@ -9,6 +9,7 @@ import hu.partygames.core.net.NetError
 import hu.partygames.core.net.NetJson
 import hu.partygames.core.net.RoomClient
 import hu.partygames.core.net.Seat
+import hu.partygames.core.net.joinLink
 import hu.partygames.games.online.PromptAction
 import hu.partygames.games.online.PromptPhase
 import hu.partygames.games.online.PromptView
@@ -111,6 +112,26 @@ class ServerTest {
         val back = device().apply { connect(address, ClientMessage.Rejoin(code, bob.token)) }
         assertEquals(bob.seats, back.await { it.welcome != null }.welcome!!.seats)
         host.await { state -> state.room?.members?.all { it.connected } == true }
+    }
+
+    @Test
+    fun theSameNameTakesAnAbandonedSeat() = party {
+        val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")))) }
+        val code = host.await { it.welcome != null }.welcome!!.code
+        val guest = device().apply { connect(address, ClientMessage.Join(code, listOf(seat("Bob")))) }
+        val bob = guest.await { it.welcome != null }.welcome!!
+        guest.disconnect()
+        host.await { state -> state.room?.members?.any { !it.connected } == true }
+
+        val reopened = device().apply { connect(address, ClientMessage.Join(code, listOf(seat("bob")))) }
+        assertEquals(bob.seats, reopened.await { it.welcome != null }.welcome!!.seats)
+        assertEquals(2, host.await { state -> state.room?.members?.all { it.connected } == true }.room!!.members.size)
+    }
+
+    @Test
+    fun theInvitationLinkPointsAtTheSameServer() {
+        assertEquals("http://192.168.1.5:8080/?room=ABCD", joinLink("192.168.1.5", "ABCD"))
+        assertEquals("https://example.org/?room=ABCD", joinLink("wss://example.org", "ABCD"))
     }
 
     @Test

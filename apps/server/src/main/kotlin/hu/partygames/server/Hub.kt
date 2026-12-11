@@ -82,7 +82,22 @@ class Hub(private val games: List<NetGame<*, *, *>>, private val now: () -> Long
 
     private fun join(from: Connection, code: String, seats: List<Seat>): NetError? {
         val room = rooms[code.trim().uppercase()] ?: return NetError.NO_SUCH_ROOM
-        return enter(from, room, seats)
+        val left = abandoned(room, seats)
+        return if (left == null) {
+            enter(from, room, seats)
+        } else {
+            leave(from)
+            attach(from, room, left)
+            null
+        }
+    }
+
+    /** A closed browser tab or restarted app comes back under the same names and gets its seats again. */
+    private fun abandoned(room: Room, seats: List<Seat>): Device? {
+        val names = seats.map { it.name.trim().lowercase() }.filter { it.isNotEmpty() }
+        return room.devices.firstOrNull { device ->
+            device.connection == null && names.isNotEmpty() && device.players.map { it.name.lowercase() } == names
+        }
     }
 
     private fun enter(from: Connection, room: Room, seats: List<Seat>): NetError? {

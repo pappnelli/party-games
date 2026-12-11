@@ -94,6 +94,16 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         }
     }
 
+    /** Sets up the browser client: straight to the join screen of the server that served the page. */
+    fun openBrowser(address: String, room: String, screenOnly: Boolean) {
+        online.browser = true
+        online.screenOnly = screenOnly
+        online.address = address
+        online.code = room.uppercase()
+        goTo(Screen.ONLINE)
+        if (screenOnly && room.isNotEmpty()) online.watch()
+    }
+
     /** Players who have not been named yet follow the app language. */
     fun chooseLanguage(chosen: Language) {
         language = chosen

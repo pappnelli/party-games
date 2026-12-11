@@ -18,7 +18,7 @@ jobs:
       - name: Style, analysis, test, lint and build
         run: |
           set -o pipefail
-          ./gradlew spotlessCheck detekt jvmTest :apps:android:lintDebug :apps:android:assembleDebug 2>&1 | tee build.log
+          ./gradlew spotlessCheck detekt jvmTest :apps:android:lintDebug :apps:android:assembleDebug :apps:web:wasmJsBrowserDistribution 2>&1 | tee build.log
       - name: Summarise the failure
         if: failure()
         run: |

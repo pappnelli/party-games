@@ -16,8 +16,9 @@ if (-not $env:JAVA_TOOL_OPTIONS) {
 
 Push-Location $root
 try {
-    & .\gradlew.bat :apps:server:installDist --console=plain -q
+    & .\gradlew.bat :apps:server:installDist :apps:web:wasmJsBrowserDistribution --console=plain -q
     if ($LASTEXITCODE -ne 0) { throw "A build nem sikerült." }
+    $env:WEB_DIR = "$root\apps\web\build\dist\wasmJs\productionExecutable"
     & .\apps\server\build\install\server\bin\server.bat
 } finally {
     Pop-Location

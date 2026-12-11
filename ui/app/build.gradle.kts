@@ -12,5 +12,6 @@ kotlin {
         api(project(":games:online"))
         implementation(project(":ui:designsystem"))
         implementation(project(":core:text"))
+        implementation(libs.qrose)
     }
 }

@@ -40,7 +40,7 @@ private fun Award.title(language: Language): String = when (kind) {
     AwardKind.REGULAR -> LocalizedText("🎲 A legkitartóbb", "🎲 The most dedicated")
 }[language]
 
-private fun plural(count: Int, word: String) = if (count == 1) "$count $word" else "$count ${word}s"
+internal fun plural(count: Int, word: String) = if (count == 1) "$count $word" else "$count ${word}s"
 
 private fun Award.detail(language: Language): String = when (kind) {
     AwardKind.CHAMPION, AwardKind.BLUFFER, AwardKind.ARTIST -> LocalizedText("$value pont", plural(value, "point"))

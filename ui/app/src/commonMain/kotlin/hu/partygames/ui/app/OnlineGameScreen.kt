@@ -35,6 +35,10 @@ private class Table(val controller: AppController, val room: ServerMessage.Room,
 
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
 
+    /** For what the whole table reads: every language the players have. */
+    @Composable
+    fun both(hu: String, en: String) = shared(view.players, language) { LocalizedText(hu, en)[it] }
+
     fun viewOf(player: Player): PromptView =
         NetJson.decodeFromJsonElement(PromptView.serializer(), snapshot.seats.getValue(player.id))
 
@@ -119,13 +123,14 @@ private fun Turn(table: Table, player: Player) {
 private fun Waiting(table: Table) {
     val view = table.view
     if (view.phase == PromptPhase.WRITE) {
-        Headline("${view.answered.size}/${view.players.size} ✍")
-        Note(table.t("Írnak még…", "Still writing…"))
+        Headline("${view.answered.size}/${view.players.size}")
+        Note(table.both("Írnak még…", "Still writing…"))
     } else {
         view.options.forEach { option ->
             SectionCard { Text(shared(view.players, table.language) { option.text[it] }) }
         }
-        Headline("${view.voted.size}/${view.voters.size} 🗳")
+        Headline("${view.voted.size}/${view.voters.size}")
+        Note(table.both("Szavaznak még…", "Still voting…"))
     }
 }
 
@@ -133,18 +138,35 @@ private fun Waiting(table: Table) {
 private fun Reveal(table: Table) {
     val view = table.view
     val names = view.players.associate { it.id to it.name }
+    // Nobody can scroll a TV, so there the standings come first, on one line.
+    if (table.online.screenOnly) {
+        val ranking = view.players.sortedByDescending { view.scores[it.id] ?: 0 }
+        Headline(ranking.joinToString("   ") { "${it.name}: ${view.scores[it.id] ?: 0}" })
+    }
     view.options.sortedByDescending { it.voters.size + it.authors.size }.forEach { option ->
         SectionCard {
-            val mark = if (option.truth) "✅ " else ""
+            val mark = if (option.truth) "${table.both("IGAZ", "TRUE")}: " else ""
             Text(
                 mark + shared(view.players, table.language) { option.text[it] },
                 style = MaterialTheme.typography.titleLarge,
             )
-            if (option.authors.isNotEmpty()) Note("✍ ${option.authors.joinToString { names.getValue(it) }}")
-            if (option.voters.isNotEmpty()) Note("🗳 ${option.voters.joinToString { names.getValue(it) }}")
+            if (option.authors.isNotEmpty()) {
+                Note(
+                    "${table.both("Írta", "By")}: ${option.authors.joinToString {
+                        names.getValue(it)
+                    }}",
+                )
+            }
+            if (option.voters.isNotEmpty()) {
+                Note(
+                    "${table.both("Szavazott", "Votes")}: ${option.voters.joinToString {
+                        names.getValue(it)
+                    }}",
+                )
+            }
         }
     }
-    Standings(table)
+    if (!table.online.screenOnly) Standings(table)
 }
 
 @Composable
@@ -154,8 +176,10 @@ private fun Standings(table: Table) {
     SectionCard {
         view.players.sortedByDescending { view.scores[it.id] ?: 0 }.forEach { player ->
             val lost = board.lostPoints[player.id] ?: 0
-            val penalty = if (lost > 0) "−$lost" else "${board.sips[player.id] ?: 0} ${strings(table.language).sips}"
-            Text("${player.name} · ★ ${view.scores[player.id] ?: 0} · $penalty")
+            val sips = board.sips[player.id] ?: 0
+            val penalty = if (lost > 0) "−$lost" else table.t("$sips korty", plural(sips, "sip"))
+            val score = view.scores[player.id] ?: 0
+            Text("${player.name} · ${table.t("$score pont", plural(score, "point"))} · $penalty")
         }
     }
 }

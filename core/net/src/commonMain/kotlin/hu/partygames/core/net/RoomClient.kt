@@ -38,6 +38,10 @@ fun serverUrl(address: String): String {
     return "ws://$withPort/ws"
 }
 
+/** The web page that puts a phone straight into the room; this is what the QR code holds. */
+fun joinLink(address: String, code: String): String =
+    "http" + serverUrl(address).removePrefix("ws").removeSuffix("/ws") + "/?room=$code"
+
 /** Keeps one device in one room, and gets it back there when the connection drops. */
 class RoomClient(private val scope: CoroutineScope, client: HttpClient = HttpClient()) {
     private val http = client.config { install(WebSockets) }

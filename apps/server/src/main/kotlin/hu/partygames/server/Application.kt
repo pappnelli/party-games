@@ -7,6 +7,9 @@ import hu.partygames.core.net.ServerMessage
 import hu.partygames.games.online.onlineGames
 import io.ktor.server.application.Application
 import io.ktor.server.application.install
+import io.ktor.server.http.content.staticFiles
+import io.ktor.server.plugins.compression.Compression
+import io.ktor.server.response.respondFile
 import io.ktor.server.response.respondText
 import io.ktor.server.routing.get
 import io.ktor.server.routing.routing
@@ -17,6 +20,7 @@ import io.ktor.server.websocket.timeout
 import io.ktor.server.websocket.webSocket
 import io.ktor.websocket.Frame
 import io.ktor.websocket.readText
+import java.io.File
 import kotlin.time.Duration.Companion.seconds
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.launch
@@ -29,7 +33,10 @@ private fun bundledDeck(name: String) = Decks.parse(
     requireNotNull(Hub::class.java.getResource("/decks/$name.json")) { "Missing deck: $name" }.readText(),
 )
 
-fun Application.partyServer(hub: Hub = Hub(onlineGames(::bundledDeck))) {
+/** @param web folder of the built browser client; without it only the app can join. */
+fun Application.partyServer(hub: Hub = Hub(onlineGames(::bundledDeck)), web: File? = null) {
+    // The browser client is about 13 MB; compressed it is a third of that.
+    install(Compression)
     install(WebSockets) {
         pingPeriod = 15.seconds
         timeout = 30.seconds
@@ -38,6 +45,10 @@ fun Application.partyServer(hub: Hub = Hub(onlineGames(::bundledDeck))) {
     routing {
         get("/health") { call.respondText("ok") }
         webSocket("/ws") { serve(hub) }
+        if (web != null && web.resolve("index.html").isFile) {
+            get("/tv") { call.respondFile(web.resolve("index.html")) }
+            staticFiles("/", web)
+        }
     }
 }
 
