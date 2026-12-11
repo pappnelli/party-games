@@ -11,8 +11,9 @@ RUN rm -f /web/*.map \
 
 FROM eclipse-temurin:21-jre-alpine
 RUN adduser -D app
-COPY --from=web /web /srv/web
-COPY apps/server/build/install/server /srv/server
+# The server runs as an ordinary user, so everything must be readable whatever the build machine set.
+COPY --from=web --chmod=755 /web /srv/web
+COPY --chmod=755 apps/server/build/install/server /srv/server
 USER app
 ENV WEB_DIR=/srv/web \
     JAVA_OPTS="-XX:MaxRAMPercentage=60 -XX:+UseSerialGC -Xss512k -XX:TieredStopAtLevel=1"

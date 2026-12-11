@@ -49,7 +49,9 @@ jobs:
         run: |
           docker run -d --name smoke -p 8080:8080 "ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/party-games-server:latest"
           for i in $(seq 1 30); do curl -sf localhost:8080/health && curl -sf localhost:8080/tv > /dev/null && exit 0; sleep 2; done
-          docker logs smoke
+          { docker logs smoke; ls -l apps/server/build/install/server/lib; } > smoke.log 2>&1
+          cat smoke.log
+          echo "::error title=Server image does not start::$(head -c 3000 smoke.log | sed "s/%/%25/g" | awk "{printf \"%s%%0A\", \$0}")"
           exit 1
       - name: Publish the server image
         if: github.event_name == 'push'
