@@ -19,3 +19,11 @@
 - {id: most-0018, spice: 1, intimacy: 1, text: {hu: "Ki a legvalószínűbb, hogy ma este flörtöl valakivel?", en: "Who is most likely to flirt with someone tonight?"}}
 - {id: most-0019, spice: 2, intimacy: 1, text: {hu: "Ki a legvalószínűbb, hogy meztelenül fürdik egy tóban?", en: "Who is most likely to go skinny-dipping?"}}
 - {id: most-0020, spice: 2, intimacy: 1, text: {hu: "Ki a legvalószínűbb, hogy letagadja, hol töltötte az éjszakát?", en: "Who is most likely to lie about where they spent the night?"}}
+- {id: most-0021, spice: 0, intimacy: 0, text: {hu: "Ki a legvalószínűbb, hogy elalszik a buli közepén?", en: "Who is most likely to fall asleep mid-party?"}}
+- {id: most-0022, spice: 0, intimacy: 0, text: {hu: "Ki a legvalószínűbb, hogy híres lesz?", en: "Who is most likely to become famous?"}}
+- {id: most-0023, spice: 0, intimacy: 0, text: {hu: "Ki a legvalószínűbb, hogy eltéved a saját városában?", en: "Who is most likely to get lost in their own town?"}}
+- {id: most-0024, spice: 0, intimacy: 0, text: {hu: "Ki a legvalószínűbb, hogy örökbe fogad tíz macskát?", en: "Who is most likely to adopt ten cats?"}}
+- {id: most-0025, spice: 0, intimacy: 0, text: {hu: "Ki a legvalószínűbb, hogy túlél egy zombiapokalipszist?", en: "Who is most likely to survive a zombie apocalypse?"}}
+- {id: most-0026, spice: 0, intimacy: 0, text: {hu: "Ki a legvalószínűbb, hogy elsírja magát egy reklámon?", en: "Who is most likely to cry at an advert?"}}
+- {id: most-0027, spice: 0, intimacy: 0, text: {hu: "Ki a legvalószínűbb, hogy milliomos lesz?", en: "Who is most likely to become a millionaire?"}}
+- {id: most-0028, spice: 0, intimacy: 0, text: {hu: "Ki a legvalószínűbb, hogy otthon felejti a telefonját?", en: "Who is most likely to leave their phone at home?"}}

@@ -13,3 +13,11 @@
 - {id: cat-0012, spice: 0, intimacy: 0, text: {hu: "Csokimárkák", en: "Chocolate brands"}}
 - {id: cat-0013, spice: 1, intimacy: 0, text: {hu: "Sörmárkák", en: "Beer brands"}}
 - {id: cat-0014, spice: 1, intimacy: 1, text: {hu: "Dolgok, amiket az exek mondanak", en: "Things exes say"}}
+- {id: cat-0015, spice: 0, intimacy: 0, text: {hu: "Madarak", en: "Birds"}}
+- {id: cat-0016, spice: 0, intimacy: 0, text: {hu: "Desszertek", en: "Desserts"}}
+- {id: cat-0017, spice: 0, intimacy: 0, text: {hu: "Filmek állatokkal", en: "Films with animals"}}
+- {id: cat-0018, spice: 0, intimacy: 0, text: {hu: "Dolgok az irodában", en: "Things in an office"}}
+- {id: cat-0019, spice: 0, intimacy: 0, text: {hu: "Virágok", en: "Flowers"}}
+- {id: cat-0020, spice: 0, intimacy: 0, text: {hu: "Társasjátékok", en: "Board games"}}
+- {id: cat-0021, spice: 0, intimacy: 0, text: {hu: "Ruhadarabok", en: "Items of clothing"}}
+- {id: cat-0022, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiktől félnek az emberek", en: "Things people fear"}}

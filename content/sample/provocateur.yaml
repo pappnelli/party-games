@@ -14,3 +14,10 @@
 - {id: prov-0013, spice: 0, intimacy: 1, text: {hu: "Egy baráttól elvárható, hogy éjjel is felvegye a telefont.", en: "A friend must answer the phone even at night."}}
 - {id: prov-0014, spice: 1, intimacy: 1, text: {hu: "Az exekkel nem lehet barátságban maradni.", en: "You cannot stay friends with an ex."}}
 - {id: prov-0015, spice: 1, intimacy: 1, text: {hu: "Az első randin a számlát mindig meg kell felezni.", en: "The bill should always be split on a first date."}}
+- {id: prov-0016, spice: 0, intimacy: 0, text: {hu: "Az ananász kötelező a pizzára.", en: "Pineapple belongs on every pizza."}}
+- {id: prov-0017, spice: 0, intimacy: 0, text: {hu: "A reggeli a legfelesleges étkezés.", en: "Breakfast is the most pointless meal."}}
+- {id: prov-0018, spice: 0, intimacy: 0, text: {hu: "A macskák jobb háziállatok, mint a kutyák.", en: "Cats are better pets than dogs."}}
+- {id: prov-0019, spice: 0, intimacy: 0, text: {hu: "A könyv mindig rosszabb, mint a film.", en: "The book is always worse than the film."}}
+- {id: prov-0020, spice: 0, intimacy: 0, text: {hu: "A nyár a legrosszabb évszak.", en: "Summer is the worst season."}}
+- {id: prov-0021, spice: 0, intimacy: 0, text: {hu: "A hangüzenetet be kellene tiltani.", en: "Voice messages should be banned."}}
+- {id: prov-0022, spice: 0, intimacy: 0, text: {hu: "A szülinapot felnőttként nem kell megünnepelni.", en: "Adults should not celebrate birthdays."}}

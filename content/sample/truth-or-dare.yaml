@@ -20,3 +20,13 @@
 - {id: tod-0019, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Táncolj fél percig zene nélkül.", en: "Dance for half a minute with no music."}}
 - {id: tod-0020, spice: 1, intimacy: 2, tags: [dare], text: {hu: "Olvasd fel a legutóbbi elküldött üzenetedet.", en: "Read your last sent message out loud."}}
 - {id: tod-0021, spice: 2, intimacy: 2, tags: [dare], text: {hu: "Masszírozd a melletted ülő vállát egy percig, ha ő is akarja.", en: "Give your neighbour a one-minute shoulder rub, if they agree."}}
+- {id: tod-0022, spice: 0, intimacy: 1, tags: [truth], text: {hu: "Mi volt a legkínosabb elszólásod?", en: "What was your most awkward slip of the tongue?"}}
+- {id: tod-0023, spice: 0, intimacy: 1, tags: [truth], text: {hu: "Melyik szokásodat titkolod mások elől?", en: "Which habit do you hide from others?"}}
+- {id: tod-0024, spice: 0, intimacy: 1, tags: [truth], text: {hu: "Mi a legfurcsább dolog, amitől boldog leszel?", en: "What is the oddest thing that makes you happy?"}}
+- {id: tod-0025, spice: 0, intimacy: 1, tags: [truth], text: {hu: "Kitől kérnél tanácsot a körben, és miért?", en: "Whose advice here would you ask for, and why?"}}
+- {id: tod-0026, spice: 0, intimacy: 1, tags: [truth], text: {hu: "Mikor hazudtál utoljára, és miről?", en: "When did you last lie, and about what?"}}
+- {id: tod-0027, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Beszélj a következő körig úgy, mint egy hírolvasó.", en: "Talk like a newsreader until your next turn."}}
+- {id: tod-0028, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mutasd be, hogyan táncol a nagybácsid egy lagziban.", en: "Show how your uncle dances at a wedding."}}
+- {id: tod-0029, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj egy bókot mindenkinek a körben.", en: "Pay everyone here a compliment."}}
+- {id: tod-0030, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Rajzold le a levegőbe a neved a könyököddel.", en: "Write your name in the air with your elbow."}}
+- {id: tod-0031, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Utánozz egy állatot, amíg valaki ki nem találja.", en: "Imitate an animal until someone guesses it."}}

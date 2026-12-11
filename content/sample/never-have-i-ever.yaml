@@ -29,3 +29,13 @@
 - {id: nhie-0028, spice: 3, intimacy: 1, text: {hu: "Én még soha nem kaptak rajta intim helyzetben nyilvános helyen.", en: "Never have I ever been caught in an intimate moment in public."}}
 - {id: nhie-0029, spice: 3, intimacy: 1, text: {hu: "Én még soha nem hallottak meg a szomszédok az ágyban.", en: "Never have I ever been heard in bed by the neighbours."}}
 - {id: nhie-0030, spice: 3, intimacy: 1, text: {hu: "Én még soha nem küldtem magamról merész képet.", en: "Never have I ever sent a daring photo of myself."}}
+- {id: nhie-0031, spice: 0, intimacy: 0, text: {hu: "Én még soha nem aludtam el moziban.", en: "Never have I ever fallen asleep at the cinema."}}
+- {id: nhie-0032, spice: 0, intimacy: 0, text: {hu: "Én még soha nem küldtem üzenetet rossz embernek.", en: "Never have I ever sent a message to the wrong person."}}
+- {id: nhie-0033, spice: 0, intimacy: 0, text: {hu: "Én még soha nem énekeltem karaokét.", en: "Never have I ever sung karaoke."}}
+- {id: nhie-0034, spice: 0, intimacy: 0, text: {hu: "Én még soha nem késtem le repülőt.", en: "Never have I ever missed a flight."}}
+- {id: nhie-0035, spice: 0, intimacy: 0, text: {hu: "Én még soha nem tettem úgy, mintha ismernék egy filmet.", en: "Never have I ever pretended to have seen a film."}}
+- {id: nhie-0036, spice: 0, intimacy: 0, text: {hu: "Én még soha nem zártam ki magam a lakásból.", en: "Never have I ever locked myself out."}}
+- {id: nhie-0037, spice: 0, intimacy: 0, text: {hu: "Én még soha nem integettem vissza valakinek, aki nem nekem intett.", en: "Never have I ever waved back at someone who wasn't waving at me."}}
+- {id: nhie-0038, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ettem meg valamit, ami a földre esett.", en: "Never have I ever eaten something off the floor."}}
+- {id: nhie-0039, spice: 0, intimacy: 0, text: {hu: "Én még soha nem felejtettem el egy közeli barát szülinapját.", en: "Never have I ever forgotten a close friend's birthday."}}
+- {id: nhie-0040, spice: 0, intimacy: 0, text: {hu: "Én még soha nem aludtam át egy ébresztőt vizsga vagy munka előtt.", en: "Never have I ever slept through an alarm before work or an exam."}}

@@ -24,12 +24,13 @@
 
 ---
 
-### Állapot: 1a fázis (2026-12-10)
+### Állapot: 1b fázis (2026-12-11)
 Kód: `%USERPROFILE%\party-games` (GitHub: github.com/pappnelli/party-games).
 - ✅ 0. fázis kész, valódi telefonon is kipróbálva.
-- ✅ 1a: mind a 14 játék játszható egy telefonon, szerkeszthető házi szabályokkal (Királykupa: lapszabályok átírhatók). Egység- és bot-tesztek, emulátoron kipróbálva néhány játék.
-- ⏳ Hátravan: Firebase App Distribution béta (Firebase-fiók kell), több kártya a paklikba, a Királykupa „mini-játék indítása" szabálytípusa, a Homlokra! döntés és a Bomba hang/rezgés kipróbálása valódi telefonon.
-- ⏳ A fázis akkor „kész", ha egy valódi bulin 2 órán át csak ezt használjátok, és működik.
+- ✅ 1a: 14 játék, szerkeszthető házi szabályokkal.
+- ✅ 1b: további 18 játék (összesen 32), szabálykártyák, buli-mix, díjátadó (szöveges megosztással), Királykupa „mini-játék" lapszabály, nagyobb paklik az alapjátékokhoz.
+- ⏳ Hátravan az 1a-ból: Firebase-béta; a Homlokra! döntés és a Bomba hang/rezgés kipróbálása valódi telefonon.
+- ⏳ Hátravan az 1b-ből: végigjátszás valódi társasággal (emulátoron a legtöbb új játék csak elindítva volt); a díjátadó megosztható képe; az új paklik bővítése (6–20 lap).
 
 ---
 

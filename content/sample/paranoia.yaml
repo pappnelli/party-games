@@ -14,3 +14,10 @@
 - {id: para-0013, spice: 1, intimacy: 1, text: {hu: "Kivel mennél el egy álrandira?", en: "Who would you take on a fake date?"}}
 - {id: para-0014, spice: 2, intimacy: 1, text: {hu: "Ki csókolhat a legjobban a körben?", en: "Who here is probably the best kisser?"}}
 - {id: para-0015, spice: 2, intimacy: 2, text: {hu: "Kinek lehet a legvadabb titka?", en: "Who probably has the wildest secret?"}}
+- {id: para-0016, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legjobb lakótárs a körben?", en: "Who here would be the best flatmate?"}}
+- {id: para-0017, spice: 0, intimacy: 0, text: {hu: "Ki tartaná meg a legrosszabbul a titkot?", en: "Who here is worst at keeping secrets?"}}
+- {id: para-0018, spice: 0, intimacy: 0, text: {hu: "Kit hívnál, ha éjjel lerobbanna az autód?", en: "Whom would you call if your car broke down at night?"}}
+- {id: para-0019, spice: 0, intimacy: 0, text: {hu: "Ki nevet a leghangosabban?", en: "Who laughs the loudest?"}}
+- {id: para-0020, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legrosszabb főnök?", en: "Who would make the worst boss?"}}
+- {id: para-0021, spice: 0, intimacy: 0, text: {hu: "Ki főz a legbátrabban?", en: "Who is the most daring cook?"}}
+- {id: para-0022, spice: 0, intimacy: 0, text: {hu: "Kinek van a legjobb ízlése?", en: "Who has the best taste?"}}

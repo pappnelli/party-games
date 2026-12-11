@@ -3,7 +3,7 @@
 Android-first collection of drinking and ice-breaker party games, in Hungarian and English.
 Built with Kotlin Multiplatform and Compose Multiplatform. The plan (in Hungarian) is in [docs/TERV.md](docs/TERV.md).
 
-**Status:** phase 1a. Fourteen single-phone games with editable house rules: question decks, quick pass-the-phone games, roles, a scale game and Kings Cup.
+**Status:** phase 1b. Thirty-two single-phone games with editable house rules, plus party mix, end-of-night awards and rule cards that apply over any game.
 
 ## Modules
 
