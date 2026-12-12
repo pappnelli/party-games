@@ -6,6 +6,8 @@ import hu.partygames.core.net.NetJson
 import hu.partygames.core.net.ServerMessage
 import hu.partygames.games.online.onlineGames
 import io.ktor.http.CacheControl
+import io.ktor.http.ContentType
+import io.ktor.http.HttpStatusCode
 import io.ktor.server.application.Application
 import io.ktor.server.application.ApplicationCallPipeline
 import io.ktor.server.application.call
@@ -13,8 +15,11 @@ import io.ktor.server.application.install
 import io.ktor.server.http.content.CompressedFileType
 import io.ktor.server.http.content.staticFiles
 import io.ktor.server.plugins.compression.Compression
+import io.ktor.server.response.respond
+import io.ktor.server.response.respondBytes
 import io.ktor.server.response.respondFile
 import io.ktor.server.response.respondText
+import io.ktor.server.routing.Route
 import io.ktor.server.routing.get
 import io.ktor.server.routing.routing
 import io.ktor.server.websocket.DefaultWebSocketServerSession
@@ -57,6 +62,7 @@ fun Application.partyServer(hub: Hub = Hub(onlineGames(::bundledDeck)), web: Fil
     }
     routing {
         get("/health") { call.respondText("ok") }
+        deckFiles()
         webSocket("/ws") {
             val forwarded = call.request.headers["X-Forwarded-For"]?.substringBefore(',')?.trim()
             serve(hub, forwarded?.takeIf { proxied } ?: call.request.local.remoteAddress)
@@ -68,6 +74,21 @@ fun Application.partyServer(hub: Hub = Hub(onlineGames(::bundledDeck)), web: Fil
                 preCompressed(CompressedFileType.BROTLI, CompressedFileType.GZIP)
                 cacheControl { listOf(caching(it.name)) }
             }
+        }
+    }
+}
+
+private val DeckFile = Regex("[a-z0-9-]+\\.json")
+
+/** The current decks, for installed apps to refresh theirs. "v1" is the format of the cards. */
+private fun Route.deckFiles() {
+    get("/decks/v1/{file}") {
+        val file = call.parameters["file"].orEmpty()
+        val deck = file.takeIf(DeckFile::matches)?.let { Hub::class.java.getResource("/decks/$it") }
+        if (deck == null) {
+            call.respond(HttpStatusCode.NotFound)
+        } else {
+            call.respondBytes(deck.readBytes(), ContentType.Application.Json)
         }
     }
 }

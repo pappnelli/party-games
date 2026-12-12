@@ -10,11 +10,11 @@ import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import hu.partygames.core.content.Decks
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.SavedSetup
 import hu.partygames.ui.app.AppController
 import java.util.Locale
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
@@ -26,14 +26,15 @@ private val Context.setupStore by preferencesDataStore(
 private val SETUP = stringPreferencesKey("setup")
 
 class PartyViewModel(application: Application) : AndroidViewModel(application) {
+    private val decks = deckUpdates(application)
+
     val controller = AppController(
         deviceLanguage = if (Locale.getDefault().language == "hu") Language.HU else Language.EN,
-        deck = { name ->
-            Decks.parse(application.assets.open("decks/$name.json").bufferedReader().use { it.readText() })
-        },
+        deck = decks::deck,
     )
 
     init {
+        viewModelScope.launch(Dispatchers.IO) { decks.refresh() }
         val store = application.setupStore
         viewModelScope.launch {
             store.data.first()[SETUP]?.let(SavedSetup::decode)?.let(controller::restore)

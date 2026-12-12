@@ -4,6 +4,8 @@ import hu.partygames.core.model.Language
 import hu.partygames.core.model.PartyProfile
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.builtins.MapSerializer
+import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
 
 /** One card is one entity with a text in each language, so every player can read it in their own. */
@@ -28,6 +30,10 @@ object Decks {
     private val json = Json { ignoreUnknownKeys = true }
 
     fun parse(source: String): List<Card> = json.decodeFromString(ListSerializer(Card.serializer()), source)
+
+    /** The list of decks: name to the SHA-256 of its file. */
+    fun index(source: String): Map<String, String> =
+        json.decodeFromString(MapSerializer(String.serializer(), String.serializer()), source)
 }
 
 /** Keeps only the cards the party is comfortable with. */

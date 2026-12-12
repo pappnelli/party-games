@@ -49,3 +49,11 @@ A fő repóban: `CONTENT_REPO` változó (`felhasználó/repó`) és `CONTENT_TO
 hozzáférési kulcs arra a repóra). A CI ekkor a privát paklikkal épít. Helyben a `content/private` mappa hat ugyanígy.
 
 Figyelem: a kiadott APK-ból és a szerver-image-ből a lapok így is kiolvashatók, csak a forrásrepóban nincsenek benne.
+
+## Kérdések frissítése app-kiadás nélkül
+
+1. Módosítsd a pakli YAML-fájlját (`content/sample/`, vagy a privát tartalom-repó), akár a GitHub weboldalán.
+2. Töltsd fel a `main` ágra. A CI ellenőrzi a paklit, és ha jó, kiteszi a szerverre. Ha a privát repóban módosítottál, itt az **Actions → CI → Run workflow** gombbal indítsd el.
+3. Az app indításkor a háttérben letölti a megváltozott paklikat, és **a következő indítástól** azokkal játszik. Internet nélkül a meglévőkkel megy tovább.
+
+Tudnivalók: a paklik a `https://<szerver>/decks/v1/` címen bárki számára olvashatók (ahogy az APK-ból is kiolvashatók). Új paklit vagy új játékot így nem lehet bevezetni, ahhoz app-kiadás kell. Ha a kártyák formátuma változna, a `v1` helyett új verziójú cím kell.

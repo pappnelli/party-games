@@ -766,7 +766,7 @@ A sorrend és a „kész" definíciója a fontos; minden fázis végén kiprób�
 - **v1.0** (ha addigra van Play-fiók, nyilvános kiadás; ha nincs, nyilvános APK GitHubon).
 
 ### 3. fázis – Valós idejű rajz és rejtett szerepek
-Három részben: **3a** ✅ rajzos játékok (vászon-szinkron, visszajátszás, GIF) · **3b** ✅ rejtett szerepek (Egy éjszaka, Árulók) · **3c** ✅ Összhang, Kontextus nélkül, Bajnokság, Sörpong/flip cup és a parkoló 3-as tételei (a távoli tartalomfrissítés kivételével, mert Supabase/CDN-fiók kell hozzá).
+Három részben: **3a** ✅ rajzos játékok (vászon-szinkron, visszajátszás, GIF) · **3b** ✅ rejtett szerepek (Egy éjszaka, Árulók) · **3c** ✅ Összhang, Kontextus nélkül, Bajnokság, Sörpong/flip cup és a parkoló 3-as tételei, köztük a távoli paklifrissítés (Supabase/CDN helyett a saját szerverről).
 - Valós idejű vászon-szinkron, visszajátszás, GIF-export.
 - Firkapárbaj, Hamis művész és Gyorsfirka többeszközös változata, Rajztelefon.
 - Egy éjszaka, Árulók (küldetés-mód = Szabotőrök/Avalon, törvény-mód), Összhang, Kontextus nélkül, Bajnokság, Sörpong/flip cup kísérő.

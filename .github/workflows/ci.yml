@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   pull_request:
+  # The "Run workflow" button, e.g. after a change in the private decks repository.
+  workflow_dispatch:
 
 jobs:
   build:
@@ -65,7 +67,7 @@ jobs:
           echo "::error title=Server image does not start::$(head -c 3000 smoke.log | sed "s/%/%25/g" | awk "{printf \"%s%%0A\", \$0}")"
           exit 1
       - name: Publish the server image
-        if: github.event_name == 'push'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -78,7 +80,7 @@ jobs:
 
   deploy:
     # Add a required reviewer to the "production" environment to approve each deployment by hand.
-    if: github.event_name == 'push'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     environment: production

@@ -52,11 +52,11 @@
 | Még nagyobb paklik (most játékonként 16–60 lap) | folyamatos | YAML-fájlok bővítése; a magyar és angol szöveg átolvasása |
 | Külön, privát tartalom-repó a teljes paklikhoz | 2d (rád vár) | A build és a CI már támogatja; a privát repót és a hozzáférési kulcsot neked kell létrehozni (docs/FELHO.md, C rész) |
 | Felhős szerver kipróbálása több telefonnal, mobilneten is | 2d (ellenőrizendő) | Különösen: ébredés alvásból, újracsatlakozás frissítés után |
-| Új app-kiadás (rajzos, rejtett szerepes és 3c játékok) | 3 (rád vár) | A v1.0.0 APK nem ismeri őket; a kiadáshoz a te jóváhagyásod kell |
 | 3c játékok és újdonságok kipróbálása valódi telefonokkal és TV-n | 3c (ellenőrizendő) | Különösen: a narrálás magyar hangja Androidon, az emojirejtvény emojijai a TV böngészőjében, a lánc-GIF elküldése |
 | Képernyőfotók összehasonlítása korábbi állapottal, világos téma, nagy betű | 3+ | A Roborazzi most csak elkészíti a képeket (CI-melléklet); referencia-képeket Linuxon kellene rögzíteni |
 | Maestro: teljes játékmenet és több telefonos mód | 3+ | Most egy rövid füstteszt megy a kezdőképernyőtől egy elindult játékig |
 | Narrálás a böngészőben (TV) | 3+ | A telefon felolvas; a böngészős TV egyelőre csak kiírja a szöveget |
+| Paklifrissítés kipróbálása valódi telefonon | 3c (ellenőrizendő) | A v1.1.0 utáni kiadás tudja először: módosítás, feltöltés, majd az app kétszeri indítása |
 | QR-kódos csatlakozás kipróbálása valódi telefonnal és TV-vel | 2b (ellenőrizendő) | Android + iPhone böngésző, okos-TV böngésző (régi TV-n a WebAssembly hiányozhat) |
 | Egytelefonos játékok a böngészőben | 5 | A webes kliens most csak a több telefonos játékot tudja (iPhone-on is ez megy) |
 | Több telefonos mód kipróbálása valódi telefonokkal, wifin | 2a (ellenőrizendő) | Windows tűzfal: a Java engedélyezése magánhálózaton |
@@ -66,7 +66,6 @@
 | Homlokra!: a döntés irányának ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Előre = talált, hátra = passz |
 | Bomba: hang és rezgés ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Emulátoron nem volt ellenőrizhető |
 | Párbaj (Bang!-szerű) digitális változat | 5 | Addig kísérő mód |
-| Távoli tartalomfrissítés app-kiadás nélkül | 3+ | Supabase / CDN |
 | Nyilvánosan megosztható közösségi paklik | 4+ | Moderálás és jelentés kell hozzá |
 | „Támogasd a fejlesztést" link | később | Az app ingyenes marad |
 

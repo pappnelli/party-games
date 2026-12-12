@@ -1,6 +1,7 @@
 package hu.partygames.build
 
 import groovy.json.JsonOutput
+import java.security.MessageDigest
 import org.gradle.api.DefaultTask
 import org.gradle.api.GradleException
 import org.gradle.api.file.DirectoryProperty
@@ -29,6 +30,7 @@ abstract class GenerateContentTask : DefaultTask() {
         out.mkdirs()
         val errors = mutableListOf<String>()
         val seenIds = mutableSetOf<String>()
+        val hashes = sortedMapOf<String, String>()
         val files = sourceDir.get().asFile.listFiles { f -> f.extension == "yaml" }.orEmpty().sortedBy { it.name }
         if (files.isEmpty()) throw GradleException("No decks found in ${sourceDir.get()}")
 
@@ -52,9 +54,14 @@ abstract class GenerateContentTask : DefaultTask() {
                 }
             }
             checkShape(file.nameWithoutExtension, cards, errors)
-            out.resolve("${file.nameWithoutExtension}.json").writeText(JsonOutput.toJson(cards), Charsets.UTF_8)
+            val json = JsonOutput.toJson(cards).toByteArray(Charsets.UTF_8)
+            out.resolve("${file.nameWithoutExtension}.json").writeBytes(json)
+            hashes[file.nameWithoutExtension] = MessageDigest.getInstance("SHA-256").digest(json)
+                .joinToString("") { "%02x".format(it) }
         }
         if (errors.isNotEmpty()) throw GradleException("Invalid content:\n" + errors.joinToString("\n"))
+        // What apps compare their own decks with, to fetch only the changed ones.
+        out.resolve("index.json").writeText(JsonOutput.toJson(hashes), Charsets.UTF_8)
     }
 
     /** Some games read structure out of the text; catch broken cards at build time. */
