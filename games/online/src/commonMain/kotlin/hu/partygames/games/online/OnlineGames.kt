@@ -19,6 +19,7 @@ import hu.partygames.games.online.table.KnowMe
 import hu.partygames.games.online.table.LifeboatNet
 import hu.partygames.games.online.table.MostLikelyNet
 import hu.partygames.games.online.table.NeverNet
+import hu.partygames.games.online.table.OneNight
 import hu.partygames.games.online.table.ProvocateurNet
 import hu.partygames.games.online.table.QuickSketchNet
 import hu.partygames.games.online.table.Quiz
@@ -32,6 +33,8 @@ import hu.partygames.games.online.table.TableGame
 import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.Telephone
 import hu.partygames.games.online.table.TenBut
+import hu.partygames.games.online.table.TraitorsLaw
+import hu.partygames.games.online.table.TraitorsQuest
 import hu.partygames.games.online.table.TwoTruthsNet
 import hu.partygames.games.online.table.WhoSaidNet
 import hu.partygames.games.online.table.actor
@@ -85,6 +88,9 @@ private val Roles = listOf(
     game("spy", "Kém", "Spy") { table(SpyNet(it("spy"))) },
     game("insider", "Beépített ember", "Insider") { table(InsiderNet(it("insider"))) },
     game("alibi", "Alibi", "Alibi") { table(AlibiNet(it("alibi"))) },
+    game("one-night", "Egy éjszaka", "One Night") { table(OneNight()) },
+    game("traitors-quest", "Árulók: küldetés", "Traitors: Quests") { table(TraitorsQuest()) },
+    game("traitors-law", "Árulók: törvény", "Traitors: The Map") { table(TraitorsLaw()) },
 )
 
 private val Drawings = listOf(

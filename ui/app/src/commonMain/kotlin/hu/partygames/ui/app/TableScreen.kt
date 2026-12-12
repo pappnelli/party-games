@@ -79,6 +79,7 @@ private fun Own(seats: Seats, player: Player) {
     val players = listOf(player)
     view.title?.let { title -> BilingualCard(players, language) { title[it] } }
     view.info?.let { Note(it[language]) }
+    view.status?.let { Note(it[language]) }
     Secret(view.secret, language)
     view.grid?.let { ColourBoard(it) }
     view.seconds?.takeIf { view.task == null }?.let { Countdown(it, view.step) {} }
@@ -124,6 +125,7 @@ private fun Common(seats: Seats) {
     val players = view.players
     view.title?.let { title -> BilingualCard(players, seats.language) { title[it] } }
     view.info?.let { info -> Note(shared(players, seats.language) { info[it] }) }
+    view.status?.let { status -> Note(shared(players, seats.language) { status[it] }) }
     view.grid?.let { ColourBoard(it) }
     view.seconds?.let { Countdown(it, view.step) {} }
     Shown(seats)

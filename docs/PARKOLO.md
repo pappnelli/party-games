@@ -2,7 +2,7 @@
 
 > Ide kerül minden, amit **jegeltünk** vagy **későbbre hagytunk**, hogy ne vesszen el. Folyamatosan frissül.
 > A fő terv: [TERV.md](TERV.md)
-> Utolsó frissítés: 2026-12-11
+> Utolsó frissítés: 2026-12-12
 
 ---
 
@@ -49,6 +49,10 @@
 | Rajzos játékok (Firkapárbaj, Rajztelefon, Gyorsfirka, Hamis művész) kipróbálása valódi telefonokkal és TV-n | 3a (ellenőrizendő) | Emulátoron, böngészőben és robotjátékosokkal ment; külön: a rajzolás érzete ujjal, a TV elrendezése, GIF küldése csevegőbe |
 | Rajztelefon: az egész lánc mentése egy GIF-be, mondatokkal együtt | 3c | Most a GIF csak egy-egy rajzot tartalmaz |
 | Új app-kiadás a rajzos játékokhoz | 3 | A v1.0.0 APK nem ismeri őket: aki azzal lép be, rajzos játéknál nem tud játszani |
+| Egy éjszaka és Árulók (küldetés + törvény) kipróbálása valódi társasággal | 3b (ellenőrizendő) | Böngészőben és robotjátékosokkal ment (törvény módban csak az első kör); külön: az egytelefonos Egy éjszaka Androidon, a TV elrendezése 8–10 játékossal |
+| Egy éjszaka egy telefonon narrálással (hunyd be a szemed, ébredj) | 3c | Most egytelefonon a készüléket körbeadva, titokban lép mindenki |
+| Egy éjszaka és Árulók: további szerepek és változatok (Vadász, Szabadkőműves; küldetés módban látó és orgyilkos) | 4+ | Az alapszabályok megvannak |
+| Új app-kiadás a rejtett szerepes játékokhoz | 3 | A rajzos játékok kiadásával együtt |
 | Még nagyobb paklik (most játékonként 16–60 lap) | folyamatos | YAML-fájlok bővítése; a magyar és angol szöveg átolvasása |
 | Külön, privát tartalom-repó a teljes paklikhoz | 2d (rád vár) | A build és a CI már támogatja; a privát repót és a hozzáférési kulcsot neked kell létrehozni (docs/FELHO.md, C rész) |
 | Felhős szerver kipróbálása több telefonnal, mobilneten is | 2d (ellenőrizendő) | Különösen: ébredés alvásból, újracsatlakozás frissítés után |

@@ -40,7 +40,7 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
         now = { state.serverNow() },
         bigScreen = online.screenOnly,
     )
-    val count = if (view.finished) "" else " · ${view.round}/${view.totalRounds}"
+    val count = if (view.finished || view.totalRounds == 1) "" else " · ${view.round}/${view.totalRounds}"
 
     RecordResult(controller, snapshot.game, view.finished, view.players, snapshot.board, view.scores)
     PartyScreen(

@@ -82,6 +82,8 @@ data class TableView(
     val task: Task? = null,
     val expected: Set<PlayerId> = emptySet(),
     val done: Set<PlayerId> = emptySet(),
+    /** Where the game stands; stays on screen while a player is choosing, unlike the board. */
+    val status: LocalizedText? = null,
     val board: List<Line> = emptyList(),
     val grid: ColourGrid? = null,
     val drawing: Drawing? = null,

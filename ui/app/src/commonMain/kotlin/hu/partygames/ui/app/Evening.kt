@@ -90,7 +90,7 @@ private val Minutes = mapOf(
     "frequency" to 10, "who-said-it" to 10, "two-truths" to 12, "would-you-rather" to 6, "quick-sketch" to 6,
     "activity" to 12, "fake-artist" to 12, "song-association" to 5, "hum" to 8, "emoji" to 6,
     "speed-friending" to 12, "kings-cup" to 15, "bus" to 12, "horse-race" to 5, "just-one" to 10, "shades" to 10,
-    "ten-but" to 8, "know-me" to 8,
+    "ten-but" to 8, "know-me" to 8, "one-night" to 20,
 )
 
 /** Drinking card games are left out of an alcohol-free mix. */
