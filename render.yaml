@@ -1,7 +1,7 @@
 # Render "Blueprint": New > Blueprint > pick this repository. See docs/FELHO.md.
 services:
   - type: web
-    name: partygames
+    name: party-games-by-nelli
     runtime: image
     image:
       url: ghcr.io/pappnelli/party-games-server:latest
