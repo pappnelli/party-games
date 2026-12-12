@@ -31,10 +31,15 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v5
-      - name: Style, analysis, test, lint and build
+      # Two runs one after the other: everything at once has made single tools fail for lack of memory.
+      - name: Style, analysis and test
         run: |
           set -o pipefail
-          ./gradlew spotlessCheck detekt jvmTest :apps:android:lintDebug :apps:android:assembleDebug :apps:android:assembleRelease :apps:web:wasmJsBrowserDistribution :apps:server:installDist 2>&1 | tee build.log
+          ./gradlew spotlessCheck detekt jvmTest 2>&1 | tee build.log
+      - name: Lint and build
+        run: |
+          set -o pipefail
+          ./gradlew :apps:android:lintDebug :apps:android:assembleDebug :apps:android:assembleRelease :apps:web:wasmJsBrowserDistribution :apps:server:installDist 2>&1 | tee -a build.log
       - name: Draw the screenshots
         run: |
           set -o pipefail
@@ -42,7 +47,7 @@ jobs:
       - name: Summarise the failure
         if: failure()
         run: |
-          errors=$(grep -E 'ERROR|Error:|error:|out of memory|OutOfMemory|exit value|Killed' build.log | head -25 | cut -c1-300 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
+          errors=$(grep -E 'Caused by|ERROR|Error:|error:|out of memory|OutOfMemory|exit value|Killed' build.log | head -25 | cut -c1-300 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
           echo "::error title=Error lines::$errors"
           msg=$(grep -E -A8 'What went wrong|^e: |Test.*FAILED' build.log | head -50 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
           echo "::error title=Build failed::$msg"
