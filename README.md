@@ -3,7 +3,7 @@
 Android-first collection of drinking and ice-breaker party games, in Hungarian and English.
 Built with Kotlin Multiplatform and Compose Multiplatform. The plan (in Hungarian) is in [docs/TERV.md](docs/TERV.md).
 
-**Status:** phase 2 complete in code; cloud deployment and the 1.0 release await accounts and a signing key ([docs/FELHO.md](docs/FELHO.md)). Thirty-six single-phone games, plus twenty-seven games over several phones through a small server-authoritative Ktor server (`server.cmd`): rooms with a code and a QR code, joining from the app or any modern browser (Compose for Web), a TV view at `/tv`, shared phones, reconnection a synchronised clock for the buzzer and a party mix across phones. The server is ready for the internet (protocol version, rate limiting, precompressed web client) and ships as a Docker image built by CI.
+**Status:** version 1.0 ([download the APK](https://github.com/pappnelli/party-games/releases); server setup in [docs/FELHO.md](docs/FELHO.md)). Thirty-six single-phone games, plus twenty-seven games over several phones through a small server-authoritative Ktor server (`server.cmd`): rooms with a code and a QR code, joining from the app or any modern browser (Compose for Web), a TV view at `/tv`, shared phones, reconnection a synchronised clock for the buzzer and a party mix across phones. The server is ready for the internet (protocol version, rate limiting, precompressed web client) and ships as a Docker image built by CI.
 
 ## Modules
 

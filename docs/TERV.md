@@ -24,13 +24,13 @@
 
 ---
 
-### Állapot: 2d fázis, a kód kész (2026-12-11)
+### Állapot: a 2. fázis kész, v1.0.0 kiadva (2026-12-12)
 Kód: `%USERPROFILE%\party-games` (GitHub: github.com/pappnelli/party-games).
 - ✅ 0., 1a. és 1b. fázis: 32 egytelefonos játék. Nyitott részletek a PARKOLO.md-ben.
 - ✅ 2a: Ktor szerver, szobák, csatlakozás kóddal az appból, több játékos egy telefonon, kijelző (TV) mód, újracsatlakozás; Poénpárbaj, Blöffölő, Csordaszellem. A szerver a laptopon fut (`server.cmd`).
 - ✅ 2b: webes kliens (Compose for Web): böngészős csatlakozás, TV-nézet (`/tv`), QR-kód a váróban, azonos névvel visszaülés. A szerver adja ki az oldalt. A PoC alapján maradunk a Compose for Webnél (tömörítve kb. 4,5 MB; régi TV-böngésző még nincs kipróbálva).
 - ✅ 2c: kilenc új játék (Fekete humor, Egyetlen szó, Vörös zászló, Tízes de…, Árnyalat, Ismerkedős bingó, Ki ismer jobban?, Ország-város, Bulikvíz), személyes Blöffölő, 15 korábbi játék több telefonos változata (összesen 27 több telefonos játék), órajel-szinkron, profilkártya, házi szabályok és buli-profil a váróban, pontok a díjátadóban, QR-olvasás az appból. Négy játék egy telefonon is megy (összesen 36). Ami kimaradt: PARKOLO.md.
-- 🔶 2d: a kód kész: internetre felkészített szerver (protokollverzió, korlátozások, tömörített és gyorsítótárazott webes kliens, 2 órás szoba-lejárat), Docker image a CI-ból, kiadási workflow aláírt APK-hoz, több telefonos buli-mix, évtizedes dalcsomagok, kétnyelvű közös gombok. A szerver él: `https://party-games-by-nelli.onrender.com`. **Rád vár:** aláíró kulcs, v1.0.0 címke ([FELHO.md](FELHO.md)).
+- ✅ 2d: internetre felkészített szerver (protokollverzió, korlátozások, tömörített és gyorsítótárazott webes kliens, 2 órás szoba-lejárat), Docker image a CI-ból, kiadási workflow aláírt APK-hoz, több telefonos buli-mix, évtizedes dalcsomagok, kétnyelvű közös gombok. A szerver él: `https://party-games-by-nelli.onrender.com`. A [v1.0.0](https://github.com/pappnelli/party-games/releases) aláírt APK-ja a Releases oldalon van ([FELHO.md](FELHO.md)).
 
 ---
 

@@ -48,7 +48,6 @@
 | 1b játékok végigjátszása valódi társasággal | 1b (ellenőrizendő) | Különösen: Gyilkosos, Busz, Alibi, Királykupa mini-játék, díjkép elküldése valódi appba |
 | Még nagyobb paklik (most játékonként 16–60 lap) | folyamatos | YAML-fájlok bővítése; a magyar és angol szöveg átolvasása |
 | Külön, privát tartalom-repó a teljes paklikhoz | 2d (rád vár) | A build és a CI már támogatja; a privát repót és a hozzáférési kulcsot neked kell létrehozni (docs/FELHO.md, C rész) |
-| v1.0.0 kiadás aláírt APK-val | 2d (rád vár) | Aláíró kulcs és két GitHub-titok kell (docs/FELHO.md, B rész) |
 | Felhős szerver kipróbálása több telefonnal, mobilneten is | 2d (ellenőrizendő) | Különösen: ébredés alvásból, újracsatlakozás frissítés után |
 | Képernyőfotó-tesztek (Roborazzi) és Maestro végigjátszás a CI-ban | 3 | A terv tesztelési táblájából; most egység- és szervertesztek futnak |
 | QR-kódos csatlakozás kipróbálása valódi telefonnal és TV-vel | 2b (ellenőrizendő) | Android + iPhone böngésző, okos-TV böngésző (régi TV-n a WebAssembly hiányozhat) |
