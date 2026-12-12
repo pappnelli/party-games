@@ -16,10 +16,10 @@ import hu.partygames.games.online.table.TableAction
 import kotlinx.coroutines.MainScope
 
 /**
- * The public server on the internet, e.g. "partygames.onrender.com" (docs/FELHO.md). Empty until there is one;
- * then the app offers it, and people at home can still type their laptop's address.
+ * The public server on the internet (docs/FELHO.md). The app offers it first; people at home can still
+ * type the address of their own computer.
  */
-const val CLOUD_SERVER = ""
+const val CLOUD_SERVER = "party-games-by-nelli.onrender.com"
 
 /** Playing over several phones: what was typed into the join form, and the connection. */
 @Stable

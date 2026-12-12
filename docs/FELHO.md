@@ -13,7 +13,7 @@ A webes felületek feliratai kicsit eltérhetnek az itt leírtaktól.
 5. **Automatikus frissítés:** a Renderen a szolgáltatás *Settings* → *Deploy Hook* értékét tedd be a GitHubon:
    repo *Settings* → *Secrets and variables* → *Actions* → `RENDER_DEPLOY_HOOK`.
 6. **Kézi jóváhagyás élesítés előtt:** repo *Settings* → *Environments* → `production` → *Required reviewers* → te.
-7. Küldd el nekem a címet (pl. `valami.onrender.com`): beírom az appba (`CLOUD_SERVER`), így nem kell gépelni.
+7. A cím `https://party-games-by-nelli.onrender.com`, már be van írva az appba.
 
 Amit tudni kell az ingyenes csomagról (nem hivatalos források alapján, érdemes a Render oldalán ellenőrizni):
 
