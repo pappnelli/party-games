@@ -26,6 +26,7 @@ import hu.partygames.core.model.Award
 import hu.partygames.core.model.AwardKind
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.awards
+import hu.partygames.games.online.table.ProfileQuestions
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.PartyScreen
 import kotlinx.coroutines.launch
@@ -49,9 +50,21 @@ private fun Award.detail(language: Language): String = when (kind) {
     AwardKind.REGULAR -> LocalizedText("$value játék", plural(value, "game"))
 }[language]
 
+/** Something from the winner's profile card, if they filled one in. */
+private fun profileLine(name: String, profiles: Map<String, Map<String, String>>, language: Language): String? {
+    val known = profiles[name].orEmpty()
+    return ProfileQuestions.firstOrNull { !known[it.key].isNullOrBlank() }
+        ?.let { "${it.ask[language]}: ${known[it.key]}" }
+}
+
 /** A story-shaped card: what is on the screen is exactly what gets shared. */
 @Composable
-private fun AwardCard(awards: List<Award>, language: Language, layer: GraphicsLayer) {
+private fun AwardCard(
+    awards: List<Award>,
+    profiles: Map<String, Map<String, String>>,
+    language: Language,
+    layer: GraphicsLayer,
+) {
     Column(
         Modifier.fillMaxWidth()
             .drawWithContent {
@@ -75,6 +88,9 @@ private fun AwardCard(awards: List<Award>, language: Language, layer: GraphicsLa
                     textAlign = TextAlign.Center,
                 )
                 Text(award.detail(language), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                award.names.mapNotNull { profileLine(it, profiles, language) }.firstOrNull()?.let {
+                    Text(it, color = MaterialTheme.colorScheme.tertiary, textAlign = TextAlign.Center)
+                }
             }
         }
     }
@@ -105,7 +121,8 @@ internal fun AwardsScreen(controller: AppController) {
         if (awards.isEmpty()) {
             Text(t("Még nem játszottatok semmit.", "You haven't played anything yet."))
         } else {
-            AwardCard(awards, language, layer)
+            val profiles = controller.online.seats.associate { it.name.trim() to it.facts }
+            AwardCard(awards, profiles, language, layer)
         }
     }
 }

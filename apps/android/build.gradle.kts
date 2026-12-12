@@ -20,6 +20,16 @@ android {
             }
         }
     }
+    testOptions {
+        unitTests {
+            isIncludeAndroidResources = true
+            all {
+                // Screenshots are written, not compared: they are for looking through after a change.
+                it.systemProperty("roborazzi.test.record", "true")
+                it.systemProperty("robolectric.graphicsMode", "NATIVE")
+            }
+        }
+    }
     buildTypes {
         release {
             isMinifyEnabled = true
@@ -38,4 +48,9 @@ dependencies {
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.compose.runtime)
     implementation(libs.play.code.scanner)
+    testImplementation(libs.junit)
+    testImplementation(libs.robolectric)
+    testImplementation(libs.roborazzi)
+    testImplementation(libs.roborazzi.compose)
+    testImplementation(libs.compose.foundation)
 }

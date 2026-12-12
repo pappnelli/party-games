@@ -32,12 +32,17 @@ jobs:
       - name: Style, analysis, test, lint and build
         run: |
           set -o pipefail
-          ./gradlew spotlessCheck detekt jvmTest :apps:android:lintDebug :apps:android:assembleDebug :apps:android:assembleRelease :apps:web:wasmJsBrowserDistribution :apps:server:installDist 2>&1 | tee build.log
+          ./gradlew spotlessCheck detekt jvmTest :apps:android:testDebugUnitTest :apps:android:lintDebug :apps:android:assembleDebug :apps:android:assembleRelease :apps:web:wasmJsBrowserDistribution :apps:server:installDist 2>&1 | tee build.log
       - name: Summarise the failure
         if: failure()
         run: |
           msg=$(grep -E -A8 'What went wrong|^e: |Test.*FAILED' build.log | head -50 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
           echo "::error title=Build failed::$msg"
+      - name: Upload screenshots
+        uses: actions/upload-artifact@v5
+        with:
+          name: screenshots
+          path: apps/android/build/screenshots/*.png
       - name: Upload test APK
         uses: actions/upload-artifact@v5
         with:

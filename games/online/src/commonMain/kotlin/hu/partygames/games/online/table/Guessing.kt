@@ -1,6 +1,7 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -19,6 +20,8 @@ data class GuessData(
     val deck: List<Card>,
     val written: List<Written> = emptyList(),
     val guesses: Map<PlayerId, Int> = emptyMap(),
+    /** The profile cards, for players short of ideas. */
+    val facts: Map<PlayerId, Map<String, String>> = emptyMap(),
 )
 
 /**
@@ -30,7 +33,7 @@ abstract class GuessWritten(private val cards: List<Card>) : TableGame<GuessData
     override val rules = schema(rounds(1, 2, 3, default = 1))
 
     protected abstract val fields: Task.Write
-    protected abstract val ask: hu.partygames.core.content.LocalizedText
+    protected abstract val ask: LocalizedText
 
     protected abstract fun written(author: PlayerId, values: List<String>, context: ReduceContext): Written
 
@@ -43,7 +46,8 @@ abstract class GuessWritten(private val cards: List<Card>) : TableGame<GuessData
 
     override fun deal(context: SetupContext): Pair<GuessData, Int> {
         val deck = cards.shuffledFor(context)
-        return GuessData(deck) to if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
+        return GuessData(deck, facts = context.facts) to
+            if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
     }
 
     override fun open(state: TableState<GuessData>, context: ReduceContext) =
@@ -88,8 +92,11 @@ abstract class GuessWritten(private val cards: List<Card>) : TableGame<GuessData
         return if (next < state.data.written.size) state.copy(step = "guess $next").becomes() else null
     }
 
+    /** What a player is shown while writing. */
+    protected open fun ideas(state: TableState<GuessData>, viewer: PlayerId?): List<LocalizedText> = emptyList()
+
     override fun render(state: TableState<GuessData>, viewer: PlayerId?): TableView = when {
-        state.step == "write" -> table(state, title = ask).copy(task = fields)
+        state.step == "write" -> table(state, title = ask).copy(task = fields, secret = ideas(state, viewer))
         state.step.startsWith("guess") -> guessing(state, viewer)
         else -> shown(state, table(state))
     }
@@ -114,6 +121,18 @@ class TwoTruthsNet(private val topics: List<Card>) : GuessWritten(topics) {
     override fun written(author: PlayerId, values: List<String>, context: ReduceContext): Written {
         val order = values.indices.shuffled(context.random)
         return Written(author, order.map { values[it] }, order.indexOf(LIE_FIELD))
+    }
+
+    override fun ideas(state: TableState<GuessData>, viewer: PlayerId?): List<LocalizedText> {
+        val known = state.data.facts[viewer].orEmpty()
+        return ProfileQuestions.mapNotNull { question ->
+            known[question.key]?.let { answer ->
+                text(
+                    "Ötlet a profilodból. ${question.ask.hu}: $answer",
+                    "From your profile. ${question.ask.en}: $answer",
+                )
+            }
+        }
     }
 
     override fun options(state: TableState<GuessData>, guesser: PlayerId) = current(state).texts

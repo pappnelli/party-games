@@ -3,18 +3,29 @@ package hu.partygames.ui.app
 import androidx.compose.runtime.Composable
 import hu.partygames.core.content.Card
 import hu.partygames.core.net.deviceNow
+import hu.partygames.games.online.table.CountryCity
+import hu.partygames.games.online.table.CupNight
+import hu.partygames.games.online.table.CupRules
+import hu.partygames.games.online.table.DarkHumour
 import hu.partygames.games.online.table.JustOne
 import hu.partygames.games.online.table.KnowMe
+import hu.partygames.games.online.table.NightRules
 import hu.partygames.games.online.table.OneNight
+import hu.partygames.games.online.table.OutOfContext
+import hu.partygames.games.online.table.RedFlags
 import hu.partygames.games.online.table.ShadeRules
 import hu.partygames.games.online.table.Shades
 import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.TableRules
 import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.TenBut
+import hu.partygames.games.online.table.TenRules
+import hu.partygames.games.online.table.Tournament
 
 /** Games that also work on one phone handed around. */
-internal fun passAroundGames(deck: (String) -> List<Card>) = listOf(
+internal fun passAroundGames(deck: (String) -> List<Card>) = guessingGames(deck) + writtenGames(deck)
+
+private fun guessingGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         JustOne(deck("just-one")),
         GameFamily.WRITING,
@@ -37,7 +48,7 @@ internal fun passAroundGames(deck: (String) -> List<Card>) = listOf(
         GameFamily.SCALE,
         text("Tízes, de…", "A Ten, But…"),
         text("Tökéletes randipartner, egy apró hibával.", "A perfect date with one small flaw."),
-        mapOf(TableRules.ROUNDS to Rounds),
+        mapOf(TableRules.ROUNDS to Rounds, TenRules.FINAL to RuleText(text("Döntő a végén", "A final at the end"))),
     ) { OnePhoneTable(it) },
     GameEntry(
         KnowMe(deck("know-me")),
@@ -51,7 +62,56 @@ internal fun passAroundGames(deck: (String) -> List<Card>) = listOf(
         GameFamily.ROLES,
         text("Egy éjszaka", "One Night"),
         text("Titkos lapok, egy éjszaka, egy szavazás.", "Secret cards, one night, one vote."),
-        mapOf(TableRules.ROUNDS to Rounds, TableRules.SECONDS to RuleText(text("Idő (másodperc)", "Time (seconds)"))),
+        mapOf(
+            TableRules.ROUNDS to Rounds,
+            TableRules.SECONDS to RuleText(text("Idő (másodperc)", "Time (seconds)")),
+            NightRules.NARRATED to RuleText(text("A telefon narrál", "The phone narrates")),
+        ),
+    ) { OnePhoneTable(it) },
+)
+
+private fun writtenGames(deck: (String) -> List<Card>) = listOf(
+    GameEntry(
+        DarkHumour(deck("dark-prompts"), deck("dark-answers")),
+        GameFamily.WRITING,
+        text("Fekete humor", "Dark Humour"),
+        text("Kézből választott kártyákkal a legjobb poén nyer.", "The best card from your hand wins."),
+        mapOf(TableRules.ROUNDS to Rounds),
+    ) { OnePhoneTable(it) },
+    GameEntry(
+        RedFlags(deck("green-flags"), deck("red-flags")),
+        GameFamily.WRITING,
+        text("Vörös zászló", "Red Flags"),
+        text("Tökéletes randipartner, amíg valaki el nem rontja.", "A perfect date until somebody ruins it."),
+        mapOf(TableRules.ROUNDS to Rounds),
+    ) { OnePhoneTable(it) },
+    GameEntry(
+        CountryCity(deck("country-city")),
+        GameFamily.WRITING,
+        text("Ország-város", "Categories Race"),
+        text("Egy betű, sok kategória, körbeadva.", "One letter, many categories, passed around."),
+        mapOf(TableRules.ROUNDS to Rounds, TableRules.SECONDS to Seconds),
+    ) { OnePhoneTable(it) },
+    GameEntry(
+        OutOfContext(deck("out-of-context")),
+        GameFamily.WRITING,
+        text("Kontextus nélkül", "Out of Context"),
+        text("A válaszod egészen máshol köt ki.", "Your answer ends up somewhere else entirely."),
+        mapOf(TableRules.ROUNDS to Rounds),
+    ) { OnePhoneTable(it) },
+    GameEntry(
+        Tournament(deck("tournament")),
+        GameFamily.WRITING,
+        text("Bajnokság", "Knockout"),
+        text("A válaszok kieséses ágon küzdenek.", "Answers fight it out in a knockout."),
+        mapOf(TableRules.ROUNDS to Rounds),
+    ) { OnePhoneTable(it) },
+    GameEntry(
+        CupNight(),
+        GameFamily.SOCIAL,
+        text("Sörpong / flip cup kupa", "Beer Pong Cup"),
+        text("Csapatok, ágrajz és eredmények a nagy kupához.", "Teams, bracket and results for the cup."),
+        mapOf(CupRules.TEAM to RuleText(text("Csapatlétszám", "Team size"))),
     ) { OnePhoneTable(it) },
 )
 

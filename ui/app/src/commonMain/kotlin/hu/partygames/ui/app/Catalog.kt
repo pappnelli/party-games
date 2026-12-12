@@ -5,6 +5,7 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.games.cards.CardRuleType
 import hu.partygames.games.cards.KingsCup
 import hu.partygames.games.cards.KingsCupRules
+import hu.partygames.games.cards.KingsCupTexts
 import hu.partygames.games.cards.PlayingCard
 import hu.partygames.games.deck.Paranoia
 import hu.partygames.games.deck.ParanoiaRules
@@ -201,8 +202,8 @@ private fun cardGames() = listOf(
         PlayingCard.RANKS.indices.associate { index ->
             KingsCupRules.key(index + 1) to RuleText(
                 text(
-                    "${PlayingCard.RANKS[index]}: ${CardTexts[index].hu}",
-                    "${PlayingCard.RANKS[index]}: ${CardTexts[index].en}",
+                    "${PlayingCard.RANKS[index]}: ${KingsCupTexts[index].hu}",
+                    "${PlayingCard.RANKS[index]}: ${KingsCupTexts[index].en}",
                 ),
                 CardRuleType.entries.associate { it.ordinal to CardRuleNames.getValue(it) },
             )

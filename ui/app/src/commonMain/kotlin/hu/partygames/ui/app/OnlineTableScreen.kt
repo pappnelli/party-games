@@ -79,6 +79,9 @@ internal fun TableButtons(
 
         view.resting -> BigButton(t("Tovább", "Next"), onClick = { send(TableAction.Next) })
 
+        // A tap on the screen is what moves these on.
+        view.choices.isNotEmpty() -> Unit
+
         else -> TextButton(onClick = { send(TableAction.Close) }) {
             Text(t("Ne várjunk tovább", "Move on without waiting"))
         }

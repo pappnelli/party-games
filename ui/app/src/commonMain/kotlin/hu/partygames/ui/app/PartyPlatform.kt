@@ -2,6 +2,7 @@ package hu.partygames.ui.app
 
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.ImageBitmap
+import hu.partygames.core.model.Language
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.emptyFlow
 
@@ -15,6 +16,9 @@ interface PartyPlatform {
 
     /** Hands a file to another app, or saves it where the browser puts downloads. */
     fun shareFile(bytes: ByteArray, name: String, mime: String) = Unit
+
+    /** Reads a sentence aloud. */
+    fun speak(text: String, language: Language) = Unit
 
     /** Time is up. */
     fun alarm() = Unit

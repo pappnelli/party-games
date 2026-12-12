@@ -47,24 +47,19 @@
 | Firebase App Distribution béta a barátoknak | 1a (halasztva) | Firebase-fiók kell hozzá; addig a GitHub-ról letölthető APK |
 | 1b játékok végigjátszása valódi társasággal | 1b (ellenőrizendő) | Különösen: Gyilkosos, Busz, Alibi, Királykupa mini-játék, díjkép elküldése valódi appba |
 | Rajzos játékok (Firkapárbaj, Rajztelefon, Gyorsfirka, Hamis művész) kipróbálása valódi telefonokkal és TV-n | 3a (ellenőrizendő) | Emulátoron, böngészőben és robotjátékosokkal ment; külön: a rajzolás érzete ujjal, a TV elrendezése, GIF küldése csevegőbe |
-| Rajztelefon: az egész lánc mentése egy GIF-be, mondatokkal együtt | 3c | Most a GIF csak egy-egy rajzot tartalmaz |
-| Új app-kiadás a rajzos játékokhoz | 3 | A v1.0.0 APK nem ismeri őket: aki azzal lép be, rajzos játéknál nem tud játszani |
 | Egy éjszaka és Árulók (küldetés + törvény) kipróbálása valódi társasággal | 3b (ellenőrizendő) | Böngészőben és robotjátékosokkal ment (törvény módban csak az első kör); külön: az egytelefonos Egy éjszaka Androidon, a TV elrendezése 8–10 játékossal |
-| Egy éjszaka egy telefonon narrálással (hunyd be a szemed, ébredj) | 3c | Most egytelefonon a készüléket körbeadva, titokban lép mindenki |
 | Egy éjszaka és Árulók: további szerepek és változatok (Vadász, Szabadkőműves; küldetés módban látó és orgyilkos) | 4+ | Az alapszabályok megvannak |
-| Új app-kiadás a rejtett szerepes játékokhoz | 3 | A rajzos játékok kiadásával együtt |
 | Még nagyobb paklik (most játékonként 16–60 lap) | folyamatos | YAML-fájlok bővítése; a magyar és angol szöveg átolvasása |
 | Külön, privát tartalom-repó a teljes paklikhoz | 2d (rád vár) | A build és a CI már támogatja; a privát repót és a hozzáférési kulcsot neked kell létrehozni (docs/FELHO.md, C rész) |
 | Felhős szerver kipróbálása több telefonnal, mobilneten is | 2d (ellenőrizendő) | Különösen: ébredés alvásból, újracsatlakozás frissítés után |
-| Képernyőfotó-tesztek (Roborazzi) és Maestro végigjátszás a CI-ban | 3 | A terv tesztelési táblájából; most egység- és szervertesztek futnak |
+| Új app-kiadás (rajzos, rejtett szerepes és 3c játékok) | 3 (rád vár) | A v1.0.0 APK nem ismeri őket; a kiadáshoz a te jóváhagyásod kell |
+| 3c játékok és újdonságok kipróbálása valódi telefonokkal és TV-n | 3c (ellenőrizendő) | Különösen: a narrálás magyar hangja Androidon, az emojirejtvény emojijai a TV böngészőjében, a lánc-GIF elküldése |
+| Képernyőfotók összehasonlítása korábbi állapottal, világos téma, nagy betű | 3+ | A Roborazzi most csak elkészíti a képeket (CI-melléklet); referencia-képeket Linuxon kellene rögzíteni |
+| Maestro: teljes játékmenet és több telefonos mód | 3+ | Most egy rövid füstteszt megy a kezdőképernyőtől egy elindult játékig |
+| Narrálás a böngészőben (TV) | 3+ | A telefon felolvas; a böngészős TV egyelőre csak kiírja a szöveget |
 | QR-kódos csatlakozás kipróbálása valódi telefonnal és TV-vel | 2b (ellenőrizendő) | Android + iPhone böngésző, okos-TV böngésző (régi TV-n a WebAssembly hiányozhat) |
 | Egytelefonos játékok a böngészőben | 5 | A webes kliens most csak a több telefonos játékot tudja (iPhone-on is ez megy) |
 | Több telefonos mód kipróbálása valódi telefonokkal, wifin | 2a (ellenőrizendő) | Windows tűzfal: a Java engedélyezése magánhálózaton |
-| Több telefonos / TV-s változat: Pörgő, Királykupa, Busz | 3 | A terv TV-t is jelöl hozzájuk; most csak egy telefonon mennek |
-| Emojirejtvény több telefonon (saját rejtvény összerakása) | 3 | A böngésző emoji-megjelenítése nem megbízható |
-| Fekete humor, Vörös zászló, Ország-város stb. egy telefonon | 3 | Egy telefonon a négy új játék megy: Egyetlen szó, Árnyalat, Tízes de…, Ki ismer jobban? |
-| Profilkártya a Két igaz egy kamuban, a Körforgó beszélgetésben és a díjátadóban | 3 | Most a Blöffölő, a bingó és a Ki ismer jobban? használja |
-| „Tízes, de…" döntő (kieséses ágrajz) | 3–4 | A Bajnokság építőkockájával együtt |
 | 2c játékok végigjátszása valódi társasággal | 2c (ellenőrizendő) | Robotjátékosokkal mind a 27 végigfut; élőben csak Árnyalat, Gyorsabb kéz, bingó, kvíz, Ki ismer jobban? volt kipróbálva, azok is csak egy-egy körig |
 | QR-olvasás az appból valódi telefonon | 2c (ellenőrizendő) | Emulátoron a Google-szkenner nem töltődik le, ott csak a hibaüzenet látszott |
 | Hosszú listák a TV-n (sok játékosnál) | 2c (ellenőrizendő) | A TV nem görgethető; 4–6 játékosra van méretezve |

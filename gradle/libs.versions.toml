@@ -13,6 +13,8 @@ ktlint = "1.8.0"
 detekt = "2.0.0-alpha.7"
 serialization = "1.13.0"
 snakeyaml = "2.7"
+roborazzi = "1.79.0"
+robolectric = "4.18.1"
 compileSdk = "37"
 compileSdkMinor = "1"
 targetSdk = "37"
@@ -39,6 +41,10 @@ ktor-server-websockets = { module = "io.ktor:ktor-server-websockets", version.re
 ktor-server-compression = { module = "io.ktor:ktor-server-compression", version.ref = "ktor" }
 slf4j-simple = { module = "org.slf4j:slf4j-simple", version = "2.0.17" }
 androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
+roborazzi = { module = "io.github.takahirom.roborazzi:roborazzi", version.ref = "roborazzi" }
+roborazzi-compose = { module = "io.github.takahirom.roborazzi:roborazzi-compose", version.ref = "roborazzi" }
+robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
+junit = { module = "junit:junit", version = "4.13.2" }
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
 
 # build-logic

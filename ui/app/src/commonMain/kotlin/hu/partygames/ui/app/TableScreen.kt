@@ -44,15 +44,40 @@ internal class Seats(
 @Composable
 internal fun TableBody(seats: Seats) {
     val shared = seats.shared
+    Narration(seats)
     when {
+        shared.choices.isNotEmpty() -> Choices(seats)
+
         // A phone of one's own always shows that player's view, secret included.
         seats.mine.size == 1 -> Own(seats, seats.mine.single())
 
         else -> {
             val waiting = seats.mine.filter { it.id in shared.expected && it.id !in shared.done }
-            if (waiting.isEmpty()) Common(seats) else Passed(seats, waiting)
+            when {
+                waiting.isEmpty() -> Common(seats)
+                shared.direct -> Own(seats, waiting.first())
+                else -> Passed(seats, waiting)
+            }
         }
     }
+}
+
+/** A result anybody at the table may tap in; a big screen only shows it. */
+@Composable
+private fun Choices(seats: Seats) {
+    val view = seats.shared
+    view.title?.let { title -> BilingualCard(view.players, seats.language) { title[it] } }
+    view.info?.let { info -> Note(shared(view.players, seats.language) { info[it] }) }
+    view.status?.let { status -> Note(shared(view.players, seats.language) { status[it] }) }
+    // With nobody to wait for, anybody at the screen may tap.
+    seats.mine.firstOrNull { view.resting || it.id in view.expected }?.let { player ->
+        view.choices.forEachIndexed { index, choice ->
+            SecondaryButton(choice[player.language]) {
+                seats.send(TableAction.Send(player.id, listOf("$index"), seats.now()))
+            }
+        }
+    }
+    BoardLines(view, view.players, seats.language)
 }
 
 /** Several players share the phone: ask for the right one before showing anything. */
@@ -84,6 +109,7 @@ private fun Own(seats: Seats, player: Player) {
     view.grid?.let { ColourBoard(it) }
     view.seconds?.takeIf { view.task == null }?.let { Countdown(it, view.step) {} }
     view.drawing?.let { ShownDrawing(it, view.step, language, seats.bigScreen) }
+    if (view.chain.isNotEmpty() && !seats.bigScreen) SaveChain(view.chain, language)
     val task = view.task
     if (task == null) {
         if (view.expected.isNotEmpty()) Progress(view, seats.language)
@@ -129,6 +155,7 @@ private fun Common(seats: Seats) {
     view.grid?.let { ColourBoard(it) }
     view.seconds?.let { Countdown(it, view.step) {} }
     Shown(seats)
+    if (view.chain.isNotEmpty() && !seats.bigScreen) SaveChain(view.chain, seats.language)
     if (view.expected.isNotEmpty()) Progress(view, seats.language)
     seats.mine.forEach { player ->
         val secret = seats.viewFor(player.id).secret

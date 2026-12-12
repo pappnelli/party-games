@@ -17,8 +17,22 @@ private const val COLOURS = 1 shl COLOUR_BITS
 private const val MAX_CODE = 4096
 private const val BLOCK = 255
 
+/** The side of the square GIFs, in pixels. */
+const val GIF_SIZE = SIZE
+
+/** One part of an animation: a drawing that draws itself, or a finished card to look at for a while. */
+sealed interface GifPart {
+    data class Sketch(val lines: List<Ink>) : GifPart
+
+    /** [ink] is row by row, [GIF_SIZE] squared long: true where the text is. */
+    class Card(val ink: BooleanArray) : GifPart
+}
+
 /** The drawing as an endlessly repeating GIF that draws itself line by line. */
-fun gifOf(lines: List<Ink>): ByteArray {
+fun gifOf(lines: List<Ink>): ByteArray = gifOfParts(listOf(GifPart.Sketch(lines)))
+
+/** The parts after one another in one endlessly repeating GIF. */
+fun gifOfParts(parts: List<GifPart>): ByteArray {
     val out = Bytes()
     "GIF89a".forEach { out.byte(it.code) }
     out.short(SIZE)
@@ -38,7 +52,14 @@ fun gifOf(lines: List<Ink>): ByteArray {
     out.byte(11)
     "NETSCAPE2.0".forEach { out.byte(it.code) }
     listOf(3, 1, 0, 0, 0).forEach(out::byte)
-    paint(lines) { pixels, delay -> frame(out, pixels, delay) }
+    parts.forEach { part ->
+        when (part) {
+            is GifPart.Sketch -> paint(part.lines) { pixels, delay -> frame(out, pixels, delay) }
+
+            // The first pen of the table is black.
+            is GifPart.Card -> frame(out, ByteArray(SIZE * SIZE) { if (part.ink[it]) 1 else 0 }, LAST_DELAY)
+        }
+    }
     out.byte(0x3B)
     return out.toByteArray()
 }

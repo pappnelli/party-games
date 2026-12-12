@@ -1,5 +1,6 @@
 package hu.partygames.games.cards
 
+import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -24,6 +25,29 @@ enum class CardRuleType {
     KINGS_CUP,
     MINI_GAME,
 }
+
+/** Default wording of each rank, A first. */
+val KingsCupTexts: List<LocalizedText> = listOf(
+    LocalizedText(
+        "Vízesés: a húzó kezdi, sorban mindenki iszik.",
+        "Waterfall: the drawer starts, everyone drinks in turn.",
+    ),
+    LocalizedText("Te: válaszd ki, ki igyon.", "You: choose who drinks."),
+    LocalizedText("Én: a húzó iszik.", "Me: the drawer drinks."),
+    LocalizedText("Padló: aki utoljára érinti meg a földet, iszik.", "Floor: last to touch the floor drinks."),
+    LocalizedText("Fiúk isznak.", "Guys drink."),
+    LocalizedText("Lányok isznak.", "Girls drink."),
+    LocalizedText("Mennyország: aki utoljára emeli fel a kezét, iszik.", "Heaven: last to raise a hand drinks."),
+    LocalizedText("Ivócimbora: válassz párt, együtt isztok.", "Mate: pick a partner who drinks when you do."),
+    LocalizedText("Rím: mondj egy szót, körben rímeljetek rá.", "Rhyme: say a word, go round rhyming."),
+    LocalizedText("Kategória: mondj témát, körben soroljatok.", "Category: name a topic, go round."),
+    LocalizedText("Hozz egy új szabályt!", "Make up a new rule!"),
+    LocalizedText("Kérdésmester: aki válaszol a kérdésedre, iszik.", "Question master: whoever answers you drinks."),
+    LocalizedText(
+        "Tölts a királykupába! A negyedik király kiissza.",
+        "Pour into the King's cup! The 4th king drinks it.",
+    ),
+)
 
 data class PlayingCard(val rank: Int, val suit: Int) {
     val label: String get() = RANKS[rank - 1] + SUITS[suit]

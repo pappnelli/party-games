@@ -12,6 +12,8 @@ import kotlin.random.Random
 private const val CENTER = 3
 private const val DEATH_VOTES = 2
 private const val TANNER_POINTS = 2
+private const val MIN_PAUSE = 5
+private const val MAX_PAUSE = 10
 
 /** The centre cards a seer may look at, two at a time. */
 private val CenterPairs = listOf(0 to 1, 0 to 2, 1 to 2)
@@ -60,6 +62,12 @@ data class NightData(
     val votes: Map<PlayerId, PlayerId> = emptyMap(),
     val dead: Set<PlayerId> = emptySet(),
     val winners: Set<PlayerId> = emptySet(),
+    /** The phone calls the roles one by one instead of everyone moving at once. */
+    val narrated: Boolean = false,
+    /** What the narrated roles chose, until the night is played out. */
+    val moves: Map<PlayerId, List<String>> = emptyMap(),
+    /** How long the phone waits for a role nobody holds. */
+    val pause: Int = 0,
 )
 
 /** The cards while the night is being played out. */
@@ -162,7 +170,7 @@ internal fun nightWinners(held: Map<PlayerId, NightRole>, dead: Set<PlayerId>): 
 
 /**
  * One night, one vote: hidden cards, secret night moves on the phones, then talk and point.
- * Steps: "night", "talk", "vote", "reveal".
+ * Steps: "night", "talk", "vote", "reveal"; narrated: "cards" and "wake:N" in place of "night".
  */
 @Suppress("TooManyFunctions") // One function per hook of the template and per screen.
 class OneNight : TableGame<NightData>() {
@@ -170,25 +178,58 @@ class OneNight : TableGame<NightData>() {
     override val rules = schema(
         rounds(1, 3, 5, default = 3),
         RuleSetting.Choice(TableRules.SECONDS, listOf(180, 300, 480), 300),
+        RuleSetting.Toggle(NightRules.NARRATED, false),
     )
 
-    override fun deal(context: SetupContext) =
-        NightData(context.rules.number(TableRules.SECONDS)) to context.rules.number(TableRules.ROUNDS)
+    override fun deal(context: SetupContext): Pair<NightData, Int> {
+        val data =
+            NightData(context.rules.number(TableRules.SECONDS), narrated = context.rules.flag(NightRules.NARRATED))
+        return data to context.rules.number(TableRules.ROUNDS)
+    }
 
     override fun open(state: TableState<NightData>, context: ReduceContext) =
-        Opening(shuffle(state, context.random), "night")
+        Opening(shuffle(state, context.random), if (state.data.narrated) "cards" else "night")
 
     private fun shuffle(state: TableState<NightData>, random: Random): NightData {
         val cards = nightCards(state.players.size).shuffled(random)
         val dealt = state.ids.zip(cards).toMap()
-        return NightData(state.data.seconds, dealt, dealt, cards.drop(state.players.size))
+        val center = cards.drop(state.players.size)
+        return NightData(state.data.seconds, dealt, dealt, center, narrated = state.data.narrated)
     }
 
-    override fun expected(state: TableState<NightData>): Set<PlayerId> =
-        if (state.step == "night" || state.step == "vote") state.ids.toSet() else emptySet()
+    /** The roles of this table that are called, whether or not a player holds them. */
+    private fun called(state: TableState<NightData>) = nightCards(state.players.size).toSet()
+        .let { inPlay -> WakeOrder.filter { it in inPlay } }
 
-    override fun proceed(state: TableState<NightData>, context: ReduceContext) =
-        if (state.step == "talk") state.copy(step = "vote").becomes() else null
+    private fun waking(state: TableState<NightData>): NightRole? =
+        state.step.substringAfter("wake:", "").toIntOrNull()?.let { called(state)[it] }
+
+    private fun holders(state: TableState<NightData>, role: NightRole) =
+        state.data.dealt.filterValues { it == role }.keys
+
+    override fun expected(state: TableState<NightData>): Set<PlayerId> = when (state.step) {
+        "night", "vote", "cards" -> state.ids.toSet()
+        else -> waking(state)?.let { holders(state, it) }.orEmpty()
+    }
+
+    override fun proceed(state: TableState<NightData>, context: ReduceContext) = when {
+        state.step == "talk" -> state.copy(step = "vote").becomes()
+
+        // A role nobody holds: the phone waited long enough.
+        waking(state) != null -> wake(state, state.step.substringAfter(':').toInt() + 1, context).becomes()
+
+        else -> null
+    }
+
+    /** Calls the [index]th role, or plays the night out after the last one. */
+    private fun wake(state: TableState<NightData>, index: Int, context: ReduceContext): TableState<NightData> {
+        if (index < called(state).size) {
+            val pause = context.random.nextInt(MIN_PAUSE, MAX_PAUSE)
+            return state.copy(data = state.data.copy(pause = pause), step = "wake:$index")
+        }
+        val inputs = state.data.moves
+        return state.copy(data = Night(state.copy(inputs = inputs)).play(), step = "talk")
+    }
 
     private fun loneWolf(state: TableState<NightData>, player: PlayerId) =
         state.data.dealt.filterValues { it == NightRole.WOLF }.keys == setOf(player)
@@ -217,16 +258,23 @@ class OneNight : TableGame<NightData>() {
 
     override fun accepts(state: TableState<NightData>, player: PlayerId, values: List<String>): Boolean {
         if (state.step == "vote") return values.choice(state.players.size - 1) != null
-        val task = nightTask(state, player)
+        val task = if (state.step == "cards") Ready else nightTask(state, player)
         val chosen = values.mapNotNull { value -> value.toIntOrNull()?.takeIf { it in task.options.indices } }
         return chosen.size == task.count && chosen.distinct().size == task.count && values.size == task.count
     }
 
     override fun resolve(state: TableState<NightData>, context: ReduceContext): Transition<TableState<NightData>> =
-        if (state.step == "night") {
-            state.copy(data = Night(state).play(), step = "talk").becomes()
-        } else {
-            judge(state)
+        when (state.step) {
+            "night" -> state.copy(data = Night(state).play(), step = "talk").becomes()
+
+            "cards" -> wake(state, 0, context).becomes()
+
+            "vote" -> judge(state)
+
+            else -> {
+                val moved = state.copy(data = state.data.copy(moves = state.data.moves + state.inputs))
+                wake(moved, state.step.substringAfter(':').toInt() + 1, context).becomes()
+            }
         }
 
     private fun judge(state: TableState<NightData>): Transition<TableState<NightData>> {
@@ -267,14 +315,34 @@ class OneNight : TableGame<NightData>() {
             secret = viewer?.let { secretOf(state, it) }.orEmpty(),
             status = inPlay(state.players.size),
         )
-        return when (state.step) {
-            "night" -> view.copy(
+        val role = waking(state)
+        return when {
+            state.step == "cards" -> view.copy(
+                title = text("Nézd meg a lapod", "Look at your card"),
+                info = text("Utána tedd a telefont középre.", "Then put the phone in the middle."),
+                task = viewer?.let { Ready },
+            )
+
+            role != null -> {
+                val mine = viewer != null && viewer in holders(state, role)
+                view.copy(
+                    title = wakeCall(role),
+                    secret = if (mine) view.secret else emptyList(),
+                    task = if (mine) nightTask(state, viewer) else null,
+                    narration = wakeCall(role),
+                    direct = true,
+                    pause = state.data.pause.takeIf { holders(state, role).isEmpty() },
+                )
+            }
+
+            state.step == "night" -> view.copy(
                 title = text("Leszállt az éj", "Night falls"),
                 info = text("Mindenki a telefonján lép.", "Everyone makes their move on their phone."),
                 task = viewer?.let { nightTask(state, it) },
             )
 
-            "talk" -> view.copy(
+            state.step == "talk" -> view.copy(
+                narration = MorningCall.takeIf { state.data.narrated },
                 title = text("Felkelt a nap. Ki a vérfarkas?", "The sun is up. Who is the werewolf?"),
                 info = text("Ha elég volt, a házigazda indítja a szavazást.", "The host starts the vote."),
                 seconds = state.data.seconds,

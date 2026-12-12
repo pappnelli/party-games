@@ -47,6 +47,12 @@ private val NetRuleLabels = mapOf(
     "rounds" to LocalizedText("Körök száma", "Number of rounds"),
     "seconds" to LocalizedText("Idő (másodperc)", "Time (seconds)"),
     "lines" to LocalizedText("Vonalak száma", "Number of lines"),
+    "team" to LocalizedText("Csapatlétszám", "Team size"),
+    "ruleLength" to LocalizedText("Szabályok hossza (kör)", "Rules last (rounds)"),
+    "rows" to LocalizedText("Piramis sorai", "Pyramid rows"),
+    "bus" to LocalizedText("Busz hossza", "Bus length"),
+    "final" to LocalizedText("Döntő a végén", "A final at the end"),
+    "narrated" to LocalizedText("A telefon / TV narrál", "The phone / TV narrates"),
     "laps" to LocalizedText("Körök a rajzon", "Lines per player"),
     "brave" to LocalizedText("Nevek is látszanak", "Show names"),
     "length" to LocalizedText("Pálya hossza", "Track length"),
@@ -57,7 +63,8 @@ private val NetRuleLabels = mapOf(
 )
 
 /** These hinge on players typing the same words. */
-private val LanguageSensitive = setOf("just-one", "herd", "country-city", "doodle-duel", "telephone", "quick-sketch")
+private val LanguageSensitive =
+    setOf("out-of-context", "just-one", "herd", "country-city", "doodle-duel", "telephone", "quick-sketch")
 
 /** House rules of the online variants are stored apart from the single-phone ones. */
 private fun key(game: String) = "net:$game"
@@ -168,7 +175,13 @@ private fun GameRow(
         if (game.id in LanguageSensitive && players.map { it.language }.distinct().size > 1) {
             Note(LocalizedText("Egy nyelven érdemes játszani.", "Best played in one language.")[language])
         }
-        if (open && fits) definition.rules.settings.forEach { RuleChips(controller, game.id, it, language) }
+        if (open &&
+            fits
+        ) {
+            definition.rules.settings.filter {
+                it.key in NetRuleLabels
+            }.forEach { RuleChips(controller, game.id, it, language) }
+        }
     }
 }
 

@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.engine.Bracket
 import hu.partygames.core.engine.ReduceContext
+import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
 import hu.partygames.core.engine.penalties
@@ -12,40 +14,69 @@ import kotlin.math.roundToInt
 private const val LOW = 1
 private const val HIGH = 10
 
-data class TenData(val ideas: List<Card>, val flaw: String = "", val ratings: Map<PlayerId, Int> = emptyMap())
+object TenRules {
+    const val FINAL = "final"
+}
 
-/** "A ten, but…": one player writes the catch, everyone rates; the closest to the average scores. */
+data class TenData(
+    val ideas: List<Card>,
+    val flaw: String = "",
+    val ratings: Map<PlayerId, Int> = emptyMap(),
+    /** Every "but…" of the game, for the final. */
+    val flaws: List<Nomination> = emptyList(),
+    val withFinal: Boolean = false,
+    val bracket: Bracket<Int> = Bracket(emptyList()),
+    val matches: Int = 0,
+)
+
+/**
+ * "A ten, but…": one player writes the catch, everyone rates; the closest to the average scores. With a final
+ * the catches then meet one against one. Steps "write", "rate", "reveal", "match:N", "result:N", "champion".
+ */
+@Suppress("TooManyFunctions") // One function per hook of the template.
 class TenBut(private val ideas: List<Card>) : TableGame<TenData>() {
     override val meta = meta("ten-but", 3)
-    override val rules = schema(rounds(5, 8, 12, default = 8))
+    override val rules = schema(rounds(5, 8, 12, default = 8), RuleSetting.Toggle(TenRules.FINAL, false))
 
     override fun deal(context: SetupContext): Pair<TenData, Int> {
         val deck = ideas.shuffledFor(context)
-        return TenData(deck) to if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
+        return TenData(deck, withFinal = context.rules.flag(TenRules.FINAL)) to
+            if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
     }
 
     override fun open(state: TableState<TenData>, context: ReduceContext) =
         Opening(state.data.copy(flaw = "", ratings = emptyMap()), "write")
 
-    override fun expected(state: TableState<TenData>): Set<PlayerId> = when (state.step) {
+    private fun TableState<TenData>.kind() = step.substringBefore(':')
+
+    override fun expected(state: TableState<TenData>): Set<PlayerId> = when (state.kind()) {
         "write" -> setOf(state.turn.id)
-        "rate" -> state.ids.toSet()
+        "rate", "match" -> state.ids.toSet()
         else -> emptySet()
     }
 
     override fun accepts(state: TableState<TenData>, player: PlayerId, values: List<String>): Boolean =
-        if (state.step == "write") {
-            values.firstOrNull()?.isNotBlank() == true
-        } else {
-            values.firstOrNull()?.toIntOrNull() in LOW..HIGH
+        when (state.kind()) {
+            "write" -> values.firstOrNull()?.isNotBlank() == true
+            "match" -> values.choice(2) != null
+            else -> values.firstOrNull()?.toIntOrNull() in LOW..HIGH
         }
 
-    override fun resolve(state: TableState<TenData>, context: ReduceContext): Transition<TableState<TenData>> {
-        if (state.step == "write") {
-            // Nobody wrote anything: the idea shown on screen is used.
-            val flaw = state.inputs[state.turn.id]?.first()?.trim() ?: state.data.ideas.of(state.round).text.hu
-            return state.copy(data = state.data.copy(flaw = flaw), step = "rate").becomes()
+    override fun resolve(state: TableState<TenData>, context: ReduceContext): Transition<TableState<TenData>> =
+        when (state.kind()) {
+            "match" -> decide(state, context)
+            "write" -> collect(state)
+            else -> score(state)
         }
+
+    private fun collect(state: TableState<TenData>): Transition<TableState<TenData>> {
+        // Nobody wrote anything: the idea shown on screen is used.
+        val flaw = state.inputs[state.turn.id]?.first()?.trim() ?: state.data.ideas.of(state.round).text.hu
+        val flaws = state.data.flaws + Nomination(state.turn.id, flaw)
+        return state.copy(data = state.data.copy(flaw = flaw, flaws = flaws), step = "rate").becomes()
+    }
+
+    private fun score(state: TableState<TenData>): Transition<TableState<TenData>> {
         val ratings = state.inputs.mapValues { it.value.first().toInt() }
         val average = if (ratings.isEmpty()) 0.0 else ratings.values.average()
         val distance = ratings.mapValues { abs(it.value - average) }
@@ -56,7 +87,58 @@ class TenBut(private val ideas: List<Card>) : TableGame<TenData>() {
             .becomes(penalties(farthest, 1))
     }
 
+    private fun decide(state: TableState<TenData>, context: ReduceContext): Transition<TableState<TenData>> {
+        val match = state.data.bracket.match!!
+        val first = state.inputs.values.count { it.first() == "0" }
+        val second = state.inputs.size - first
+        val left = first > second || (first == second && context.random.nextBoolean())
+        val winner = if (left) match.first else match.second
+        val data = state.data.copy(bracket = state.data.bracket.winner(winner), matches = state.data.matches + 1)
+        return state.copy(data = data, step = "result:${data.matches}").becomes()
+    }
+
+    override fun proceed(state: TableState<TenData>, context: ReduceContext): Transition<TableState<TenData>>? {
+        val data = state.data
+        val finalDue = data.withFinal && state.round == state.totalRounds && data.flaws.size > 1
+        val champion = data.bracket.champion
+        return when {
+            state.step == "reveal" && finalDue -> {
+                val drawn = data.flaws.indices.shuffled(context.random)
+                state.copy(data = data.copy(bracket = Bracket(drawn)), step = "match:0").becomes()
+            }
+
+            state.kind() != "result" -> null
+
+            champion == null -> state.copy(step = "match:${data.matches}").becomes()
+
+            else -> state.copy(step = "champion").plus(mapOf(data.flaws[champion].author to 2)).becomes()
+        }
+    }
+
+    private fun knockout(state: TableState<TenData>, viewer: PlayerId?): TableView {
+        val data = state.data
+        fun flaw(index: Int) = same("10/10 … ${data.flaws[index].answer}")
+        val view = table(state, title = text("Döntő: melyik a jobb?", "Final: which one is better?"))
+        val match = data.bracket.match
+        val champion = data.bracket.champion
+        return when {
+            state.kind() == "match" && match != null -> {
+                val options = listOf(flaw(match.first), flaw(match.second))
+                view.copy(task = viewer?.let { Task.Pick(options) }, board = options.map { Line(it) })
+            }
+
+            champion != null && state.step == "champion" -> {
+                val author = state.name(data.flaws[champion].author)
+                table(state, title = text("A bajnok", "The champion"))
+                    .copy(board = listOf(Line(flaw(champion), listOf(same(author)), strong = true)))
+            }
+
+            else -> table(state, title = text("Megvan a továbbjutó!", "One goes through!"))
+        }
+    }
+
     override fun render(state: TableState<TenData>, viewer: PlayerId?): TableView {
+        if (state.kind() in setOf("match", "result", "champion")) return knockout(state, viewer)
         val author = state.turn.name
         val idea = state.data.ideas.of(state.round).text
         val view = table(state, title = same("10/10 … ${state.data.flaw}"))

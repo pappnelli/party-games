@@ -5,21 +5,27 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.net.NetGame
 import hu.partygames.games.online.table.AlibiNet
 import hu.partygames.games.online.table.Bingo
+import hu.partygames.games.online.table.BusNet
 import hu.partygames.games.online.table.ChameleonNet
 import hu.partygames.games.online.table.CountryCity
+import hu.partygames.games.online.table.CupNight
 import hu.partygames.games.online.table.DarkHumour
 import hu.partygames.games.online.table.DialNet
 import hu.partygames.games.online.table.DoodleDuel
 import hu.partygames.games.online.table.EitherNet
+import hu.partygames.games.online.table.EmojiNet
 import hu.partygames.games.online.table.FakeArtistNet
 import hu.partygames.games.online.table.FriendingNet
+import hu.partygames.games.online.table.Harmony
 import hu.partygames.games.online.table.InsiderNet
 import hu.partygames.games.online.table.JustOne
+import hu.partygames.games.online.table.KingsCupNet
 import hu.partygames.games.online.table.KnowMe
 import hu.partygames.games.online.table.LifeboatNet
 import hu.partygames.games.online.table.MostLikelyNet
 import hu.partygames.games.online.table.NeverNet
 import hu.partygames.games.online.table.OneNight
+import hu.partygames.games.online.table.OutOfContext
 import hu.partygames.games.online.table.ProvocateurNet
 import hu.partygames.games.online.table.QuickSketchNet
 import hu.partygames.games.online.table.Quiz
@@ -27,12 +33,14 @@ import hu.partygames.games.online.table.RaceNet
 import hu.partygames.games.online.table.RedFlags
 import hu.partygames.games.online.table.ReflexNet
 import hu.partygames.games.online.table.Shades
+import hu.partygames.games.online.table.SpinnerNet
 import hu.partygames.games.online.table.SpyNet
 import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.TableGame
 import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.Telephone
 import hu.partygames.games.online.table.TenBut
+import hu.partygames.games.online.table.Tournament
 import hu.partygames.games.online.table.TraitorsLaw
 import hu.partygames.games.online.table.TraitorsQuest
 import hu.partygames.games.online.table.TwoTruthsNet
@@ -65,6 +73,8 @@ private val WriteAndVote = listOf(
     game("country-city", "Ország-város", "Categories Race") { table(CountryCity(it("country-city"))) },
     game("who-said-it", "Ki mondta?", "Who Said It?") { table(WhoSaidNet(it("who-said-it"))) },
     game("two-truths", "Két igaz, egy kamu", "Two Truths and a Lie") { table(TwoTruthsNet(it("two-truths"))) },
+    game("out-of-context", "Kontextus nélkül", "Out of Context") { table(OutOfContext(it("out-of-context"))) },
+    game("tournament", "Bajnokság", "Knockout") { table(Tournament(it("tournament"))) },
 )
 
 private val Guessing = listOf(
@@ -72,7 +82,9 @@ private val Guessing = listOf(
     game("shades", "Árnyalat", "Shades") { table(Shades()) },
     game("frequency", "Frekvencia", "Frequency") { table(DialNet(it("frequency"))) },
     game("know-me", "Ki ismer jobban?", "Who Knows Me?") { table(KnowMe(it("know-me"))) },
+    game("emoji-puzzle", "Emojirejtvény", "Emoji Puzzle") { table(EmojiNet(it("emoji"))) },
     game("quiz", "Bulikvíz", "Party Quiz") { table(Quiz(it("quiz"))) },
+    game("harmony", "Összhang", "In Tune") { table(Harmony()) },
 )
 
 private val Voting = listOf(
@@ -105,6 +117,13 @@ private val Others = listOf(
     game("speed-friending", "Körforgó beszélgetés", "Speed Friending") { table(FriendingNet(it("speed-friending"))) },
     game("fastest-hand", "Gyorsabb kéz", "Fastest Hand") { table(ReflexNet()) },
     game("horse-race", "Lóverseny", "Horse Race") { table(RaceNet()) },
+    game("cup-night", "Sörpong / flip cup kupa", "Beer Pong Cup") { table(CupNight()) },
+)
+
+private val Drinking = listOf(
+    game("spinner", "Pörgő", "Spinner") { table(SpinnerNet(it("spinner"))) },
+    game("kings-cup", "Királykupa", "King's Cup") { table(KingsCupNet()) },
+    game("bus", "Busz", "Bus") { table(BusNet()) },
 )
 
 /** The groups the lobby lists them in. */
@@ -114,6 +133,7 @@ val OnlineGroups: List<Pair<LocalizedText, List<OnlineGame>>> = listOf(
     LocalizedText("Szavazós", "Voting") to Voting,
     LocalizedText("Rejtett szerep", "Hidden roles") to Roles,
     LocalizedText("Rajzos", "Drawing") to Drawings,
+    LocalizedText("Ivós klasszikusok", "Drinking classics") to Drinking,
     LocalizedText("Ismerkedős és ügyességi", "Icebreakers and reflexes") to Others,
 )
 

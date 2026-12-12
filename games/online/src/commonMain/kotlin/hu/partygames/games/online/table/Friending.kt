@@ -7,7 +7,13 @@ import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
 import hu.partygames.core.model.PlayerId
 
-data class FriendingData(val deck: List<Card>, val seconds: Int, val groups: List<List<PlayerId>> = emptyList())
+data class FriendingData(
+    val deck: List<Card>,
+    val seconds: Int,
+    val groups: List<List<PlayerId>> = emptyList(),
+    /** The profile cards: what a partner could be asked about. */
+    val facts: Map<PlayerId, Map<String, String>> = emptyMap(),
+)
 
 /** New pairs every round; each phone shows who to find and what to talk about. */
 class FriendingNet(private val questions: List<Card>) : TableGame<FriendingData>() {
@@ -19,7 +25,7 @@ class FriendingNet(private val questions: List<Card>) : TableGame<FriendingData>
 
     override fun deal(context: SetupContext): Pair<FriendingData, Int> {
         val deck = questions.shuffledFor(context)
-        return FriendingData(deck, context.rules.number(TableRules.SECONDS)) to
+        return FriendingData(deck, context.rules.number(TableRules.SECONDS), facts = context.facts) to
             if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
     }
 
@@ -42,11 +48,23 @@ class FriendingNet(private val questions: List<Card>) : TableGame<FriendingData>
         context: ReduceContext,
     ): Transition<TableState<FriendingData>> = Transition(state)
 
+    /** One question about each partner who filled in a profile card; a new one every round. */
+    private fun starters(state: TableState<FriendingData>, partners: List<PlayerId>) = partners.mapNotNull { partner ->
+        val known = ProfileQuestions.filter { it.key in state.data.facts[partner].orEmpty() }
+        known.takeIf { it.isNotEmpty() }?.let {
+            val ask = it[(state.round - 1) % it.size].about.fill("name", state.name(partner))
+            text("Kérdezd meg: ${ask.hu}", "Ask: ${ask.en}")
+        }
+    }
+
     override fun render(state: TableState<FriendingData>, viewer: PlayerId?): TableView {
         val group = state.data.groups.firstOrNull { viewer in it }
-        val partners = group?.let { state.names(it - setOfNotNull(viewer)) }
+        val partners = group?.let { it - setOfNotNull(viewer) }
+        val secret = partners?.let {
+            listOf(text("Beszélgess vele: ${state.names(it)}", "Talk to: ${state.names(it)}")) + starters(state, it)
+        }
         return table(state, title = state.data.deck.of(state.round).text).copy(
-            secret = partners?.let { listOf(text("Beszélgess vele: $it", "Talk to: $it")) }.orEmpty(),
+            secret = secret.orEmpty(),
             board = state.data.groups.map { Line(same(state.names(it))) },
             seconds = state.data.seconds,
         )

@@ -63,6 +63,10 @@ data class ColourGrid(
     val marks: Map<Int, String> = emptyMap(),
 )
 
+/** A link of a finished chain: a sentence, or else a drawing. */
+@Serializable
+data class ChainLink(val sentence: String? = null, val art: List<Ink> = emptyList())
+
 /** One line of the shared board. */
 @Serializable
 data class Line(val text: LocalizedText, val notes: List<LocalizedText> = emptyList(), val strong: Boolean = false)
@@ -85,10 +89,20 @@ data class TableView(
     /** Where the game stands; stays on screen while a player is choosing, unlike the board. */
     val status: LocalizedText? = null,
     val board: List<Line> = emptyList(),
+    /** Buttons for whoever is at the screen, without asking whose turn it is to hold the phone. */
+    val choices: List<LocalizedText> = emptyList(),
     val grid: ColourGrid? = null,
     val drawing: Drawing? = null,
+    /** A whole chain, once all of it has been shown, for saving. */
+    val chain: List<ChainLink> = emptyList(),
     /** A countdown to show; at zero the screen sends what it has. */
     val seconds: Int? = null,
+    /** Read aloud by a shared phone or the big screen. */
+    val narration: LocalizedText? = null,
+    /** The task is shown at once, without asking to pass the phone: everyone else has their eyes shut. */
+    val direct: Boolean = false,
+    /** Nothing to do here: a shared screen moves on by itself after this many seconds. */
+    val pause: Int? = null,
     override val scores: Map<PlayerId, Int> = emptyMap(),
     override val teamScore: Int? = null,
     override val finished: Boolean = false,

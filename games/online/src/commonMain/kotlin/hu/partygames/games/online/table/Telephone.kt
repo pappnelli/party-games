@@ -128,6 +128,11 @@ class Telephone : TableGame<TelephoneData>() {
         return table(state, title = text("$number. lánc", "Chain $number")).copy(
             board = board,
             drawing = art?.let { Drawing(it, replay = links.last().sentence == null) },
+            chain = if (links.size == state.data.chains[chain].size) {
+                links.map { ChainLink(it.sentence, it.art) }
+            } else {
+                emptyList()
+            },
         )
     }
 }

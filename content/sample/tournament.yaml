@@ -1,0 +1,13 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: cup-01, spice: 0, intimacy: 0, text: {hu: "A legjobb pizzafeltét", en: "The best pizza topping"}}
+- {id: cup-02, spice: 0, intimacy: 0, text: {hu: "A legrosszabb szupererő", en: "The worst superpower"}}
+- {id: cup-03, spice: 0, intimacy: 0, text: {hu: "A legidegesítőbb hang a világon", en: "The most annoying sound in the world"}}
+- {id: cup-04, spice: 0, intimacy: 0, text: {hu: "A legjobb dolog, amit ingyen kaphatsz", en: "The best thing you can get for free"}}
+- {id: cup-05, spice: 0, intimacy: 0, text: {hu: "Egy kutya legjobb neve", en: "The best name for a dog"}}
+- {id: cup-06, spice: 0, intimacy: 0, text: {hu: "A legrosszabb munka", en: "The worst job"}}
+- {id: cup-07, spice: 0, intimacy: 0, text: {hu: "Az éjszakai nassolás csúcsa", en: "The ultimate midnight snack"}}
+- {id: cup-08, spice: 0, intimacy: 0, text: {hu: "A legjobb kifogás, ha elkésel", en: "The best excuse for being late"}}
+- {id: cup-09, spice: 0, intimacy: 0, text: {hu: "Ami minden bulit elront", en: "What ruins every party"}}
+- {id: cup-10, spice: 0, intimacy: 0, text: {hu: "A legmenőbb közlekedési eszköz", en: "The coolest way to travel"}}
+- {id: cup-11, spice: 0, intimacy: 0, text: {hu: "Az új nemzeti ünnep", en: "A new public holiday"}}
+- {id: cup-12, spice: 0, intimacy: 0, text: {hu: "A legrosszabb fagyiíz", en: "The worst ice cream flavour"}}

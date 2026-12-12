@@ -14,6 +14,7 @@ import android.media.AudioManager
 import android.media.ToneGenerator
 import android.os.VibrationEffect
 import android.os.Vibrator
+import android.speech.tts.TextToSpeech
 import android.widget.Toast
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asAndroidBitmap
@@ -21,8 +22,10 @@ import androidx.core.content.FileProvider
 import com.google.mlkit.vision.barcode.common.Barcode
 import com.google.mlkit.vision.codescanner.GmsBarcodeScannerOptions
 import com.google.mlkit.vision.codescanner.GmsBarcodeScanning
+import hu.partygames.core.model.Language
 import hu.partygames.ui.app.PartyPlatform
 import java.io.File
+import java.util.Locale
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.callbackFlow
@@ -35,6 +38,31 @@ class AndroidPlatform(private val activity: Activity) : PartyPlatform {
 
     // Creating a ToneGenerator can fail when the audio system is busy.
     private val tones = runCatching { ToneGenerator(AudioManager.STREAM_MUSIC, VOLUME) }.getOrNull()
+
+    // Starting the speech engine takes a moment, so the first sentence waits for it.
+    private var speech: TextToSpeech? = null
+    private var ready = false
+    private var waiting: Pair<String, Language>? = null
+
+    override fun speak(text: String, language: Language) {
+        waiting = text to language
+        if (ready) {
+            say()
+        } else if (speech == null) {
+            speech = TextToSpeech(activity) { status ->
+                ready = status == TextToSpeech.SUCCESS
+                if (ready) say()
+            }
+        }
+    }
+
+    /** Without a voice for the language the sentence is only on the screen. */
+    private fun say() {
+        val (text, language) = waiting ?: return
+        waiting = null
+        speech?.language = Locale.forLanguageTag(if (language == Language.HU) "hu-HU" else "en-GB")
+        speech?.speak(text, TextToSpeech.QUEUE_FLUSH, null, "narration")
+    }
 
     override fun share(picture: ImageBitmap) {
         val folder = File(activity.cacheDir, "shared").apply { mkdirs() }
@@ -112,6 +140,7 @@ class AndroidPlatform(private val activity: Activity) : PartyPlatform {
 
     fun release() {
         tones?.release()
+        speech?.shutdown()
     }
 
     private companion object {

@@ -1,0 +1,25 @@
+# Starter deck. Format: see GenerateContentTask in build-logic.
+- {id: ooc-q01, spice: 0, intimacy: 0, text: {hu: "Mi a kedvenc reggelid?", en: "What is your favourite breakfast?"}}
+- {id: ooc-q02, spice: 0, intimacy: 0, text: {hu: "Mit viszel magaddal egy lakatlan szigetre?", en: "What would you take to a desert island?"}}
+- {id: ooc-q03, spice: 0, intimacy: 0, text: {hu: "Mit csinálsz egy esős vasárnapon?", en: "What do you do on a rainy Sunday?"}}
+- {id: ooc-q04, spice: 0, intimacy: 0, text: {hu: "Mit veszel meg a boltban, ha éhesen mész be?", en: "What do you buy when you shop hungry?"}}
+- {id: ooc-q05, spice: 0, intimacy: 0, text: {hu: "Mit szeretnél jobban csinálni?", en: "What would you like to be better at?"}}
+- {id: ooc-q06, spice: 0, intimacy: 0, text: {hu: "Milyen szagot szeretsz a legjobban?", en: "What smell do you love most?"}}
+- {id: ooc-q07, spice: 0, intimacy: 0, text: {hu: "Mit mondasz, ha elrontasz valamit?", en: "What do you say when you mess something up?"}}
+- {id: ooc-q08, spice: 0, intimacy: 0, text: {hu: "Mi a legjobb dolog a nyárban?", en: "What is the best thing about summer?"}}
+- {id: ooc-q09, spice: 0, intimacy: 0, text: {hu: "Mit tennél egy váratlan szabadnappal?", en: "What would you do with a surprise day off?"}}
+- {id: ooc-q10, spice: 0, intimacy: 0, text: {hu: "Mivel lehet téged megvenni?", en: "What can you be bribed with?"}}
+- {id: ooc-q11, spice: 0, intimacy: 0, text: {hu: "Mit gyűjtenél, ha lenne rá helyed?", en: "What would you collect if you had room?"}}
+- {id: ooc-q12, spice: 0, intimacy: 0, text: {hu: "Mi van mindig nálad?", en: "What do you always carry?"}}
+- {id: ooc-f01, tags: [frame], spice: 0, intimacy: 0, text: {hu: "Állásinterjún hangzott el. A kérdés ez volt:", en: "Said at a job interview. The question was:"}}
+- {id: ooc-f02, tags: [frame], spice: 0, intimacy: 0, text: {hu: "Az első randin ezt kérdezték tőle:", en: "On a first date somebody asked:"}}
+- {id: ooc-f03, tags: [frame], spice: 0, intimacy: 0, text: {hu: "A rendőr a kihallgatáson ezt kérdezte:", en: "The police asked at the interview:"}}
+- {id: ooc-f04, tags: [frame], spice: 0, intimacy: 0, text: {hu: "Címlapsztori. A riporter kérdése:", en: "Front page story. The reporter asked:"}}
+- {id: ooc-f05, tags: [frame], spice: 0, intimacy: 0, text: {hu: "Az orvos ezt kérdezte a rendelőben:", en: "The doctor asked in the surgery:"}}
+- {id: ooc-f06, tags: [frame], spice: 0, intimacy: 0, text: {hu: "Az esküvői fogadalmában erre felelt:", en: "In the wedding vows, answering:"}}
+- {id: ooc-f07, tags: [frame], spice: 0, intimacy: 0, text: {hu: "A nagymamája ezt kérdezte az ebédnél:", en: "Grandma asked over lunch:"}}
+- {id: ooc-f08, tags: [frame], spice: 0, intimacy: 0, text: {hu: "A választási vitán a kérdés ez volt:", en: "The question in the televised debate:"}}
+- {id: ooc-f09, tags: [frame], spice: 0, intimacy: 0, text: {hu: "A főnöke hétfő reggel ezt kérdezte:", en: "The boss asked on Monday morning:"}}
+- {id: ooc-f10, tags: [frame], spice: 0, intimacy: 0, text: {hu: "Az űrhajós-válogatáson kérdezték:", en: "Asked at astronaut selection:"}}
+- {id: ooc-f11, tags: [frame], spice: 0, intimacy: 0, text: {hu: "A vámnál a tiszt ezt kérdezte:", en: "The customs officer asked:"}}
+- {id: ooc-f12, tags: [frame], spice: 0, intimacy: 0, text: {hu: "Az önéletrajzi könyvében erre válaszol:", en: "The autobiography answers this:"}}
