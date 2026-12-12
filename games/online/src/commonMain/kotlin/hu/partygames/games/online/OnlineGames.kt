@@ -9,7 +9,9 @@ import hu.partygames.games.online.table.ChameleonNet
 import hu.partygames.games.online.table.CountryCity
 import hu.partygames.games.online.table.DarkHumour
 import hu.partygames.games.online.table.DialNet
+import hu.partygames.games.online.table.DoodleDuel
 import hu.partygames.games.online.table.EitherNet
+import hu.partygames.games.online.table.FakeArtistNet
 import hu.partygames.games.online.table.FriendingNet
 import hu.partygames.games.online.table.InsiderNet
 import hu.partygames.games.online.table.JustOne
@@ -18,6 +20,7 @@ import hu.partygames.games.online.table.LifeboatNet
 import hu.partygames.games.online.table.MostLikelyNet
 import hu.partygames.games.online.table.NeverNet
 import hu.partygames.games.online.table.ProvocateurNet
+import hu.partygames.games.online.table.QuickSketchNet
 import hu.partygames.games.online.table.Quiz
 import hu.partygames.games.online.table.RaceNet
 import hu.partygames.games.online.table.RedFlags
@@ -27,6 +30,7 @@ import hu.partygames.games.online.table.SpyNet
 import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.TableGame
 import hu.partygames.games.online.table.TableView
+import hu.partygames.games.online.table.Telephone
 import hu.partygames.games.online.table.TenBut
 import hu.partygames.games.online.table.TwoTruthsNet
 import hu.partygames.games.online.table.WhoSaidNet
@@ -83,6 +87,13 @@ private val Roles = listOf(
     game("alibi", "Alibi", "Alibi") { table(AlibiNet(it("alibi"))) },
 )
 
+private val Drawings = listOf(
+    game("doodle-duel", "Firkapárbaj", "Doodle Duel") { table(DoodleDuel(it("quick-sketch"))) },
+    game("telephone", "Rajztelefon", "Sketch Telephone") { table(Telephone()) },
+    game("quick-sketch", "Gyorsfirka", "Quick Sketch") { table(QuickSketchNet(it("quick-sketch"))) },
+    game("fake-artist", "Hamis művész", "Fake Artist") { table(FakeArtistNet(it("fake-artist"))) },
+)
+
 private val Others = listOf(
     game("bingo", "Ismerkedős bingó", "Icebreaker Bingo") { table(Bingo(it("bingo"))) },
     game("speed-friending", "Körforgó beszélgetés", "Speed Friending") { table(FriendingNet(it("speed-friending"))) },
@@ -96,6 +107,7 @@ val OnlineGroups: List<Pair<LocalizedText, List<OnlineGame>>> = listOf(
     LocalizedText("Találd ki", "Guessing") to Guessing,
     LocalizedText("Szavazós", "Voting") to Voting,
     LocalizedText("Rejtett szerep", "Hidden roles") to Roles,
+    LocalizedText("Rajzos", "Drawing") to Drawings,
     LocalizedText("Ismerkedős és ügyességi", "Icebreakers and reflexes") to Others,
 )
 

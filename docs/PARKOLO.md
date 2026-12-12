@@ -46,6 +46,9 @@
 | LAN mód (szerver a host telefonján) | 5 | |
 | Firebase App Distribution béta a barátoknak | 1a (halasztva) | Firebase-fiók kell hozzá; addig a GitHub-ról letölthető APK |
 | 1b játékok végigjátszása valódi társasággal | 1b (ellenőrizendő) | Különösen: Gyilkosos, Busz, Alibi, Királykupa mini-játék, díjkép elküldése valódi appba |
+| Rajzos játékok (Firkapárbaj, Rajztelefon, Gyorsfirka, Hamis művész) kipróbálása valódi telefonokkal és TV-n | 3a (ellenőrizendő) | Emulátoron, böngészőben és robotjátékosokkal ment; külön: a rajzolás érzete ujjal, a TV elrendezése, GIF küldése csevegőbe |
+| Rajztelefon: az egész lánc mentése egy GIF-be, mondatokkal együtt | 3c | Most a GIF csak egy-egy rajzot tartalmaz |
+| Új app-kiadás a rajzos játékokhoz | 3 | A v1.0.0 APK nem ismeri őket: aki azzal lép be, rajzos játéknál nem tud játszani |
 | Még nagyobb paklik (most játékonként 16–60 lap) | folyamatos | YAML-fájlok bővítése; a magyar és angol szöveg átolvasása |
 | Külön, privát tartalom-repó a teljes paklikhoz | 2d (rád vár) | A build és a CI már támogatja; a privát repót és a hozzáférési kulcsot neked kell létrehozni (docs/FELHO.md, C rész) |
 | Felhős szerver kipróbálása több telefonnal, mobilneten is | 2d (ellenőrizendő) | Különösen: ébredés alvásból, újracsatlakozás frissítés után |

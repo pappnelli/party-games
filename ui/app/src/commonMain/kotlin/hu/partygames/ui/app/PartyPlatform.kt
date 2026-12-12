@@ -13,6 +13,9 @@ interface PartyPlatform {
     /** Hands a picture to another app, if the person chooses one. */
     fun share(picture: ImageBitmap) = Unit
 
+    /** Hands a file to another app, or saves it where the browser puts downloads. */
+    fun shareFile(bytes: ByteArray, name: String, mime: String) = Unit
+
     /** Time is up. */
     fun alarm() = Unit
 

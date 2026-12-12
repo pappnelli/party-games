@@ -10,6 +10,8 @@ import hu.partygames.core.model.Language
 import hu.partygames.core.model.SavedSetup
 import hu.partygames.ui.app.AppController
 import hu.partygames.ui.app.BrowserApp
+import hu.partygames.ui.app.PartyPlatform
+import kotlin.io.encoding.Base64
 
 private const val STORAGE_KEY = "partygames"
 
@@ -27,6 +29,15 @@ private fun load(key: String): String? = js("window.localStorage.getItem(key)")
 
 private fun store(key: String, value: String): Unit = js("window.localStorage.setItem(key, value)")
 
+private fun download(url: String, name: String): Unit =
+    js("{ const a = document.createElement('a'); a.href = url; a.download = name; a.click(); }")
+
+/** The one thing of a phone a browser needs: saving a file. */
+private object WebPlatform : PartyPlatform {
+    override fun shareFile(bytes: ByteArray, name: String, mime: String) =
+        download("data:$mime;base64,${Base64.encode(bytes)}", name)
+}
+
 fun main() {
     val language = if (browserLanguage().startsWith("hu")) Language.HU else Language.EN
     // The browser only joins rooms, so it needs no decks: the cards come from the server.
@@ -42,6 +53,6 @@ fun main() {
         LaunchedEffect(Unit) {
             snapshotFlow { controller.snapshot().encode() }.collect { store(STORAGE_KEY, it) }
         }
-        BrowserApp(controller)
+        BrowserApp(controller, WebPlatform)
     }
 }

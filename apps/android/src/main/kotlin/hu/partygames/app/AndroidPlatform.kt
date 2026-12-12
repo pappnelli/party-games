@@ -42,8 +42,17 @@ class AndroidPlatform(private val activity: Activity) : PartyPlatform {
         // The captured bitmap may live on the GPU; a software copy can always be compressed.
         val bitmap = picture.asAndroidBitmap().copy(Bitmap.Config.ARGB_8888, false)
         file.outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        send(file, "image/png")
+    }
+
+    override fun shareFile(bytes: ByteArray, name: String, mime: String) {
+        val folder = File(activity.cacheDir, "shared").apply { mkdirs() }
+        send(File(folder, name).apply { writeBytes(bytes) }, mime)
+    }
+
+    private fun send(file: File, mime: String) {
         val uri = FileProvider.getUriForFile(activity, "${activity.packageName}.shared", file)
-        val send = Intent(Intent.ACTION_SEND).setType("image/png").putExtra(Intent.EXTRA_STREAM, uri)
+        val send = Intent(Intent.ACTION_SEND).setType(mime).putExtra(Intent.EXTRA_STREAM, uri)
         send.clipData = ClipData.newRawUri(null, uri)
         send.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         activity.startActivity(Intent.createChooser(send, null))

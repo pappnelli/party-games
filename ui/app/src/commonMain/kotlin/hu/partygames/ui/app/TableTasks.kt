@@ -54,6 +54,11 @@ internal fun TaskInput(task: Task, view: TableView, player: Player, seats: Seats
         is Task.Buzz -> Buzzer(task.goAt, key, player.language, seats.now) { send(listOf("buzz")) }
 
         is Task.Bingo -> BingoCard(task, key, player.language, send)
+
+        is Task.Draw -> {
+            view.seconds?.let { Countdown(it, key) { send(listOf("done")) } }
+            DrawTask(task, key, player.language, send)
+        }
     }
 }
 

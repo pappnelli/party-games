@@ -35,6 +35,14 @@ sealed interface Task {
     @SerialName("buzz")
     data class Buzz(val goAt: Long) : Task
 
+    /**
+     * A sheet to draw on. [lines] is how many lines it may hold, [ink] the forced colour, and with [live]
+     * a line is sent while it is being drawn.
+     */
+    @Serializable
+    @SerialName("draw")
+    data class Draw(val drawn: List<Ink>, val lines: Int = 300, val ink: Int? = null, val live: Boolean = false) : Task
+
     /** A bingo card; a reply is ["cell", index, person] or ["answer", request, "yes" or "no"]. */
     @Serializable
     @SerialName("bingo")
@@ -76,6 +84,7 @@ data class TableView(
     val done: Set<PlayerId> = emptySet(),
     val board: List<Line> = emptyList(),
     val grid: ColourGrid? = null,
+    val drawing: Drawing? = null,
     /** A countdown to show; at zero the screen sends what it has. */
     val seconds: Int? = null,
     override val scores: Map<PlayerId, Int> = emptyMap(),

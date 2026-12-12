@@ -98,9 +98,15 @@ class EveryGameTest {
     ): List<TableAction> {
         assertTrue(view.secret.isEmpty() && view.task == null, "the shared screen shows something private")
         if (view.resting) return listOf(TableAction.Next)
-        val replies = view.expected.mapNotNull { player ->
-            val task = (viewFor(player) as TableView).task ?: return@mapNotNull null
-            reply(task, random)?.let { TableAction.Send(player, it, at = now) }
+        val replies = view.expected.flatMap { player ->
+            val task = (viewFor(player) as TableView).task ?: return@flatMap emptyList()
+            // A drawing is a line or two, then handing the sheet in.
+            val sent = if (task is Task.Draw) {
+                listOf(listOf("line", "10 10 500 500", "new", "1"), listOf("line", "600 600", "more"), listOf("done"))
+            } else {
+                listOfNotNull(reply(task, random))
+            }
+            sent.map { TableAction.Send(player, it, at = now) }
         }
         val closes = replies.isEmpty() || (impatient && random.nextInt(3) == 0)
         // The impatient host sometimes cuts a step short after a few replies.
@@ -121,6 +127,8 @@ class EveryGameTest {
         is Task.Colour -> listOf("${random.nextInt(task.grid.columns * task.grid.rows)}")
 
         is Task.Buzz -> listOf("buzz")
+
+        is Task.Draw -> null
 
         is Task.Bingo -> if (task.requests.isNotEmpty()) {
             listOf("answer", "0", "yes")

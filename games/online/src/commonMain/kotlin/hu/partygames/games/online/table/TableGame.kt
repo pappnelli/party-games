@@ -19,6 +19,8 @@ data class TableState<D : Any>(
     val totalRounds: Int,
     /** What has been sent in the current step. */
     val inputs: Map<PlayerId, List<String>> = emptyMap(),
+    /** What each player is drawing in the current step. */
+    val sheets: Map<PlayerId, List<Ink>> = emptyMap(),
     /** When each of those arrived, on the server's clock. */
     val times: Map<PlayerId, Long> = emptyMap(),
     val scores: Map<PlayerId, Int> = emptyMap(),
@@ -74,6 +76,9 @@ abstract class TableGame<D : Any> : GameDefinition<TableState<D>, TableAction, T
     protected open fun accepts(state: TableState<D>, player: PlayerId, values: List<String>): Boolean =
         values.isNotEmpty()
 
+    /** Set in the steps where [player] draws; the reply "done" then hands the sheet in. */
+    protected open fun pen(state: TableState<D>, player: PlayerId): Pen? = null
+
     /** Stores the reply and resolves the step once the last one is in. */
     protected open fun receive(
         state: TableState<D>,
@@ -81,7 +86,15 @@ abstract class TableGame<D : Any> : GameDefinition<TableState<D>, TableAction, T
         context: ReduceContext,
     ): Transition<TableState<D>> {
         val allowed = send.player in expected(state) && send.player !in state.inputs
-        if (!allowed || !accepts(state, send.player, send.values)) return Transition(state)
+        val drawing = send.values.firstOrNull() == LINE || send.values.firstOrNull() == UNDO
+        return when {
+            allowed && drawing -> draw(state, send)
+            allowed && accepts(state, send.player, send.values) -> store(state, send, context)
+            else -> Transition(state)
+        }
+    }
+
+    private fun store(state: TableState<D>, send: TableAction.Send, context: ReduceContext): Transition<TableState<D>> {
         val at = if (send.at > 0) minOf(send.at, context.now) else context.now
         val updated = state.copy(
             inputs = state.inputs + (send.player to send.values),
@@ -90,16 +103,24 @@ abstract class TableGame<D : Any> : GameDefinition<TableState<D>, TableAction, T
         return if (updated.inputs.keys.containsAll(expected(updated))) settle(updated, context) else Transition(updated)
     }
 
+    private fun draw(state: TableState<D>, send: TableAction.Send): Transition<TableState<D>> {
+        val pen = pen(state, send.player) ?: return Transition(state)
+        val sheet = state.sheets[send.player].orEmpty().drawn(send.values, pen)
+        return Transition(state.copy(sheets = state.sheets + (send.player to sheet)))
+    }
+
     private fun settle(state: TableState<D>, context: ReduceContext) =
         resolve(state, context).let { Transition(fresh(state, it.state), it.effects) }
 
     /** A new step starts with an empty table. */
     private fun fresh(before: TableState<D>, after: TableState<D>) =
-        if (before.step == after.step) after else after.copy(inputs = emptyMap(), times = emptyMap())
+        if (before.step == after.step) after else after.cleared()
+
+    private fun TableState<D>.cleared() = copy(inputs = emptyMap(), times = emptyMap(), sheets = emptyMap())
 
     private fun round(state: TableState<D>, context: ReduceContext): TableState<D> {
         val opening = open(state, context)
-        return state.copy(data = opening.data, step = opening.step, inputs = emptyMap(), times = emptyMap())
+        return state.copy(data = opening.data, step = opening.step).cleared()
     }
 
     override fun setup(context: SetupContext): TableState<D> {

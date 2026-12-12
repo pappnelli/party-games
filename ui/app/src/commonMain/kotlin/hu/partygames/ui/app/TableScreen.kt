@@ -4,6 +4,7 @@ package hu.partygames.ui.app
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.MaterialTheme
@@ -81,12 +82,39 @@ private fun Own(seats: Seats, player: Player) {
     Secret(view.secret, language)
     view.grid?.let { ColourBoard(it) }
     view.seconds?.takeIf { view.task == null }?.let { Countdown(it, view.step) {} }
+    view.drawing?.let { ShownDrawing(it, view.step, language, seats.bigScreen) }
     val task = view.task
     if (task == null) {
         if (view.expected.isNotEmpty()) Progress(view, seats.language)
         BoardLines(view, players, language)
     } else {
         TaskInput(task, view, player, seats)
+    }
+}
+
+/** The drawing and the lines of the board; side by side on a TV, which cannot be scrolled. */
+@Composable
+private fun Shown(seats: Seats) {
+    val view = seats.shared
+    val drawing = view.drawing
+    val picture: @Composable () -> Unit = {
+        drawing?.let { ShownDrawing(it, view.step, seats.language, seats.bigScreen) }
+    }
+    when {
+        seats.bigScreen && drawing != null && view.board.isNotEmpty() ->
+            Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                Column(Modifier.weight(1f)) { picture() }
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    BoardLines(view, view.players, seats.language)
+                }
+            }
+
+        seats.bigScreen && view.board.size > 2 -> TwoColumns(view, view.players, seats.language)
+
+        else -> {
+            picture()
+            BoardLines(view, view.players, seats.language)
+        }
     }
 }
 
@@ -98,11 +126,7 @@ private fun Common(seats: Seats) {
     view.info?.let { info -> Note(shared(players, seats.language) { info[it] }) }
     view.grid?.let { ColourBoard(it) }
     view.seconds?.let { Countdown(it, view.step) {} }
-    if (seats.bigScreen && view.board.size > 2) {
-        TwoColumns(view, players, seats.language)
-    } else {
-        BoardLines(view, players, seats.language)
-    }
+    Shown(seats)
     if (view.expected.isNotEmpty()) Progress(view, seats.language)
     seats.mine.forEach { player ->
         val secret = seats.viewFor(player.id).secret

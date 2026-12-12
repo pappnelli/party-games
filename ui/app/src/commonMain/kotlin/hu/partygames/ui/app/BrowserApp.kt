@@ -21,13 +21,13 @@ private const val TV_SCALE = 1.5f
 
 /** What a browser shows: joining a room and playing in it. Nothing else of the app. */
 @Composable
-fun BrowserApp(controller: AppController) {
+fun BrowserApp(controller: AppController, platform: PartyPlatform) {
     val density = LocalDensity.current
     val screenOnly = controller.online.screenOnly
     val scaled = if (screenOnly) Density(density.density * TV_SCALE, density.fontScale) else density
 
     PartyTheme {
-        CompositionLocalProvider(LocalDensity provides scaled) {
+        CompositionLocalProvider(LocalDensity provides scaled, LocalPlatform provides platform) {
             Box(
                 Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background),
                 contentAlignment = Alignment.TopCenter,
