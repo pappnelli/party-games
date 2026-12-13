@@ -194,14 +194,14 @@ internal fun Map<PlayerId, Fighter>.distance(order: List<PlayerId>, from: Player
 }
 
 /** Who has won, if anybody yet. */
-internal fun Map<PlayerId, Fighter>.winners(): Set<DuelRole> {
-    val standing = values.filter { it.alive }.map { it.role }
-    return when {
-        DuelRole.CAPTAIN !in standing ->
-            if (standing == listOf(DuelRole.LONER)) setOf(DuelRole.LONER) else setOf(DuelRole.OUTLAW)
+internal fun Map<PlayerId, Fighter>.winners(): Set<DuelRole> = winnersAmong(values.filter { it.alive }.map { it.role })
 
-        DuelRole.OUTLAW !in standing && DuelRole.LONER !in standing -> setOf(DuelRole.CAPTAIN, DuelRole.GUARD)
+/** Which sides have won when only [standing] are still in the fight. */
+internal fun winnersAmong(standing: List<DuelRole>): Set<DuelRole> = when {
+    DuelRole.CAPTAIN !in standing ->
+        if (standing == listOf(DuelRole.LONER)) setOf(DuelRole.LONER) else setOf(DuelRole.OUTLAW)
 
-        else -> emptySet()
-    }
+    DuelRole.OUTLAW !in standing && DuelRole.LONER !in standing -> setOf(DuelRole.CAPTAIN, DuelRole.GUARD)
+
+    else -> emptySet()
 }

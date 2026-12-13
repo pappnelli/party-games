@@ -46,3 +46,7 @@ Mindenki kap egyet, ezt mindenki látja: Vasgyúró (+1 élet), Fürge Kezű (h�
 ## Kiesés
 
 Aki a Betyárt ejti ki, három lapot húz. Ha a Kapitány a saját Testőrét ejti ki, minden lapját eldobja. Ivós módban sebnél egy, kiesésnél két korty.
+
+## Kísérő mód (valódi kártyákkal)
+
+A „Párbaj kísérő” egy telefonon fut, 4–8 játékosra. A telefon körbejár, mindenki megnézi a saját oldalát, utána a közös képernyő számolja az életet (3, 4 vagy 5 a kezdő érték, a Kapitánynak eggyel több). Aki kiesik, annak az oldala kiderül, és a program jelzi, ha valamelyik oldal nyert.

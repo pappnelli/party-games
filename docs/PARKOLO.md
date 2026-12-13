@@ -67,7 +67,7 @@
 | Hosszú listák a TV-n (sok játékosnál) | 2c (ellenőrizendő) | A TV nem görgethető; 4–6 játékosra van méretezve |
 | Homlokra!: a döntés irányának ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Előre = talált, hátra = passz |
 | Bomba: hang és rezgés ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Emulátoron nem volt ellenőrizhető |
-| Párbaj (Bang!-szerű) digitális változat | 5 | Addig kísérő mód |
+| Párbaj kipróbálása valódi telefonokkal és TV-n, egyensúly | 5 (ellenőrizendő) | A szabályokat automata tesztek futtatják végig 4–8 játékossal; élő társasággal még senki nem játszotta, a lapok aránya és a hősök ereje finomításra szorulhat |
 | Kártyaasztal (Harmincegy, Makaó, Elnök) kipróbálása valódi telefonokkal és TV-n | 4a (ellenőrizendő) | Böngészőben, robotjátékosokkal ment pár kör; az Elnök lapcseréje és a Makaó francia/színes paklija csak automata teszttel. Külön: elfér-e a 18 lapos kéz kis képernyőn |
 | Makaó: további házi szabályok | 4+ | Több azonos lap egyszerre, hetesre nyolcas/király, a Makaó bemondásának elkapása mások által; most egy lépés = egy lap, a felejtést az app magától bünteti |
 | Elnök: forradalom és egyéb változatok | 4+ | Most az alapjáték fut, lapcserével |
@@ -83,7 +83,6 @@
 | Saját paklik a böngészős kliensben | 4+ | Böngészőből nem lehet paklit szerkeszteni vagy beolvasni; a host telefonjának lapjai a szobában mindenkinek megjelennek |
 | Szabálykészletek társasághoz kötése | 4+ | Most névvel menthetők; külön „társaság” fogalom még nincs az appban |
 | Bulitábla: rajzolt, kígyózó pálya és dobás-animáció | 4+ | Most emojis mezősor, a dobás szövegesen jelenik meg |
-| Párbaj kísérő mód (szerepek + életerő) | 5 | A digitális Párbajjal együtt |
 | Nyilvánosan megosztható közösségi paklik | 4+ | Moderálás és jelentés kell hozzá |
 | Fotós játékok kipróbálása valódi telefonokkal és TV-n | 5b (ellenőrizendő) | Emulátoron a kamera, a galéria és a szavazás ment (a telefon volt a szerver, két robotjátékossal); böngészőben a kép kicsinyítése próbaképpel. Valódi kamera, iPhone/Android böngésző fájlválasztója, TV-elrendezés és a kiadási (R8) APK még nem |
 | Légrajz kipróbálása valódi telefonon (kézkövetés, csípés érzékenysége) | 5c (ellenőrizendő) | Emulátoron az engedélykérés, a kamerakép, a modell betöltése és az ujjas rajzolás ment; kezet az emulátor nem tud mutatni, a kiadási (R8) APK-t sem futtattuk |
