@@ -13,3 +13,8 @@ dependencies {
     api(libs.ktor.server.websockets)
     implementation(libs.ktor.server.compression)
 }
+
+// The cloud server is also a module called "server"; two jars of one name cannot sit in its lib folder.
+base {
+    archivesName = "room-server"
+}
