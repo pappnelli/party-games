@@ -71,7 +71,7 @@
 | Kártyaasztal (Harmincegy, Makaó, Elnök) kipróbálása valódi telefonokkal és TV-n | 4a (ellenőrizendő) | Böngészőben, robotjátékosokkal ment pár kör; az Elnök lapcseréje és a Makaó francia/színes paklija csak automata teszttel. Külön: elfér-e a 18 lapos kéz kis képernyőn |
 | Makaó: további házi szabályok | 4+ | Több azonos lap egyszerre, hetesre nyolcas/király, a Makaó bemondásának elkapása mások által; most egy lépés = egy lap, a felejtést az app magától bünteti |
 | Elnök: forradalom és egyéb változatok | 4+ | Most az alapjáték fut, lapcserével |
-| Kártyák rajzolt képe és lapmozgás-animáció | 4+ | Most felirat (szín + érték) a lapokon |
+| Kártyák: a letett lap átrepülése az asztalra, képes figurás lapok | 4+ | A lapok már rajzolt kártyák (sarokérték, középen a szín), az új lap beosztva jelenik meg, a kijátszható kiemelkedik. Figurákhoz saját rajzok kellenének |
 | Kártyajátékok egy telefonon, körbeadva | 4+ | A terv szerint TV vagy több telefon kell hozzájuk; fizikai lapokhoz a 4b kísérő módja jön |
 | Kísérő pontozó (Römi, Kanaszta, Makaó, Elnök, Harmincegy) kipróbálása valódi asztalnál | 4b (ellenőrizendő) | Automata teszt és képernyőfotó készült róla; a szabályszövegeket érdemes átolvasni, mert házanként eltérnek |
 | Bulitábla kipróbálása valódi társasággal, telefonon és TV-n | 4b (ellenőrizendő) | Böngészőben két robotjátékossal ment; az egytelefonos módot csak képernyőfotó ellenőrizte |
