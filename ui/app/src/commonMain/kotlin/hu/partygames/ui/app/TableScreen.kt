@@ -79,6 +79,7 @@ private fun Choices(seats: Seats) {
         }
     }
     BoardLines(view, view.players, seats.language)
+    Translations(view.typed, seats.language)
 }
 
 /** Several players share the phone: ask for the right one before showing anything. */
@@ -122,6 +123,7 @@ private fun Own(seats: Seats, player: Player) {
     } else {
         TaskInput(task, view, player, seats)
     }
+    Translations(view.typed, language)
 }
 
 /** The drawing and the lines of the board; side by side on a TV, which cannot be scrolled. */
@@ -163,6 +165,7 @@ private fun Common(seats: Seats) {
     view.seconds?.let { Countdown(it, view.step) {} }
     SharedPhotos(view.photos, seats.bigScreen)
     Shown(seats)
+    Translations(view.typed, seats.language)
     if (view.chain.isNotEmpty() && !seats.bigScreen) SaveChain(view.chain, seats.language)
     if (view.expected.isNotEmpty()) Progress(view, seats.language)
     seats.mine.forEach { player ->

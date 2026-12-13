@@ -779,7 +779,7 @@ Három részben: **4a** ✅ kártyaasztal titkos kezekkel (Harmincegy, Makaó, E
 - Pakli-szerkesztő + QR-os megosztás (paklik és házi szabálykészletek).
 
 ### 5. fázis – Szenzorok, média, extrák
-Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ Kié ez a kép?, Fotókihívás · **5c** ✅ Légrajz · **5d** fordítás gomb. A Chromecast, az iOS és az AI-tartalom külső fiókot, Macet vagy API-kulcsot kér (PARKOLO).
+Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ Kié ez a kép?, Fotókihívás · **5c** ✅ Légrajz · **5d** ✅ fordítás gomb (Androidon, ML Kit; a telepítő kb. 33 MB lett). A Chromecast, az iOS és az AI-tartalom külső fiókot, Macet vagy API-kulcsot kér (PARKOLO).
 - Légrajz (CameraX + MediaPipe), Kié ez a kép?, Fotókihívás.
 - LAN mód, Chromecast receiver.
 - Fordítás gomb a játékosok által írt szövegekhez.

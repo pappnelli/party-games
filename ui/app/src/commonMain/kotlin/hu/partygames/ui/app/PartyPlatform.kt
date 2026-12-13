@@ -26,6 +26,12 @@ interface AirCamera {
     fun Preview(modifier: Modifier, onHand: (AirPoint?) -> Unit)
 }
 
+/** Translating what players typed. */
+interface Translator {
+    /** Null if it could not be done. */
+    suspend fun translate(text: String, from: Language, to: Language): String?
+}
+
 /** The few things only the device can do. Every method may silently do nothing. */
 interface PartyPlatform {
     /** Short tick of the bomb. */
@@ -45,6 +51,9 @@ interface PartyPlatform {
 
     /** Null where the device cannot follow a hand with its camera. */
     val air: AirCamera? get() = null
+
+    /** Null where the device cannot translate. */
+    val translator: Translator? get() = null
 
     /** Null where the device cannot run the room server itself. */
     val server: LocalServer? get() = null

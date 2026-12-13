@@ -140,6 +140,8 @@ data class TableView(
     val chain: List<ChainLink> = emptyList(),
     /** Pictures the players sent in; only in the shared view, so they travel once to each device. */
     val photos: List<String> = emptyList(),
+    /** The typed texts on this view, for the translate button. */
+    val typed: List<TypedText> = emptyList(),
     /** A countdown to show; at zero the screen sends what it has. */
     val seconds: Int? = null,
     /** Read aloud by a shared phone or the big screen. */

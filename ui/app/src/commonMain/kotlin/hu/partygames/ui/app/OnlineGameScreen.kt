@@ -120,6 +120,7 @@ private fun Turn(table: Table, player: Player) {
                 }
             }
         }
+        Translations(view.typed, player.language)
     }
 }
 
@@ -138,6 +139,7 @@ private fun Waiting(table: Table) {
         }
         Headline("${view.voted.size}/${view.voters.size}")
         Note(table.both("Szavaznak még…", "Still voting…"))
+        Translations(view.typed, table.language)
     }
 }
 
@@ -173,6 +175,7 @@ private fun Reveal(table: Table) {
             }
         }
     }
+    Translations(view.typed, table.language)
     if (!table.online.screenOnly) Results(table)
 }
 

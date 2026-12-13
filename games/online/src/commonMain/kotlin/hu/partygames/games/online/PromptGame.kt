@@ -13,6 +13,7 @@ import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
+import hu.partygames.games.online.table.TypedText
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
@@ -90,6 +91,8 @@ data class PromptView(
     override val scores: Map<PlayerId, Int>,
     override val finished: Boolean,
     val about: PlayerId? = null,
+    /** The answers on the screen that players typed, for the translate button. */
+    val typed: List<TypedText> = emptyList(),
 ) : GameView
 
 @Serializable
@@ -125,6 +128,14 @@ val PromptAction.actor: PlayerId?
 
 /** "Same answer" ignores case, spaces and punctuation. */
 internal fun normalise(text: String): String = text.lowercase().filter { it.isLetterOrDigit() }
+
+/** The true answer of a profile card was typed by the player it is about. */
+private fun typed(state: PromptState): List<TypedText> = state.options.mapNotNull { option ->
+    val author = if (option.truth) state.about ?: option.authors.firstOrNull() else option.authors.firstOrNull()
+    val words = option.text.takeIf { it.hu == it.en }
+    val language = state.players.firstOrNull { it.id == author }?.language
+    if (words == null || language == null) null else TypedText(words.hu, language)
+}
 
 class PromptGame(private val id: String, private val mode: PromptMode, private val cards: List<Card>) :
     GameDefinition<PromptState, PromptAction, PromptView> {
@@ -259,6 +270,7 @@ class PromptGame(private val id: String, private val mode: PromptMode, private v
             scores = state.scores,
             finished = state.finished,
             about = state.about,
+            typed = typed(state),
         )
     }
 }

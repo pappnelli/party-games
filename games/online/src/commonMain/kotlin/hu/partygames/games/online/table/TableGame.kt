@@ -7,6 +7,7 @@ import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
 import hu.partygames.core.engine.plusPoints
+import hu.partygames.core.model.Language
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
 
@@ -26,6 +27,8 @@ data class TableState<D : Any>(
     val scores: Map<PlayerId, Int> = emptyMap(),
     val teamScore: Int? = null,
     val finished: Boolean = false,
+    /** What players have typed so far, with the language of whoever typed it. */
+    val typed: Map<String, Language> = emptyMap(),
 ) {
     val ids: List<PlayerId> get() = players.map { it.id }
 
@@ -125,18 +128,44 @@ abstract class TableGame<D : Any> : GameDefinition<TableState<D>, TableAction, T
 
     override fun setup(context: SetupContext): TableState<D> {
         val (data, rounds) = deal(context)
-        val state = TableState(context.players, data, step = "", totalRounds = rounds, finished = rounds == 0)
+        val state = TableState(
+            context.players,
+            data,
+            step = "",
+            totalRounds = rounds,
+            finished = rounds == 0,
+            typed = profileAnswers(context),
+        )
         return if (state.finished) state else round(state, ReduceContext(context.random, context.now))
     }
 
     override fun reduce(state: TableState<D>, action: TableAction, context: ReduceContext): Transition<TableState<D>> {
         if (state.finished) return Transition(state)
         return when (action) {
-            is TableAction.Send -> receive(state, action, context)
+            is TableAction.Send -> noting(typedIn(state, action), receive(state, action, context))
             TableAction.Close -> if (expected(state).isEmpty()) Transition(state) else settle(state, context)
             TableAction.Next -> next(state, context)
             TableAction.End -> Transition(state.copy(finished = true))
         }
+    }
+
+    /** The typed profile cards count as written by their owners. */
+    private fun profileAnswers(context: SetupContext): Map<String, Language> = context.players.flatMap { player ->
+        context.facts[player.id].orEmpty().values.map { it.trim() to player.language }
+    }.toMap()
+
+    /** The texts of a reply to a writing task; nothing for any other reply. */
+    private fun typedIn(state: TableState<D>, send: TableAction.Send): Map<String, Language> {
+        val asked = send.player in expected(state) && send.player !in state.inputs
+        if (!asked || render(state, send.player).task !is Task.Write) return emptyMap()
+        val language = state.players.first { it.id == send.player }.language
+        return send.values.map { it.trim() }.filter { it.isNotEmpty() }.associateWith { language }
+    }
+
+    private fun noting(typed: Map<String, Language>, transition: Transition<TableState<D>>) = if (typed.isEmpty()) {
+        transition
+    } else {
+        Transition(transition.state.copy(typed = transition.state.typed + typed), transition.effects)
     }
 
     private fun next(state: TableState<D>, context: ReduceContext): Transition<TableState<D>> {
@@ -158,7 +187,7 @@ abstract class TableGame<D : Any> : GameDefinition<TableState<D>, TableAction, T
         // A finished game has nothing left to show but the scores, and may have run out of cards.
         val own = if (state.finished) table(state) else render(state, viewer)
         val asked = viewer != null && viewer in expected && viewer !in state.inputs
-        return own.copy(
+        val shown = own.copy(
             round = state.round,
             step = "${state.round}-${state.step}",
             task = own.task.takeIf { asked },
@@ -175,6 +204,8 @@ abstract class TableGame<D : Any> : GameDefinition<TableState<D>, TableAction, T
             teamScore = state.teamScore,
             finished = state.finished,
         )
+        // Looked for only after the secrets of others are gone.
+        return shown.copy(typed = (own.typed + shown.typedAmong(state.typed)).distinct())
     }
 
     /** The starting point of [render]. */

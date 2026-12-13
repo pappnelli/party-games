@@ -39,7 +39,8 @@
 | Funkció | Fázis | Megjegyzés |
 |---|---|---|
 | Opcionális AI-tartalom (személyre szabott kérdések) | 5 | Szerveren keresztül, opt-in, költség és moderálás miatt |
-| Fordítás gomb a játékosok által írt szövegekhez | 5 | Androidon ML Kit (offline), weben szerveroldali |
+| Fordítás gomb a böngészős kliensben | 5+ | Androidon kész (ML Kit, telefonon fut; a nyelvet az első használatkor tölti le, ehhez internet kell). Böngészőben (iPhone, TV) nincs gomb: ahhoz a szervernek kellene fordítania |
+| Fordítás gomb kipróbálása valódi telefonon | 5d (ellenőrizendő) | Emulátoron magyar→angol ment a Poénpárbajban; a kiadási (R8) APK-t nem futtattuk. A Google ML Kit könyvtár diagnosztikai adatot küldhet a Google-nak, ezt egy nyilvános kiadás adatkezelési leírásában meg kell említeni |
 | Google Cast (Chromecast) receiver | 5 | Addig: böngésző a TV-n + képernyőtükrözés |
 | Android TV app | 5+ | Opcionális |
 | iOS változat | 5+ | Ugyanabból a kódbázisból |

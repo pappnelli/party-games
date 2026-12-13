@@ -42,6 +42,10 @@ android {
             }
         }
     }
+    // With -PphonesOnly even the debug APK leaves the emulators' libraries out, to be smaller to hand around.
+    if (providers.gradleProperty("phonesOnly").isPresent) {
+        defaultConfig.ndk.abiFilters += listOf("arm64-v8a", "armeabi-v7a")
+    }
     // Compressed in the file that is handed around; the hand tracking library alone is 14 MB.
     packaging { jniLibs { useLegacyPackaging = true } }
     testOptions {
@@ -94,6 +98,7 @@ dependencies {
     implementation(libs.androidx.camera.camera2)
     implementation(libs.androidx.camera.lifecycle)
     implementation(libs.mediapipe.tasks.vision)
+    implementation(libs.mlkit.translate)
     testImplementation(libs.junit)
     testImplementation(libs.robolectric)
     testImplementation(libs.roborazzi)

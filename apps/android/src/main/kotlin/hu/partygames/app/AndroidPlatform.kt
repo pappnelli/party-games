@@ -26,6 +26,7 @@ import hu.partygames.core.model.Language
 import hu.partygames.ui.app.AirCamera
 import hu.partygames.ui.app.PartyPlatform
 import hu.partygames.ui.app.PhotoSource
+import hu.partygames.ui.app.Translator
 import java.io.File
 import java.util.Locale
 import kotlinx.coroutines.channels.awaitClose
@@ -43,6 +44,7 @@ class AndroidPlatform(private val activity: ComponentActivity) : PartyPlatform {
     override val server = HostService.control(activity.applicationContext)
     override val photos: PhotoSource = AndroidPhotos(activity)
     override val air: AirCamera = HandCamera(activity)
+    override val translator: Translator = AndroidTranslator()
 
     // Creating a ToneGenerator can fail when the audio system is busy.
     private val tones = runCatching { ToneGenerator(AudioManager.STREAM_MUSIC, VOLUME) }.getOrNull()
