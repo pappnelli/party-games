@@ -87,13 +87,17 @@ internal fun DrawTask(task: Task.Draw, key: Any, language: Language, send: (List
             }
         }
     }
-    DrawingBoard(
-        lines,
-        ink = ink,
-        chunk = if (task.live) LIVE_CHUNK else CHUNK,
-        onLift = { if (single) send(listOf("done")) },
-        onStroke = draw,
-    )
+    if (task.air) {
+        AirSheet(lines, language, ink, LIVE_CHUNK, draw)
+    } else {
+        DrawingBoard(
+            lines,
+            ink = ink,
+            chunk = if (task.live) LIVE_CHUNK else CHUNK,
+            onLift = { if (single) send(listOf("done")) },
+            onStroke = draw,
+        )
+    }
 }
 
 @OptIn(ExperimentalLayoutApi::class)

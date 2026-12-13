@@ -1,8 +1,11 @@
 package hu.partygames.ui.app
 
+import androidx.compose.runtime.Composable
 import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.ImageBitmap
 import hu.partygames.core.model.Language
+import hu.partygames.games.drawing.AirPoint
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.emptyFlow
 
@@ -15,6 +18,12 @@ interface PhotoSource {
     fun pick(onPhoto: (String) -> Unit)
 
     fun take(onPhoto: (String) -> Unit)
+}
+
+interface AirCamera {
+    /** Shows what the front camera sees and reports the hand, frame by frame; null when there is none. */
+    @Composable
+    fun Preview(modifier: Modifier, onHand: (AirPoint?) -> Unit)
 }
 
 /** The few things only the device can do. Every method may silently do nothing. */
@@ -33,6 +42,9 @@ interface PartyPlatform {
 
     /** Null where the device has no pictures to give. */
     val photos: PhotoSource? get() = null
+
+    /** Null where the device cannot follow a hand with its camera. */
+    val air: AirCamera? get() = null
 
     /** Null where the device cannot run the room server itself. */
     val server: LocalServer? get() = null

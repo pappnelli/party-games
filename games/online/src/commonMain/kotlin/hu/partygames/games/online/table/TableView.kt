@@ -41,7 +41,14 @@ sealed interface Task {
      */
     @Serializable
     @SerialName("draw")
-    data class Draw(val drawn: List<Ink>, val lines: Int = 300, val ink: Int? = null, val live: Boolean = false) : Task
+    data class Draw(
+        val drawn: List<Ink>,
+        val lines: Int = 300,
+        val ink: Int? = null,
+        val live: Boolean = false,
+        /** Drawn in front of the camera where the device can. */
+        val air: Boolean = false,
+    ) : Task
 
     /** A bingo card; a reply is ["cell", index, person] or ["answer", request, "yes" or "no"]. */
     @Serializable

@@ -1,5 +1,6 @@
 package hu.partygames.app
 
+import android.Manifest
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.ImageDecoder
@@ -43,6 +44,11 @@ internal class AndroidPhotos(private val activity: ComponentActivity) : PhotoSou
         shot.delete()
     }
 
+    private val permission = activity.activityResultRegistry.register(
+        "photo-permission",
+        ActivityResultContracts.RequestPermission(),
+    ) { granted -> if (granted) camera.launch(shotUri) }
+
     override fun pick(onPhoto: (String) -> Unit) {
         waiting = onPhoto
         picker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
@@ -50,7 +56,7 @@ internal class AndroidPhotos(private val activity: ComponentActivity) : PhotoSou
 
     override fun take(onPhoto: (String) -> Unit) {
         waiting = onPhoto
-        camera.launch(shotUri)
+        if (activity.hasCamera()) camera.launch(shotUri) else permission.launch(Manifest.permission.CAMERA)
     }
 
     private fun deliver(uri: Uri) {

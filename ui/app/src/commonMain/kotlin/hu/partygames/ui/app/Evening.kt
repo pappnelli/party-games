@@ -88,6 +88,7 @@ private val Minutes = mapOf(
     "provocateur" to 8, "bomb" to 6, "five-seconds" to 5, "categories" to 8, "heads-up" to 8, "fastest-hand" to 3,
     "insider" to 12, "spy" to 20, "murderer" to 15, "alibi" to 10, "chameleon" to 12, "lifeboat" to 10,
     "frequency" to 10, "who-said-it" to 10, "two-truths" to 12, "would-you-rather" to 6, "quick-sketch" to 6,
+    "air-draw" to 8,
     "activity" to 12, "fake-artist" to 12, "song-association" to 5, "hum" to 8, "emoji" to 6,
     "speed-friending" to 12, "kings-cup" to 15, "bus" to 12, "horse-race" to 5, "just-one" to 10, "shades" to 10,
     "ten-but" to 8, "know-me" to 8, "one-night" to 20,

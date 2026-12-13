@@ -172,6 +172,13 @@ internal fun drawingGames(deck: (String) -> List<Card>) = listOf(
         SketchRuleTexts,
     ) { SketchScreen(it) },
     GameEntry(
+        Sketch(deck("activity"), teams = false, air = true),
+        GameFamily.DRAWING,
+        text("Légrajz", "Air Drawing"),
+        text("Rajzolj a levegőbe, a kamera követi a kezed.", "Draw in the air; the camera follows your hand."),
+        SketchRuleTexts,
+    ) { SketchScreen(it) },
+    GameEntry(
         Sketch(deck("activity"), teams = true),
         GameFamily.DRAWING,
         text("Activity-mód", "Activity"),

@@ -97,9 +97,17 @@ internal fun DrawingBoard(
     }
 }
 
-private fun DrawScope.line(points: List<Point>, color: Color) {
+/** A line with a white edge, for drawing over a picture. */
+internal fun DrawScope.airLine(points: List<Point>, color: Color) {
+    line(points, Color.White, EDGE_WIDTH)
+    line(points, color)
+}
+
+private const val EDGE_WIDTH = 1.8f
+
+private fun DrawScope.line(points: List<Point>, color: Color, weight: Float = 1f) {
     fun offset(point: Point) = Offset(point.x * size.width / OPAQUE_SIDE, point.y * size.height / OPAQUE_SIDE)
-    val width = size.width / 80
+    val width = size.width / 80 * weight
     if (points.size == 1) drawCircle(color, width / 2, offset(points.first()))
     points.zipWithNext { from, to -> drawLine(color, offset(from), offset(to), width, StrokeCap.Round) }
 }

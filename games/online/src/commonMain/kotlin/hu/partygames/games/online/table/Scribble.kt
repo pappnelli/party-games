@@ -9,6 +9,9 @@ import hu.partygames.core.model.PlayerId
 
 private const val LINES = "lines"
 
+/** More than anybody draws in the time; the camera lifts the pen often. */
+private const val AIR_LINES = 100
+
 data class ScribbleData(
     val deck: List<Card>,
     val seconds: Int,
@@ -23,17 +26,25 @@ data class ScribbleData(
  * "judge" (the artist picks who got it) and "show". Everybody draws in turn.
  */
 @Suppress("TooManyFunctions") // One function per hook of the template.
-class QuickSketchNet(private val cards: List<Card>) : TableGame<ScribbleData>() {
-    override val meta = meta("quick-sketch", 3, 12)
-    override val rules = schema(
-        rounds(1, 2, 3, default = 1),
-        RuleSetting.Choice(TableRules.SECONDS, listOf(10, 20, 30), default = 20),
-        RuleSetting.Choice(LINES, listOf(3, 5, 10), default = 5),
-    )
+class QuickSketchNet(private val cards: List<Card>, private val air: Boolean = false) : TableGame<ScribbleData>() {
+    override val meta = meta(if (air) "air-draw" else "quick-sketch", 3, 12)
+    override val rules = if (air) {
+        schema(
+            rounds(1, 2, 3, default = 1),
+            RuleSetting.Choice(TableRules.SECONDS, listOf(30, 60, 90), default = 60),
+        )
+    } else {
+        schema(
+            rounds(1, 2, 3, default = 1),
+            RuleSetting.Choice(TableRules.SECONDS, listOf(10, 20, 30), default = 20),
+            RuleSetting.Choice(LINES, listOf(3, 5, 10), default = 5),
+        )
+    }
 
     override fun deal(context: SetupContext): Pair<ScribbleData, Int> {
         val deck = cards.shuffledFor(context)
-        val data = ScribbleData(deck, context.rules.number(TableRules.SECONDS), context.rules.number(LINES))
+        val lines = if (air) AIR_LINES else context.rules.number(LINES)
+        val data = ScribbleData(deck, context.rules.number(TableRules.SECONDS), lines)
         return data to if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS) * context.players.size
     }
 
@@ -89,7 +100,7 @@ class QuickSketchNet(private val cards: List<Card>) : TableGame<ScribbleData>() 
         val view = table(state, title = text("$name rajzol", "$name is drawing")).copy(seconds = state.data.seconds)
         val sheet = state.sheets[state.turn.id].orEmpty()
         return if (viewer == state.turn.id) {
-            view.copy(secret = listOf(card(state)), task = Task.Draw(sheet, state.data.lines, live = true))
+            view.copy(secret = listOf(card(state)), task = Task.Draw(sheet, state.data.lines, live = true, air = air))
         } else {
             view.copy(drawing = Drawing(sheet))
         }

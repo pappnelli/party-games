@@ -42,6 +42,8 @@ android {
             }
         }
     }
+    // Compressed in the file that is handed around; the hand tracking library alone is 14 MB.
+    packaging { jniLibs { useLegacyPackaging = true } }
     testOptions {
         unitTests {
             isIncludeAndroidResources = true
@@ -56,6 +58,8 @@ android {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
+            // Phones only: the hand tracking libraries are large, and nobody parties on an x86 emulator.
+            ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
             signingConfig = signingConfigs.findByName("release")
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
@@ -84,7 +88,12 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel)
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.compose.runtime)
+    implementation(libs.compose.foundation)
+    implementation(libs.compose.material3)
     implementation(libs.play.code.scanner)
+    implementation(libs.androidx.camera.camera2)
+    implementation(libs.androidx.camera.lifecycle)
+    implementation(libs.mediapipe.tasks.vision)
     testImplementation(libs.junit)
     testImplementation(libs.robolectric)
     testImplementation(libs.roborazzi)

@@ -15,6 +15,7 @@ private fun Technique.title(play: Play<*, *>): String = when (this) {
     Technique.DRAW -> play.t("🎨 Rajzold le!", "🎨 Draw it!")
     Technique.MIME -> play.t("🙆 Mutogasd el!", "🙆 Mime it!")
     Technique.DESCRIBE -> play.t("🗣 Írd körül!", "🗣 Describe it!")
+    Technique.AIR -> play.t("✨ Rajzold a levegőbe!", "✨ Draw it in the air!")
 }
 
 @Composable
@@ -46,6 +47,14 @@ internal fun SketchScreen(play: Play<SketchAction, SketchState>) {
                 } else {
                     Headline(play.t("Lejárt az idő!", "Time is up!"))
                     BilingualCard(view.players, play.language) { card.text[it] }
+                }
+                if (view.technique == Technique.AIR) {
+                    val draw: ((Stroke, Boolean) -> Unit)? = if (view.phase == SketchPhase.PERFORM) {
+                        { stroke, _ -> play.send(SketchAction.Draw(stroke)) }
+                    } else {
+                        null
+                    }
+                    AirSheet(view.strokes, performer.language, onStroke = draw)
                 }
                 if (view.technique == Technique.DRAW) {
                     view.linesLeft?.let { Note("✏️ $it") }

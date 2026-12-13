@@ -24,7 +24,7 @@ object SketchRules {
 }
 
 /** How the word has to be shown. */
-enum class Technique { DRAW, MIME, DESCRIBE }
+enum class Technique { DRAW, MIME, DESCRIBE, AIR }
 
 enum class SketchPhase { PASS, SECRET, PERFORM, JUDGE }
 
@@ -63,24 +63,32 @@ sealed interface SketchAction {
 
 /**
  * Quick doodles (a few lines, a few seconds, everyone for themselves) and, with [teams],
- * an Activity-like game where the word is drawn, mimed or described for your own team.
+ * an Activity-like game where the word is drawn, mimed or described for your own team. With [air] the
+ * word is drawn in front of the camera, without a line limit.
  */
-class Sketch(private val cards: List<Card>, private val teams: Boolean) :
+class Sketch(private val cards: List<Card>, private val teams: Boolean, private val air: Boolean = false) :
     GameDefinition<SketchState, SketchAction, SketchState> {
     override val meta = GameMeta(
-        id = if (teams) "activity" else "quick-sketch",
+        id = when {
+            air -> "air-draw"
+            teams -> "activity"
+            else -> "quick-sketch"
+        },
         minPlayers = if (teams) 4 else 2,
         maxPlayers = 20,
     )
 
+    private val slow = teams || air
+
     override val rules = RuleSchema(
-        listOf(
+        listOfNotNull(
             RuleSetting.Choice(
                 SketchRules.SECONDS,
-                if (teams) listOf(30, 60, 90) else listOf(10, 20, 30),
-                default = if (teams) 60 else 10,
+                if (slow) listOf(30, 60, 90) else listOf(10, 20, 30),
+                default = if (slow) 60 else 10,
             ),
-            RuleSetting.Choice(SketchRules.LINES, listOf(0, 3, 5, 8), default = if (teams) 0 else 5),
+            RuleSetting.Choice(SketchRules.LINES, listOf(0, 3, 5, 8), default = if (teams) 0 else 5)
+                .takeUnless { air },
             RuleSetting.Choice(SketchRules.ROUNDS, listOf(1, 2, 3), default = 2),
         ),
     )
@@ -93,14 +101,17 @@ class Sketch(private val cards: List<Card>, private val teams: Boolean) :
             technique = technique(context.random),
             teams = teams,
             seconds = context.rules.number(SketchRules.SECONDS),
-            lines = context.rules.number(SketchRules.LINES),
+            lines = if (air) 0 else context.rules.number(SketchRules.LINES),
             totalTurns = context.players.size * context.rules.number(SketchRules.ROUNDS),
             finished = deck.isEmpty(),
         )
     }
 
-    private fun technique(random: kotlin.random.Random) =
-        if (teams) Technique.entries.random(random) else Technique.DRAW
+    private fun technique(random: kotlin.random.Random) = when {
+        air -> Technique.AIR
+        teams -> listOf(Technique.DRAW, Technique.MIME, Technique.DESCRIBE).random(random)
+        else -> Technique.DRAW
+    }
 
     // A flat table of "this action in this phase"; splitting it would only hide the rules.
     @Suppress("CyclomaticComplexMethod")

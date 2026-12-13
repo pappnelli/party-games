@@ -82,7 +82,7 @@ private val NetOptionLabels = mapOf(
 
 /** These hinge on players typing the same words. */
 private val LanguageSensitive =
-    setOf("out-of-context", "just-one", "herd", "country-city", "doodle-duel", "telephone", "quick-sketch")
+    setOf("out-of-context", "just-one", "herd", "country-city", "doodle-duel", "telephone", "quick-sketch", "air-draw")
 
 /** House rules of the online variants are stored apart from the single-phone ones. */
 private fun key(game: String) = "net:$game"

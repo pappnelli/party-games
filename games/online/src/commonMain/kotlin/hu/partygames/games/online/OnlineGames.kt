@@ -116,6 +116,7 @@ private val Drawings = listOf(
     game("doodle-duel", "Firkapárbaj", "Doodle Duel") { table(DoodleDuel(it("quick-sketch"))) },
     game("telephone", "Rajztelefon", "Sketch Telephone") { table(Telephone()) },
     game("quick-sketch", "Gyorsfirka", "Quick Sketch") { table(QuickSketchNet(it("quick-sketch"))) },
+    game("air-draw", "Légrajz", "Air Drawing") { table(QuickSketchNet(it("activity"), air = true)) },
     game("fake-artist", "Hamis művész", "Fake Artist") { table(FakeArtistNet(it("fake-artist"))) },
 )
 
