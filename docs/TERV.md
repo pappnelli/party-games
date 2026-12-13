@@ -772,7 +772,7 @@ Három részben: **3a** ✅ rajzos játékok (vászon-szinkron, visszajátszás,
 - Egy éjszaka, Árulók (küldetés-mód = Szabotőrök/Avalon, törvény-mód), Összhang, Kontextus nélkül, Bajnokság, Sörpong/flip cup kísérő.
 
 ### 4. fázis – Kártyaasztal és tábla
-Három részben: **4a** ✅ kártyaasztal titkos kezekkel (Harmincegy, Makaó, Elnök) · **4b** kísérő mód fizikai lapokhoz (pontozó + szabálytár, Römi/Kanaszta) és Bulitábla táblaszerkesztővel · **4c** pakli-szerkesztő QR-os megosztással (paklik és házi szabálykészletek).
+Három részben: **4a** ✅ kártyaasztal titkos kezekkel (Harmincegy, Makaó, Elnök) · **4b** ✅ kísérő mód fizikai lapokhoz (pontozó + szabálytár, Römi/Kanaszta) és Bulitábla táblaszerkesztővel · **4c** pakli-szerkesztő QR-os megosztással (paklik és házi szabálykészletek).
 - Kártyaasztal-motor (titkos kezek, magyar + francia kártya).
 - Harmincegy, Makaó, Elnök, Römi kísérő mód.
 - Bulitábla (meta-játék, táblaszerkesztő).

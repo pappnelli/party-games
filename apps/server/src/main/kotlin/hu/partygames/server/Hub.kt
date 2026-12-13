@@ -19,6 +19,8 @@ private const val MAX_NAME = 20
 private const val CODE_LENGTH = 4
 private const val MAX_FACTS = 8
 private const val MAX_FACT = 40
+private const val MAX_TEXTS = 16
+private const val MAX_TEXT = 5000
 
 /** No vowels and no look-alikes, so a code is easy to read out and spells nothing. */
 private const val CODE_LETTERS = "BCDFGHJKLMNPQRSTVWXZ"
@@ -201,7 +203,8 @@ class Hub(private val games: List<NetGame<*, *, *>>, private val now: () -> Long
 
             else -> {
                 val facts = room.facts.filterKeys { id -> players.any { it.id == id } }
-                val match = Match(game, players, message.profile, message.rules, facts, now)
+                val texts = message.texts.entries.take(MAX_TEXTS).associate { it.key to it.value.take(MAX_TEXT) }
+                val match = Match(game, players, message.profile, message.rules, facts, now, texts = texts)
                 if (match.playable) room.match = match
                 if (match.playable) null else NetError.NO_CARDS
             }

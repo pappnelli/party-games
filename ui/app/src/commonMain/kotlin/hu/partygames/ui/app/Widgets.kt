@@ -78,7 +78,10 @@ internal fun otherLanguages(players: List<Player>, main: Language): List<Languag
 /** A short shared text on one line: the main language first, then the others. */
 @Composable
 internal fun shared(players: List<Player>, main: Language, text: (Language) -> String): String =
-    (listOf(main) + otherLanguages(players, main)).map(text).distinct().joinToString(" / ")
+    (listOf(main) + otherLanguages(players, main)).map(text).distinct().let { texts ->
+        // Several lines in one language must not run into the next language.
+        texts.joinToString(if (texts.any { '\n' in it }) "\n\n" else " / ")
+    }
 
 /** Big text in the main language, with the group's other languages below. */
 @Composable
@@ -91,9 +94,10 @@ internal fun BilingualCard(players: List<Player>, main: Language, text: (Languag
             textAlign = TextAlign.Center,
             modifier = Modifier.fillMaxWidth(),
         )
-        others.forEach { language ->
+        // What a player typed is the same in every language and is shown once.
+        others.map(text).distinct().filterNot { it == text(main) }.forEach { other ->
             Text(
-                text(language),
+                other,
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = TextAlign.Center,

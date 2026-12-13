@@ -6,6 +6,7 @@ import hu.partygames.core.content.Decks
 import hu.partygames.core.model.Language
 import hu.partygames.ui.app.AppController
 import hu.partygames.ui.app.PartyApp
+import hu.partygames.ui.app.PlayerDraft
 import hu.partygames.ui.app.Screen
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -35,13 +36,28 @@ class ScreenshotTest {
     @Test
     fun joining() = capture("online") { goTo(Screen.ONLINE) }
 
+    /** The screens of games that only exist on one phone or are new in it, tall enough to show everything. */
+    @Test
+    @Config(qualifiers = "w411dp-h1600dp-xhdpi")
+    fun startedGames() {
+        listOf("rummy", "canasta", "party-board").forEach { id ->
+            capture("playing-$id") {
+                drafts.clear()
+                drafts.addAll(listOf("Anna", "Béla", "Cili", "Dani").map { PlayerDraft(it, Language.HU) })
+                adultsConfirmed = true
+                choose(games.first { it.id == id })
+                startGame()
+            }
+        }
+    }
+
     @Test
     fun everyGameSetsUp() {
         val names = listOf("Anna", "Béla", "Cili", "Dani", "Emma")
         controller().games.forEach { entry ->
             capture("setup-${entry.id}") {
                 drafts.clear()
-                drafts.addAll(names.map { hu.partygames.ui.app.PlayerDraft(it, Language.HU) })
+                drafts.addAll(names.map { PlayerDraft(it, Language.HU) })
                 choose(entry)
                 goTo(Screen.GAME_SETUP)
             }

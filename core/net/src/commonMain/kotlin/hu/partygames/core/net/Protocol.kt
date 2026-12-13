@@ -48,8 +48,13 @@ sealed interface ClientMessage {
 
     @Serializable
     @SerialName("start")
-    data class Start(val game: String, val profile: PartyProfile, val rules: Map<String, Int> = emptyMap()) :
-        ClientMessage
+    data class Start(
+        val game: String,
+        val profile: PartyProfile,
+        val rules: Map<String, Int> = emptyMap(),
+        /** Rules written in the host's own words, such as an own board. */
+        val texts: Map<String, String> = emptyMap(),
+    ) : ClientMessage
 
     @Serializable
     @SerialName("act")

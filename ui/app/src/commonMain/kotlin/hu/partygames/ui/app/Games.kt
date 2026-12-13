@@ -25,6 +25,8 @@ enum class GameFamily(val title: LocalizedText, val color: Color) {
     MUSIC(LocalizedText("Zenés", "Music"), FamilyColors.quick),
     SOCIAL(LocalizedText("Ismerkedős", "Getting to know"), FamilyColors.hiddenRole),
     CARDS(LocalizedText("Kártyás", "Card games"), FamilyColors.cards),
+    BOARD(LocalizedText("Tábla", "Board"), FamilyColors.quick),
+    COMPANION(LocalizedText("Kísérő fizikai lapokhoz", "Companion for real cards"), FamilyColors.cards),
 }
 
 /** How a house rule is shown in the editor. */

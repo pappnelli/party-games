@@ -69,6 +69,7 @@ private fun Choices(seats: Seats) {
     view.title?.let { title -> BilingualCard(view.players, seats.language) { title[it] } }
     view.info?.let { info -> Note(shared(view.players, seats.language) { info[it] }) }
     view.status?.let { status -> Note(shared(view.players, seats.language) { status[it] }) }
+    BoardTrack(view.track, seats.bigScreen)
     // With nobody to wait for, anybody at the screen may tap.
     seats.mine.firstOrNull { view.resting || it.id in view.expected }?.let { player ->
         view.choices.forEachIndexed { index, choice ->
@@ -156,6 +157,7 @@ private fun Common(seats: Seats) {
     view.status?.let { status -> Note(shared(players, seats.language) { status[it] }) }
     view.grid?.let { ColourBoard(it) }
     CardRow(view.cards, seats.language)
+    BoardTrack(view.track, seats.bigScreen)
     view.seconds?.let { Countdown(it, view.step) {} }
     Shown(seats)
     if (view.chain.isNotEmpty() && !seats.bigScreen) SaveChain(view.chain, seats.language)

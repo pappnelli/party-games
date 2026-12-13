@@ -1,0 +1,31 @@
+# Dare cards of the party board.
+- {id: board-0001, spice: 0, intimacy: 1, text: {hu: "Mondj három dolgot, amit a bal oldali szomszédodban kedvelsz!", en: "Say three things you like about the person on your left!"}}
+- {id: board-0002, spice: 0, intimacy: 0, text: {hu: "Utánozz valakit a társaságból, amíg ki nem találják!", en: "Imitate somebody here until they guess who!"}}
+- {id: board-0003, spice: 0, intimacy: 0, text: {hu: "Mondj egy szóviccet! Ha senki nem nevet, igyál.", en: "Tell a pun! Drink if nobody laughs."}}
+- {id: board-0004, spice: 0, intimacy: 0, text: {hu: "Énekeld el a kedvenc refréned!", en: "Sing your favourite chorus!"}}
+- {id: board-0005, spice: 0, intimacy: 1, text: {hu: "Mesélj el egy emléket a legcikibb nyaralásodról!", en: "Tell a story from your worst holiday!"}}
+- {id: board-0006, spice: 0, intimacy: 0, text: {hu: "Tarts 10 másodpercig komoly arcot, miközben a többiek nevettetnek!", en: "Keep a straight face for 10 seconds while the others try to make you laugh!"}}
+- {id: board-0007, spice: 0, intimacy: 0, text: {hu: "Mutasd be a legrosszabb táncmozdulatodat!", en: "Show your worst dance move!"}}
+- {id: board-0008, spice: 0, intimacy: 0, text: {hu: "Sorolj fel 5 sajtfajtát 10 másodperc alatt!", en: "Name five kinds of cheese in ten seconds!"}}
+- {id: board-0009, spice: 0, intimacy: 0, text: {hu: "Beszélj a következő körödig tájszólásban vagy vicces akcentussal!", en: "Speak with a funny accent until your next turn!"}}
+- {id: board-0010, spice: 0, intimacy: 0, text: {hu: "Adj bókot a veled szemben ülőnek!", en: "Pay a compliment to the person opposite you!"}}
+- {id: board-0011, spice: 0, intimacy: 1, text: {hu: "Mondd el, mi volt az első benyomásod a jobb oldali szomszédodról!", en: "Say what your first impression of the person on your right was!"}}
+- {id: board-0012, spice: 0, intimacy: 0, text: {hu: "Állj fél lábon, amíg újra te jössz!", en: "Stand on one leg until it is your turn again!"}}
+- {id: board-0013, spice: 0, intimacy: 0, text: {hu: "Rajzold le a levegőbe az egyik játékost; a többiek találják ki, ki az!", en: "Draw one of the players in the air; the others guess who!"}}
+- {id: board-0014, spice: 0, intimacy: 0, text: {hu: "Mondd ki gyorsan háromszor: „Sárga bögre, görbe bögre”!", en: "Say \"red lorry, yellow lorry\" three times fast!"}}
+- {id: board-0015, spice: 0, intimacy: 1, text: {hu: "Mesélj el egy titkos tehetségedet, és mutasd be!", en: "Tell us a hidden talent and show it!"}}
+- {id: board-0016, spice: 0, intimacy: 0, text: {hu: "Válassz valakit, aki veled együtt iszik, amíg a játék tart!", en: "Pick a drinking buddy who drinks whenever you do!"}}
+- {id: board-0017, spice: 1, intimacy: 1, text: {hu: "Mondd el a legutóbbi keresésedet a telefonodon!", en: "Tell us the last thing you searched for on your phone!"}}
+- {id: board-0018, spice: 1, intimacy: 1, text: {hu: "Ki a legjobb megjelenésű ma este? Indokold meg!", en: "Who looks best tonight? Explain!"}}
+- {id: board-0019, spice: 1, intimacy: 1, text: {hu: "Mesélj a legrosszabb randidról!", en: "Tell us about your worst date!"}}
+- {id: board-0020, spice: 1, intimacy: 1, text: {hu: "Küldj egy szívet az utolsó embernek, akinek írtál!", en: "Send a heart to the last person you texted!"}}
+- {id: board-0021, spice: 0, intimacy: 1, text: {hu: "Mutasd meg a legrégebbi fotót a telefonodról!", en: "Show the oldest photo on your phone!"}}
+- {id: board-0022, spice: 1, intimacy: 2, text: {hu: "Mondj egy dolgot, amit még soha senkinek nem mondtál el!", en: "Tell us something you have never told anybody!"}}
+- {id: board-0023, spice: 0, intimacy: 0, text: {hu: "Csinálj 5 guggolást, miközben a neved betűzöd!", en: "Do five squats while spelling your name!"}}
+- {id: board-0024, spice: 1, intimacy: 0, text: {hu: "Mutasd be, hogyan flörtölsz!", en: "Show us how you flirt!"}}
+- {id: board-0025, spice: 0, intimacy: 0, text: {hu: "Mondj három állatot a neved kezdőbetűjével!", en: "Name three animals starting with your initial!"}}
+- {id: board-0026, spice: 0, intimacy: 0, text: {hu: "Legyél te a pincér: tölts mindenkinek!", en: "You are the waiter: pour for everyone!"}}
+- {id: board-0027, spice: 0, intimacy: 1, text: {hu: "Meséld el a legkínosabb telefonhívásodat!", en: "Tell us about your most awkward phone call!"}}
+- {id: board-0028, spice: 0, intimacy: 0, text: {hu: "Cserélj helyet azzal, akit a többiek választanak!", en: "Swap seats with whoever the others choose!"}}
+- {id: board-0029, spice: 0, intimacy: 2, text: {hu: "Mondj egy dolgot, amit irigyelsz valakitől az asztalnál!", en: "Say something you envy about somebody at the table!"}}
+- {id: board-0030, spice: 0, intimacy: 0, text: {hu: "Adj elő egy 10 másodperces reklámot a poharadról!", en: "Perform a ten-second advert for your glass!"}}

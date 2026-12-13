@@ -77,6 +77,10 @@ data class ColourGrid(
 @Serializable
 data class Face(val label: LocalizedText, val tint: Int = 0, val move: String? = null)
 
+/** A square of a board game; [pawns] are the initials of those standing on it. */
+@Serializable
+data class Square(val icon: String, val pawns: String = "", val current: Boolean = false)
+
 /** A link of a finished chain: a sentence, or else a drawing. */
 @Serializable
 data class ChainLink(val sentence: String? = null, val art: List<Ink> = emptyList())
@@ -111,6 +115,8 @@ data class TableView(
     /** Only ever filled in the view of the player who holds these cards. */
     val hand: List<Face> = emptyList(),
     val drawing: Drawing? = null,
+    /** A board game's squares from start to finish. */
+    val track: List<Square> = emptyList(),
     /** A whole chain, once all of it has been shown, for saving. */
     val chain: List<ChainLink> = emptyList(),
     /** A countdown to show; at zero the screen sends what it has. */

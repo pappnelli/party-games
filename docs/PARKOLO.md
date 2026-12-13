@@ -71,6 +71,12 @@
 | Elnök: forradalom és egyéb változatok | 4+ | Most az alapjáték fut, lapcserével |
 | Kártyák rajzolt képe és lapmozgás-animáció | 4+ | Most felirat (szín + érték) a lapokon |
 | Kártyajátékok egy telefonon, körbeadva | 4+ | A terv szerint TV vagy több telefon kell hozzájuk; fizikai lapokhoz a 4b kísérő módja jön |
+| Kísérő pontozó (Römi, Kanaszta, Makaó, Elnök, Harmincegy) kipróbálása valódi asztalnál | 4b (ellenőrizendő) | Automata teszt és képernyőfotó készült róla; a szabályszövegeket érdemes átolvasni, mert házanként eltérnek |
+| Bulitábla kipróbálása valódi társasággal, telefonon és TV-n | 4b (ellenőrizendő) | Böngészőben két robotjátékossal ment; az egytelefonos módot csak képernyőfotó ellenőrizte |
+| Bulitábla: további mini-játékok (Bomba, Poénpárbaj, rajzosak) | 4+ | Most 9 mini-játékot indít; a Poénpárbaj más motoron fut, a Bombának nincs többeszközös változata |
+| Bulitábla: saját tábla megosztása QR-kóddal, több elmentett tábla | 4c | Most egy saját táblát ment a telefon (egytelefonos és online külön) |
+| Bulitábla: rajzolt, kígyózó pálya és dobás-animáció | 4+ | Most emojis mezősor, a dobás szövegesen jelenik meg |
+| Párbaj kísérő mód (szerepek + életerő) | 5 | A digitális Párbajjal együtt |
 | Nyilvánosan megosztható közösségi paklik | 4+ | Moderálás és jelentés kell hozzá |
 | „Támogasd a fejlesztést" link | később | Az app ingyenes marad |
 

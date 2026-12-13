@@ -3,6 +3,7 @@ package hu.partygames.ui.app
 import androidx.compose.runtime.Composable
 import hu.partygames.core.content.Card
 import hu.partygames.core.net.deviceNow
+import hu.partygames.games.online.table.BoardRules
 import hu.partygames.games.online.table.CountryCity
 import hu.partygames.games.online.table.CupNight
 import hu.partygames.games.online.table.CupRules
@@ -12,6 +13,7 @@ import hu.partygames.games.online.table.KnowMe
 import hu.partygames.games.online.table.NightRules
 import hu.partygames.games.online.table.OneNight
 import hu.partygames.games.online.table.OutOfContext
+import hu.partygames.games.online.table.PartyBoard
 import hu.partygames.games.online.table.RedFlags
 import hu.partygames.games.online.table.ShadeRules
 import hu.partygames.games.online.table.Shades
@@ -21,9 +23,25 @@ import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.TenBut
 import hu.partygames.games.online.table.TenRules
 import hu.partygames.games.online.table.Tournament
+import hu.partygames.games.online.table.miniGames
 
 /** Games that also work on one phone handed around. */
 internal fun passAroundGames(deck: (String) -> List<Card>) = guessingGames(deck) + writtenGames(deck)
+
+/** The board game; it starts rounds of other games on its own. */
+internal fun boardGames(deck: (String) -> List<Card>) = listOf(
+    GameEntry(
+        PartyBoard(deck("board"), miniGames(deck)),
+        GameFamily.BOARD,
+        text("Bulitábla", "Party Board"),
+        text("Dobj, lépj, teljesíts, és közben mini-játékok!", "Roll, move, do the dare, with mini games on the way!"),
+        mapOf(
+            BoardRules.LENGTH to RuleText(text("A tábla hossza (mező)", "Board length (squares)")),
+            BoardRules.GAMES to RuleText(text("Mini-játékok a táblán", "Mini games on the board")),
+            BoardRules.BOARD to RuleText(text("Saját tábla", "Your own board")),
+        ),
+    ) { OnePhoneTable(it) },
+)
 
 private fun guessingGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
@@ -128,7 +146,7 @@ private fun OnePhoneTable(play: Play<TableAction, TableView>) {
     )
     GameFrame(
         play = play,
-        title = "${view.round}/${view.totalRounds}",
+        title = if (view.totalRounds > 1) "${view.round}/${view.totalRounds}" else "🎲",
         end = TableAction.End,
         actions = { TableButtons(view, play::t, play.send) {} },
     ) {

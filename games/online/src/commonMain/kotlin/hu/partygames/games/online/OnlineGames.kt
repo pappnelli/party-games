@@ -27,6 +27,7 @@ import hu.partygames.games.online.table.MostLikelyNet
 import hu.partygames.games.online.table.NeverNet
 import hu.partygames.games.online.table.OneNight
 import hu.partygames.games.online.table.OutOfContext
+import hu.partygames.games.online.table.PartyBoard
 import hu.partygames.games.online.table.President
 import hu.partygames.games.online.table.ProvocateurNet
 import hu.partygames.games.online.table.QuickSketchNet
@@ -49,6 +50,7 @@ import hu.partygames.games.online.table.TraitorsQuest
 import hu.partygames.games.online.table.TwoTruthsNet
 import hu.partygames.games.online.table.WhoSaidNet
 import hu.partygames.games.online.table.actor
+import hu.partygames.games.online.table.miniGames
 
 private typealias Decks = (String) -> List<Card>
 
@@ -135,6 +137,14 @@ private val CardTableGames = listOf(
     game("president", "Elnök", "President") { table(President()) },
 )
 
+private val BoardGames = listOf(
+    game("party-board", "Bulitábla", "Party Board") {
+        NetGame(PartyBoard(it("board"), miniGames(it)), TableAction.serializer(), TableView.serializer()) { a ->
+            a.actor
+        }
+    },
+)
+
 /** The groups the lobby lists them in. */
 val OnlineGroups: List<Pair<LocalizedText, List<OnlineGame>>> = listOf(
     LocalizedText("Írj és szavazz", "Write and vote") to WriteAndVote,
@@ -142,6 +152,7 @@ val OnlineGroups: List<Pair<LocalizedText, List<OnlineGame>>> = listOf(
     LocalizedText("Szavazós", "Voting") to Voting,
     LocalizedText("Rejtett szerep", "Hidden roles") to Roles,
     LocalizedText("Rajzos", "Drawing") to Drawings,
+    LocalizedText("Tábla", "Board") to BoardGames,
     LocalizedText("Kártyaasztal", "Card table") to CardTableGames,
     LocalizedText("Ivós klasszikusok", "Drinking classics") to Drinking,
     LocalizedText("Ismerkedős és ügyességi", "Icebreakers and reflexes") to Others,

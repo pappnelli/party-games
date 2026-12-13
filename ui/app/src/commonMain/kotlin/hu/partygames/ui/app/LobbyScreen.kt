@@ -35,6 +35,7 @@ import hu.partygames.core.net.joinLink
 import hu.partygames.games.online.OnlineCatalog
 import hu.partygames.games.online.OnlineGame
 import hu.partygames.games.online.OnlineGroups
+import hu.partygames.games.online.table.BoardRules
 import hu.partygames.games.online.table.QuizRules
 import hu.partygames.games.online.table.ShadeRules
 import hu.partygames.ui.designsystem.BigButton
@@ -53,6 +54,9 @@ private val NetRuleLabels = mapOf(
     "bus" to LocalizedText("Busz hossza", "Bus length"),
     "final" to LocalizedText("Döntő a végén", "A final at the end"),
     "narrated" to LocalizedText("A telefon / TV narrál", "The phone / TV narrates"),
+    BoardRules.LENGTH to LocalizedText("A tábla hossza (mező)", "Board length (squares)"),
+    BoardRules.GAMES to LocalizedText("Mini-játékok a táblán", "Mini games on the board"),
+    BoardRules.BOARD to LocalizedText("Saját tábla", "Your own board"),
     "lives" to LocalizedText("Életek", "Lives"),
     "cards" to LocalizedText("Pakli", "Deck"),
     "call" to LocalizedText("Kötelező a Makaó!", "\"Makaó!\" must be called"),
@@ -97,7 +101,8 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
                 val game = OnlineCatalog.first { it.id == id }
                 BigButton("${t("Indítás", "Start")}: ${game.name[language]}", onClick = {
                     val rules = controller.houseRules.numbersOf(key(id))
-                    online.client.send(ClientMessage.Start(id, controller.profile, rules))
+                    val texts = controller.houseRules.textsOf(key(id))
+                    online.client.send(ClientMessage.Start(id, controller.profile, rules, texts))
                 })
             }
             TextButton(onClick = { online.leave() }) { Text(t("Kilépés a szobából", "Leave the room")) }
@@ -203,6 +208,10 @@ private fun RuleChips(controller: AppController, game: String, setting: RuleSett
     val rules = controller.houseRules
     val label = NetRuleLabels[setting.key]?.get(language) ?: setting.key
     val value = rules.value(key(game), setting)
+    if (setting.key == BoardRules.BOARD) {
+        BoardEditor(rules.text(key(game), setting.key), language) { rules.setText(key(game), setting.key, it) }
+        return
+    }
     when (setting) {
         is RuleSetting.Toggle -> FilterChip(
             selected = value != 0,

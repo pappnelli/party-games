@@ -26,6 +26,7 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.ProfilePreset
+import hu.partygames.games.online.table.BoardRules
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.SectionCard
@@ -210,6 +211,11 @@ private fun RuleEditor(controller: AppController, setting: RuleSetting) {
     val label = info?.label?.get(language) ?: setting.key
     // Rules with their own wording are long (13 playing cards), so they open on tap.
     var open by remember(id, setting.key) { mutableStateOf(false) }
+    // A rule that is nothing but words, such as the group's own rule, is just a text field.
+    if (setting is RuleSetting.Choice && setting.allowsText && setting.options.size == 1) {
+        WrittenRule(rules.text(id, setting.key), label, setting.key, language) { rules.setText(id, setting.key, it) }
+        return
+    }
     val foldable = setting is RuleSetting.Choice && setting.allowsText
     SectionCard(onClick = if (foldable && !open) ({ open = true }) else null) {
         if (foldable && !open) {
@@ -250,6 +256,20 @@ private fun RuleEditor(controller: AppController, setting: RuleSetting) {
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun WrittenRule(value: String, label: String, key: String, language: Language, onChange: (String) -> Unit) {
+    if (key == BoardRules.BOARD) {
+        BoardEditor(value, language, onChange)
+    } else {
+        OutlinedTextField(
+            value = value,
+            onValueChange = { onChange(it.take(120)) },
+            label = { Text(label) },
+            modifier = Modifier.fillMaxWidth(),
+        )
     }
 }
 
