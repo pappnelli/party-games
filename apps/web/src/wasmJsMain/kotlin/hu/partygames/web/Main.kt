@@ -32,8 +32,13 @@ private fun store(key: String, value: String): Unit = js("window.localStorage.se
 private fun download(url: String, name: String): Unit =
     js("{ const a = document.createElement('a'); a.href = url; a.download = name; a.click(); }")
 
-/** The one thing of a phone a browser needs: saving a file. */
+// Browsers only offer a clipboard to secure pages.
+private fun copy(text: String): Unit = js("{ if (navigator.clipboard) navigator.clipboard.writeText(text); }")
+
+/** What a browser can do of a phone's jobs: saving a file and copying a text. */
 private object WebPlatform : PartyPlatform {
+    override fun shareText(text: String) = copy(text)
+
     override fun shareFile(bytes: ByteArray, name: String, mime: String) =
         download("data:$mime;base64,${Base64.encode(bytes)}", name)
 }

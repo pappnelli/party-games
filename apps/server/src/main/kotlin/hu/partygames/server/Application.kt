@@ -1,9 +1,11 @@
 package hu.partygames.server
 
 import hu.partygames.core.content.Decks
+import hu.partygames.core.content.withOwn
 import hu.partygames.core.net.ClientMessage
 import hu.partygames.core.net.NetJson
 import hu.partygames.core.net.ServerMessage
+import hu.partygames.games.online.OnlineCatalog
 import hu.partygames.games.online.onlineGames
 import io.ktor.http.CacheControl
 import io.ktor.http.ContentType
@@ -35,7 +37,8 @@ import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.launch
 import kotlinx.serialization.SerializationException
 
-private const val MAX_FRAME = 4096L * 2
+// Starting a game may carry the host's own cards.
+private const val MAX_FRAME = 512L * 1024
 private const val BACKLOG = 64
 private const val YEAR_SECONDS = 365 * 24 * 60 * 60
 
@@ -43,11 +46,17 @@ internal fun bundledDeck(name: String) = Decks.parse(
     requireNotNull(Hub::class.java.getResource("/decks/$name.json")) { "Missing deck: $name" }.readText(),
 )
 
+/** The hub with every game, able to mix a host's own cards into the bundled decks. */
+internal fun partyHub() = Hub(onlineGames(::bundledDeck)) { id, packs ->
+    OnlineCatalog.firstOrNull { it.id == id }?.create { name -> bundledDeck(name).withOwn(name, packs) }
+}
+
 /**
  * @param web folder of the built browser client; without it only the app can join.
  * @param proxied whether a hosting provider's proxy sits in front and tells who the client is.
  */
-fun Application.partyServer(hub: Hub = Hub(onlineGames(::bundledDeck)), web: File? = null, proxied: Boolean = false) {
+
+fun Application.partyServer(hub: Hub = partyHub(), web: File? = null, proxied: Boolean = false) {
     intercept(ApplicationCallPipeline.Plugins) {
         call.response.headers.append("X-Content-Type-Options", "nosniff")
         call.response.headers.append("X-Frame-Options", "DENY")

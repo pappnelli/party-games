@@ -1,11 +1,13 @@
 package hu.partygames.ui.app
 
 import androidx.compose.runtime.Stable
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.withOwn
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.PartyProfile
@@ -15,7 +17,7 @@ import hu.partygames.core.model.SavedPlayer
 import hu.partygames.core.model.SavedSetup
 import kotlin.random.Random
 
-enum class Screen { HOME, PARTY, GAME_SETUP, PLAYING, RESULTS, AWARDS, CHAOS, MIX, ONLINE }
+enum class Screen { HOME, PARTY, GAME_SETUP, PLAYING, RESULTS, AWARDS, CHAOS, MIX, ONLINE, DECKS }
 
 data class PlayerDraft(
     val name: String = "",
@@ -29,7 +31,15 @@ data class PlayerDraft(
 // The one place where navigation happens; its pieces live in HouseRules, Chaos and Evening.
 @Suppress("TooManyFunctions")
 class AppController(deviceLanguage: Language, private val deck: (String) -> List<Card>) {
-    val games = gameCatalog(deck)
+    val library = Library()
+
+    // The built-in decks are read once; the games are rebuilt when the group's own cards change.
+    private val builtIn = mutableMapOf<String, List<Card>>()
+    private val catalog = derivedStateOf {
+        val packs = library.packs.toList()
+        gameCatalog { name -> builtIn.getOrPut(name) { deck(name) }.withOwn(name, packs) }
+    }
+    val games: List<GameEntry<*, *, *>> get() = catalog.value
 
     var game by mutableStateOf(games.first())
         private set
@@ -76,6 +86,8 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         serverAddress = online.address,
         onlineSeats = online.seats.map { SavedPlayer(it.name, it.language, it.facts) },
         ownChaos = chaos.own.toList(),
+        packs = library.packs.toList(),
+        ruleSets = library.ruleSets.toList(),
     )
 
     fun restore(saved: SavedSetup) {
@@ -92,6 +104,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         }
         chaos.own.clear()
         chaos.own.addAll(saved.ownChaos)
+        library.load(saved.packs, saved.ruleSets)
         if (saved.players.size >= 2) {
             drafts.clear()
             drafts.addAll(saved.players.map { PlayerDraft(it.name, it.language) })
@@ -134,6 +147,9 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
 
             screen == Screen.HOME -> return false
 
+            // The pack editor is a page on top of the own decks.
+            screen == Screen.DECKS && library.closeEditor() -> Screen.DECKS
+
             screen == Screen.GAME_SETUP -> Screen.PARTY
 
             screen == Screen.PLAYING || screen == Screen.RESULTS -> Screen.GAME_SETUP
@@ -148,6 +164,8 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     /** Plays with the saved house rules; a party mix also picks the shortest game length. */
     fun startGame() {
         val rules = houseRules.numbersOf(game.id) + if (evening.mixing) shortest(game) else emptyMap()
+        // The entry chosen earlier may hold the decks of before the last edit.
+        game = games.first { it.id == game.id }
         val started = game.start(players, profile, rules, houseRules.textsOf(game.id), Random.nextLong())
         if (started.finished) {
             noCards = true

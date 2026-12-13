@@ -20,6 +20,8 @@ data class SavedSetup(
     val bilingual: Boolean = true,
     val serverAddress: String = "",
     val onlineSeats: List<SavedPlayer> = emptyList(),
+    val packs: List<OwnPack> = emptyList(),
+    val ruleSets: List<RuleBundle> = emptyList(),
 ) {
     fun encode(): String = json.encodeToString(serializer(), this)
 

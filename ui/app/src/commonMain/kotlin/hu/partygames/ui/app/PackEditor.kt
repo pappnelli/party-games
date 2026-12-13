@@ -1,0 +1,111 @@
+package hu.partygames.ui.app
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import hu.partygames.core.content.EditableDeck
+import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.editableDeck
+import hu.partygames.core.model.OwnCard
+import hu.partygames.core.model.OwnPack
+import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.PartyScreen
+import hu.partygames.ui.designsystem.SectionCard
+
+/** Name, cards and the "only these" switch of one pack. */
+@Composable
+internal fun PackEditor(controller: AppController, pack: OwnPack) {
+    val language = controller.language
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    val library = controller.library
+    val deck = editableDeck(pack.deck) ?: EditableDeck(pack.deck, LocalizedText(pack.deck, pack.deck))
+
+    PartyScreen(
+        title = deck.title[language],
+        bottomBar = {
+            BigButton(t("Kész", "Done"), onClick = { library.editing = null })
+            TextButton(onClick = { library.delete(pack.id) }) { Text(t("Pakli törlése", "Delete this deck")) }
+        },
+    ) {
+        OutlinedTextField(
+            value = pack.name,
+            onValueChange = { library.update(pack.copy(name = it.take(OwnPack.MAX_NAME))) },
+            label = { Text(t("A pakli neve", "Name of the deck")) },
+            singleLine = true,
+            modifier = Modifier.fillMaxWidth(),
+        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            val label = t(
+                "Csak ezekkel játsszunk (legalább ${deck.enough} lap kell)",
+                "Play with these only (needs at least ${deck.enough} cards)",
+            )
+            Text(label, Modifier.weight(1f))
+            Switch(checked = pack.only, onCheckedChange = { library.update(pack.copy(only = it)) })
+        }
+        NewCard(controller, pack, deck)
+        pack.cards.asReversed().forEachIndexed { index, card ->
+            val at = pack.cards.lastIndex - index
+            SectionCard {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    val tag = deck.tags.firstOrNull { it.tag == card.tag }?.label?.get(language)
+                    val words = card.text.replace("|", " · ")
+                    Text(if (tag == null) words else "$tag: $words", Modifier.weight(1f))
+                    TextButton(onClick = {
+                        library.update(pack.copy(cards = pack.cards.filterIndexed { i, _ -> i != at }))
+                    }) { Text("✕") }
+                }
+            }
+        }
+    }
+}
+
+/** The fields of one more card. The kind stays chosen, to write several of a kind in a row. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun NewCard(controller: AppController, pack: OwnPack, deck: EditableDeck) {
+    val language = controller.language
+    var typed by remember(pack.id, pack.cards.size) { mutableStateOf(List(deck.fields.size) { "" }) }
+    var tag by remember(pack.id) { mutableStateOf(deck.tags.firstOrNull()?.tag.orEmpty()) }
+
+    if (deck.tags.isNotEmpty()) {
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            deck.tags.forEach { kind ->
+                FilterChip(tag == kind.tag, { tag = kind.tag }, { Text(kind.label[language]) })
+            }
+        }
+    }
+    deck.fields.forEachIndexed { field, label ->
+        OutlinedTextField(
+            value = typed[field],
+            // The bar separates the parts of a card, so it cannot be typed.
+            onValueChange = { value ->
+                val clean = value.replace('|', '/').take(OwnPack.MAX_TEXT / deck.fields.size)
+                typed = typed.mapIndexed { i, old -> if (i == field) clean else old }
+            },
+            label = { Text(label[language]) },
+            modifier = Modifier.fillMaxWidth(),
+        )
+    }
+    val full = typed.all { it.isNotBlank() } && pack.cards.size < OwnPack.MAX_CARDS
+    SecondaryButton(LocalizedText("+ Lap hozzáadása", "+ Add the card")[language]) {
+        if (full) {
+            val card = OwnCard(typed.joinToString("|") { it.trim() }, tag)
+            controller.library.update(pack.copy(cards = pack.cards + card))
+        }
+    }
+}

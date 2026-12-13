@@ -41,6 +41,7 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
                     Screen.CHAOS -> ChaosScreen(controller)
                     Screen.MIX -> MixScreen(controller)
                     Screen.ONLINE -> OnlineScreen(controller)
+                    Screen.DECKS -> OwnDecksScreen(controller)
                 }
             }
         }

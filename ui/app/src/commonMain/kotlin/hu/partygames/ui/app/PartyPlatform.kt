@@ -17,6 +17,9 @@ interface PartyPlatform {
     /** Hands a file to another app, or saves it where the browser puts downloads. */
     fun shareFile(bytes: ByteArray, name: String, mime: String) = Unit
 
+    /** Hands a text to another app, such as a messenger. */
+    fun shareText(text: String) = Unit
+
     /** Reads a sentence aloud. */
     fun speak(text: String, language: Language) = Unit
 

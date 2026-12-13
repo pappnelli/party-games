@@ -46,6 +46,10 @@ internal fun HomeScreen(controller: AppController) {
             }
         }
         EveningButtons(controller)
+        SecondaryButton(LocalizedText("✍️ Saját paklik és megosztás", "✍️ Own decks and sharing")[language]) {
+            controller.library.editing = null
+            controller.goTo(Screen.DECKS)
+        }
         Text(s.whatShallWePlay, style = MaterialTheme.typography.titleLarge)
         GameFamily.entries.forEach { family ->
             Text(family.title[language], style = MaterialTheme.typography.titleMedium, color = family.color)
@@ -172,6 +176,7 @@ internal fun GameSetupScreen(controller: AppController) {
         Text(game.summary[controller.language])
         if (game.definition.rules.settings.isEmpty()) return@PartyScreen
         Text(s.houseRules, style = MaterialTheme.typography.titleLarge)
+        RuleSets(controller, game.id, game.id)
         // Generated from the game's rule schema: new rules show up without new screens.
         game.definition.rules.settings.forEach { setting -> RuleEditor(controller, setting) }
         TextButton(onClick = { controller.houseRules.reset(game.id) }) { Text(s.defaults) }

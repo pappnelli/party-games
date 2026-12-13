@@ -74,7 +74,12 @@
 | Kísérő pontozó (Römi, Kanaszta, Makaó, Elnök, Harmincegy) kipróbálása valódi asztalnál | 4b (ellenőrizendő) | Automata teszt és képernyőfotó készült róla; a szabályszövegeket érdemes átolvasni, mert házanként eltérnek |
 | Bulitábla kipróbálása valódi társasággal, telefonon és TV-n | 4b (ellenőrizendő) | Böngészőben két robotjátékossal ment; az egytelefonos módot csak képernyőfotó ellenőrizte |
 | Bulitábla: további mini-játékok (Bomba, Poénpárbaj, rajzosak) | 4+ | Most 9 mini-játékot indít; a Poénpárbaj más motoron fut, a Bombának nincs többeszközös változata |
-| Bulitábla: saját tábla megosztása QR-kóddal, több elmentett tábla | 4c | Most egy saját táblát ment a telefon (egytelefonos és online külön) |
+| Saját paklik és QR-megosztás kipróbálása két valódi telefonon | 4c (ellenőrizendő) | A kódolás, a darabolás és a szerver oldal tesztelt; a kamerás beolvasás és a megosztás gombok még nem |
+| Saját paklik: a többi pakli szerkesztése (Blöffölő, Kaméleon/Kém, emoji, dúdold, alibi, Ország-város stb.) | 4+ | Ezek lapjai több mezőből vagy különleges formából állnak; most a fontos 27 pakli szerkeszthető |
+| Saját lapok külön magyar és angol szöveggel | 4+ | Most egy szöveg van, mindkét nyelven az jelenik meg |
+| Megosztás kattintható linkkel | 4+ | Most QR-kód és bemásolható szöveges kód van; linkhez app link és saját oldal kell |
+| Saját paklik a böngészős kliensben | 4+ | Böngészőből nem lehet paklit szerkeszteni vagy beolvasni; a host telefonjának lapjai a szobában mindenkinek megjelennek |
+| Szabálykészletek társasághoz kötése | 4+ | Most névvel menthetők; külön „társaság” fogalom még nincs az appban |
 | Bulitábla: rajzolt, kígyózó pálya és dobás-animáció | 4+ | Most emojis mezősor, a dobás szövegesen jelenik meg |
 | Párbaj kísérő mód (szerepek + életerő) | 5 | A digitális Párbajjal együtt |
 | Nyilvánosan megosztható közösségi paklik | 4+ | Moderálás és jelentés kell hozzá |

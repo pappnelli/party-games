@@ -1,7 +1,9 @@
 package hu.partygames.server
 
+import hu.partygames.core.model.OwnPack
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
+import hu.partygames.core.model.forSending
 import hu.partygames.core.net.ClientMessage
 import hu.partygames.core.net.Member
 import hu.partygames.core.net.NetError
@@ -63,7 +65,12 @@ internal class Room(val code: String) {
 /** All rooms, in memory. Every entry point is synchronised; each message is tiny work. */
 // One small function per message kind; they share the room map and its lock.
 @Suppress("TooManyFunctions")
-class Hub(private val games: List<NetGame<*, *, *>>, private val now: () -> Long = System::currentTimeMillis) {
+class Hub(
+    private val games: List<NetGame<*, *, *>>,
+    private val now: () -> Long = System::currentTimeMillis,
+    /** A game built with the host's own cards; null if this server cannot do that. */
+    private val withPacks: (String, List<OwnPack>) -> NetGame<*, *, *>? = { _, _ -> null },
+) {
     private val rooms = mutableMapOf<String, Room>()
     private val random = SecureRandom()
     private val attempts = Attempts(now)
@@ -193,7 +200,9 @@ class Hub(private val games: List<NetGame<*, *, *>>, private val now: () -> Long
     }
 
     private fun start(room: Room, message: ClientMessage.Start): NetError? {
-        val game = games.firstOrNull { it.id == message.game }
+        val packs = message.packs.forSending()
+        val own = if (packs.isEmpty()) null else withPacks(message.game, packs)
+        val game = own ?: games.firstOrNull { it.id == message.game }
         val players = room.devices.flatMap { it.players }
         val limits = game?.definition?.meta
         return when {

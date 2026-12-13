@@ -102,7 +102,8 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
                 BigButton("${t("Indítás", "Start")}: ${game.name[language]}", onClick = {
                     val rules = controller.houseRules.numbersOf(key(id))
                     val texts = controller.houseRules.textsOf(key(id))
-                    online.client.send(ClientMessage.Start(id, controller.profile, rules, texts))
+                    val packs = controller.library.playing
+                    online.client.send(ClientMessage.Start(id, controller.profile, rules, texts, packs))
                 })
             }
             TextButton(onClick = { online.leave() }) { Text(t("Kilépés a szobából", "Leave the room")) }
@@ -198,6 +199,7 @@ private fun GameRow(
             definition.rules.settings.filter {
                 it.key in NetRuleLabels
             }.forEach { RuleChips(controller, game.id, it, language) }
+            if (definition.rules.settings.isNotEmpty()) RuleSets(controller, game.id, key(game.id))
         }
     }
 }

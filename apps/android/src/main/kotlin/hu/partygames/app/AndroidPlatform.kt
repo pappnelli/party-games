@@ -32,6 +32,8 @@ import kotlinx.coroutines.flow.callbackFlow
 import kotlinx.coroutines.flow.emptyFlow
 
 /** Sound, vibration, tilt and orientation. Missing hardware just means silence. */
+// One class answers everything the shared UI asks of the phone.
+@Suppress("TooManyFunctions")
 class AndroidPlatform(private val activity: Activity) : PartyPlatform {
     private val vibrator = activity.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
     private val sensors = activity.getSystemService(Context.SENSOR_SERVICE) as? SensorManager
@@ -71,6 +73,11 @@ class AndroidPlatform(private val activity: Activity) : PartyPlatform {
         val bitmap = picture.asAndroidBitmap().copy(Bitmap.Config.ARGB_8888, false)
         file.outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
         send(file, "image/png")
+    }
+
+    override fun shareText(text: String) {
+        val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text)
+        activity.startActivity(Intent.createChooser(send, null))
     }
 
     override fun shareFile(bytes: ByteArray, name: String, mime: String) {

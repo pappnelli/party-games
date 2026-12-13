@@ -1,6 +1,8 @@
 package hu.partygames.server
 
 import hu.partygames.core.model.Language
+import hu.partygames.core.model.OwnCard
+import hu.partygames.core.model.OwnPack
 import hu.partygames.core.model.PartyProfile
 import hu.partygames.core.model.PlayerId
 import hu.partygames.core.net.ClientMessage
@@ -140,6 +142,20 @@ class ServerTest {
             assertEquals(it to "ABCD", parseJoinLink(joinLink(it, "ABCD")))
         }
         assertNull(parseJoinLink("https://example.org/buy?room=ABCD"))
+    }
+
+    @Test
+    fun theHostsOwnCardsAreDealtInTheRoom() = party {
+        val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann"), seat("Bob")))) }
+        host.await { it.welcome != null }
+        // As much as a phone ever sends, so the frame limit is tried too.
+        val packs = List(2) { pack ->
+            val cards = List(300) { OwnCard("saját kártya $pack-$it " + "ő".repeat(150)) }
+            OwnPack("p$pack", "Ours", "never-have-i-ever", cards, only = true)
+        }
+        host.send(ClientMessage.Start("never-have-i-ever", PartyProfile(), packs = packs))
+        val dealt = host.await { it.room?.game != null }.room!!.game!!.shared.toString()
+        assertTrue("saját kártya" in dealt, dealt)
     }
 
     @Test

@@ -1,6 +1,7 @@
 package hu.partygames.core.net
 
 import hu.partygames.core.model.Language
+import hu.partygames.core.model.OwnPack
 import hu.partygames.core.model.PartyProfile
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
@@ -54,6 +55,8 @@ sealed interface ClientMessage {
         val rules: Map<String, Int> = emptyMap(),
         /** Rules written in the host's own words, such as an own board. */
         val texts: Map<String, String> = emptyMap(),
+        /** The host's own cards, to be mixed into the server's decks. */
+        val packs: List<OwnPack> = emptyList(),
     ) : ClientMessage
 
     @Serializable

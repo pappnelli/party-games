@@ -4,6 +4,9 @@ import androidx.test.core.app.ApplicationProvider
 import com.github.takahirom.roborazzi.captureRoboImage
 import hu.partygames.core.content.Decks
 import hu.partygames.core.model.Language
+import hu.partygames.core.model.OwnCard
+import hu.partygames.core.model.OwnPack
+import hu.partygames.core.model.RuleBundle
 import hu.partygames.ui.app.AppController
 import hu.partygames.ui.app.PartyApp
 import hu.partygames.ui.app.PlayerDraft
@@ -48,6 +51,28 @@ class ScreenshotTest {
                 choose(games.first { it.id == id })
                 startGame()
             }
+        }
+    }
+
+    /** Writing own cards: the list, the editor and a setup screen with a saved rule set. */
+    @Test
+    @Config(qualifiers = "w411dp-h1600dp-xhdpi")
+    fun ownContent() {
+        val pack = OwnPack("p", "Belső poénok", "quiz", listOf(OwnCard("Ki késik mindig?|Anna|Béla|Cili|Dani")))
+        val rules = RuleBundle("Peti-féle", "kings-cup")
+        capture("own-decks") {
+            library.load(listOf(pack), emptyList())
+            goTo(Screen.DECKS)
+        }
+        capture("own-editor") {
+            library.load(listOf(pack), emptyList())
+            goTo(Screen.DECKS)
+            library.editing = "p"
+        }
+        capture("own-rules") {
+            library.load(emptyList(), listOf(rules))
+            choose(games.first { it.id == "kings-cup" })
+            goTo(Screen.GAME_SETUP)
         }
     }
 

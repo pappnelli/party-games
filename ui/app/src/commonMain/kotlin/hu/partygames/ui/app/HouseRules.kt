@@ -3,6 +3,7 @@ package hu.partygames.ui.app
 import androidx.compose.runtime.Stable
 import androidx.compose.runtime.mutableStateMapOf
 import hu.partygames.core.engine.RuleSetting
+import hu.partygames.core.model.RuleBundle
 
 /** The group's own rules for every game, stored under "game/rule" keys. */
 @Stable
@@ -21,6 +22,13 @@ class HouseRules {
 
     fun setText(game: String, rule: String, text: String) {
         if (text.isEmpty()) texts.remove("$game/$rule") else texts["$game/$rule"] = text
+    }
+
+    /** Replaces the game's rules with a saved set. */
+    fun apply(game: String, bundle: RuleBundle) {
+        reset(game)
+        bundle.numbers.forEach { (rule, value) -> set(game, rule, value) }
+        bundle.texts.forEach { (rule, words) -> setText(game, rule, words) }
     }
 
     fun reset(game: String) {

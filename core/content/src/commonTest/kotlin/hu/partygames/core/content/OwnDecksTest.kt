@@ -1,0 +1,58 @@
+package hu.partygames.core.content
+
+import hu.partygames.core.model.OwnCard
+import hu.partygames.core.model.OwnPack
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertTrue
+
+class OwnDecksTest {
+    private fun card(id: String, tag: String = "") =
+        Card(id, LocalizedText(id, id), listOfNotNull(tag.ifEmpty { null }))
+
+    private fun pack(cards: Int, only: Boolean, tag: String = "", on: Boolean = true) = OwnPack(
+        id = "p",
+        name = "n",
+        deck = "truth-or-dare",
+        cards = List(cards) { OwnCard("own $it", tag) },
+        only = only,
+        on = on,
+    )
+
+    private val builtIn = listOf(card("t", "truth"), card("d", "dare"))
+
+    @Test
+    fun ownCardsAreMixedIn() {
+        val deck = builtIn.withOwn("truth-or-dare", listOf(pack(2, only = false, tag = "dare")))
+        assertEquals(4, deck.size)
+        assertEquals(listOf("dare"), deck.last().tags)
+        assertEquals("own 1", deck.last().text.en)
+    }
+
+    @Test
+    fun otherDecksAndSwitchedOffPacksStayOut() {
+        assertEquals(builtIn, builtIn.withOwn("quiz", listOf(pack(20, only = true))))
+        assertEquals(builtIn, builtIn.withOwn("truth-or-dare", listOf(pack(20, only = true, on = false))))
+    }
+
+    @Test
+    fun aFewCardsNeverReplaceTheDeck() {
+        assertEquals(5, builtIn.withOwn("truth-or-dare", listOf(pack(3, only = true, tag = "truth"))).size)
+    }
+
+    @Test
+    fun brokenCardsNeverReachAGame() {
+        val cards = listOf(OwnCard("only a question"), OwnCard("a|b|c|d|e", "dare"), OwnCard("a||c|d|e"))
+        val quiz = OwnPack("p", "n", "quiz", cards + OwnCard("a|b|c|d|e"))
+        assertEquals(listOf("a|b|c|d|e"), emptyList<Card>().withOwn("quiz", listOf(quiz)).map { it.text.en })
+        assertEquals(builtIn, builtIn.withOwn("truth-or-dare", listOf(pack(3, only = false))))
+    }
+
+    @Test
+    fun enoughCardsReplaceTheirOwnKind() {
+        val deck = builtIn.withOwn("truth-or-dare", listOf(pack(10, only = true, tag = "dare")))
+        assertEquals(11, deck.size)
+        assertTrue(deck.any { it.id == "t" })
+        assertTrue(deck.none { it.id == "d" })
+    }
+}
