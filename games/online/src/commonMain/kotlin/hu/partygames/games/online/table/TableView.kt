@@ -47,6 +47,11 @@ sealed interface Task {
     @Serializable
     @SerialName("bingo")
     data class Bingo(val cells: List<BingoCell>, val people: List<String>, val requests: List<LocalizedText>) : Task
+
+    /** Tap a playable card of the hand (the reply is its move) or a button (the reply is "a" and its index). */
+    @Serializable
+    @SerialName("play")
+    data class Play(val actions: List<LocalizedText>) : Task
 }
 
 @Serializable
@@ -62,6 +67,15 @@ data class ColourGrid(
     /** Names of the players who chose each cell. */
     val marks: Map<Int, String> = emptyMap(),
 )
+
+/**
+ * A playing card as it is shown.
+ *
+ * @param tint 0: the usual colour; 1 red, 2 yellow, 3 green, 4 blue.
+ * @param move what to send to play it; null if it cannot be played now.
+ */
+@Serializable
+data class Face(val label: LocalizedText, val tint: Int = 0, val move: String? = null)
 
 /** A link of a finished chain: a sentence, or else a drawing. */
 @Serializable
@@ -92,6 +106,10 @@ data class TableView(
     /** Buttons for whoever is at the screen, without asking whose turn it is to hold the phone. */
     val choices: List<LocalizedText> = emptyList(),
     val grid: ColourGrid? = null,
+    /** The cards lying on the table. */
+    val cards: List<Face> = emptyList(),
+    /** Only ever filled in the view of the player who holds these cards. */
+    val hand: List<Face> = emptyList(),
     val drawing: Drawing? = null,
     /** A whole chain, once all of it has been shown, for saving. */
     val chain: List<ChainLink> = emptyList(),

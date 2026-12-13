@@ -107,6 +107,8 @@ private fun Own(seats: Seats, player: Player) {
     view.status?.let { Note(it[language]) }
     Secret(view.secret, language)
     view.grid?.let { ColourBoard(it) }
+    CardRow(view.cards, language)
+    CardRow(view.hand, language) { seats.send(TableAction.Send(player.id, listOf(it), seats.now())) }
     view.seconds?.takeIf { view.task == null }?.let { Countdown(it, view.step) {} }
     view.drawing?.let { ShownDrawing(it, view.step, language, seats.bigScreen) }
     if (view.chain.isNotEmpty() && !seats.bigScreen) SaveChain(view.chain, language)
@@ -153,16 +155,20 @@ private fun Common(seats: Seats) {
     view.info?.let { info -> Note(shared(players, seats.language) { info[it] }) }
     view.status?.let { status -> Note(shared(players, seats.language) { status[it] }) }
     view.grid?.let { ColourBoard(it) }
+    CardRow(view.cards, seats.language)
     view.seconds?.let { Countdown(it, view.step) {} }
     Shown(seats)
     if (view.chain.isNotEmpty() && !seats.bigScreen) SaveChain(view.chain, seats.language)
     if (view.expected.isNotEmpty()) Progress(view, seats.language)
     seats.mine.forEach { player ->
-        val secret = seats.viewFor(player.id).secret
-        if (secret.isNotEmpty()) {
+        val own = seats.viewFor(player.id)
+        if (own.secret.isNotEmpty() || own.hand.isNotEmpty()) {
             var open by remember(player.id, view.step) { mutableStateOf(false) }
             SecondaryButton("${player.name}: ${LocalizedText("titok", "secret")[player.language]}") { open = !open }
-            if (open) Secret(secret, player.language)
+            if (open) {
+                Secret(own.secret, player.language)
+                CardRow(own.hand, player.language)
+            }
         }
     }
 }

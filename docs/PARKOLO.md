@@ -2,7 +2,7 @@
 
 > Ide kerül minden, amit **jegeltünk** vagy **későbbre hagytunk**, hogy ne vesszen el. Folyamatosan frissül.
 > A fő terv: [TERV.md](TERV.md)
-> Utolsó frissítés: 2026-12-12
+> Utolsó frissítés: 2026-12-13
 
 ---
 
@@ -66,6 +66,11 @@
 | Homlokra!: a döntés irányának ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Előre = talált, hátra = passz |
 | Bomba: hang és rezgés ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Emulátoron nem volt ellenőrizhető |
 | Párbaj (Bang!-szerű) digitális változat | 5 | Addig kísérő mód |
+| Kártyaasztal (Harmincegy, Makaó, Elnök) kipróbálása valódi telefonokkal és TV-n | 4a (ellenőrizendő) | Böngészőben, robotjátékosokkal ment pár kör; az Elnök lapcseréje és a Makaó francia/színes paklija csak automata teszttel. Külön: elfér-e a 18 lapos kéz kis képernyőn |
+| Makaó: további házi szabályok | 4+ | Több azonos lap egyszerre, hetesre nyolcas/király, a Makaó bemondásának elkapása mások által; most egy lépés = egy lap, a felejtést az app magától bünteti |
+| Elnök: forradalom és egyéb változatok | 4+ | Most az alapjáték fut, lapcserével |
+| Kártyák rajzolt képe és lapmozgás-animáció | 4+ | Most felirat (szín + érték) a lapokon |
+| Kártyajátékok egy telefonon, körbeadva | 4+ | A terv szerint TV vagy több telefon kell hozzájuk; fizikai lapokhoz a 4b kísérő módja jön |
 | Nyilvánosan megosztható közösségi paklik | 4+ | Moderálás és jelentés kell hozzá |
 | „Támogasd a fejlesztést" link | később | Az app ingyenes marad |
 

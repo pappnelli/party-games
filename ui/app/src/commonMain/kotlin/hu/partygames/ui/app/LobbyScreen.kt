@@ -53,6 +53,9 @@ private val NetRuleLabels = mapOf(
     "bus" to LocalizedText("Busz hossza", "Bus length"),
     "final" to LocalizedText("Döntő a végén", "A final at the end"),
     "narrated" to LocalizedText("A telefon / TV narrál", "The phone / TV narrates"),
+    "lives" to LocalizedText("Életek", "Lives"),
+    "cards" to LocalizedText("Pakli", "Deck"),
+    "call" to LocalizedText("Kötelező a Makaó!", "\"Makaó!\" must be called"),
     "laps" to LocalizedText("Körök a rajzon", "Lines per player"),
     "brave" to LocalizedText("Nevek is látszanak", "Show names"),
     "length" to LocalizedText("Pálya hossza", "Track length"),
@@ -60,6 +63,15 @@ private val NetRuleLabels = mapOf(
     "tolerance" to LocalizedText("Megengedett eltérés", "Allowed mismatches"),
     ShadeRules.LABELS to LocalizedText("Mezőkódok (színtévesztőknek)", "Cell codes (colour blindness)"),
     QuizRules.OWN to LocalizedText("Saját kérdések", "Players write the questions"),
+)
+
+/** Settings whose numbers stand for something. */
+private val NetOptionLabels = mapOf(
+    "cards" to listOf(
+        LocalizedText("magyar", "Hungarian"),
+        LocalizedText("francia", "French"),
+        LocalizedText("színes", "colours"),
+    ),
 )
 
 /** These hinge on players typing the same words. */
@@ -205,7 +217,7 @@ private fun RuleChips(controller: AppController, game: String, setting: RuleSett
                     FilterChip(
                         selected = value == option,
                         onClick = { rules.set(key(game), setting.key, option) },
-                        label = { Text("$option") },
+                        label = { Text(NetOptionLabels[setting.key]?.get(option)?.get(language) ?: "$option") },
                     )
                 }
             }

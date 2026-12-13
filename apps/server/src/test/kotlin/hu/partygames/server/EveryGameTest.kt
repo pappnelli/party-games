@@ -99,16 +99,19 @@ class EveryGameTest {
         assertTrue(view.secret.isEmpty() && view.task == null, "the shared screen shows something private")
         if (view.resting || view.choices.isNotEmpty()) return listOf(hostMove(view, random, now))
         val replies = view.expected.flatMap { player ->
-            val task = (viewFor(player) as TableView).task ?: return@flatMap emptyList()
+            val own = viewFor(player) as TableView
+            val task = own.task ?: return@flatMap emptyList()
             // A drawing is a line or two, then handing the sheet in.
             val sent = if (task is Task.Draw) {
                 listOf(listOf("line", "10 10 500 500", "new", "1"), listOf("line", "600 600", "more"), listOf("done"))
             } else {
-                listOfNotNull(reply(task, random))
+                listOfNotNull(if (task is Task.Play) listOf(play(own, task, random)) else reply(task, random))
             }
             sent.map { TableAction.Send(player, it, at = now) }
         }
-        val closes = replies.isEmpty() || (impatient && random.nextInt(3) == 0)
+        // Closing a card turn early means a forced draw, so there it is rarer.
+        val cards = view.expected.any { (viewFor(it) as TableView).task is Task.Play }
+        val closes = replies.isEmpty() || (impatient && random.nextInt(if (cards) 12 else 3) == 0)
         // The impatient host sometimes cuts a step short after a few replies.
         return if (closes) replies.take(1) + TableAction.Close else replies
     }
@@ -118,6 +121,20 @@ class EveryGameTest {
         TableAction.Next
     } else {
         TableAction.Send(view.expected.random(random), listOf("${random.nextInt(view.choices.size)}"), at = now)
+    }
+
+    /**
+     * A card whenever there is one, as people do: somebody who keeps drawing never gets rid of the hand.
+     * Of several buttons the last one (in Makao the call) is pressed now and then.
+     */
+    private fun play(view: TableView, task: Task.Play, random: Random): String {
+        val cards = view.hand.mapNotNull { it.move }
+        val buttons = task.actions.indices.map { "a$it" }
+        return when {
+            cards.isEmpty() -> buttons.random(random)
+            buttons.size > 1 && random.nextInt(3) == 0 -> buttons.last()
+            else -> cards.random(random)
+        }
     }
 
     private fun reply(task: Task, random: Random): List<String>? = when (task) {
@@ -135,7 +152,7 @@ class EveryGameTest {
 
         is Task.Buzz -> listOf("buzz")
 
-        is Task.Draw -> null
+        is Task.Draw, is Task.Play -> null
 
         is Task.Bingo -> if (task.requests.isNotEmpty()) {
             listOf("answer", "0", "yes")

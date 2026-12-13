@@ -22,10 +22,12 @@ import hu.partygames.games.online.table.JustOne
 import hu.partygames.games.online.table.KingsCupNet
 import hu.partygames.games.online.table.KnowMe
 import hu.partygames.games.online.table.LifeboatNet
+import hu.partygames.games.online.table.Makao
 import hu.partygames.games.online.table.MostLikelyNet
 import hu.partygames.games.online.table.NeverNet
 import hu.partygames.games.online.table.OneNight
 import hu.partygames.games.online.table.OutOfContext
+import hu.partygames.games.online.table.President
 import hu.partygames.games.online.table.ProvocateurNet
 import hu.partygames.games.online.table.QuickSketchNet
 import hu.partygames.games.online.table.Quiz
@@ -40,6 +42,7 @@ import hu.partygames.games.online.table.TableGame
 import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.Telephone
 import hu.partygames.games.online.table.TenBut
+import hu.partygames.games.online.table.ThirtyOne
 import hu.partygames.games.online.table.Tournament
 import hu.partygames.games.online.table.TraitorsLaw
 import hu.partygames.games.online.table.TraitorsQuest
@@ -126,6 +129,12 @@ private val Drinking = listOf(
     game("bus", "Busz", "Bus") { table(BusNet()) },
 )
 
+private val CardTableGames = listOf(
+    game("thirty-one", "Harmincegy", "Thirty-One") { table(ThirtyOne()) },
+    game("makao", "Makaó", "Makao") { table(Makao()) },
+    game("president", "Elnök", "President") { table(President()) },
+)
+
 /** The groups the lobby lists them in. */
 val OnlineGroups: List<Pair<LocalizedText, List<OnlineGame>>> = listOf(
     LocalizedText("Írj és szavazz", "Write and vote") to WriteAndVote,
@@ -133,6 +142,7 @@ val OnlineGroups: List<Pair<LocalizedText, List<OnlineGame>>> = listOf(
     LocalizedText("Szavazós", "Voting") to Voting,
     LocalizedText("Rejtett szerep", "Hidden roles") to Roles,
     LocalizedText("Rajzos", "Drawing") to Drawings,
+    LocalizedText("Kártyaasztal", "Card table") to CardTableGames,
     LocalizedText("Ivós klasszikusok", "Drinking classics") to Drinking,
     LocalizedText("Ismerkedős és ügyességi", "Icebreakers and reflexes") to Others,
 )
