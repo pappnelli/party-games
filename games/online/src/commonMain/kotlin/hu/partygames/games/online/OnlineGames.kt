@@ -12,6 +12,7 @@ import hu.partygames.games.online.table.CupNight
 import hu.partygames.games.online.table.DarkHumour
 import hu.partygames.games.online.table.DialNet
 import hu.partygames.games.online.table.DoodleDuel
+import hu.partygames.games.online.table.DuelNet
 import hu.partygames.games.online.table.EitherNet
 import hu.partygames.games.online.table.EmojiNet
 import hu.partygames.games.online.table.FakeArtistNet
@@ -143,6 +144,7 @@ private val CardTableGames = listOf(
     game("thirty-one", "Harmincegy", "Thirty-One") { table(ThirtyOne()) },
     game("makao", "Makaó", "Makao") { table(Makao()) },
     game("president", "Elnök", "President") { table(President()) },
+    game("duel", "Párbaj", "Showdown") { table(DuelNet()) },
 )
 
 private val BoardGames = listOf(
