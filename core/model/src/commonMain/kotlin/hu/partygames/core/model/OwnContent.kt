@@ -3,13 +3,14 @@ package hu.partygames.core.model
 import kotlinx.serialization.Serializable
 
 /**
- * A card somebody wrote. It is shown in the same words in both languages.
+ * A card somebody wrote.
  *
- * @param text the parts of cards with several texts are joined with '|'.
+ * @param text the Hungarian words, or the only ones; the parts of cards with several texts are joined with '|'.
  * @param tag what kind of card it is, in decks that have kinds.
+ * @param en the English words; blank if the card says the same in both languages.
  */
 @Serializable
-data class OwnCard(val text: String, val tag: String = "")
+data class OwnCard(val text: String, val tag: String = "", val en: String = "")
 
 /**
  * The group's own cards for one deck.
@@ -28,7 +29,9 @@ data class OwnPack(
     /** What is accepted from somebody else. */
     fun trimmed() = copy(
         name = name.take(MAX_NAME),
-        cards = cards.take(MAX_CARDS).map { OwnCard(it.text.take(MAX_TEXT), it.tag.take(MAX_NAME)) },
+        cards = cards.take(MAX_CARDS).map {
+            OwnCard(it.text.take(MAX_TEXT), it.tag.take(MAX_NAME), it.en.take(MAX_TEXT))
+        },
     )
 
     companion object {

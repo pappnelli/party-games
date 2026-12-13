@@ -789,7 +789,7 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
   - ✅ Makaó és Elnök: választható házi szabályok (azonos lapok egyszerre, hetes elhárítása, Makaó elkapása, forradalom, nyolcas-stop).
 - **6. fázis** (a parkolólista tételeiből):
   - ✅ 6a, látvány: a Bulitábla rajzolt, kígyózó pályája lépkedő bábukkal és dobókocka-animációval; bedobott lapok, rajzolt figurák a bubin, dámán, királyon.
-  - 6b, kényelem: saját lapok külön magyar és angol szöveggel, pakli megosztása linkkel.
+  - ✅ 6b, kényelem: saját lapok külön magyar és angol szöveggel, pakli és szabálykészlet megosztása linkkel.
   - 6c, hálózat: a fotók egyszeri átküldése a szerverről.
 
 ---

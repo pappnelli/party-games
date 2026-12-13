@@ -21,6 +21,7 @@ import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.EditableDeck
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.content.editableDeck
+import hu.partygames.core.model.Language
 import hu.partygames.core.model.OwnCard
 import hu.partygames.core.model.OwnPack
 import hu.partygames.ui.designsystem.BigButton
@@ -63,7 +64,8 @@ internal fun PackEditor(controller: AppController, pack: OwnPack) {
             SectionCard {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     val tag = deck.tags.firstOrNull { it.tag == card.tag }?.label?.get(language)
-                    val words = card.text.replace("|", " · ")
+                    val both = listOf(card.text, card.en).filter { it.isNotBlank() }
+                    val words = both.joinToString("\nEN: ") { it.replace("|", " · ") }
                     Text(if (tag == null) words else "$tag: $words", Modifier.weight(1f))
                     TextButton(onClick = {
                         library.update(pack.copy(cards = pack.cards.filterIndexed { i, _ -> i != at }))
@@ -80,6 +82,8 @@ internal fun PackEditor(controller: AppController, pack: OwnPack) {
 private fun NewCard(controller: AppController, pack: OwnPack, deck: EditableDeck) {
     val language = controller.language
     var typed by remember(pack.id, pack.cards.size) { mutableStateOf(List(deck.fields.size) { "" }) }
+    var english by remember(pack.id, pack.cards.size) { mutableStateOf(List(deck.fields.size) { "" }) }
+    var bilingual by remember(pack.id) { mutableStateOf(pack.cards.any { it.en.isNotBlank() }) }
     var tag by remember(pack.id) { mutableStateOf(deck.tags.firstOrNull()?.tag.orEmpty()) }
 
     if (deck.tags.isNotEmpty()) {
@@ -89,23 +93,48 @@ private fun NewCard(controller: AppController, pack: OwnPack, deck: EditableDeck
             }
         }
     }
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Text(LocalizedText("Külön angol szöveg is", "A separate English text too")[language], Modifier.weight(1f))
+        Switch(checked = bilingual, onCheckedChange = { bilingual = it })
+    }
+    val hungarian = if (bilingual) LocalizedText(" (magyarul)", " (in Hungarian)")[language] else ""
+    Fields(deck, typed, hungarian, language) { typed = it }
+    if (bilingual) {
+        Fields(deck, english, LocalizedText(" (angolul)", " (in English)")[language], language) {
+            english =
+                it
+        }
+    }
+    val words = if (bilingual) typed + english else typed
+    val full = words.all { it.isNotBlank() } && pack.cards.size < OwnPack.MAX_CARDS
+    SecondaryButton(LocalizedText("+ Lap hozzáadása", "+ Add the card")[language]) {
+        if (full) {
+            val en = if (bilingual) english.joinToString("|") { it.trim() } else ""
+            val card = OwnCard(typed.joinToString("|") { it.trim() }, tag, en)
+            controller.library.update(pack.copy(cards = pack.cards + card))
+        }
+    }
+}
+
+/** One text field for each part of a card. */
+@Composable
+private fun Fields(
+    deck: EditableDeck,
+    typed: List<String>,
+    note: String,
+    language: Language,
+    onChange: (List<String>) -> Unit,
+) {
     deck.fields.forEachIndexed { field, label ->
         OutlinedTextField(
             value = typed[field],
             // The bar separates the parts of a card, so it cannot be typed.
             onValueChange = { value ->
                 val clean = value.replace('|', '/').take(OwnPack.MAX_TEXT / deck.fields.size)
-                typed = typed.mapIndexed { i, old -> if (i == field) clean else old }
+                onChange(typed.mapIndexed { i, old -> if (i == field) clean else old })
             },
-            label = { Text(label[language]) },
+            label = { Text(label[language] + note) },
             modifier = Modifier.fillMaxWidth(),
         )
-    }
-    val full = typed.all { it.isNotBlank() } && pack.cards.size < OwnPack.MAX_CARDS
-    SecondaryButton(LocalizedText("+ Lap hozzáadása", "+ Add the card")[language]) {
-        if (full) {
-            val card = OwnCard(typed.joinToString("|") { it.trim() }, tag)
-            controller.library.update(pack.copy(cards = pack.cards + card))
-        }
     }
 }

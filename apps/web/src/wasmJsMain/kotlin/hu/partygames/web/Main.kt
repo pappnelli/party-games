@@ -56,6 +56,7 @@ private fun start(decks: Map<String, List<Card>>?) {
         screenOnly = path().trimEnd('/').endsWith("/tv"),
         onlineOnly = decks == null,
     )
+    followSharedLinks(controller)
 
     prepareDevice()
     ComposeViewport(viewportContainerId = "app") {

@@ -8,6 +8,7 @@ import androidx.compose.runtime.setValue
 import hu.partygames.core.model.OwnPack
 import hu.partygames.core.model.RuleBundle
 import hu.partygames.core.model.Scanned
+import hu.partygames.core.model.ShareCode
 import hu.partygames.core.model.ShareCollector
 import hu.partygames.core.model.Shared
 import hu.partygames.core.model.forSending
@@ -23,6 +24,22 @@ class Library {
     var editing by mutableStateOf<String?>(null)
 
     private val collector = ShareCollector()
+
+    /** What came in a link; it is taken only if the player says so. */
+    var offered by mutableStateOf<Shared?>(null)
+        private set
+
+    /** False if the link holds nothing of ours. */
+    fun offer(link: String): Boolean {
+        val shared = ShareCode.read(ShareCode.fromLink(link)) ?: return false
+        offered = shared
+        return true
+    }
+
+    fun answer(take: Boolean, t: (String, String) -> String) {
+        offered?.takeIf { take }?.let { add(it, t) }
+        offered = null
+    }
 
     val playing: List<OwnPack> get() = packs.filter { it.on && it.cards.isNotEmpty() }.forSending()
 
@@ -80,6 +97,6 @@ class Library {
         val name = pack?.name?.ifBlank { null } ?: rules?.name.orEmpty()
         return t("Megérkezett: $name", "Added: $name")
     }
-
-    private fun newId() = Random.nextLong().toULong().toString(radix = 36)
 }
+
+private fun newId() = Random.nextLong().toULong().toString(radix = 36)

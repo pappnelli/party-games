@@ -25,10 +25,11 @@ data class EditableDeck(
 ) {
     /** Cards from somebody else may be broken; a game must never get one. */
     fun accepts(card: OwnCard): Boolean {
-        val parts = card.text.split('|')
         val kind = if (tags.isEmpty()) card.tag.isEmpty() else tags.any { it.tag == card.tag }
-        return kind && parts.size == fields.size && parts.all { it.isNotBlank() }
+        return kind && whole(card.text) && (card.en.isBlank() || whole(card.en))
     }
+
+    private fun whole(words: String) = words.split('|').let { it.size == fields.size && it.all(String::isNotBlank) }
 }
 
 val EditableDecks: List<EditableDeck> = listOf(
@@ -116,7 +117,7 @@ fun List<Card>.withOwn(deck: String, packs: List<OwnPack>): List<Card> {
     val rules = editableDeck(deck)
     val own = mine.flatMap { pack ->
         pack.cards.filter { rules?.accepts(it) == true }.mapIndexed { index, card ->
-            val text = LocalizedText(card.text, card.text)
+            val text = LocalizedText(card.text, card.en.ifBlank { card.text })
             Card("own-${pack.id}-$index", text, listOfNotNull(card.tag.ifEmpty { null }))
         }
     }

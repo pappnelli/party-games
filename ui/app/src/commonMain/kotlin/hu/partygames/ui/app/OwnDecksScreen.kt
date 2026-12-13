@@ -23,6 +23,7 @@ import hu.partygames.core.content.EditableDecks
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.content.editableDeck
 import hu.partygames.core.model.OwnPack
+import hu.partygames.core.model.ShareCode
 import hu.partygames.core.model.Shared
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.PartyScreen
@@ -51,6 +52,7 @@ internal fun OwnDecksScreen(controller: AppController) {
                 "Your own questions and inside jokes for the games. Hand them to another group with a QR code.",
             ),
         )
+        library.offered?.let { Offer(controller, it) }
         library.packs.forEach { pack -> PackCard(controller, pack) { sharing = pack } }
         BigButton(t("Új pakli", "New deck"), onClick = { choosing = !choosing })
         if (choosing) DeckChoice(controller)
@@ -74,6 +76,33 @@ private fun PackCard(controller: AppController, pack: OwnPack, onShare: () -> Un
         Row {
             TextButton(onClick = { library.editing = pack.id }) { Text(t("Szerkesztés", "Edit")) }
             TextButton(onClick = onShare, enabled = pack.cards.isNotEmpty()) { Text(t("Megosztás", "Share")) }
+        }
+    }
+}
+
+/** What a link brought, waiting for a yes. */
+@Composable
+private fun Offer(controller: AppController, shared: Shared) {
+    val language = controller.language
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    val platform = LocalPlatform.current
+    SectionCard {
+        Text(t("Linken kaptad:", "Sent to you in a link:"))
+        shared.pack?.let { pack ->
+            val deck = editableDeck(pack.deck)?.title?.get(language) ?: pack.deck
+            val name = pack.name.ifBlank { t("Névtelen pakli", "Unnamed deck") }.take(OwnPack.MAX_NAME)
+            Text(name, style = MaterialTheme.typography.titleLarge)
+            Note("$deck · ${pack.cards.size} " + t("lap", "cards"))
+        }
+        shared.rules?.let { Text(it.name.take(OwnPack.MAX_NAME), style = MaterialTheme.typography.titleLarge) }
+        Row {
+            TextButton(onClick = { controller.library.answer(true, ::t) }) { Text(t("Hozzáadás", "Add")) }
+            TextButton(onClick = { controller.library.answer(false, ::t) }) { Text(t("Elvetés", "Discard")) }
+        }
+        if (platform.canOpenApp) {
+            TextButton(onClick = { platform.openApp(ShareCode.appLink(ShareCode.text(shared))) }) {
+                Text(t("Megnyitás az Android-appban", "Open in the Android app"))
+            }
         }
     }
 }

@@ -46,6 +46,11 @@ interface PartyPlatform {
     /** Hands a text to another app, such as a messenger. */
     fun shareText(text: String) = Unit
 
+    /** In a browser on a phone that may have the app installed. */
+    val canOpenApp: Boolean get() = false
+
+    fun openApp(link: String) = Unit
+
     /** Null where the device has no pictures to give. */
     val photos: PhotoSource? get() = null
 

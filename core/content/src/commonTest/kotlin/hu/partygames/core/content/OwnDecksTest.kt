@@ -49,6 +49,16 @@ class OwnDecksTest {
     }
 
     @Test
+    fun aCardMaySayItDifferentlyInEnglish() {
+        val cards = listOf(OwnCard("Ki késik mindig?", en = "Who is always late?"), OwnCard("Peti"))
+        val deck = emptyList<Card>().withOwn("most-likely", listOf(OwnPack("p", "n", "most-likely", cards)))
+        assertEquals(listOf("Who is always late?", "Peti"), deck.map { it.text.en })
+        assertEquals("Ki késik mindig?", deck.first().text.hu)
+        val broken = OwnPack("p", "n", "would-you-rather", listOf(OwnCard("a|b", en = "only one")))
+        assertEquals(emptyList(), emptyList<Card>().withOwn("would-you-rather", listOf(broken)))
+    }
+
+    @Test
     fun enoughCardsReplaceTheirOwnKind() {
         val deck = builtIn.withOwn("truth-or-dare", listOf(pack(10, only = true, tag = "dare")))
         assertEquals(11, deck.size)

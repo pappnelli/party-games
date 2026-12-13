@@ -81,8 +81,8 @@
 | Bulitábla: további mini-játékok (Bomba, Poénpárbaj, rajzosak) | 4+ | Most 9 mini-játékot indít; a Poénpárbaj más motoron fut, a Bombának nincs többeszközös változata |
 | Saját paklik és QR-megosztás kipróbálása két valódi telefonon | 4c (ellenőrizendő) | A kódolás, a darabolás és a szerver oldal tesztelt; a kamerás beolvasás és a megosztás gombok még nem |
 | Saját paklik: a többi pakli szerkesztése (Blöffölő, Kaméleon/Kém, emoji, dúdold, alibi, Ország-város stb.) | 4+ | Ezek lapjai több mezőből vagy különleges formából állnak; most a fontos 27 pakli szerkeszthető |
-| Saját lapok külön magyar és angol szöveggel | 4+ | Most egy szöveg van, mindkét nyelven az jelenik meg |
-| Megosztás kattintható linkkel | 4+ | Most QR-kód és bemásolható szöveges kód van; linkhez app link és saját oldal kell |
+| 6b: kétnyelvű lapok és megosztó link kipróbálása valódi telefonokon | 6b (ellenőrizendő) | Böngészőben a link, a kétnyelvű lap és a megosztás ment, emulátoron az app átvette a `partygames://` linket. Még nem: link küldése csevegőn át, az „Megnyitás az Android-appban” gomb valódi telefon böngészőjéből, iPhone |
+| Megosztó link közvetlenül az appban nyíljon meg | 5+ | A link a webes appot nyitja, onnan egy gombbal megy át az Android-appba. A közvetlen megnyitáshoz igazolt app link kell (assetlinks a kiadási kulcs ujjlenyomatával a szerveren) |
 | Saját paklik a böngészős kliensben | 4+ | A böngészőben már szerkeszthetők és szöveges kóddal átadhatók (a böngésző tárolja); QR-kódot kamerával olvasni ott nem lehet |
 | Szabálykészletek társasághoz kötése | 4+ | Most névvel menthetők; külön „társaság” fogalom még nincs az appban |
 | Nyilvánosan megosztható közösségi paklik | 4+ | Moderálás és jelentés kell hozzá |

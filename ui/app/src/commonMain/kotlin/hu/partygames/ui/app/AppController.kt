@@ -124,6 +124,14 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         if (screenOnly && room.isNotEmpty()) online.watch()
     }
 
+    /** A share that arrived as a link: shown with the own decks, unless a game is being played. */
+    fun offer(link: String) {
+        if (library.offer(link) && screen != Screen.PLAYING) {
+            library.closeEditor()
+            goTo(Screen.DECKS)
+        }
+    }
+
     /** Players who have not been named yet follow the app language. */
     fun chooseLanguage(chosen: Language) {
         language = chosen

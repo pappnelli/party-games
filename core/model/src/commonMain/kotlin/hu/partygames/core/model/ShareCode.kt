@@ -20,11 +20,25 @@ private const val MAX_PIECES = 60
  * numbered ones otherwise.
  */
 object ShareCode {
+    private const val LINK_MARK = "#share="
+    private const val APP_MARK = "partygames://share/"
+
+    /** Longer links get cut in some chat apps. */
+    const val LONGEST_LINK = 20_000
+
+    fun appLink(code: String): String = APP_MARK + fromLink(code)
+
     private val json = Json { ignoreUnknownKeys = true }
     private val base64 = Base64.UrlSafe.withPadding(Base64.PaddingOption.ABSENT)
 
     fun text(shared: Shared): String =
         "$WHOLE." + base64.encode(json.encodeToString(Shared.serializer(), shared).encodeToByteArray())
+
+    /** A link that opens the web app with the share; what follows '#' is never sent to the server. */
+    fun link(shared: Shared, server: String): String = "https://$server/$LINK_MARK" + text(shared)
+
+    /** The code inside a link of the web or of the app; any other text as it is. */
+    fun fromLink(text: String): String = text.trim().substringAfter(LINK_MARK).substringAfter(APP_MARK)
 
     fun codes(shared: Shared): List<String> {
         val whole = text(shared)
@@ -71,7 +85,8 @@ class ShareCollector {
     private var id = ""
     private val pieces = mutableMapOf<Int, String>()
 
-    fun add(text: String): Scanned {
+    fun add(input: String): Scanned {
+        val text = ShareCode.fromLink(input)
         val piece = ShareCode.piece(text)
         if (piece == null) return ShareCode.read(text)?.let { Scanned.Done(it) } ?: Scanned.Unknown
         if (piece.id != id) {

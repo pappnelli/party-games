@@ -97,6 +97,10 @@ private object BrowserPhotos : PhotoSource {
 }
 
 /** What a browser can do of a phone's jobs. */
+private fun android(): Boolean = js("/Android/i.test(navigator.userAgent)")
+
+private fun visit(address: String): Unit = js("window.location.href = address")
+
 internal object WebPlatform : PartyPlatform {
     override val photos: PhotoSource = BrowserPhotos
 
@@ -107,6 +111,10 @@ internal object WebPlatform : PartyPlatform {
     override fun speak(text: String, language: Language) = say(text, if (language == Language.HU) "hu-HU" else "en-GB")
 
     override fun shareText(text: String) = copy(text)
+
+    override val canOpenApp: Boolean get() = android()
+
+    override fun openApp(link: String) = visit(link)
 
     override fun shareFile(bytes: ByteArray, name: String, mime: String) =
         download("data:$mime;base64,${Base64.encode(bytes)}", name)

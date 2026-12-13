@@ -48,6 +48,10 @@ internal fun ShareDialog(shared: Shared, language: Language, onClose: () -> Unit
                         "On the other phone: Own decks → Scan.",
                     ),
                 )
+                val link = ShareCode.link(shared, CLOUD_SERVER)
+                if (link.length <= ShareCode.LONGEST_LINK) {
+                    TextButton(onClick = { platform.shareText(link) }) { Text(t("Küldés linkként", "Send as a link")) }
+                }
                 if (codes.size > 1) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         TextButton(onClick = { page = (page + codes.size - 1) % codes.size }) { Text("◀") }
