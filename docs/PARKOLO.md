@@ -74,7 +74,7 @@
 | Kártyaasztal (Harmincegy, Makaó, Elnök) kipróbálása valódi telefonokkal és TV-n | 4a (ellenőrizendő) | Böngészőben, robotjátékosokkal ment pár kör; az Elnök lapcseréje és a Makaó francia/színes paklija csak automata teszttel. Külön: elfér-e a 18 lapos kéz kis képernyőn |
 | Házi szabályok a Makaóban és az Elnökben: kipróbálás valódi asztalnál | 5+ (ellenőrizendő) | Kész, kapcsolható, alapból ki: több azonos lap egyszerre, hetesre azonos színű nyolcas/király, a Makaó elkapása mások által; forradalom, a nyolcas viszi az asztalt. Az Elnök új szabályai csak automata teszttel. Ha egy telefonon többen ülnek, az „Elkaptam” gomb nekik nem jelenik meg |
 | Elnök: további változatok | 5+ | Például azonos értékre kihagyás, dupla pakli nagy társaságnak |
-| Kártyák: a letett lap átrepülése az asztalra, képes figurás lapok | 4+ | A lapok már rajzolt kártyák (sarokérték, középen a szín), az új lap beosztva jelenik meg, a kijátszható kiemelkedik. Figurákhoz saját rajzok kellenének |
+| 6a: rajzolt pálya, dobókocka, bedobott lapok, figurás rajzok kipróbálása valódi telefonon és TV-n | 6a (ellenőrizendő) | Böngészőben ment; a TV elrendezése (11 oszlop), a sok játékos bábui és az Android app még nem. A lap alulról repül az asztalra, nem pontosan a kézből. Ha egy dobás mini-játékra vagy a célba visz, a bábu lépése előtt válthat a kép |
 | Kártyajátékok egy telefonon, körbeadva | 4+ | A terv szerint TV vagy több telefon kell hozzájuk; fizikai lapokhoz a 4b kísérő módja jön |
 | Kísérő pontozó (Römi, Kanaszta, Makaó, Elnök, Harmincegy) kipróbálása valódi asztalnál | 4b (ellenőrizendő) | Automata teszt és képernyőfotó készült róla; a szabályszövegeket érdemes átolvasni, mert házanként eltérnek |
 | Bulitábla kipróbálása valódi társasággal, telefonon és TV-n | 4b (ellenőrizendő) | Böngészőben két robotjátékossal ment; az egytelefonos módot csak képernyőfotó ellenőrizte |
@@ -85,7 +85,6 @@
 | Megosztás kattintható linkkel | 4+ | Most QR-kód és bemásolható szöveges kód van; linkhez app link és saját oldal kell |
 | Saját paklik a böngészős kliensben | 4+ | A böngészőben már szerkeszthetők és szöveges kóddal átadhatók (a böngésző tárolja); QR-kódot kamerával olvasni ott nem lehet |
 | Szabálykészletek társasághoz kötése | 4+ | Most névvel menthetők; külön „társaság” fogalom még nincs az appban |
-| Bulitábla: rajzolt, kígyózó pálya és dobás-animáció | 4+ | Most emojis mezősor, a dobás szövegesen jelenik meg |
 | Nyilvánosan megosztható közösségi paklik | 4+ | Moderálás és jelentés kell hozzá |
 | Fotós játékok kipróbálása valódi telefonokkal és TV-n | 5b (ellenőrizendő) | Emulátoron a kamera, a galéria és a szavazás ment (a telefon volt a szerver, két robotjátékossal); böngészőben a kép kicsinyítése próbaképpel. Valódi kamera, iPhone/Android böngésző fájlválasztója, TV-elrendezés és a kiadási (R8) APK még nem |
 | Légrajz kipróbálása valódi telefonon (kézkövetés, csípés érzékenysége) | 5c (ellenőrizendő) | Emulátoron az engedélykérés, a kamerakép, a modell betöltése és az ujjas rajzolás ment; kezet az emulátor nem tud mutatni, a kiadási (R8) APK-t sem futtattuk |

@@ -787,6 +787,10 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 - Visszatérés a [PARKOLO.md](PARKOLO.md) tételeire.
   - ✅ Egytelefonos játékok a böngészőben (iPhone-on is): a webes kliens a teljes appot futtatja, telepíthető, és az első betöltés után internet nélkül is indul.
   - ✅ Makaó és Elnök: választható házi szabályok (azonos lapok egyszerre, hetes elhárítása, Makaó elkapása, forradalom, nyolcas-stop).
+- **6. fázis** (a parkolólista tételeiből):
+  - ✅ 6a, látvány: a Bulitábla rajzolt, kígyózó pályája lépkedő bábukkal és dobókocka-animációval; bedobott lapok, rajzolt figurák a bubin, dámán, királyon.
+  - 6b, kényelem: saját lapok külön magyar és angol szöveggel, pakli megosztása linkkel.
+  - 6c, hálózat: a fotók egyszeri átküldése a szerverről.
 
 ---
 

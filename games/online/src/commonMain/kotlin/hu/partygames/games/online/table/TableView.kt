@@ -101,11 +101,23 @@ data class Face(
     /** For cards with suits: the rank for the corners and the suit drawn in the middle. */
     val rank: LocalizedText? = null,
     val pip: String? = null,
+    /** A court card's figure: 1 jack, 2 queen, 3 king. */
+    val court: Int? = null,
 )
 
 /** A square of a board game; [pawns] are the initials of those standing on it. */
 @Serializable
-data class Square(val icon: String, val pawns: String = "", val current: Boolean = false)
+data class Square(
+    val icon: String,
+    val pawns: String = "",
+    val current: Boolean = false,
+    /** Which players stand here, by their place in the list of players. */
+    val who: List<Int> = emptyList(),
+)
+
+/** The latest roll: what the die shows, and how many rolls there have been so far. */
+@Serializable
+data class Die(val value: Int, val number: Int)
 
 /** A link of a finished chain: a sentence, or else a drawing. */
 @Serializable
@@ -145,6 +157,7 @@ data class TableView(
     val drawing: Drawing? = null,
     /** A board game's squares from start to finish. */
     val track: List<Square> = emptyList(),
+    val die: Die? = null,
     /** A whole chain, once all of it has been shown, for saving. */
     val chain: List<ChainLink> = emptyList(),
     /** Pictures the players sent in; only in the shared view, so they travel once to each device. */

@@ -7,6 +7,7 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -43,6 +44,9 @@ private const val CARD_HEIGHT = 86
 private const val LIFT = 4
 private const val EDGE = 0.2f
 private const val DEAL_MILLIS = 350
+private const val THROW_MILLIS = 450
+private const val THROW_HEIGHTS = 3f
+private const val THROW_TURN = 200f
 private const val QUARTER_TURN = 90f
 private const val HALF_TURN = 180f
 
@@ -64,11 +68,16 @@ internal fun PlayButtons(labels: List<String>, onPress: (Int) -> Unit) {
 
 /**
  * Cards side by side. With [onPlay] they are a hand: those that can be played are bright and can be tapped,
- * the others are faded. A card that was not there before is dealt in.
+ * the others are faded. A card that was not there before is dealt in; with [thrown] it flies onto the table.
  */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-internal fun CardRow(faces: List<Face>, language: Language, onPlay: ((String) -> Unit)? = null) {
+internal fun CardRow(
+    faces: List<Face>,
+    language: Language,
+    thrown: Boolean = false,
+    onPlay: ((String) -> Unit)? = null,
+) {
     if (faces.isEmpty()) return
     FlowRow(
         Modifier.fillMaxWidth(),
@@ -83,25 +92,33 @@ internal fun CardRow(faces: List<Face>, language: Language, onPlay: ((String) ->
             key(face.label.en, copy) {
                 val move = face.move?.takeIf { onPlay != null }
                 val bright = onPlay == null || move != null || faces.none { it.move != null }
-                Card(face, language, bright, move?.let { { onPlay?.invoke(it) } })
+                Card(face, language, bright, thrown, move?.let { { onPlay?.invoke(it) } })
             }
         }
     }
 }
 
 @Composable
-private fun Card(face: Face, language: Language, bright: Boolean, onClick: (() -> Unit)?) {
+private fun Card(face: Face, language: Language, bright: Boolean, thrown: Boolean, onClick: (() -> Unit)?) {
     val dealt = remember { Animatable(0f) }
-    LaunchedEffect(Unit) { dealt.animateTo(1f, tween(DEAL_MILLIS)) }
+    LaunchedEffect(Unit) { dealt.animateTo(1f, tween(if (thrown) THROW_MILLIS else DEAL_MILLIS)) }
     val playable = onClick != null
     val lift by animateDpAsState(if (playable) (-LIFT).dp else 0.dp)
     Surface(
         modifier = Modifier
             .offset(y = lift)
             .graphicsLayer {
-                translationY = (1f - dealt.value) * size.height / 2
-                rotationY = (1f - dealt.value) * QUARTER_TURN
-                alpha = dealt.value
+                val left = 1f - dealt.value
+                if (thrown) {
+                    translationY = left * size.height * THROW_HEIGHTS
+                    rotationZ = left * THROW_TURN
+                    scaleX = 1f + left / 2
+                    scaleY = 1f + left / 2
+                } else {
+                    translationY = left * size.height / 2
+                    rotationY = left * QUARTER_TURN
+                    alpha = dealt.value
+                }
             }
             .then(if (onClick == null) Modifier else Modifier.clickable(onClick = onClick)),
         shape = RoundedCornerShape(10.dp),
@@ -116,7 +133,7 @@ private fun Card(face: Face, language: Language, bright: Boolean, onClick: (() -
         val rank = face.rank
         val pip = face.pip
         if (rank != null && pip != null) {
-            SuitCard(rank[language], pip, Tints[face.tint])
+            SuitCard(rank[language], pip, Tints[face.tint], face.court)
         } else {
             NamedCard(face.label[language], Tints[face.tint])
         }
@@ -125,10 +142,17 @@ private fun Card(face: Face, language: Language, bright: Boolean, onClick: (() -
 
 /** A card with a rank and a suit: the rank in two corners, the suit large in the middle. */
 @Composable
-private fun SuitCard(rank: String, pip: String, ink: Color) {
+private fun SuitCard(rank: String, pip: String, ink: Color, court: Int?) {
     Box(Modifier.size(CARD_WIDTH.dp, CARD_HEIGHT.dp).padding(4.dp)) {
         Text(rank, Modifier.align(Alignment.TopStart), color = ink, style = MaterialTheme.typography.labelLarge)
-        Text(pip, Modifier.align(Alignment.Center), color = ink, style = MaterialTheme.typography.headlineMedium)
+        if (court == null) {
+            Text(pip, Modifier.align(Alignment.Center), color = ink, style = MaterialTheme.typography.headlineMedium)
+        } else {
+            Column(Modifier.align(Alignment.Center), horizontalAlignment = Alignment.CenterHorizontally) {
+                CourtFigure(court, ink)
+                Text(pip, color = ink, style = MaterialTheme.typography.titleMedium)
+            }
+        }
         Text(
             rank,
             Modifier.align(Alignment.BottomEnd).rotate(HALF_TURN),

@@ -5,7 +5,7 @@ import kotlin.random.Random
 
 /** What can happen on a square of the party board. [amount] tells whether the number matters. */
 enum class FieldKind(val code: String, val icon: String, val title: LocalizedText, val amount: Boolean = false) {
-    REST("rest", "⬜", text("Pihenő", "Rest")),
+    REST("rest", "😌", text("Pihenő", "Rest")),
     DRINK("drink", "🍺", text("Igyál", "Drink"), amount = true),
     GIVE("give", "👉", text("Ossz ki kortyot", "Hand out sips"), amount = true),
     ALL("all", "🍻", text("Mindenki iszik", "Everybody drinks")),

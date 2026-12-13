@@ -89,12 +89,16 @@ private fun CardStyle.rank(rank: Int): LocalizedText = when (this) {
 }
 
 /** @param move what to send to play this card; null if it cannot be played now. */
+private const val TEN = 10
+
 internal fun CardStyle.face(card: PlayingCard, move: String? = null): Face {
     val rank = rank(card.rank)
     val suit = suit(card.suit)
     val between = if (this == CardStyle.FRENCH) "" else " "
     val label = text("$suit$between${rank.hu}", "$suit$between${rank.en}")
-    return Face(label, tint(card.suit), move, rank, suit)
+    // The colour deck has no pictured cards.
+    val court = (card.rank - TEN).takeIf { it > 0 && this != CardStyle.COLOURS }
+    return Face(label, tint(card.suit), move, rank, suit, court)
 }
 
 /** The index in a card move like "c3" or an action like "a1". */

@@ -43,6 +43,7 @@ data class BoardState(
     val mini: MiniRun? = null,
     val scores: Map<PlayerId, Int> = emptyMap(),
     val moves: Int = 0,
+    val die: Die? = null,
     val finished: Boolean = false,
 ) {
     val players: List<Player> get() = context.players
@@ -122,6 +123,7 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
         val place = minOf(state.place(player) + die, state.finish)
         val moved = state.copy(
             places = state.places + (player to place),
+            die = Die(die, (state.die?.number ?: 0) + 1),
             news = listOf(text("🎲 $name $die-t dobott.", "🎲 $name rolled $die.")),
         )
         val field = moved.field(place)
@@ -291,6 +293,7 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
             status = standings(state),
             choices = choices(state),
             track = track(state),
+            die = state.die,
             expected = if (state.finished) emptySet() else expected(state),
             scores = state.scores,
             finished = state.finished,
@@ -307,7 +310,12 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
             state.finish -> "🏆"
             else -> state.field(place)!!.kind.icon
         }
-        val here = state.players.filter { state.place(it.id) == place }
-        Square(icon, here.joinToString("") { it.name.take(1) }, here.any { it.id == state.current })
+        val here = state.players.indices.filter { state.place(state.players[it].id) == place }
+        Square(
+            icon = icon,
+            pawns = here.joinToString("") { state.players[it].name.take(1) },
+            current = here.any { state.players[it].id == state.current },
+            who = here,
+        )
     }
 }

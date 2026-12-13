@@ -46,7 +46,8 @@ internal fun TableBody(seats: Seats) {
     val shared = seats.shared
     Narration(seats)
     when {
-        shared.choices.isNotEmpty() -> Choices(seats)
+        // A board stays on the screen through all its phases, so that the pawns can walk.
+        shared.choices.isNotEmpty() || shared.track.isNotEmpty() -> Choices(seats)
 
         // A phone of one's own always shows that player's view, secret included.
         seats.mine.size == 1 -> Own(seats, seats.mine.single())
@@ -69,7 +70,6 @@ private fun Choices(seats: Seats) {
     view.title?.let { title -> BilingualCard(view.players, seats.language) { title[it] } }
     view.info?.let { info -> Note(shared(view.players, seats.language) { info[it] }) }
     view.status?.let { status -> Note(shared(view.players, seats.language) { status[it] }) }
-    BoardTrack(view.track, seats.bigScreen)
     // With nobody to wait for, anybody at the screen may tap.
     seats.mine.firstOrNull { view.resting || it.id in view.expected }?.let { player ->
         view.choices.forEachIndexed { index, choice ->
@@ -78,6 +78,7 @@ private fun Choices(seats: Seats) {
             }
         }
     }
+    BoardTrack(view, seats.bigScreen)
     BoardLines(view, view.players, seats.language)
     Translations(view.typed, seats.language)
 }
@@ -109,7 +110,7 @@ private fun Own(seats: Seats, player: Player) {
     view.status?.let { Note(it[language]) }
     Secret(view.secret, language)
     view.grid?.let { ColourBoard(it) }
-    CardRow(view.cards, language)
+    CardRow(view.cards, language, thrown = true)
     CardRow(view.hand, language) { seats.send(TableAction.Send(player.id, listOf(it), seats.now())) }
     view.help.forEach { Note(it[language]) }
     view.seconds?.takeIf { view.task == null }?.let { Countdown(it, view.step) {} }
@@ -161,8 +162,7 @@ private fun Common(seats: Seats) {
     view.info?.let { info -> Note(shared(players, seats.language) { info[it] }) }
     view.status?.let { status -> Note(shared(players, seats.language) { status[it] }) }
     view.grid?.let { ColourBoard(it) }
-    CardRow(view.cards, seats.language)
-    BoardTrack(view.track, seats.bigScreen)
+    CardRow(view.cards, seats.language, thrown = true)
     view.seconds?.let { Countdown(it, view.step) {} }
     SharedPhotos(view.photos, seats.bigScreen)
     Shown(seats)
