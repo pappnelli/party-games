@@ -63,7 +63,7 @@
 | Egytelefonos játékok böngészőben: kipróbálás iPhone-on | 5 (ellenőrizendő) | Kész: a böngésző a teljes appot futtatja, a paklik a szerverről jönnek. Asztali böngészőben, telefonméretben kipróbálva; iPhone Safari, hang, felolvasás, ébren tartás és a vissza gesztus még nem |
 | Böngészőben: Homlokra! döntéssel és fekvő képernyő | 5+ | Ott gombbal megy a „talált / passz”. A döntésérzékeléshez iPhone-on külön engedély kell |
 | Böngészőben: az emojik az első pillanatban üres négyzetek | 5+ (szépséghiba) | A betűkészlet késve töltődik be; megoldás: saját emoji-betűkészlet előtöltése (kb. 10 MB) |
-| Böngészőben: internet nélküli működés (telepíthető webapp) | 5+ | Most a szerver kell az induláshoz |
+| Telepíthető webapp: kipróbálás iPhone-on és Androidon | 5 (ellenőrizendő) | Kész: kezdőképernyőre tehető, és az első betöltés után szerver nélkül is indul (asztali Chrome-ban kipróbálva). Csak https címen működik, a telefon saját (LAN) szerverén nem; az iPhone-os telepítés és offline indulás még nincs kipróbálva |
 | Több telefonos mód kipróbálása valódi telefonokkal, wifin | 2a (ellenőrizendő) | Windows tűzfal: a Java engedélyezése magánhálózaton |
 | 2c játékok végigjátszása valódi társasággal | 2c (ellenőrizendő) | Robotjátékosokkal mind a 27 végigfut; élőben csak Árnyalat, Gyorsabb kéz, bingó, kvíz, Ki ismer jobban? volt kipróbálva, azok is csak egy-egy körig |
 | QR-olvasás az appból valódi telefonon | 2c (ellenőrizendő) | Emulátoron a Google-szkenner nem töltődik le, ott csak a hibaüzenet látszott |
