@@ -38,13 +38,26 @@ jobs:
             exit 1
           fi
           echo "$KEYSTORE" | tr -d '\r\n ' | base64 -d > "$RUNNER_TEMP/release.keystore"
+      # On its own: everything at once has made single tools fail for lack of memory.
+      - name: Test
+        run: |
+          set -o pipefail
+          ./gradlew jvmTest 2>&1 | tee build.log
       - name: Build the signed app
         env:
           SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
         run: |
           export SIGNING_KEYSTORE_FILE="$RUNNER_TEMP/release.keystore"
-          ./gradlew -PwithWeb jvmTest :apps:android:assembleRelease
+          set -o pipefail
+          ./gradlew -PwithWeb :apps:android:assembleRelease 2>&1 | tee -a build.log
           cp apps/android/build/outputs/apk/release/android-release.apk "party-games-$GITHUB_REF_NAME.apk"
+      - name: Summarise the failure
+        if: failure()
+        run: |
+          errors=$(grep -E 'Caused by|ERROR|Error:|error:|out of memory|OutOfMemory|exit value|Killed' build.log | head -25 | cut -c1-300 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
+          echo "::error title=Error lines::$errors"
+          msg=$(grep -E -A8 'What went wrong|^e: |Test.*FAILED' build.log | head -50 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
+          echo "::error title=Build failed::$msg"
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
