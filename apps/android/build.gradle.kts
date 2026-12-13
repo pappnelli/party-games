@@ -29,8 +29,8 @@ android {
     namespace = "hu.partygames.app"
     defaultConfig {
         applicationId = "hu.partygames.app"
-        versionCode = 130
-        versionName = "1.3.0"
+        versionCode = 140
+        versionName = "1.4.0"
     }
     signingConfigs {
         if (keystorePath != null) {
