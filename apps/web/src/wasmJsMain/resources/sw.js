@@ -7,12 +7,15 @@ self.addEventListener('activate', event => event.waitUntil(self.clients.claim())
 // Files named after their content never change; everything else is asked for first, so an update shows at
 // once, and the copy is only used when the server cannot be reached.
 const NAMED_BY_CONTENT = /\/[0-9a-f]{16,}\.wasm$/;
+// The app draws its emoji with pieces of a font it fetches from here as it needs them; they never change.
+const FONTS = 'https://fonts.gstatic.com';
 
 async function answer(request) {
     const cache = await caches.open(CACHE);
     // Every page of the app (/, /tv, ?room=…) is the same file.
     const key = request.mode === 'navigate' ? '/' : request;
-    if (NAMED_BY_CONTENT.test(new URL(request.url).pathname)) {
+    const url = new URL(request.url);
+    if (url.origin === FONTS || NAMED_BY_CONTENT.test(url.pathname)) {
         const kept = await cache.match(key);
         if (kept) return kept;
     }
@@ -29,7 +32,8 @@ async function answer(request) {
 
 self.addEventListener('fetch', event => {
     const url = new URL(event.request.url);
-    if (event.request.method !== 'GET' || url.origin !== self.location.origin || url.pathname === '/health') return;
+    const ours = url.origin === self.location.origin && url.pathname !== '/health';
+    if (event.request.method !== 'GET' || !(ours || url.origin === FONTS)) return;
     event.respondWith(answer(event.request));
 });
 

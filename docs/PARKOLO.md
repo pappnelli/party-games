@@ -57,12 +57,12 @@
 | 3c játékok és újdonságok kipróbálása valódi telefonokkal és TV-n | 3c (ellenőrizendő) | Különösen: a narrálás magyar hangja Androidon, az emojirejtvény emojijai a TV böngészőjében, a lánc-GIF elküldése |
 | Képernyőfotók összehasonlítása korábbi állapottal, világos téma, nagy betű | 3+ | A Roborazzi most csak elkészíti a képeket (CI-melléklet); referencia-képeket Linuxon kellene rögzíteni |
 | Maestro: teljes játékmenet és több telefonos mód | 3+ | Most egy rövid füstteszt megy a kezdőképernyőtől egy elindult játékig |
-| Narrálás a böngészőben (TV) | 3+ | A telefon felolvas; a böngészős TV egyelőre csak kiírja a szöveget |
+| Narrálás a böngészőben (TV): kipróbálás valódi TV-n és iPhone-on | 7a (ellenőrizendő) | A böngésző is felolvas (a saját hangjaival). Érintés nélkül megnyitott oldalon egyes böngészők nem engedik a hangot |
 | Paklifrissítés kipróbálása valódi telefonon | 3c (ellenőrizendő) | A v1.1.0 utáni kiadás tudja először: módosítás, feltöltés, majd az app kétszeri indítása |
 | QR-kódos csatlakozás kipróbálása valódi telefonnal és TV-vel | 2b (ellenőrizendő) | Android + iPhone böngésző, okos-TV böngésző (régi TV-n a WebAssembly hiányozhat) |
 | Egytelefonos játékok böngészőben: kipróbálás iPhone-on | 5 (ellenőrizendő) | Kész: a böngésző a teljes appot futtatja, a paklik a szerverről jönnek. Asztali böngészőben, telefonméretben kipróbálva; iPhone Safari, hang, felolvasás, ébren tartás és a vissza gesztus még nem |
-| Böngészőben: Homlokra! döntéssel és fekvő képernyő | 5+ | Ott gombbal megy a „talált / passz”. A döntésérzékeléshez iPhone-on külön engedély kell |
-| Böngészőben: az emojik az első pillanatban üres négyzetek | 5+ (szépséghiba) | A betűkészlet késve töltődik be; megoldás: saját emoji-betűkészlet előtöltése (kb. 10 MB) |
+| Böngészőben: Homlokra! döntéssel, kipróbálás valódi telefonon | 7a (ellenőrizendő) | Kész: a döntés böngészőben is „talált / passz”, iPhone-on előbb engedélyt kér. Asztali böngészőben szimulált mozdulatokkal ment (iPhone-ág is). A képernyőt a böngésző nem tudja elforgatni: forgatási zárral a szó állva marad |
+| Böngészőben: az emojik az első látogatáskor néhány másodpercig üres négyzetek | 5+ (szépséghiba) | A betűkészlet darabjai a Google szerveréről jönnek; 7a óta a webapp elmenti őket, így később azonnal megvannak és internet nélkül is (amit egyszer már megjelenített). Nyilvános adatkezelési leírásban a Google Fonts elérését meg kell említeni |
 | Telepíthető webapp: kipróbálás iPhone-on és Androidon | 5 (ellenőrizendő) | Kész: kezdőképernyőre tehető, és az első betöltés után szerver nélkül is indul (asztali Chrome-ban kipróbálva). Csak https címen működik, a telefon saját (LAN) szerverén nem; az iPhone-os telepítés és offline indulás még nincs kipróbálva |
 | Több telefonos mód kipróbálása valódi telefonokkal, wifin | 2a (ellenőrizendő) | Windows tűzfal: a Java engedélyezése magánhálózaton |
 | 2c játékok végigjátszása valódi társasággal | 2c (ellenőrizendő) | Robotjátékosokkal mind a 27 végigfut; élőben csak Árnyalat, Gyorsabb kéz, bingó, kvíz, Ki ismer jobban? volt kipróbálva, azok is csak egy-egy körig |

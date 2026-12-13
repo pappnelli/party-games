@@ -8,6 +8,9 @@ import hu.partygames.core.model.Language
 import hu.partygames.ui.app.PartyPlatform
 import hu.partygames.ui.app.PhotoSource
 import kotlin.io.encoding.Base64
+import kotlinx.coroutines.channels.awaitClose
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.callbackFlow
 import org.jetbrains.skia.EncodedImageFormat
 import org.jetbrains.skia.Image
 
@@ -96,6 +99,35 @@ private object BrowserPhotos : PhotoSource {
     override fun take(onPhoto: (String) -> Unit) = choosePicture(true, onPhoto)
 }
 
+// iPhone asks the person before a page may feel the phone move, and only in answer to a tap.
+private fun expectMotion(wanted: Boolean): Unit = js(
+    """{
+    window.partyTilt = wanted;
+    const Motion = window.DeviceMotionEvent;
+    if (!wanted || window.partyTiltAsked || !Motion || !Motion.requestPermission) return;
+    window.addEventListener('pointerup', () => {
+        if (!window.partyTilt || window.partyTiltAsked) return;
+        window.partyTiltAsked = true;
+        Motion.requestPermission().catch(() => { window.partyTiltAsked = false; });
+    }, { once: true });
+    }""",
+)
+
+// Gravity towards the screen's normal, as Android counts it; iPhone reports it with the opposite sign.
+private fun watchMotion(onZ: (Double) -> Unit): JsAny = js(
+    """{
+    const sign = window.DeviceMotionEvent && window.DeviceMotionEvent.requestPermission ? -1 : 1;
+    const listener = event => {
+        const gravity = event.accelerationIncludingGravity;
+        if (gravity && gravity.z !== null) onZ(sign * gravity.z);
+    };
+    window.addEventListener('devicemotion', listener);
+    return listener;
+    }""",
+)
+
+private fun unwatchMotion(listener: JsAny): Unit = js("window.removeEventListener('devicemotion', listener)")
+
 /** What a browser can do of a phone's jobs. */
 private fun android(): Boolean = js("/Android/i.test(navigator.userAgent)")
 
@@ -103,6 +135,15 @@ private fun visit(address: String): Unit = js("window.location.href = address")
 
 internal object WebPlatform : PartyPlatform {
     override val photos: PhotoSource = BrowserPhotos
+
+    override val tilt: Flow<Float>
+        get() = callbackFlow {
+            val listener = watchMotion { trySend(it.toFloat()) }
+            awaitClose { unwatchMotion(listener) }
+        }
+
+    /** A browser cannot turn the screen; this is only the sign that tilting is about to matter. */
+    override fun forceLandscape(enabled: Boolean) = expectMotion(enabled)
 
     override fun tick() = beep(TICK_HERTZ, TICK_MILLIS)
 
