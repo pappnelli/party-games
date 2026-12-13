@@ -28,7 +28,7 @@ private val NetMinutes = mapOf(
     "doodle-duel" to 15, "telephone" to 15, "quick-sketch" to 8, "air-draw" to 10,
     "speed-friending" to 12,
     "party-board" to 30,
-    "thirty-one" to 12, "makao" to 15, "president" to 15,
+    "thirty-one" to 12, "makao" to 15, "president" to 15, "duel" to 25,
 )
 private const val USUAL_MINUTES = 10
 
