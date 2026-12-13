@@ -85,6 +85,8 @@
 | Párbaj kísérő mód (szerepek + életerő) | 5 | A digitális Párbajjal együtt |
 | Nyilvánosan megosztható közösségi paklik | 4+ | Moderálás és jelentés kell hozzá |
 | Fotós játékok kipróbálása valódi telefonokkal és TV-n | 5b (ellenőrizendő) | Emulátoron a kamera, a galéria és a szavazás ment (a telefon volt a szerver, két robotjátékossal); böngészőben a kép kicsinyítése próbaképpel. Valódi kamera, iPhone/Android böngésző fájlválasztója, TV-elrendezés és a kiadási (R8) APK még nem |
+| Légrajz kipróbálása valódi telefonon (kézkövetés, csípés érzékenysége) | 5c (ellenőrizendő) | Emulátoron az engedélykérés, a kamerakép, a modell betöltése és az ujjas rajzolás ment; kezet az emulátor nem tud mutatni, a kiadási (R8) APK-t sem futtattuk |
+| Kézkövetés böngészőben és 32 bites telefonon | 5+ | Ott ujjal lehet rajzolni. Böngészőben a MediaPipe webes változata kellene; a 32 bites telefonokhoz a használt MediaPipe verzióban nincs könyvtár |
 | Kié ez a kép?: véletlen képek a telefon galériájából | 5+ | A terv eredeti ötlete. Most a játékos maga választ a rendszer képválasztójával, küldés előtt bármelyiket kidobhatja. A véletlen módhoz a teljes galériához kellene hozzáférés |
 | Fotók egyszeri átküldése a szerverről | 5+ | Most minden állapotváltozásnál újra mennek a képek; sok játékosnál a felhős szerveren ez érezhető adatforgalom (nagyságrendileg tíz-húsz MB körönként) |
 | „Támogasd a fejlesztést" link | később | Az app ingyenes marad |
