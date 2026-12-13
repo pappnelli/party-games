@@ -94,7 +94,14 @@ data class ColourGrid(
  * @param move what to send to play it; null if it cannot be played now.
  */
 @Serializable
-data class Face(val label: LocalizedText, val tint: Int = 0, val move: String? = null)
+data class Face(
+    val label: LocalizedText,
+    val tint: Int = 0,
+    val move: String? = null,
+    /** For cards with suits: the rank for the corners and the suit drawn in the middle. */
+    val rank: LocalizedText? = null,
+    val pip: String? = null,
+)
 
 /** A square of a board game; [pawns] are the initials of those standing on it. */
 @Serializable

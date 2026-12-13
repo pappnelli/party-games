@@ -93,7 +93,8 @@ internal fun CardStyle.face(card: PlayingCard, move: String? = null): Face {
     val rank = rank(card.rank)
     val suit = suit(card.suit)
     val between = if (this == CardStyle.FRENCH) "" else " "
-    return Face(text("$suit$between${rank.hu}", "$suit$between${rank.en}"), tint(card.suit), move)
+    val label = text("$suit$between${rank.hu}", "$suit$between${rank.en}")
+    return Face(label, tint(card.suit), move, rank, suit)
 }
 
 /** The index in a card move like "c3" or an action like "a1". */
