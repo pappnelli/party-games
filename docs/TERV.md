@@ -783,7 +783,7 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 - Légrajz (CameraX + MediaPipe), Kié ez a kép?, Fotókihívás.
 - LAN mód, Chromecast receiver.
 - Fordítás gomb a játékosok által írt szövegekhez.
-- Párbaj digitális változat, iOS, opcionális AI-tartalom.
+- ✅ Párbaj digitális változat és kísérő mód ([szabályok](PARBAJ.md)). iOS, opcionális AI-tartalom: parkolóban.
 - Visszatérés a [PARKOLO.md](PARKOLO.md) tételeire.
 
 ---

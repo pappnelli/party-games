@@ -71,7 +71,7 @@ class DuelTest {
     fun sidesStayHiddenAndOnlyTheCaptainIsShown() {
         val game = LocalGameSession(DuelNet(), players(5), PartyProfile(), seed = 7)
         val shared = game.view.value
-        assertTrue(shared.secret.isEmpty() && shared.hand.isEmpty())
+        assertTrue(shared.secret.isEmpty() && shared.hand.isEmpty() && shared.help.isEmpty())
         val sides = shared.board.count { line -> DuelRole.entries.any { it.label.en in line.notes.single().en } }
         assertEquals(1, sides)
         assertTrue(players(5).all { game.viewFor(it.id).secret.isNotEmpty() })

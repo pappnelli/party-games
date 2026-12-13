@@ -111,6 +111,7 @@ private fun Own(seats: Seats, player: Player) {
     view.grid?.let { ColourBoard(it) }
     CardRow(view.cards, language)
     CardRow(view.hand, language) { seats.send(TableAction.Send(player.id, listOf(it), seats.now())) }
+    view.help.forEach { Note(it[language]) }
     view.seconds?.takeIf { view.task == null }?.let { Countdown(it, view.step) {} }
     view.drawing?.let { ShownDrawing(it, view.step, language, seats.bigScreen) }
     if (view.chain.isNotEmpty() && !seats.bigScreen) SaveChain(view.chain, language)
@@ -176,6 +177,7 @@ private fun Common(seats: Seats) {
             if (open) {
                 Secret(own.secret, player.language)
                 CardRow(own.hand, player.language)
+                own.help.forEach { Note(it[player.language]) }
             }
         }
     }

@@ -127,6 +127,8 @@ data class TableView(
     val info: LocalizedText? = null,
     /** Only ever filled in the view of the player it belongs to. */
     val secret: List<LocalizedText> = emptyList(),
+    /** What the cards of the own hand do; shown under them, so that the cards stay in sight. */
+    val help: List<LocalizedText> = emptyList(),
     val task: Task? = null,
     val expected: Set<PlayerId> = emptySet(),
     val done: Set<PlayerId> = emptySet(),

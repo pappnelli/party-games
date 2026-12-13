@@ -18,7 +18,8 @@ internal fun duelView(base: TableView, data: DuelData, step: String, viewer: Pla
             text(lines.joinToString("\n") { it.hu }, lines.joinToString("\n") { it.en })
         },
         board = data.order.map { line(data, it, step) },
-        secret = own?.let { listOf(secret(it)) + help(it) }.orEmpty(),
+        secret = listOfNotNull(own?.let(::secret)),
+        help = own?.let(::help).orEmpty(),
         hand = viewer?.let { player ->
             data.of(player).hand.mapIndexed { index, card ->
                 face(card, "c$index".takeIf { asked && data.playable(step, player, card) })
