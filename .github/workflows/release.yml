@@ -43,7 +43,7 @@ jobs:
           SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
         run: |
           export SIGNING_KEYSTORE_FILE="$RUNNER_TEMP/release.keystore"
-          ./gradlew jvmTest :apps:android:assembleRelease
+          ./gradlew -PwithWeb jvmTest :apps:android:assembleRelease
           cp apps/android/build/outputs/apk/release/android-release.apk "party-games-$GITHUB_REF_NAME.apk"
       - name: Publish
         env:

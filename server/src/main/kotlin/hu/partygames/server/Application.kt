@@ -1,6 +1,6 @@
 package hu.partygames.server
 
-import hu.partygames.core.content.Decks
+import hu.partygames.core.content.Card
 import hu.partygames.core.content.withOwn
 import hu.partygames.core.net.ClientMessage
 import hu.partygames.core.net.NetJson
@@ -42,21 +42,22 @@ private const val MAX_FRAME = 512L * 1024
 private const val BACKLOG = 64
 private const val YEAR_SECONDS = 365 * 24 * 60 * 60
 
-internal fun bundledDeck(name: String) = Decks.parse(
-    requireNotNull(Hub::class.java.getResource("/decks/$name.json")) { "Missing deck: $name" }.readText(),
-)
-
-/** The hub with every game, able to mix a host's own cards into the bundled decks. */
-internal fun partyHub() = Hub(onlineGames(::bundledDeck)) { id, packs ->
-    OnlineCatalog.firstOrNull { it.id == id }?.create { name -> bundledDeck(name).withOwn(name, packs) }
+/** The hub with every game, able to mix a host's own cards into the decks. */
+fun partyHub(deck: (String) -> List<Card>) = Hub(onlineGames(deck)) { id, packs ->
+    OnlineCatalog.firstOrNull { it.id == id }?.create { name -> deck(name).withOwn(name, packs) }
 }
 
 /**
  * @param web folder of the built browser client; without it only the app can join.
  * @param proxied whether a hosting provider's proxy sits in front and tells who the client is.
+ * @param deckFile the current deck files, for installed apps to refresh theirs; null if there is none.
  */
-
-fun Application.partyServer(hub: Hub = partyHub(), web: File? = null, proxied: Boolean = false) {
+fun Application.partyServer(
+    hub: Hub,
+    web: File? = null,
+    proxied: Boolean = false,
+    deckFile: (String) -> ByteArray? = { null },
+) {
     intercept(ApplicationCallPipeline.Plugins) {
         call.response.headers.append("X-Content-Type-Options", "nosniff")
         call.response.headers.append("X-Frame-Options", "DENY")
@@ -71,7 +72,7 @@ fun Application.partyServer(hub: Hub = partyHub(), web: File? = null, proxied: B
     }
     routing {
         get("/health") { call.respondText("ok") }
-        deckFiles()
+        deckFiles(deckFile)
         webSocket("/ws") {
             val forwarded = call.request.headers["X-Forwarded-For"]?.substringBefore(',')?.trim()
             serve(hub, forwarded?.takeIf { proxied } ?: call.request.local.remoteAddress)
@@ -90,14 +91,14 @@ fun Application.partyServer(hub: Hub = partyHub(), web: File? = null, proxied: B
 private val DeckFile = Regex("[a-z0-9-]+\\.json")
 
 /** The current decks, for installed apps to refresh theirs. "v1" is the format of the cards. */
-private fun Route.deckFiles() {
+private fun Route.deckFiles(deckFile: (String) -> ByteArray?) {
     get("/decks/v1/{file}") {
         val file = call.parameters["file"].orEmpty()
-        val deck = file.takeIf(DeckFile::matches)?.let { Hub::class.java.getResource("/decks/$it") }
+        val deck = file.takeIf(DeckFile::matches)?.let(deckFile)
         if (deck == null) {
             call.respond(HttpStatusCode.NotFound)
         } else {
-            call.respondBytes(deck.readBytes(), ContentType.Application.Json)
+            call.respondBytes(deck, ContentType.Application.Json)
         }
     }
 }

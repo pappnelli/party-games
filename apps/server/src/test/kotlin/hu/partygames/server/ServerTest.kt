@@ -19,7 +19,8 @@ import hu.partygames.games.online.PromptAction
 import hu.partygames.games.online.PromptPhase
 import hu.partygames.games.online.PromptView
 import io.ktor.client.HttpClient
-import io.ktor.client.engine.cio.CIO
+import io.ktor.client.engine.cio.CIO as ClientCIO
+import io.ktor.server.cio.CIO
 import io.ktor.server.engine.embeddedServer
 import io.ktor.server.netty.Netty
 import kotlin.test.Test
@@ -36,11 +37,11 @@ import kotlinx.coroutines.withTimeout
 /** A real server and real clients over a local socket: the same path a phone takes. */
 class ServerTest {
     private class Party(val address: String, val scope: CoroutineScope) {
-        fun device() = RoomClient(scope, HttpClient(CIO))
+        fun device() = RoomClient(scope, HttpClient(ClientCIO))
     }
 
     private fun party(test: suspend Party.() -> Unit) = runBlocking {
-        val server = embeddedServer(Netty, port = 0, host = "127.0.0.1") { partyServer() }.start()
+        val server = embeddedServer(Netty, port = 0, host = "127.0.0.1") { cloudServer() }.start()
         val scope = CoroutineScope(coroutineContext + Job())
         try {
             val port = server.engine.resolvedConnectors().first().port
@@ -156,6 +157,22 @@ class ServerTest {
         host.send(ClientMessage.Start("never-have-i-ever", PartyProfile(), packs = packs))
         val dealt = host.await { it.room?.game != null }.room!!.game!!.shared.toString()
         assertTrue("saját kártya" in dealt, dealt)
+    }
+
+    @Test
+    fun aPhoneCanHostWithItsOwnEngine() = runBlocking {
+        val server = embeddedServer(CIO, port = 0, host = "127.0.0.1") { partyServer(partyHub(::bundledDeck)) }
+        server.startSuspend()
+        val scope = CoroutineScope(coroutineContext + Job())
+        try {
+            val port = server.engine.resolvedConnectors().first().port
+            val host = RoomClient(scope, HttpClient(ClientCIO))
+            host.connect("127.0.0.1:$port", ClientMessage.Create(listOf(seat("Ann"))))
+            assertTrue(withTimeout(30_000) { host.await { it.welcome != null } }.welcome!!.code.isNotEmpty())
+        } finally {
+            scope.cancel()
+            server.stopSuspend(0, 0)
+        }
     }
 
     @Test

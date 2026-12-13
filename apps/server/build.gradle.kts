@@ -5,10 +5,11 @@ application {
 }
 
 dependencies {
-    implementation(project(":games:online"))
+    implementation(project(":server"))
     implementation(libs.ktor.server.netty)
     implementation(libs.ktor.server.websockets)
     implementation(libs.ktor.server.compression)
     implementation(libs.slf4j.simple)
     testImplementation(libs.ktor.client.cio)
+    testImplementation(libs.ktor.server.cio)
 }

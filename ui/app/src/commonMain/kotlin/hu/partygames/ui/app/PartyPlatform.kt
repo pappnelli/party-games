@@ -20,6 +20,9 @@ interface PartyPlatform {
     /** Hands a text to another app, such as a messenger. */
     fun shareText(text: String) = Unit
 
+    /** Null where the device cannot run the room server itself. */
+    val server: LocalServer? get() = null
+
     /** Reads a sentence aloud. */
     fun speak(text: String, language: Language) = Unit
 

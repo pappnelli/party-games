@@ -43,7 +43,8 @@
 | Google Cast (Chromecast) receiver | 5 | Addig: böngésző a TV-n + képernyőtükrözés |
 | Android TV app | 5+ | Opcionális |
 | iOS változat | 5+ | Ugyanabból a kódbázisból |
-| LAN mód (szerver a host telefonján) | 5 | |
+| LAN mód kipróbálása valódi telefonokkal: wifi és hotspot, böngészős csatlakozás, kikapcsolt képernyő | 5a (ellenőrizendő) | A telefon a szerver; emulátoron kipróbálva (szerver indítása, leállítása, böngészős csatlakozás a gépről); két valódi készülékkel még nem |
+| LAN mód: a szobát a QR-kód a telefon IP-jével mutatja, HTTPS nélkül | 5a (ismert korlát) | Zárt, saját hálózatra való; idegen wifin mások is látják a forgalmat |
 | Firebase App Distribution béta a barátoknak | 1a (halasztva) | Firebase-fiók kell hozzá; addig a GitHub-ról letölthető APK |
 | 1b játékok végigjátszása valódi társasággal | 1b (ellenőrizendő) | Különösen: Gyilkosos, Busz, Alibi, Királykupa mini-játék, díjkép elküldése valódi appba |
 | Rajzos játékok (Firkapárbaj, Rajztelefon, Gyorsfirka, Hamis művész) kipróbálása valódi telefonokkal és TV-n | 3a (ellenőrizendő) | Emulátoron, böngészőben és robotjátékosokkal ment; külön: a rajzolás érzete ujjal, a TV elrendezése, GIF küldése csevegőbe |

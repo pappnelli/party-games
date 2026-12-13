@@ -20,7 +20,7 @@ class DeckFilesTest {
 
     @Test
     fun theDecksMatchTheirFingerprintsAndNothingElseIsServed() = runBlocking {
-        val server = embeddedServer(Netty, port = 0, host = "127.0.0.1") { partyServer() }.start()
+        val server = embeddedServer(Netty, port = 0, host = "127.0.0.1") { cloudServer() }.start()
         try {
             val port = server.engine.resolvedConnectors().first().port
             val index = Decks.index(request(port, "/decks/v1/index.json").second.decodeToString())

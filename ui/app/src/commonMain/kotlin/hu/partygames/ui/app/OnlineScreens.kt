@@ -92,7 +92,9 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
         if (state.waking) {
             Note(t("A szerver ébred, ez akár egy percig is tarthat.", "The server is waking up; give it a minute."))
         }
+        val platform = LocalPlatform.current
         if (!online.browser) {
+            platform.server?.let { HostHere(it, online, language) }
             OutlinedTextField(
                 value = online.address,
                 onValueChange = { online.address = it.trim() },
@@ -106,7 +108,6 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
                 online.address = CLOUD_SERVER
             }
         }
-        val platform = LocalPlatform.current
         if (!online.browser && platform.canScan) {
             SecondaryButton(t("QR-kód beolvasása", "Scan the QR code")) {
                 platform.scan { online.invited(it) }

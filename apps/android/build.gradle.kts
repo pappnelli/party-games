@@ -1,7 +1,29 @@
+import javax.inject.Inject
+
 plugins { id("partygames.android-app") }
 
 // The release key is not in the repository: CI gets it from a secret (scripts/release-key.ps1 makes it).
 val keystorePath: String? = System.getenv("SIGNING_KEYSTORE_FILE")
+
+/** Puts the built browser client under "web/" among the assets. */
+abstract class CopyWebClient : DefaultTask() {
+    @get:InputDirectory
+    abstract val source: DirectoryProperty
+
+    @get:OutputDirectory
+    abstract val outputDir: DirectoryProperty
+
+    @get:Inject
+    abstract val files: FileSystemOperations
+
+    @TaskAction
+    fun copy() {
+        files.sync {
+            from(source) { exclude("**/*.map") }
+            into(outputDir.dir("web"))
+        }
+    }
+}
 
 android {
     namespace = "hu.partygames.app"
@@ -35,13 +57,28 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             signingConfig = signingConfigs.findByName("release")
-            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+        }
+    }
+}
+
+// With -PwithWeb the app carries the browser client, so a hosting phone can seat people without the app.
+if (providers.gradleProperty("withWeb").isPresent) {
+    val webAssets = tasks.register<CopyWebClient>("copyWebClient") {
+        dependsOn(":apps:web:wasmJsBrowserDistribution")
+        source.set(rootProject.layout.projectDirectory.dir("apps/web/build/dist/wasmJs/productionExecutable"))
+    }
+    androidComponents {
+        onVariants { variant ->
+            variant.sources.assets?.addGeneratedSourceDirectory(webAssets, CopyWebClient::outputDir)
         }
     }
 }
 
 dependencies {
     implementation(project(":ui:app"))
+    implementation(project(":server"))
+    implementation(libs.ktor.server.cio)
     implementation(libs.androidx.activity.compose)
     implementation(libs.ktor.client.okhttp)
     implementation(libs.androidx.lifecycle.viewmodel)

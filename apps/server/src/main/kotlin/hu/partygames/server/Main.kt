@@ -22,5 +22,5 @@ fun main() {
     localAddresses().forEach { println("  browser: http://$it:$port/     TV: http://$it:$port/tv") }
     val web = System.getenv("WEB_DIR")?.let(::File)
     val proxied = System.getenv("TRUST_PROXY") == "1"
-    embeddedServer(Netty, port = port, host = host) { partyServer(web = web, proxied = proxied) }.start(wait = true)
+    embeddedServer(Netty, port = port, host = host) { cloudServer(web, proxied) }.start(wait = true)
 }

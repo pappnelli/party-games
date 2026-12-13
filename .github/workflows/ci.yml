@@ -39,7 +39,7 @@ jobs:
       - name: Lint and build
         run: |
           set -o pipefail
-          ./gradlew :apps:android:lintDebug :apps:android:assembleDebug :apps:android:assembleRelease :apps:web:wasmJsBrowserDistribution :apps:server:installDist 2>&1 | tee -a build.log
+          ./gradlew -PwithWeb :apps:android:lintDebug :apps:android:assembleDebug :apps:android:assembleRelease :apps:web:wasmJsBrowserDistribution :apps:server:installDist 2>&1 | tee -a build.log
       - name: Draw the screenshots
         run: |
           set -o pipefail

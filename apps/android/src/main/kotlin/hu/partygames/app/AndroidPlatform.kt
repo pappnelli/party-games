@@ -38,6 +38,8 @@ class AndroidPlatform(private val activity: Activity) : PartyPlatform {
     private val vibrator = activity.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
     private val sensors = activity.getSystemService(Context.SENSOR_SERVICE) as? SensorManager
 
+    override val server = HostService.control(activity.applicationContext)
+
     // Creating a ToneGenerator can fail when the audio system is busy.
     private val tones = runCatching { ToneGenerator(AudioManager.STREAM_MUSIC, VOLUME) }.getOrNull()
 

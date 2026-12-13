@@ -58,7 +58,7 @@ if (-not (Test-Path "$root\local.properties")) {
 
 Push-Location $root
 try {
-    & .\gradlew.bat :apps:android:installDebug
+    & .\gradlew.bat -PwithWeb :apps:android:installDebug
     if ($LASTEXITCODE -ne 0) { throw "A build nem sikerült." }
     & $adb shell am start -n hu.partygames.app/.MainActivity
     Write-Host "Kész, az app fut a telefonon." -ForegroundColor Green
