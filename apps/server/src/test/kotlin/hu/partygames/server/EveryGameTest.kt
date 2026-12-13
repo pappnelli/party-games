@@ -154,6 +154,9 @@ class EveryGameTest {
 
         is Task.Draw, is Task.Play -> null
 
+        // Enough of a JPEG for the server, which never opens it.
+        is Task.Photo -> List(task.count) { "/9j/4AAQSkZJRg" }
+
         is Task.Bingo -> if (task.requests.isNotEmpty()) {
             listOf("answer", "0", "yes")
         } else {

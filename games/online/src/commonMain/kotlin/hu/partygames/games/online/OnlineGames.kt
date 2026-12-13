@@ -28,6 +28,7 @@ import hu.partygames.games.online.table.NeverNet
 import hu.partygames.games.online.table.OneNight
 import hu.partygames.games.online.table.OutOfContext
 import hu.partygames.games.online.table.PartyBoard
+import hu.partygames.games.online.table.PhotoChallenge
 import hu.partygames.games.online.table.President
 import hu.partygames.games.online.table.ProvocateurNet
 import hu.partygames.games.online.table.QuickSketchNet
@@ -49,6 +50,7 @@ import hu.partygames.games.online.table.TraitorsLaw
 import hu.partygames.games.online.table.TraitorsQuest
 import hu.partygames.games.online.table.TwoTruthsNet
 import hu.partygames.games.online.table.WhoSaidNet
+import hu.partygames.games.online.table.WhosePhoto
 import hu.partygames.games.online.table.actor
 import hu.partygames.games.online.table.miniGames
 
@@ -117,6 +119,11 @@ private val Drawings = listOf(
     game("fake-artist", "Hamis művész", "Fake Artist") { table(FakeArtistNet(it("fake-artist"))) },
 )
 
+private val Photos = listOf(
+    game("whose-photo", "Kié ez a kép?", "Whose Photo?") { table(WhosePhoto()) },
+    game("photo-challenge", "Fotókihívás", "Photo Challenge") { table(PhotoChallenge(it("photo-challenge"))) },
+)
+
 private val Others = listOf(
     game("bingo", "Ismerkedős bingó", "Icebreaker Bingo") { table(Bingo(it("bingo"))) },
     game("speed-friending", "Körforgó beszélgetés", "Speed Friending") { table(FriendingNet(it("speed-friending"))) },
@@ -152,6 +159,7 @@ val OnlineGroups: List<Pair<LocalizedText, List<OnlineGame>>> = listOf(
     LocalizedText("Szavazós", "Voting") to Voting,
     LocalizedText("Rejtett szerep", "Hidden roles") to Roles,
     LocalizedText("Rajzos", "Drawing") to Drawings,
+    LocalizedText("Fotós", "Photos") to Photos,
     LocalizedText("Tábla", "Board") to BoardGames,
     LocalizedText("Kártyaasztal", "Card table") to CardTableGames,
     LocalizedText("Ivós klasszikusok", "Drinking classics") to Drinking,

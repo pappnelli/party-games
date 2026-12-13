@@ -55,6 +55,8 @@ internal fun TaskInput(task: Task, view: TableView, player: Player, seats: Seats
 
         is Task.Bingo -> BingoCard(task, key, player.language, send)
 
+        is Task.Photo -> PhotoInput(task, key, player.language, send)
+
         // The cards themselves are tapped in the hand.
         is Task.Play -> PlayButtons(task.actions.map { it[player.language] }) { send(listOf("a$it")) }
 

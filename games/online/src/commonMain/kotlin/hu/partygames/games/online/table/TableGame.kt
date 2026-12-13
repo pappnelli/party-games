@@ -163,6 +163,7 @@ abstract class TableGame<D : Any> : GameDefinition<TableState<D>, TableAction, T
             step = "${state.round}-${state.step}",
             task = own.task.takeIf { asked },
             secret = if (viewer == null) emptyList() else own.secret,
+            photos = if (viewer == null) own.photos else emptyList(),
             hand = when {
                 viewer == null -> emptyList()
                 asked -> own.hand

@@ -113,6 +113,8 @@ private fun Own(seats: Seats, player: Player) {
     view.seconds?.takeIf { view.task == null }?.let { Countdown(it, view.step) {} }
     view.drawing?.let { ShownDrawing(it, view.step, language, seats.bigScreen) }
     if (view.chain.isNotEmpty() && !seats.bigScreen) SaveChain(view.chain, language)
+    // Pictures travel once per device, in the shared view.
+    SharedPhotos(seats.shared.photos, seats.bigScreen)
     val task = view.task
     if (task == null) {
         if (view.expected.isNotEmpty()) Progress(view, seats.language)
@@ -159,6 +161,7 @@ private fun Common(seats: Seats) {
     CardRow(view.cards, seats.language)
     BoardTrack(view.track, seats.bigScreen)
     view.seconds?.let { Countdown(it, view.step) {} }
+    SharedPhotos(view.photos, seats.bigScreen)
     Shown(seats)
     if (view.chain.isNotEmpty() && !seats.bigScreen) SaveChain(view.chain, seats.language)
     if (view.expected.isNotEmpty()) Progress(view, seats.language)

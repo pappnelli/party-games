@@ -45,6 +45,7 @@ val EditableDecks: List<EditableDeck> = listOf(
         t("Pörgő ({1}, {2}: játékosnevek)", "Spinner ({1}, {2}: player names)"),
         tags = listOf(CardTag("", t("Feladat", "Dare")), CardTag("rule", t("Tartós szabály", "Lasting rule"))),
     ),
+    EditableDeck("photo-challenge", t("Fotókihívás feladatai", "Photo Challenge tasks")),
     EditableDeck("board", t("Bulitábla feladatkártyái", "Party Board dare cards")),
     EditableDeck("provocateur", t("Provokátor", "Provocateur")),
     EditableDeck("punchline", t("Poénpárbaj", "Punchline Duel")),

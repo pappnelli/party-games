@@ -48,10 +48,22 @@ sealed interface Task {
     @SerialName("bingo")
     data class Bingo(val cells: List<BingoCell>, val people: List<String>, val requests: List<LocalizedText>) : Task
 
+    /**
+     * Up to [count] pictures, sent as base64 JPEG; with [camera] one can be taken now. After [seconds] the
+     * reply is [SKIP].
+     */
+    @Serializable
+    @SerialName("photo")
+    data class Photo(val count: Int, val camera: Boolean = false, val seconds: Int? = null) : Task
+
     /** Tap a playable card of the hand (the reply is its move) or a button (the reply is "a" and its index). */
     @Serializable
     @SerialName("play")
     data class Play(val actions: List<LocalizedText>) : Task
+
+    companion object {
+        const val SKIP = "skip"
+    }
 }
 
 @Serializable
@@ -119,6 +131,8 @@ data class TableView(
     val track: List<Square> = emptyList(),
     /** A whole chain, once all of it has been shown, for saving. */
     val chain: List<ChainLink> = emptyList(),
+    /** Pictures the players sent in; only in the shared view, so they travel once to each device. */
+    val photos: List<String> = emptyList(),
     /** A countdown to show; at zero the screen sends what it has. */
     val seconds: Int? = null,
     /** Read aloud by a shared phone or the big screen. */

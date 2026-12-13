@@ -36,6 +36,7 @@ import hu.partygames.games.online.OnlineCatalog
 import hu.partygames.games.online.OnlineGame
 import hu.partygames.games.online.OnlineGroups
 import hu.partygames.games.online.table.BoardRules
+import hu.partygames.games.online.table.PhotoRules
 import hu.partygames.games.online.table.QuizRules
 import hu.partygames.games.online.table.ShadeRules
 import hu.partygames.ui.designsystem.BigButton
@@ -51,6 +52,7 @@ private val NetRuleLabels = mapOf(
     "team" to LocalizedText("Csapatlétszám", "Team size"),
     "ruleLength" to LocalizedText("Szabályok hossza (kör)", "Rules last (rounds)"),
     "rows" to LocalizedText("Piramis sorai", "Pyramid rows"),
+    PhotoRules.EACH to LocalizedText("Kép fejenként", "Pictures each"),
     "bus" to LocalizedText("Busz hossza", "Bus length"),
     "final" to LocalizedText("Döntő a végén", "A final at the end"),
     "narrated" to LocalizedText("A telefon / TV narrál", "The phone / TV narrates"),

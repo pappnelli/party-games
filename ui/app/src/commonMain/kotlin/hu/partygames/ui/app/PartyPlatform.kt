@@ -6,6 +6,17 @@ import hu.partygames.core.model.Language
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.emptyFlow
 
+/**
+ * Getting a picture from the device. It arrives as a small JPEG in base64: scaled down, and without the
+ * data a camera stores beside the picture, such as where it was taken.
+ */
+interface PhotoSource {
+    /** The system's photo picker; the app sees only the chosen picture. */
+    fun pick(onPhoto: (String) -> Unit)
+
+    fun take(onPhoto: (String) -> Unit)
+}
+
 /** The few things only the device can do. Every method may silently do nothing. */
 interface PartyPlatform {
     /** Short tick of the bomb. */
@@ -19,6 +30,9 @@ interface PartyPlatform {
 
     /** Hands a text to another app, such as a messenger. */
     fun shareText(text: String) = Unit
+
+    /** Null where the device has no pictures to give. */
+    val photos: PhotoSource? get() = null
 
     /** Null where the device cannot run the room server itself. */
     val server: LocalServer? get() = null

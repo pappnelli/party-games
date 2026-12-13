@@ -11,6 +11,7 @@ import hu.partygames.core.model.SavedSetup
 import hu.partygames.ui.app.AppController
 import hu.partygames.ui.app.BrowserApp
 import hu.partygames.ui.app.PartyPlatform
+import hu.partygames.ui.app.PhotoSource
 import kotlin.io.encoding.Base64
 
 private const val STORAGE_KEY = "partygames"
@@ -35,8 +36,41 @@ private fun download(url: String, name: String): Unit =
 // Browsers only offer a clipboard to secure pages.
 private fun copy(text: String): Unit = js("{ if (navigator.clipboard) navigator.clipboard.writeText(text); }")
 
+// The browser's own file chooser; on a phone it offers the camera too. The picture is redrawn small,
+// which also drops what the camera stored beside it.
+private fun choosePicture(camera: Boolean, onPhoto: (String) -> Unit): Unit = js(
+    """{
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.accept = 'image/*';
+    if (camera) input.capture = 'environment';
+    input.onchange = async () => {
+        const file = input.files[0];
+        if (!file) return;
+        const picture = await createImageBitmap(file, { imageOrientation: 'from-image' });
+        const scale = Math.min(1, 560 / Math.max(picture.width, picture.height));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(picture.width * scale));
+        canvas.height = Math.max(1, Math.round(picture.height * scale));
+        canvas.getContext('2d').drawImage(picture, 0, 0, canvas.width, canvas.height);
+        let data = canvas.toDataURL('image/jpeg', 0.7);
+        if (data.length > 120000) data = canvas.toDataURL('image/jpeg', 0.45);
+        onPhoto(data.substring(data.indexOf(',') + 1));
+    };
+    input.click();
+    }""",
+)
+
+private object BrowserPhotos : PhotoSource {
+    override fun pick(onPhoto: (String) -> Unit) = choosePicture(false, onPhoto)
+
+    override fun take(onPhoto: (String) -> Unit) = choosePicture(true, onPhoto)
+}
+
 /** What a browser can do of a phone's jobs: saving a file and copying a text. */
 private object WebPlatform : PartyPlatform {
+    override val photos: PhotoSource = BrowserPhotos
+
     override fun shareText(text: String) = copy(text)
 
     override fun shareFile(bytes: ByteArray, name: String, mime: String) =

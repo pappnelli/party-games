@@ -13,5 +13,6 @@ kotlin {
         implementation(project(":ui:designsystem"))
         implementation(project(":core:text"))
         implementation(libs.qrose)
+        implementation(libs.compose.resources)
     }
 }

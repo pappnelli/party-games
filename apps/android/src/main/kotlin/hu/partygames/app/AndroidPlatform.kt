@@ -1,6 +1,5 @@
 package hu.partygames.app
 
-import android.app.Activity
 import android.content.ClipData
 import android.content.Context
 import android.content.Intent
@@ -16,6 +15,7 @@ import android.os.VibrationEffect
 import android.os.Vibrator
 import android.speech.tts.TextToSpeech
 import android.widget.Toast
+import androidx.activity.ComponentActivity
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.core.content.FileProvider
@@ -24,6 +24,7 @@ import com.google.mlkit.vision.codescanner.GmsBarcodeScannerOptions
 import com.google.mlkit.vision.codescanner.GmsBarcodeScanning
 import hu.partygames.core.model.Language
 import hu.partygames.ui.app.PartyPlatform
+import hu.partygames.ui.app.PhotoSource
 import java.io.File
 import java.util.Locale
 import kotlinx.coroutines.channels.awaitClose
@@ -34,11 +35,12 @@ import kotlinx.coroutines.flow.emptyFlow
 /** Sound, vibration, tilt and orientation. Missing hardware just means silence. */
 // One class answers everything the shared UI asks of the phone.
 @Suppress("TooManyFunctions")
-class AndroidPlatform(private val activity: Activity) : PartyPlatform {
+class AndroidPlatform(private val activity: ComponentActivity) : PartyPlatform {
     private val vibrator = activity.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
     private val sensors = activity.getSystemService(Context.SENSOR_SERVICE) as? SensorManager
 
     override val server = HostService.control(activity.applicationContext)
+    override val photos: PhotoSource = AndroidPhotos(activity)
 
     // Creating a ToneGenerator can fail when the audio system is busy.
     private val tones = runCatching { ToneGenerator(AudioManager.STREAM_MUSIC, VOLUME) }.getOrNull()

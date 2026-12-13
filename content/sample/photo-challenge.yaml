@@ -1,0 +1,31 @@
+# Photo Challenge: what to photograph. Format: see GenerateContentTask in build-logic.
+- {id: photo-0001, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami kék és kerek!", en: "Photograph something blue and round!"}}
+- {id: photo-0002, spice: 0, intimacy: 0, text: {hu: "Fotózz a legfurcsább tárgyat a szobában!", en: "Photograph the strangest object in the room!"}}
+- {id: photo-0003, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami egy arcra hasonlít!", en: "Photograph something that looks like a face!"}}
+- {id: photo-0004, spice: 0, intimacy: 0, text: {hu: "Fotózz a zoknidat művészi beállításban!", en: "Photograph your sock as a work of art!"}}
+- {id: photo-0005, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami régebbi nálad!", en: "Photograph something older than you!"}}
+- {id: photo-0006, spice: 0, intimacy: 0, text: {hu: "Fotózz a legpirosabb dolgot, amit találsz!", en: "Photograph the reddest thing you can find!"}}
+- {id: photo-0007, spice: 0, intimacy: 0, text: {hu: "Fotózz egy borítót egy nem létező lemezhez!", en: "Photograph a cover for an album that does not exist!"}}
+- {id: photo-0008, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami illik a hangulatodhoz!", en: "Photograph something that matches your mood!"}}
+- {id: photo-0009, spice: 0, intimacy: 0, text: {hu: "Fotózz egy apró dolgot úgy, hogy óriásinak tűnjön!", en: "Photograph something tiny made to look huge!"}}
+- {id: photo-0010, spice: 0, intimacy: 0, text: {hu: "Fotózz a legjobb árnyékot!", en: "Photograph the best shadow!"}}
+- {id: photo-0011, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, amit senki nem vinne haza!", en: "Photograph something nobody would take home!"}}
+- {id: photo-0012, spice: 0, intimacy: 0, text: {hu: "Fotózz két dolgot, amik nem illenek össze!", en: "Photograph two things that do not belong together!"}}
+- {id: photo-0013, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami puha!", en: "Photograph something soft!"}}
+- {id: photo-0014, spice: 0, intimacy: 0, text: {hu: "Fotózz a saját kezedet, mint egy állatot!", en: "Photograph your hand as an animal!"}}
+- {id: photo-0015, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami a gyerekkorodra emlékeztet!", en: "Photograph something that reminds you of childhood!"}}
+- {id: photo-0016, spice: 0, intimacy: 0, text: {hu: "Fotózz a tökéletes reklámfotót egy pohárról!", en: "Photograph the perfect advert for a glass!"}}
+- {id: photo-0017, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit háromból!", en: "Photograph three of something!"}}
+- {id: photo-0018, spice: 0, intimacy: 0, text: {hu: "Fotózz a legunalmasabb dolgot izgalmasan!", en: "Photograph the dullest thing made exciting!"}}
+- {id: photo-0019, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami világít!", en: "Photograph something that glows!"}}
+- {id: photo-0020, spice: 0, intimacy: 0, text: {hu: "Fotózz egy betűt tárgyakból kirakva!", en: "Photograph a letter built out of objects!"}}
+- {id: photo-0021, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami zöld és nem növény!", en: "Photograph something green that is not a plant!"}}
+- {id: photo-0022, spice: 0, intimacy: 0, text: {hu: "Fotózz egy csendéletet 30 másodperc alatt!", en: "Photograph a still life made in thirty seconds!"}}
+- {id: photo-0023, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami pont belefér a tenyeredbe!", en: "Photograph something that just fits in your palm!"}}
+- {id: photo-0024, spice: 0, intimacy: 0, text: {hu: "Fotózz a helyiség titkos zugát!", en: "Photograph the secret corner of this place!"}}
+- {id: photo-0025, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami szimmetrikus!", en: "Photograph something symmetrical!"}}
+- {id: photo-0026, spice: 0, intimacy: 0, text: {hu: "Fotózz egy horrorfilm plakátját!", en: "Photograph a horror film poster!"}}
+- {id: photo-0027, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami ehető és gyönyörű!", en: "Photograph something edible and beautiful!"}}
+- {id: photo-0028, spice: 0, intimacy: 0, text: {hu: "Fotózz a leghosszabb dolgot, ami ráfér a képre!", en: "Photograph the longest thing that fits in the frame!"}}
+- {id: photo-0029, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami a jövőből jött!", en: "Photograph something from the future!"}}
+- {id: photo-0030, spice: 0, intimacy: 0, text: {hu: "Fotózz egy tárgyat, mintha híresség lenne!", en: "Photograph an object posing as a celebrity!"}}
