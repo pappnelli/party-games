@@ -786,6 +786,7 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 - ✅ Párbaj digitális változat és kísérő mód ([szabályok](PARBAJ.md)). iOS, opcionális AI-tartalom: parkolóban.
 - Visszatérés a [PARKOLO.md](PARKOLO.md) tételeire.
   - ✅ Egytelefonos játékok a böngészőben (iPhone-on is): a webes kliens a teljes appot futtatja, telepíthető, és az első betöltés után internet nélkül is indul.
+  - ✅ Makaó és Elnök: választható házi szabályok (azonos lapok egyszerre, hetes elhárítása, Makaó elkapása, forradalom, nyolcas-stop).
 
 ---
 

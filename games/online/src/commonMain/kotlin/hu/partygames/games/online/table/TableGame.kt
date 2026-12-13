@@ -75,6 +75,9 @@ abstract class TableGame<D : Any> : GameDefinition<TableState<D>, TableAction, T
     /** What [viewer] (null: the shared screen) sees; the common fields are filled in by the caller. */
     protected abstract fun render(state: TableState<D>, viewer: PlayerId?): TableView
 
+    /** Set when [player] may step in although nobody is waiting for them. */
+    protected open fun interjects(state: TableState<D>, player: PlayerId): Boolean = false
+
     /** A reply that does not fit the step is ignored. */
     protected open fun accepts(state: TableState<D>, player: PlayerId, values: List<String>): Boolean =
         values.isNotEmpty()
@@ -190,7 +193,7 @@ abstract class TableGame<D : Any> : GameDefinition<TableState<D>, TableAction, T
         val shown = own.copy(
             round = state.round,
             step = "${state.round}-${state.step}",
-            task = own.task.takeIf { asked },
+            task = own.task.takeIf { asked || (viewer != null && !state.finished && interjects(state, viewer)) },
             secret = if (viewer == null) emptyList() else own.secret,
             help = if (viewer == null) emptyList() else own.help,
             photos = if (viewer == null) own.photos else emptyList(),
