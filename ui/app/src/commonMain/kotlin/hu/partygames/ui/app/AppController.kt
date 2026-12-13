@@ -111,13 +111,16 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         }
     }
 
-    /** Sets up the browser client: straight to the join screen of the server that served the page. */
-    fun openBrowser(address: String, room: String, screenOnly: Boolean) {
+    /**
+     * Sets up the browser client. A link to a room, or a TV, opens straight on the join screen of the server
+     * that served the page; so does a browser that has no decks and therefore cannot play on its own.
+     */
+    fun openBrowser(address: String, room: String, screenOnly: Boolean, onlineOnly: Boolean) {
         online.browser = true
         online.screenOnly = screenOnly
         online.address = address
         online.code = room.uppercase()
-        goTo(Screen.ONLINE)
+        if (room.isNotEmpty() || screenOnly || onlineOnly) goTo(Screen.ONLINE)
         if (screenOnly && room.isNotEmpty()) online.watch()
     }
 

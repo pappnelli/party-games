@@ -19,7 +19,7 @@ import hu.partygames.ui.designsystem.PartyTheme
 /** Readable from across the room. */
 private const val TV_SCALE = 1.5f
 
-/** What a browser shows: joining a room and playing in it. Nothing else of the app. */
+/** The app in a browser: the same screens as on a phone, in a column narrow enough to read. */
 @Composable
 fun BrowserApp(controller: AppController, platform: PartyPlatform) {
     val density = LocalDensity.current
@@ -27,13 +27,13 @@ fun BrowserApp(controller: AppController, platform: PartyPlatform) {
     val scaled = if (screenOnly) Density(density.density * TV_SCALE, density.fontScale) else density
 
     PartyTheme {
-        CompositionLocalProvider(LocalDensity provides scaled, LocalPlatform provides platform) {
+        CompositionLocalProvider(LocalDensity provides scaled) {
             Box(
                 Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background),
                 contentAlignment = Alignment.TopCenter,
             ) {
                 Box(Modifier.widthIn(max = if (screenOnly) 900.dp else 600.dp).fillMaxWidth().fillMaxHeight()) {
-                    OnlineScreen(controller)
+                    PartyApp(controller, platform)
                 }
             }
         }

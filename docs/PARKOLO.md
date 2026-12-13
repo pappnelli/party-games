@@ -60,7 +60,10 @@
 | Narrálás a böngészőben (TV) | 3+ | A telefon felolvas; a böngészős TV egyelőre csak kiírja a szöveget |
 | Paklifrissítés kipróbálása valódi telefonon | 3c (ellenőrizendő) | A v1.1.0 utáni kiadás tudja először: módosítás, feltöltés, majd az app kétszeri indítása |
 | QR-kódos csatlakozás kipróbálása valódi telefonnal és TV-vel | 2b (ellenőrizendő) | Android + iPhone böngésző, okos-TV böngésző (régi TV-n a WebAssembly hiányozhat) |
-| Egytelefonos játékok a böngészőben | 5 | A webes kliens most csak a több telefonos játékot tudja (iPhone-on is ez megy) |
+| Egytelefonos játékok böngészőben: kipróbálás iPhone-on | 5 (ellenőrizendő) | Kész: a böngésző a teljes appot futtatja, a paklik a szerverről jönnek. Asztali böngészőben, telefonméretben kipróbálva; iPhone Safari, hang, felolvasás, ébren tartás és a vissza gesztus még nem |
+| Böngészőben: Homlokra! döntéssel és fekvő képernyő | 5+ | Ott gombbal megy a „talált / passz”. A döntésérzékeléshez iPhone-on külön engedély kell |
+| Böngészőben: az emojik az első pillanatban üres négyzetek | 5+ (szépséghiba) | A betűkészlet késve töltődik be; megoldás: saját emoji-betűkészlet előtöltése (kb. 10 MB) |
+| Böngészőben: internet nélküli működés (telepíthető webapp) | 5+ | Most a szerver kell az induláshoz |
 | Több telefonos mód kipróbálása valódi telefonokkal, wifin | 2a (ellenőrizendő) | Windows tűzfal: a Java engedélyezése magánhálózaton |
 | 2c játékok végigjátszása valódi társasággal | 2c (ellenőrizendő) | Robotjátékosokkal mind a 27 végigfut; élőben csak Árnyalat, Gyorsabb kéz, bingó, kvíz, Ki ismer jobban? volt kipróbálva, azok is csak egy-egy körig |
 | QR-olvasás az appból valódi telefonon | 2c (ellenőrizendő) | Emulátoron a Google-szkenner nem töltődik le, ott csak a hibaüzenet látszott |
@@ -80,7 +83,7 @@
 | Saját paklik: a többi pakli szerkesztése (Blöffölő, Kaméleon/Kém, emoji, dúdold, alibi, Ország-város stb.) | 4+ | Ezek lapjai több mezőből vagy különleges formából állnak; most a fontos 27 pakli szerkeszthető |
 | Saját lapok külön magyar és angol szöveggel | 4+ | Most egy szöveg van, mindkét nyelven az jelenik meg |
 | Megosztás kattintható linkkel | 4+ | Most QR-kód és bemásolható szöveges kód van; linkhez app link és saját oldal kell |
-| Saját paklik a böngészős kliensben | 4+ | Böngészőből nem lehet paklit szerkeszteni vagy beolvasni; a host telefonjának lapjai a szobában mindenkinek megjelennek |
+| Saját paklik a böngészős kliensben | 4+ | A böngészőben már szerkeszthetők és szöveges kóddal átadhatók (a böngésző tárolja); QR-kódot kamerával olvasni ott nem lehet |
 | Szabálykészletek társasághoz kötése | 4+ | Most névvel menthetők; külön „társaság” fogalom még nincs az appban |
 | Bulitábla: rajzolt, kígyózó pálya és dobás-animáció | 4+ | Most emojis mezősor, a dobás szövegesen jelenik meg |
 | Nyilvánosan megosztható közösségi paklik | 4+ | Moderálás és jelentés kell hozzá |

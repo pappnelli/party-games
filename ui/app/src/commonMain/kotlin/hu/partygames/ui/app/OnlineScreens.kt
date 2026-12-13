@@ -75,7 +75,7 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
     PartyScreen(
         title = t("Több telefon", "Several phones"),
         bottomBar = {
-            if (!online.browser) TextButton(onClick = { controller.back() }) { Text(strings(language).back) }
+            if (!online.screenOnly) TextButton(onClick = { controller.back() }) { Text(strings(language).back) }
         },
     ) {
         state.error?.let { Text(it.text()[language], color = MaterialTheme.colorScheme.error) }

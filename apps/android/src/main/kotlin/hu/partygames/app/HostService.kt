@@ -71,7 +71,10 @@ class HostService : Service() {
             val web = webFolder()
             val decks = deckUpdates(applicationContext)
             val started = embeddedServer(CIO, port = port, host = "0.0.0.0") {
-                partyServer(partyHub(decks::deck), web)
+                partyServer(partyHub(decks::deck), web) { file ->
+                    // Browsers that play on their own fetch the decks from here.
+                    runCatching { assets.open("decks/$file").use { it.readBytes() } }.getOrNull()
+                }
             }.also { it.start() }
             // Stopping may have been asked for while it was still starting.
             synchronized(this@HostService) {

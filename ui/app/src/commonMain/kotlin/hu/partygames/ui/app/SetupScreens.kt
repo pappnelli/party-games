@@ -78,6 +78,7 @@ internal fun PartySetupScreen(controller: AppController) {
                 )
             }
             BigButton(s.next, onClick = { controller.goTo(Screen.GAME_SETUP) }, enabled = controller.enoughPlayers)
+            TextButton(onClick = { controller.back() }) { Text(s.back) }
         },
     ) {
         controller.drafts.forEachIndexed { index, draft ->

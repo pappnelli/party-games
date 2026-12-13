@@ -1,0 +1,118 @@
+@file:OptIn(ExperimentalWasmJsInterop::class)
+
+package hu.partygames.web
+
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asSkiaBitmap
+import hu.partygames.core.model.Language
+import hu.partygames.ui.app.PartyPlatform
+import hu.partygames.ui.app.PhotoSource
+import kotlin.io.encoding.Base64
+import org.jetbrains.skia.EncodedImageFormat
+import org.jetbrains.skia.Image
+
+private const val TICK_HERTZ = 880
+private const val TICK_MILLIS = 60
+private const val ALARM_HERTZ = 440
+private const val ALARM_MILLIS = 900
+
+/**
+ * Browsers only let a page make sound, or keep the screen on, after it has been touched: both are set up on
+ * the first touch, and the screen lock is asked for again when the page comes back to the front.
+ */
+internal fun prepareDevice(): Unit = js(
+    """{
+    const awake = () => { if (navigator.wakeLock) navigator.wakeLock.request('screen').catch(() => {}); };
+    window.addEventListener('pointerdown', () => {
+        const Audio = window.AudioContext || window.webkitAudioContext;
+        if (Audio && !window.partyAudio) window.partyAudio = new Audio();
+        if (window.partyAudio) window.partyAudio.resume();
+        awake();
+    }, { once: true });
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') awake(); });
+    }""",
+)
+
+private fun beep(hertz: Int, millis: Int): Unit = js(
+    """{
+    if (navigator.vibrate) navigator.vibrate(millis);
+    const audio = window.partyAudio;
+    if (!audio) return;
+    const tone = audio.createOscillator();
+    const volume = audio.createGain();
+    tone.frequency.value = hertz;
+    volume.gain.value = 0.2;
+    tone.connect(volume);
+    volume.connect(audio.destination);
+    tone.start();
+    tone.stop(audio.currentTime + millis / 1000);
+    }""",
+)
+
+private fun say(text: String, language: String): Unit = js(
+    """{
+    if (!window.speechSynthesis) return;
+    window.speechSynthesis.cancel();
+    const sentence = new SpeechSynthesisUtterance(text);
+    sentence.lang = language;
+    window.speechSynthesis.speak(sentence);
+    }""",
+)
+
+private fun download(url: String, name: String): Unit =
+    js("{ const a = document.createElement('a'); a.href = url; a.download = name; a.click(); }")
+
+// Browsers only offer a clipboard to secure pages.
+private fun copy(text: String): Unit = js("{ if (navigator.clipboard) navigator.clipboard.writeText(text); }")
+
+// The browser's own file chooser; on a phone it offers the camera too. The picture is redrawn small,
+// which also drops what the camera stored beside it.
+private fun choosePicture(camera: Boolean, onPhoto: (String) -> Unit): Unit = js(
+    """{
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.accept = 'image/*';
+    if (camera) input.capture = 'environment';
+    input.onchange = async () => {
+        const file = input.files[0];
+        if (!file) return;
+        const picture = await createImageBitmap(file, { imageOrientation: 'from-image' });
+        const scale = Math.min(1, 560 / Math.max(picture.width, picture.height));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(picture.width * scale));
+        canvas.height = Math.max(1, Math.round(picture.height * scale));
+        canvas.getContext('2d').drawImage(picture, 0, 0, canvas.width, canvas.height);
+        let data = canvas.toDataURL('image/jpeg', 0.7);
+        if (data.length > 120000) data = canvas.toDataURL('image/jpeg', 0.45);
+        onPhoto(data.substring(data.indexOf(',') + 1));
+    };
+    input.click();
+    }""",
+)
+
+private object BrowserPhotos : PhotoSource {
+    override fun pick(onPhoto: (String) -> Unit) = choosePicture(false, onPhoto)
+
+    override fun take(onPhoto: (String) -> Unit) = choosePicture(true, onPhoto)
+}
+
+/** What a browser can do of a phone's jobs. */
+internal object WebPlatform : PartyPlatform {
+    override val photos: PhotoSource = BrowserPhotos
+
+    override fun tick() = beep(TICK_HERTZ, TICK_MILLIS)
+
+    override fun alarm() = beep(ALARM_HERTZ, ALARM_MILLIS)
+
+    override fun speak(text: String, language: Language) = say(text, if (language == Language.HU) "hu-HU" else "en-GB")
+
+    override fun shareText(text: String) = copy(text)
+
+    override fun shareFile(bytes: ByteArray, name: String, mime: String) =
+        download("data:$mime;base64,${Base64.encode(bytes)}", name)
+
+    override fun share(picture: ImageBitmap) {
+        val png = Image.makeFromBitmap(picture.asSkiaBitmap()).encodeToData(EncodedImageFormat.PNG) ?: return
+        shareFile(png.bytes, "awards.png", "image/png")
+    }
+}

@@ -785,6 +785,7 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 - Fordítás gomb a játékosok által írt szövegekhez.
 - ✅ Párbaj digitális változat és kísérő mód ([szabályok](PARBAJ.md)). iOS, opcionális AI-tartalom: parkolóban.
 - Visszatérés a [PARKOLO.md](PARKOLO.md) tételeire.
+  - ✅ Egytelefonos játékok a böngészőben (iPhone-on is): a webes kliens a teljes appot futtatja.
 
 ---
 
