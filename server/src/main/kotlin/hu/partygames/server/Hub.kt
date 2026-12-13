@@ -83,8 +83,10 @@ class Hub(
     private val random = SecureRandom()
     private val attempts = Attempts(now)
 
-    /** @param client the address the connection comes from. */
-    /** @param push says whether the message could be queued for sending. */
+    /**
+     * @param client the address the connection comes from.
+     * @param push says whether the message could be queued for sending.
+     */
     fun connect(client: String = "", push: (ServerMessage) -> Boolean) = Connection(this, client, push)
 
     @Synchronized
@@ -103,6 +105,7 @@ class Hub(
             }
 
             is ClientMessage.Ping -> null.also { from.push(ServerMessage.Pong(message.sent, now())) }
+
             else -> inRoom(from, message)
         }
         if (error != null) from.push(ServerMessage.Failed(error))
