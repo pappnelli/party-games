@@ -117,7 +117,7 @@ private suspend fun DefaultWebSocketServerSession.serve(hub: Hub, client: String
     val writer = launch {
         for (message in outbox) send(Frame.Text(NetJson.encodeToString(ServerMessage.serializer(), message)))
     }
-    val connection = hub.connect(client) { outbox.trySend(it) }
+    val connection = hub.connect(client) { outbox.trySend(it).isSuccess }
     val budget = MessageBudget()
     try {
         for (frame in incoming) {

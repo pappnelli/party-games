@@ -790,7 +790,7 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 - **6. fázis** (a parkolólista tételeiből):
   - ✅ 6a, látvány: a Bulitábla rajzolt, kígyózó pályája lépkedő bábukkal és dobókocka-animációval; bedobott lapok, rajzolt figurák a bubin, dámán, királyon.
   - ✅ 6b, kényelem: saját lapok külön magyar és angol szöveggel, pakli és szabálykészlet megosztása linkkel.
-  - 6c, hálózat: a fotók egyszeri átküldése a szerverről.
+  - ✅ 6c, hálózat: a fotók eszközönként egyszer mennek át a szerverről.
 
 ---
 

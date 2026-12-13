@@ -10,6 +10,7 @@ import hu.partygames.core.net.NetError
 import hu.partygames.core.net.NetGame
 import hu.partygames.core.net.PROTOCOL_VERSION
 import hu.partygames.core.net.Seat
+import hu.partygames.core.net.SentPhotos
 import hu.partygames.core.net.ServerMessage
 import java.security.SecureRandom
 import java.util.UUID
@@ -34,10 +35,17 @@ private const val IDLE_MILLIS = 2 * 60 * 60 * 1000L
 class Connection internal constructor(
     private val hub: Hub,
     internal val client: String,
-    internal val push: (ServerMessage) -> Unit,
+    internal val push: (ServerMessage) -> Boolean,
 ) {
     internal var room: Room? = null
     internal var device: Device? = null
+
+    /** Set if the device keeps pictures; then each one goes to it only once. */
+    internal var sentPhotos: SentPhotos? = null
+
+    internal fun send(state: ServerMessage.Room) {
+        sentPhotos?.send(state, push) ?: push(state)
+    }
 
     fun receive(message: ClientMessage) = hub.handle(this, message)
 
@@ -76,14 +84,24 @@ class Hub(
     private val attempts = Attempts(now)
 
     /** @param client the address the connection comes from. */
-    fun connect(client: String = "", push: (ServerMessage) -> Unit) = Connection(this, client, push)
+    /** @param push says whether the message could be queued for sending. */
+    fun connect(client: String = "", push: (ServerMessage) -> Boolean) = Connection(this, client, push)
 
     @Synchronized
     internal fun handle(from: Connection, message: ClientMessage) {
         val error = when (message) {
-            is ClientMessage.Create -> entrance(from, message.version) { create(from, message.seats) }
-            is ClientMessage.Join -> entrance(from, message.version) { join(from, message.code, message.seats) }
-            is ClientMessage.Rejoin -> entrance(from) { rejoin(from, message.code, message.token) }
+            is ClientMessage.Create -> entrance(from, message.version, message.keepsPhotos) {
+                create(from, message.seats)
+            }
+
+            is ClientMessage.Join -> entrance(from, message.version, message.keepsPhotos) {
+                join(from, message.code, message.seats)
+            }
+
+            is ClientMessage.Rejoin -> entrance(from, keepsPhotos = message.keepsPhotos) {
+                rejoin(from, message.code, message.token)
+            }
+
             is ClientMessage.Ping -> null.also { from.push(ServerMessage.Pong(message.sent, now())) }
             else -> inRoom(from, message)
         }
@@ -91,8 +109,14 @@ class Hub(
     }
 
     /** Everything that gets somebody into a room goes through here. */
-    private fun entrance(from: Connection, version: Int = PROTOCOL_VERSION, enter: () -> NetError?): NetError? {
+    private fun entrance(
+        from: Connection,
+        version: Int = PROTOCOL_VERSION,
+        keepsPhotos: Boolean,
+        enter: () -> NetError?,
+    ): NetError? {
         val before = rooms.size
+        from.sentPhotos = SentPhotos().takeIf { keepsPhotos }
         return when {
             version != PROTOCOL_VERSION -> NetError.OUTDATED
 
@@ -246,7 +270,7 @@ class Hub(
         }
         val host = room.host
         room.devices.forEach { device ->
-            device.connection?.push?.invoke(
+            device.connection?.send(
                 ServerMessage.Room(members, device === host, room.match?.snapshot(device.seats)),
             )
         }

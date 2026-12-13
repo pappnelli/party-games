@@ -90,7 +90,7 @@
 | Légrajz kipróbálása valódi telefonon (kézkövetés, csípés érzékenysége) | 5c (ellenőrizendő) | Emulátoron az engedélykérés, a kamerakép, a modell betöltése és az ujjas rajzolás ment; kezet az emulátor nem tud mutatni, a kiadási (R8) APK-t sem futtattuk |
 | Kézkövetés böngészőben és 32 bites telefonon | 5+ | Ott ujjal lehet rajzolni. Böngészőben a MediaPipe webes változata kellene; a 32 bites telefonokhoz a használt MediaPipe verzióban nincs könyvtár |
 | Kié ez a kép?: véletlen képek a telefon galériájából | 5+ | A terv eredeti ötlete. Most a játékos maga választ a rendszer képválasztójával, küldés előtt bármelyiket kidobhatja. A véletlen módhoz a teljes galériához kellene hozzáférés |
-| Fotók egyszeri átküldése a szerverről | 5+ | Most minden állapotváltozásnál újra mennek a képek; sok játékosnál a felhős szerveren ez érezhető adatforgalom (nagyságrendileg tíz-húsz MB körönként) |
+| Fotók egyszeri átküldése: kipróbálás valódi telefonokkal | 6c (ellenőrizendő) | Kész: egy eszköz minden képet egyszer kap meg, utána csak hivatkozást (a v1.3.0 és régebbi appok a régi módon). Automata teszt valódi szerverrel és klienssel ment; telefonokkal még nem. A képek feltöltése és a kapcsolat megszakadása utáni újraküldés változatlan |
 | „Támogasd a fejlesztést" link | később | Az app ingyenes marad |
 
 ---

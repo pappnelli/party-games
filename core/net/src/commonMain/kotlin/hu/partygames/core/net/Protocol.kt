@@ -35,17 +35,26 @@ data class Seat(
 sealed interface ClientMessage {
     @Serializable
     @SerialName("create")
-    data class Create(val seats: List<Seat>, @EncodeDefault val version: Int = PROTOCOL_VERSION) : ClientMessage
+    data class Create(
+        val seats: List<Seat>,
+        @EncodeDefault val version: Int = PROTOCOL_VERSION,
+        /** The device keeps pictures, so they need to be sent only once; see [PhotoCache]. */
+        val keepsPhotos: Boolean = false,
+    ) : ClientMessage
 
     @Serializable
     @SerialName("join")
-    data class Join(val code: String, val seats: List<Seat>, @EncodeDefault val version: Int = PROTOCOL_VERSION) :
-        ClientMessage
+    data class Join(
+        val code: String,
+        val seats: List<Seat>,
+        @EncodeDefault val version: Int = PROTOCOL_VERSION,
+        val keepsPhotos: Boolean = false,
+    ) : ClientMessage
 
     /** Takes back the same seats after the connection dropped. */
     @Serializable
     @SerialName("rejoin")
-    data class Rejoin(val code: String, val token: String) : ClientMessage
+    data class Rejoin(val code: String, val token: String, val keepsPhotos: Boolean = false) : ClientMessage
 
     @Serializable
     @SerialName("start")
@@ -111,7 +120,13 @@ sealed interface ServerMessage {
     /** The whole state of the room, sent after every change, so a late or returning device needs nothing else. */
     @Serializable
     @SerialName("room")
-    data class Room(val members: List<Member>, val host: Boolean, val game: GameSnapshot? = null) : ServerMessage
+    data class Room(
+        val members: List<Member>,
+        val host: Boolean,
+        val game: GameSnapshot? = null,
+        /** Pictures this device does not have yet, by the reference the game's view uses. */
+        val newPhotos: Map<String, String> = emptyMap(),
+    ) : ServerMessage
 
     @Serializable
     @SerialName("failed")

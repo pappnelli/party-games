@@ -18,6 +18,8 @@ import hu.partygames.core.net.serverUrl
 import hu.partygames.games.online.PromptAction
 import hu.partygames.games.online.PromptPhase
 import hu.partygames.games.online.PromptView
+import hu.partygames.games.online.table.TableAction
+import hu.partygames.games.online.table.TableView
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.cio.CIO as ClientCIO
 import io.ktor.server.cio.CIO
@@ -64,6 +66,40 @@ class ServerTest {
             NetJson.encodeToJsonElement(PromptAction.serializer(), PromptAction.Answer(player, text)),
         ),
     )
+
+    private fun ClientState.table(): TableView? =
+        room?.game?.let { NetJson.decodeFromJsonElement(TableView.serializer(), it.shared) }
+
+    @Test
+    fun picturesArriveWholeThoughEachIsSentOnce() = party {
+        val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")))) }
+        val code = host.await { it.welcome != null }.welcome!!.code
+        val others = device().apply { connect(address, ClientMessage.Join(code, listOf(seat("Bob"), seat("Cid")))) }
+        others.await { it.welcome != null }
+        host.await { it.room?.members?.size == 3 }
+        host.send(ClientMessage.Start("photo-challenge", PartyProfile()))
+
+        val sent = mutableListOf<String>()
+        for (device in listOf(host, others)) {
+            val state = device.await { it.table() != null }
+            state.welcome!!.seats.forEach { player ->
+                // The game takes JPEG pictures only.
+                val picture = "/9j/" + "picture-of-${player.value}".repeat(100)
+                sent += picture
+                val reply = TableAction.Send(player, listOf(picture))
+                device.send(ClientMessage.Act(NetJson.encodeToJsonElement(TableAction.serializer(), reply)))
+            }
+        }
+        val shown = others.await { it.table()?.photos?.size == sent.size }.table()!!.photos
+        assertEquals(sent.toSet(), shown.toSet())
+
+        // A vote changes the room again; the pictures are only references on the wire and still whole here.
+        val voter = host.state.value.welcome!!.seats.single()
+        val vote = TableAction.Send(voter, listOf("0"))
+        host.send(ClientMessage.Act(NetJson.encodeToJsonElement(TableAction.serializer(), vote)))
+        val after = others.await { voter in (it.table()?.done ?: emptySet()) }
+        assertEquals(shown, after.table()!!.photos)
+    }
 
     @Test
     fun aMixedRoomPlaysARound() = party {
@@ -185,7 +221,7 @@ class ServerTest {
     fun guessingRoomCodesIsStopped() {
         val replies = mutableListOf<ServerMessage>()
         val hub = Hub(emptyList())
-        val guesser = hub.connect("10.0.0.1") { replies += it }
+        val guesser = hub.connect("10.0.0.1") { replies.add(it) }
         repeat(100) { guesser.receive(ClientMessage.Join("NOPE", listOf(seat("Eve")))) }
         assertEquals(ServerMessage.Failed(NetError.TOO_MANY), replies.last())
     }

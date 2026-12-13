@@ -83,6 +83,7 @@ class RoomClient(private val scope: CoroutineScope, client: HttpClient = HttpCli
 
     private var outbox = Channel<ClientMessage>(Channel.BUFFERED)
     private var job: Job? = null
+    private val photos = PhotoCache()
 
     fun connect(address: String, first: ClientMessage) {
         disconnect()
@@ -133,15 +134,24 @@ class RoomClient(private val scope: CoroutineScope, client: HttpClient = HttpCli
     }
 
     private suspend fun DefaultClientWebSocketSession.transmit(message: ClientMessage) {
-        send(Frame.Text(NetJson.encodeToString(ClientMessage.serializer(), message)))
+        send(Frame.Text(NetJson.encodeToString(ClientMessage.serializer(), keeping(message))))
+    }
+
+    private fun keeping(message: ClientMessage): ClientMessage = when (message) {
+        is ClientMessage.Create -> message.copy(keepsPhotos = true)
+        is ClientMessage.Join -> message.copy(keepsPhotos = true)
+        is ClientMessage.Rejoin -> message.copy(keepsPhotos = true)
+        else -> message
     }
 
     private fun handle(message: ServerMessage) {
+        // A new seat on the server starts with nothing sent.
+        if (message is ServerMessage.Welcome) photos.forget()
         _state.update {
             when (message) {
                 is ServerMessage.Welcome -> it.copy(online = true, welcome = message, error = null, waking = false)
 
-                is ServerMessage.Room -> it.copy(online = true, room = message, error = null)
+                is ServerMessage.Room -> it.copy(online = true, room = photos.restore(message), error = null)
 
                 // A vanished room cannot be rejoined.
                 is ServerMessage.Pong -> it.synchronised(message, deviceNow())
