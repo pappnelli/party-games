@@ -793,7 +793,7 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
   - ✅ 6c, hálózat: a fotók eszközönként egyszer mennek át a szerverről.
 - **7. fázis** (a parkolólista tételeiből):
   - ✅ 7a, böngésző felzárkóztatása: Homlokra! döntéssel, emoji-betűkészlet mentése (a felolvasás már ment).
-  - 7b, kényelem: a többi pakli is szerkeszthető.
+  - ✅ 7b, kényelem: minden játék paklija szerkeszthető.
   - 7c, tartalom: nagyobb paklik.
 
 ---

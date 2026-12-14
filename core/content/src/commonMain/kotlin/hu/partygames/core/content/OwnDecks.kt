@@ -5,16 +5,27 @@ import hu.partygames.core.model.OwnPack
 
 private const val ENOUGH = 10
 
+/** The name in a "Name: a, b, c" card. */
+private const val NAME = 40
+
+private const val LIST = ": "
+
 private fun t(hu: String, en: String) = LocalizedText(hu, en)
 
-/** A kind of card within a deck. */
-data class CardTag(val tag: String, val label: LocalizedText)
+/**
+ * A kind of card within a deck.
+ *
+ * @param atLeast so many own cards of this kind are needed before they may replace the built-in ones.
+ */
+data class CardTag(val tag: String, val label: LocalizedText, val atLeast: Int = 1)
 
 /**
  * A deck the group can add cards to.
  *
  * @param fields what a card is made of.
  * @param enough below this many, own cards are only mixed in, never played alone.
+ * @param join what stands between the parts of a card.
+ * @param listed if above zero, the last part is a comma-separated list of at least this many.
  */
 data class EditableDeck(
     val id: String,
@@ -22,14 +33,49 @@ data class EditableDeck(
     val fields: List<LocalizedText> = listOf(t("A kártya szövege", "Text of the card")),
     val tags: List<CardTag> = emptyList(),
     val enough: Int = ENOUGH,
+    val join: String = "|",
+    val listed: Int = 0,
 ) {
     /** Cards from somebody else may be broken; a game must never get one. */
     fun accepts(card: OwnCard): Boolean {
         val kind = if (tags.isEmpty()) card.tag.isEmpty() else tags.any { it.tag == card.tag }
-        return kind && whole(card.text) && (card.en.isBlank() || whole(card.en))
+        return kind && whole(card.text) && (card.en.isBlank() || whole(card.en)) && matching(card)
     }
 
-    private fun whole(words: String) = words.split('|').let { it.size == fields.size && it.all(String::isNotBlank) }
+    private fun whole(words: String): Boolean {
+        val parts = if (join == "|") words.split(join) else words.split(join, limit = fields.size)
+        return parts.size == fields.size && parts.all(String::isNotBlank) &&
+            (listed == 0 || items(words).let { it.size >= listed && it.all(String::isNotBlank) })
+    }
+
+    private fun items(words: String) = words.substringAfter(join).split(',')
+
+    /** Games pick from a list by position, so both languages need one of the same length. */
+    private fun matching(card: OwnCard) =
+        listed == 0 || card.en.isBlank() || items(card.text).size == items(card.en).size
+
+    /** How long one part may be. */
+    fun limit(field: Int): Int = when {
+        listed == 0 -> OwnPack.MAX_TEXT / fields.size
+        field == fields.lastIndex -> OwnPack.MAX_TEXT - NAME - join.length
+        else -> NAME
+    }
+
+    /** A card's text from what was typed into its fields. */
+    fun joined(parts: List<String>): String = parts.mapIndexed { field, typed ->
+        val words = typed.replace('|', '/').trim()
+        when {
+            listed > 0 && field == fields.lastIndex ->
+                words.split(',').map(String::trim).filter(String::isNotEmpty).joinToString()
+
+            join != "|" && field < fields.lastIndex -> words.replace(":", " -")
+
+            else -> words
+        }
+    }.joinToString(join)
+
+    /** The kind of [card], as far as this deck has kinds. */
+    fun kind(card: Card): String = card.tags.firstOrNull { tag -> tags.any { it.tag == tag } }.orEmpty()
 }
 
 val EditableDecks: List<EditableDeck> = listOf(
@@ -104,6 +150,81 @@ val EditableDecks: List<EditableDeck> = listOf(
     EditableDeck("heads-up", t("Homlokra!", "Heads Up!"), enough = 30),
     EditableDeck("activity", t("Activity", "Activity"), enough = 30),
     EditableDeck("just-one", t("Egyetlen szó", "Just One Word"), enough = 15),
+    EditableDeck(
+        "bluff",
+        t("Blöffölő", "Bluffer"),
+        fields = listOf(t("Kérdés", "Question"), t("A valódi válasz", "The true answer")),
+    ),
+    EditableDeck("herd", t("Csordaszellem", "Herd Mind")),
+    EditableDeck("two-truths", t("Két igaz, egy kamu: témák", "Two Truths and a Lie: themes")),
+    EditableDeck("country-city", t("Ország-város kategóriái", "Categories Race")),
+    EditableDeck("bingo", t("Ismerkedős bingó", "Icebreaker Bingo"), enough = 16),
+    EditableDeck("insider", t("Beépített ember: szavak", "Insider: words")),
+    EditableDeck(
+        "chameleon",
+        t("Kakukktojás", "Chameleon"),
+        fields = listOf(t("Téma", "Theme"), t("Szavak vesszővel (legalább 6)", "Words with commas (6 or more)")),
+        enough = 8,
+        join = LIST,
+        listed = 6,
+    ),
+    EditableDeck(
+        "spy",
+        t("Kém", "Spy"),
+        fields = listOf(t("Helyszín", "Place"), t("Szerepek vesszővel (legalább 6)", "Roles with commas (6 or more)")),
+        enough = 8,
+        join = LIST,
+        listed = 6,
+    ),
+    EditableDeck(
+        "alibi",
+        t("Alibi", "Alibi"),
+        tags = listOf(CardTag("case", t("Ügy", "Case")), CardTag("question", t("Kérdés", "Question"), atLeast = 5)),
+        enough = 6,
+    ),
+    EditableDeck(
+        "lifeboat",
+        t("Mentsd meg a bőröd!", "Save Your Skin!"),
+        tags = listOf(
+            CardTag("scenario", t("Vészhelyzet", "Emergency")),
+            CardTag("role", t("Szereplő", "Character"), atLeast = 12),
+        ),
+        enough = 13,
+    ),
+    EditableDeck(
+        "emoji",
+        t("Emojirejtvény", "Emoji Puzzle"),
+        fields = listOf(t("Emojik", "Emojis"), t("A megfejtés", "The answer")),
+        tags = listOf(
+            CardTag("film", t("Film", "Film")),
+            CardTag("saying", t("Közmondás", "Saying")),
+            CardTag("song", t("Dal", "Song")),
+        ),
+    ),
+    EditableDeck(
+        "hum",
+        t("Dúdold el!", "Hum It!"),
+        tags = listOf(
+            CardTag("screen", t("Film és sorozat", "Screen")),
+            CardTag("classic", t("Klasszikus", "Classics")),
+            CardTag("kids", t("Gyerekdal", "Children")),
+            CardTag("hungarian", t("Magyar", "Hungarian")),
+            CardTag("80s", t("80-as évek", "80s")),
+            CardTag("90s", t("90-es évek", "90s")),
+            CardTag("2000s", t("2000-es évek", "2000s")),
+            CardTag("2010s", t("2010-es évek", "2010s")),
+        ),
+    ),
+    EditableDeck("song-association", t("Dalasszociáció: szavak", "Song Association: words")),
+    EditableDeck("quick-sketch", t("Rajzos feladványok", "Drawing prompts")),
+    EditableDeck(
+        "fake-artist",
+        t("Hamis művész", "Fake Artist"),
+        fields = listOf(t("Téma", "Theme"), t("Amit le kell rajzolni", "What to draw")),
+        join = LIST,
+    ),
+    EditableDeck("twenty-one", t("21: új szabályok", "21: new rules")),
+    EditableDeck("chaos", t("Káosz mód szabályai", "Chaos rules")),
 )
 
 fun editableDeck(id: String): EditableDeck? = EditableDecks.firstOrNull { it.id == id }
@@ -121,9 +242,14 @@ fun List<Card>.withOwn(deck: String, packs: List<OwnPack>): List<Card> {
             Card("own-${pack.id}-$index", text, listOfNotNull(card.tag.ifEmpty { null }))
         }
     }
-    val alone = mine.any { it.only } && own.size >= (rules?.enough ?: ENOUGH)
-    if (!alone) return this + own
-    val kinds = own.map { it.tags }.toSet()
-    // Kinds nobody wrote a card for keep the built-in ones.
-    return own + filterNot { it.tags in kinds }
+    val alone = rules != null && mine.any { it.only } && own.size >= rules.enough
+    return if (alone) own + keptBeside(own, rules) else this + own
+}
+
+/** The built-in cards that stay when the group plays with its own: of the kinds with too few own ones. */
+private fun List<Card>.keptBeside(own: List<Card>, rules: EditableDeck): List<Card> {
+    if (rules.tags.isEmpty()) return emptyList()
+    val written = own.groupingBy { rules.kind(it) }.eachCount()
+    val replaced = rules.tags.filter { (written[it.tag] ?: 0) >= it.atLeast }.map { it.tag }.toSet()
+    return filterNot { rules.kind(it) in replaced }
 }

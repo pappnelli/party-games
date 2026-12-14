@@ -54,7 +54,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     val drafts = mutableStateListOf(PlayerDraft(language = deviceLanguage), PlayerDraft(language = deviceLanguage))
 
     val houseRules = HouseRules()
-    val chaos = Chaos { deck("chaos") }
+    val chaos = Chaos { deck("chaos").withOwn("chaos", library.packs) }
     val evening = Evening()
 
     var bilingual by mutableStateOf(true)

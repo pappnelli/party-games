@@ -106,11 +106,17 @@ private fun NewCard(controller: AppController, pack: OwnPack, deck: EditableDeck
         }
     }
     val words = if (bilingual) typed + english else typed
-    val full = words.all { it.isNotBlank() } && pack.cards.size < OwnPack.MAX_CARDS
+    val card = OwnCard(deck.joined(typed), tag, if (bilingual) deck.joined(english) else "")
+    val good = words.all { it.isNotBlank() } && deck.accepts(card)
+    if (deck.listed > 0 && words.all { it.isNotBlank() } && !good) {
+        val problem = LocalizedText(
+            "A listába legalább ${deck.listed} elem kell, mindkét nyelven ugyanannyi.",
+            "The list needs ${deck.listed} or more items, the same number in both languages.",
+        )
+        Text(problem[language])
+    }
     SecondaryButton(LocalizedText("+ Lap hozzáadása", "+ Add the card")[language]) {
-        if (full) {
-            val en = if (bilingual) english.joinToString("|") { it.trim() } else ""
-            val card = OwnCard(typed.joinToString("|") { it.trim() }, tag, en)
+        if (good && pack.cards.size < OwnPack.MAX_CARDS) {
             controller.library.update(pack.copy(cards = pack.cards + card))
         }
     }
@@ -130,7 +136,7 @@ private fun Fields(
             value = typed[field],
             // The bar separates the parts of a card, so it cannot be typed.
             onValueChange = { value ->
-                val clean = value.replace('|', '/').take(OwnPack.MAX_TEXT / deck.fields.size)
+                val clean = value.replace('|', '/').take(deck.limit(field))
                 onChange(typed.mapIndexed { i, old -> if (i == field) clean else old })
             },
             label = { Text(label[language] + note) },

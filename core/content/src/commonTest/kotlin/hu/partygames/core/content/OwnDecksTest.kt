@@ -4,6 +4,7 @@ import hu.partygames.core.model.OwnCard
 import hu.partygames.core.model.OwnPack
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertFalse
 import kotlin.test.assertTrue
 
 class OwnDecksTest {
@@ -64,5 +65,27 @@ class OwnDecksTest {
         assertEquals(11, deck.size)
         assertTrue(deck.any { it.id == "t" })
         assertTrue(deck.none { it.id == "d" })
+    }
+
+    @Test
+    fun aListCardNeedsTheSameListInBothLanguages() {
+        val spy = editableDeck("spy")!!
+        val text = spy.joined(listOf("Hely: itt", " a, b ,c,d, e, f, "))
+        assertEquals("Hely - itt: a, b, c, d, e, f", text)
+        assertTrue(spy.accepts(OwnCard(text)))
+        assertTrue(spy.accepts(OwnCard(text, en = "Place: 1, 2, 3, 4, 5, 6")))
+        assertFalse(spy.accepts(OwnCard(text, en = "Place: 1, 2, 3, 4, 5, 6, 7")))
+        assertFalse(spy.accepts(OwnCard("Hely: a, b")))
+        assertFalse(spy.accepts(OwnCard("a, b, c, d, e, f")))
+    }
+
+    @Test
+    fun aKindWithTooFewCardsKeepsTheBuiltInOnes() {
+        val builtIn = listOf(card("case", "case"), card("asked", "question"))
+        val cards = List(6) { OwnCard("own $it", "case") } + OwnCard("why?", "question")
+        val deck = builtIn.withOwn("alibi", listOf(OwnPack("p", "n", "alibi", cards, only = true)))
+        assertEquals(8, deck.size)
+        assertTrue(deck.none { it.id == "case" })
+        assertTrue(deck.any { it.id == "asked" })
     }
 }
