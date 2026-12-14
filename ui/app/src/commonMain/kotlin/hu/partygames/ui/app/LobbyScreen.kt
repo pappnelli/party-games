@@ -6,9 +6,11 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -22,6 +24,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.RuleSetting
@@ -125,10 +128,15 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
     ) {
         state.error?.let { Text(it.text()[language], color = MaterialTheme.colorScheme.error) }
         if (!state.online) Note(t("Megszakadt a kapcsolat, újracsatlakozás…", "Connection lost, reconnecting…"))
-        Invitation(joinLink(online.address, state.welcome?.code.orEmpty()), players, language)
+        val link = joinLink(online.address, state.welcome?.code.orEmpty())
+        val waiting = LocalizedText("A házigazda választ játékot…", "The host is choosing a game…")
+        if (online.screenOnly) {
+            BigScreenLobby(link, players, shared(players, language) { waiting[it] }, language)
+            return@PartyScreen
+        }
+        Invitation(link, players, language)
         Members(controller, state, room)
         if (!room.host) {
-            val waiting = LocalizedText("A házigazda választ játékot…", "The host is choosing a game…")
             Headline(shared(players, language) { waiting[it] })
             return@PartyScreen
         }
@@ -145,15 +153,22 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
     }
 }
 
+/** Nobody can scroll a TV, so the code and the names stand side by side. */
+@Composable
+private fun BigScreenLobby(link: String, players: List<Player>, waiting: String, language: Language) {
+    Row(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+        Column(Modifier.width(220.dp)) { Invitation(link, players, language, 160.dp) }
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+            Text(players.joinToString("  ·  ") { it.name }, style = MaterialTheme.typography.headlineSmall)
+            Note(waiting)
+        }
+    }
+}
+
 @Composable
 private fun Members(controller: AppController, state: ClientState, room: ServerMessage.Room) {
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    // Nobody can scroll a TV, so there the names share one wrapping line.
-    if (controller.online.screenOnly) {
-        Headline(room.members.joinToString("  ·  ") { it.player.name })
-        return
-    }
     SectionCard {
         room.members.forEach { member ->
             val here = member.player.id in state.welcome?.seats.orEmpty()
@@ -252,13 +267,13 @@ private fun RuleChips(controller: AppController, game: String, setting: RuleSett
 
 /** Scanning this with any phone camera opens the room in the browser. */
 @Composable
-private fun Invitation(link: String, players: List<Player>, language: Language) {
+private fun Invitation(link: String, players: List<Player>, language: Language, code: Dp = 200.dp) {
     val scan = LocalizedText("Olvasd be a kamerával:", "Scan with the camera:")
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
         Image(
             painter = rememberQrCodePainter(link),
             contentDescription = link,
-            modifier = Modifier.background(Color.White).padding(12.dp).size(200.dp),
+            modifier = Modifier.background(Color.White).padding(12.dp).size(code),
         )
         Note(shared(players, language) { scan[it] })
         Note(link)
