@@ -46,6 +46,26 @@ class HiddenRoleTest {
     }
 
     @Test
+    fun aVotedOutHunterTakesTheirPickAlong() {
+        val held = mapOf(anna to NightRole.HUNTER, bela to NightRole.WOLF, cili to NightRole.SEER)
+        val votes = mapOf(anna to bela, bela to anna, cili to anna)
+        val dead = withHunterShot(held, setOf(anna), votes)
+        assertEquals(setOf(anna, bela), dead)
+        assertEquals(setOf(anna, cili), nightWinners(held, dead))
+        assertEquals(setOf(cili), withHunterShot(held, setOf(cili), votes))
+    }
+
+    @Test
+    fun theExtraRolesAlwaysBringBothMasonsAndFromFourTheHunter() {
+        for (players in 3..10) {
+            val cards = nightCards(players, extras = true)
+            assertEquals(players + 3, cards.size)
+            assertEquals(2, cards.count { it == NightRole.MASON })
+            assertEquals(if (players > 3) 1 else 0, cards.count { it == NightRole.HUNTER })
+        }
+    }
+
+    @Test
     fun thePowersFollowTheSizeOfTheCrew() {
         assertEquals(null, power(5, 1))
         assertEquals(Power.PEEK, power(6, 3))

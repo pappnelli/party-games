@@ -2,6 +2,7 @@ package hu.partygames.games.online.table
 
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.ReduceContext
+import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
 import hu.partygames.core.model.PlayerId
@@ -11,6 +12,10 @@ private const val TO_WIN = 3
 private const val MAX_REJECTED = 5
 private const val TWO_FAILS_FROM = 7
 private const val TWO_FAILS_QUEST = 4
+
+object QuestRules {
+    const val SEER = "seer"
+}
 
 /** How many people each of the five quests takes, by the number of players. */
 internal fun questSizes(players: Int): List<Int> = when (players) {
@@ -32,7 +37,13 @@ data class QuestData(
     val votes: Map<PlayerId, Boolean> = emptyMap(),
     val results: List<Boolean> = emptyList(),
     val sabotages: Int = 0,
+    /** The loyal player who knows the traitors, if that rule is on. */
+    val seer: PlayerId? = null,
+    /** The traitor who may still win by finding the seer. */
+    val assassin: PlayerId? = null,
+    val struck: PlayerId? = null,
 ) {
+    val loyalWon: Boolean get() = results.count { it } == TO_WIN && (struck == null || struck != seer)
     val approved: Boolean get() = votes.values.count { it } * 2 > votes.size
     val decided: Boolean get() = results.count { it } == TO_WIN || results.count { !it } == TO_WIN
 }
@@ -40,12 +51,12 @@ data class QuestData(
 /**
  * Traitors, quest mode: the leader picks a team, everybody votes on it, the team secretly succeeds or
  * sabotages. Steps: "roles", "team", "approve", "votes", "quest", "result", "end"; "team", "approve" and
- * "votes" carry the number of the attempt.
+ * "votes" carry the number of the attempt. With the seer a last "assassin" step follows a loyal win.
  */
 @Suppress("TooManyFunctions") // One function per hook of the template and per screen.
 class TraitorsQuest : TableGame<QuestData>() {
     override val meta = meta("traitors-quest", TRAITORS_MIN, TRAITORS_MAX)
-    override val rules = schema()
+    override val rules = schema(RuleSetting.Toggle(QuestRules.SEER, false))
 
     private fun TableState<QuestData>.kind() = step.trimEnd { it.isDigit() }
 
@@ -53,8 +64,16 @@ class TraitorsQuest : TableGame<QuestData>() {
 
     private fun TableState<QuestData>.size() = questSizes(players.size)[round - 1]
 
-    override fun deal(context: SetupContext) =
-        QuestData(drawTraitors(context).toSet(), context.random.nextInt(context.players.size)) to QUESTS
+    override fun deal(context: SetupContext): Pair<QuestData, Int> {
+        val traitors = drawTraitors(context)
+        val data = QuestData(traitors.toSet(), context.random.nextInt(context.players.size))
+        if (!context.rules.flag(QuestRules.SEER)) return data to QUESTS
+        val loyal = context.players.map { it.id } - traitors.toSet()
+        return data.copy(seer = loyal.random(context.random), assassin = traitors.random(context.random)) to QUESTS
+    }
+
+    /** Whom the assassin may name. */
+    private fun TableState<QuestData>.suspects() = ids - data.traitors
 
     override fun open(state: TableState<QuestData>, context: ReduceContext): Opening<QuestData> {
         if (state.round == 1) return Opening(state.data, "roles")
@@ -66,6 +85,7 @@ class TraitorsQuest : TableGame<QuestData>() {
         "roles", "approve" -> state.ids.toSet()
         "team" -> setOf(state.leader().id)
         "quest" -> state.data.team
+        "assassin" -> setOfNotNull(state.data.assassin)
         else -> emptySet()
     }
 
@@ -79,6 +99,8 @@ class TraitorsQuest : TableGame<QuestData>() {
             "approve" -> values.choice(2) != null
 
             "quest" -> values.choice(if (player in state.data.traitors) 2 else 1) != null
+
+            "assassin" -> values.choice(state.suspects().size) != null
 
             else -> values.choice(1) != null
         }
@@ -100,6 +122,13 @@ class TraitorsQuest : TableGame<QuestData>() {
                 state.copy(data = data.copy(votes = votes), step = "votes${data.rejected}").becomes()
             }
 
+            "assassin" -> {
+                // An assassin who was not waited for names nobody.
+                val struck = state.inputs[data.assassin]?.let { state.suspects()[it.first().toInt()] }
+                val next = data.copy(struck = struck)
+                state.sideWins(next, "end", data.traitors, next.loyalWon)
+            }
+
             else -> {
                 val sabotages = state.inputs.values.count { it.first() == "1" }
                 val success = sabotages < failsNeeded(state.players.size, state.round)
@@ -113,17 +142,16 @@ class TraitorsQuest : TableGame<QuestData>() {
         val data = state.data
         return when (state.kind()) {
             "votes" -> if (data.approved) state.copy(step = "quest").becomes() else reject(state)
-
-            "result" -> if (data.decided) {
-                state.sideWins(data, "end", data.traitors, data.results.count { it } == TO_WIN)
-            } else {
-                null
-            }
-
+            "result" -> if (data.decided) finish(state) else null
             "end" -> state.copy(finished = true).becomes()
-
             else -> null
         }
+    }
+
+    private fun finish(state: TableState<QuestData>): Transition<TableState<QuestData>> {
+        val data = state.data
+        if (data.loyalWon && data.seer != null) return state.copy(step = "assassin").becomes()
+        return state.sideWins(data, "end", data.traitors, data.loyalWon)
     }
 
     private fun reject(state: TableState<QuestData>): Transition<TableState<QuestData>> {
@@ -136,11 +164,34 @@ class TraitorsQuest : TableGame<QuestData>() {
         }
     }
 
-    private fun secretOf(state: TableState<QuestData>, player: PlayerId): List<LocalizedText> {
-        val traitors = state.data.traitors
-        if (player !in traitors) return listOf(text("Hűséges vagy.", "You are loyal."))
-        val others = state.names(traitors - player)
-        return listOf(text("Áruló vagy! Társaid: $others", "You are a traitor! With you: $others"))
+    private fun secretOf(state: TableState<QuestData>, player: PlayerId): List<LocalizedText> = when (player) {
+        state.data.seer -> seerSecret(state)
+        in state.data.traitors -> traitorSecret(state, player)
+        else -> listOf(text("Hűséges vagy.", "You are loyal."))
+    }
+
+    private fun seerSecret(state: TableState<QuestData>): List<LocalizedText> {
+        val names = state.names(state.data.traitors)
+        return listOf(
+            text("Te vagy a Látó. Az árulók: $names", "You are the Seer. The traitors: $names"),
+            text("Segíts, de ne bukj le!", "Help, but do not get found out!"),
+        )
+    }
+
+    private fun traitorSecret(state: TableState<QuestData>, player: PlayerId): List<LocalizedText> {
+        val others = state.names(state.data.traitors - player)
+        val team = text("Áruló vagy! Társaid: $others", "You are a traitor! With you: $others")
+        val role = state.data.assassin?.let { assassin ->
+            if (player == assassin) {
+                text(
+                    "Te vagy az orgyilkos: ha a többiek nyernének, a Látó megtalálásával még győzhettek.",
+                    "You are the assassin: if they win, you can still take it by naming the Seer.",
+                )
+            } else {
+                text("Az orgyilkos: ${state.name(assassin)}", "The assassin: ${state.name(assassin)}")
+            }
+        }
+        return listOfNotNull(team, role)
     }
 
     private fun progress(state: TableState<QuestData>): LocalizedText {
@@ -202,6 +253,28 @@ class TraitorsQuest : TableGame<QuestData>() {
         return view.copy(title = title, board = lines)
     }
 
+    private fun striking(state: TableState<QuestData>, viewer: PlayerId?, view: TableView): TableView {
+        val suspects = state.suspects().map { same(state.name(it)) }
+        return view.copy(
+            title = text("Az orgyilkos utolsó esélye", "The assassin's last chance"),
+            info = text(
+                "A küldetések sikerültek. Ha az orgyilkos eltalálja a Látót, mégis az árulók nyernek.",
+                "The quests succeeded. If the assassin names the Seer, the traitors still win.",
+            ),
+            task = viewer?.takeIf { it == state.data.assassin }?.let { Task.Pick(suspects) },
+        )
+    }
+
+    /** The sides, and what became of the seer. */
+    private fun ending(state: TableState<QuestData>): List<Line> {
+        val data = state.data
+        val seer = data.seer?.let { Line(text("A Látó: ${state.name(it)}", "The Seer: ${state.name(it)}")) }
+        val struck = data.struck?.let {
+            Line(text("Az orgyilkos őt nevezte meg: ${state.name(it)}", "The assassin named ${state.name(it)}"))
+        }
+        return state.sides(data.traitors) + listOfNotNull(seer, struck)
+    }
+
     private fun result(state: TableState<QuestData>, view: TableView): TableView {
         val count = state.data.sabotages
         return view.copy(
@@ -233,10 +306,9 @@ class TraitorsQuest : TableGame<QuestData>() {
 
             "result" -> result(state, view)
 
-            else -> view.copy(
-                title = winnerTitle(state.data.results.count { it } == TO_WIN),
-                board = state.sides(state.data.traitors),
-            )
+            "assassin" -> striking(state, viewer, view)
+
+            else -> view.copy(title = winnerTitle(state.data.loyalWon), board = ending(state))
         }
     }
 }

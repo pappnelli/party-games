@@ -84,6 +84,7 @@ private fun guessingGames(deck: (String) -> List<Card>) = listOf(
             TableRules.ROUNDS to Rounds,
             TableRules.SECONDS to RuleText(text("Idő (másodperc)", "Time (seconds)")),
             NightRules.NARRATED to RuleText(text("A telefon narrál", "The phone narrates")),
+            NightRules.EXTRAS to RuleText(text("Vadász és Szabadkőművesek", "Hunter and Masons")),
         ),
     ) { OnePhoneTable(it) },
 )

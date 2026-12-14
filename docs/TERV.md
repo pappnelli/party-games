@@ -796,6 +796,9 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
   - ✅ 7b, kényelem: minden játék paklija szerkeszthető.
   - ✅ 7c, tartalom: nagyobb paklik (kb. 1900 lap).
 
+**8. fázis** (a parkolóból összeállítva)
+  - ✅ 8a: Vadász és Szabadkőművesek az Egy éjszakában, Látó és orgyilkos az Árulók küldetés módjában.
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban

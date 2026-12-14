@@ -56,6 +56,8 @@ private val NetRuleLabels = mapOf(
     "bus" to LocalizedText("Busz hossza", "Bus length"),
     "final" to LocalizedText("Döntő a végén", "A final at the end"),
     "narrated" to LocalizedText("A telefon / TV narrál", "The phone / TV narrates"),
+    "extras" to LocalizedText("Vadász és Szabadkőművesek", "Hunter and Masons"),
+    "seer" to LocalizedText("Látó és orgyilkos", "Seer and assassin"),
     BoardRules.LENGTH to LocalizedText("A tábla hossza (mező)", "Board length (squares)"),
     BoardRules.GAMES to LocalizedText("Mini-játékok a táblán", "Mini games on the board"),
     BoardRules.BOARD to LocalizedText("Saját tábla", "Your own board"),

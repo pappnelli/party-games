@@ -31,10 +31,14 @@ enum class NightRole(val title: LocalizedText, val hint: LocalizedText) {
     DRUNK(text("Részeges", "Drunk"), text("Cserélj egy középső lappal, vakon.", "Swap with a centre card, blind.")),
     MINION(text("Csatlós", "Minion"), text("A farkasoknak segítesz.", "You help the wolves.")),
     TANNER(text("Bolond", "Fool"), text("Akkor nyersz, ha téged szavaznak ki.", "You win if you are voted out.")),
+    HUNTER(
+        text("Vadász", "Hunter"),
+        text("Ha téged szavaznak ki, akire te szavaztál, veled megy.", "Voted out, you take your pick with you."),
+    ),
+    MASON(text("Szabadkőműves", "Mason"), text("Ismeritek egymást.", "The masons know each other.")),
 }
 
-/** The cards in play for [players] people: three more than that. */
-internal fun nightCards(players: Int): List<NightRole> = listOf(
+private val BasicCards = listOf(
     NightRole.WOLF,
     NightRole.WOLF,
     NightRole.SEER,
@@ -48,7 +52,28 @@ internal fun nightCards(players: Int): List<NightRole> = listOf(
     NightRole.VILLAGER,
     NightRole.VILLAGER,
     NightRole.VILLAGER,
-).take(players + CENTER)
+)
+
+/** With the extra roles; the masons come as a pair even at the smallest table. */
+private val ExtraCards = listOf(
+    NightRole.WOLF,
+    NightRole.WOLF,
+    NightRole.SEER,
+    NightRole.ROBBER,
+    NightRole.MASON,
+    NightRole.MASON,
+    NightRole.HUNTER,
+    NightRole.TROUBLEMAKER,
+    NightRole.INSOMNIAC,
+    NightRole.DRUNK,
+    NightRole.MINION,
+    NightRole.TANNER,
+    NightRole.VILLAGER,
+)
+
+/** The cards in play for [players] people: three more than that. */
+internal fun nightCards(players: Int, extras: Boolean = false): List<NightRole> =
+    (if (extras) ExtraCards else BasicCards).take(players + CENTER)
 
 data class NightData(
     val seconds: Int,
@@ -68,6 +93,8 @@ data class NightData(
     val moves: Map<PlayerId, List<String>> = emptyMap(),
     /** How long the phone waits for a role nobody holds. */
     val pause: Int = 0,
+    /** The Hunter and the Masons are in the deck. */
+    val extras: Boolean = false,
 )
 
 /** The cards while the night is being played out. */
@@ -148,6 +175,13 @@ private class Night(val state: TableState<NightData>) {
     }
 }
 
+/** A hunter who is voted out takes whoever they voted for along. */
+internal fun withHunterShot(
+    held: Map<PlayerId, NightRole>,
+    dead: Set<PlayerId>,
+    votes: Map<PlayerId, PlayerId>,
+): Set<PlayerId> = dead + dead.filter { held[it] == NightRole.HUNTER }.mapNotNull { votes[it] }
+
 /** Who wins with the cards as they ended up, once the [dead] are known. */
 internal fun nightWinners(held: Map<PlayerId, NightRole>, dead: Set<PlayerId>): Set<PlayerId> {
     fun holders(vararg roles: NightRole) = held.filterValues { it in roles }.keys
@@ -179,11 +213,15 @@ class OneNight : TableGame<NightData>() {
         rounds(1, 3, 5, default = 3),
         RuleSetting.Choice(TableRules.SECONDS, listOf(180, 300, 480), 300),
         RuleSetting.Toggle(NightRules.NARRATED, false),
+        RuleSetting.Toggle(NightRules.EXTRAS, false),
     )
 
     override fun deal(context: SetupContext): Pair<NightData, Int> {
-        val data =
-            NightData(context.rules.number(TableRules.SECONDS), narrated = context.rules.flag(NightRules.NARRATED))
+        val data = NightData(
+            context.rules.number(TableRules.SECONDS),
+            narrated = context.rules.flag(NightRules.NARRATED),
+            extras = context.rules.flag(NightRules.EXTRAS),
+        )
         return data to context.rules.number(TableRules.ROUNDS)
     }
 
@@ -191,14 +229,17 @@ class OneNight : TableGame<NightData>() {
         Opening(shuffle(state, context.random), if (state.data.narrated) "cards" else "night")
 
     private fun shuffle(state: TableState<NightData>, random: Random): NightData {
-        val cards = nightCards(state.players.size).shuffled(random)
+        val cards = cardsOf(state).shuffled(random)
         val dealt = state.ids.zip(cards).toMap()
         val center = cards.drop(state.players.size)
-        return NightData(state.data.seconds, dealt, dealt, center, narrated = state.data.narrated)
+        val data = state.data
+        return NightData(data.seconds, dealt, dealt, center, narrated = data.narrated, extras = data.extras)
     }
 
+    private fun cardsOf(state: TableState<NightData>) = nightCards(state.players.size, state.data.extras)
+
     /** The roles of this table that are called, whether or not a player holds them. */
-    private fun called(state: TableState<NightData>) = nightCards(state.players.size).toSet()
+    private fun called(state: TableState<NightData>) = cardsOf(state).toSet()
         .let { inPlay -> WakeOrder.filter { it in inPlay } }
 
     private fun waking(state: TableState<NightData>): NightRole? =
@@ -281,7 +322,8 @@ class OneNight : TableGame<NightData>() {
         val votes = state.inputs.mapValues { (voter, values) -> (state.ids - voter)[values.first().toInt()] }
         val most = votes.values.mostChosen()
         // With a single vote each nobody is voted out.
-        val dead = most.filter { accused -> votes.values.count { it == accused } >= DEATH_VOTES }.toSet()
+        val accused = most.filter { player -> votes.values.count { it == player } >= DEATH_VOTES }.toSet()
+        val dead = withHunterShot(state.data.held, accused, votes)
         val winners = nightWinners(state.data.held, dead)
         val points = winners.associateWith { if (state.data.held[it] == NightRole.TANNER) TANNER_POINTS else 1 }
         return state.copy(data = state.data.copy(votes = votes, dead = dead, winners = winners), step = "reveal")
@@ -298,11 +340,21 @@ class OneNight : TableGame<NightData>() {
             wolves.isEmpty() -> text("Más farkas nincs a játékosok közt.", "No other wolf among the players.")
             else -> text("Farkas még: ${state.names(wolves)}", "Also a wolf: ${state.names(wolves)}")
         }
-        return listOfNotNull(card, pack, state.data.notes[player])
+        return listOfNotNull(card, pack, lodge(state, player), state.data.notes[player])
     }
 
-    private fun inPlay(players: Int): LocalizedText {
-        val cards = nightCards(players).groupingBy { it }.eachCount()
+    /** What a mason learns: who the other one is. */
+    private fun lodge(state: TableState<NightData>, player: PlayerId): LocalizedText? {
+        val others = state.data.dealt.filterValues { it == NightRole.MASON }.keys - player
+        return when {
+            state.data.dealt[player] != NightRole.MASON -> null
+            others.isEmpty() -> text("A játékosok közt nincs másik.", "No other mason among the players.")
+            else -> text("Szabadkőműves még: ${state.names(others)}", "Also a mason: ${state.names(others)}")
+        }
+    }
+
+    private fun inPlay(state: TableState<NightData>): LocalizedText {
+        val cards = cardsOf(state).groupingBy { it }.eachCount()
         fun list(name: (NightRole) -> String) = cards.entries.joinToString { (role, count) ->
             if (count > 1) "$count× ${name(role)}" else name(role)
         }
@@ -313,7 +365,7 @@ class OneNight : TableGame<NightData>() {
         if (state.step == "reveal") return reveal(state)
         val view = table(state).copy(
             secret = viewer?.let { secretOf(state, it) }.orEmpty(),
-            status = inPlay(state.players.size),
+            status = inPlay(state),
         )
         val role = waking(state)
         return when {

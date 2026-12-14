@@ -6,12 +6,14 @@ import hu.partygames.core.content.LocalizedText
 
 object NightRules {
     const val NARRATED = "narrated"
+    const val EXTRAS = "extras"
 }
 
 /** The roles that open their eyes, in the order of the night. */
 internal val WakeOrder = listOf(
     NightRole.WOLF,
     NightRole.MINION,
+    NightRole.MASON,
     NightRole.SEER,
     NightRole.ROBBER,
     NightRole.TROUBLEMAKER,
@@ -24,6 +26,7 @@ internal fun wakeCall(role: NightRole): LocalizedText {
     val (hu, en) = when (role) {
         NightRole.WOLF -> "Vérfarkasok" to "Werewolves"
         NightRole.MINION -> "Csatlós" to "Minion"
+        NightRole.MASON -> "Szabadkőművesek" to "Masons"
         NightRole.SEER -> "Látó" to "Seer"
         NightRole.ROBBER -> "Rabló" to "Robber"
         NightRole.TROUBLEMAKER -> "Bajkeverő" to "Troublemaker"

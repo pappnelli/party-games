@@ -2,7 +2,7 @@
 
 > Ide kerül minden, amit **jegeltünk** vagy **későbbre hagytunk**, hogy ne vesszen el. Folyamatosan frissül.
 > A fő terv: [TERV.md](TERV.md)
-> Utolsó frissítés: 2026-12-13
+> Utolsó frissítés: 2026-12-14
 
 ---
 
@@ -50,7 +50,8 @@
 | 1b játékok végigjátszása valódi társasággal | 1b (ellenőrizendő) | Különösen: Gyilkosos, Busz, Alibi, Királykupa mini-játék, díjkép elküldése valódi appba |
 | Rajzos játékok (Firkapárbaj, Rajztelefon, Gyorsfirka, Hamis művész) kipróbálása valódi telefonokkal és TV-n | 3a (ellenőrizendő) | Emulátoron, böngészőben és robotjátékosokkal ment; külön: a rajzolás érzete ujjal, a TV elrendezése, GIF küldése csevegőbe |
 | Egy éjszaka és Árulók (küldetés + törvény) kipróbálása valódi társasággal | 3b (ellenőrizendő) | Böngészőben és robotjátékosokkal ment (törvény módban csak az első kör); külön: az egytelefonos Egy éjszaka Androidon, a TV elrendezése 8–10 játékossal |
-| Egy éjszaka és Árulók: további szerepek és változatok (Vadász, Szabadkőműves; küldetés módban látó és orgyilkos) | 4+ | Az alapszabályok megvannak |
+| Vadász, Szabadkőművesek, Látó és orgyilkos: kipróbálás társasággal | 8a (ellenőrizendő) | Kész, a lobbiban kapcsolható, alapból ki. Automata teszt játssza végig; böngészőben, telefonon és TV-n még nem próbáltuk. A küldetés mód (Látó és orgyilkos) csak több telefonnal vagy TV-vel megy |
+| Egy éjszaka és Árulók: még további szerepek (például Doppelgänger, Percival és Morgana) | 8+ | A kért négy bent van; ezek csak bővítési ötletek |
 | Az új lapok nyelvi és tartalmi átolvasása | 7c (rád vár) | 655 új lap került be (összesen 1900 körül), az ismétlődéseket kiszűrtük. Magyarul és angolul is érdemes végigolvasni, mert házibuliban az hat jól, ami a társaságnak ismerős. Bővíteni a YAML-fájlokban lehet |
 | Külön, privát tartalom-repó a teljes paklikhoz | 2d (rád vár) | A build és a CI már támogatja; a privát repót és a hozzáférési kulcsot neked kell létrehozni (docs/FELHO.md, C rész) |
 | Felhős szerver kipróbálása több telefonnal, mobilneten is | 2d (ellenőrizendő) | Különösen: ébredés alvásból, újracsatlakozás frissítés után |
