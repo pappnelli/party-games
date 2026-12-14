@@ -65,6 +65,8 @@ appId: hu.partygames.app
 - takeScreenshot: reveal
 - tapOn: "Next"
 - tapOn: "End game"
+# The standings of the game first, then everybody back to the room.
+- tapOn: "Back to the lobby"
 - extendedWaitUntil:
     visible: "Room: [A-Z0-9]{4}"
     timeout: 30000

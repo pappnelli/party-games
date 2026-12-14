@@ -5,6 +5,12 @@ set -euo pipefail
 apk=${1:?the APK to test}
 adb install -r "$apk"
 
+# A slow build server's emulator often says that its own system UI is not responding, right over the app.
+# Only there: somebody's own device keeps its settings.
+if [ -n "${CI:-}" ]; then
+  adb shell settings put global hide_error_dialogs 1
+fi
+
 # One line for GitHub, which shows it on the run's page.
 report() {
   printf '::error title=%s::%s\n' "$1" "$(sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
