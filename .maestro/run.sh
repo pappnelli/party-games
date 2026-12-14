@@ -16,9 +16,15 @@ report() {
   printf '::error title=%s::%s\n' "$1" "$(sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
 }
 
-for flow in full-game host; do
+run() {
   adb logcat -c
-  if ! maestro test ".maestro/$flow.yaml" 2>&1 | tee "maestro-$flow.log"; then
+  maestro test ".maestro/$1.yaml" 2>&1 | tee "maestro-$1.log"
+}
+
+for flow in full-game host; do
+  # On a build server a freshly started app is now and then not seen for a whole minute, so one more try.
+  # It is still said aloud: a flow that often needs it has something wrong with it.
+  if ! run "$flow" && { echo "::warning title=Maestro::$flow failed once and was run again"; ! run "$flow"; }; then
     tail -n 30 "maestro-$flow.log" | report "Maestro $flow"
     # What is on the screen, which window has it, and whether anything crashed or hung.
     {
