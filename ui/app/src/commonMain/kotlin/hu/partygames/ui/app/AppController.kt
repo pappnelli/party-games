@@ -88,6 +88,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         ownChaos = chaos.own.toList(),
         packs = library.packs.toList(),
         ruleSets = library.ruleSets.toList(),
+        room = online.lastRoom,
     )
 
     fun restore(saved: SavedSetup) {
@@ -102,6 +103,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
             online.seats.clear()
             online.seats.addAll(saved.onlineSeats.map { PlayerDraft(it.name, it.language, it.facts) })
         }
+        online.lastRoom = saved.room
         chaos.own.clear()
         chaos.own.addAll(saved.ownChaos)
         library.load(saved.packs, saved.ruleSets)

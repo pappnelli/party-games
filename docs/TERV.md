@@ -808,6 +808,7 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 **10. fázis, kipróbálás**
   - ✅ 10a: az új funkciók egy része böngészőben végigjátszva; javítva, hogy a Bulitáblán mini-játék közben nem működött a „Játék vége”.
   - ✅ 10b: TV-nézet kipróbálva; javítva, hogy a TV várójában nem látszottak a játékosok nevei (a QR-kód kitöltötte a képernyőt).
+  - ✅ 10c: „Vissza a szobába” gomb: a készülék megjegyzi a helyét, újratöltés vagy bezárás után egy érintéssel visszalép.
 
 ---
 

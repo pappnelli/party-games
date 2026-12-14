@@ -12,6 +12,7 @@ class SavedSetupTest {
             players = listOf(SavedPlayer("Zsófi", Language.HU), SavedPlayer("Bob", Language.EN)),
             profile = ProfilePreset.CHAOS.profile,
             houseRules = mapOf("rounds" to 40),
+            room = SavedRoom("example.org", "ABCD", "token", 1L),
         )
         assertEquals(setup, SavedSetup.decode(setup.encode()))
     }

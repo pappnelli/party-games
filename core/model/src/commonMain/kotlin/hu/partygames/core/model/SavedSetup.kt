@@ -6,6 +6,10 @@ import kotlinx.serialization.json.Json
 @Serializable
 data class SavedPlayer(val name: String, val language: Language, val facts: Map<String, String> = emptyMap())
 
+/** A seat in a room: [token] proves to [server] that it is this device's; [at] is when it was taken. */
+@Serializable
+data class SavedRoom(val server: String, val code: String, val token: String, val at: Long)
+
 /** What we remember between two parties, so nobody has to type the names again. */
 @Serializable
 data class SavedSetup(
@@ -22,6 +26,7 @@ data class SavedSetup(
     val onlineSeats: List<SavedPlayer> = emptyList(),
     val packs: List<OwnPack> = emptyList(),
     val ruleSets: List<RuleBundle> = emptyList(),
+    val room: SavedRoom? = null,
 ) {
     fun encode(): String = json.encodeToString(serializer(), this)
 

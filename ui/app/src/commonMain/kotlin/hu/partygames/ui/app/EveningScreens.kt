@@ -80,6 +80,15 @@ internal fun EveningButtons(controller: AppController) {
     var needNames by remember { mutableStateOf(false) }
 
     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        controller.online.returnable()?.let { room ->
+            AssistChip(
+                onClick = {
+                    controller.goTo(Screen.ONLINE)
+                    controller.online.comeBack()
+                },
+                label = { Text("${t("Vissza a szobába", "Back to room")} ${room.code}") },
+            )
+        }
         AssistChip(
             onClick = { controller.goTo(Screen.ONLINE) },
             label = { Text("📡 ${t("Több telefon", "Several phones")}") },

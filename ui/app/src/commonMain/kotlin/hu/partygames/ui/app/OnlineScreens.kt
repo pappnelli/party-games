@@ -11,6 +11,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -56,6 +57,7 @@ internal fun NetError.text() = when (this) {
 internal fun OnlineScreen(controller: AppController) {
     val state by controller.online.client.state.collectAsState()
     val room = state.room
+    LaunchedEffect(state.welcome?.token, state.error) { controller.online.follow(state) }
     when {
         state.welcome == null || room == null -> JoinScreen(controller, state)
         room.game == null -> LobbyScreen(controller, state, room)
@@ -113,6 +115,7 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
                 platform.scan { online.invited(it) }
             }
         }
+        ReturnButton(online, state, language)
         if (!online.screenOnly) {
             SeatEditor(online, language)
             if (online.code.isEmpty()) {
@@ -140,6 +143,13 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
 }
 
 private const val CODE_LENGTH = 4
+
+@Composable
+private fun ReturnButton(online: Online, state: ClientState, language: Language) {
+    val room = online.returnable().takeUnless { state.connecting } ?: return
+    val label = LocalizedText("Vissza a szobába", "Back to room")[language]
+    BigButton("$label ${room.code}", onClick = { online.comeBack() })
+}
 
 @Composable
 private fun SeatEditor(online: Online, language: Language) {
