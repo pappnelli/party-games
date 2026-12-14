@@ -58,7 +58,9 @@ internal fun PackEditor(controller: AppController, pack: OwnPack) {
             Text(label, Modifier.weight(1f))
             Switch(checked = pack.only, onCheckedChange = { library.update(pack.copy(only = it)) })
         }
-        NewCard(controller, pack, deck)
+        var tag by remember(pack.id) { mutableStateOf(deck.tags.firstOrNull()?.tag.orEmpty()) }
+        NewCard(controller, pack, deck, tag) { tag = it }
+        ManyCards(controller, pack, deck, tag)
         pack.cards.asReversed().forEachIndexed { index, card ->
             val at = pack.cards.lastIndex - index
             SectionCard {
@@ -79,17 +81,22 @@ internal fun PackEditor(controller: AppController, pack: OwnPack) {
 /** The fields of one more card. The kind stays chosen, to write several of a kind in a row. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun NewCard(controller: AppController, pack: OwnPack, deck: EditableDeck) {
+private fun NewCard(
+    controller: AppController,
+    pack: OwnPack,
+    deck: EditableDeck,
+    tag: String,
+    onTag: (String) -> Unit,
+) {
     val language = controller.language
     var typed by remember(pack.id, pack.cards.size) { mutableStateOf(List(deck.fields.size) { "" }) }
     var english by remember(pack.id, pack.cards.size) { mutableStateOf(List(deck.fields.size) { "" }) }
     var bilingual by remember(pack.id) { mutableStateOf(pack.cards.any { it.en.isNotBlank() }) }
-    var tag by remember(pack.id) { mutableStateOf(deck.tags.firstOrNull()?.tag.orEmpty()) }
 
     if (deck.tags.isNotEmpty()) {
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             deck.tags.forEach { kind ->
-                FilterChip(tag == kind.tag, { tag = kind.tag }, { Text(kind.label[language]) })
+                FilterChip(tag == kind.tag, { onTag(kind.tag) }, { Text(kind.label[language]) })
             }
         }
     }
