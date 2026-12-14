@@ -103,5 +103,8 @@ dependencies {
     testImplementation(libs.robolectric)
     testImplementation(libs.roborazzi)
     testImplementation(libs.roborazzi.compose)
+    testImplementation(libs.compose.uiTest)
+    // The empty activity the screen tests draw in; debug builds only.
+    debugImplementation(libs.compose.uiTestManifest)
     testImplementation(libs.compose.foundation)
 }

@@ -8,7 +8,10 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -132,7 +135,15 @@ internal fun FastestHandScreen(play: Play<FastestAction, FastestState>) {
                 },
             contentAlignment = Alignment.Center,
         ) {
-            Text(player.name, style = MaterialTheme.typography.headlineMedium, color = Color.White)
+            // A long name set large gets smaller rather than broken in two.
+            val style = MaterialTheme.typography.headlineMedium
+            BasicText(
+                player.name,
+                Modifier.padding(horizontal = 4.dp),
+                style = style.copy(color = Color.White),
+                maxLines = 1,
+                autoSize = TextAutoSize.StepBased(maxFontSize = style.fontSize),
+            )
         }
     }
 

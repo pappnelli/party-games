@@ -4,6 +4,8 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -173,6 +175,7 @@ internal fun FrequencyScreen(play: Play<FrequencyAction, FrequencyState>) {
     val view = play.view
     val spectrum = view.spectrum ?: return
 
+    @OptIn(ExperimentalLayoutApi::class)
     @Composable
     fun Ends(language: Language) {
         val ends = spectrum.text[language].split('|')
@@ -180,8 +183,9 @@ internal fun FrequencyScreen(play: Play<FrequencyAction, FrequencyState>) {
         val (left, right) = ends.indices.map { side ->
             (listOf(ends[side]) + others.map { spectrum.text[it].split('|')[side] }).joinToString(" / ")
         }
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-            Text("◀ $left", Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
+        // Side by side where they fit, under one another where they do not.
+        FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+            Text("◀ $left", style = MaterialTheme.typography.titleMedium)
             Text("$right ▶", style = MaterialTheme.typography.titleMedium)
         }
     }

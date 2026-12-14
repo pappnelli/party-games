@@ -816,6 +816,9 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 **13. fázis, a még nem látott képernyők**
   - ✅ A Vadász lövése, az orgyilkos célzása, valamint a Poénpárbaj, a Firkapárbaj és a Hamis művész a Bulitábláról böngészőben végignézve. Javítva: az eredmény külön mondja, kit vitt magával a Vadász; az Árulókban a győztes oldal van kiemelve; a játék alatti gombok egy sorba kerültek, hogy a rajzlap elférjen a telefonon.
 
+**14. fázis, nagy betűméret**
+  - ✅ Kis telefonon, kétszeres betűmérettel minden egytelefonos játék kezdő és következő képernyője képként ellenőrizve (teszt készíti, a CI-ben is fut). A nem látszó rész görgethető. Javítva: a Frekvencia skálájának feliratai nem törnek szó közben; a Gyorsabb kéz gombján a hosszú név egy sorban marad.
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban
