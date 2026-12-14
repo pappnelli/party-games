@@ -13,6 +13,9 @@ jobs:
     permissions:
       contents: read
       packages: write
+    env:
+      # detekt has crashed here now and then; more heap and class space than gradle.properties gives a laptop.
+      GRADLE_OPTS: -Dorg.gradle.jvmargs="-Xmx6g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8"
     steps:
       - uses: actions/checkout@v5
       - name: Check for private decks
@@ -31,11 +34,15 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v5
-      # Two runs one after the other: everything at once has made single tools fail for lack of memory.
-      - name: Style, analysis and test
+      # One run after the other: everything at once has made single tools fail for lack of memory.
+      - name: Static analysis
         run: |
           set -o pipefail
-          ./gradlew spotlessCheck detekt jvmTest --stacktrace 2>&1 | tee build.log
+          ./gradlew detekt --stacktrace 2>&1 | tee build.log
+      - name: Style and test
+        run: |
+          set -o pipefail
+          ./gradlew spotlessCheck jvmTest --stacktrace 2>&1 | tee -a build.log
       - name: Lint and build
         run: |
           set -o pipefail
