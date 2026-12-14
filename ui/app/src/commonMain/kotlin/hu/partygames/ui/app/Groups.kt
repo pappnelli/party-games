@@ -23,11 +23,13 @@ import hu.partygames.core.model.SavedPlayer
 
 private const val SMALLEST_GROUP = 2
 
-/** The names on the screen and the mood of the evening, as they would be saved under [name]. */
+/** The names on the screen, the mood of the evening and the house rules, as they would be saved under [name]. */
 fun AppController.groupNow(name: String) = SavedGroup(
     name.trim(),
     drafts.filter { it.name.isNotBlank() }.map { SavedPlayer(it.name.trim(), it.language) },
     profile,
+    houseRules.allNumbers(),
+    houseRules.allTexts(),
 )
 
 /** Keeps this company for another evening; a group of the same name is replaced. */
@@ -41,7 +43,27 @@ fun AppController.saveGroup(name: String) {
 fun AppController.useGroup(group: SavedGroup) {
     drafts.clear()
     drafts.addAll(group.players.map { PlayerDraft(it.name, it.language) })
+    useWays(group)
+}
+
+/** Puts the company on this phone for playing over several phones; who has an own phone can be taken off. */
+fun AppController.seatGroup(group: SavedGroup) {
+    online.seats.clear()
+    online.seats.addAll(group.players.map { PlayerDraft(it.name, it.language) })
+    useWays(group)
+}
+
+/** What the company likes, apart from who is in it. */
+private fun AppController.useWays(group: SavedGroup) {
     profile = group.profile
+    val numbers = group.houseRules ?: return
+    houseRules.load(numbers, group.houseTexts.orEmpty())
+}
+
+/** Whether the screen still shows what was saved. */
+private fun AppController.shows(group: SavedGroup): Boolean {
+    val now = groupNow(group.name)
+    return group == if (group.houseRules == null) now.copy(houseRules = null, houseTexts = null) else now
 }
 
 /** The saved companies: tap one to fill in its names, or save the ones written now. */
@@ -58,8 +80,7 @@ internal fun Groups(controller: AppController) {
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             controller.groups.forEach { group ->
                 FilterChip(
-                    // Lit only while the screen still shows what was saved.
-                    selected = group == controller.groupNow(group.name),
+                    selected = controller.shows(group),
                     onClick = {
                         picked = group.name
                         controller.useGroup(group)
@@ -75,6 +96,7 @@ internal fun Groups(controller: AppController) {
         }
     }
     if (controller.players.size < SMALLEST_GROUP) return
+    Note(t("A névsor, a hangulat és a házi szabályok mentődnek.", "Names, mood and house rules are saved."))
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         OutlinedTextField(
             value = name,
@@ -88,5 +110,19 @@ internal fun Groups(controller: AppController) {
             picked = name.trim()
             name = ""
         }, enabled = name.isNotBlank()) { Text(t("Mentés", "Save")) }
+    }
+}
+
+/** The saved companies on the screen for joining a room. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun GroupSeats(controller: AppController) {
+    if (controller.groups.isEmpty()) return
+    Text(LocalizedText("Mentett társaság erre a telefonra", "A saved group on this phone")[controller.language])
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        controller.groups.forEach { group ->
+            val seated = controller.online.seats.map { it.name } == group.players.map { it.name }
+            FilterChip(selected = seated, onClick = { controller.seatGroup(group) }, label = { Text(group.name) })
+        }
     }
 }

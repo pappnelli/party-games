@@ -843,6 +843,12 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 - ✅ A Játékosok képernyőn a névsor (nyelvekkel) és az este hangulata névvel elmenthető, egy koppintással visszatölthető, és törölhető
 - ✅ Csak a készüléken marad, a többi beállítással együtt
 
+**19. fázis, a társaság mindent hoz magával**
+
+- ✅ A mentett társaság a házi szabályokat is megőrzi (a v1.8.0-ban mentettek változatlanul működnek, szabályok nélkül)
+- ✅ A több telefonos mód csatlakozó képernyőjén egy koppintással a telefonra ültethető
+- ✅ Nagy betűnél a házigazda három alsó gombja egy sorban fér el (itt a betű legfeljebb 1,2-szeresére nő)
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban

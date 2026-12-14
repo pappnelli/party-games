@@ -127,6 +127,7 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
         }
         ReturnButton(online, state, language)
         if (!online.screenOnly) {
+            GroupSeats(controller)
             SeatEditor(online, language)
             if (online.code.isEmpty()) {
                 BigButton(t("Új szoba", "New room"), onClick = {

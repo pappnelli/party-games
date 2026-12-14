@@ -39,12 +39,16 @@ private fun TextLayoutResult.breaksWord(text: String) = (0 until lineCount - 1).
     end in 1 until text.length && text[end - 1].isLetterOrDigit() && text[end].isLetterOrDigit()
 }
 
-/** For drawings of a fixed size, such as a playing card, where bigger letters would run into each other. */
+/**
+ * For drawings of a fixed size, such as a playing card, where bigger letters would run into each other.
+ *
+ * @param most how much the letters may still grow.
+ */
 @Composable
-fun FixedLetters(content: @Composable () -> Unit) {
+fun FixedLetters(most: Float = 1f, content: @Composable () -> Unit) {
     val density = LocalDensity.current
     CompositionLocalProvider(
-        LocalDensity provides Density(density.density, minOf(density.fontScale, 1f)),
+        LocalDensity provides Density(density.density, minOf(density.fontScale, most)),
         content = content,
     )
 }

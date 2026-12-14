@@ -12,7 +12,14 @@ data class SavedRoom(val server: String, val code: String, val token: String, va
 
 /** A company that plays together again, saved under a name with the mood it likes. */
 @Serializable
-data class SavedGroup(val name: String, val players: List<SavedPlayer>, val profile: PartyProfile = PartyProfile())
+data class SavedGroup(
+    val name: String,
+    val players: List<SavedPlayer>,
+    val profile: PartyProfile = PartyProfile(),
+    /** Null in a group saved before its rules were kept with it. */
+    val houseRules: Map<String, Int>? = null,
+    val houseTexts: Map<String, String>? = null,
+)
 
 /** What we remember between two parties, so nobody has to type the names again. */
 @Serializable
