@@ -800,6 +800,11 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
   - ✅ 8a: Vadász és Szabadkőművesek az Egy éjszakában, Látó és orgyilkos az Árulók küldetés módjában.
   - ✅ 8b: a Bulitábla öt új mini-játéka (Poénpárbaj, Bomba, Firkapárbaj, Gyorsfirka, Hamis művész); a Bomba több telefonon is játszható.
 
+**9. fázis, csiszolások** (a parkolóból)
+  - ✅ 9a: ketyegés és rezgés a többtelefonos Bombában.
+  - 9b: a megosztó link közvetlenül az Android-appban nyíljon meg.
+  - 9c: az emojik a böngészőben az első látogatáskor se legyenek üres négyzetek.
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban

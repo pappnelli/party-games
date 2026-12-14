@@ -31,7 +31,11 @@ import kotlinx.coroutines.delay
 
 private const val SLIDER_FROM = 11
 private const val FUSE_MARGIN = 250L
-private const val FUSE_CHECK = 100L
+private const val FUSE_FAST = 200L
+private const val FUSE_SLOW = 1000L
+
+/** From this long before the end the ticking speeds up. */
+private const val FUSE_HURRY = 20_000L
 private const val FUSE_REPEAT = 1500L
 
 /** The input a player's task calls for. */
@@ -74,11 +78,21 @@ internal fun TaskInput(task: Task, view: TableView, player: Player, seats: Seats
     }
 }
 
-/** Burns unseen; when the time is up the screen keeps saying so until the game moves on. */
+/**
+ * Burns unseen, ticking faster towards the end. When the time is up the alarm sounds, and the screen keeps
+ * saying so until the game moves on.
+ */
 @Composable
 private fun Fuse(at: Long, key: Any, now: () -> Long, onBoom: () -> Unit) {
+    val platform = LocalPlatform.current
     LaunchedEffect(key, at) {
-        while (now() < at + FUSE_MARGIN) delay(FUSE_CHECK)
+        while (now() < at + FUSE_MARGIN) {
+            platform.tick()
+            val left = (at - now()).coerceIn(0, FUSE_HURRY)
+            val pause = FUSE_FAST + (FUSE_SLOW - FUSE_FAST) * left / FUSE_HURRY
+            delay(minOf(pause, at + FUSE_MARGIN - now()))
+        }
+        platform.alarm()
         while (true) {
             onBoom()
             delay(FUSE_REPEAT)
