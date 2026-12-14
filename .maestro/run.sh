@@ -14,7 +14,13 @@ for flow in full-game host; do
   adb logcat -c
   if ! maestro test ".maestro/$flow.yaml" 2>&1 | tee "maestro-$flow.log"; then
     tail -n 30 "maestro-$flow.log" | report "Maestro $flow"
-    adb logcat -d | grep -E -A12 "FATAL EXCEPTION|AndroidRuntime" | head -n 40 | report "Crash in $flow"
+    # What is on the screen, which window has it, and whether anything crashed or hung.
+    {
+      adb shell dumpsys window | grep -E "mCurrentFocus|mFocusedApp" || true
+      adb shell uiautomator dump /sdcard/ui.xml > /dev/null || true
+      adb shell cat /sdcard/ui.xml | grep -oE '(text|content-desc)="[^"]+"' | head -n 40 || true
+    } | report "Screen after $flow"
+    adb logcat -d | grep -E -A25 "FATAL EXCEPTION|ANR in |Fatal signal" | head -n 60 | report "Crash in $flow"
     exit 1
   fi
 done
