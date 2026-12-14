@@ -46,13 +46,15 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
     PartyScreen(
         title = onlineGameName(snapshot.game)[language] + count,
         bottomBar = {
-            if (room.host) {
-                TableButtons(view, ::t, online::act) { online.client.send(ClientMessage.EndGame) }
-                if (!view.finished) {
-                    TextButton(onClick = { online.act(TableAction.End) }) { Text(t("Játék vége", "End game")) }
+            GameButtons {
+                if (room.host) {
+                    TableButtons(view, ::t, online::act) { online.client.send(ClientMessage.EndGame) }
+                    if (!view.finished) {
+                        TextButton(onClick = { online.act(TableAction.End) }) { Text(t("Játék vége", "End game")) }
+                    }
                 }
+                TextButton(onClick = { online.leave() }) { Text(t("Kilépés", "Leave")) }
             }
-            TextButton(onClick = { online.leave() }) { Text(t("Kilépés a szobából", "Leave the room")) }
         },
     ) {
         if (!state.online) Note(t("Újracsatlakozás…", "Reconnecting…"))
@@ -83,7 +85,7 @@ internal fun TableButtons(
         view.choices.isNotEmpty() -> Unit
 
         else -> TextButton(onClick = { send(TableAction.Close) }) {
-            Text(t("Ne várjunk tovább", "Move on without waiting"))
+            Text(t("Nem várunk", "Skip waiting"))
         }
     }
 }

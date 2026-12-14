@@ -459,7 +459,7 @@ class TraitorsLaw : TableGame<LawData>() {
             else -> view.copy(
                 title = winnerTitle(state.data.loyalWon),
                 info = state.data.news,
-                board = state.sides(state.data.traitors, state.data.chief),
+                board = state.sides(state.data.traitors, state.data.loyalWon, state.data.chief),
             )
         }
     }

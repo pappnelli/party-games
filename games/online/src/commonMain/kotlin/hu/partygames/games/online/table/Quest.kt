@@ -272,7 +272,7 @@ class TraitorsQuest : TableGame<QuestData>() {
         val struck = data.struck?.let {
             Line(text("Az orgyilkos őt nevezte meg: ${state.name(it)}", "The assassin named ${state.name(it)}"))
         }
-        return state.sides(data.traitors) + listOfNotNull(seer, struck)
+        return state.sides(data.traitors, data.loyalWon) + listOfNotNull(seer, struck)
     }
 
     private fun result(state: TableState<QuestData>, view: TableView): TableView {

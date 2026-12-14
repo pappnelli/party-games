@@ -407,6 +407,22 @@ class OneNight : TableGame<NightData>() {
         }
     }
 
+    /** Who is out, saying apart whom a hunter took along, as nobody voted for that one. */
+    private fun out(state: TableState<NightData>): LocalizedText {
+        val data = state.data
+        val shot = data.dead.filter { data.held[it] == NightRole.HUNTER }.mapNotNull { data.votes[it] }.toSet()
+        return when {
+            data.dead.isEmpty() -> text("Senkit sem szavaztak ki.", "Nobody was voted out.")
+
+            shot.isEmpty() -> text("Kiszavazva: ${state.names(data.dead)}", "Voted out: ${state.names(data.dead)}")
+
+            else -> text(
+                "Kiesett: ${state.names(data.dead)}. A Vadász magával vitte: ${state.names(shot)}",
+                "Out: ${state.names(data.dead)}. The Hunter took along: ${state.names(shot)}",
+            )
+        }
+    }
+
     private fun reveal(state: TableState<NightData>): TableView {
         val data = state.data
         val winnerRoles = data.winners.map { data.held.getValue(it) }.toSet()
@@ -420,11 +436,7 @@ class OneNight : TableGame<NightData>() {
 
             else -> text("A falu nyert!", "The village wins!")
         }
-        val out = if (data.dead.isEmpty()) {
-            text("Senkit sem szavaztak ki.", "Nobody was voted out.")
-        } else {
-            text("Kiszavazva: ${state.names(data.dead)}", "Voted out: ${state.names(data.dead)}")
-        }
+        val out = out(state)
         val people = state.ids.map { player ->
             val dealt = data.dealt.getValue(player).title
             val held = data.held.getValue(player).title

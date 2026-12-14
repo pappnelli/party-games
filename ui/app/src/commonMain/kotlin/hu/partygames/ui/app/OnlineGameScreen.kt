@@ -207,7 +207,7 @@ private fun Results(table: Table) {
 }
 
 @Composable
-private fun HostButtons(table: Table) {
+private fun HostButtons(table: Table) = GameButtons {
     val view = table.view
     if (table.room.host) {
         when {
@@ -221,12 +221,12 @@ private fun HostButtons(table: Table) {
             )
 
             else -> TextButton(onClick = { table.online.act(PromptAction.Close) }) {
-                Text(table.t("Ne várjunk tovább", "Move on without waiting"))
+                Text(table.t("Nem várunk", "Skip waiting"))
             }
         }
     }
     if (table.room.host && !view.finished) {
         TextButton(onClick = { table.online.act(PromptAction.End) }) { Text(table.t("Játék vége", "End game")) }
     }
-    TextButton(onClick = { table.online.leave() }) { Text(table.t("Kilépés a szobából", "Leave the room")) }
+    TextButton(onClick = { table.online.leave() }) { Text(table.t("Kilépés", "Leave")) }
 }

@@ -34,10 +34,14 @@ internal fun <D : Any> TableState<D>.sideWins(
 }
 
 /** Who was on which side, for the last screen. */
-internal fun <D : Any> TableState<D>.sides(traitors: Set<PlayerId>, boss: PlayerId? = null): List<Line> = listOfNotNull(
-    Line(text("Árulók: ${names(traitors)}", "Traitors: ${names(traitors)}"), strong = true),
+internal fun <D : Any> TableState<D>.sides(
+    traitors: Set<PlayerId>,
+    loyalWon: Boolean,
+    boss: PlayerId? = null,
+): List<Line> = listOfNotNull(
+    Line(text("Árulók: ${names(traitors)}", "Traitors: ${names(traitors)}"), strong = !loyalWon),
     boss?.let { Line(text("A kalózvezér: ${name(it)}", "The pirate chief: ${name(it)}")) },
-    Line(text("Hűségesek: ${names(ids - traitors)}", "Loyal: ${names(ids - traitors)}")),
+    Line(text("Hűségesek: ${names(ids - traitors)}", "Loyal: ${names(ids - traitors)}"), strong = loyalWon),
 )
 
 internal fun winnerTitle(loyalWon: Boolean): LocalizedText = if (loyalWon) {
