@@ -1,5 +1,6 @@
 package hu.partygames.games.online
 
+import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.LocalGameSession
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.PartyProfile
@@ -9,7 +10,9 @@ import hu.partygames.games.online.table.BoardCode
 import hu.partygames.games.online.table.BoardRules
 import hu.partygames.games.online.table.Field
 import hu.partygames.games.online.table.FieldKind
+import hu.partygames.games.online.table.MiniGame
 import hu.partygames.games.online.table.PartyBoard
+import hu.partygames.games.online.table.ReflexNet
 import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.miniGames
 import kotlin.test.Test
@@ -19,8 +22,9 @@ import kotlin.test.assertTrue
 class PartyBoardTest {
     private val players = listOf("a", "b").map { Player(PlayerId(it), it, Language.EN) }
 
-    private fun board(fields: List<Field>) = LocalGameSession(
-        PartyBoard(emptyList(), miniGames { emptyList() }),
+    // Without cards only the games that need none can start.
+    private fun board(fields: List<Field>, minis: List<MiniGame> = miniGames { emptyList() }) = LocalGameSession(
+        PartyBoard(emptyList(), minis),
         players,
         PartyProfile(),
         ruleTexts = mapOf(BoardRules.BOARD to BoardCode.encode(fields)),
@@ -47,6 +51,17 @@ class PartyBoardTest {
         assertEquals(first, session.view.value.expected.single())
         session.send(TableAction.Send(first, listOf("0")))
         assertEquals(other, session.view.value.expected.single())
+    }
+
+    @Test
+    fun theHostCanEndInTheMiddleOfAMiniGame() {
+        val cardless = MiniGame("fastest-hand", LocalizedText("Gyorsabb kéz", "Fastest Hand")) { ReflexNet() }
+        val session = board(List(12) { Field(FieldKind.GAME) }, listOf(cardless))
+        session.send(TableAction.Close)
+        session.send(TableAction.Next)
+        assertTrue(session.view.value.step.startsWith("m"), session.view.value.step)
+        session.send(TableAction.End)
+        assertTrue(session.view.value.finished)
     }
 
     @Test

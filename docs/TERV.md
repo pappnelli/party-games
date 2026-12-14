@@ -805,6 +805,9 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
   - ✅ 9b: a megosztó link közvetlenül az Android-appban nyíljon meg.
   - ✅ 9c: az emojik a böngészőben az első látogatáskor se legyenek üres négyzetek.
 
+**10. fázis, kipróbálás**
+  - ✅ 10a: az új funkciók egy része böngészőben végigjátszva; javítva, hogy a Bulitáblán mini-játék közben nem működött a „Játék vége”.
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban

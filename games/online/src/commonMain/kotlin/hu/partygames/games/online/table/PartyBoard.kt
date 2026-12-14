@@ -252,7 +252,8 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
 
     private fun view(state: BoardState, viewer: PlayerId?): TableView {
         val mini = state.mini
-        return if (state.phase == BoardPhase.MINI && mini != null) {
+        // Ended in the middle of a mini game, the board itself has the last word.
+        return if (state.phase == BoardPhase.MINI && mini != null && !state.finished) {
             val inner = mini.view(viewer)
             inner.copy(
                 round = 1,
