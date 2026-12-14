@@ -35,7 +35,7 @@ jobs:
       - name: Style, analysis and test
         run: |
           set -o pipefail
-          ./gradlew spotlessCheck detekt jvmTest 2>&1 | tee build.log
+          ./gradlew spotlessCheck detekt jvmTest --stacktrace 2>&1 | tee build.log
       - name: Lint and build
         run: |
           set -o pipefail
