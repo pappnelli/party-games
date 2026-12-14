@@ -849,6 +849,10 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 - ✅ A több telefonos mód csatlakozó képernyőjén egy koppintással a telefonra ültethető
 - ✅ Nagy betűnél a házigazda három alsó gombja egy sorban fér el (itt a betű legfeljebb 1,2-szeresére nő)
 
+**20. fázis, a társaság saját paklijai**
+
+- ✅ A mentett társaság azt is megjegyzi, melyik saját pakli volt kikapcsolva; a később készült paklik bekapcsolva maradnak
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban

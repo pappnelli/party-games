@@ -1,6 +1,7 @@
 package hu.partygames.app
 
 import hu.partygames.core.model.Language
+import hu.partygames.core.model.OwnPack
 import hu.partygames.core.model.ProfilePreset
 import hu.partygames.core.model.SavedSetup
 import hu.partygames.ui.app.AppController
@@ -62,5 +63,21 @@ class GroupsTest {
 
         assertEquals(listOf("Anna", "Béla"), controller.online.seats.map { it.name })
         assertEquals(mapOf("rounds" to 40), controller.houseRules.numbersOf("spinner"))
+    }
+
+    @Test
+    fun aCompanyRemembersWhichOwnPacksItLeavesOut() {
+        val controller = controller()
+        controller.write("Anna", "Béla")
+        controller.library.packs.add(OwnPack("munka", "Munkahelyi", "quiz", on = false))
+        controller.library.packs.add(OwnPack("kolesz", "Kolis", "quiz"))
+        controller.saveGroup("Kolesz")
+        controller.library.packs[0] = controller.library.packs[0].copy(on = true)
+        controller.library.packs[1] = controller.library.packs[1].copy(on = false)
+        controller.library.packs.add(OwnPack("uj", "Új", "quiz"))
+
+        controller.useGroup(controller.groups.single())
+
+        assertEquals(listOf(false, true, true), controller.library.packs.map { it.on })
     }
 }

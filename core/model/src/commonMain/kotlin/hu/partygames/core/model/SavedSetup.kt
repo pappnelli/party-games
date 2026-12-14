@@ -19,6 +19,8 @@ data class SavedGroup(
     /** Null in a group saved before its rules were kept with it. */
     val houseRules: Map<String, Int>? = null,
     val houseTexts: Map<String, String>? = null,
+    /** Own packs this company leaves out; those made later play, as new packs do. */
+    val packsOff: List<String>? = null,
 )
 
 /** What we remember between two parties, so nobody has to type the names again. */

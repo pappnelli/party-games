@@ -23,13 +23,14 @@ import hu.partygames.core.model.SavedPlayer
 
 private const val SMALLEST_GROUP = 2
 
-/** The names on the screen, the mood of the evening and the house rules, as they would be saved under [name]. */
+/** The names on the screen and the ways of the evening, as they would be saved under [name]. */
 fun AppController.groupNow(name: String) = SavedGroup(
     name.trim(),
     drafts.filter { it.name.isNotBlank() }.map { SavedPlayer(it.name.trim(), it.language) },
     profile,
     houseRules.allNumbers(),
     houseRules.allTexts(),
+    library.packs.filterNot { it.on }.map { it.id },
 )
 
 /** Keeps this company for another evening; a group of the same name is replaced. */
@@ -56,14 +57,21 @@ fun AppController.seatGroup(group: SavedGroup) {
 /** What the company likes, apart from who is in it. */
 private fun AppController.useWays(group: SavedGroup) {
     profile = group.profile
-    val numbers = group.houseRules ?: return
-    houseRules.load(numbers, group.houseTexts.orEmpty())
+    group.houseRules?.let { houseRules.load(it, group.houseTexts.orEmpty()) }
+    val off = group.packsOff ?: return
+    library.packs.toList().forEach { library.update(it.copy(on = it.id !in off)) }
 }
 
 /** Whether the screen still shows what was saved. */
 private fun AppController.shows(group: SavedGroup): Boolean {
     val now = groupNow(group.name)
-    return group == if (group.houseRules == null) now.copy(houseRules = null, houseTexts = null) else now
+    // What an older group did not keep, and packs deleted since, do not count.
+    val saved = group.copy(
+        houseRules = group.houseRules ?: now.houseRules,
+        houseTexts = group.houseTexts ?: now.houseTexts,
+        packsOff = group.packsOff?.filter { library.pack(it) != null } ?: now.packsOff,
+    )
+    return saved == now
 }
 
 /** The saved companies: tap one to fill in its names, or save the ones written now. */
@@ -96,7 +104,12 @@ internal fun Groups(controller: AppController) {
         }
     }
     if (controller.players.size < SMALLEST_GROUP) return
-    Note(t("A névsor, a hangulat és a házi szabályok mentődnek.", "Names, mood and house rules are saved."))
+    Note(
+        t(
+            "Mentődik a névsor, a hangulat, a házi szabályok és a bekapcsolt saját paklik.",
+            "Saved: names, mood, house rules and which own packs are on.",
+        ),
+    )
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         OutlinedTextField(
             value = name,
