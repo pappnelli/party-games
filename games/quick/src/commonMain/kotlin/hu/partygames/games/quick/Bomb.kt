@@ -113,7 +113,8 @@ class Bomb(private val cards: List<Card>) : GameDefinition<BombState, BombAction
 
     override fun playerView(state: BombState, player: PlayerId) = state
 
-    private companion object {
+    companion object {
+        /** Seconds a short, a medium and a long fuse may burn. */
         val FUSE_SECONDS = listOf(10..30, 20..60, 45..100)
     }
 }

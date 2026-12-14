@@ -10,6 +10,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Slider
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
@@ -20,13 +21,18 @@ import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.Player
+import hu.partygames.games.online.table.BOOM
 import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.Task
 import hu.partygames.ui.designsystem.BigButton
 import kotlin.math.roundToInt
+import kotlinx.coroutines.delay
 
 private const val SLIDER_FROM = 11
+private const val FUSE_MARGIN = 250L
+private const val FUSE_CHECK = 100L
+private const val FUSE_REPEAT = 1500L
 
 /** The input a player's task calls for. */
 @Composable
@@ -38,6 +44,7 @@ internal fun TaskInput(task: Task, view: TableView, player: Player, seats: Seats
 
         is Task.Pick -> {
             view.seconds?.let { Countdown(it, key) {} }
+            view.fuseAt?.let { Fuse(it, key, seats.now) { send(listOf(BOOM)) } }
             if (task.count == 1) {
                 task.options.forEachIndexed { index, option ->
                     SecondaryButton(option[player.language]) { send(listOf("$index")) }
@@ -63,6 +70,18 @@ internal fun TaskInput(task: Task, view: TableView, player: Player, seats: Seats
         is Task.Draw -> {
             view.seconds?.let { Countdown(it, key) { send(listOf("done")) } }
             DrawTask(task, key, player.language, send)
+        }
+    }
+}
+
+/** Burns unseen; when the time is up the screen keeps saying so until the game moves on. */
+@Composable
+private fun Fuse(at: Long, key: Any, now: () -> Long, onBoom: () -> Unit) {
+    LaunchedEffect(key, at) {
+        while (now() < at + FUSE_MARGIN) delay(FUSE_CHECK)
+        while (true) {
+            onBoom()
+            delay(FUSE_REPEAT)
         }
     }
 }

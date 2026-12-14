@@ -172,6 +172,8 @@ data class TableView(
     val direct: Boolean = false,
     /** Nothing to do here: a shared screen moves on by itself after this many seconds. */
     val pause: Int? = null,
+    /** A hidden fuse, only in the holder's view: at this time their screen answers that it went off. */
+    val fuseAt: Long? = null,
     override val scores: Map<PlayerId, Int> = emptyMap(),
     override val teamScore: Int? = null,
     override val finished: Boolean = false,

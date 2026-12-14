@@ -5,6 +5,7 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.net.NetGame
 import hu.partygames.games.online.table.AlibiNet
 import hu.partygames.games.online.table.Bingo
+import hu.partygames.games.online.table.BombNet
 import hu.partygames.games.online.table.BusNet
 import hu.partygames.games.online.table.ChameleonNet
 import hu.partygames.games.online.table.CountryCity
@@ -130,6 +131,7 @@ private val Others = listOf(
     game("bingo", "Ismerkedős bingó", "Icebreaker Bingo") { table(Bingo(it("bingo"))) },
     game("speed-friending", "Körforgó beszélgetés", "Speed Friending") { table(FriendingNet(it("speed-friending"))) },
     game("fastest-hand", "Gyorsabb kéz", "Fastest Hand") { table(ReflexNet()) },
+    game("bomb", "Bomba", "Bomb") { table(BombNet(it("bomb"))) },
     game("horse-race", "Lóverseny", "Horse Race") { table(RaceNet()) },
     game("cup-night", "Sörpong / flip cup kupa", "Beer Pong Cup") { table(CupNight()) },
 )

@@ -23,7 +23,7 @@ private val NetMinutes = mapOf(
     "herd" to 8,
     "quiz" to 8,
     "bingo" to 15,
-    "fastest-hand" to 3, "harmony" to 15, "out-of-context" to 12, "tournament" to 12, "cup-night" to 30,
+    "fastest-hand" to 3, "bomb" to 6, "harmony" to 15, "out-of-context" to 12, "tournament" to 12, "cup-night" to 30,
     "spy" to 15, "one-night" to 20, "traitors-quest" to 25, "traitors-law" to 35,
     "doodle-duel" to 15, "telephone" to 15, "quick-sketch" to 8, "air-draw" to 10,
     "speed-friending" to 12,

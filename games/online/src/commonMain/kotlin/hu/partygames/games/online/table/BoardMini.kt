@@ -64,4 +64,9 @@ fun miniGames(deck: (String) -> List<Card>): List<MiniGame> = listOf(
     MiniGame("dark-humour", text("Fekete humor", "Dark Humour")) {
         DarkHumour(deck("dark-prompts"), deck("dark-answers"))
     },
+    MiniGame("punchline", text("Poénpárbaj", "Punchline Duel")) { PunchlineMini(deck("punchline")) },
+    MiniGame("bomb", text("Bomba", "Bomb")) { BombNet(deck("bomb")) },
+    MiniGame("doodle-duel", text("Firkapárbaj", "Doodle Duel")) { DoodleDuel(deck("quick-sketch")) },
+    MiniGame("quick-sketch", text("Gyorsfirka", "Quick Sketch")) { QuickSketchNet(deck("quick-sketch")) },
+    MiniGame("fake-artist", text("Hamis művész", "Fake Artist")) { FakeArtistNet(deck("fake-artist")) },
 )

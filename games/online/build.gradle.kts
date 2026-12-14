@@ -7,5 +7,6 @@ kotlin {
         implementation(project(":core:text"))
         implementation(project(":games:cards"))
         implementation(project(":games:question-deck"))
+        implementation(project(":games:quick"))
     }
 }

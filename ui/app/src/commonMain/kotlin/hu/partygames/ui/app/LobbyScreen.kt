@@ -58,6 +58,8 @@ private val NetRuleLabels = mapOf(
     "narrated" to LocalizedText("A telefon / TV narrál", "The phone / TV narrates"),
     "extras" to LocalizedText("Vadász és Szabadkőművesek", "Hunter and Masons"),
     "seer" to LocalizedText("Látó és orgyilkos", "Seer and assassin"),
+    "mode" to LocalizedText("Feladvány", "What to say"),
+    "fuse" to LocalizedText("Kanóc", "Fuse"),
     BoardRules.LENGTH to LocalizedText("A tábla hossza (mező)", "Board length (squares)"),
     BoardRules.GAMES to LocalizedText("Mini-játékok a táblán", "Mini games on the board"),
     BoardRules.BOARD to LocalizedText("Saját tábla", "Your own board"),
@@ -80,6 +82,9 @@ private val NetRuleLabels = mapOf(
 
 /** Settings whose numbers stand for something. */
 private val NetOptionLabels = mapOf(
+    "mode" to listOf(LocalizedText("kategória", "category"), LocalizedText("szótag", "syllable")),
+    "fuse" to
+        listOf(LocalizedText("rövid", "short"), LocalizedText("közepes", "medium"), LocalizedText("hosszú", "long")),
     "cards" to listOf(
         LocalizedText("magyar", "Hungarian"),
         LocalizedText("francia", "French"),

@@ -798,6 +798,7 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 
 **8. fázis** (a parkolóból összeállítva)
   - ✅ 8a: Vadász és Szabadkőművesek az Egy éjszakában, Látó és orgyilkos az Árulók küldetés módjában.
+  - ✅ 8b: a Bulitábla öt új mini-játéka (Poénpárbaj, Bomba, Firkapárbaj, Gyorsfirka, Hamis művész); a Bomba több telefonon is játszható.
 
 ---
 

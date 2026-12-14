@@ -12,9 +12,16 @@ import hu.partygames.games.online.PromptAction
 import hu.partygames.games.online.PromptPhase
 import hu.partygames.games.online.PromptView
 import hu.partygames.games.online.onlineGames
+import hu.partygames.games.online.table.BoardCode
+import hu.partygames.games.online.table.BoardRules
+import hu.partygames.games.online.table.Field
+import hu.partygames.games.online.table.FieldKind
+import hu.partygames.games.online.table.PartyBoard
 import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.Task
+import hu.partygames.games.online.table.actor
+import hu.partygames.games.online.table.miniGames
 import kotlin.random.Random
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -22,6 +29,8 @@ import kotlin.test.assertTrue
 
 private const val MAX_MOVES = 3000
 private const val SEEDS = 12
+private const val SQUARES = 6
+private const val MINI_PLAYERS = 4
 
 /** Robots play every game the server offers, with valid replies and with an impatient host. */
 class EveryGameTest {
@@ -45,11 +54,25 @@ class EveryGameTest {
         }
     }
 
+    /** A board of nothing but mini game squares, once for each mini game, so that none is left to chance. */
+    @Test
+    fun everyMiniGameOfTheBoardCanBePlayed() {
+        val squares = BoardCode.encode(List(SQUARES) { Field(FieldKind.GAME) })
+        miniGames(::bundledDeck).forEach { mini ->
+            val board = PartyBoard(bundledDeck("board"), listOf(mini))
+            val game = NetGame(board, TableAction.serializer(), TableView.serializer()) { it.actor }
+            repeat(SEEDS) { seed ->
+                play(game, MINI_PLAYERS, seed, impatient = seed % 3 == 0, texts = mapOf(BoardRules.BOARD to squares))
+            }
+        }
+    }
+
     private fun <S : Any, A : Any, V : GameView> play(
         game: NetGame<S, A, V>,
         count: Int,
         seed: Int,
         impatient: Boolean,
+        texts: Map<String, String> = emptyMap(),
     ) {
         var time = 1000L
         val session = LocalGameSession(
@@ -59,6 +82,7 @@ class EveryGameTest {
             seed = seed.toLong(),
             clock = { time },
             facts = facts,
+            ruleTexts = texts,
         )
         val label = "${game.id} with $count players, seed $seed"
         assertTrue(!session.view.value.finished, "$label did not start")
