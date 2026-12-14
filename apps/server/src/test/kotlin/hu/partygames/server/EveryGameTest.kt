@@ -22,6 +22,7 @@ import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.Task
 import hu.partygames.games.online.table.actor
 import hu.partygames.games.online.table.miniGames
+import java.io.File
 import kotlin.random.Random
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -42,6 +43,13 @@ class EveryGameTest {
 
     private val facts = (0 until 6).associate {
         PlayerId("p$it") to mapOf("food" to "food$it", "place" to "place$it", "job" to "job$it")
+    }
+
+    /** The end-to-end test on a phone starts the games from this list. */
+    @Test
+    fun theListForThePhoneIsComplete() {
+        val listed = File("../../.maestro/online-games.txt").readLines().filter { it.isNotBlank() }
+        assertEquals(games.map { it.definition.meta.id }, listed)
     }
 
     @Test

@@ -45,3 +45,10 @@ for page in "/" "/tv?room=ABCD"; do
     exit 1
   fi
 done
+
+# Every game the phone can host has to start in this build.
+if ! node .maestro/all-games.js ws://localhost:18080/ws > all-games.log 2>&1; then
+  report "All games" < all-games.log
+  exit 1
+fi
+cat all-games.log
