@@ -111,8 +111,7 @@ internal fun RecordResult(
 private fun Ranking(players: List<Player>, scores: Map<PlayerId, Int>, teamScore: Int?, language: Language) {
     if (teamScore != null) Headline("${LocalizedText("Közös pont", "Team score")[language]}: $teamScore")
     if (scores.isNotEmpty()) {
-        val ranking = players.sortedByDescending { scores[it.id] ?: 0 }
-        Headline(ranking.joinToString("   ") { "${it.name}: ${scores[it.id] ?: 0}" })
+        Scoreline(players, scores)
     }
 }
 

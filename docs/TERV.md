@@ -810,6 +810,9 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
   - ✅ 10b: TV-nézet kipróbálva; javítva, hogy a TV várójában nem látszottak a játékosok nevei (a QR-kód kitöltötte a képernyőt).
   - ✅ 10c: „Vissza a szobába” gomb: a készülék megjegyzi a helyét, újratöltés vagy bezárás után egy érintéssel visszalép.
 
+**12. fázis, TV nagy társasággal**
+  - ✅ Ami a TV-n nem fér ki, az összemegy ahelyett, hogy levágódna; az állás kisebb betűs, a beküldött válaszok egymás mellett állnak.
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban

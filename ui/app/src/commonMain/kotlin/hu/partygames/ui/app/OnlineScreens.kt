@@ -11,6 +11,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -25,8 +26,10 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.net.ClientState
 import hu.partygames.core.net.NetError
+import hu.partygames.core.net.ServerMessage
 import hu.partygames.games.online.table.ProfileQuestions
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.LocalBigScreen
 import hu.partygames.ui.designsystem.PartyScreen
 
 internal fun NetError.text() = when (this) {
@@ -58,6 +61,13 @@ internal fun OnlineScreen(controller: AppController) {
     val state by controller.online.client.state.collectAsState()
     val room = state.room
     LaunchedEffect(state.welcome?.token, state.error) { controller.online.follow(state) }
+    CompositionLocalProvider(LocalBigScreen provides controller.online.screenOnly) {
+        RoomScreen(controller, state, room)
+    }
+}
+
+@Composable
+private fun RoomScreen(controller: AppController, state: ClientState, room: ServerMessage.Room?) {
     when {
         state.welcome == null || room == null -> JoinScreen(controller, state)
         room.game == null -> LobbyScreen(controller, state, room)

@@ -136,6 +136,18 @@ internal fun Headline(text: String) {
     )
 }
 
+/** Everybody's points in one wrapping line, for a screen with no room for a list. */
+@Composable
+internal fun Scoreline(players: List<Player>, scores: Map<PlayerId, Int>) {
+    val ranking = players.sortedByDescending { scores[it.id] ?: 0 }
+    Text(
+        ranking.joinToString("   ") { "${it.name}: ${scores[it.id] ?: 0}" },
+        style = MaterialTheme.typography.titleLarge,
+        textAlign = TextAlign.Center,
+        modifier = Modifier.fillMaxWidth(),
+    )
+}
+
 @Composable
 internal fun Note(text: String) {
     Text(text, color = MaterialTheme.colorScheme.onSurfaceVariant)

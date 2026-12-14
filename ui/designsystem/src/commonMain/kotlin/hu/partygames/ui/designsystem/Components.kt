@@ -19,10 +19,34 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.TransformOrigin
+import androidx.compose.ui.layout.layout
+import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
+
+/** Set on a screen everybody watches and nobody touches: what does not fit there shrinks, as none can scroll. */
+val LocalBigScreen = staticCompositionLocalOf { false }
+
+/** A television is wider than a phone, so more fits in a line. */
+private val BIG_SCREEN_WIDTH = 720.dp
+
+/** Measures the content as tall as it likes, then scales it down until the whole of it shows. */
+private fun Modifier.shrinkToFit() = layout { measurable, constraints ->
+    val content = measurable.measure(constraints.copy(minHeight = 0, maxHeight = Constraints.Infinity))
+    val scale = minOf(1f, constraints.maxHeight.toFloat() / content.height.coerceAtLeast(1))
+    layout(constraints.maxWidth, constraints.maxHeight) {
+        content.placeWithLayer(0, 0) {
+            scaleX = scale
+            scaleY = scale
+            transformOrigin = TransformOrigin(0.5f, 0f)
+        }
+    }
+}
 
 /** Scrollable page with a title and actions pinned to the bottom (one-handed use). */
 @Composable
@@ -33,7 +57,9 @@ fun PartyScreen(
 ) {
     Surface(Modifier.fillMaxSize()) {
         Box(Modifier.fillMaxSize().safeDrawingPadding(), contentAlignment = Alignment.TopCenter) {
-            Column(Modifier.widthIn(max = 600.dp).fillMaxSize().padding(horizontal = Spacing.screen)) {
+            val big = LocalBigScreen.current
+            val width = if (big) BIG_SCREEN_WIDTH else 600.dp
+            Column(Modifier.widthIn(max = width).fillMaxSize().padding(horizontal = Spacing.screen)) {
                 Text(
                     title,
                     style = MaterialTheme.typography.headlineMedium,
@@ -41,7 +67,13 @@ fun PartyScreen(
                     modifier = Modifier.padding(vertical = Spacing.large),
                 )
                 Column(
-                    Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
+                    Modifier.weight(1f).fillMaxWidth().then(
+                        if (big) {
+                            Modifier.clipToBounds().shrinkToFit()
+                        } else {
+                            Modifier.verticalScroll(rememberScrollState())
+                        },
+                    ),
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                     content = content,
                 )

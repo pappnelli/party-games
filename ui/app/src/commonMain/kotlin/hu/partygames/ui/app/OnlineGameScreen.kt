@@ -1,5 +1,9 @@
 package hu.partygames.ui.app
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -11,12 +15,14 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Player
 import hu.partygames.core.net.ClientMessage
 import hu.partygames.core.net.ClientState
 import hu.partygames.core.net.NetJson
 import hu.partygames.core.net.ServerMessage
+import hu.partygames.games.online.OptionView
 import hu.partygames.games.online.PromptAction
 import hu.partygames.games.online.PromptMode
 import hu.partygames.games.online.PromptPhase
@@ -24,6 +30,9 @@ import hu.partygames.games.online.PromptView
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.SectionCard
+
+/** Beyond this a TV shows the answers in three columns. */
+private const val MANY_ANSWERS = 6
 
 /** The games where everyone writes, then votes; the rest are table games. */
 internal val PromptGameIds = setOf("punchline", "bluff", "herd")
@@ -146,37 +155,50 @@ private fun Waiting(table: Table) {
 @Composable
 private fun Reveal(table: Table) {
     val view = table.view
-    val names = view.players.associate { it.id to it.name }
-    // Nobody can scroll a TV, so there the standings come first, on one line.
-    if (table.online.screenOnly) {
-        val ranking = view.players.sortedByDescending { view.scores[it.id] ?: 0 }
-        Headline(ranking.joinToString("   ") { "${it.name}: ${view.scores[it.id] ?: 0}" })
+    // Nobody can scroll a TV, so there the standings come first, on one line, and the answers stand side by side.
+    val tv = table.online.screenOnly
+    if (tv) Scoreline(view.players, view.scores)
+    val ordered = view.options.sortedByDescending { it.voters.size + it.authors.size }
+    val across = when {
+        !tv -> 1
+        ordered.size > MANY_ANSWERS -> 3
+        else -> 2
     }
-    view.options.sortedByDescending { it.voters.size + it.authors.size }.forEach { option ->
-        SectionCard {
-            val mark = if (option.truth) "${table.both("IGAZ", "TRUE")}: " else ""
-            Text(
-                mark + shared(view.players, table.language) { option.text[it] },
-                style = MaterialTheme.typography.titleLarge,
-            )
-            if (option.authors.isNotEmpty()) {
-                Note(
-                    "${table.both("Írta", "By")}: ${option.authors.joinToString {
-                        names.getValue(it)
-                    }}",
-                )
-            }
-            if (option.voters.isNotEmpty()) {
-                Note(
-                    "${table.both("Szavazott", "Votes")}: ${option.voters.joinToString {
-                        names.getValue(it)
-                    }}",
-                )
-            }
+    ordered.chunked(across).forEach { row ->
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            row.forEach { Box(Modifier.weight(1f)) { RevealedAnswer(table, it) } }
+            repeat(across - row.size) { Spacer(Modifier.weight(1f)) }
         }
     }
     Translations(view.typed, table.language)
     if (!table.online.screenOnly) Results(table)
+}
+
+@Composable
+private fun RevealedAnswer(table: Table, option: OptionView) {
+    val view = table.view
+    val names = view.players.associate { it.id to it.name }
+    SectionCard {
+        val mark = if (option.truth) "${table.both("IGAZ", "TRUE")}: " else ""
+        Text(
+            mark + shared(view.players, table.language) { option.text[it] },
+            style = MaterialTheme.typography.titleLarge,
+        )
+        if (option.authors.isNotEmpty()) {
+            Note(
+                "${table.both("Írta", "By")}: ${option.authors.joinToString {
+                    names.getValue(it)
+                }}",
+            )
+        }
+        if (option.voters.isNotEmpty()) {
+            Note(
+                "${table.both("Szavazott", "Votes")}: ${option.voters.joinToString {
+                    names.getValue(it)
+                }}",
+            )
+        }
+    }
 }
 
 @Composable

@@ -68,7 +68,7 @@
 | Több telefonos mód kipróbálása valódi telefonokkal, wifin | 2a (ellenőrizendő) | Windows tűzfal: a Java engedélyezése magánhálózaton |
 | 2c játékok végigjátszása valódi társasággal | 2c (ellenőrizendő) | Robotjátékosokkal mind a 27 végigfut; élőben csak Árnyalat, Gyorsabb kéz, bingó, kvíz, Ki ismer jobban? volt kipróbálva, azok is csak egy-egy körig |
 | QR-olvasás az appból valódi telefonon | 2c (ellenőrizendő) | Emulátoron a Google-szkenner nem töltődik le, ott csak a hibaüzenet látszott |
-| Hosszú listák a TV-n (sok játékosnál) | 2c (ellenőrizendő) | A TV nem görgethető; 4–6 játékosra van méretezve |
+| Hosszú listák a TV-n: kipróbálás valódi TV-n, nagy társasággal | 12 (ellenőrizendő) | Kész: ami nem fér ki, az összemegy. Böngészőben 1280×720-on, 12 és 6 játékossal a játékok többsége rendben volt, nem mindegyik minden fázisa. Sok szövegnél a betű kicsi lehet: valódi TV-n, a kanapéról kell megnézni. A „Csak kijelzőnek” gombbal nagy képernyővé tett telefon továbbra is görgethető nézetet kap |
 | Homlokra!: a döntés irányának ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Előre = talált, hátra = passz |
 | Bomba: hang és rezgés ellenőrzése valódi telefonon | 1a (ellenőrizendő) | Emulátoron nem volt ellenőrizhető |
 | Párbaj kipróbálása valódi telefonokkal és TV-n, egyensúly | 5 (ellenőrizendő) | A szabályokat automata tesztek futtatják végig 4–8 játékossal; élő társasággal még senki nem játszotta, a lapok aránya és a hősök ereje finomításra szorulhat |
