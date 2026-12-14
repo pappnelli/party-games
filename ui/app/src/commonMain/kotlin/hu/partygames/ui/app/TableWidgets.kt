@@ -31,6 +31,7 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.games.online.table.ColourGrid
 import hu.partygames.games.online.table.Task
+import hu.partygames.ui.designsystem.FixedLetters
 import hu.partygames.ui.designsystem.SectionCard
 import kotlinx.coroutines.delay
 
@@ -50,7 +51,7 @@ private val Shading = listOf(
 
 /** The colour grid; the target gets a white frame and chosen cells show who chose them. */
 @Composable
-internal fun ColourBoard(grid: ColourGrid, onPick: ((Int) -> Unit)? = null) {
+internal fun ColourBoard(grid: ColourGrid, onPick: ((Int) -> Unit)? = null) = FixedLetters {
     repeat(grid.rows) { row ->
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(2.dp)) {
             repeat(grid.columns) { column ->
@@ -140,13 +141,16 @@ internal fun BingoCard(task: Task.Bingo, key: Any, language: Language, send: (Li
                     contentAlignment = Alignment.Center,
                 ) {
                     val who = cell.signedBy?.let { "✓ $it" } ?: cell.asked?.let { "? $it" }
-                    Text(
-                        who ?: cell.text[language],
-                        fontSize = 11.sp,
-                        lineHeight = 13.sp,
-                        textAlign = TextAlign.Center,
-                        overflow = TextOverflow.Ellipsis,
-                    )
+                    // The whole text is shown large once the cell is tapped.
+                    FixedLetters {
+                        Text(
+                            who ?: cell.text[language],
+                            fontSize = 11.sp,
+                            lineHeight = 13.sp,
+                            textAlign = TextAlign.Center,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    }
                 }
             }
         }

@@ -34,6 +34,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.model.Language
 import hu.partygames.games.online.table.Face
+import hu.partygames.ui.designsystem.FixedLetters
 
 private val Tints =
     listOf(Color(0xFF1B1B1F), Color(0xFFC62828), Color(0xFF9A6700), Color(0xFF2E7D32), Color(0xFF1565C0))
@@ -133,7 +134,7 @@ private fun Card(face: Face, language: Language, bright: Boolean, thrown: Boolea
         val rank = face.rank
         val pip = face.pip
         if (rank != null && pip != null) {
-            SuitCard(rank[language], pip, Tints[face.tint], face.court)
+            FixedLetters { SuitCard(rank[language], pip, Tints[face.tint], face.court) }
         } else {
             NamedCard(face.label[language], Tints[face.tint])
         }

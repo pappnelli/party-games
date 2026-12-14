@@ -819,6 +819,13 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 **14. fázis, nagy betűméret**
   - ✅ Kis telefonon, kétszeres betűmérettel minden egytelefonos játék kezdő és következő képernyője képként ellenőrizve (teszt készíti, a CI-ben is fut). A nem látszó rész görgethető. Javítva: a Frekvencia skálájának feliratai nem törnek szó közben; a Gyorsabb kéz gombján a hosszú név egy sorban marad.
 
+**15. fázis, nagy betűméret a több telefonos módban**
+
+- ✅ Mind az 52 online játék képernyője lefényképezve 2× betűvel, 360×740-es kijelzőn: a tesztben valódi szerver fut, egy telefon tartja mind az öt játékost (`OnlineLargeFontScreenshotTest`, minden játék elindulását ellenőrzi)
+- ✅ Hosszú szó nem törik ketté a kártyán és a gombon: inkább kisebb lesz a betű (`WholeWords`)
+- ✅ A többsoros válaszgombok kevésbé kerekek, a sarkuk nem vágja le a betűket
+- ✅ A rögzített méretű rajzelemekben (kártyalap, bingómező, színtábla) a betű nem nő meg, így nem csúszik egymásra
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban

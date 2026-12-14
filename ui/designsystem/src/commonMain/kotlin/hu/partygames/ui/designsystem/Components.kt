@@ -90,7 +90,7 @@ fun PartyScreen(
 @Composable
 fun BigButton(text: String, onClick: () -> Unit, enabled: Boolean = true) {
     Button(onClick = onClick, enabled = enabled, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) {
-        Text(text, style = MaterialTheme.typography.titleMedium)
+        WholeWords(text, MaterialTheme.typography.titleMedium)
     }
 }
 

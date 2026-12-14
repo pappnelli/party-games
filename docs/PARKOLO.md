@@ -57,7 +57,8 @@
 | Felhős szerver kipróbálása több telefonnal, mobilneten is | 2d (ellenőrizendő) | Különösen: ébredés alvásból, újracsatlakozás frissítés után |
 | 3c játékok és újdonságok kipróbálása valódi telefonokkal és TV-n | 3c (ellenőrizendő) | Különösen: a narrálás magyar hangja Androidon, az emojirejtvény emojijai a TV böngészőjében, a lánc-GIF elküldése |
 | Képernyőfotók összehasonlítása korábbi állapottal, világos téma, nagy betű | 3+ | A Roborazzi most csak elkészíti a képeket (CI-melléklet); referencia-képeket Linuxon kellene rögzíteni |
-| Nagy betűméret: kipróbálás valódi telefonon, és a több telefonos mód képernyői | 14 (ellenőrizendő) | Az egytelefonos képernyők tesztképeken rendben (2× betű, 360×740). A rajzfelületet kattintás és ujjas rajzolás nélkül nem lehet így vizsgálni; a több telefonos játékképernyők nagy betűvel még nem lettek megnézve |
+| Nagy betűméret: kipróbálás valódi telefonon | 14–15 (ellenőrizendő) | Az egytelefonos és a több telefonos képernyők tesztképeken rendben (2× betű, 360×740). Valódi ujjas görgetést és rajzolást tesztkép nem mutat: rajzolásnál a lap alja csak a lap fölötti részt húzva görgethető elő |
+| Nagy betűnél a képernyő alján a házigazda gombjai két sorba törnek | 15 (kozmetika) | Minden elérhető, de kevesebb hely marad a játéknak; egy „⋯” menü oldaná meg, ami minden betűméretnél megváltoztatná a kezelést |
 | Maestro: teljes játékmenet és több telefonos mód | 3+ | Most egy rövid füstteszt megy a kezdőképernyőtől egy elindult játékig |
 | Narrálás a böngészőben (TV): kipróbálás valódi TV-n és iPhone-on | 7a (ellenőrizendő) | A böngésző is felolvas (a saját hangjaival). Érintés nélkül megnyitott oldalon egyes böngészők nem engedik a hangot |
 | Paklifrissítés kipróbálása valódi telefonon | 3c (ellenőrizendő) | A v1.1.0 utáni kiadás tudja először: módosítás, feltöltés, majd az app kétszeri indítása |

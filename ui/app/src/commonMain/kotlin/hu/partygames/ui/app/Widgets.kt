@@ -5,7 +5,9 @@ import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.FilterChip
+import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
@@ -29,6 +31,7 @@ import hu.partygames.core.model.PlayerId
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.WholeWords
 import kotlinx.coroutines.delay
 
 /**
@@ -88,12 +91,7 @@ internal fun shared(players: List<Player>, main: Language, text: (Language) -> S
 internal fun BilingualCard(players: List<Player>, main: Language, text: (Language) -> String) {
     val others = otherLanguages(players, main)
     SectionCard {
-        Text(
-            text(main),
-            style = MaterialTheme.typography.headlineMedium,
-            textAlign = TextAlign.Center,
-            modifier = Modifier.fillMaxWidth(),
-        )
+        WholeWords(text(main), MaterialTheme.typography.headlineMedium, Modifier.fillMaxWidth())
         // What a player typed is the same in every language and is shown once.
         others.map(text).distinct().filterNot { it == text(main) }.forEach { other ->
             Text(
@@ -123,17 +121,15 @@ internal fun PlayerChips(players: List<Player>, selected: Set<PlayerId>, onClick
 
 @Composable
 internal fun SecondaryButton(text: String, onClick: () -> Unit) {
-    OutlinedButton(onClick = onClick, modifier = Modifier.fillMaxWidth()) { Text(text) }
+    // Less round than the usual pill, whose ends would cut into a text of many lines.
+    OutlinedButton(onClick = onClick, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(20.dp)) {
+        WholeWords(text, LocalTextStyle.current)
+    }
 }
 
 @Composable
 internal fun Headline(text: String) {
-    Text(
-        text,
-        style = MaterialTheme.typography.headlineLarge,
-        textAlign = TextAlign.Center,
-        modifier = Modifier.fillMaxWidth(),
-    )
+    WholeWords(text, MaterialTheme.typography.headlineLarge, Modifier.fillMaxWidth())
 }
 
 /** Everybody's points in one wrapping line, for a screen with no room for a list. */
