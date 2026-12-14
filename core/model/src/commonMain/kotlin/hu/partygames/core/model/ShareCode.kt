@@ -21,6 +21,9 @@ private const val MAX_PIECES = 60
  */
 object ShareCode {
     private const val LINK_MARK = "#share="
+
+    /** The page shared links point at: installed apps claim this path only, so a room's link stays in the browser. */
+    const val LINK_PATH = "/share"
     private const val APP_MARK = "partygames://share/"
 
     /** Longer links get cut in some chat apps. */
@@ -35,7 +38,7 @@ object ShareCode {
         "$WHOLE." + base64.encode(json.encodeToString(Shared.serializer(), shared).encodeToByteArray())
 
     /** A link that opens the web app with the share; what follows '#' is never sent to the server. */
-    fun link(shared: Shared, server: String): String = "https://$server/$LINK_MARK" + text(shared)
+    fun link(shared: Shared, server: String): String = "https://$server$LINK_PATH$LINK_MARK" + text(shared)
 
     /** The code inside a link of the web or of the app; any other text as it is. */
     fun fromLink(text: String): String = text.trim().substringAfter(LINK_MARK).substringAfter(APP_MARK)

@@ -22,6 +22,8 @@ import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.TableView
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.cio.CIO as ClientCIO
+import io.ktor.client.request.get
+import io.ktor.client.statement.bodyAsText
 import io.ktor.server.cio.CIO
 import io.ktor.server.engine.embeddedServer
 import io.ktor.server.netty.Netty
@@ -193,6 +195,21 @@ class ServerTest {
         host.send(ClientMessage.Start("never-have-i-ever", PartyProfile(), packs = packs))
         val dealt = host.await { it.room?.game != null }.room!!.game!!.shared.toString()
         assertTrue("saját kártya" in dealt, dealt)
+    }
+
+    @Test
+    fun theAppsCertificateIsPublishedForDirectLinks() = runBlocking {
+        val server = embeddedServer(CIO, port = 0, host = "127.0.0.1") { partyServer(partyHub(::bundledDeck)) }
+        server.startSuspend()
+        val client = HttpClient(ClientCIO)
+        try {
+            val port = server.engine.resolvedConnectors().first().port
+            val links = client.get("http://127.0.0.1:$port/.well-known/assetlinks.json").bodyAsText()
+            assertTrue("hu.partygames.app" in links && "11:44:32:48" in links, links)
+        } finally {
+            client.close()
+            server.stopSuspend()
+        }
     }
 
     @Test

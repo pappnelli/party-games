@@ -60,7 +60,7 @@ class ShareCodeTest {
     fun aLinkCarriesTheWholeShare() {
         val shared = Shared(pack = OwnPack("p", "Péntek", "most-likely", listOf(OwnCard("ő", en = "they"))))
         val link = ShareCode.link(shared, "example.org")
-        assertTrue(link.startsWith("https://example.org/#share=PG1."))
+        assertTrue(link.startsWith("https://example.org/share#share=PG1."))
         assertEquals(shared, ShareCode.read(ShareCode.fromLink(link)))
         assertEquals(shared, ShareCode.read(ShareCode.fromLink(ShareCode.appLink(link))))
         assertEquals(Scanned.Done(shared), ShareCollector().add("  $link\n"))

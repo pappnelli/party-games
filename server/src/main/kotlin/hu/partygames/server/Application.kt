@@ -72,6 +72,7 @@ fun Application.partyServer(
     }
     routing {
         get("/health") { call.respondText("ok") }
+        appLinks()
         deckFiles(deckFile)
         webSocket("/ws") {
             val forwarded = call.request.headers["X-Forwarded-For"]?.substringBefore(',')?.trim()
@@ -79,6 +80,7 @@ fun Application.partyServer(
         }
         if (web != null && web.resolve("index.html").isFile) {
             get("/tv") { call.respondFile(web.resolve("index.html")) }
+            get("/share") { call.respondFile(web.resolve("index.html")) }
             staticFiles("/", web) {
                 // The container image carries compressed copies, so a small machine need not compress.
                 preCompressed(CompressedFileType.BROTLI, CompressedFileType.GZIP)
@@ -86,6 +88,21 @@ fun Application.partyServer(
             }
         }
     }
+}
+
+// The certificate the released app is signed with; its fingerprint is public, the key is not in the repository.
+private const val APP_CERTIFICATE =
+    "11:44:32:48:56:9B:F7:DD:0B:1B:B3:DD:13:10:1E:9B:6F:9B:B9:3D:C5:0A:32:00:32:29:3B:A3:30:AE:2B:1F"
+
+private val AssetLinks = """
+    [{"relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {"namespace": "android_app", "package_name": "hu.partygames.app",
+                 "sha256_cert_fingerprints": ["$APP_CERTIFICATE"]}}]
+""".trimIndent()
+
+/** Tells Android that the installed app may open the shared links of this server itself. */
+private fun Route.appLinks() {
+    get("/.well-known/assetlinks.json") { call.respondText(AssetLinks, ContentType.Application.Json) }
 }
 
 private val DeckFile = Regex("[a-z0-9-]+\\.json")

@@ -50,6 +50,13 @@
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="partygames" android:host="share" />
             </intent-filter>
+            <!-- The same as a web link from a chat; Android checks that the server names this app. -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="party-games-by-nelli.onrender.com" android:path="/share" />
+            </intent-filter>
         </activity>
         <service
             android:name=".HostService"
