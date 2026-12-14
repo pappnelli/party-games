@@ -65,6 +65,11 @@ android {
             // Phones only: the hand tracking libraries are large, and nobody parties on an x86 emulator.
             ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
             signingConfig = signingConfigs.findByName("release")
+            // With -PemulatorTest the shrunk build can be put on an emulator and tried out there.
+            if (providers.gradleProperty("emulatorTest").isPresent) {
+                ndk { abiFilters += "x86_64" }
+                signingConfig = signingConfig ?: signingConfigs.getByName("debug")
+            }
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }

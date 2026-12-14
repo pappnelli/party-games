@@ -1,0 +1,70 @@
+# The phone is the server: it opens a room, joins it with two players and plays a round over its own network.
+appId: hu.partygames.app
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Party Games"
+    timeout: 60000
+- tapOn: "EN"
+- scrollUntilVisible:
+    element: ".*Several phones"
+- tapOn: ".*Several phones"
+- scrollUntilVisible:
+    element: "Host on this phone \\(no internet\\)"
+- tapOn: "Host on this phone \\(no internet\\)"
+- extendedWaitUntil:
+    visible: "Your phone is the server.*"
+    timeout: 30000
+- scrollUntilVisible:
+    element: "\\+ Add player"
+- tapOn: "\\+ Add player"
+- scrollUntilVisible:
+    element: "New room"
+# The second field first: a filled field may no longer be found by its label.
+- tapOn:
+    text: "Name"
+    index: 1
+- inputText: "Bela"
+- hideKeyboard
+- tapOn:
+    text: "Name"
+    index: 0
+- inputText: "Anna"
+- hideKeyboard
+- scrollUntilVisible:
+    element: "New room"
+- tapOn: "New room"
+# Unpacking the browser client and starting the server takes a moment on the first run.
+- extendedWaitUntil:
+    visible: "Room: [A-Z0-9]{4}"
+    timeout: 90000
+- takeScreenshot: lobby
+- scrollUntilVisible:
+    element: "Never Have I Ever"
+    timeout: 60000
+- tapOn: "Never Have I Ever"
+- tapOn: "Start: Never Have I Ever"
+- extendedWaitUntil:
+    visible: "End game"
+    timeout: 30000
+- takeScreenshot: online
+# Both players answer on the one phone, each after taking it over.
+- repeat:
+    times: 6
+    while:
+      notVisible: "Next"
+    commands:
+      - tapOn:
+          text: "It's me, show it"
+          optional: true
+      - tapOn:
+          text: "I have"
+          optional: true
+- assertVisible: "Next"
+- takeScreenshot: reveal
+- tapOn: "Next"
+- tapOn: "End game"
+- extendedWaitUntil:
+    visible: "Room: [A-Z0-9]{4}"
+    timeout: 30000

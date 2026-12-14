@@ -59,7 +59,7 @@
 | Képernyőfotók összehasonlítása korábbi állapottal, világos téma, nagy betű | 3+ | A Roborazzi most csak elkészíti a képeket (CI-melléklet); referencia-képeket Linuxon kellene rögzíteni |
 | Nagy betűméret: kipróbálás valódi telefonon | 14–15 (ellenőrizendő) | Az egytelefonos és a több telefonos képernyők tesztképeken rendben (2× betű, 360×740). Valódi ujjas görgetést és rajzolást tesztkép nem mutat: rajzolásnál a lap alja csak a lap fölötti részt húzva görgethető elő |
 | Nagy betűnél a képernyő alján a házigazda gombjai két sorba törnek | 15 (kozmetika) | Minden elérhető, de kevesebb hely marad a játéknak; egy „⋯” menü oldaná meg, ami minden betűméretnél megváltoztatná a kezelést |
-| Maestro: teljes játékmenet és több telefonos mód | 3+ | Most egy rövid füstteszt megy a kezdőképernyőtől egy elindult játékig |
+| Maestro: több játék, két külön eszköz, fotós és rajzos játékok | 16+ | Most egy teljes egytelefonos játék és a telefon mint szerver egy köre fut, a kiadási változaton, emulátoron. Két külön készülék, kamera és rajzolás nincs benne |
 | Narrálás a böngészőben (TV): kipróbálás valódi TV-n és iPhone-on | 7a (ellenőrizendő) | A böngésző is felolvas (a saját hangjaival). Érintés nélkül megnyitott oldalon egyes böngészők nem engedik a hangot |
 | Paklifrissítés kipróbálása valódi telefonon | 3c (ellenőrizendő) | A v1.1.0 utáni kiadás tudja először: módosítás, feltöltés, majd az app kétszeri indítása |
 | QR-kódos csatlakozás kipróbálása valódi telefonnal és TV-vel | 2b (ellenőrizendő) | Android + iPhone böngésző, okos-TV böngésző (régi TV-n a WebAssembly hiányozhat) |

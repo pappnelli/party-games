@@ -826,6 +826,12 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 - ✅ A többsoros válaszgombok kevésbé kerekek, a sarkuk nem vágja le a betűket
 - ✅ A rögzített méretű rajzelemekben (kártyalap, bingómező, színtábla) a betű nem nő meg, így nem csúszik egymásra
 
+**16. fázis, végponttól végpontig tesztek a kiadási változaton**
+
+- ✅ A Maestro a kicsinyített (R8) APK-t próbálja ki emulátoron, azt a fajtát, amit a felhasználó letölt (`-PemulatorTest`)
+- ✅ Egy teljes egytelefonos játék az eredménytábláig (`.maestro/full-game.yaml`)
+- ✅ A telefon mint szerver: szoba, két játékos, egy lejátszott kör a saját hálózatán, és a böngészős kliens kiszolgálása (`.maestro/host.yaml`, `.maestro/run.sh`)
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban
