@@ -30,6 +30,8 @@ private fun rankName(strength: Int): String = PlayingCard.RANKS[(if (strength > 
 object PresidentRules {
     const val REVOLUTION = "revolution"
     const val EIGHT_STOP = "eightStop"
+    const val EQUAL_SKIPS = "equalSkips"
+    const val DOUBLE_DECK = "doubleDeck"
 }
 
 private const val STOPPER = 8
@@ -40,6 +42,10 @@ data class PresidentData(
     val revolutions: Boolean = false,
     /** An eight ends the trick. */
     val eightStops: Boolean = false,
+    /** The same rank may be put on the trick, and then the next player is left out. */
+    val equalSkips: Boolean = false,
+    /** Two decks, so that a big company has enough cards. */
+    val doubleDeck: Boolean = false,
     /** The order is upside down now. */
     val revolted: Boolean = false,
     val hands: Map<PlayerId, List<PlayingCard>> = emptyMap(),
@@ -53,6 +59,10 @@ data class PresidentData(
     val note: LocalizedText? = null,
     val moves: Int = 0,
 )
+
+/** Without the cards taken, one for one: two decks hold the same card twice. */
+private fun List<PlayingCard>.without(taken: List<PlayingCard>): List<PlayingCard> =
+    toMutableList().also { rest -> taken.forEach { rest.remove(it) } }
 
 /** How strong a rank is now. */
 private fun PresidentData.value(strength: Int) = if (revolted) -strength else strength
@@ -72,19 +82,24 @@ class President : TableGame<PresidentData>() {
         rounds(1, 3, 5, default = 3),
         RuleSetting.Toggle(PresidentRules.REVOLUTION, false),
         RuleSetting.Toggle(PresidentRules.EIGHT_STOP, false),
+        RuleSetting.Toggle(PresidentRules.EQUAL_SKIPS, false),
+        RuleSetting.Toggle(PresidentRules.DOUBLE_DECK, false),
     )
 
     override fun deal(context: SetupContext): Pair<PresidentData, Int> {
         val data = PresidentData(
             revolutions = context.rules.flag(PresidentRules.REVOLUTION),
             eightStops = context.rules.flag(PresidentRules.EIGHT_STOP),
+            equalSkips = context.rules.flag(PresidentRules.EQUAL_SKIPS),
+            doubleDeck = context.rules.flag(PresidentRules.DOUBLE_DECK),
         )
         return data to context.rules.number(TableRules.ROUNDS)
     }
 
     override fun open(state: TableState<PresidentData>, context: ReduceContext): Opening<PresidentData> {
-        val cards = deckOf(ACE..13).shuffled(context.random)
-        check(cards.size == DECK_SIZE)
+        val decks = if (state.data.doubleDeck) 2 else 1
+        val cards = List(decks) { deckOf(ACE..13) }.flatten().shuffled(context.random)
+        check(cards.size == decks * DECK_SIZE)
         val hands = state.ids.withIndex().associate { (index, player) ->
             val own = cards.filterIndexed { place, _ -> place % state.players.size == index }
             player to sorted(own)
@@ -95,6 +110,8 @@ class President : TableGame<PresidentData>() {
         val data = PresidentData(
             revolutions = state.data.revolutions,
             eightStops = state.data.eightStops,
+            equalSkips = state.data.equalSkips,
+            doubleDeck = state.data.doubleDeck,
             hands = hands,
             current = leader,
             out = state.data.out,
@@ -133,10 +150,14 @@ class President : TableGame<PresidentData>() {
         val trick = data.trick
         return ranks.flatMap { (strength, held) ->
             val counts = if (trick.isEmpty()) 1..held else trick.size..minOf(held, trick.size)
-            counts.filter {
-                trick.isEmpty() || data.value(strength) > data.value(presidentRank(trick.first()))
-            }.map { Combo(strength, it) }
+            counts.filter { data.beats(strength) }.map { Combo(strength, it) }
         }
+    }
+
+    private fun PresidentData.beats(strength: Int): Boolean {
+        val top = trick.firstOrNull() ?: return true
+        val lead = value(strength) - value(presidentRank(top))
+        return lead > 0 || (equalSkips && lead == 0)
     }
 
     /** The buttons under the hand: passing, or leading several cards at once. */
@@ -179,8 +200,8 @@ class President : TableGame<PresidentData>() {
             // Without a choice the lowest cards go.
             val given = state.inputs[giver]?.map { own[it.toInt()] } ?: own.take(count)
             val best = hands.getValue(receiver).takeLast(count)
-            hands[giver] = sorted(own - given.toSet() + best)
-            hands[receiver] = sorted(hands.getValue(receiver) - best.toSet() + given)
+            hands[giver] = sorted(own.without(given) + best)
+            hands[receiver] = sorted(hands.getValue(receiver).without(best) + given)
         }
         return state.to("turn", state.data.copy(hands = hands, out = emptyList())).becomes()
     }
@@ -199,7 +220,13 @@ class President : TableGame<PresidentData>() {
         val after = if (combo == null) passed(state, data) else played(state, data, combo)
         val holding = state.ids.filter { after.hands.getValue(it).isNotEmpty() }
         val stop = data.eightStops && combo?.strength == STOPPER
-        return if (holding.size <= 1) over(state, after.copy(out = after.out + holding)) else next(state, after, stop)
+        // Only the equal rank rule lets the same rank be laid on the trick.
+        val skip = combo != null && data.trick.firstOrNull()?.let(::presidentRank) == combo.strength
+        return if (holding.size <= 1) {
+            over(state, after.copy(out = after.out + holding))
+        } else {
+            next(state, after, stop, skip)
+        }
     }
 
     private fun passed(state: TableState<PresidentData>, data: PresidentData): PresidentData {
@@ -211,9 +238,9 @@ class President : TableGame<PresidentData>() {
         val player = data.current!!
         val own = data.hands.getValue(player)
         val cards = own.filter { presidentRank(it) == combo.strength }.take(combo.count)
-        val left = own - cards.toSet()
+        val left = own.without(cards)
         val name = state.name(player)
-        val revolution = data.revolutions && cards.size == QUARTET
+        val revolution = data.revolutions && cards.size >= QUARTET
         return data.copy(
             revolted = data.revolted != revolution,
             hands = data.hands + (player to left),
@@ -232,9 +259,18 @@ class President : TableGame<PresidentData>() {
         state: TableState<PresidentData>,
         data: PresidentData,
         stop: Boolean,
+        skip: Boolean,
     ): Transition<TableState<PresidentData>> {
         fun holds(player: PlayerId) = data.hands.getValue(player).isNotEmpty()
-        val next = state.ids.after(data.current!!) { holds(it) && it !in data.passed }
+        fun following(player: PlayerId) = state.ids.after(player) { holds(it) && it !in data.passed }
+        var next = following(data.current!!)
+        var note = data.note
+        // Nobody is left out when the trick ends anyway.
+        next?.takeIf { skip && !stop && it != data.owner }?.let { skipped ->
+            val name = state.name(skipped)
+            note = note ?: text("$name kimarad", "$name is skipped")
+            next = following(skipped)
+        }
         val cleared = stop || (data.trick.isNotEmpty() && (next == null || next == data.owner))
         val after = if (cleared) {
             // The trick is over: its owner leads, or the one after if the owner is out.
@@ -244,7 +280,7 @@ class President : TableGame<PresidentData>() {
         } else {
             data.copy(current = next!!)
         }
-        return state.to("turn", after).becomes()
+        return state.to("turn", after.copy(note = note)).becomes()
     }
 
     private fun over(state: TableState<PresidentData>, data: PresidentData): Transition<TableState<PresidentData>> {

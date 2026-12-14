@@ -832,6 +832,12 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 - ✅ Egy teljes egytelefonos játék az eredménytábláig (`.maestro/full-game.yaml`)
 - ✅ A telefon mint szerver: szoba, két játékos, egy lejátszott kör a saját hálózatán, és a böngészős kliens kiszolgálása (`.maestro/host.yaml`, `.maestro/run.sh`)
 
+**17. fázis, két új házi szabály az Elnökben**
+
+- ✅ Azonos értékre kimaradás: azonos érték is rátehető, és ekkor a következő játékos kimarad (kapcsolható, alapból ki)
+- ✅ Dupla pakli nagy társaságnak (kapcsolható, alapból ki); két egyforma lapból egyszerre csak a kijátszott fogy
+- ✅ Mindkét szabály a kísérő mód szabálytárában is benne van
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban

@@ -294,6 +294,22 @@ private val PresidentBook = Rulebook(
             t("A nyolcas söpör", "Eights clear the pile"),
             t("Házi szabály: nyolcas után az asztal törlődik, és te indítasz.", "House rule: an 8 clears the pile."),
         ),
+        HouseRule(
+            "equalSkip",
+            t("Azonos értékre kimaradás", "An equal rank skips"),
+            t(
+                "Házi szabály: azonos értéket is rátehetsz, és ekkor a következő játékos kimarad.",
+                "House rule: you may lay the same rank on top, and then the next player is skipped.",
+            ),
+        ),
+        HouseRule(
+            "doubleDeck",
+            t("Dupla pakli", "Two decks"),
+            t(
+                "Nagy társaságnak: két francia paklit osztunk ki, így mindenkinek több lapja van.",
+                "For big groups: deal two French decks, so everybody holds more cards.",
+            ),
+        ),
     ),
     targets = listOf(0, 10, 15, 20),
     target = 10,

@@ -74,6 +74,8 @@ private val NetRuleLabels = mapOf(
     "catch" to LocalizedText("A felejtést a többiek kapják el", "Others catch a forgotten call"),
     "revolution" to LocalizedText("Forradalom (négy egyforma)", "Revolution (four of a kind)"),
     "eightStop" to LocalizedText("A nyolcas viszi az asztalt", "An eight clears the table"),
+    "equalSkips" to LocalizedText("Azonos értékre kimaradás", "An equal rank skips the next player"),
+    "doubleDeck" to LocalizedText("Dupla pakli (nagy társaságnak)", "Two decks (for big groups)"),
     "laps" to LocalizedText("Körök a rajzon", "Lines per player"),
     "brave" to LocalizedText("Nevek is látszanak", "Show names"),
     "length" to LocalizedText("Pálya hossza", "Track length"),

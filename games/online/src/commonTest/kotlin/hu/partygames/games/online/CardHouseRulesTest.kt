@@ -1,7 +1,10 @@
 package hu.partygames.games.online
 
 import hu.partygames.core.engine.ReduceContext
+import hu.partygames.core.engine.RuleSet
+import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.model.Language
+import hu.partygames.core.model.PartyProfile
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
 import hu.partygames.games.cards.PlayingCard
@@ -187,5 +190,54 @@ class CardHouseRulesTest {
         assertEquals(a, after.data.current)
         val plain = president(data.copy(eightStops = false)).play(a, "r8")
         assertEquals(b, plain.data.current)
+    }
+
+    @Test
+    fun anEqualRankSkipsTheNextPlayerOnlyByTheRule() {
+        val data = PresidentData(
+            equalSkips = true,
+            hands = hands(listOf(card(5, 1), card(9)), listOf(card(10), card(11))),
+            current = a,
+            trick = listOf(card(5)),
+            owner = c,
+        )
+        val after = president(data).play(a, "r5")
+        assertEquals(c, after.data.current)
+        assertEquals(listOf(card(5, 1)), after.data.trick)
+        val plain = president(data.copy(equalSkips = false))
+        assertEquals(plain, plain.play(a, "r5"))
+    }
+
+    @Test
+    fun skippingTheLastOneLeftInTheTrickClearsIt() {
+        val data = PresidentData(
+            equalSkips = true,
+            hands = hands(listOf(card(5, 1), card(9)), listOf(card(10), card(11))),
+            current = a,
+            trick = listOf(card(5)),
+            owner = c,
+            passed = setOf(b),
+        )
+        val after = president(data).play(a, "r5")
+        assertTrue(after.data.trick.isEmpty())
+        assertEquals(a, after.data.current)
+    }
+
+    @Test
+    fun twoDecksAreDealtAndTwinCardsLeaveOneByOne() {
+        val rules = RuleSet(
+            mapOf(
+                "rounds" to 1,
+                "revolution" to 0,
+                "eightStop" to 0,
+                "equalSkips" to 0,
+                "doubleDeck" to 1,
+            ),
+        )
+        val dealt = President().setup(SetupContext(players, PartyProfile(), rules, Random(1))).data.hands
+        assertEquals(104, dealt.values.sumOf { it.size })
+        val twins = hands(listOf(card(9), card(9), card(10)), listOf(card(11), card(12)))
+        val after = president(PresidentData(doubleDeck = true, hands = twins, current = a)).play(a, "r9")
+        assertEquals(listOf(card(9), card(10)), after.data.hands.getValue(a))
     }
 }
