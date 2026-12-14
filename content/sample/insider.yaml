@@ -34,3 +34,27 @@
 - {id: ins-0033, spice: 0, intimacy: 0, text: {hu: "Horgony", en: "Anchor"}}
 - {id: ins-0034, spice: 0, intimacy: 0, text: {hu: "Piramis", en: "Pyramid"}}
 - {id: ins-0035, spice: 0, intimacy: 0, text: {hu: "Kémény", en: "Chimney"}}
+- {id: ins-0036, spice: 0, intimacy: 0, text: {hu: "Kenguru", en: "Kangaroo"}}
+- {id: ins-0037, spice: 0, intimacy: 0, text: {hu: "Hőlégballon", en: "Hot-air balloon"}}
+- {id: ins-0038, spice: 0, intimacy: 0, text: {hu: "Porszívó", en: "Vacuum cleaner"}}
+- {id: ins-0039, spice: 0, intimacy: 0, text: {hu: "Könyvjelző", en: "Bookmark"}}
+- {id: ins-0040, spice: 0, intimacy: 0, text: {hu: "Csúszda", en: "Slide"}}
+- {id: ins-0041, spice: 0, intimacy: 0, text: {hu: "Iránytű", en: "Compass"}}
+- {id: ins-0042, spice: 0, intimacy: 0, text: {hu: "Palackposta", en: "Message in a bottle"}}
+- {id: ins-0043, spice: 0, intimacy: 0, text: {hu: "Metró", en: "Underground train"}}
+- {id: ins-0044, spice: 0, intimacy: 0, text: {hu: "Varázspálca", en: "Magic wand"}}
+- {id: ins-0045, spice: 0, intimacy: 0, text: {hu: "Fagyasztó", en: "Freezer"}}
+- {id: ins-0046, spice: 0, intimacy: 0, text: {hu: "Bohóc", en: "Clown"}}
+- {id: ins-0047, spice: 0, intimacy: 0, text: {hu: "Gyertyatartó", en: "Candlestick"}}
+- {id: ins-0048, spice: 0, intimacy: 0, text: {hu: "Krokodil", en: "Crocodile"}}
+- {id: ins-0049, spice: 0, intimacy: 0, text: {hu: "Bőrönd", en: "Suitcase"}}
+- {id: ins-0050, spice: 0, intimacy: 0, text: {hu: "Tűzhely", en: "Cooker"}}
+- {id: ins-0051, spice: 0, intimacy: 0, text: {hu: "Sítalp", en: "Ski"}}
+- {id: ins-0052, spice: 0, intimacy: 0, text: {hu: "Múzeum", en: "Museum"}}
+- {id: ins-0053, spice: 0, intimacy: 0, text: {hu: "Méhkas", en: "Beehive"}}
+- {id: ins-0054, spice: 0, intimacy: 0, text: {hu: "Trambulin", en: "Trampoline"}}
+- {id: ins-0055, spice: 0, intimacy: 0, text: {hu: "Képeslap", en: "Postcard"}}
+- {id: ins-0056, spice: 0, intimacy: 0, text: {hu: "Számológép", en: "Calculator"}}
+- {id: ins-0057, spice: 0, intimacy: 0, text: {hu: "Űrállomás", en: "Space station"}}
+- {id: ins-0058, spice: 0, intimacy: 0, text: {hu: "Napelem", en: "Solar panel"}}
+- {id: ins-0059, spice: 0, intimacy: 0, text: {hu: "Kakukkos óra", en: "Cuckoo clock"}}

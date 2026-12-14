@@ -21,3 +21,21 @@
 - {id: para-0020, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legrosszabb főnök?", en: "Who would make the worst boss?"}}
 - {id: para-0021, spice: 0, intimacy: 0, text: {hu: "Ki főz a legbátrabban?", en: "Who is the most daring cook?"}}
 - {id: para-0022, spice: 0, intimacy: 0, text: {hu: "Kinek van a legjobb ízlése?", en: "Who has the best taste?"}}
+- {id: para-0023, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legjobb túravezető?", en: "Who would make the best tour guide?"}}
+- {id: para-0024, spice: 0, intimacy: 0, text: {hu: "Ki költ a legtöbbet felesleges dolgokra?", en: "Who spends the most on things they don't need?"}}
+- {id: para-0025, spice: 0, intimacy: 0, text: {hu: "Kire bíznád a legfontosabb titkodat?", en: "Who would you trust with your biggest secret?"}}
+- {id: para-0026, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legrosszabb bébiszitter?", en: "Who would be the worst babysitter?"}}
+- {id: para-0027, spice: 0, intimacy: 0, text: {hu: "Kinek van a legjobb nevetése?", en: "Who has the best laugh?"}}
+- {id: para-0028, spice: 0, intimacy: 0, text: {hu: "Ki élne túl a legtovább internet nélkül?", en: "Who would last longest without the internet?"}}
+- {id: para-0029, spice: 0, intimacy: 0, text: {hu: "Ki a legjobb vitázó a körben?", en: "Who is the best at arguing?"}}
+- {id: para-0030, spice: 0, intimacy: 0, text: {hu: "Kit választanál társnak egy kincskereséshez?", en: "Who would you pick for a treasure hunt?"}}
+- {id: para-0031, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legjobb műsorvezető?", en: "Who would make the best TV host?"}}
+- {id: para-0032, spice: 0, intimacy: 0, text: {hu: "Ki a legszétszórtabb a társaságban?", en: "Who is the most scatterbrained here?"}}
+- {id: para-0033, spice: 0, intimacy: 0, text: {hu: "Ki tudna a legtovább komoly arcot vágni?", en: "Who could keep a straight face the longest?"}}
+- {id: para-0034, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legjobb politikus, és ez nem feltétlenül bók?", en: "Who would make the best politician, not necessarily a compliment?"}}
+- {id: para-0035, spice: 0, intimacy: 0, text: {hu: "Kinek a telefonjában lenne a legérdekesebb kutakodni?", en: "Whose phone would be the most interesting to snoop through?"}}
+- {id: para-0036, spice: 0, intimacy: 0, text: {hu: "Ki adja a legjobb tanácsokat?", en: "Who gives the best advice?"}}
+- {id: para-0037, spice: 0, intimacy: 0, text: {hu: "Ki a legbátrabb, ha pók van a szobában?", en: "Who is the bravest when there is a spider?"}}
+- {id: para-0038, spice: 0, intimacy: 0, text: {hu: "Ki tűnik el leghamarabb egy buliból köszönés nélkül?", en: "Who is first to vanish from a party without saying goodbye?"}}
+- {id: para-0039, spice: 1, intimacy: 1, text: {hu: "Kinek lehet a legtöbb titkos hódolója?", en: "Who probably has the most secret admirers?"}}
+- {id: para-0040, spice: 2, intimacy: 2, text: {hu: "Ki lenne a legvadabb egy nyaraláson?", en: "Who would be the wildest on holiday?"}}

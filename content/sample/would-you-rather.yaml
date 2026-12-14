@@ -29,3 +29,15 @@
 - {id: wyr-0028, spice: 0, intimacy: 0, text: {hu: "Tudd a halálod dátumát|Tudd a halálod okát", en: "Know the date of your death|Know the cause of it"}}
 - {id: wyr-0029, spice: 0, intimacy: 0, text: {hu: "Soha többé közösségi média|Soha többé sorozat", en: "No more social media|No more series"}}
 - {id: wyr-0030, spice: 0, intimacy: 0, text: {hu: "Lassíthasd az időt|Visszatekerhesd 10 másodperccel", en: "Slow down time|Rewind ten seconds"}}
+- {id: wyr-0031, spice: 0, intimacy: 0, text: {hu: "Mindig legyen nálad esernyő|Soha ne fázz meg", en: "Always carry an umbrella|Never catch a cold"}}
+- {id: wyr-0032, spice: 0, intimacy: 0, text: {hu: "Ehess bármit hízás nélkül|Aludj napi négy órát fáradtság nélkül", en: "Eat anything without gaining weight|Need only four hours of sleep"}}
+- {id: wyr-0033, spice: 0, intimacy: 0, text: {hu: "Olvass gondolatokat egy percig naponta|Lásd a jövőt egy percig hetente", en: "Read minds for a minute a day|See the future for a minute a week"}}
+- {id: wyr-0034, spice: 0, intimacy: 0, text: {hu: "Élj egy évig hajón|Élj egy évig lakókocsiban", en: "Live a year on a boat|Live a year in a campervan"}}
+- {id: wyr-0035, spice: 0, intimacy: 0, text: {hu: "Legyen saját szakácsod|Legyen saját sofőröd", en: "Have your own chef|Have your own driver"}}
+- {id: wyr-0036, spice: 0, intimacy: 0, text: {hu: "Beszélj mindig őszintén a főnököddel|Soha ne beszélj vele", en: "Always be blunt with your boss|Never speak to them again"}}
+- {id: wyr-0037, spice: 0, intimacy: 0, text: {hu: "Nyerj egy Oscart|Nyerj olimpiai aranyat", en: "Win an Oscar|Win an Olympic gold"}}
+- {id: wyr-0038, spice: 0, intimacy: 0, text: {hu: "Legyen pause gombod az életben|Legyen visszavonás gombod", en: "Have a pause button for life|Have an undo button"}}
+- {id: wyr-0039, spice: 0, intimacy: 0, text: {hu: "Csak édeset egyél|Csak sósat egyél", en: "Eat only sweet things|Eat only savoury things"}}
+- {id: wyr-0040, spice: 0, intimacy: 0, text: {hu: "Mindenki emlékezzen rád|Senki se ismerjen fel", en: "Be remembered by everyone|Never be recognised"}}
+- {id: wyr-0041, spice: 0, intimacy: 0, text: {hu: "Lakj a világ tetején egy toronyban|Lakj egy kényelmes barlangban", en: "Live in a tower at the top of the world|Live in a cosy cave"}}
+- {id: wyr-0042, spice: 0, intimacy: 0, text: {hu: "Zuhanyozz mindig hideg vízben|Aludj mindig párna nélkül", en: "Always shower in cold water|Always sleep without a pillow"}}

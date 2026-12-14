@@ -21,3 +21,19 @@
 - {id: boat-0020, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy szakács só nélkül", en: "a chef without any salt"}}
 - {id: boat-0021, spice: 0, intimacy: 0, tags: [role], text: {hu: "hivatásos sorban álló", en: "a professional queue stander"}}
 - {id: boat-0022, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy törött ukulele művésze", en: "a virtuoso of the broken ukulele"}}
+- {id: boat-0023, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Áradás jön, a csónakban egyetlen ülés szabad.", en: "The flood is rising and the boat has one seat."}}
+- {id: boat-0024, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A lavina elől induló utolsó felvonóban egy hely maradt.", en: "The last lift away from the avalanche has room for one."}}
+- {id: boat-0025, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Az időgép csak egy utast visz haza.", en: "The time machine can take only one passenger home."}}
+- {id: boat-0026, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Kifogyott a levegő a búvárharangban, egy ember mehet fel elsőként.", en: "The diving bell is out of air and one person goes up first."}}
+- {id: boat-0027, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy nyugdíjas postás, aki mindenkit ismer", en: "a retired postman who knows everyone"}}
+- {id: boat-0028, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy bűbájos, de teljesen haszontalan herceg", en: "a charming but utterly useless prince"}}
+- {id: boat-0029, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kaktuszgyűjtő a kedvenc kaktuszával", en: "a cactus collector with a favourite cactus"}}
+- {id: boat-0030, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy zárkózott atomfizikus", en: "a reserved nuclear physicist"}}
+- {id: boat-0031, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy túlbuzgó aerobikoktató", en: "an overexcited aerobics teacher"}}
+- {id: boat-0032, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy séf, aki csak desszertet tud", en: "a chef who can only make dessert"}}
+- {id: boat-0033, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy magabiztos, de rosszul tájékozódó túravezető", en: "a confident guide with no sense of direction"}}
+- {id: boat-0034, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy profi alvó", en: "a professional sleeper"}}
+- {id: boat-0035, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy szinkronszínész száz hanggal", en: "a voice actor with a hundred voices"}}
+- {id: boat-0036, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kertész egy zsák vetőmaggal", en: "a gardener with a sack of seeds"}}
+- {id: boat-0037, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy bűnbánó zsebtolvaj", en: "a repentant pickpocket"}}
+- {id: boat-0038, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy fogorvos fúró nélkül", en: "a dentist without a drill"}}

@@ -39,3 +39,29 @@
 - {id: act-0038, spice: 0, intimacy: 0, text: {hu: "Dugó a körforgalomban", en: "Traffic jam"}}
 - {id: act-0039, spice: 0, intimacy: 0, text: {hu: "Súlyemelés", en: "Weightlifting"}}
 - {id: act-0040, spice: 0, intimacy: 0, text: {hu: "Titok", en: "Secret"}}
+- {id: act-0041, spice: 0, intimacy: 0, text: {hu: "Kutyasétáltatás", en: "Walking the dog"}}
+- {id: act-0042, spice: 0, intimacy: 0, text: {hu: "Tojásfőzés", en: "Boiling an egg"}}
+- {id: act-0043, spice: 0, intimacy: 0, text: {hu: "Szkander", en: "Arm wrestling"}}
+- {id: act-0044, spice: 0, intimacy: 0, text: {hu: "Operaénekes", en: "Opera singer"}}
+- {id: act-0045, spice: 0, intimacy: 0, text: {hu: "Pingvin", en: "Penguin"}}
+- {id: act-0046, spice: 0, intimacy: 0, text: {hu: "Hóvihar", en: "Snowstorm"}}
+- {id: act-0047, spice: 0, intimacy: 0, text: {hu: "Vonatkésés", en: "Delayed train"}}
+- {id: act-0048, spice: 0, intimacy: 0, text: {hu: "Barlangász", en: "Caver"}}
+- {id: act-0049, spice: 0, intimacy: 0, text: {hu: "Sárkányeregetés", en: "Flying a kite"}}
+- {id: act-0050, spice: 0, intimacy: 0, text: {hu: "Fogfájás", en: "Toothache"}}
+- {id: act-0051, spice: 0, intimacy: 0, text: {hu: "Lufihajtogatás", en: "Balloon modelling"}}
+- {id: act-0052, spice: 0, intimacy: 0, text: {hu: "Méhész", en: "Beekeeper"}}
+- {id: act-0053, spice: 0, intimacy: 0, text: {hu: "Lámpacsere", en: "Changing a light bulb"}}
+- {id: act-0054, spice: 0, intimacy: 0, text: {hu: "Kötéltánc", en: "Tightrope walking"}}
+- {id: act-0055, spice: 0, intimacy: 0, text: {hu: "Álmatlanság", en: "Sleeplessness"}}
+- {id: act-0056, spice: 0, intimacy: 0, text: {hu: "Vulkánkitörés", en: "Volcanic eruption"}}
+- {id: act-0057, spice: 0, intimacy: 0, text: {hu: "Kézfogás", en: "Handshake"}}
+- {id: act-0058, spice: 0, intimacy: 0, text: {hu: "Jóga", en: "Yoga"}}
+- {id: act-0059, spice: 0, intimacy: 0, text: {hu: "Autóstoppos", en: "Hitchhiker"}}
+- {id: act-0060, spice: 0, intimacy: 0, text: {hu: "Rakétaindítás", en: "Rocket launch"}}
+- {id: act-0061, spice: 0, intimacy: 0, text: {hu: "Tortadobás", en: "Throwing a cake"}}
+- {id: act-0062, spice: 0, intimacy: 0, text: {hu: "Kirakatrendező", en: "Window dresser"}}
+- {id: act-0063, spice: 0, intimacy: 0, text: {hu: "Lábtörlő", en: "Doormat"}}
+- {id: act-0064, spice: 0, intimacy: 0, text: {hu: "Mosolyverseny", en: "Smiling contest"}}
+- {id: act-0065, spice: 0, intimacy: 0, text: {hu: "Robbanó pezsgő", en: "Popping champagne"}}
+- {id: act-0066, spice: 0, intimacy: 0, text: {hu: "Pizzatészta-pörgetés", en: "Spinning pizza dough"}}

@@ -19,3 +19,11 @@
 - {id: chaos-0018, spice: 0, intimacy: 0, text: {hu: "Mindenki magázódik.", en: "Everyone talks very formally."}}
 - {id: chaos-0019, spice: 0, intimacy: 0, text: {hu: "Aki iszik, előtte kacsint valakire.", en: "Wink at someone before you drink."}}
 - {id: chaos-0020, spice: 0, intimacy: 0, text: {hu: "Tilos mondani, hogy „igen”.", en: "Nobody may say “yes”."}}
+- {id: chaos-0021, spice: 0, intimacy: 0, text: {hu: "Tilos a „de” szót használni.", en: "Nobody may say \"but\"."}}
+- {id: chaos-0022, spice: 0, intimacy: 0, text: {hu: "Aki poharat emel, mond egy bókot.", en: "Raise your glass only with a compliment."}}
+- {id: chaos-0023, spice: 0, intimacy: 0, text: {hu: "Mindenki harmadik személyben beszél magáról.", en: "Everyone speaks of themselves in the third person."}}
+- {id: chaos-0024, spice: 0, intimacy: 0, text: {hu: "Tilos valakire a nevével hivatkozni, csak leírással.", en: "Refer to people only by description, never by name."}}
+- {id: chaos-0025, spice: 0, intimacy: 0, text: {hu: "Aki ásít, mindenkit megtapsoltat.", en: "Whoever yawns makes everyone clap."}}
+- {id: chaos-0026, spice: 0, intimacy: 0, text: {hu: "Kérdésre csak kérdéssel lehet felelni.", en: "Answer questions only with questions."}}
+- {id: chaos-0027, spice: 0, intimacy: 0, text: {hu: "Mielőtt iszol, koppints kettőt az asztalon.", en: "Knock twice on the table before you drink."}}
+- {id: chaos-0028, spice: 0, intimacy: 0, text: {hu: "Mindenki robothangon mondja a számokat.", en: "Say all numbers in a robot voice."}}

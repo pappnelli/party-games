@@ -29,3 +29,13 @@
 - {id: alibi-0028, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen színű volt az asztal vagy a pad, ahol ültetek?", en: "What colour was the table or bench you sat on?"}}
 - {id: alibi-0029, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt a másik kezében?", en: "What was the other one holding?"}}
 - {id: alibi-0030, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki nevetett többet, és min?", en: "Who laughed more, and at what?"}}
+- {id: alibi-0031, spice: 0, intimacy: 0, tags: [case], text: {hu: "Múlt pénteken valaki az összes széket a tetőre hordta.", en: "Last Friday someone carried every chair up to the roof."}}
+- {id: alibi-0032, spice: 0, intimacy: 0, tags: [case], text: {hu: "Vasárnap eltűnt a közös hűtőből egy egész tál rakott krumpli.", en: "On Sunday a whole dish of potato bake vanished from the shared fridge."}}
+- {id: alibi-0033, spice: 0, intimacy: 0, tags: [case], text: {hu: "Hétfő hajnalban valaki felöltöztette a parkban álló szobrot.", en: "At dawn on Monday someone dressed up the statue in the park."}}
+- {id: alibi-0034, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szerda délután a lift minden gombját bekente valaki mézzel.", en: "On Wednesday afternoon someone smeared honey on every lift button."}}
+- {id: alibi-0035, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hol ültetek, és ki volt az ajtóhoz közelebb?", en: "Where did you sit, and who was nearer the door?"}}
+- {id: alibi-0036, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mennyit kellett várni a rendelésre?", en: "How long did you wait for your order?"}}
+- {id: alibi-0037, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit vitt magával a másik, amikor megérkezett?", en: "What did the other one bring along?"}}
+- {id: alibi-0038, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki érkezett előbb, és mennyivel?", en: "Who arrived first, and by how much?"}}
+- {id: alibi-0039, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi szólt a tévében vagy a rádióban?", en: "What was on the TV or radio?"}}
+- {id: alibi-0040, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hívott valakit bármelyikőtök közben?", en: "Did either of you phone anyone meanwhile?"}}

@@ -30,3 +30,25 @@
 - {id: tod-0029, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj egy bókot mindenkinek a körben.", en: "Pay everyone here a compliment."}}
 - {id: tod-0030, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Rajzold le a levegőbe a neved a könyököddel.", en: "Write your name in the air with your elbow."}}
 - {id: tod-0031, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Utánozz egy állatot, amíg valaki ki nem találja.", en: "Imitate an animal until someone guesses it."}}
+- {id: tod-0032, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legfurcsább álmod, amire emlékszel?", en: "What is the strangest dream you remember?"}}
+- {id: tod-0033, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik alkalmazásra pazarolod a legtöbb időt?", en: "Which app do you waste the most time on?"}}
+- {id: tod-0034, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi az a dolog, amiről mindenki azt hiszi, hogy tudod, de nem?", en: "What does everyone think you know how to do, but you don't?"}}
+- {id: tod-0035, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Ki a körben az, akiről először rosszat gondoltál, aztán megkedvelted?", en: "Who here did you dislike at first and then grow fond of?"}}
+- {id: tod-0036, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legrosszabb frizurád?", en: "What was your worst ever haircut?"}}
+- {id: tod-0037, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mit csinálsz, amikor biztosan senki sem lát?", en: "What do you do when you are sure nobody can see you?"}}
+- {id: tod-0038, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi a legértelmetlenebb dolog, amire sok pénzt költöttél?", en: "What is the most pointless thing you have spent a lot on?"}}
+- {id: tod-0039, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik gyerekkori hitedről derült ki későn, hogy nem igaz?", en: "Which childhood belief did you discover was false far too late?"}}
+- {id: tod-0040, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Kinek tetszettél meg úgy, hogy te nem viszonoztad?", en: "Who liked you without you liking them back?"}}
+- {id: tod-0041, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Mi a legrosszabb randid története?", en: "What is your worst date story?"}}
+- {id: tod-0042, spice: 2, intimacy: 2, tags: [truth], text: {hu: "Mi a legmerészebb dolog, amit valaha tettél egy csókért?", en: "What is the boldest thing you have done for a kiss?"}}
+- {id: tod-0043, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Meséld el a napodat úgy, mintha mesét mondanál egy ovisnak.", en: "Tell the story of your day as if reading to a small child."}}
+- {id: tod-0044, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Járd körbe a szobát manökenként.", en: "Walk around the room like a catwalk model."}}
+- {id: tod-0045, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Beszélj egy percig úgy, hogy nem mondasz „ö”-t.", en: "Talk for a minute without saying \"um\"."}}
+- {id: tod-0046, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Csinálj reklámot a melletted lévő tárgynak.", en: "Make an advert for the object next to you."}}
+- {id: tod-0047, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd el az ábécét visszafelé, ameddig bírod.", en: "Say the alphabet backwards as far as you can."}}
+- {id: tod-0048, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Tarts egyensúlyban egy könyvet a fejeden a következő körig.", en: "Balance a book on your head until your next turn."}}
+- {id: tod-0049, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Utánozd a körben valakit; a többiek találják ki, kit.", en: "Imitate someone here and let the others guess who."}}
+- {id: tod-0050, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Írj egy négysoros verset a házigazdáról, és szavald el.", en: "Write a four-line poem about the host and recite it."}}
+- {id: tod-0051, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mutasd meg a legjobb bűvésztrükködet, akkor is, ha nincs.", en: "Perform your best magic trick, even if you have none."}}
+- {id: tod-0052, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Csinálj tíz másodpercig tökéletes szobrot; aki megnevettet, iszik.", en: "Be a statue for ten seconds; whoever makes you laugh drinks."}}
+- {id: tod-0053, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Küldj egy bókot üzenetben valakinek, akinek rég nem írtál.", en: "Send a compliment to someone you have not written to in a while."}}

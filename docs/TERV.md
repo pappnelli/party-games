@@ -794,7 +794,7 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 - **7. fázis** (a parkolólista tételeiből):
   - ✅ 7a, böngésző felzárkóztatása: Homlokra! döntéssel, emoji-betűkészlet mentése (a felolvasás már ment).
   - ✅ 7b, kényelem: minden játék paklija szerkeszthető.
-  - 7c, tartalom: nagyobb paklik.
+  - ✅ 7c, tartalom: nagyobb paklik (kb. 1900 lap).
 
 ---
 

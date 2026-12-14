@@ -15,3 +15,11 @@
 - {id: cc-0014, spice: 0, intimacy: 0, text: {hu: "Jármű", en: "Vehicle"}}
 - {id: cc-0015, spice: 0, intimacy: 0, text: {hu: "Híres ember", en: "Famous person"}}
 - {id: cc-0016, spice: 0, intimacy: 0, text: {hu: "Hangszer", en: "Instrument"}}
+- {id: cc-0017, spice: 0, intimacy: 0, text: {hu: "Testrész", en: "Body part"}}
+- {id: cc-0018, spice: 0, intimacy: 0, text: {hu: "Édesség", en: "Sweet"}}
+- {id: cc-0019, spice: 0, intimacy: 0, text: {hu: "Szakma eszköze", en: "Tool of a trade"}}
+- {id: cc-0020, spice: 0, intimacy: 0, text: {hu: "Folyó vagy tó", en: "River or lake"}}
+- {id: cc-0021, spice: 0, intimacy: 0, text: {hu: "Bútor", en: "Piece of furniture"}}
+- {id: cc-0022, spice: 0, intimacy: 0, text: {hu: "Mesehős", en: "Cartoon or story hero"}}
+- {id: cc-0023, spice: 0, intimacy: 0, text: {hu: "Tantárgy", en: "School subject"}}
+- {id: cc-0024, spice: 0, intimacy: 0, text: {hu: "Konyhai eszköz", en: "Kitchen utensil"}}

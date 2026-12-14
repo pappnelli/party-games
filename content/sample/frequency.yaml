@@ -18,3 +18,15 @@
 - {id: freq-0017, spice: 0, intimacy: 2, text: {hu: "Nem fontos egy barátságban|Nagyon fontos egy barátságban", en: "Unimportant in a friendship|Essential in a friendship"}}
 - {id: freq-0018, spice: 1, intimacy: 1, text: {hu: "Rossz randihelyszín|Tökéletes randihelyszín", en: "Bad date spot|Perfect date spot"}}
 - {id: freq-0019, spice: 1, intimacy: 1, text: {hu: "Ártatlan|Gyanús", en: "Innocent|Suspicious"}}
+- {id: freq-0020, spice: 0, intimacy: 0, text: {hu: "Rossz illat|Jó illat", en: "Bad smell|Good smell"}}
+- {id: freq-0021, spice: 0, intimacy: 0, text: {hu: "Nyugodt munka|Stresszes munka", en: "Calm job|Stressful job"}}
+- {id: freq-0022, spice: 0, intimacy: 0, text: {hu: "Rossz nyaralóhely|Álomnyaraló", en: "Poor holiday spot|Dream holiday spot"}}
+- {id: freq-0023, spice: 0, intimacy: 0, text: {hu: "Ritkán használt tárgy|Nélkülözhetetlen tárgy", en: "Rarely used object|Essential object"}}
+- {id: freq-0024, spice: 0, intimacy: 0, text: {hu: "Gyerekes dolog|Felnőttes dolog", en: "Childish thing|Grown-up thing"}}
+- {id: freq-0025, spice: 0, intimacy: 0, text: {hu: "Rossz szülinapi ajándék|Jó szülinapi ajándék", en: "Bad birthday present|Good birthday present"}}
+- {id: freq-0026, spice: 0, intimacy: 0, text: {hu: "Könnyű megtanulni|Nehéz megtanulni", en: "Easy to learn|Hard to learn"}}
+- {id: freq-0027, spice: 0, intimacy: 0, text: {hu: "Nem ér annyit|Megéri az árát", en: "Not worth it|Worth every penny"}}
+- {id: freq-0028, spice: 0, intimacy: 0, text: {hu: "Ronda|Gyönyörű", en: "Ugly|Beautiful"}}
+- {id: freq-0029, spice: 0, intimacy: 0, text: {hu: "Rossz filmes gonosz|Legjobb filmes gonosz", en: "Weak film villain|Great film villain"}}
+- {id: freq-0030, spice: 0, intimacy: 0, text: {hu: "Udvariatlan|Udvarias", en: "Rude|Polite"}}
+- {id: freq-0031, spice: 0, intimacy: 0, text: {hu: "Nyári dolog|Téli dolog", en: "Summer thing|Winter thing"}}

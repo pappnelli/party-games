@@ -25,3 +25,27 @@
 - {id: fa-0024, spice: 0, intimacy: 0, text: {hu: "Tárgyak: villanykörte", en: "Objects: light bulb"}}
 - {id: fa-0025, spice: 0, intimacy: 0, text: {hu: "Sport: síelés", en: "Sport: skiing"}}
 - {id: fa-0026, spice: 0, intimacy: 0, text: {hu: "Ruha: kalap", en: "Clothing: hat"}}
+- {id: fa-0027, spice: 0, intimacy: 0, text: {hu: "Állatok: csiga", en: "Animals: snail"}}
+- {id: fa-0028, spice: 0, intimacy: 0, text: {hu: "Állatok: sün", en: "Animals: hedgehog"}}
+- {id: fa-0029, spice: 0, intimacy: 0, text: {hu: "Állatok: polip", en: "Animals: octopus"}}
+- {id: fa-0030, spice: 0, intimacy: 0, text: {hu: "Járművek: tengeralattjáró", en: "Vehicles: submarine"}}
+- {id: fa-0031, spice: 0, intimacy: 0, text: {hu: "Járművek: roller", en: "Vehicles: scooter"}}
+- {id: fa-0032, spice: 0, intimacy: 0, text: {hu: "Ételek: görögdinnye", en: "Food: watermelon"}}
+- {id: fa-0033, spice: 0, intimacy: 0, text: {hu: "Ételek: perec", en: "Food: pretzel"}}
+- {id: fa-0034, spice: 0, intimacy: 0, text: {hu: "Épületek: iglu", en: "Buildings: igloo"}}
+- {id: fa-0035, spice: 0, intimacy: 0, text: {hu: "Épületek: templom", en: "Buildings: church"}}
+- {id: fa-0036, spice: 0, intimacy: 0, text: {hu: "Természet: vízesés", en: "Nature: waterfall"}}
+- {id: fa-0037, spice: 0, intimacy: 0, text: {hu: "Természet: kaktusz", en: "Nature: cactus"}}
+- {id: fa-0038, spice: 0, intimacy: 0, text: {hu: "Hangszerek: hegedű", en: "Instruments: violin"}}
+- {id: fa-0039, spice: 0, intimacy: 0, text: {hu: "Tárgyak: olló", en: "Objects: scissors"}}
+- {id: fa-0040, spice: 0, intimacy: 0, text: {hu: "Tárgyak: horgony", en: "Objects: anchor"}}
+- {id: fa-0041, spice: 0, intimacy: 0, text: {hu: "Tárgyak: homokóra", en: "Objects: hourglass"}}
+- {id: fa-0042, spice: 0, intimacy: 0, text: {hu: "Sport: tollaslabda", en: "Sport: badminton"}}
+- {id: fa-0043, spice: 0, intimacy: 0, text: {hu: "Sport: íjászat", en: "Sport: archery"}}
+- {id: fa-0044, spice: 0, intimacy: 0, text: {hu: "Ruha: csizma", en: "Clothing: boot"}}
+- {id: fa-0045, spice: 0, intimacy: 0, text: {hu: "Ruha: nyakkendő", en: "Clothing: tie"}}
+- {id: fa-0046, spice: 0, intimacy: 0, text: {hu: "Űr: rakéta", en: "Space: rocket"}}
+- {id: fa-0047, spice: 0, intimacy: 0, text: {hu: "Űr: Szaturnusz", en: "Space: Saturn"}}
+- {id: fa-0048, spice: 0, intimacy: 0, text: {hu: "Mese: korona", en: "Fairy tale: crown"}}
+- {id: fa-0049, spice: 0, intimacy: 0, text: {hu: "Mese: seprűn repülő boszorkány", en: "Fairy tale: witch on a broom"}}
+- {id: fa-0050, spice: 0, intimacy: 0, text: {hu: "Ünnep: karácsonyfa", en: "Holiday: Christmas tree"}}

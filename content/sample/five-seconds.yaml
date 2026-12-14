@@ -22,7 +22,24 @@
 - {id: five-0021, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hangszert!", en: "Name 3 instruments!"}}
 - {id: five-0022, spice: 0, intimacy: 0, text: {hu: "Mondj 3 okot a késésre!", en: "Name 3 excuses for being late!"}}
 - {id: five-0023, spice: 0, intimacy: 0, text: {hu: "Mondj 3 rajzfilmet!", en: "Name 3 cartoons!"}}
-- {id: five-0024, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, ami ragad!", en: "Name 3 sticky things!"}}
-- {id: five-0025, spice: 0, intimacy: 0, text: {hu: "Mondj 3 magyar várost!", en: "Name 3 Hungarian cities!"}}
 - {id: five-0026, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, ami van egy hűtőben!", en: "Name 3 things found in a fridge!"}}
-- {id: five-0027, spice: 0, intimacy: 0, text: {hu: "Mondj 3 szuperhőst!", en: "Name 3 superheroes!"}}
+- {id: five-0027, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, amit hűtőbe teszel!", en: "Name 3 things you put in the fridge!"}}
+- {id: five-0028, spice: 0, intimacy: 0, text: {hu: "Mondj 3 kék dolgot!", en: "Name 3 blue things!"}}
+- {id: five-0029, spice: 0, intimacy: 0, text: {hu: "Mondj 3 európai országot!", en: "Name 3 European countries!"}}
+- {id: five-0030, spice: 0, intimacy: 0, text: {hu: "Mondj 3 állatot, aminek csíkja van!", en: "Name 3 striped animals!"}}
+- {id: five-0031, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, ami repül!", en: "Name 3 things that fly!"}}
+- {id: five-0032, spice: 0, intimacy: 0, text: {hu: "Mondj 3 sportot, amihez labda kell!", en: "Name 3 ball sports!"}}
+- {id: five-0033, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot egy iskolatáskából!", en: "Name 3 things in a school bag!"}}
+- {id: five-0034, spice: 0, intimacy: 0, text: {hu: "Mondj 3 meséből ismert gonoszt!", en: "Name 3 fairy-tale villains!"}}
+- {id: five-0035, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, amit egy bulin eltörnek!", en: "Name 3 things that get broken at parties!"}}
+- {id: five-0036, spice: 0, intimacy: 0, text: {hu: "Mondj 3 szakmát, amihez egyenruha jár!", en: "Name 3 jobs with a uniform!"}}
+- {id: five-0037, spice: 0, intimacy: 0, text: {hu: "Mondj 3 italt, ami meleg!", en: "Name 3 hot drinks!"}}
+- {id: five-0038, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, ami kerek!", en: "Name 3 round things!"}}
+- {id: five-0039, spice: 0, intimacy: 0, text: {hu: "Mondj 3 gyümölcsöt, ami sárga!", en: "Name 3 yellow fruits!"}}
+- {id: five-0040, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, ami csipog!", en: "Name 3 things that beep!"}}
+- {id: five-0041, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hírességet egyetlen keresztnéven!", en: "Name 3 stars known by one name!"}}
+- {id: five-0042, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, amitől nem lehet elaludni!", en: "Name 3 things that keep you awake!"}}
+- {id: five-0043, spice: 0, intimacy: 0, text: {hu: "Mondj 3 ürügyet, hogy korán hazamenj!", en: "Name 3 excuses to leave early!"}}
+- {id: five-0044, spice: 0, intimacy: 0, text: {hu: "Mondj 3 ételt, amit kézzel eszünk!", en: "Name 3 foods you eat with your hands!"}}
+- {id: five-0045, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, amit egy kutya imád!", en: "Name 3 things a dog loves!"}}
+- {id: five-0046, spice: 0, intimacy: 0, text: {hu: "Mondj 3 dolgot, ami egyre drágább!", en: "Name 3 things that keep getting pricier!"}}

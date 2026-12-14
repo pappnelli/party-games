@@ -21,3 +21,17 @@
 - {id: prov-0020, spice: 0, intimacy: 0, text: {hu: "A nyár a legrosszabb évszak.", en: "Summer is the worst season."}}
 - {id: prov-0021, spice: 0, intimacy: 0, text: {hu: "A hangüzenetet be kellene tiltani.", en: "Voice messages should be banned."}}
 - {id: prov-0022, spice: 0, intimacy: 0, text: {hu: "A szülinapot felnőttként nem kell megünnepelni.", en: "Adults should not celebrate birthdays."}}
+- {id: prov-0023, spice: 0, intimacy: 0, text: {hu: "A pizza hidegen is jobb, mint sok meleg étel.", en: "Cold pizza beats many hot meals."}}
+- {id: prov-0024, spice: 0, intimacy: 0, text: {hu: "A hétfő valójában nem rosszabb, mint a többi nap.", en: "Monday really is no worse than other days."}}
+- {id: prov-0025, spice: 0, intimacy: 0, text: {hu: "A filmeket felirattal jobb nézni, mint szinkronnal.", en: "Films are better with subtitles than dubbed."}}
+- {id: prov-0026, spice: 0, intimacy: 0, text: {hu: "A szülinapi tortánál fontosabb a lángos.", en: "Fried dough matters more than birthday cake."}}
+- {id: prov-0027, spice: 0, intimacy: 0, text: {hu: "A papírkönyv hamarosan el fog tűnni.", en: "Paper books will soon disappear."}}
+- {id: prov-0028, spice: 0, intimacy: 0, text: {hu: "Aki korán kel, az egyszerűen rosszul alszik.", en: "Early risers are just bad sleepers."}}
+- {id: prov-0029, spice: 0, intimacy: 0, text: {hu: "A szandálhoz hordott zokni alulértékelt.", en: "Socks with sandals are underrated."}}
+- {id: prov-0030, spice: 0, intimacy: 0, text: {hu: "Az első benyomás szinte mindig téves.", en: "First impressions are almost always wrong."}}
+- {id: prov-0031, spice: 0, intimacy: 0, text: {hu: "A mosogatógépet mindenki rosszul pakolja be, csak én nem.", en: "Everyone loads a dishwasher wrong except me."}}
+- {id: prov-0032, spice: 0, intimacy: 0, text: {hu: "A nyaralás a repülőtéren kezdődik, és ott a legjobb.", en: "A holiday starts at the airport, and that is the best part."}}
+- {id: prov-0033, spice: 0, intimacy: 0, text: {hu: "Egy barátság bírja a közös nyaralást, vagy nem is barátság.", en: "A friendship survives a shared holiday or it isn't one."}}
+- {id: prov-0034, spice: 0, intimacy: 0, text: {hu: "Az emojik többet mondanak, mint a szavak.", en: "Emojis say more than words."}}
+- {id: prov-0035, spice: 0, intimacy: 0, text: {hu: "A társasjáték komoly dolog, veszíteni nem szégyen, hanem tragédia.", en: "Board games are serious: losing is no shame, it's a tragedy."}}
+- {id: prov-0036, spice: 0, intimacy: 0, text: {hu: "A mentás csoki valójában fogkrém.", en: "Mint chocolate is really toothpaste."}}

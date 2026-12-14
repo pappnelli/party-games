@@ -19,3 +19,28 @@
 - {id: quiz-0018, spice: 0, intimacy: 0, text: {hu: "Mi a magyar forint váltópénze volt?|fillér|garas|krajcár|pengő", en: "What was the small change of the Hungarian forint?|fillér|garas|krajcár|pengő"}}
 - {id: quiz-0019, spice: 0, intimacy: 0, text: {hu: "Hány fekete mező van egy sakktáblán?|32|30|36|64", en: "How many black squares on a chessboard?|32|30|36|64"}}
 - {id: quiz-0020, spice: 0, intimacy: 0, text: {hu: "Melyik gyümölcsből készül a mazsola?|szőlő|szilva|datolya|füge", en: "Raisins are dried…|grapes|plums|dates|figs"}}
+- {id: quiz-0021, spice: 0, intimacy: 0, text: {hu: "Hány oldala van egy hatszögnek?|6|5|7|8", en: "How many sides does a hexagon have?|6|5|7|8"}}
+- {id: quiz-0022, spice: 0, intimacy: 0, text: {hu: "Melyik a Naprendszer legnagyobb bolygója?|Jupiter|Szaturnusz|Neptunusz|Uránusz", en: "Which is the largest planet in the Solar System?|Jupiter|Saturn|Neptune|Uranus"}}
+- {id: quiz-0023, spice: 0, intimacy: 0, text: {hu: "Mi az arany vegyjele?|Au|Ag|Fe|Ar", en: "What is the chemical symbol for gold?|Au|Ag|Fe|Ar"}}
+- {id: quiz-0024, spice: 0, intimacy: 0, text: {hu: "Mi Kanada fővárosa?|Ottawa|Toronto|Vancouver|Montreal", en: "What is the capital of Canada?|Ottawa|Toronto|Vancouver|Montreal"}}
+- {id: quiz-0025, spice: 0, intimacy: 0, text: {hu: "Ki írta a Rómeó és Júliát?|Shakespeare|Molière|Goethe|Dickens", en: "Who wrote Romeo and Juliet?|Shakespeare|Molière|Goethe|Dickens"}}
+- {id: quiz-0026, spice: 0, intimacy: 0, text: {hu: "Hány perc egy nap?|1440|1240|1600|960", en: "How many minutes are there in a day?|1440|1240|1600|960"}}
+- {id: quiz-0027, spice: 0, intimacy: 0, text: {hu: "Melyik a legnagyobb ma élő állat?|kék bálna|elefánt|cápa|zsiráf", en: "Which is the largest animal alive today?|blue whale|elephant|shark|giraffe"}}
+- {id: quiz-0028, spice: 0, intimacy: 0, text: {hu: "Melyik gázt veszik fel a növények a levegőből?|szén-dioxid|oxigén|nitrogén|hélium", en: "Which gas do plants take from the air?|carbon dioxide|oxygen|nitrogen|helium"}}
+- {id: quiz-0029, spice: 0, intimacy: 0, text: {hu: "Mi Japán pénzneme?|jen|jüan|won|bát", en: "What is the currency of Japan?|yen|yuan|won|baht"}}
+- {id: quiz-0030, spice: 0, intimacy: 0, text: {hu: "Hány fog van egy teljes felnőtt fogsorban?|32|28|30|36", en: "How many teeth are in a full adult set?|32|28|30|36"}}
+- {id: quiz-0031, spice: 0, intimacy: 0, text: {hu: "Melyik a Föld legmagasabb hegycsúcsa a tengerszint felett?|Mount Everest|K2|Kilimandzsáró|Mont Blanc", en: "Which is the highest peak on Earth above sea level?|Mount Everest|K2|Kilimanjaro|Mont Blanc"}}
+- {id: quiz-0032, spice: 0, intimacy: 0, text: {hu: "Melyik országban van a Colosseum?|Olaszország|Görögország|Spanyolország|Törökország", en: "Which country is the Colosseum in?|Italy|Greece|Spain|Turkey"}}
+- {id: quiz-0033, spice: 0, intimacy: 0, text: {hu: "Hány színe van hagyományosan a szivárványnak?|7|5|6|8", en: "How many colours does a rainbow traditionally have?|7|5|6|8"}}
+- {id: quiz-0034, spice: 0, intimacy: 0, text: {hu: "Melyik madár nem tud repülni?|strucc|fecske|galamb|sólyom", en: "Which bird cannot fly?|ostrich|swallow|pigeon|falcon"}}
+- {id: quiz-0035, spice: 0, intimacy: 0, text: {hu: "Mi a legkeményebb természetes ásvány a felsoroltak közül?|gyémánt|kvarc|gránát|topáz", en: "Which of these natural minerals is the hardest?|diamond|quartz|garnet|topaz"}}
+- {id: quiz-0036, spice: 0, intimacy: 0, text: {hu: "Hány kártya van egy francia pakliban dzsókerek nélkül?|52|48|54|32", en: "How many cards are in a standard deck without jokers?|52|48|54|32"}}
+- {id: quiz-0037, spice: 0, intimacy: 0, text: {hu: "Melyik tó a legnagyobb Közép-Európában?|Balaton|Fertő tó|Boden-tó|Velencei-tó", en: "Which is the largest lake in Central Europe?|Balaton|Neusiedl|Constance|Velence"}}
+- {id: quiz-0038, spice: 0, intimacy: 0, text: {hu: "Mi Brazília hivatalos nyelve?|portugál|spanyol|olasz|francia", en: "What is the official language of Brazil?|Portuguese|Spanish|Italian|French"}}
+- {id: quiz-0039, spice: 0, intimacy: 0, text: {hu: "Hány fokon forr a víz tengerszinten?|100|90|110|120", en: "At what temperature in Celsius does water boil at sea level?|100|90|110|120"}}
+- {id: quiz-0040, spice: 0, intimacy: 0, text: {hu: "Melyik szerv pumpálja a vért?|szív|tüdő|máj|vese", en: "Which organ pumps the blood?|heart|lungs|liver|kidney"}}
+- {id: quiz-0041, spice: 0, intimacy: 0, text: {hu: "Melyik ország zászlaján van juharlevél?|Kanada|Libanon|Ausztria|Peru", en: "Which country's flag has a maple leaf?|Canada|Lebanon|Austria|Peru"}}
+- {id: quiz-0042, spice: 0, intimacy: 0, text: {hu: "Ki fogalmazta meg a relativitáselméletet?|Einstein|Newton|Galilei|Tesla", en: "Who developed the theory of relativity?|Einstein|Newton|Galileo|Tesla"}}
+- {id: quiz-0043, spice: 0, intimacy: 0, text: {hu: "Hány sakkfigurája van egy játékosnak a parti elején?|16|12|18|20", en: "How many chess pieces does one player start with?|16|12|18|20"}}
+- {id: quiz-0044, spice: 0, intimacy: 0, text: {hu: "Melyik a legkisebb prímszám?|2|1|3|0", en: "What is the smallest prime number?|2|1|3|0"}}
+- {id: quiz-0045, spice: 0, intimacy: 0, text: {hu: "Miből készül a tofu?|szójából|rizsből|tejből|csicseriborsóból", en: "What is tofu made from?|soy|rice|milk|chickpeas"}}

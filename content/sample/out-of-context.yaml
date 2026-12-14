@@ -23,3 +23,15 @@
 - {id: ooc-f10, tags: [frame], spice: 0, intimacy: 0, text: {hu: "Az űrhajós-válogatáson kérdezték:", en: "Asked at astronaut selection:"}}
 - {id: ooc-f11, tags: [frame], spice: 0, intimacy: 0, text: {hu: "A vámnál a tiszt ezt kérdezte:", en: "The customs officer asked:"}}
 - {id: ooc-f12, tags: [frame], spice: 0, intimacy: 0, text: {hu: "Az önéletrajzi könyvében erre válaszol:", en: "The autobiography answers this:"}}
+- {id: ooc-f13, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi a legfurcsább dolog a hűtődben?", en: "What is the oddest thing in your fridge?"}}
+- {id: ooc-f14, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit csinálsz, ha senki nem lát?", en: "What do you do when nobody is watching?"}}
+- {id: ooc-f15, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mivel nem tudsz betelni?", en: "What can you never get enough of?"}}
+- {id: ooc-f16, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit mentenél ki először, ha mennetek kellene?", en: "What would you grab first if you had to leave?"}}
+- {id: ooc-f17, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miről álmodoztál gyerekként?", en: "What did you daydream about as a child?"}}
+- {id: ooc-f18, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi a legjobb módja egy péntek estének?", en: "What is the best way to spend a Friday night?"}}
+- {id: ooc-f19, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit nem adnál kölcsön soha?", en: "What would you never lend?"}}
+- {id: ooc-f20, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi dob fel egy rossz napon?", en: "What lifts you on a bad day?"}}
+- {id: ooc-f21, spice: 0, intimacy: 0, tags: [frame], text: {hu: "A bíróságon a tanútól ezt kérdezték:", en: "The witness in court was asked:"}}
+- {id: ooc-f22, spice: 0, intimacy: 0, tags: [frame], text: {hu: "A kvízműsor millió forintos kérdése:", en: "The quiz show's top-prize question:"}}
+- {id: ooc-f23, spice: 0, intimacy: 0, tags: [frame], text: {hu: "Az első napon az új kolléga ezt kérdezte:", en: "The new colleague asked on day one:"}}
+- {id: ooc-f24, spice: 0, intimacy: 0, tags: [frame], text: {hu: "A jósnő ezt akarta tudni:", en: "The fortune teller wanted to know:"}}

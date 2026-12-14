@@ -23,13 +23,29 @@
 - {id: bomb-0022, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "RA", en: "PL"}}
 - {id: bomb-0023, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "SZ", en: "TR"}}
 - {id: bomb-0024, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "ÉL", en: "OU"}}
-- {id: bomb-0025, spice: 0, intimacy: 0, tags: [category], text: {hu: "Gyümölcsök", en: "Fruit"}}
 - {id: bomb-0026, spice: 0, intimacy: 0, tags: [category], text: {hu: "Országok Európában", en: "Countries in Europe"}}
 - {id: bomb-0027, spice: 0, intimacy: 0, tags: [category], text: {hu: "Dolgok a fürdőszobában", en: "Things in a bathroom"}}
-- {id: bomb-0028, spice: 0, intimacy: 0, tags: [category], text: {hu: "Sportágak", en: "Sports"}}
-- {id: bomb-0029, spice: 0, intimacy: 0, tags: [category], text: {hu: "Autómárkák", en: "Car brands"}}
 - {id: bomb-0030, spice: 0, intimacy: 0, tags: [category], text: {hu: "Rajzfilmfigurák", en: "Cartoon characters"}}
 - {id: bomb-0031, spice: 0, intimacy: 0, tags: [category], text: {hu: "Pizzafeltétek", en: "Pizza toppings"}}
-- {id: bomb-0032, spice: 0, intimacy: 0, tags: [category], text: {hu: "Foglalkozások", en: "Jobs"}}
 - {id: bomb-0033, spice: 0, intimacy: 0, tags: [category], text: {hu: "Dolgok, amik kerekek", en: "Round things"}}
 - {id: bomb-0034, spice: 0, intimacy: 0, tags: [category], text: {hu: "Fővárosok", en: "Capital cities"}}
+- {id: bomb-0035, spice: 0, intimacy: 0, tags: [category], text: {hu: "Sajtok", en: "Cheeses"}}
+- {id: bomb-0036, spice: 0, intimacy: 0, tags: [category], text: {hu: "Dolgok, amik világítanak", en: "Things that light up"}}
+- {id: bomb-0037, spice: 0, intimacy: 0, tags: [category], text: {hu: "Madarak", en: "Birds"}}
+- {id: bomb-0038, spice: 0, intimacy: 0, tags: [category], text: {hu: "Ruhadarabok", en: "Items of clothing"}}
+- {id: bomb-0039, spice: 0, intimacy: 0, tags: [category], text: {hu: "Édességek", en: "Sweets"}}
+- {id: bomb-0040, spice: 0, intimacy: 0, tags: [category], text: {hu: "Dolgok egy repülőtéren", en: "Things at an airport"}}
+- {id: bomb-0041, spice: 0, intimacy: 0, tags: [category], text: {hu: "Virágok", en: "Flowers"}}
+- {id: bomb-0042, spice: 0, intimacy: 0, tags: [category], text: {hu: "Híres épületek", en: "Famous buildings"}}
+- {id: bomb-0043, spice: 0, intimacy: 0, tags: [category], text: {hu: "Dolgok, amiket össze lehet hajtani", en: "Things you can fold"}}
+- {id: bomb-0044, spice: 0, intimacy: 0, tags: [category], text: {hu: "Téli dolgok", en: "Winter things"}}
+- {id: bomb-0045, spice: 0, intimacy: 0, tags: [category], text: {hu: "Fagyiízek", en: "Ice cream flavours"}}
+- {id: bomb-0046, spice: 0, intimacy: 0, tags: [category], text: {hu: "Szerszámok", en: "Tools"}}
+- {id: bomb-0047, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "LA", en: "LA"}}
+- {id: bomb-0048, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "EN", en: "EN"}}
+- {id: bomb-0049, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "BO", en: "BO"}}
+- {id: bomb-0050, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "RE", en: "RE"}}
+- {id: bomb-0051, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "CO", en: "CO"}}
+- {id: bomb-0052, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "IN", en: "IN"}}
+- {id: bomb-0053, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "AT", en: "AT"}}
+- {id: bomb-0054, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "ST", en: "ST"}}

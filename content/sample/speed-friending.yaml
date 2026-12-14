@@ -27,3 +27,11 @@
 - {id: sf-0026, spice: 0, intimacy: 2, text: {hu: "Mit szeretnél, hogy mások hamarabb megtudjanak rólad?", en: "What do you wish people knew about you sooner?"}}
 - {id: sf-0027, spice: 0, intimacy: 2, text: {hu: "Mi változott benned a legtöbbet az elmúlt öt évben?", en: "What has changed most in you over five years?"}}
 - {id: sf-0028, spice: 0, intimacy: 2, text: {hu: "Miért vagy most hálás?", en: "What are you grateful for right now?"}}
+- {id: sf-0029, spice: 0, intimacy: 0, text: {hu: "Mi az a kis dolog, ami bármikor jobb kedvre derít?", en: "What small thing cheers you up every time?"}}
+- {id: sf-0030, spice: 0, intimacy: 0, text: {hu: "Milyen sportot próbálnál ki, ha biztosan jó lennél benne?", en: "Which sport would you try if you were sure to be good at it?"}}
+- {id: sf-0031, spice: 0, intimacy: 0, text: {hu: "Mi volt a legjobb tanács, amit kaptál?", en: "What is the best advice you have been given?"}}
+- {id: sf-0032, spice: 0, intimacy: 0, text: {hu: "Melyik évtizedbe mennél vissza egy hétre?", en: "Which decade would you visit for a week?"}}
+- {id: sf-0033, spice: 0, intimacy: 0, text: {hu: "Mi az, amiről órákig tudnál beszélni?", en: "What could you talk about for hours?"}}
+- {id: sf-0034, spice: 0, intimacy: 0, text: {hu: "Ha nyitnál egy helyet, mi lenne az?", en: "If you opened a place of your own, what would it be?"}}
+- {id: sf-0035, spice: 0, intimacy: 0, text: {hu: "Melyik ízt köti össze benned valami egy emlékkel?", en: "Which taste brings back a memory for you?"}}
+- {id: sf-0036, spice: 0, intimacy: 0, text: {hu: "Mi volt az utolsó dolog, amit először csináltál?", en: "What was the last thing you did for the first time?"}}

@@ -25,3 +25,18 @@
 - {id: spin-0024, spice: 1, intimacy: 1, text: {hu: "{1} és {2}, nézzetek egymás szemébe. Aki előbb nevet, iszik.", en: "{1} and {2}, stare at each other. First to laugh drinks."}}
 - {id: spin-0025, spice: 2, intimacy: 1, text: {hu: "{1}, melyik testrészed a kedvenced? Mondd el, vagy igyál.", en: "{1}, which body part of yours do you like best? Say it or drink."}}
 - {id: spin-0026, spice: 2, intimacy: 2, text: {hu: "Igyon, aki randizott már egyszerre két emberrel!", en: "Drink if you have ever dated two people at once!"}}
+- {id: spin-0027, spice: 0, intimacy: 0, text: {hu: "Igyon, aki ma még nem ivott vizet!", en: "Drink if you haven't had any water today!"}}
+- {id: spin-0028, spice: 0, intimacy: 0, text: {hu: "Igyon, akinek van testvére!", en: "Drink if you have a brother or sister!"}}
+- {id: spin-0029, spice: 0, intimacy: 0, text: {hu: "Igyon, aki ma késett valahonnan!", en: "Drink if you were late for something today!"}}
+- {id: spin-0030, spice: 0, intimacy: 0, text: {hu: "Igyon, aki zoknit visel!", en: "Drink if you are wearing socks!"}}
+- {id: spin-0031, spice: 0, intimacy: 0, text: {hu: "Igyon, aki tudja a szomszédja keresztnevét!", en: "Drink if you know your neighbour's first name!"}}
+- {id: spin-0032, spice: 0, intimacy: 0, text: {hu: "{1}, mondj három szót, ami illik {2:dat}!", en: "{1}, give three words that suit {2}!"}}
+- {id: spin-0033, spice: 0, intimacy: 0, text: {hu: "{1} és {2}, játsszatok egy szkandert. A vesztes iszik.", en: "{1} and {2}, arm wrestle. The loser drinks."}}
+- {id: spin-0034, spice: 0, intimacy: 0, text: {hu: "Villámkör! Körben gyümölcsök. Aki elakad, iszik.", en: "Lightning round! Name fruits in turn. Whoever stalls drinks."}}
+- {id: spin-0035, spice: 0, intimacy: 0, text: {hu: "Villámkör! Körben filmcímek. Aki ismétel, iszik.", en: "Lightning round! Name films in turn. Whoever repeats one drinks."}}
+- {id: spin-0036, spice: 0, intimacy: 0, text: {hu: "Mindenki mutasson arra, aki a legjobban főz! A legtöbb szavazatot kapó oszt kortyot.", en: "Point at the best cook! The one with most votes hands out sips."}}
+- {id: spin-0037, spice: 0, intimacy: 0, text: {hu: "Szavazás: tenger vagy hegy? A kisebbség iszik.", en: "Vote: sea or mountains? The minority drinks."}}
+- {id: spin-0038, spice: 0, intimacy: 0, text: {hu: "{1}, mutass be egy táncmozdulatot, a többiek utánozzák. Aki elrontja, iszik.", en: "{1}, show a dance move for all to copy. Whoever fails drinks."}}
+- {id: spin-0039, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Aki a következő percben kimondja, hogy „ivás”, iszik.", en: "Whoever says \"drink\" from now on drinks."}}
+- {id: spin-0040, spice: 0, intimacy: 0, tags: [rule], text: {hu: "{1} mostantól csak suttoghat.", en: "{1} may only whisper from now on."}}
+- {id: spin-0041, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki „kapitánynak” szólítja {1} játékost.", en: "Everyone calls {1} \"captain\" from now on."}}

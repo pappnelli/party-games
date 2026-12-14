@@ -19,3 +19,15 @@
 - {id: spy-0018, spice: 0, intimacy: 0, text: {hu: "Kemping: sátorozó, gondnok, horgász, gyerektáboros, grillmester, szúnyogirtó", en: "Campsite: camper, warden, angler, camp leader, grill master, pest controller"}}
 - {id: spy-0019, spice: 0, intimacy: 0, text: {hu: "Fodrászat: fodrász, vendég, tanuló, recepciós, kozmetikus, türelmetlen várakozó", en: "Hair salon: hairdresser, client, trainee, receptionist, beautician, impatient waiter"}}
 - {id: spy-0020, spice: 0, intimacy: 0, text: {hu: "Stadion: bíró, szurkoló, edző, játékos, kommentátor, hot dog árus", en: "Stadium: referee, fan, coach, player, commentator, hot dog seller"}}
+- {id: spy-0021, spice: 0, intimacy: 0, text: {hu: "Szálloda: recepciós, szobalány, londiner, vendég, szakács, igazgató", en: "Hotel: receptionist, maid, porter, guest, chef, manager"}}
+- {id: spy-0022, spice: 0, intimacy: 0, text: {hu: "Könyvtár: könyvtáros, diák, író, olvasó, takarító, nyugdíjas", en: "Library: librarian, student, author, reader, cleaner, pensioner"}}
+- {id: spy-0023, spice: 0, intimacy: 0, text: {hu: "Állatkert: gondozó, állatorvos, látogató, jegyárus, gyerek, fotós", en: "Zoo: keeper, vet, visitor, ticket seller, child, photographer"}}
+- {id: spy-0024, spice: 0, intimacy: 0, text: {hu: "Koncert: énekes, dobos, rajongó, biztonsági őr, hangmérnök, pultos", en: "Concert: singer, drummer, fan, security guard, sound engineer, bartender"}}
+- {id: spy-0025, spice: 0, intimacy: 0, text: {hu: "Piac: zöldséges, hentes, vásárló, lángossütő, parkolóőr, virágárus", en: "Market: greengrocer, butcher, shopper, food seller, parking warden, florist"}}
+- {id: spy-0026, spice: 0, intimacy: 0, text: {hu: "Tűzoltóság: parancsnok, tűzoltó, sofőr, diszpécser, újonc, látogató osztály tanára", en: "Fire station: chief, firefighter, driver, dispatcher, rookie, visiting teacher"}}
+- {id: spy-0027, spice: 0, intimacy: 0, text: {hu: "Pékség: pék, eladó, tanuló, futár, törzsvásárló, ellenőr", en: "Bakery: baker, shop assistant, apprentice, courier, regular customer, inspector"}}
+- {id: spy-0028, spice: 0, intimacy: 0, text: {hu: "Uszoda: úszómester, edző, versenyző, gyerek, pénztáros, karbantartó", en: "Swimming pool: lifeguard, coach, competitor, child, cashier, caretaker"}}
+- {id: spy-0029, spice: 0, intimacy: 0, text: {hu: "Kávézó: barista, vendég, egyetemista, felszolgáló, tulajdonos, randizó", en: "Café: barista, guest, university student, waiter, owner, person on a date"}}
+- {id: spy-0030, spice: 0, intimacy: 0, text: {hu: "Repülőtér: vámos, pilóta, utas, csomagkezelő, biztonsági ellenőr, késésben lévő turista", en: "Airport: customs officer, pilot, passenger, baggage handler, security officer, late tourist"}}
+- {id: spy-0031, spice: 0, intimacy: 0, text: {hu: "Szerkesztőség: főszerkesztő, riporter, fotós, gyakornok, korrektor, grafikus", en: "Newsroom: editor, reporter, photographer, intern, proofreader, designer"}}
+- {id: spy-0032, spice: 0, intimacy: 0, text: {hu: "Farm: gazda, állatorvos, traktoros, idénymunkás, gyerek, tejesember", en: "Farm: farmer, vet, tractor driver, seasonal worker, child, milkman"}}

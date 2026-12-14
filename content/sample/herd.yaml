@@ -15,3 +15,19 @@
 - {id: herd-0014, spice: 0, intimacy: 0, text: {hu: "Mondj egy ünnepet!", en: "Name a holiday!"}}
 - {id: herd-0015, spice: 0, intimacy: 0, text: {hu: "Mondj egy márkát, amit mindenki ismer!", en: "Name a brand everyone knows!"}}
 - {id: herd-0016, spice: 0, intimacy: 0, text: {hu: "Mit felejtenek otthon a leggyakrabban?", en: "What do people forget at home most often?"}}
+- {id: herd-0017, spice: 0, intimacy: 0, text: {hu: "Mondj egy zöldséget!", en: "Name a vegetable!"}}
+- {id: herd-0018, spice: 0, intimacy: 0, text: {hu: "Mondj egy autómárkát!", en: "Name a car brand!"}}
+- {id: herd-0019, spice: 0, intimacy: 0, text: {hu: "Mi a legjobb szendvicsbe való?", en: "What is the best thing to put in a sandwich?"}}
+- {id: herd-0020, spice: 0, intimacy: 0, text: {hu: "Mondj egy mesehőst!", en: "Name a cartoon hero!"}}
+- {id: herd-0021, spice: 0, intimacy: 0, text: {hu: "Mit csinálsz, ha elmegy az áram?", en: "What do you do in a power cut?"}}
+- {id: herd-0022, spice: 0, intimacy: 0, text: {hu: "Mondj egy számot 1 és 10 között!", en: "Name a number from 1 to 10!"}}
+- {id: herd-0023, spice: 0, intimacy: 0, text: {hu: "Mondj egy hónapot!", en: "Name a month!"}}
+- {id: herd-0024, spice: 0, intimacy: 0, text: {hu: "Mit vinnél magaddal a strandra?", en: "What would you take to the beach?"}}
+- {id: herd-0025, spice: 0, intimacy: 0, text: {hu: "Mondj egy foglalkozást!", en: "Name a job!"}}
+- {id: herd-0026, spice: 0, intimacy: 0, text: {hu: "Mondj egy madarat!", en: "Name a bird!"}}
+- {id: herd-0027, spice: 0, intimacy: 0, text: {hu: "Mi van a hűtőajtóban?", en: "What is in the fridge door?"}}
+- {id: herd-0028, spice: 0, intimacy: 0, text: {hu: "Mondj egy édességet!", en: "Name a sweet!"}}
+- {id: herd-0029, spice: 0, intimacy: 0, text: {hu: "Mondj egy országot, ahol meleg van!", en: "Name a hot country!"}}
+- {id: herd-0030, spice: 0, intimacy: 0, text: {hu: "Mondj egy dolgot, amit az ember mindig elveszít!", en: "Name something people always lose!"}}
+- {id: herd-0031, spice: 0, intimacy: 0, text: {hu: "Mondj egy virágot!", en: "Name a flower!"}}
+- {id: herd-0032, spice: 0, intimacy: 0, text: {hu: "Mondj egy okot, amiért késni szoktak!", en: "Name a reason people are late!"}}

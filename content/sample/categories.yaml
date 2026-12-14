@@ -19,5 +19,20 @@
 - {id: cat-0018, spice: 0, intimacy: 0, text: {hu: "Dolgok az irodában", en: "Things in an office"}}
 - {id: cat-0019, spice: 0, intimacy: 0, text: {hu: "Virágok", en: "Flowers"}}
 - {id: cat-0020, spice: 0, intimacy: 0, text: {hu: "Társasjátékok", en: "Board games"}}
-- {id: cat-0021, spice: 0, intimacy: 0, text: {hu: "Ruhadarabok", en: "Items of clothing"}}
 - {id: cat-0022, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiktől félnek az emberek", en: "Things people fear"}}
+- {id: cat-0023, spice: 0, intimacy: 0, text: {hu: "Sajtfajták", en: "Kinds of cheese"}}
+- {id: cat-0024, spice: 0, intimacy: 0, text: {hu: "Rajzfilmfigurák", en: "Cartoon characters"}}
+- {id: cat-0025, spice: 0, intimacy: 0, text: {hu: "Európai fővárosok", en: "European capitals"}}
+- {id: cat-0026, spice: 0, intimacy: 0, text: {hu: "Dolgok egy kórházban", en: "Things in a hospital"}}
+- {id: cat-0027, spice: 0, intimacy: 0, text: {hu: "Táncok", en: "Dances"}}
+- {id: cat-0028, spice: 0, intimacy: 0, text: {hu: "Fűszerek", en: "Spices"}}
+- {id: cat-0029, spice: 0, intimacy: 0, text: {hu: "Halak", en: "Fish"}}
+- {id: cat-0030, spice: 0, intimacy: 0, text: {hu: "Híres festők", en: "Famous painters"}}
+- {id: cat-0031, spice: 0, intimacy: 0, text: {hu: "Dolgok, amik ragadnak", en: "Sticky things"}}
+- {id: cat-0032, spice: 0, intimacy: 0, text: {hu: "Tenger gyümölcsei és víziállatok", en: "Sea creatures"}}
+- {id: cat-0033, spice: 0, intimacy: 0, text: {hu: "Magyar ételek", en: "Hungarian dishes"}}
+- {id: cat-0034, spice: 0, intimacy: 0, text: {hu: "Iskolai tantárgyak", en: "School subjects"}}
+- {id: cat-0035, spice: 0, intimacy: 0, text: {hu: "Fák", en: "Trees"}}
+- {id: cat-0036, spice: 0, intimacy: 0, text: {hu: "Dolgok egy sátorban", en: "Things in a tent"}}
+- {id: cat-0037, spice: 0, intimacy: 0, text: {hu: "Hideg dolgok", en: "Cold things"}}
+- {id: cat-0038, spice: 0, intimacy: 0, text: {hu: "Szavak, amiket egy edző kiabál", en: "Things a coach shouts"}}

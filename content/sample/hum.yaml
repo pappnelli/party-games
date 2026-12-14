@@ -9,8 +9,8 @@
 - {id: hum-0008, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Rózsaszín párduc", en: "The Pink Panther"}}
 - {id: hum-0009, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Mission: Impossible", en: "Mission: Impossible theme"}}
 - {id: hum-0010, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Super Mario", en: "Super Mario theme"}}
-- {id: hum-0011, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Tavaszi szél vizet áraszt", en: "Twinkle, Twinkle, Little Star"}}
-- {id: hum-0012, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Boci, boci tarka", en: "Frère Jacques"}}
+- {id: hum-0011, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Tavaszi szél vizet áraszt", en: "Tavaszi szél vizet áraszt"}}
+- {id: hum-0012, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Boci, boci tarka", en: "Boci, boci tarka"}}
 - {id: hum-0013, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Radetzky-induló", en: "Radetzky March"}}
 - {id: hum-0014, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Kék Duna keringő", en: "The Blue Danube"}}
 - {id: hum-0015, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Indiana Jones", en: "Indiana Jones theme"}}

@@ -17,3 +17,13 @@
 - {id: know-0016, spice: 0, intimacy: 0, text: {hu: "Mit tenne, ha rossz ételt hoznak ki?|szól|megeszi csendben|más kéri helyette", en: "Wrong dish arrives. They…|speak up|eat it quietly|get someone else to say"}}
 - {id: know-0017, spice: 0, intimacy: 0, text: {hu: "Hogy telik a vasárnapja?|kirándulás|kanapé|takarítás", en: "Their Sunday is…|a hike|the sofa|cleaning"}}
 - {id: know-0018, spice: 0, intimacy: 0, text: {hu: "Mi akart lenni gyerekként?|állatorvos|énekes|űrhajós", en: "As a child they wanted to be…|a vet|a singer|an astronaut"}}
+- {id: know-0019, spice: 0, intimacy: 0, text: {hu: "Mit rendel egy kávézóban?|kávé|tea|forró csoki", en: "What do they order at a café?|coffee|tea|hot chocolate"}}
+- {id: know-0020, spice: 0, intimacy: 0, text: {hu: "Hogyan tölti a szilvesztert?|nagy buli|otthon pár baráttal|alszik", en: "How do they spend New Year's Eve?|big party|at home with a few friends|sleeping"}}
+- {id: know-0021, spice: 0, intimacy: 0, text: {hu: "Mit nézne szívesen?|vígjáték|krimi|dokumentumfilm", en: "What would they watch?|comedy|crime drama|documentary"}}
+- {id: know-0022, spice: 0, intimacy: 0, text: {hu: "Melyik házimunkát utálja a legjobban?|mosogatás|porszívózás|vasalás", en: "Which chore do they hate most?|washing up|vacuuming|ironing"}}
+- {id: know-0023, spice: 0, intimacy: 0, text: {hu: "Hogyan közlekedne a legszívesebben?|autóval|biciklivel|vonattal", en: "How would they rather travel?|by car|by bike|by train"}}
+- {id: know-0024, spice: 0, intimacy: 0, text: {hu: "Mit tesz, ha eltéved?|térképet néz|megkérdez valakit|megy tovább találomra", en: "What do they do when lost?|check the map|ask someone|wander on"}}
+- {id: know-0025, spice: 0, intimacy: 0, text: {hu: "Milyen ajándéknak örülne?|élmény|hasznos tárgy|saját készítésű", en: "What present would they love?|an experience|something useful|something handmade"}}
+- {id: know-0026, spice: 0, intimacy: 0, text: {hu: "Mi a legrosszabb neki?|a hideg|a tömeg|a várakozás", en: "What is worst for them?|the cold|crowds|waiting"}}
+- {id: know-0027, spice: 0, intimacy: 0, text: {hu: "Hogyan reagál egy meglepetésbulira?|örül|zavarba jön|hazamenne", en: "How do they react to a surprise party?|delighted|embarrassed|wants to go home"}}
+- {id: know-0028, spice: 0, intimacy: 0, text: {hu: "Mit csinálna egy szabad évben?|utazna|tanulna|pihenne", en: "What would they do with a year off?|travel|study|rest"}}

@@ -29,3 +29,13 @@
 - {id: board-0028, spice: 0, intimacy: 0, text: {hu: "Cserélj helyet azzal, akit a többiek választanak!", en: "Swap seats with whoever the others choose!"}}
 - {id: board-0029, spice: 0, intimacy: 2, text: {hu: "Mondj egy dolgot, amit irigyelsz valakitől az asztalnál!", en: "Say something you envy about somebody at the table!"}}
 - {id: board-0030, spice: 0, intimacy: 0, text: {hu: "Adj elő egy 10 másodperces reklámot a poharadról!", en: "Perform a ten-second advert for your glass!"}}
+- {id: board-0031, spice: 0, intimacy: 0, text: {hu: "Mondj 4 magyar folyót 10 másodperc alatt!", en: "Name 4 rivers in 10 seconds!"}}
+- {id: board-0032, spice: 0, intimacy: 0, text: {hu: "Dicsérd meg a saját poharadat úgy, mintha műalkotás lenne!", en: "Praise your own glass as if it were a work of art!"}}
+- {id: board-0033, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan reggelizik egy király!", en: "Show how a king eats breakfast!"}}
+- {id: board-0034, spice: 0, intimacy: 0, text: {hu: "Mondj el egy dolgot, amit az elmúlt héten tanultál!", en: "Tell one thing you learned this week!"}}
+- {id: board-0035, spice: 0, intimacy: 0, text: {hu: "Utánozz egy időjárás-jelentést a szoba hangulatáról!", en: "Give a weather forecast for the mood in the room!"}}
+- {id: board-0036, spice: 0, intimacy: 0, text: {hu: "Találj ki becenevet a bal oldali szomszédodnak!", en: "Invent a nickname for the person on your left!"}}
+- {id: board-0037, spice: 0, intimacy: 0, text: {hu: "Meséld el a legjobb viccet, amit tudsz!", en: "Tell the best joke you know!"}}
+- {id: board-0038, spice: 0, intimacy: 0, text: {hu: "Csukott szemmel rajzolj egy disznót!", en: "Draw a pig with your eyes closed!"}}
+- {id: board-0039, spice: 0, intimacy: 0, text: {hu: "Mondd el visszafelé a saját nevedet!", en: "Say your own name backwards!"}}
+- {id: board-0040, spice: 0, intimacy: 0, text: {hu: "Mesélj el egy dolgot, amire gyerekként nagyon büszke voltál!", en: "Tell something you were very proud of as a child!"}}

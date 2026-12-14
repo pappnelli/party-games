@@ -39,3 +39,13 @@
 - {id: green-0038, spice: 0, intimacy: 0, text: {hu: "profi masnikötő", en: "wraps presents like a pro"}}
 - {id: green-0039, spice: 0, intimacy: 0, text: {hu: "előre nézi az időjárást", en: "checks the weather for you"}}
 - {id: green-0040, spice: 0, intimacy: 0, text: {hu: "a kedvenc sorozatodat nézi veled", en: "watches your favourite show with you"}}
+- {id: green-0041, spice: 0, intimacy: 0, text: {hu: "megjegyzi, hogyan iszod a kávét", en: "remembers how you take your coffee"}}
+- {id: green-0042, spice: 0, intimacy: 0, text: {hu: "szólás nélkül feltölti a telefonodat", en: "charges your phone without being asked"}}
+- {id: green-0043, spice: 0, intimacy: 0, text: {hu: "jól viseli a vereséget társasjátékban", en: "loses at board games with grace"}}
+- {id: green-0044, spice: 0, intimacy: 0, text: {hu: "mindig tud egy jó helyet enni", en: "always knows somewhere good to eat"}}
+- {id: green-0045, spice: 0, intimacy: 0, text: {hu: "elsőként ajánlja fel a segítségét költözéskor", en: "is first to offer help when you move"}}
+- {id: green-0046, spice: 0, intimacy: 0, text: {hu: "nevet a rossz vicceiden", en: "laughs at your bad jokes"}}
+- {id: green-0047, spice: 0, intimacy: 0, text: {hu: "megeszi, amit te nem szeretsz", en: "eats whatever you don't like"}}
+- {id: green-0048, spice: 0, intimacy: 0, text: {hu: "tud bocsánatot kérni", en: "knows how to apologise"}}
+- {id: green-0049, spice: 0, intimacy: 0, text: {hu: "esőben átadja neked az esernyőjét", en: "hands you the umbrella when it rains"}}
+- {id: green-0050, spice: 0, intimacy: 0, text: {hu: "visszahozza, amit kölcsönkért", en: "returns what they borrow"}}

@@ -39,9 +39,7 @@
 - {id: head-0038, spice: 0, intimacy: 0, text: {hu: "Denevér", en: "Bat"}}
 - {id: head-0039, spice: 0, intimacy: 0, text: {hu: "Orgonasíp", en: "Organ pipe"}}
 - {id: head-0040, spice: 0, intimacy: 0, text: {hu: "Traktor", en: "Tractor"}}
-- {id: head-0041, spice: 0, intimacy: 0, text: {hu: "Pingvin", en: "Penguin"}}
 - {id: head-0042, spice: 0, intimacy: 0, text: {hu: "Fogkefe", en: "Toothbrush"}}
-- {id: head-0043, spice: 0, intimacy: 0, text: {hu: "Űrhajós", en: "Astronaut"}}
 - {id: head-0044, spice: 0, intimacy: 0, text: {hu: "Görkorcsolya", en: "Roller skates"}}
 - {id: head-0045, spice: 0, intimacy: 0, text: {hu: "Kávéfőző", en: "Coffee maker"}}
 - {id: head-0046, spice: 0, intimacy: 0, text: {hu: "Krokodil", en: "Crocodile"}}
@@ -55,7 +53,24 @@
 - {id: head-0054, spice: 0, intimacy: 0, text: {hu: "Hegedű", en: "Violin"}}
 - {id: head-0055, spice: 0, intimacy: 0, text: {hu: "Popcorn", en: "Popcorn"}}
 - {id: head-0056, spice: 0, intimacy: 0, text: {hu: "Iránytű", en: "Compass"}}
-- {id: head-0057, spice: 0, intimacy: 0, text: {hu: "Sárkány", en: "Dragon"}}
-- {id: head-0058, spice: 0, intimacy: 0, text: {hu: "Porszívó", en: "Vacuum cleaner"}}
 - {id: head-0059, spice: 0, intimacy: 0, text: {hu: "Mókus", en: "Squirrel"}}
-- {id: head-0060, spice: 0, intimacy: 0, text: {hu: "Hullámvasút", en: "Roller coaster"}}
+- {id: head-0060, spice: 0, intimacy: 0, text: {hu: "Kirakós", en: "Jigsaw puzzle"}}
+- {id: head-0061, spice: 0, intimacy: 0, text: {hu: "Jetski", en: "Jet ski"}}
+- {id: head-0062, spice: 0, intimacy: 0, text: {hu: "Múmia", en: "Mummy"}}
+- {id: head-0063, spice: 0, intimacy: 0, text: {hu: "Pattogatott kukorica gép", en: "Popcorn machine"}}
+- {id: head-0064, spice: 0, intimacy: 0, text: {hu: "Jégtánc", en: "Ice dancing"}}
+- {id: head-0065, spice: 0, intimacy: 0, text: {hu: "Kincsvadász", en: "Treasure hunter"}}
+- {id: head-0066, spice: 0, intimacy: 0, text: {hu: "Sushi", en: "Sushi"}}
+- {id: head-0067, spice: 0, intimacy: 0, text: {hu: "Hangyász", en: "Anteater"}}
+- {id: head-0068, spice: 0, intimacy: 0, text: {hu: "Villamos", en: "Tram"}}
+- {id: head-0069, spice: 0, intimacy: 0, text: {hu: "Selfie bot", en: "Selfie stick"}}
+- {id: head-0070, spice: 0, intimacy: 0, text: {hu: "Karaoke", en: "Karaoke"}}
+- {id: head-0071, spice: 0, intimacy: 0, text: {hu: "Vámpír", en: "Vampire"}}
+- {id: head-0072, spice: 0, intimacy: 0, text: {hu: "Gördeszka", en: "Skateboard"}}
+- {id: head-0073, spice: 0, intimacy: 0, text: {hu: "Fűnyíró", en: "Lawnmower"}}
+- {id: head-0074, spice: 0, intimacy: 0, text: {hu: "Teve", en: "Camel"}}
+- {id: head-0075, spice: 0, intimacy: 0, text: {hu: "Orvosi rendelő", en: "Doctor's surgery"}}
+- {id: head-0076, spice: 0, intimacy: 0, text: {hu: "Tűzijáték", en: "Fireworks"}}
+- {id: head-0077, spice: 0, intimacy: 0, text: {hu: "Póni", en: "Pony"}}
+- {id: head-0078, spice: 0, intimacy: 0, text: {hu: "Léghajó", en: "Airship"}}
+- {id: head-0079, spice: 0, intimacy: 0, text: {hu: "Hóágyú", en: "Snow cannon"}}
