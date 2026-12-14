@@ -13,6 +13,7 @@ import hu.partygames.core.model.Language
 import hu.partygames.core.model.PartyProfile
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
+import hu.partygames.core.model.SavedGroup
 import hu.partygames.core.model.SavedPlayer
 import hu.partygames.core.model.SavedSetup
 import kotlin.random.Random
@@ -53,6 +54,9 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         private set
     val drafts = mutableStateListOf(PlayerDraft(language = deviceLanguage), PlayerDraft(language = deviceLanguage))
 
+    /** Companies saved for another evening. */
+    val groups = mutableStateListOf<SavedGroup>()
+
     val houseRules = HouseRules()
     val chaos = Chaos { deck("chaos").withOwn("chaos", library.packs) }
     val evening = Evening()
@@ -89,6 +93,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         packs = library.packs.toList(),
         ruleSets = library.ruleSets.toList(),
         room = online.lastRoom,
+        groups = groups.toList(),
     )
 
     fun restore(saved: SavedSetup) {
@@ -104,6 +109,8 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
             online.seats.addAll(saved.onlineSeats.map { PlayerDraft(it.name, it.language, it.facts) })
         }
         online.lastRoom = saved.room
+        groups.clear()
+        groups.addAll(saved.groups)
         chaos.own.clear()
         chaos.own.addAll(saved.ownChaos)
         library.load(saved.packs, saved.ruleSets)

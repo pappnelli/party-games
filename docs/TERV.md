@@ -838,6 +838,11 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 - ✅ Dupla pakli nagy társaságnak (kapcsolható, alapból ki); két egyforma lapból egyszerre csak a kijátszott fogy
 - ✅ Mindkét szabály a kísérő mód szabálytárában is benne van
 
+**18. fázis, mentett társaságok**
+
+- ✅ A Játékosok képernyőn a névsor (nyelvekkel) és az este hangulata névvel elmenthető, egy koppintással visszatölthető, és törölhető
+- ✅ Csak a készüléken marad, a többi beállítással együtt
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban

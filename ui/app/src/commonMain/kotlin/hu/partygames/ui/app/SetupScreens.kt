@@ -110,6 +110,8 @@ internal fun PartySetupScreen(controller: AppController) {
             }
         }
 
+        Groups(controller)
+
         if (controller.drafts.map { it.language }.distinct().size > 1) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 val label = LocalizedText("Kétnyelvű közös képernyő", "Bilingual shared screen")

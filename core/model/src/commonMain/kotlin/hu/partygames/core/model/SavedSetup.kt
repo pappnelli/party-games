@@ -10,6 +10,10 @@ data class SavedPlayer(val name: String, val language: Language, val facts: Map<
 @Serializable
 data class SavedRoom(val server: String, val code: String, val token: String, val at: Long)
 
+/** A company that plays together again, saved under a name with the mood it likes. */
+@Serializable
+data class SavedGroup(val name: String, val players: List<SavedPlayer>, val profile: PartyProfile = PartyProfile())
+
 /** What we remember between two parties, so nobody has to type the names again. */
 @Serializable
 data class SavedSetup(
@@ -27,6 +31,7 @@ data class SavedSetup(
     val packs: List<OwnPack> = emptyList(),
     val ruleSets: List<RuleBundle> = emptyList(),
     val room: SavedRoom? = null,
+    val groups: List<SavedGroup> = emptyList(),
 ) {
     fun encode(): String = json.encodeToString(serializer(), this)
 

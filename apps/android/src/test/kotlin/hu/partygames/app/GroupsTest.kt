@@ -1,0 +1,51 @@
+package hu.partygames.app
+
+import hu.partygames.core.model.Language
+import hu.partygames.core.model.ProfilePreset
+import hu.partygames.core.model.SavedSetup
+import hu.partygames.ui.app.AppController
+import hu.partygames.ui.app.PlayerDraft
+import hu.partygames.ui.app.saveGroup
+import hu.partygames.ui.app.useGroup
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class GroupsTest {
+    private fun controller() = AppController(Language.HU) { emptyList() }
+
+    private fun AppController.write(vararg names: String) {
+        drafts.clear()
+        drafts.addAll(names.map { PlayerDraft(it, Language.HU) })
+    }
+
+    @Test
+    fun aSavedCompanyComesBackAfterARestart() {
+        val first = controller()
+        first.write("Anna", " Béla ", "")
+        first.profile = ProfilePreset.CHAOS.profile
+        first.saveGroup("Kolesz")
+
+        val later = controller()
+        later.restore(requireNotNull(SavedSetup.decode(first.snapshot().encode())))
+        later.write("Valaki", "Más")
+        later.profile = ProfilePreset.entries.first().profile
+        later.useGroup(later.groups.single())
+
+        assertEquals(listOf("Anna", "Béla"), later.drafts.map { it.name })
+        assertEquals(ProfilePreset.CHAOS.profile, later.profile)
+    }
+
+    @Test
+    fun theSameNameReplacesAndOnePlayerIsNoCompany() {
+        val controller = controller()
+        controller.write("Anna", "")
+        controller.saveGroup("Egyedül")
+        assertEquals(0, controller.groups.size)
+
+        controller.write("Anna", "Béla")
+        controller.saveGroup("Kolesz")
+        controller.write("Anna", "Cili")
+        controller.saveGroup("Kolesz ")
+        assertEquals(listOf("Anna", "Cili"), controller.groups.single().players.map { it.name })
+    }
+}
