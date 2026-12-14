@@ -2,9 +2,17 @@
 
 package hu.partygames.web
 
+import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.ExperimentalComposeUiApi
+import androidx.compose.ui.platform.LocalFontFamilyResolver
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.platform.Font
 import androidx.compose.ui.window.ComposeViewport
 import hu.partygames.core.content.Card
 import hu.partygames.core.content.Decks
@@ -40,13 +48,29 @@ private fun fetchDecks(onDeck: (String, String) -> Unit, onDone: (Boolean) -> Un
     }""",
 )
 
+/** Shows [content] once the emoji font is ready to stand in for the letters the other fonts lack. */
+@Composable
+private fun WithEmojis(font: ByteArray?, content: @Composable () -> Unit) {
+    val resolver = LocalFontFamilyResolver.current
+    var ready by remember { mutableStateOf(font == null) }
+    LaunchedEffect(resolver) {
+        if (font != null) resolver.preload(FontFamily(Font("NotoColorEmoji", font)))
+        ready = true
+    }
+    if (ready) content()
+}
+
 fun main() {
     val decks = mutableMapOf<String, List<Card>>()
-    fetchDecks({ name, text -> decks[name] = Decks.parse(text) }) { complete -> start(decks.takeIf { complete }) }
+    fetchEmojiFont { emojis ->
+        fetchDecks({ name, text -> decks[name] = Decks.parse(text) }) { complete ->
+            start(decks.takeIf { complete }, emojis)
+        }
+    }
 }
 
 /** @param decks null if the server gave none; then the browser can only join rooms, where cards come with them. */
-private fun start(decks: Map<String, List<Card>>?) {
+private fun start(decks: Map<String, List<Card>>?, emojis: ByteArray?) {
     val language = if (browserLanguage().startsWith("hu")) Language.HU else Language.EN
     val controller = AppController(language) { decks?.get(it).orEmpty() }
     load(STORAGE_KEY)?.let(SavedSetup::decode)?.let(controller::restore)
@@ -64,6 +88,6 @@ private fun start(decks: Map<String, List<Card>>?) {
             snapshotFlow { controller.snapshot().encode() }.collect { store(STORAGE_KEY, it) }
         }
         LaunchedEffect(Unit) { followBackButton(controller) }
-        BrowserApp(controller, WebPlatform)
+        WithEmojis(emojis) { BrowserApp(controller, WebPlatform) }
     }
 }

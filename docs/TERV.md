@@ -803,7 +803,7 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 **9. fázis, csiszolások** (a parkolóból)
   - ✅ 9a: ketyegés és rezgés a többtelefonos Bombában.
   - ✅ 9b: a megosztó link közvetlenül az Android-appban nyíljon meg.
-  - 9c: az emojik a böngészőben az első látogatáskor se legyenek üres négyzetek.
+  - ✅ 9c: az emojik a böngészőben az első látogatáskor se legyenek üres négyzetek.
 
 ---
 
