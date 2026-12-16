@@ -19,9 +19,12 @@ import hu.partygames.core.model.PlayerId
 object SpinnerRules {
     const val ROUNDS = "rounds"
     const val RULE_LENGTH = "ruleLength"
+
+    /** A [RULE_LENGTH] that does not count rounds: the rule stays until the next one is drawn. */
+    const val UNTIL_NEXT = 0
 }
 
-/** A temporary rule that stays on screen for a few rounds. */
+/** A temporary rule on screen; [roundsLeft] is [SpinnerRules.UNTIL_NEXT] when the next rule ends it. */
 data class ActiveRule(val card: Card, val names: List<String>, val roundsLeft: Int)
 
 data class SpinnerState(
@@ -53,7 +56,7 @@ class Spinner(private val cards: List<Card>) : GameDefinition<SpinnerState, Spin
     override val rules = RuleSchema(
         listOf(
             RuleSetting.Choice(SpinnerRules.ROUNDS, listOf(15, 30, 50), default = 30),
-            RuleSetting.Choice(SpinnerRules.RULE_LENGTH, listOf(2, 3, 5), default = 3),
+            RuleSetting.Choice(SpinnerRules.RULE_LENGTH, listOf(2, 3, 5, SpinnerRules.UNTIL_NEXT), default = 3),
         ),
     )
 
@@ -87,8 +90,13 @@ class Spinner(private val cards: List<Card>) : GameDefinition<SpinnerState, Spin
 
     private fun next(state: SpinnerState, context: ReduceContext): Transition<SpinnerState> {
         val card = state.card ?: return Transition(state.copy(finished = true))
-        val older = state.activeRules.map { it.copy(roundsLeft = it.roundsLeft - 1) }.filter { it.roundsLeft > 0 }
-        val started = if ("rule" in card.tags) {
+        val isRule = "rule" in card.tags
+        val older = if (state.ruleLength == SpinnerRules.UNTIL_NEXT) {
+            if (isRule) emptyList() else state.activeRules
+        } else {
+            state.activeRules.map { it.copy(roundsLeft = it.roundsLeft - 1) }.filter { it.roundsLeft > 0 }
+        }
+        val started = if (isRule) {
             listOf(ActiveRule(card, state.cast.map { it.name }, state.ruleLength))
         } else {
             emptyList()

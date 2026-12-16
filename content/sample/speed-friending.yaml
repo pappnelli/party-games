@@ -35,3 +35,291 @@
 - {id: sf-0034, spice: 0, intimacy: 0, text: {hu: "Ha nyitnál egy helyet, mi lenne az?", en: "If you opened a place of your own, what would it be?"}}
 - {id: sf-0035, spice: 0, intimacy: 0, text: {hu: "Melyik ízt köti össze benned valami egy emlékkel?", en: "Which taste brings back a memory for you?"}}
 - {id: sf-0036, spice: 0, intimacy: 0, text: {hu: "Mi volt az utolsó dolog, amit először csináltál?", en: "What was the last thing you did for the first time?"}}
+- {id: sf-0037, spice: 0, intimacy: 0, text: {hu: "Melyik hétköznapi tárgynak adnál viccesebb nevet?", en: "Which everyday object would you give a funnier name?"}}
+- {id: sf-0038, spice: 0, intimacy: 0, text: {hu: "Milyen étel érdemelne szerinted saját ünnepnapot?", en: "Which food do you think deserves its own holiday?"}}
+- {id: sf-0039, spice: 0, intimacy: 0, text: {hu: "Melyik állat lenne a legviccesebb lakótárs?", en: "Which animal would make the funniest flatmate?"}}
+- {id: sf-0040, spice: 0, intimacy: 0, text: {hu: "Milyen teljesen haszontalan szupererőt választanál?", en: "Which completely useless superpower would you choose?"}}
+- {id: sf-0041, spice: 0, intimacy: 0, text: {hu: "Melyik apró kényelmetlenséget törölnéd el a világból?", en: "Which tiny inconvenience would you remove from the world?"}}
+- {id: sf-0042, spice: 0, intimacy: 0, text: {hu: "Milyen témában tudnál váratlanul hosszú előadást tartani?", en: "What topic could you suddenly give a surprisingly long lecture on?"}}
+- {id: sf-0043, spice: 0, intimacy: 0, text: {hu: "Melyik hétköznapi hangot cserélnéd le valami kellemesebbre?", en: "Which everyday sound would you swap for something more pleasant?"}}
+- {id: sf-0044, spice: 0, intimacy: 0, text: {hu: "Mi lenne a legfurcsább dolog, amit egy automatából meg lehetne venni?", en: "What would be the strangest thing you could buy from a vending machine?"}}
+- {id: sf-0045, spice: 0, intimacy: 0, text: {hu: "Melyik kitalált világba ugranál be egy délutánra?", en: "Which fictional world would you jump into for an afternoon?"}}
+- {id: sf-0046, spice: 0, intimacy: 0, text: {hu: "Milyen új ízű fagylaltot találnál ki?", en: "What new ice-cream flavour would you invent?"}}
+- {id: sf-0047, spice: 0, intimacy: 0, text: {hu: "Melyik napszak kap szerinted méltatlanul kevés szeretetet?", en: "Which time of day gets too little love, in your opinion?"}}
+- {id: sf-0048, spice: 0, intimacy: 0, text: {hu: "Milyen apróságból csinálnál olimpiai sportágat?", en: "Which tiny thing would you turn into an Olympic sport?"}}
+- {id: sf-0049, spice: 0, intimacy: 0, text: {hu: "Melyik hétköznapi szabályt írnád át egyetlen napra?", en: "Which everyday rule would you rewrite for a single day?"}}
+- {id: sf-0050, spice: 0, intimacy: 0, text: {hu: "Milyen állatot választanál egy kávézó kabalafigurájának?", en: "Which animal would you choose as the mascot of a café?"}}
+- {id: sf-0051, spice: 0, intimacy: 0, text: {hu: "Mi lenne a legrosszabb hely egy meglepetéspartira?", en: "What would be the worst place for a surprise party?"}}
+- {id: sf-0052, spice: 0, intimacy: 0, text: {hu: "Milyen nevet adnál egy hajónak?", en: "What name would you give to a ship?"}}
+- {id: sf-0053, spice: 0, intimacy: 0, text: {hu: "Melyik kitalált találmány könnyítené meg legjobban a reggeleket?", en: "Which imaginary invention would make mornings easiest?"}}
+- {id: sf-0054, spice: 0, intimacy: 0, text: {hu: "Milyen szokatlan pizzafeltétet próbálnál ki kíváncsiságból?", en: "Which unusual pizza topping would you try out of curiosity?"}}
+- {id: sf-0055, spice: 1, intimacy: 1, text: {hu: "Milyen apró dolog tudja váratlanul jobbá tenni a napodat?", en: "What small thing can unexpectedly make your day better?"}}
+- {id: sf-0056, spice: 1, intimacy: 1, text: {hu: "Mi volt a legjobb véletlen felfedezésed mostanában?", en: "What was your best chance discovery lately?"}}
+- {id: sf-0057, spice: 1, intimacy: 1, text: {hu: "Milyen ételt készítesz akkor is szívesen, ha nincs sok időd?", en: "What dish do you gladly make even when you don't have much time?"}}
+- {id: sf-0058, spice: 1, intimacy: 1, text: {hu: "Milyen hobbit próbálnál ki, ha minden eszközt készen kapnál hozzá?", en: "What hobby would you try if you were handed all the equipment?"}}
+- {id: sf-0059, spice: 1, intimacy: 1, text: {hu: "Melyik helyen tudnál órákig nézelődni?", en: "Which place could you spend hours looking around?"}}
+- {id: sf-0060, spice: 1, intimacy: 1, text: {hu: "Milyen apró luxust engedsz meg magadnak egy nehéz nap után?", en: "What little luxury do you allow yourself after a hard day?"}}
+- {id: sf-0061, spice: 1, intimacy: 1, text: {hu: "Melyik szokásodról derült ki, hogy másoknak meglepő?", en: "Which habit of yours turned out to be surprising to others?"}}
+- {id: sf-0062, spice: 1, intimacy: 1, text: {hu: "Milyen programra mondasz szinte mindig igent?", en: "What plan do you almost always say yes to?"}}
+- {id: sf-0063, spice: 1, intimacy: 1, text: {hu: "Mi volt a legemlékezetesebb spontán ötleted?", en: "What was your most memorable spontaneous idea?"}}
+- {id: sf-0064, spice: 1, intimacy: 1, text: {hu: "Milyen illat idéz fel benned jó emléket?", en: "Which smell brings back a good memory for you?"}}
+- {id: sf-0065, spice: 1, intimacy: 1, text: {hu: "Mi az a kis feladat, amit szokatlanul élvezel?", en: "What small task do you unusually enjoy?"}}
+- {id: sf-0066, spice: 1, intimacy: 1, text: {hu: "Milyen témáról kérdezel szívesen másokat?", en: "What topic do you like asking others about?"}}
+- {id: sf-0067, spice: 1, intimacy: 1, text: {hu: "Melyik napszakban érzed magad a leginkább elemében?", en: "At what time of day do you feel most in your element?"}}
+- {id: sf-0068, spice: 1, intimacy: 1, text: {hu: "Milyen apróságot tanultál meg valakitől, amit azóta is használsz?", en: "What small thing did you learn from someone that you still use?"}}
+- {id: sf-0069, spice: 1, intimacy: 1, text: {hu: "Hová mennél szívesen, ha holnap szabadnapot kapnál?", en: "Where would you gladly go if you got a day off tomorrow?"}}
+- {id: sf-0070, spice: 1, intimacy: 1, text: {hu: "Milyen filmet vagy sorozatot néznél meg újra először?", en: "Which film or series would you most like to watch again for the first time?"}}
+- {id: sf-0071, spice: 1, intimacy: 1, text: {hu: "Milyen különös ételpárosításról derült ki, hogy ízlik?", en: "Which odd food pairing turned out to taste good?"}}
+- {id: sf-0072, spice: 1, intimacy: 1, text: {hu: "Milyen tanácsot adnál a tíz évvel fiatalabb önmagadnak?", en: "What advice would you give your self from ten years ago?"}}
+- {id: sf-0073, spice: 1, intimacy: 1, text: {hu: "Milyen játékban vagy meglepően versengő?", en: "In which game are you surprisingly competitive?"}}
+- {id: sf-0074, spice: 1, intimacy: 1, text: {hu: "Mi az a dolog, amiről egészen más véleményed volt gyerekként?", en: "What is something you thought completely differently about as a child?"}}
+- {id: sf-0075, spice: 1, intimacy: 1, text: {hu: "Milyen zenét tennél be egy hosszú autóúton?", en: "What music would you put on for a long car journey?"}}
+- {id: sf-0076, spice: 1, intimacy: 1, text: {hu: "Milyen helyre vinnél el valakit, aki először jár a környékeden?", en: "Where would you take someone who is visiting your area for the first time?"}}
+- {id: sf-0077, spice: 1, intimacy: 1, text: {hu: "Melyik apró döntésedből lett váratlanul jó élmény?", en: "Which small decision of yours turned out unexpectedly well?"}}
+- {id: sf-0078, spice: 1, intimacy: 1, text: {hu: "Milyen képességet sajátítanál el egyetlen éjszaka alatt?", en: "What skill would you master in a single night?"}}
+- {id: sf-0079, spice: 2, intimacy: 1, text: {hu: "Milyen tulajdonságot értékelsz egy új ismeretségben?", en: "What quality do you value in a new acquaintance?"}}
+- {id: sf-0080, spice: 2, intimacy: 1, text: {hu: "Milyen helyzetben érzed igazán otthon magad?", en: "In what situation do you feel truly at home?"}}
+- {id: sf-0081, spice: 2, intimacy: 1, text: {hu: "Mire vagy büszke, amit mások talán észre sem vesznek?", en: "What are you proud of that others may not even notice?"}}
+- {id: sf-0082, spice: 2, intimacy: 1, text: {hu: "Milyen dologban lettél türelmesebb az évek során?", en: "In what have you become more patient over the years?"}}
+- {id: sf-0083, spice: 2, intimacy: 1, text: {hu: "Mi segít neked feltöltődni, amikor túl sok minden történik körülötted?", en: "What helps you recharge when too much is going on around you?"}}
+- {id: sf-0084, spice: 2, intimacy: 1, text: {hu: "Milyen kedves gesztus maradt meg benned sokáig?", en: "Which kind gesture stayed with you for a long time?"}}
+- {id: sf-0085, spice: 2, intimacy: 1, text: {hu: "Milyen új dolgot próbáltál ki annak ellenére, hogy először tartottál tőle?", en: "What new thing did you try even though you were afraid of it at first?"}}
+- {id: sf-0086, spice: 2, intimacy: 1, text: {hu: "Milyen tulajdonságodat fedezted fel magadban az utóbbi években?", en: "What quality have you discovered in yourself in recent years?"}}
+- {id: sf-0087, spice: 2, intimacy: 1, text: {hu: "Milyen beszélgetéstől érzed úgy, hogy igazán megismertél valakit?", en: "What kind of conversation makes you feel you have truly got to know someone?"}}
+- {id: sf-0088, spice: 2, intimacy: 1, text: {hu: "Miben változott meg a véleményed egy másik ember hatására?", en: "In what did your opinion change because of another person?"}}
+- {id: sf-0089, spice: 2, intimacy: 1, text: {hu: "Milyen döntésed tanított meg valami fontosra magadról?", en: "Which of your decisions taught you something important about yourself?"}}
+- {id: sf-0090, spice: 2, intimacy: 1, text: {hu: "Milyen szokást szeretnél megtartani akkor is, ha sűrűbbek lesznek a napjaid?", en: "Which habit would you like to keep even when your days get busier?"}}
+- {id: sf-0091, spice: 2, intimacy: 1, text: {hu: "Mi az, amit ma már könnyebben mondasz ki, mint régebben?", en: "What is something you find easier to say now than before?"}}
+- {id: sf-0092, spice: 2, intimacy: 1, text: {hu: "Milyen helyzetben tudsz a legkönnyebben önmagad lenni?", en: "In what situation can you be yourself most easily?"}}
+- {id: sf-0093, spice: 2, intimacy: 1, text: {hu: "Milyen számodra egy igazán jó barátság?", en: "What does a truly good friendship look like to you?"}}
+- {id: sf-0094, spice: 2, intimacy: 1, text: {hu: "Milyen célt értél el úgy, hogy közben másképp alakult az út, mint tervezted?", en: "Which goal did you reach while the path turned out differently than planned?"}}
+- {id: sf-0095, spice: 2, intimacy: 1, text: {hu: "Milyen bók esett különösen jól neked?", en: "Which compliment felt especially good to you?"}}
+- {id: sf-0096, spice: 2, intimacy: 1, text: {hu: "Miben szeretnél bátrabb lenni?", en: "In what would you like to be braver?"}}
+- {id: sf-0097, spice: 3, intimacy: 1, text: {hu: "Milyen tapasztalat változtatta meg leginkább azt, ahogyan másokra nézel?", en: "Which experience changed most how you look at others?"}}
+- {id: sf-0098, spice: 3, intimacy: 1, text: {hu: "Mit tanultál magadról egy nehéz időszakban?", en: "What did you learn about yourself in a difficult period?"}}
+- {id: sf-0099, spice: 3, intimacy: 1, text: {hu: "Milyen döntést hoznál meg ma másképp?", en: "Which decision would you make differently today?"}}
+- {id: sf-0100, spice: 3, intimacy: 1, text: {hu: "Mi az, amit sokáig kerestél másokban, aztán magadban találtál meg?", en: "What did you look for in others for a long time, then find in yourself?"}}
+- {id: sf-0101, spice: 3, intimacy: 1, text: {hu: "Milyen félelmedről derült ki, hogy nem tart örökké?", en: "Which of your fears turned out not to last forever?"}}
+- {id: sf-0102, spice: 3, intimacy: 1, text: {hu: "Milyen határt volt nehéz megtanulnod meghúzni?", en: "Which boundary was hard for you to learn to set?"}}
+- {id: sf-0103, spice: 3, intimacy: 1, text: {hu: "Mi az, aminek az elengedése segített továbblépni?", en: "What did letting go of help you move on?"}}
+- {id: sf-0104, spice: 3, intimacy: 1, text: {hu: "Milyen fontos dolgot szeretnél, hogy megértsenek rólad?", en: "What important thing would you like to be understood about you?"}}
+- {id: sf-0105, spice: 3, intimacy: 1, text: {hu: "Miben vagy ma elnézőbb a régebbi önmagaddal?", en: "In what are you more forgiving of your past self today?"}}
+- {id: sf-0106, spice: 3, intimacy: 1, text: {hu: "Milyen beszélgetésre lett volna szükséged életed egy korábbi szakaszában?", en: "What conversation would you have needed at an earlier stage of your life?"}}
+- {id: sf-0107, spice: 3, intimacy: 1, text: {hu: "Mit jelent számodra az, hogy valaki mellett biztonságban érzed magad?", en: "What does feeling safe next to someone mean to you?"}}
+- {id: sf-0108, spice: 3, intimacy: 1, text: {hu: "Milyen változásra vagy büszke abban, ahogyan magadhoz viszonyulsz?", en: "What change are you proud of in the way you treat yourself?"}}
+- {id: sf-0109, spice: 0, intimacy: 0, text: {hu: "Melyik zöldségnek állna jól egy korona?", en: "Which vegetable would look good wearing a crown?"}}
+- {id: sf-0110, spice: 0, intimacy: 0, text: {hu: "Milyen furcsa témában rendeznél világbajnokságot?", en: "On what strange topic would you hold a world championship?"}}
+- {id: sf-0111, spice: 0, intimacy: 0, text: {hu: "Melyik tárgy lenne a legrosszabb ajándék egy időutazónak?", en: "Which object would be the worst gift for a time traveller?"}}
+- {id: sf-0112, spice: 0, intimacy: 0, text: {hu: "Milyen új ünnepet vezetnél be a hét közepére?", en: "What new holiday would you introduce for the middle of the week?"}}
+- {id: sf-0113, spice: 0, intimacy: 0, text: {hu: "Milyen üzletet nyitnál egy olyan utcában, ahol bármi működhet?", en: "What shop would you open on a street where anything works?"}}
+- {id: sf-0114, spice: 0, intimacy: 0, text: {hu: "Melyik állatnak adnál saját televíziós műsort?", en: "Which animal would you give its own TV show?"}}
+- {id: sf-0115, spice: 0, intimacy: 0, text: {hu: "Milyen feliratot tennél egy titkos ajtóra?", en: "What sign would you put on a secret door?"}}
+- {id: sf-0116, spice: 0, intimacy: 0, text: {hu: "Milyen íze lenne egy esős délutánnak, ha sütemény lenne?", en: "What would a rainy afternoon taste like if it were a cake?"}}
+- {id: sf-0117, spice: 0, intimacy: 0, text: {hu: "Melyik hétköznapi mozdulat érdemelne tapsot?", en: "Which everyday movement deserves applause?"}}
+- {id: sf-0118, spice: 0, intimacy: 0, text: {hu: "Milyen nevet adnál egy különösen makacs robotporszívónak?", en: "What name would you give a particularly stubborn robot vacuum?"}}
+- {id: sf-0119, spice: 0, intimacy: 0, text: {hu: "Milyen képtelen versenyszámot néznél szívesen a tévében?", en: "What absurd event would you like to watch on TV?"}}
+- {id: sf-0120, spice: 0, intimacy: 0, text: {hu: "Melyik tárgy mesélhetné a legérdekesebb történeteket egy vasútállomáson?", en: "Which object could tell the most interesting stories at a railway station?"}}
+- {id: sf-0121, spice: 0, intimacy: 0, text: {hu: "Milyen menüpontot tennél egy fantáziaétterem étlapjára?", en: "What item would you put on the menu of a fantasy restaurant?"}}
+- {id: sf-0122, spice: 0, intimacy: 0, text: {hu: "Melyik állatot kérnéd fel egy időjárás-jelentés bemutatására?", en: "Which animal would you ask to present a weather forecast?"}}
+- {id: sf-0123, spice: 0, intimacy: 0, text: {hu: "Milyen új gombot tennél a távirányítóra?", en: "What new button would you add to the remote control?"}}
+- {id: sf-0124, spice: 0, intimacy: 0, text: {hu: "Milyen lenne egy szálloda, ahol minden szobának más korszaka van?", en: "What would a hotel be like where every room is from a different era?"}}
+- {id: sf-0125, spice: 0, intimacy: 0, text: {hu: "Melyik híres épületet alakítanád át óriási játszótérré?", en: "Which famous building would you turn into a giant playground?"}}
+- {id: sf-0126, spice: 0, intimacy: 0, text: {hu: "Milyen három szóból álló jelmondatot adnál a hétfőnek?", en: "What three-word motto would you give to Monday?"}}
+- {id: sf-0127, spice: 1, intimacy: 1, text: {hu: "Milyen bolhapiaci vagy használt holmis kincsre bukkantál már?", en: "What flea-market or second-hand treasure have you ever found?"}}
+- {id: sf-0128, spice: 1, intimacy: 1, text: {hu: "Melyik gyerekkori játékot próbálnád ki újra?", en: "Which childhood game would you try again?"}}
+- {id: sf-0129, spice: 1, intimacy: 1, text: {hu: "Milyen időjárásban szeretsz a legjobban sétálni?", en: "In what weather do you most like walking?"}}
+- {id: sf-0130, spice: 1, intimacy: 1, text: {hu: "Mi volt a legjobb dolog, amit valaha vendégségben kóstoltál?", en: "What was the best thing you ever tasted at someone's house?"}}
+- {id: sf-0131, spice: 1, intimacy: 1, text: {hu: "Milyen témában szoktál könnyen belemerülni az internetes keresgélésbe?", en: "On what topic do you easily get lost in online searching?"}}
+- {id: sf-0132, spice: 1, intimacy: 1, text: {hu: "Melyik tárgyat őrzöd régóta, mert jó emlék fűződik hozzá?", en: "Which object have you kept for a long time because of a good memory?"}}
+- {id: sf-0133, spice: 1, intimacy: 1, text: {hu: "Milyen furcsa divatot próbáltál ki valaha?", en: "What strange fashion did you ever try?"}}
+- {id: sf-0134, spice: 1, intimacy: 1, text: {hu: "Milyen elfoglaltság közben feledkezel meg legkönnyebben az időről?", en: "During what activity do you most easily lose track of time?"}}
+- {id: sf-0135, spice: 1, intimacy: 1, text: {hu: "Melyik kisboltba vagy piacra térsz be akkor is, ha nem kell semmit venned?", en: "Which small shop or market do you drop into even if you don't need to buy anything?"}}
+- {id: sf-0136, spice: 1, intimacy: 1, text: {hu: "Milyen készséget tanultál meg pusztán kíváncsiságból?", en: "What skill did you learn out of pure curiosity?"}}
+- {id: sf-0137, spice: 1, intimacy: 1, text: {hu: "Milyen reggelit választanál egy ráérős hétvégén?", en: "What breakfast would you choose on a relaxed weekend?"}}
+- {id: sf-0138, spice: 1, intimacy: 1, text: {hu: "Mi volt a legviccesebb félreértés, amibe ártatlanul belekeveredtél?", en: "What was the funniest misunderstanding you were innocently dragged into?"}}
+- {id: sf-0139, spice: 1, intimacy: 1, text: {hu: "Milyen ajándéknak örültél úgy, hogy előtte nem is gondoltál rá?", en: "What gift made you happy though you hadn't thought of it before?"}}
+- {id: sf-0140, spice: 1, intimacy: 1, text: {hu: "Melyik könyv vagy történet világában töltenél el egy napot?", en: "In which book's or story's world would you spend a day?"}}
+- {id: sf-0141, spice: 1, intimacy: 1, text: {hu: "Milyen régi szokást vagy divatot hoznál vissza?", en: "Which old habit or fashion would you bring back?"}}
+- {id: sf-0142, spice: 1, intimacy: 1, text: {hu: "Mi volt a legszokatlanabb dolog, amit valaha gyűjtöttél?", en: "What was the most unusual thing you ever collected?"}}
+- {id: sf-0143, spice: 1, intimacy: 1, text: {hu: "Milyen munkát próbálnál ki egy napra puszta kíváncsiságból?", en: "What job would you try for a day out of pure curiosity?"}}
+- {id: sf-0144, spice: 1, intimacy: 1, text: {hu: "Milyen apró feladatot halogatsz rendszeresen, pedig gyorsan meglenne?", en: "What small task do you regularly put off though it would be done quickly?"}}
+- {id: sf-0145, spice: 1, intimacy: 1, text: {hu: "Milyen helyre jutottál el úgy, hogy eredetileg nem is tervezted?", en: "What place did you end up in without having planned it?"}}
+- {id: sf-0146, spice: 1, intimacy: 1, text: {hu: "Milyen társasjátékban vagy játékos feladatban érzed magad ügyesnek?", en: "In which board game or playful task do you feel skilled?"}}
+- {id: sf-0147, spice: 1, intimacy: 1, text: {hu: "Milyen régi fényképed mögött van jó történet?", en: "Which old photo of yours has a good story behind it?"}}
+- {id: sf-0148, spice: 1, intimacy: 1, text: {hu: "Milyen hétköznapi dologról kérnél szívesen egy szakértőtől magyarázatot?", en: "What everyday thing would you like an expert to explain?"}}
+- {id: sf-0149, spice: 1, intimacy: 1, text: {hu: "Melyik évszakban találod ki a legtöbb programot?", en: "In which season do you come up with the most plans?"}}
+- {id: sf-0150, spice: 1, intimacy: 1, text: {hu: "Milyen illatot vagy ízt próbálnál ki újra a gyerekkorodból?", en: "Which scent or flavour from childhood would you try again?"}}
+- {id: sf-0151, spice: 2, intimacy: 1, text: {hu: "Milyen helyzetben szoktál meglepni másokat?", en: "In what situation do you tend to surprise others?"}}
+- {id: sf-0152, spice: 2, intimacy: 1, text: {hu: "Mi az, amit az utóbbi időben másképp csinálsz, mint korábban?", en: "What do you do differently lately compared to before?"}}
+- {id: sf-0153, spice: 2, intimacy: 1, text: {hu: "Milyen visszajelzés segített abban, hogy jobban lásd az erősségeidet?", en: "What feedback helped you see your strengths better?"}}
+- {id: sf-0154, spice: 2, intimacy: 1, text: {hu: "Milyen élmény hozott közelebb egy számodra fontos emberhez?", en: "What experience brought you closer to someone important to you?"}}
+- {id: sf-0155, spice: 2, intimacy: 1, text: {hu: "Milyen emberi gesztusból érzed leginkább, hogy figyelnek rád?", en: "Which human gesture makes you feel most that someone is paying attention to you?"}}
+- {id: sf-0156, spice: 2, intimacy: 1, text: {hu: "Mikor érezted utoljára, hogy a helyeden vagy?", en: "When did you last feel that you were in the right place?"}}
+- {id: sf-0157, spice: 2, intimacy: 1, text: {hu: "Milyen apró eredményednek örültél mostanában?", en: "What small achievement made you happy lately?"}}
+- {id: sf-0158, spice: 2, intimacy: 1, text: {hu: "Milyen dolgot szeretnél egyszer megtanítani valaki másnak?", en: "What would you like to teach someone else one day?"}}
+- {id: sf-0159, spice: 2, intimacy: 1, text: {hu: "Mi az, amit régebben túl komolyan vettél?", en: "What did you take too seriously in the past?"}}
+- {id: sf-0160, spice: 2, intimacy: 1, text: {hu: "Milyen közös élményből lesznek szerinted jó emlékek?", en: "Which shared experience do you think makes good memories?"}}
+- {id: sf-0161, spice: 2, intimacy: 1, text: {hu: "Miben segítenek hozzád fordulni leggyakrabban az emberek?", en: "What do people most often turn to you for help with?"}}
+- {id: sf-0162, spice: 2, intimacy: 1, text: {hu: "Mi az, amire mostanában tudatosan több időt szánsz?", en: "What are you consciously spending more time on lately?"}}
+- {id: sf-0163, spice: 2, intimacy: 1, text: {hu: "Milyen helyzetben esik jól, ha mások segítséget ajánlanak?", en: "In what situation does it feel good when others offer help?"}}
+- {id: sf-0164, spice: 2, intimacy: 1, text: {hu: "Milyen választásod tükrözi jól azt, ami most fontos neked?", en: "Which of your choices reflects well what matters to you now?"}}
+- {id: sf-0165, spice: 2, intimacy: 1, text: {hu: "Mi az, amit szívesen megmutatnál magadból az új ismerőseidnek?", en: "What would you gladly show of yourself to new acquaintances?"}}
+- {id: sf-0166, spice: 2, intimacy: 1, text: {hu: "Milyen élmény után gondoltad azt, hogy érdemes volt kilépni a megszokottból?", en: "After which experience did you think it was worth stepping out of your comfort zone?"}}
+- {id: sf-0167, spice: 2, intimacy: 1, text: {hu: "Mi segít neked eldönteni, hogy kiben bízhatsz meg?", en: "What helps you decide whom you can trust?"}}
+- {id: sf-0168, spice: 2, intimacy: 1, text: {hu: "Milyen beszélgetés maradt meg benned jó értelemben?", en: "Which conversation stayed with you in a good way?"}}
+- {id: sf-0169, spice: 3, intimacy: 1, text: {hu: "Milyen régi elképzelésedet volt a legnehezebb újragondolni?", en: "Which old idea of yours was hardest to rethink?"}}
+- {id: sf-0170, spice: 3, intimacy: 1, text: {hu: "Mit szeretnél egyszer megbocsátani magadnak?", en: "What would you like to forgive yourself for one day?"}}
+- {id: sf-0171, spice: 3, intimacy: 1, text: {hu: "Mikor érezted először, hogy valamit egészen másként szeretnél csinálni, mint korábban?", en: "When did you first feel you wanted to do something quite differently from before?"}}
+- {id: sf-0172, spice: 3, intimacy: 1, text: {hu: "Milyen veszteség tanított meg arra, hogy mi fontos neked?", en: "Which loss taught you what matters to you?"}}
+- {id: sf-0173, spice: 3, intimacy: 1, text: {hu: "Mi az, amit nehéz megmutatnod másoknak magadból?", en: "What is hard for you to show others about yourself?"}}
+- {id: sf-0174, spice: 3, intimacy: 1, text: {hu: "Milyen helyzetben érezted úgy, hogy újra kell építened az önbizalmadat?", en: "In what situation did you feel you had to rebuild your self-confidence?"}}
+- {id: sf-0175, spice: 3, intimacy: 1, text: {hu: "Mit jelent számodra az, hogy valaki valóban elfogad?", en: "What does it mean to you when someone truly accepts you?"}}
+- {id: sf-0176, spice: 3, intimacy: 1, text: {hu: "Milyen kimondatlan elvárástól sikerült megszabadulnod?", en: "Which unspoken expectation did you manage to get rid of?"}}
+- {id: sf-0177, spice: 3, intimacy: 1, text: {hu: "Mikor volt a legnehezebb segítséget kérned?", en: "When was it hardest for you to ask for help?"}}
+- {id: sf-0178, spice: 3, intimacy: 1, text: {hu: "Mi az, amit sokáig kudarcnak láttál, de ma már másként értelmezel?", en: "What did you long see as a failure but understand differently today?"}}
+- {id: sf-0179, spice: 3, intimacy: 1, text: {hu: "Milyen régi kapcsolat tanított meg valami fontosra a saját igényeidről?", en: "Which old relationship taught you something important about your own needs?"}}
+- {id: sf-0180, spice: 3, intimacy: 1, text: {hu: "Miben szeretnél őszintébb lenni önmagaddal?", en: "In what would you like to be more honest with yourself?"}}
+- {id: sf-0181, spice: 0, intimacy: 0, text: {hu: "Melyik házimunkát végeznéd el szívesebben zenére?", en: "Which household chore would you rather do to music?"}}
+- {id: sf-0182, spice: 0, intimacy: 0, text: {hu: "Milyen társasági programot találnál ki egy esős estére?", en: "What social activity would you come up with for a rainy evening?"}}
+- {id: sf-0183, spice: 0, intimacy: 0, text: {hu: "Milyen szokásod segít elindítani a napodat?", en: "What habit of yours helps you start the day?"}}
+- {id: sf-0184, spice: 0, intimacy: 0, text: {hu: "Melyik ártatlan félreértéseden nevettél a legtovább?", en: "Which innocent misunderstanding did you laugh at the longest?"}}
+- {id: sf-0185, spice: 0, intimacy: 0, text: {hu: "Milyen teendőt pipálsz ki a legnagyobb örömmel?", en: "Which to-do do you tick off with the greatest joy?"}}
+- {id: sf-0186, spice: 0, intimacy: 0, text: {hu: "Milyen feladatot bíznál szívesen egy segítőkész robotra?", en: "What task would you gladly hand to a helpful robot?"}}
+- {id: sf-0187, spice: 0, intimacy: 0, text: {hu: "Melyik régi dalt hallgatnád ma is szívesen?", en: "Which old song would you gladly listen to even today?"}}
+- {id: sf-0188, spice: 0, intimacy: 0, text: {hu: "Milyen új dolgot szeretnél megtanulni a következő évben?", en: "What new thing would you like to learn in the coming year?"}}
+- {id: sf-0189, spice: 0, intimacy: 0, text: {hu: "Milyen családi vagy baráti szokást tartasz különösen kedvesnek?", en: "What family or friends' custom do you find especially dear?"}}
+- {id: sf-0190, spice: 0, intimacy: 0, text: {hu: "Mi volt a leghasznosabb apróság, amit mostanában vettél?", en: "What was the most useful little thing you bought lately?"}}
+- {id: sf-0191, spice: 0, intimacy: 0, text: {hu: "Melyik alkalmazást használod olyan valamire, amire eredetileg nem is gondoltál?", en: "Which app do you use for something you never originally intended?"}}
+- {id: sf-0192, spice: 0, intimacy: 0, text: {hu: "Milyen közös szabályt vezetnél be egy képzeletbeli lakásban?", en: "What shared rule would you introduce in an imaginary flat?"}}
+- {id: sf-0193, spice: 0, intimacy: 0, text: {hu: "Milyen tájat néznél szívesen egy vonat ablakából?", en: "What landscape would you like to watch from a train window?"}}
+- {id: sf-0194, spice: 0, intimacy: 0, text: {hu: "Milyen apróságot viszel mindig magaddal egy hosszabb útra?", en: "What little thing do you always take with you on a longer trip?"}}
+- {id: sf-0195, spice: 0, intimacy: 0, text: {hu: "Melyik ételt tanulnád meg tökéletesen elkészíteni?", en: "Which dish would you learn to cook perfectly?"}}
+- {id: sf-0196, spice: 0, intimacy: 0, text: {hu: "Milyen történet jut eszedbe egy eltévedésről?", en: "What story comes to mind about getting lost?"}}
+- {id: sf-0197, spice: 0, intimacy: 0, text: {hu: "Milyen mesét szerettél volna folytatni gyerekként?", en: "Which fairy tale would you have liked to continue as a child?"}}
+- {id: sf-0198, spice: 0, intimacy: 0, text: {hu: "Milyen képességet választanál, ha egy napra bármelyik állattal beszélhetnél?", en: "What ability would you choose if you could talk to any animal for a day?"}}
+- {id: sf-0199, spice: 1, intimacy: 1, text: {hu: "Melyik házimunkát halogatod olyan ügyesen, hogy már külön módszered van rá?", en: "Which chore do you put off so skilfully that you have a special method for it?"}}
+- {id: sf-0200, spice: 1, intimacy: 1, text: {hu: "Mi volt a legfurcsább kifogásod arra, hogy hamarabb elmehess egy buliból?", en: "What was your strangest excuse for leaving a party early?"}}
+- {id: sf-0201, spice: 1, intimacy: 1, text: {hu: "Milyen szokásod miatt ugratnak néha az ismerőseid?", en: "What habit of yours do your acquaintances sometimes tease you about?"}}
+- {id: sf-0202, spice: 1, intimacy: 1, text: {hu: "Mi volt a legkínosabb dolog, amit rosszkor mondtál ki hangosan?", en: "What was the most embarrassing thing you said out loud at the wrong moment?"}}
+- {id: sf-0203, spice: 1, intimacy: 1, text: {hu: "Melyik felnőtt teendőt tanultad meg feltűnően későn?", en: "Which adult task did you learn strikingly late?"}}
+- {id: sf-0204, spice: 1, intimacy: 1, text: {hu: "Hogyan próbáltad már leplezni, hogy fogalmad sincs egy munkahelyi feladatról?", en: "How have you tried to hide that you have no idea about a work task?"}}
+- {id: sf-0205, spice: 1, intimacy: 1, text: {hu: "Milyen régi frizurádat nem kérnéd újra, bármennyire is divatba jönne?", en: "Which old hairstyle of yours wouldn't you want again, however fashionable it became?"}}
+- {id: sf-0206, spice: 1, intimacy: 1, text: {hu: "Milyen szokásod miatt aggódsz viccesen, hogy ugyanolyan leszel, mint a szüleid?", en: "Which habit makes you jokingly worry that you're becoming just like your parents?"}}
+- {id: sf-0207, spice: 1, intimacy: 1, text: {hu: "Mi volt a legátlátszóbb ürügyed egy lemondott programra?", en: "What was your most transparent excuse for a cancelled plan?"}}
+- {id: sf-0208, spice: 1, intimacy: 1, text: {hu: "Milyen vásárlásodat kellett utólag magadnak is megmagyaráznod?", en: "Which purchase did you have to explain to yourself afterwards?"}}
+- {id: sf-0209, spice: 1, intimacy: 1, text: {hu: "Melyik üzenetedet küldted már el úgy, hogy rögtön visszaszívtad volna?", en: "Which message have you sent that you instantly wanted to take back?"}}
+- {id: sf-0210, spice: 1, intimacy: 1, text: {hu: "Milyen apróság miatt tudnál teljesen indokolatlanul bosszankodni egy lakótárson?", en: "What small thing could annoy you completely unreasonably in a flatmate?"}}
+- {id: sf-0211, spice: 1, intimacy: 1, text: {hu: "Mi volt a legkellemetlenebb dolog, amit otthon felejtettél egy utazáskor?", en: "What was the most unpleasant thing you left at home on a trip?"}}
+- {id: sf-0212, spice: 1, intimacy: 1, text: {hu: "Milyen helyzetben vetted észre utólag, hogy egész idő alatt étel volt az arcodon?", en: "In what situation did you notice afterwards that you'd had food on your face the whole time?"}}
+- {id: sf-0213, spice: 1, intimacy: 1, text: {hu: "Milyen konyhai hibádat próbáltad már úgy tálalni, mintha szándékos lett volna?", en: "Which kitchen mistake of yours have you tried to serve as if it were deliberate?"}}
+- {id: sf-0214, spice: 1, intimacy: 1, text: {hu: "Mi volt a legviccesebb ok, amiért majdnem rossz járműre szálltál?", en: "What was the funniest reason you almost got on the wrong vehicle?"}}
+- {id: sf-0215, spice: 1, intimacy: 1, text: {hu: "Milyen gyerekkori csínyedről derült ki túl hamar, hogy te voltál?", en: "Which childhood prank was found out to be yours far too soon?"}}
+- {id: sf-0216, spice: 1, intimacy: 1, text: {hu: "Milyen jelentéktelen dologról tettél már úgy, mintha értenél hozzá?", en: "What trivial thing have you pretended to be an expert in?"}}
+- {id: sf-0217, spice: 1, intimacy: 1, text: {hu: "Melyik népszerű szórakozásról gondolod titokban, hogy túlértékelik?", en: "Which popular pastime do you secretly think is overrated?"}}
+- {id: sf-0218, spice: 1, intimacy: 1, text: {hu: "Mi az a kis versengés, amiben a kelleténél komolyabban veszed magad?", en: "What little competition do you take more seriously than you should?"}}
+- {id: sf-0219, spice: 1, intimacy: 1, text: {hu: "Mit tennél először, ha egy napra mindenki hallaná a gondolataidat?", en: "What would you do first if everyone could hear your thoughts for a day?"}}
+- {id: sf-0220, spice: 1, intimacy: 1, text: {hu: "Milyen bulin készült fotódon nevetsz ma is?", en: "In which photo taken at a party do you still laugh today?"}}
+- {id: sf-0221, spice: 1, intimacy: 1, text: {hu: "Milyen hétköznapi ügyben kértél már segítséget, mert kellemetlen volt bevallani, hogy nem érted?", en: "What everyday matter did you ask for help with because it was embarrassing to admit you didn't understand?"}}
+- {id: sf-0222, spice: 1, intimacy: 1, text: {hu: "Melyik ismert embert nem ismernéd fel biztosan, ha melletted állna a sorban?", en: "Which famous person might you not recognise if they stood next to you in a queue?"}}
+- {id: sf-0223, spice: 2, intimacy: 1, text: {hu: "Milyen másnapos tévedéseden tudsz ma már nevetni?", en: "Which hungover mistake of yours can you laugh at today?"}}
+- {id: sf-0224, spice: 2, intimacy: 1, text: {hu: "Milyen hazugságból volt a legkínosabb visszatáncolnod?", en: "Which lie was the most embarrassing to back out of?"}}
+- {id: sf-0225, spice: 2, intimacy: 1, text: {hu: "Melyik elmaradt befizetésedről jutott eszedbe túl későn, hogy foglalkoznod kellett volna vele?", en: "Which missed payment did you realise too late you should have dealt with?"}}
+- {id: sf-0226, spice: 2, intimacy: 1, text: {hu: "Mi volt a legkínosabb dolog, amit munka közben egy nyitva felejtett mikrofon elárult rólad?", en: "What was the most embarrassing thing an open microphone revealed about you at work?"}}
+- {id: sf-0227, spice: 2, intimacy: 1, text: {hu: "Milyen munkahelyi hibádat próbáltad először csendben megoldani?", en: "Which work mistake did you first try to solve quietly?"}}
+- {id: sf-0228, spice: 2, intimacy: 1, text: {hu: "Melyik régi döntésednek lett váratlanul drága következménye?", en: "Which old decision of yours had an unexpectedly expensive consequence?"}}
+- {id: sf-0229, spice: 2, intimacy: 1, text: {hu: "Milyen felnőttkori változástól tartottál jobban, mint amennyire végül kellett volna?", en: "Which adult change did you fear more than you ultimately needed to?"}}
+- {id: sf-0230, spice: 2, intimacy: 1, text: {hu: "Milyen baráti konfliktust halogattál tovább a kelleténél?", en: "Which conflict with a friend did you put off longer than you should have?"}}
+- {id: sf-0231, spice: 2, intimacy: 1, text: {hu: "Milyen vásárlásod miatt érezted úgy, hogy el kell rejtened a nyugtát?", en: "Which purchase made you feel you had to hide the receipt?"}}
+- {id: sf-0232, spice: 2, intimacy: 1, text: {hu: "Milyen keresésed előzményeit törölted már zavarodban?", en: "Whose search history have you deleted in a panic?"}}
+- {id: sf-0233, spice: 2, intimacy: 1, text: {hu: "Mi volt a legkínosabb dolog, amit egy lakótársad észrevett a szokásaidból?", en: "What was the most embarrassing thing a flatmate noticed about your habits?"}}
+- {id: sf-0234, spice: 2, intimacy: 1, text: {hu: "Milyen nyaralási költésedet bántad meg már másnap?", en: "Which holiday expense did you regret by the next day?"}}
+- {id: sf-0235, spice: 2, intimacy: 1, text: {hu: "Milyen kínos helyzetből kellett már váratlanul kivágnod magad?", en: "Which awkward situation have you had to suddenly get yourself out of?"}}
+- {id: sf-0236, spice: 2, intimacy: 1, text: {hu: "Milyen ételt szolgáltál fel úgy, hogy titokban kételkedtél benne?", en: "What food did you serve while secretly doubting it?"}}
+- {id: sf-0237, spice: 2, intimacy: 1, text: {hu: "Milyen kellemetlen utazás után fogadtad meg, hogy legközelebb jobban tervezel?", en: "After which uncomfortable trip did you vow to plan better next time?"}}
+- {id: sf-0238, spice: 2, intimacy: 1, text: {hu: "Milyen régi füllentésed tartott ki meglepően sokáig?", en: "Which old fib of yours lasted surprisingly long?"}}
+- {id: sf-0239, spice: 2, intimacy: 1, text: {hu: "Milyen népszerű tanáccsal nem értesz egyet, pedig sokan esküsznek rá?", en: "Which popular piece of advice do you disagree with though many swear by it?"}}
+- {id: sf-0240, spice: 2, intimacy: 1, text: {hu: "Melyik titkosan rossz szokásodat lenne a legnehezebb egy hónapra abbahagynod?", en: "Which secretly bad habit of yours would be hardest to quit for a month?"}}
+- {id: sf-0241, spice: 3, intimacy: 1, text: {hu: "Mi volt a legkínosabb helyzet, amikor valaki rád nyitott az öltözőben?", en: "What was the most embarrassing situation when someone walked in on you in a changing room?"}}
+- {id: sf-0242, spice: 3, intimacy: 1, text: {hu: "Milyen bulis történetedet meséled inkább megszépítve, mert a teljes változaton még ma is pirulsz?", en: "Which party story do you tell in an embellished version because you still blush at the full one?"}}
+- {id: sf-0243, spice: 3, intimacy: 1, text: {hu: "Milyen kínos botlás miatt szerettél volna a föld alá süllyedni társaságban?", en: "Which awkward stumble made you want to sink into the ground in company?"}}
+- {id: sf-0244, spice: 3, intimacy: 1, text: {hu: "Mi volt a legcikibb dolog, amit másnap egy buliról készült felvételen láttál viszont?", en: "What was the most embarrassing thing you saw back on a video of a party the next day?"}}
+- {id: sf-0245, spice: 3, intimacy: 1, text: {hu: "Melyik munkahelyi bulis pillanatodat nem szeretnéd soha a kollégákkal újranézni?", en: "Which moment from a work party would you never want to rewatch with your colleagues?"}}
+- {id: sf-0246, spice: 3, intimacy: 1, text: {hu: "Milyen kínos üzenetet küldtél már el valakiről véletlenül éppen neki?", en: "What embarrassing message have you accidentally sent about someone to that very person?"}}
+- {id: sf-0247, spice: 3, intimacy: 1, text: {hu: "Melyik költésed magyarázatát halogatnád a legtovább egy közös számla tulajdonostársának?", en: "Which expense would you put off explaining the longest to the co-owner of a shared account?"}}
+- {id: sf-0248, spice: 3, intimacy: 1, text: {hu: "Mi volt a legkellemetlenebb dolog, amit egy vendég észrevehetett a fürdőszobádban?", en: "What was the most unpleasant thing a guest might have noticed in your bathroom?"}}
+- {id: sf-0249, spice: 3, intimacy: 1, text: {hu: "Milyen kínos zaj árult már el egy csendes helyen, amikor legszívesebben láthatatlanná váltál volna?", en: "Which awkward noise gave you away in a quiet place when you wanted to turn invisible?"}}
+- {id: sf-0250, spice: 3, intimacy: 1, text: {hu: "Melyik régi keresésedet lenne a legkínosabb véletlenül kivetíteni egy családi ebéden?", en: "Which old search of yours would be most embarrassing to project by accident at a family lunch?"}}
+- {id: sf-0251, spice: 3, intimacy: 1, text: {hu: "Mi volt a legkínosabb dolog, amit egy utazáson a szállásadó vett észre utánad?", en: "What was the most embarrassing thing a host noticed about you on a trip?"}}
+- {id: sf-0252, spice: 3, intimacy: 1, text: {hu: "Milyen elhallgatott kellemetlenséged derülne ki a legkínosabban egy családi vacsorán?", en: "Which concealed awkwardness of yours would come out most painfully at a family dinner?"}}
+- {id: sf-0253, spice: 0, intimacy: 0, text: {hu: "Milyen apró feladatot szeretsz rögtön reggel elintézni?", en: "What small task do you like to get done first thing in the morning?"}}
+- {id: sf-0254, spice: 0, intimacy: 0, text: {hu: "Milyen vendégváró falatot választanál egy baráti összejövetelre?", en: "What welcome snack would you choose for a get-together with friends?"}}
+- {id: sf-0255, spice: 0, intimacy: 0, text: {hu: "Melyik hétköznapi szokásodat tartanád meg egy lakatlan szigeten is?", en: "Which everyday habit of yours would you keep even on a desert island?"}}
+- {id: sf-0256, spice: 0, intimacy: 0, text: {hu: "Milyen ártatlan helyzetben kevertél össze két embert?", en: "In what innocent situation did you mix up two people?"}}
+- {id: sf-0257, spice: 0, intimacy: 0, text: {hu: "Milyen ügyintézést bíznál szívesen egy varázslatos segítőre?", en: "What errand would you gladly hand over to a magical helper?"}}
+- {id: sf-0258, spice: 0, intimacy: 0, text: {hu: "Milyen feladatot végeznél szívesen közösen másokkal?", en: "What task would you gladly do together with others?"}}
+- {id: sf-0259, spice: 0, intimacy: 0, text: {hu: "Melyik régi tárgyadnak örülnél, ha újra megtalálnád?", en: "Which old belonging would you be glad to find again?"}}
+- {id: sf-0260, spice: 0, intimacy: 0, text: {hu: "Milyen helyet szeretnél egyszer a saját tempódban bejárni?", en: "What place would you like to explore one day at your own pace?"}}
+- {id: sf-0261, spice: 0, intimacy: 0, text: {hu: "Milyen közös étkezés maradt meg benned jó emlékként?", en: "Which shared meal stayed with you as a good memory?"}}
+- {id: sf-0262, spice: 0, intimacy: 0, text: {hu: "Milyen tárgyra gyűjtöttél sokáig, és örültél, amikor végre megvehetted?", en: "What object did you collect for a long time and were glad when you could finally buy it?"}}
+- {id: sf-0263, spice: 0, intimacy: 0, text: {hu: "Milyen digitális találmány könnyíti meg leginkább a napjaidat?", en: "Which digital invention makes your days easiest?"}}
+- {id: sf-0264, spice: 0, intimacy: 0, text: {hu: "Milyen közös helyiséget alakítanál ki egy barátokkal megosztott házban?", en: "What shared room would you set up in a house shared with friends?"}}
+- {id: sf-0265, spice: 0, intimacy: 0, text: {hu: "Milyen különleges helyen reggeliznél szívesen egy utazás során?", en: "At what special place would you like to have breakfast during a trip?"}}
+- {id: sf-0266, spice: 0, intimacy: 0, text: {hu: "Melyik ételt ennéd szívesen egy váratlan pikniken?", en: "Which food would you gladly eat at a sudden picnic?"}}
+- {id: sf-0267, spice: 0, intimacy: 0, text: {hu: "Milyen közlekedési eszközzel utaznál szívesen, amit még nem próbáltál?", en: "What means of transport would you like to travel on that you haven't tried?"}}
+- {id: sf-0268, spice: 0, intimacy: 0, text: {hu: "Milyen szabadtéri játékot szerettél régen?", en: "Which outdoor game did you love in the past?"}}
+- {id: sf-0269, spice: 0, intimacy: 0, text: {hu: "Milyen véleményed változott meg egy ételről, miután újra megkóstoltad?", en: "Which opinion of yours about a food changed after you tasted it again?"}}
+- {id: sf-0270, spice: 0, intimacy: 0, text: {hu: "Mit építenél először, ha egy napra bármilyen építőanyag a rendelkezésedre állna?", en: "What would you build first if any building material were available to you for a day?"}}
+- {id: sf-0271, spice: 1, intimacy: 1, text: {hu: "Milyen rendetlenséget rejtesz el leggyorsabban, ha váratlanul vendég érkezik?", en: "Which mess do you hide fastest when a guest arrives unexpectedly?"}}
+- {id: sf-0272, spice: 1, intimacy: 1, text: {hu: "Milyen táncmozdulatodat próbálnád letagadni, ha valaki felvette volna?", en: "Which dance move of yours would you deny if someone had filmed it?"}}
+- {id: sf-0273, spice: 1, intimacy: 1, text: {hu: "Melyik apró rossz szokásod tűnik fel neked is, amikor más csinálja?", en: "Which small bad habit do you also notice when someone else does it?"}}
+- {id: sf-0274, spice: 1, intimacy: 1, text: {hu: "Mi volt a legviccesebb alkalom, amikor valaki másnak válaszoltál véletlenül?", en: "What was the funniest time you answered someone else by mistake?"}}
+- {id: sf-0275, spice: 1, intimacy: 1, text: {hu: "Milyen egyszerű dolgot kerestél már hosszasan, miközben végig nálad volt?", en: "What simple thing did you search for a long time while it was with you all along?"}}
+- {id: sf-0276, spice: 1, intimacy: 1, text: {hu: "Milyen munkahelyi vagy iskolai alkalomra érkeztél már feltűnően rossz öltözékben?", en: "To what work or school occasion did you show up conspicuously wrongly dressed?"}}
+- {id: sf-0277, spice: 1, intimacy: 1, text: {hu: "Milyen régi képedet mutatnád meg csak komoly magyarázkodás után?", en: "Which old picture of yours would you show only after serious explaining?"}}
+- {id: sf-0278, spice: 1, intimacy: 1, text: {hu: "Melyik otthoni feladatnál szoktad azt remélni, hogy valaki más majd megcsinálja?", en: "For which household task do you usually hope someone else will do it?"}}
+- {id: sf-0279, spice: 1, intimacy: 1, text: {hu: "Milyen családi történetet mesélnek rólad újra és újra, pedig te már unnád?", en: "Which family story do they keep telling about you, though you're already tired of it?"}}
+- {id: sf-0280, spice: 1, intimacy: 1, text: {hu: "Milyen fölösleges holmit vettél meg azért, mert nagyon jó ötletnek tűnt a boltban?", en: "What unnecessary item did you buy because it seemed a really good idea in the shop?"}}
+- {id: sf-0281, spice: 1, intimacy: 1, text: {hu: "Milyen bejegyzésedet találtad később annyira kínosnak, hogy legszívesebben eltüntetted volna?", en: "Which of your posts did you later find so embarrassing that you'd have loved to delete it?"}}
+- {id: sf-0282, spice: 1, intimacy: 1, text: {hu: "Milyen ételen vesznél össze játékosan egy lakótárssal, ha megenné előled?", en: "Over which food would you playfully quarrel with a flatmate if they ate it before you?"}}
+- {id: sf-0283, spice: 1, intimacy: 1, text: {hu: "Milyen apró csomagolási hibádat vetted észre csak az utazás közepén?", en: "Which small packing mistake did you notice only in the middle of the trip?"}}
+- {id: sf-0284, spice: 1, intimacy: 1, text: {hu: "Mikor jöttél rá túl későn, hogy egész idő alatt ki volt gombolva valami rajtad?", en: "When did you realise too late that something on you had been undone the whole time?"}}
+- {id: sf-0285, spice: 1, intimacy: 1, text: {hu: "Milyen ételt próbáltál már megmenteni úgy, hogy végül még rosszabb lett?", en: "Which food have you tried to rescue only for it to turn out even worse?"}}
+- {id: sf-0286, spice: 1, intimacy: 1, text: {hu: "Milyen vicces kifogással próbálnád megmagyarázni, ha rossz megállóban szállnál le?", en: "With what funny excuse would you explain getting off at the wrong stop?"}}
+- {id: sf-0287, spice: 1, intimacy: 1, text: {hu: "Milyen gyerekkori szabályt szegtél meg úgy, hogy hamar lebuktál?", en: "Which childhood rule did you break and get caught quickly?"}}
+- {id: sf-0288, spice: 1, intimacy: 1, text: {hu: "Miről állítottad már, hogy szereted, csak hogy ne kelljen magyarázkodnod?", en: "What have you claimed to like just to avoid explaining yourself?"}}
+- {id: sf-0289, spice: 1, intimacy: 1, text: {hu: "Melyik népszerű ételről nem érted, hogy mások miért rajonganak érte?", en: "Which popular food do you not understand why others rave about?"}}
+- {id: sf-0290, spice: 1, intimacy: 1, text: {hu: "Milyen apró dicséretre vagy indokolatlanul büszke?", en: "What small praise are you unreasonably proud of?"}}
+- {id: sf-0291, spice: 1, intimacy: 1, text: {hu: "Mit próbálnál ki először, ha egy napra senki sem ismerne fel?", en: "What would you try first if nobody recognised you for a day?"}}
+- {id: sf-0292, spice: 1, intimacy: 1, text: {hu: "Milyen társasági játékban próbáltad már elterelni a figyelmet a rossz eredményedről?", en: "In which party game have you tried to distract from your poor result?"}}
+- {id: sf-0293, spice: 1, intimacy: 1, text: {hu: "Milyen kiejtési hibádon nevettél utólag a legjobban?", en: "Which pronunciation mistake of yours did you laugh at the most afterwards?"}}
+- {id: sf-0294, spice: 1, intimacy: 1, text: {hu: "Milyen furcsa dolgot csinálsz otthon, amikor biztos vagy benne, hogy senki sem lát?", en: "What strange thing do you do at home when you're sure nobody sees you?"}}
+- {id: sf-0295, spice: 2, intimacy: 1, text: {hu: "Milyen programra mentél már el fáradtan vagy másnaposan, amit inkább lemondtál volna?", en: "To what event did you go tired or hungover that you'd rather have cancelled?"}}
+- {id: sf-0296, spice: 2, intimacy: 1, text: {hu: "Milyen rossz kifogással próbáltál kibújni egy kellemetlen kötelezettség alól?", en: "With what poor excuse have you tried to wriggle out of an unpleasant obligation?"}}
+- {id: sf-0297, spice: 2, intimacy: 1, text: {hu: "Melyik számlát vagy előfizetést felejtetted el a legtovább lemondani?", en: "Which bill or subscription did you forget to cancel for the longest?"}}
+- {id: sf-0298, spice: 2, intimacy: 1, text: {hu: "Milyen munkahelyi helyzetben érezted úgy, hogy túl sokat mondtál magadról?", en: "In what work situation did you feel you had said too much about yourself?"}}
+- {id: sf-0299, spice: 2, intimacy: 1, text: {hu: "Milyen hibádat ismerted be csak akkor, amikor már nem lehetett tovább rejtegetni?", en: "Which mistake did you admit only when it could no longer be hidden?"}}
+- {id: sf-0300, spice: 2, intimacy: 1, text: {hu: "Milyen régi pénzügyi döntésedről mesélnél ma figyelmeztetésként?", en: "Which old financial decision would you tell about today as a warning?"}}
+- {id: sf-0301, spice: 2, intimacy: 1, text: {hu: "Milyen jövővel kapcsolatos elvárást érzel magadon, amit szívesen elengednél?", en: "What expectation about the future do you feel on you that you would gladly let go of?"}}
+- {id: sf-0302, spice: 2, intimacy: 1, text: {hu: "Milyen kellemetlen igazságot halogattál elmondani egy barátodnak?", en: "Which uncomfortable truth did you put off telling a friend?"}}
+- {id: sf-0303, spice: 2, intimacy: 1, text: {hu: "Mi volt az a vásárlás, amelynek az árát utólag kisebbítetted mások előtt?", en: "Which purchase did you later play down the price of in front of others?"}}
+- {id: sf-0304, spice: 2, intimacy: 1, text: {hu: "Milyen online félreértésből lett kellemetlen beszélgetésed?", en: "Which online misunderstanding turned into an awkward conversation for you?"}}
+- {id: sf-0305, spice: 2, intimacy: 1, text: {hu: "Milyen együttélési szokásodat lenne nehéz megvédened egy lakógyűlésen?", en: "Which living habit of yours would be hard to defend at a residents' meeting?"}}
+- {id: sf-0306, spice: 2, intimacy: 1, text: {hu: "Milyen utazási helyzetben fogtad vissza magad a legnehezebben, hogy ne panaszkodj?", en: "In what travel situation was it hardest to hold back from complaining?"}}
+- {id: sf-0307, spice: 2, intimacy: 1, text: {hu: "Milyen kényelmi kompromisszumot kötöttél már egy hosszú utazás alatt?", en: "What comfort compromise have you made during a long trip?"}}
+- {id: sf-0308, spice: 2, intimacy: 1, text: {hu: "Milyen ételt ettél meg úgy, hogy közben sejtetted, jobb lett volna kihagyni?", en: "Which food did you eat while suspecting you'd better have skipped it?"}}
+- {id: sf-0309, spice: 2, intimacy: 1, text: {hu: "Milyen közlekedési kellemetlenséget okozott már neked a kapkodás?", en: "What travel hassle has rushing already caused you?"}}
+- {id: sf-0310, spice: 2, intimacy: 1, text: {hu: "Milyen felnőttkori szégyenérzetről jöttél rá, hogy fölöslegesen cipelted?", en: "Which adult feeling of shame did you realise you'd carried needlessly?"}}
+- {id: sf-0311, spice: 2, intimacy: 1, text: {hu: "Milyen véleményedet hallgattad már el azért, hogy ne legyen vita egy családi eseményen?", en: "Which opinion have you kept quiet to avoid an argument at a family event?"}}
+- {id: sf-0312, spice: 2, intimacy: 1, text: {hu: "Mi az a helyzet, amelyben hajlamos vagy úgy tenni, mintha minden rendben lenne?", en: "In what situation do you tend to pretend everything is fine?"}}
+- {id: sf-0313, spice: 3, intimacy: 1, text: {hu: "Mi volt a legkínosabb helyzet, amikor egy liftben rekedtél idegenekkel?", en: "What was the most embarrassing situation when the lock didn't work in a lift with strangers?"}}
+- {id: sf-0314, spice: 3, intimacy: 1, text: {hu: "Milyen kínos történetet tudnak rólad a barátaid, amit egy családi ebéden nem szívesen hallanál vissza?", en: "Which embarrassing story do your friends know about you that you wouldn't want played back at a family lunch?"}}
+- {id: sf-0315, spice: 3, intimacy: 1, text: {hu: "Mi volt a legkínosabb helyzet, amikor rossz öltözékben találkoztál valakivel, akit le akartál nyűgözni?", en: "What was the most awkward situation when you met someone you wanted to impress while badly dressed?"}}
+- {id: sf-0316, spice: 3, intimacy: 1, text: {hu: "Melyik ruhadarabod hagyott már cserben a lehető legrosszabb pillanatban?", en: "Which item of clothing let you down at the worst possible moment?"}}
+- {id: sf-0317, spice: 3, intimacy: 1, text: {hu: "Milyen céges buli utáni üzenetet volt a legkínosabb másnap elolvasnod?", en: "Which message after a company party was the most embarrassing to read the next day?"}}
+- {id: sf-0318, spice: 3, intimacy: 1, text: {hu: "Mi volt a legkínosabb tárgy, amit váratlanul megtaláltak nálad?", en: "What was the most embarrassing item someone unexpectedly found on you?"}}
+- {id: sf-0319, spice: 3, intimacy: 1, text: {hu: "Milyen lámpalázat vagy zavart próbáltál már feltűnés nélkül túlélni egy fontos eseményen?", en: "What bout of nerves or confusion have you tried to survive without being noticed at an important event?"}}
+- {id: sf-0320, spice: 3, intimacy: 1, text: {hu: "Melyik el nem küldött üzenetedet lenne a legkínosabb, ha az érintett mégis elolvasná?", en: "Which unsent message of yours would be most embarrassing if the person concerned read it anyway?"}}
+- {id: sf-0321, spice: 3, intimacy: 1, text: {hu: "Milyen kínos felnőttkori szokásod derült ki véletlenül egy vendéged előtt?", en: "Which embarrassing adult habit of yours came out by accident in front of a guest?"}}
+- {id: sf-0322, spice: 3, intimacy: 1, text: {hu: "Melyik bulis beszélgetésed miatt kerültél valakit másnap zavarodban?", en: "Which party conversation made you avoid someone the next day in embarrassment?"}}
+- {id: sf-0323, spice: 3, intimacy: 1, text: {hu: "Milyen kínos dolgot hallhatott már ki valaki a szobádból, amiről azt hitted, csak te hallod?", en: "What embarrassing thing might someone have overheard from your room that you thought only you heard?"}}
+- {id: sf-0324, spice: 3, intimacy: 1, text: {hu: "Melyik titkolt felnőttkori baklövésedről lenne a legkínosabb családi körben beszámolni?", en: "Which hidden adult blunder would be most embarrassing to report in front of the family?"}}

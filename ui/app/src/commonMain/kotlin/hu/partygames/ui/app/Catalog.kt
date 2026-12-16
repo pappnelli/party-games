@@ -65,7 +65,10 @@ private fun questionGames(deck: (String) -> List<Card>) = listOf(
         ),
         mapOf(
             SpinnerRules.ROUNDS to Rounds,
-            SpinnerRules.RULE_LENGTH to RuleText(text("Szabályok hossza (kör)", "Rules last (rounds)")),
+            SpinnerRules.RULE_LENGTH to RuleText(
+                text("Szabályok hossza (kör)", "Rules last (rounds)"),
+                mapOf(SpinnerRules.UNTIL_NEXT to text("a következő szabályig", "until the next rule")),
+            ),
         ),
     ) { SpinnerScreen(it) },
     GameEntry(
@@ -94,7 +97,7 @@ private fun questionGames(deck: (String) -> List<Card>) = listOf(
         TruthOrDare(deck("truth-or-dare")),
         GameFamily.QUESTIONS,
         text("Felelsz vagy mersz", "Truth or Dare"),
-        text("A klasszikus, a beállított pikantériával.", "The classic, as spicy as you set it."),
+        text("A klasszikus, a beállított vadsággal.", "The classic, as wild as you set it."),
         mapOf(TruthOrDareRules.ROUNDS to TurnsEach),
     ) { TruthOrDareScreen(it) },
     GameEntry(

@@ -39,3 +39,411 @@
 - {id: board-0038, spice: 0, intimacy: 0, text: {hu: "Csukott szemmel rajzolj egy disznót!", en: "Draw a pig with your eyes closed!"}}
 - {id: board-0039, spice: 0, intimacy: 0, text: {hu: "Mondd el visszafelé a saját nevedet!", en: "Say your own name backwards!"}}
 - {id: board-0040, spice: 0, intimacy: 0, text: {hu: "Mesélj el egy dolgot, amire gyerekként nagyon büszke voltál!", en: "Tell something you were very proud of as a child!"}}
+- {id: board-0041, spice: 0, intimacy: 0, text: {hu: "Mutasd be némafilmként, hogy eltört alattad egy szék!", en: "Act out, silent-film style, a chair breaking under you!"}}
+- {id: board-0042, spice: 0, intimacy: 0, text: {hu: "Köszönj mindenkinek úgy, mintha rég nem látott híresség lenne!", en: "Greet everyone as if they were a celebrity you haven't seen for ages!"}}
+- {id: board-0043, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki titokban megpróbál kinyitni egy zajos zacskót!", en: "Play someone secretly trying to open a noisy packet!"}}
+- {id: board-0044, spice: 0, intimacy: 0, text: {hu: "Reklámozz egy zoknit úgy, mintha luxustermék lenne!", en: "Advertise a sock as if it were a luxury product!"}}
+- {id: board-0045, spice: 0, intimacy: 0, text: {hu: "Mutasd meg, hogyan táncolnál, ha ragadna a padló!", en: "Show how you would dance if the floor were sticky!"}}
+- {id: board-0046, spice: 0, intimacy: 0, text: {hu: "Beszélj fél percig úgy, mintha egy természetfilmet narrálnál a társaságról!", en: "Narrate the group like a nature documentary for half a minute!"}}
+- {id: board-0047, spice: 0, intimacy: 0, text: {hu: "Adj címet annak a filmnek, amelyik erről az estéről készülne!", en: "Give a title to the film that would be made about tonight!"}}
+- {id: board-0048, spice: 0, intimacy: 0, text: {hu: "Mutass be egy győzelmi táncot egy apró sikerhez!", en: "Do a victory dance for a tiny success!"}}
+- {id: board-0049, spice: 0, intimacy: 0, text: {hu: "Játssz el egy telefonhívást, amelyben a vonal másik végén egy kacsa van!", en: "Act out a phone call with a duck on the other end!"}}
+- {id: board-0050, spice: 0, intimacy: 0, text: {hu: "Magyarázd el a bal oldali szomszédodnak, mi az a születésnapi torta, mintha földönkívüli lenne!", en: "Explain a birthday cake to the person on your left as if they were an alien!"}}
+- {id: board-0051, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan keresel valamit, ami végig a kezedben van!", en: "Show how you search for something that is in your hand all along!"}}
+- {id: board-0052, spice: 0, intimacy: 0, text: {hu: "Találj ki új nevet a kanapénak!", en: "Invent a new name for the sofa!"}}
+- {id: board-0053, spice: 0, intimacy: 0, text: {hu: "Mondj három szót, amely egy nagyon furcsa étterem neve lehetne!", en: "Say three words that could be the name of a very strange restaurant!"}}
+- {id: board-0054, spice: 0, intimacy: 0, text: {hu: "Játssz el egy macskát, amelyik éppen rossz hírt kapott!", en: "Play a cat that has just had bad news!"}}
+- {id: board-0055, spice: 0, intimacy: 0, text: {hu: "Gratulálj magadnak ünnepélyesen azért, hogy ideértél!", en: "Solemnly congratulate yourself on having made it here!"}}
+- {id: board-0056, spice: 0, intimacy: 0, text: {hu: "Mutasd be a legdrámaibb reakciódat egy elfogyott kedvenc nassolnivalóra!", en: "Show your most dramatic reaction to your favourite snack running out!"}}
+- {id: board-0057, spice: 0, intimacy: 0, text: {hu: "Találj ki egy teljesen haszontalan szuperképességet!", en: "Invent a completely useless superpower!"}}
+- {id: board-0058, spice: 0, intimacy: 0, text: {hu: "Tarts tíz másodperces motivációs beszédet egy álmos párnának!", en: "Give a ten-second pep talk to a sleepy pillow!"}}
+- {id: board-0059, spice: 0, intimacy: 0, text: {hu: "Játssz el egy robotot, amelyik most tanul nevetni!", en: "Play a robot that is just learning to laugh!"}}
+- {id: board-0060, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan sétálna egy nagyon magabiztos pingvin!", en: "Show how a very confident penguin would walk!"}}
+- {id: board-0061, spice: 0, intimacy: 0, text: {hu: "Mondj kifogást a veled szemben ülőnek, miért késtél el a születésnapjáról!", en: "Give the person opposite you an excuse for missing their birthday!"}}
+- {id: board-0062, spice: 0, intimacy: 0, text: {hu: "Adj díjat a szobában lévő egyik tárgynak, és mondd el, miért érdemli meg!", en: "Give an award to an object in the room and say why it deserves it!"}}
+- {id: board-0063, spice: 0, intimacy: 0, text: {hu: "Mutasd be az arcoddal, milyen az, amikor túl forró az első korty tea!", en: "Show with your face what it's like when the first sip of tea is too hot!"}}
+- {id: board-0064, spice: 0, intimacy: 0, text: {hu: "Játssz el egy szakácsot, aki megkóstolta a saját, borzalmas főztjét!", en: "Play a cook who has just tasted their own dreadful cooking!"}}
+- {id: board-0065, spice: 0, intimacy: 0, text: {hu: "Találj ki szabályt egy új sporthoz, amelyet zoknival játszanak!", en: "Make up a rule for a new sport played with a sock!"}}
+- {id: board-0066, spice: 0, intimacy: 0, text: {hu: "Készíts élő szobrot „hétfő reggel” címmel!", en: "Make a living statue called “Monday morning”!"}}
+- {id: board-0067, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan próbálnál észrevétlenül elhagyni egy unalmas megbeszélést!", en: "Show how you would try to slip out of a boring meeting unnoticed!"}}
+- {id: board-0068, spice: 0, intimacy: 0, text: {hu: "Kérj bocsánatot egy széktől, amiért egész este ráültél!", en: "Apologise to a chair for sitting on it all evening!"}}
+- {id: board-0069, spice: 0, intimacy: 0, text: {hu: "Mondj ünnepélyes beszédet az utolsó falatnak az asztalon!", en: "Give a solemn speech to the last bite on the table!"}}
+- {id: board-0070, spice: 0, intimacy: 0, text: {hu: "Játssz el egy kutyát, amelyik meghallotta a jutalomfalatos zacskót!", en: "Play a dog that has just heard the treat bag!"}}
+- {id: board-0071, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan reagálnál, ha megszólalna a cipőd!", en: "Show how you would react if your shoe started talking!"}}
+- {id: board-0072, spice: 0, intimacy: 0, text: {hu: "Találj ki egy új ünnepnapot, és nevezd el!", en: "Invent a new holiday and name it!"}}
+- {id: board-0073, spice: 0, intimacy: 0, text: {hu: "Mutasd meg, milyen arccal olvasol egy túl hosszú étlapot!", en: "Show the face you make reading a menu that is far too long!"}}
+- {id: board-0074, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki először lát esernyőt!", en: "Play someone seeing an umbrella for the first time!"}}
+- {id: board-0075, spice: 0, intimacy: 0, text: {hu: "Adj napozási tanácsot a társaság legsápadtabb tárgyának!", en: "Give sunbathing advice to the palest object in the room!"}}
+- {id: board-0076, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan örülnél egy teljesen átlagos ajándéknak eltúlzottan!", en: "Show how you would be far too delighted by a perfectly ordinary present!"}}
+- {id: board-0077, spice: 0, intimacy: 0, text: {hu: "Találj ki egy reklámszlogent a víznek!", en: "Invent an advertising slogan for water!"}}
+- {id: board-0078, spice: 0, intimacy: 0, text: {hu: "Tarts rövid sajtótájékoztatót arról, hogy elfogyott a nasi!", en: "Hold a short press conference about the snacks running out!"}}
+- {id: board-0079, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan lépnél be, ha te lennél a buli titkos díszvendége!", en: "Show how you would walk in if you were the party's secret guest of honour!"}}
+- {id: board-0080, spice: 0, intimacy: 0, text: {hu: "Adj a jobb oldali szomszédodnak versenyló-nevet egy konyhai eszközről!", en: "Give the person on your right a racehorse name based on a kitchen tool!"}}
+- {id: board-0081, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki nem érti, hogy elnémította magát videóhívásban!", en: "Play someone who doesn't realise they are muted on a video call!"}}
+- {id: board-0082, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot úgy, mintha rendkívül izgalmas titok lenne!", en: "Say a sentence as if it were a thrilling secret!"}}
+- {id: board-0083, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan küzdesz meg egy makacs befőttesüveggel!", en: "Show how you battle a stubborn jam jar!"}}
+- {id: board-0084, spice: 0, intimacy: 0, text: {hu: "Találj ki egy különleges, de teljesen ártalmatlan házirendet!", en: "Invent a special but totally harmless house rule!"}}
+- {id: board-0085, spice: 0, intimacy: 0, text: {hu: "Tarts idegenvezetést a szobában: mutass be három tárgyat!", en: "Give a guided tour of the room and present three objects!"}}
+- {id: board-0086, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan reagálnál, ha taps fogadna minden ásításod után!", en: "Show how you would react if every yawn of yours got applause!"}}
+- {id: board-0087, spice: 0, intimacy: 0, text: {hu: "Adj rockzenekarnevet a társaságnak egy szemed elé kerülő tárgyról!", en: "Name the group as a rock band after the first object you see!"}}
+- {id: board-0088, spice: 0, intimacy: 0, text: {hu: "Utánozd egy nyomtató hangját, amelyiknek rossz napja van!", en: "Imitate the sound of a printer having a bad day!"}}
+- {id: board-0089, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki próbál elegánsan felvenni egy leesett aprópénzt!", en: "Play someone trying to pick up a dropped coin elegantly!"}}
+- {id: board-0090, spice: 1, intimacy: 1, text: {hu: "Mutasd be a legrosszabb flörtölős mosolyodat!", en: "Show your worst flirty smile!"}}
+- {id: board-0091, spice: 1, intimacy: 1, text: {hu: "Mondj egy szándékosan rossz csajozós vagy pasizós szöveget!", en: "Say a deliberately bad pick-up line!"}}
+- {id: board-0092, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki véletlenül rossz személynek küldött szívecskét!", en: "Play someone who has sent a heart to the wrong person by mistake!"}}
+- {id: board-0093, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan igazítanád meg magad egy váratlan csók előtt!", en: "Show how you would tidy yourself up before an unexpected kiss!"}}
+- {id: board-0094, spice: 1, intimacy: 1, text: {hu: "Találj ki egy kínosan őszinte bemutatkozó mondatot egy társkeresőre!", en: "Invent a painfully honest opening line for a dating profile!"}}
+- {id: board-0095, spice: 1, intimacy: 1, text: {hu: "Mondj egy udvarias mondatot, amivel lezárnál egy kellemetlen flörtöt!", en: "Say a polite sentence to end an unwelcome flirt!"}}
+- {id: board-0096, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálnál, ha valaki rád kacsintana, de nem tudnád, neked szólt-e!", en: "Show how you would react if someone winked and you weren't sure it was at you!"}}
+- {id: board-0097, spice: 1, intimacy: 1, text: {hu: "Reklámozd egy mondatban a bal oldali szomszédodat mint randipartnert!", en: "Advertise the person on your left as a date in one sentence!"}}
+- {id: board-0098, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki meglátja, hogy a kiszemeltje is megérkezett!", en: "Play someone who sees that their crush has just arrived!"}}
+- {id: board-0099, spice: 1, intimacy: 1, text: {hu: "Mondj egy ártatlan bókot, amelyet egy növénynek adnál!", en: "Give an innocent compliment you would give to a plant!"}}
+- {id: board-0100, spice: 1, intimacy: 1, text: {hu: "Mutasd be a legügyetlenebb romantikus filmbe illő meghajlást!", en: "Perform the clumsiest bow ever seen in a romantic film!"}}
+- {id: board-0101, spice: 1, intimacy: 1, text: {hu: "Találj ki egy rossz nevet egy randevúzós műsornak!", en: "Invent a bad name for a dating show!"}}
+- {id: board-0102, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki egyszerre próbál lazának és vonzónak tűnni!", en: "Play someone trying to look relaxed and attractive at the same time!"}}
+- {id: board-0103, spice: 1, intimacy: 1, text: {hu: "Mondj egy mondatot, amivel egy első randi biztosan furcsán kezdődne!", en: "Say a sentence that would surely start a first date strangely!"}}
+- {id: board-0104, spice: 1, intimacy: 1, text: {hu: "Mutasd be, milyen arcot vágnál, ha véletlenül belájkolnál egy régi fotót!", en: "Show the face you would make after accidentally liking an old photo!"}}
+- {id: board-0105, spice: 1, intimacy: 1, text: {hu: "Találj ki egy bókot, amely egy pizzának romantikusan hangzana!", en: "Invent a compliment that would sound romantic to a pizza!"}}
+- {id: board-0106, spice: 1, intimacy: 1, text: {hu: "Dobj puszit a társaságnak, mint filmsztár a rajongóinak!", en: "Blow a kiss to the group like a film star to their fans!"}}
+- {id: board-0107, spice: 1, intimacy: 1, text: {hu: "Mondj egy kifogást arra, miért gyakorolsz kacsintást a tükör előtt!", en: "Give an excuse for practising winks in front of the mirror!"}}
+- {id: board-0108, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan menekülnél meg elegánsan egy félresikerült öleléstől!", en: "Show how you would elegantly escape a hug gone wrong!"}}
+- {id: board-0109, spice: 1, intimacy: 1, text: {hu: "Találj ki egy randiprogramot, amely elsőre romantikusnak hangzik, de valójában unalmas!", en: "Invent a date plan that sounds romantic at first but is actually boring!"}}
+- {id: board-0110, spice: 1, intimacy: 1, text: {hu: "Mondj túlzó szerelmi vallomást egy ételnek vagy italnak az asztalon!", en: "Make an over-the-top declaration of love to a food or drink on the table!"}}
+- {id: board-0111, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki csókra számít, de csak egy pacsit kap!", en: "Play someone expecting a kiss who only gets a high five!"}}
+- {id: board-0112, spice: 1, intimacy: 1, text: {hu: "Mutasd be a legdrámaibb reakciódat egy félreérthető üzenetre!", en: "Show your most dramatic reaction to an ambiguous message!"}}
+- {id: board-0113, spice: 1, intimacy: 1, text: {hu: "Találj ki egy címet egy kínosan romantikus filmhez!", en: "Invent a title for a cringeworthy romantic film!"}}
+- {id: board-0114, spice: 1, intimacy: 1, text: {hu: "Mondj egy mondatot, amivel viccesen bókolnál egy tükörképednek!", en: "Say a sentence that pays your reflection a funny compliment!"}}
+- {id: board-0115, spice: 2, intimacy: 1, text: {hu: "Találj ki egy kifogást arra, miért maradtál éjszakára a randipartnerednél!", en: "Invent an excuse for why you stayed the night at your date's place!"}}
+- {id: board-0116, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki reggel rájön, hogy rossz oldalra vette fel a pólóját!", en: "Play someone who realises in the morning that their T-shirt is inside out!"}}
+- {id: board-0117, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amely félreérthetően hangzana egy hálószobában!", en: "Say a sentence that would sound suggestive in a bedroom!"}}
+- {id: board-0118, spice: 2, intimacy: 1, text: {hu: "Mutasd be az arcoddal, amikor egy randi váratlanul meghosszabbodik másnap reggelig!", en: "Show your face when a date unexpectedly lasts until the next morning!"}}
+- {id: board-0119, spice: 2, intimacy: 1, text: {hu: "Találj ki egy diszkrét üzenetet, amivel áthívnád a randipartneredet!", en: "Invent a discreet message to invite your date over!"}}
+- {id: board-0120, spice: 2, intimacy: 1, text: {hu: "Adj a bal oldali szomszédodnak vicces nevet, ahogy egy exét mentenéd el a telefonodban!", en: "Give the person on your left a funny contact name, the kind you'd save an ex under!"}}
+- {id: board-0121, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki egy randi után lábujjhegyen keresi a zokniját!", en: "Play someone tiptoeing around looking for a sock after a date!"}}
+- {id: board-0122, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amivel finoman jeleznéd, hogy szívesen folytatnád a randit kettesben!", en: "Say a sentence that subtly hints you would like to continue the date alone together!"}}
+- {id: board-0123, spice: 2, intimacy: 1, text: {hu: "Találj ki egy kínos tárgyat, amit valaki az éjjeliszekrényében tarthat!", en: "Invent an embarrassing thing someone might keep in their bedside drawer!"}}
+- {id: board-0124, spice: 2, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálnál, ha egy exed váratlanul belépne egy randin!", en: "Show how you would react if your ex walked in during a date!"}}
+- {id: board-0125, spice: 2, intimacy: 1, text: {hu: "Adj címet egy romantikus filmnek, amelyben senki sem akar hazamenni!", en: "Give a title to a romantic film in which nobody wants to go home!"}}
+- {id: board-0126, spice: 2, intimacy: 1, text: {hu: "Mondj furcsa, de ártatlan szabályt arra, hogyan aludna egy szobában ez a társaság!", en: "State a weird but innocent rule for how this group would share a bedroom!"}}
+- {id: board-0127, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki próbálja megfejteni, hogy a „gyere fel egy teára” valóban teát jelent-e!", en: "Play someone trying to work out whether “come up for tea” really means tea!"}}
+- {id: board-0128, spice: 2, intimacy: 1, text: {hu: "Találj ki egy vicces választ arra, hogy „Nálad vagy nálam?”.", en: "Invent a funny answer to “Your place or mine?”"}}
+- {id: board-0129, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amivel egy romantikus este váratlanul komikussá válhat!", en: "Say a sentence that could make a romantic evening suddenly comical!"}}
+- {id: board-0130, spice: 2, intimacy: 1, text: {hu: "Mutasd be az arcoddal, amikor egy régi randi képe váratlanul felugrik a telefonodon!", en: "Show your face when a photo from an old date suddenly pops up on your phone!"}}
+- {id: board-0131, spice: 2, intimacy: 1, text: {hu: "Találj ki egy kétértelmű nevet egy hálószobai hangulatvilágításnak!", en: "Invent a suggestive name for bedroom mood lighting!"}}
+- {id: board-0132, spice: 2, intimacy: 1, text: {hu: "Mondj egy udvarias mondatot, amivel jeleznéd, hogy ma este inkább hazamennél!", en: "Say a polite sentence showing you would rather go home tonight!"}}
+- {id: board-0133, spice: 3, intimacy: 1, text: {hu: "Találj ki egy vicces reklámszlogent egy óvszernek!", en: "Invent a funny advertising slogan for a condom!"}}
+- {id: board-0134, spice: 3, intimacy: 1, text: {hu: "Mondj egy kedves, egyértelmű mondatot, amivel rákérdeznél partnered szexuális beleegyezésére!", en: "Say a kind, clear sentence asking for your partner's sexual consent!"}}
+- {id: board-0135, spice: 3, intimacy: 1, text: {hu: "Adj címet egy képzeletbeli használati útmutatónak egy vibrátorhoz!", en: "Give a title to an imaginary instruction manual for a vibrator!"}}
+- {id: board-0136, spice: 3, intimacy: 1, text: {hu: "Mondj egy humoros mondatot, amivel szex közben szünetet kérnél!", en: "Say a humorous sentence to ask for a break during sex!"}}
+- {id: board-0137, spice: 3, intimacy: 1, text: {hu: "Játssz el egy embert, aki a szex közepén meghallja, hogy csörög a telefonja!", en: "Play someone who hears their phone ringing in the middle of sex!"}}
+- {id: board-0138, spice: 3, intimacy: 1, text: {hu: "Találj ki egy rossz reklámszöveget egy síkosítóhoz!", en: "Invent a bad advertisement for lube!"}}
+- {id: board-0139, spice: 3, intimacy: 1, text: {hu: "Mondj egy kedves mondatot, amivel jeleznéd, hogy egy szexuális ötlethez nincs kedved!", en: "Say a kind sentence showing you aren't in the mood for a sexual idea!"}}
+- {id: board-0140, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan próbálnál kinyitni egy ajtót, amelyet a másik irányba kell tolni!", en: "Show how you would try to open a door that opens the other way!"}}
+- {id: board-0141, spice: 0, intimacy: 0, text: {hu: "Köszönj el egy bútortól a szobában úgy, mintha hosszú útra indulnál!", en: "Say farewell to a piece of furniture as if leaving on a long journey!"}}
+- {id: board-0142, spice: 0, intimacy: 0, text: {hu: "Találj ki egy teljesen értelmetlen munkakört!", en: "Invent a completely meaningless job!"}}
+- {id: board-0143, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki próbál feltűnés nélkül elkapni egy szúnyogot!", en: "Play someone trying to catch a mosquito discreetly!"}}
+- {id: board-0144, spice: 0, intimacy: 0, text: {hu: "Tegyél a fejedre valamit koronának, és indokold meg, miért jár neked!", en: "Crown yourself with any object and explain why you deserve it!"}}
+- {id: board-0145, spice: 0, intimacy: 0, text: {hu: "Mutasd meg, hogyan nézne ki a táncparketten egy álmos medve!", en: "Show what a sleepy bear would look like on the dance floor!"}}
+- {id: board-0146, spice: 0, intimacy: 0, text: {hu: "Tarts rövid beszédet egy elveszett hajguminak!", en: "Give a short speech for a lost hair band!"}}
+- {id: board-0147, spice: 0, intimacy: 0, text: {hu: "Utánozd egy porszívó hangját, amelyik valami finomat látott!", en: "Imitate a vacuum cleaner that has spotted something tasty!"}}
+- {id: board-0148, spice: 0, intimacy: 0, text: {hu: "Találj ki nevet egy ételnek, amelyet senki sem merne megkóstolni!", en: "Name a dish that nobody would dare to taste!"}}
+- {id: board-0149, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki a legjobb falat előtt véletlenül leejti a villáját!", en: "Play someone who drops their fork just before the best bite!"}}
+- {id: board-0150, spice: 0, intimacy: 0, text: {hu: "Mutasd be az arcoddal, milyen, amikor valaki azt mondja: „Meséltem már?”", en: "Show your face when someone says, “Have I told you this already?”"}}
+- {id: board-0151, spice: 0, intimacy: 0, text: {hu: "Adj hangot egy képzeletbeli liftnek, amelyik túl sokat beszél!", en: "Give a voice to an imaginary lift that talks too much!"}}
+- {id: board-0152, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot úgy, mintha egy királyi rendeletet hirdetnél ki!", en: "Say a sentence as if you were proclaiming a royal decree!"}}
+- {id: board-0153, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan próbálnál méltósággal járni túl nagy cipőben!", en: "Show how you would try to walk with dignity in oversized shoes!"}}
+- {id: board-0154, spice: 0, intimacy: 0, text: {hu: "Találj ki egy új ízesítésű fagylaltot, amely meglepően rosszul hangzik!", en: "Invent a new ice cream flavour that sounds surprisingly bad!"}}
+- {id: board-0155, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki épp rájött, hogy rossz ünnepre öltözött fel!", en: "Play someone who has just realised they dressed for the wrong celebration!"}}
+- {id: board-0156, spice: 0, intimacy: 0, text: {hu: "Mondj bókot annak a tárgynak, amit a jobb oldali szomszédod mutat!", en: "Pay a compliment to whatever object the person on your right points at!"}}
+- {id: board-0157, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan fényképeznél le valamit, ami állandóan kimozdul a képből!", en: "Show how you would photograph something that keeps moving out of the frame!"}}
+- {id: board-0158, spice: 0, intimacy: 0, text: {hu: "Találj ki egy címet egy filmnek, amely egy eltűnt távirányítóról szól!", en: "Invent a title for a film about a missing remote!"}}
+- {id: board-0159, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki megpróbálja kitalálni, honnan szól egy furcsa zaj!", en: "Play someone trying to work out where a strange noise is coming from!"}}
+- {id: board-0160, spice: 0, intimacy: 0, text: {hu: "Jelentsd be ünnepélyesen, hogy ideje leülni!", en: "Solemnly announce that it is time to sit down!"}}
+- {id: board-0161, spice: 0, intimacy: 0, text: {hu: "Vigyél körbe egy teli poharat vizet úgy, hogy ne löttyenjen ki!", en: "Carry a full glass of water on a lap without spilling it!"}}
+- {id: board-0162, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot, amelyet egy sértődött kenyérpirító mondana!", en: "Say a sentence an offended toaster would say!"}}
+- {id: board-0163, spice: 0, intimacy: 0, text: {hu: "Mutasd be a legkisebb lehetséges győzelmi ünneplést!", en: "Show the smallest possible victory celebration!"}}
+- {id: board-0164, spice: 0, intimacy: 0, text: {hu: "Találj ki egy furcsa nevet egy társasháznak!", en: "Invent a strange name for a block of flats!"}}
+- {id: board-0165, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki először próbál forgószéken ülni!", en: "Play someone trying a swivel chair for the first time!"}}
+- {id: board-0166, spice: 0, intimacy: 0, text: {hu: "Mondj szerencsesütibe illő jóslatot a veled szemben ülőnek!", en: "Give the person opposite you a fortune-cookie prediction!"}}
+- {id: board-0167, spice: 0, intimacy: 0, text: {hu: "Mutasd meg, hogyan próbálnál titokban ásítani egy fontos beszéd alatt!", en: "Show how you would try to yawn secretly during an important speech!"}}
+- {id: board-0168, spice: 0, intimacy: 0, text: {hu: "Találj ki egy új hangot, amellyel egy ajtócsengő fogadhatná a vendégeket!", en: "Invent a new sound a doorbell could greet guests with!"}}
+- {id: board-0169, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki felismeri, hogy egész nap fordítva volt rajta a pulóver!", en: "Play someone who realises they have worn their jumper back to front all day!"}}
+- {id: board-0170, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan ülne le egy rendkívül elegáns dinoszaurusz!", en: "Show how an extremely elegant dinosaur would sit down!"}}
+- {id: board-0171, spice: 0, intimacy: 0, text: {hu: "Adj nevet egy képzeletbeli hajónak, amely mindig elkésik!", en: "Name an imaginary ship that is always late!"}}
+- {id: board-0172, spice: 0, intimacy: 0, text: {hu: "Mondj köszönetet egy lámpának a kitartó munkájáért!", en: "Thank a lamp for its tireless work!"}}
+- {id: board-0173, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki túl nehéznek tetteti egy üres bőrönd felemelését!", en: "Play someone pretending an empty suitcase is very heavy!"}}
+- {id: board-0174, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan örül egy robot egy szabadnapnak!", en: "Show how a robot celebrates a day off!"}}
+- {id: board-0175, spice: 0, intimacy: 0, text: {hu: "Találj ki egy címet egy álmos nyomozóról szóló könyvhöz!", en: "Invent a title for a book about a sleepy detective!"}}
+- {id: board-0176, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot úgy, mintha egy sportközvetítés döntő pillanatát látnád!", en: "Say a sentence as if watching the decisive moment of a sports broadcast!"}}
+- {id: board-0177, spice: 0, intimacy: 0, text: {hu: "Utánozd, hogyan bogozná ki a bal oldali szomszédod az összegabalyodott fülhallgatóját!", en: "Imitate the person on your left untangling their headphones!"}}
+- {id: board-0178, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan reagálna egy szigorú tanár egy táncoló szendvicsre!", en: "Show how a strict teacher would react to a dancing sandwich!"}}
+- {id: board-0179, spice: 0, intimacy: 0, text: {hu: "Mondj ünnepi köszöntőt arról, ami éppen az asztalon van!", en: "Give a festive toast to whatever is on the table!"}}
+- {id: board-0180, spice: 0, intimacy: 0, text: {hu: "Utánozd, milyen hangot adna egy nevető vízforraló!", en: "Imitate the sound of a laughing kettle!"}}
+- {id: board-0181, spice: 0, intimacy: 0, text: {hu: "Mondj egy indokot, amiért egy kalap lehetne polgármester!", en: "Give a reason why a hat could be mayor!"}}
+- {id: board-0182, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki próbál egyszerre több apró tárgyat egyensúlyozni!", en: "Play someone trying to balance several small objects at once!"}}
+- {id: board-0183, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan tüsszentene egy nagyon udvarias óriás!", en: "Show how a very polite giant would sneeze!"}}
+- {id: board-0184, spice: 0, intimacy: 0, text: {hu: "Találj ki egy teljesen felesleges gombot egy kabátra!", en: "Invent a completely unnecessary button for a coat!"}}
+- {id: board-0185, spice: 0, intimacy: 0, text: {hu: "Mondj egy rövid panaszt egy felhő nevében!", en: "Make a short complaint on behalf of a cloud!"}}
+- {id: board-0186, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki véletlenül egy üres pohárral akar koccintani!", en: "Play someone trying to clink an empty glass!"}}
+- {id: board-0187, spice: 0, intimacy: 0, text: {hu: "Keresd meg és mutasd be a szoba legrejtélyesebb tárgyát!", en: "Find and present the most mysterious object in the room!"}}
+- {id: board-0188, spice: 0, intimacy: 0, text: {hu: "Nyiss boltot a zsebed vagy a táskád tartalmából, és adj el valamit valakinek!", en: "Open a shop with what's in your pockets or bag and sell someone something!"}}
+- {id: board-0189, spice: 0, intimacy: 0, text: {hu: "Tarts bemutatót egy képzeletbeli találmányról, amely megfordítja a párnát!", en: "Demonstrate an imaginary invention that flips the pillow!"}}
+- {id: board-0190, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki egy bók hallatán elfelejti, mit akart mondani!", en: "Play someone who forgets what they were saying after a compliment!"}}
+- {id: board-0191, spice: 1, intimacy: 1, text: {hu: "Mondj egy szándékosan túl hivatalos meghívást egy randira!", en: "Give a far too formal invitation to a date!"}}
+- {id: board-0192, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan próbálnál lazán támaszkodni, ha nincs a közeledben fal!", en: "Show how you would try to lean casually with no wall nearby!"}}
+- {id: board-0193, spice: 1, intimacy: 1, text: {hu: "Találj ki egy nevet egy parfümnek, amely egy kínos első randit idéz!", en: "Name a perfume inspired by an awkward first date!"}}
+- {id: board-0194, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki hirtelen rájön, hogy étel maradt a foga között egy randin!", en: "Play someone who suddenly realises there is food in their teeth on a date!"}}
+- {id: board-0195, spice: 1, intimacy: 1, text: {hu: "Mondj egy vicces választ arra, hogy „Milyen nálad a tökéletes első csók?”.", en: "Give a funny answer to “What is your perfect first kiss like?”"}}
+- {id: board-0196, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálnál, ha valaki egyszerre integetne és puszit dobna feléd!", en: "Show how you would react if someone waved and blew you a kiss at once!"}}
+- {id: board-0197, spice: 1, intimacy: 1, text: {hu: "Találj ki egy romantikusnak szánt, de furcsán hangzó becenevet!", en: "Invent a pet name meant to be romantic that sounds strange!"}}
+- {id: board-0198, spice: 1, intimacy: 1, text: {hu: "Utasítsd vissza kedvesen a bal oldali szomszédod randimeghívását!", en: "Kindly turn down a date invitation from the person on your left!"}}
+- {id: board-0199, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki próbálja eldönteni, hogy öleléssel vagy kézfogással köszönjön!", en: "Play someone trying to decide whether to hug or shake hands!"}}
+- {id: board-0200, spice: 1, intimacy: 1, text: {hu: "Találj ki egy furcsa címet egy csókolózós jelenethez!", en: "Invent an odd title for a kissing scene!"}}
+- {id: board-0201, spice: 1, intimacy: 1, text: {hu: "Mondj ártatlanul flörtölő mondatot egy pohárnak úgy, hogy valaki hallja!", en: "Say an innocently flirty line to a glass, loud enough for someone to hear!"}}
+- {id: board-0202, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki észreveszi, hogy a kiszemeltje hallotta az előző mondatát!", en: "Play someone who notices their crush heard the last thing they said!"}}
+- {id: board-0203, spice: 1, intimacy: 1, text: {hu: "Igazítsd meg a hajad, mintha romantikus jelenet jönne a veled szemben ülővel!", en: "Fix your hair as if a romantic scene with the person opposite you were about to start!"}}
+- {id: board-0204, spice: 1, intimacy: 1, text: {hu: "Találj ki egy kínos kérdést, amelyet egy túl kíváncsi rokon feltenne egy új randipartnernek!", en: "Invent an awkward question a nosy relative would ask a new date!"}}
+- {id: board-0205, spice: 1, intimacy: 1, text: {hu: "Mondj egy romantikusnak induló mondatot, amely váratlanul a mosogatásról szól!", en: "Say a sentence that starts romantically and is suddenly about washing up!"}}
+- {id: board-0206, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki véletlenül a saját tükörképére mosolyog rá!", en: "Play someone who accidentally smiles at their own reflection!"}}
+- {id: board-0207, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan néznél valakire egy eltúlzott romantikus filmjelenetben!", en: "Show how you would gaze at someone in an over-the-top romantic film scene!"}}
+- {id: board-0208, spice: 1, intimacy: 1, text: {hu: "Találj ki egy nevet egy társkereső alkalmazásnak, ahol mindenki csak a kedvenc nassolnivalójáról beszél!", en: "Name a dating app where everyone only talks about their favourite snack!"}}
+- {id: board-0209, spice: 1, intimacy: 1, text: {hu: "Mondj egy vicces indokot, amiért valaki elpirulhat egy pékségben!", en: "Give a funny reason why someone might blush in a bakery!"}}
+- {id: board-0210, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki túlságosan sokáig keresi a megfelelő szívecskés emojit!", en: "Play someone spending far too long choosing the right heart emoji!"}}
+- {id: board-0211, spice: 1, intimacy: 1, text: {hu: "Találj ki egy elegáns elnevezést egy nagyon ügyetlen csókhoz!", en: "Invent an elegant name for a very clumsy kiss!"}}
+- {id: board-0212, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan fogadnál egy teljesen váratlan bókot a cipődnek!", en: "Show how you would receive a totally unexpected compliment about your shoes!"}}
+- {id: board-0213, spice: 1, intimacy: 1, text: {hu: "Kérj kedvesen gondolkodási időt a jobb oldali szomszédodtól, mintha épp randiztatok volna!", en: "Kindly ask the person on your right for time to think, as if you'd just been on a date!"}}
+- {id: board-0214, spice: 2, intimacy: 1, text: {hu: "Találj ki egy vicces választ arra, hogy „Ez most randi, vagy csak vacsora?”.", en: "Invent a funny answer to “Is this a date or just dinner?”"}}
+- {id: board-0215, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki egy reggeli vendégnek próbál észrevétlenül fogkefét keresni!", en: "Play someone discreetly hunting for a toothbrush for a morning guest!"}}
+- {id: board-0216, spice: 2, intimacy: 1, text: {hu: "Mondj egy kétértelmű mondatot, amely a főzésről is szólhat!", en: "Say an ambiguous sentence that could also be about cooking!"}}
+- {id: board-0217, spice: 2, intimacy: 1, text: {hu: "Találj ki egy szokatlan, de kényelmesnek hangzó nevet egy romantikus hétvégének!", en: "Invent an unusual but cosy name for a romantic weekend!"}}
+- {id: board-0218, spice: 2, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálnál, ha egy régi randipartnered lenne az új szomszédod!", en: "Show how you would react if a former date became your new neighbour!"}}
+- {id: board-0219, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amivel megkérdeznéd, hogy a másik szeretne-e még maradni!", en: "Say how you would ask whether the other person would like to stay longer!"}}
+- {id: board-0220, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki másnap reggel igyekszik csendben kávét főzni egy idegen konyhában!", en: "Play someone trying to make coffee quietly in a stranger's kitchen the next morning!"}}
+- {id: board-0221, spice: 2, intimacy: 1, text: {hu: "Találj ki egy félreérthető címet egy takarókról szóló reklámhoz!", en: "Invent a suggestive title for an advert about duvets!"}}
+- {id: board-0222, spice: 2, intimacy: 1, text: {hu: "Mondj egy kedves mondatot, amivel lassabb tempót kérnél egy randin!", en: "Say a kind sentence asking to take a date more slowly!"}}
+- {id: board-0223, spice: 2, intimacy: 1, text: {hu: "Mutasd be az arcoddal, amikor egy randi után megtalálod a másik fél nálad felejtett pulóverét!", en: "Show your face when you find a jumper your date left at your place!"}}
+- {id: board-0224, spice: 2, intimacy: 1, text: {hu: "Találj ki egy vicces nevet egy randizás utáni másnapi reggelinek!", en: "Invent a funny name for the breakfast after a date!"}}
+- {id: board-0225, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki az utolsó párnán próbál diplomatikusan osztozni!", en: "Play someone trying to share the last pillow diplomatically!"}}
+- {id: board-0226, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amely egyszerre illene egy randihoz és egy állásinterjúhoz!", en: "Say a sentence that would suit both a date and a job interview!"}}
+- {id: board-0227, spice: 2, intimacy: 1, text: {hu: "Találj ki egy ártatlan tárgyat, amely furcsa hangulatot teremtene az ágy mellett!", en: "Name an innocent object that would create a strange mood beside the bed!"}}
+- {id: board-0228, spice: 2, intimacy: 1, text: {hu: "Mutasd be, hogyan fogadnál egy váratlan „Még ébren vagy?” üzenetet!", en: "Show how you would receive an unexpected “Still awake?” message!"}}
+- {id: board-0229, spice: 2, intimacy: 1, text: {hu: "Mondj egy vicces szabályt egy közös reggelhez egy romantikus este után!", en: "Say a funny rule for the morning after a romantic evening!"}}
+- {id: board-0230, spice: 2, intimacy: 1, text: {hu: "Találj ki egy nevet egy felnőtteknek szóló romantikus társaságnak, amely valójában alvásról szól!", en: "Name a grown-up romance club that is actually about sleeping!"}}
+- {id: board-0231, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amivel kedvesen jeleznéd, hogy nem szeretnél újabb randit!", en: "Say a sentence that kindly shows you don't want another date!"}}
+- {id: board-0232, spice: 3, intimacy: 1, text: {hu: "Találj ki egy nevet egy szexuális felvilágosító műsornak, amelyet álmos macskák vezetnek!", en: "Name a sex education show hosted by sleepy cats!"}}
+- {id: board-0233, spice: 3, intimacy: 1, text: {hu: "Mondj egy kedves mondatot, amivel szex közben megkérdeznéd, hogy a másiknak jólesik-e, amit csináltok!", en: "Say a kind sentence asking during sex whether the other person is enjoying it!"}}
+- {id: board-0234, spice: 3, intimacy: 1, text: {hu: "Játssz el egy embert, aki szex előtt rájön, hogy az óvszer a másik szobában maradt!", en: "Play someone who realises before sex that the condom is in the other room!"}}
+- {id: board-0235, spice: 3, intimacy: 1, text: {hu: "Találj ki egy vicces címet egy könyvnek, amely a szex közbeni nevetésről szól!", en: "Invent a funny title for a book about laughing during sex!"}}
+- {id: board-0236, spice: 3, intimacy: 1, text: {hu: "Mutasd be az arcoddal, amikor szex közben megszólal a rosszkor beállított ébresztő!", en: "Show your face when a badly timed alarm goes off during sex!"}}
+- {id: board-0237, spice: 3, intimacy: 1, text: {hu: "Találj ki egy kedves nevet egy képzeletbeli szexuális segédeszközöket árusító boltnak!", en: "Invent a sweet name for an imaginary sex toy shop!"}}
+- {id: board-0238, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan keresed a szemüvegedet, miközben a fejeden van!", en: "Show how you look for your glasses while they're on your head!"}}
+- {id: board-0239, spice: 0, intimacy: 0, text: {hu: "Adj új nevet a hétfőnek, amelytől mindenki szívesebben ébredne!", en: "Give Monday a new name that would make everyone happier to wake up!"}}
+- {id: board-0240, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki nem találja a nejlonzacskó nyílását!", en: "Play someone who can't find the opening of a plastic bag!"}}
+- {id: board-0241, spice: 0, intimacy: 0, text: {hu: "Mondj egy kifogást arra, miért beszélgetsz a szobanövénnyel!", en: "Give an excuse for talking to your house plant!"}}
+- {id: board-0242, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan próbálsz hangtalanul kinyitni egy kekszesdobozt!", en: "Show how you try to open a biscuit tin without a sound!"}}
+- {id: board-0243, spice: 0, intimacy: 0, text: {hu: "Találj ki egy ünnepélyes nevet a délutáni szunyókálásnak!", en: "Invent a grand name for an afternoon nap!"}}
+- {id: board-0244, spice: 0, intimacy: 0, text: {hu: "Játssz el egy utast, aki rájön, hogy rossz irányba indult a busz!", en: "Play a passenger who realises the bus set off the wrong way!"}}
+- {id: board-0245, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot egy képzeletbeli, rendkívül lusta ébresztőóra nevében!", en: "Say a sentence on behalf of an imaginary, extremely lazy alarm clock!"}}
+- {id: board-0246, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan próbálsz megfogni egy elszabadult lufit!", en: "Show how you try to catch a runaway balloon!"}}
+- {id: board-0247, spice: 0, intimacy: 0, text: {hu: "Adj díjat valakinek a társaságból, amiért ma a legkevesebbet mozdult!", en: "Present an award to whoever has moved the least today!"}}
+- {id: board-0248, spice: 0, intimacy: 0, text: {hu: "Hozz egy új szabályt egy párnacsatához, és mutasd be valakivel lassítva!", en: "Make a pillow fight rule and demonstrate it in slow motion with someone!"}}
+- {id: board-0249, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki az utolsó pillanatban rájön, hogy otthon hagyta a kulcsát!", en: "Play someone who realises at the last moment that they left their key at home!"}}
+- {id: board-0250, spice: 0, intimacy: 0, text: {hu: "Mondd el egy mondatban, miért kellene a palacsintának saját ünnepnap!", en: "Say in one sentence why pancakes deserve their own holiday!"}}
+- {id: board-0251, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan nézne ki egy csiga, amelyik siet!", en: "Show what a snail in a hurry would look like!"}}
+- {id: board-0252, spice: 0, intimacy: 0, text: {hu: "Mondj egy rossz nevet egy képzeletbeli nyaralóhelynek!", en: "Say a bad name for an imaginary holiday resort!"}}
+- {id: board-0253, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki a telefonja elemlámpájával keresi a telefonját!", en: "Play someone using their phone torch to look for their phone!"}}
+- {id: board-0254, spice: 0, intimacy: 0, text: {hu: "Találj ki egy mondatot, amellyel egy varázsló elrontaná a saját varázslatát!", en: "Invent a sentence with which a wizard would ruin their own spell!"}}
+- {id: board-0255, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan kóstolnál meg valamit, amiről nem tudod, édes-e vagy sós!", en: "Show how you would taste something when you don't know if it's sweet or salty!"}}
+- {id: board-0256, spice: 0, intimacy: 0, text: {hu: "Nevezz el minden játékost egy bútorról!", en: "Nickname every player after a piece of furniture!"}}
+- {id: board-0257, spice: 0, intimacy: 0, text: {hu: "Mondj rövid köszöntőt a társaságnak, mintha családi ebéd lenne!", en: "Give the group a short toast as if it were a family lunch!"}}
+- {id: board-0258, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki próbálja kihajtogatni a rosszul összecsukott térképet!", en: "Play someone trying to open out a badly folded map!"}}
+- {id: board-0259, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan tapsolna egy nagyon visszafogott rajongó!", en: "Show how a very reserved fan would applaud!"}}
+- {id: board-0260, spice: 0, intimacy: 0, text: {hu: "Találj ki egy tárgyat, amelyet teljesen felesleges lenne zsebre tenni!", en: "Invent an object that it would be completely pointless to put in your pocket!"}}
+- {id: board-0261, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot, amellyel egy péksütemény bemutatkozna!", en: "Say a sentence a pastry would use to introduce itself!"}}
+- {id: board-0262, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki túl korán érkezett egy buliba!", en: "Play someone who has arrived at a party far too early!"}}
+- {id: board-0263, spice: 0, intimacy: 0, text: {hu: "Mutasd meg, milyen arcot vágsz, amikor valaki azt mondja, hogy „van még egy feladat”!", en: "Show the face you make when someone says, “There's one more task”!"}}
+- {id: board-0264, spice: 0, intimacy: 0, text: {hu: "Oszd ki minden játékos munkakörét egy vidámparkban!", en: "Assign every player a job at a theme park!"}}
+- {id: board-0265, spice: 0, intimacy: 0, text: {hu: "Mondj egy tanácsot egy képzeletbeli időutazónak, aki otthon felejtette az óráját!", en: "Give advice to an imaginary time traveller who left their watch at home!"}}
+- {id: board-0266, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki nem tudja eldönteni, melyik sorba álljon!", en: "Play someone who can't decide which queue to join!"}}
+- {id: board-0267, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan reagálna egy büszke séf egy tökéletes pirítósra!", en: "Show how a proud chef would react to a perfect piece of toast!"}}
+- {id: board-0268, spice: 0, intimacy: 0, text: {hu: "Találj ki egy vicces címet a holnapi napodnak!", en: "Invent a funny title for your day tomorrow!"}}
+- {id: board-0269, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot úgy, mintha egy elveszett zokni írna képeslapot!", en: "Say a sentence as if a lost sock were writing a postcard!"}}
+- {id: board-0270, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki észreveszi, hogy még mindig rajta van az árcédula!", en: "Play someone who notices the price tag is still on!"}}
+- {id: board-0271, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan próbál egy zsiráf kinézni egy alacsony ablakon!", en: "Show how a giraffe tries to look out of a low window!"}}
+- {id: board-0272, spice: 0, intimacy: 0, text: {hu: "Üss le egy ritmust két konyhai vagy asztali tárggyal, a többiek tapsolják vissza!", en: "Tap out a rhythm with two table objects and have the others clap it back!"}}
+- {id: board-0273, spice: 0, intimacy: 0, text: {hu: "Mondj egy kifogást arra, miért vittél párnát egy kirándulásra!", en: "Give an excuse for taking a pillow on a hike!"}}
+- {id: board-0274, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki megpróbálja elkapni a szél által felborzolt haját!", en: "Play someone trying to catch hold of their windblown hair!"}}
+- {id: board-0275, spice: 0, intimacy: 0, text: {hu: "Utánozd, hogyan örül a bal oldali szomszédod, amikor hazaér!", en: "Imitate the joy of the person on your left getting home!"}}
+- {id: board-0276, spice: 0, intimacy: 0, text: {hu: "Találj ki egy új udvarias megszólítást egy királynői tartású macskának!", en: "Invent a new polite title for a cat with the bearing of a queen!"}}
+- {id: board-0277, spice: 0, intimacy: 0, text: {hu: "Mondj egy különös összetevőt egy képzeletbeli varázsleveshez!", en: "Name a peculiar ingredient for an imaginary magic soup!"}}
+- {id: board-0278, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki próbálja felébreszteni a nem működő távirányítót!", en: "Play someone trying to wake up a remote that doesn't work!"}}
+- {id: board-0279, spice: 0, intimacy: 0, text: {hu: "Lépj át három tárgyat a padlón csukott szemmel, a többiek irányítsanak!", en: "Step over three objects on the floor with your eyes closed while the others guide you!"}}
+- {id: board-0280, spice: 0, intimacy: 0, text: {hu: "Találj ki egy nevet egy bolygónak, ahol mindenki délután reggelizik!", en: "Name a planet where everyone has breakfast in the afternoon!"}}
+- {id: board-0281, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot, amelyet egy türelmetlen sütő mondana a vacsorának!", en: "Say a sentence an impatient oven would say to the dinner!"}}
+- {id: board-0282, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki próbálja kinyitni a szélben kifordult esernyőt!", en: "Play someone trying to open an umbrella blown inside out by the wind!"}}
+- {id: board-0283, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan integetne egy rendkívül félénk király!", en: "Show how an extremely shy king would wave!"}}
+- {id: board-0284, spice: 0, intimacy: 0, text: {hu: "Találj ki egy furcsa jutalmat egy rendrakó verseny győztesének!", en: "Invent a strange prize for the winner of a tidying contest!"}}
+- {id: board-0285, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot, amellyel egy detektív bejelentené, hogy megtalálta az eltűnt kanalat!", en: "Say the sentence with which a detective would announce they have found the missing spoon!"}}
+- {id: board-0286, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki egy nehéz doboz helyett egy könnyűt emel fel!", en: "Play someone who lifts a light box instead of a heavy one!"}}
+- {id: board-0287, spice: 0, intimacy: 0, text: {hu: "Mutasd be, milyen arcot vágsz, amikor a kedvenc bögréd éppen a mosogatóban van!", en: "Show the face you make when your favourite mug is in the sink!"}}
+- {id: board-0288, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki rájön, hogy végig elfelejtette visszakapcsolni a kameráját egy hívásban!", en: "Play someone who realises they forgot to turn their camera back on for a whole call!"}}
+- {id: board-0289, spice: 1, intimacy: 1, text: {hu: "Mondj egy átlátszó kifogást arra, miért nem válaszoltál három napig egy üzenetre!", en: "Give a transparent excuse for not answering a message for three days!"}}
+- {id: board-0290, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálnál, ha mindenki neked énekelne, te pedig nem tudnád, hová nézz!", en: "Show how you would react if everyone sang to you and you didn't know where to look!"}}
+- {id: board-0291, spice: 1, intimacy: 1, text: {hu: "Találj ki egy nevet a széknek, amelyre a félig használt ruhákat pakolod!", en: "Name the chair where you pile half-worn clothes!"}}
+- {id: board-0292, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki véletlenül túl hangosan köszön vissza egy idegennek!", en: "Play someone who returns a stranger's greeting far too loudly by mistake!"}}
+- {id: board-0293, spice: 1, intimacy: 1, text: {hu: "Mondj egy mondatot, amellyel lepleznéd, hogy elfelejtetted valaki nevét!", en: "Say a sentence to cover up that you've forgotten someone's name!"}}
+- {id: board-0294, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan próbálnál a társaság nevetéséhez csatlakozni, ha nem hallottad a viccet!", en: "Show how you would try to join in the group's laughter when you didn't hear the joke!"}}
+- {id: board-0295, spice: 1, intimacy: 1, text: {hu: "Találj ki egy kifogást arra, miért vettél meg egy negyedik bögrét!", en: "Invent an excuse for buying a fourth mug!"}}
+- {id: board-0296, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki rossz asztalhoz viszi a kávéját!", en: "Play someone taking their coffee to the wrong table!"}}
+- {id: board-0297, spice: 1, intimacy: 1, text: {hu: "Mondj egy mondatot, amellyel megvédenéd a leglustább házimunkás módszeredet!", en: "Say a sentence defending your laziest way of doing chores!"}}
+- {id: board-0298, spice: 1, intimacy: 1, text: {hu: "Mutasd be az arcoddal, amikor véletlenül elküldesz egy még félkész üzenetet!", en: "Show your face when you accidentally send a half-written message!"}}
+- {id: board-0299, spice: 1, intimacy: 1, text: {hu: "Találj ki egy nevet a hűtőben hónapok óta lakó, azonosítatlan doboznak!", en: "Name the unidentified box that has lived in the fridge for months!"}}
+- {id: board-0300, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki azt mondja, hogy érti a szabályokat, de egy szót sem értett!", en: "Play someone who says they understand the rules but didn't get a word!"}}
+- {id: board-0301, spice: 1, intimacy: 1, text: {hu: "Mondj egy kifogást arra, miért maradtál pizsamában egész nap!", en: "Give an excuse for staying in pyjamas all day!"}}
+- {id: board-0302, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan ellenőriznéd feltűnés nélkül, hogy van-e étel az arcodon!", en: "Show how you would check discreetly whether there's food on your face!"}}
+- {id: board-0303, spice: 1, intimacy: 1, text: {hu: "Találj ki egy hivatalos címet a halogatás világbajnokának!", en: "Invent an official title for the world champion of procrastination!"}}
+- {id: board-0304, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki egy csendes szobában véletlenül túl hangosan böfögi el magát!", en: "Play someone who accidentally burps far too loudly in a quiet room!"}}
+- {id: board-0305, spice: 1, intimacy: 1, text: {hu: "Mondj egy udvarias mondatot, amellyel időt nyernél, ha elfelejtetted, miről beszélt a másik!", en: "Say a polite sentence to buy time when you've forgotten what the other person was talking about!"}}
+- {id: board-0306, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan próbálnál úgy táncolni, hogy közben ne rúgj fel semmit!", en: "Show how you would try to dance without kicking anything over!"}}
+- {id: board-0307, spice: 1, intimacy: 1, text: {hu: "Találj ki egy kifogást arra, miért nem bontottad még ki a múlt heti bőröndödet!", en: "Invent an excuse for not having unpacked last week's suitcase!"}}
+- {id: board-0308, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki felismeri, hogy végig rosszul ejtett ki egy nevet!", en: "Play someone who realises they have been saying a name wrong all along!"}}
+- {id: board-0309, spice: 1, intimacy: 1, text: {hu: "Mondj egy vicces magyarázatot arra, miért néztél vissza egy régi fotót magadról!", en: "Give a funny explanation for why you looked back at an old photo of yourself!"}}
+- {id: board-0310, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálnál, ha a családod elővenné a legcikibb régi frizurádról készült fotót!", en: "Show how you would react if your family brought out a photo of your most embarrassing old haircut!"}}
+- {id: board-0311, spice: 1, intimacy: 1, text: {hu: "Találj ki egy mondatot, amellyel bevallanád, hogy te etted meg az utolsó sütit!", en: "Invent a sentence to confess that you ate the last biscuit!"}}
+- {id: board-0312, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki magabiztosan belép egy szobába, majd elfelejti, miért ment oda!", en: "Play someone who strides into a room and then forgets why they went in!"}}
+- {id: board-0313, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki másnaposan próbál természetesnek tűnni egy reggeli videóhívásban!", en: "Play someone with a hangover trying to seem normal on a morning video call!"}}
+- {id: board-0314, spice: 2, intimacy: 1, text: {hu: "Mondj egy hihetőnek szánt kifogást egy elfelejtett számla miatt!", en: "Give an excuse meant to be believable for a forgotten bill!"}}
+- {id: board-0315, spice: 2, intimacy: 1, text: {hu: "Mutasd be az arcoddal, amikor fizetés előtt meglátod a bankszámlád egyenlegét!", en: "Show your face when you see your bank balance just before payday!"}}
+- {id: board-0316, spice: 2, intimacy: 1, text: {hu: "Találj ki egy nevet egy alkalmazásnak, amely lebeszél az éjszakai impulzusvásárlásról!", en: "Name an app that talks you out of late-night impulse buying!"}}
+- {id: board-0317, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki rájön, hogy a főnökének küldte a róla szóló panaszos üzenetet!", en: "Play someone who realises they sent their boss the message moaning about them!"}}
+- {id: board-0318, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amellyel bevallanád a lakótársadnak, hogy eltörtél valamit!", en: "Say a sentence confessing to your flatmate that you broke something!"}}
+- {id: board-0319, spice: 2, intimacy: 1, text: {hu: "Mutasd be, hogyan próbálnál összeszedettnek látszani egy álmatlan éjszaka után!", en: "Show how you would try to look together after a sleepless night!"}}
+- {id: board-0320, spice: 2, intimacy: 1, text: {hu: "Találj ki egy kifogást arra, miért mondtál le egy programot, amelyhez egyszerűen nem volt kedved!", en: "Invent an excuse for cancelling plans you simply didn't feel like!"}}
+- {id: board-0321, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki megtalálja az előző esti buli után küldött kellemetlen hangüzenetét!", en: "Play someone who finds the embarrassing voice message they sent after last night's party!"}}
+- {id: board-0322, spice: 2, intimacy: 1, text: {hu: "Mondj egy szándékosan rossz tanácsot annak, aki már megint elhalasztotta a fogorvost!", en: "Give deliberately bad advice to someone who has put off the dentist yet again!"}}
+- {id: board-0323, spice: 2, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálnál, ha egy családi ebéden váratlanul a fizetésedről kérdeznének!", en: "Show how you would react if you were suddenly asked about your salary at a family lunch!"}}
+- {id: board-0324, spice: 2, intimacy: 1, text: {hu: "Találj ki egy vicces címet a hónap végi költségvetésedről szóló drámának!", en: "Invent a funny title for a drama about your end-of-month budget!"}}
+- {id: board-0325, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki próbálja megmagyarázni, miért érkezett három ugyanolyan csomagja!", en: "Play someone trying to explain why three identical parcels have arrived!"}}
+- {id: board-0326, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amellyel bocsánatot kérnél egy baráttól egy továbbadott titok miatt!", en: "Say a sentence apologising to a friend for passing on a secret!"}}
+- {id: board-0327, spice: 2, intimacy: 1, text: {hu: "Mutasd be az arcoddal, amikor meglátsz egy régi online bejegyzést, amelyet már rég töröltnek hittél!", en: "Show your face when you see an old post online that you thought was long deleted!"}}
+- {id: board-0328, spice: 2, intimacy: 1, text: {hu: "Találj ki egy nevet annak a fióknak, amelyben a megoldatlan felnőtt teendőket gyűjtöd!", en: "Name the drawer where you collect unsolved grown-up tasks!"}}
+- {id: board-0329, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki egy buli másnapján próbálja összerakni, hová tette a kabátját!", en: "Play someone trying to piece together where they put their coat, the day after a party!"}}
+- {id: board-0330, spice: 2, intimacy: 1, text: {hu: "Mondj egy udvarias mondatot, amellyel visszautasítanál egy pénzkölcsönkérést!", en: "Say a polite sentence turning down a request to borrow money!"}}
+- {id: board-0332, spice: 3, intimacy: 1, text: {hu: "Magyarázd meg, miért jelent meg a böngészési előzményed a családi tévén!", en: "Explain why your browsing history showed up on the family TV!"}}
+- {id: board-0333, spice: 3, intimacy: 1, text: {hu: "Mutasd az arcodat, amikor rájössz, hogy a csoportról szóló panaszt a csoportnak küldted!", en: "Show your face when you realise you sent a moan about a group to the group!"}}
+- {id: board-0334, spice: 3, intimacy: 1, text: {hu: "Találj ki egy kétségbeesett kifogást arra, miért nyitott rád a lakótársad a vécén!", en: "Invent a desperate excuse for why your flatmate walked in on you in the toilet!"}}
+- {id: board-0336, spice: 3, intimacy: 1, text: {hu: "Mondj egy bocsánatkérő mondatot annak, aki megtudta, hogy évekig teljesen rossz néven mentetted el!", en: "Say an apology to someone who found out you had saved them under completely the wrong name for years!"}}
+- {id: board-0337, spice: 3, intimacy: 1, text: {hu: "Mutasd be, mit tennél, ha egy fontos vendég előtt kiderülne, hogy kiszakadt a nadrágod hátul!", en: "Show what you would do if it turned out in front of an important guest that your trousers had split at the back!"}}
+- {id: board-0338, spice: 0, intimacy: 0, text: {hu: "Mutasd meg, hogyan nyitná ki a jobb oldali szomszédod a befőttesüveget!", en: "Show how the person on your right would open a stubborn jar!"}}
+- {id: board-0339, spice: 0, intimacy: 0, text: {hu: "Találj ki egy új nevet a vasárnap délutánnak!", en: "Invent a new name for Sunday afternoon!"}}
+- {id: board-0340, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki nem tudja eldönteni, vigyen-e kabátot!", en: "Play someone who can't decide whether to take a coat!"}}
+- {id: board-0341, spice: 0, intimacy: 0, text: {hu: "Mondj kifogást arra, miért beszélgettél a cipőddel!", en: "Give an excuse for why you were chatting to your shoe!"}}
+- {id: board-0342, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan örülne egy teknős egy gyorsvonatnak!", en: "Show how a tortoise would be delighted by an express train!"}}
+- {id: board-0343, spice: 0, intimacy: 0, text: {hu: "Találj ki egy szlogent egy képzeletbeli felhőbolt számára!", en: "Invent a slogan for an imaginary cloud shop!"}}
+- {id: board-0344, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki megpróbálja egyenesen feltenni a kalapját a szélben!", en: "Play someone trying to put their hat on straight in the wind!"}}
+- {id: board-0345, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot egy túlbuzgó képzeletbeli parkolóóra nevében!", en: "Say a sentence on behalf of an overzealous imaginary parking meter!"}}
+- {id: board-0346, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan kóstolna meg egy robot egy citromot!", en: "Show how a robot would taste a lemon!"}}
+- {id: board-0347, spice: 0, intimacy: 0, text: {hu: "Adj új nevet a konyhai fióknak, amelyben mindenféle apróság van!", en: "Give a new name to the kitchen drawer full of odds and ends!"}}
+- {id: board-0348, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki a lift helyett véletlenül egy szekrénybe akar belépni!", en: "Play someone who tries to step into a wardrobe instead of the lift!"}}
+- {id: board-0349, spice: 0, intimacy: 0, text: {hu: "Találj ki egy furcsa sportot, amelyhez csak egy párna kell!", en: "Invent a strange sport that needs only a cushion!"}}
+- {id: board-0350, spice: 0, intimacy: 0, text: {hu: "Fogadd úgy egy tárggyal a telefont, ahogy a bal oldali szomszédod szokta!", en: "Answer an object like a phone the way the person on your left would!"}}
+- {id: board-0351, spice: 0, intimacy: 0, text: {hu: "Mondj egy udvarias kérést egy makacs cipőfűzőnek!", en: "Make a polite request to a stubborn shoelace!"}}
+- {id: board-0352, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki egy nehéznek hitt ajtót túl nagy lendülettel nyit ki!", en: "Play someone who flings open a door they thought was heavy!"}}
+- {id: board-0353, spice: 0, intimacy: 0, text: {hu: "Találj ki egy új nevet a reggeli kávészünetnek!", en: "Invent a new name for the morning coffee break!"}}
+- {id: board-0354, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan készülne csoportképre egy nagyon komoly bagoly!", en: "Show how a very serious owl would get ready for a group photo!"}}
+- {id: board-0355, spice: 0, intimacy: 0, text: {hu: "Mondj egy rövid üdvözlőbeszédet egy képzeletbeli kenyérfesztiválon!", en: "Give a short welcome speech at an imaginary bread festival!"}}
+- {id: board-0356, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki észreveszi, hogy két különböző papucs van rajta!", en: "Play someone who notices they're wearing two different slippers!"}}
+- {id: board-0357, spice: 0, intimacy: 0, text: {hu: "Találj ki egy nevet egy képzeletbeli hajónak, amely csak tavakon utazik!", en: "Name an imaginary ship that only sails on lakes!"}}
+- {id: board-0358, spice: 0, intimacy: 0, text: {hu: "Olvass fel valakinek a tenyeréből, mintha térkép lenne, ha megengedi!", en: "If they let you, read someone's palm as if it were a map!"}}
+- {id: board-0359, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot, amellyel egy sütőkesztyű bemutatná magát!", en: "Say a sentence an oven glove would use to introduce itself!"}}
+- {id: board-0360, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki megpróbálja eltalálni, melyik kapcsoló melyik lámpát gyújtja fel!", en: "Play someone trying to guess which switch turns on which lamp!"}}
+- {id: board-0361, spice: 0, intimacy: 0, text: {hu: "Találj ki egy különleges munkakört egy képzeletbeli felhőgyárban!", en: "Invent a special job in an imaginary cloud factory!"}}
+- {id: board-0362, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan várakozna egy türelmetlen pingvin egy pénztárnál!", en: "Show how an impatient penguin would wait at a till!"}}
+- {id: board-0363, spice: 0, intimacy: 0, text: {hu: "Mondj egy kifogást arra, miért vittél napszemüveget egy esős kirándulásra!", en: "Give an excuse for taking sunglasses on a rainy hike!"}}
+- {id: board-0364, spice: 0, intimacy: 0, text: {hu: "Vigyél egyszerre öt tárgyat egyik helyről a másikra egy körben!", en: "Carry five objects from one spot to another in a single trip!"}}
+- {id: board-0365, spice: 0, intimacy: 0, text: {hu: "Találj ki egy nevet egy képzeletbeli városnak, ahol minden utca kanyarog!", en: "Name an imaginary town where every street is winding!"}}
+- {id: board-0366, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan ünnepelné meg egy virágcserép, hogy végre meglocsolták!", en: "Show how a flowerpot would celebrate being watered at last!"}}
+- {id: board-0367, spice: 0, intimacy: 0, text: {hu: "Mondj egy rövid tanácsot egy képzeletbeli sárkánynak, aki mindig elégeti a pirítóst!", en: "Give short advice to an imaginary dragon who always burns the toast!"}}
+- {id: board-0368, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki a tükör előtt gyakorolja az ünnepélyes bevonulást!", en: "Play someone practising a grand entrance in front of the mirror!"}}
+- {id: board-0369, spice: 0, intimacy: 0, text: {hu: "Találj ki egy vicces nevet egy képzeletbeli múzeumnak!", en: "Invent a funny name for an imaginary museum!"}}
+- {id: board-0370, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan próbálnál felhajtani egy túl nagyra nyitott újságot!", en: "Show how you would try to turn the page of a newspaper opened far too wide!"}}
+- {id: board-0371, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot egy nagyon büszke képzeletbeli ceruza nevében!", en: "Say a sentence on behalf of a very proud imaginary pencil!"}}
+- {id: board-0372, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki rájön, hogy megérkezett a busza, de még keresi a jegyét!", en: "Play someone who realises their bus has arrived but is still looking for their ticket!"}}
+- {id: board-0373, spice: 0, intimacy: 0, text: {hu: "Találj ki egy különös, de finomnak hangzó szendvicsnevet!", en: "Invent an odd but tasty-sounding sandwich name!"}}
+- {id: board-0374, spice: 0, intimacy: 0, text: {hu: "Cseréljetek helyet valakivel úgy, mintha óriások lennétek egy apró szobában!", en: "Swap seats with someone as if you were both giants in a tiny room!"}}
+- {id: board-0375, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot, amellyel egy zokni állásra jelentkezne!", en: "Say a sentence a sock would use to apply for a job!"}}
+- {id: board-0376, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki próbálja kibontani a túl sok csomagolópapírba tekert ajándékot!", en: "Play someone trying to unwrap a present wrapped in far too much paper!"}}
+- {id: board-0377, spice: 0, intimacy: 0, text: {hu: "Találj ki egy nevet egy képzeletbeli rádióállomásnak, amely csak állathangokat sugároz!", en: "Name an imaginary radio station that broadcasts only animal noises!"}}
+- {id: board-0378, spice: 0, intimacy: 0, text: {hu: "Utánozz egy játékost, amíg a többiek ki nem találják, kit!", en: "Imitate a player until the others guess who it is!"}}
+- {id: board-0379, spice: 0, intimacy: 0, text: {hu: "Mondj egy kifogást arra, miért csomagoltál három kalapot egy egynapos útra!", en: "Give an excuse for packing three hats for a one-day trip!"}}
+- {id: board-0380, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki egy ismeretlen társasjáték dobozát próbálja összecsukni!", en: "Play someone trying to close the box of an unfamiliar board game!"}}
+- {id: board-0381, spice: 0, intimacy: 0, text: {hu: "Találj ki egy barátságos nevet egy képzeletbeli viharnak!", en: "Invent a friendly name for an imaginary storm!"}}
+- {id: board-0382, spice: 0, intimacy: 0, text: {hu: "Sétálj egy kört úgy, ahogy a veled szemben ülő menne békatalpban!", en: "Walk a lap the way the person opposite you would walk in flippers!"}}
+- {id: board-0383, spice: 0, intimacy: 0, text: {hu: "Mondj egy ünnepélyes mondatot egy frissen beágyazott ágynak!", en: "Say a solemn sentence to a freshly made bed!"}}
+- {id: board-0384, spice: 0, intimacy: 0, text: {hu: "Játssz el egy embert, aki túl messzire gurul egy forgószékkel az asztaltól!", en: "Play someone who rolls too far from the table on a swivel chair!"}}
+- {id: board-0385, spice: 0, intimacy: 0, text: {hu: "Találj ki egy címet egy filmnek, amelyben egy seprű keresi az életcélját!", en: "Invent a title for a film in which a broom searches for the meaning of life!"}}
+- {id: board-0386, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan nézne körül egy képzeletbeli turista egy sajtboltban!", en: "Show how an imaginary tourist would look around a cheese shop!"}}
+- {id: board-0387, spice: 0, intimacy: 0, text: {hu: "Mondj egy mondatot, amellyel egy nagypapaóra elkérné a pontos időt!", en: "Say a sentence a grandfather clock would use to ask the time!"}}
+- {id: board-0388, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki véletlenül kétszer meséli el ugyanazt a történetet!", en: "Play someone who accidentally tells the same story twice!"}}
+- {id: board-0389, spice: 1, intimacy: 1, text: {hu: "Mondj egy kifogást arra, miért felejtettél el visszavinni egy kölcsönkért könyvet!", en: "Give an excuse for forgetting to return a borrowed book!"}}
+- {id: board-0390, spice: 1, intimacy: 1, text: {hu: "Mutasd be az arcoddal, amikor észreveszed, hogy egész nap ki volt fordulva a pólód!", en: "Show your face when you notice your T-shirt has been inside out all day!"}}
+- {id: board-0391, spice: 1, intimacy: 1, text: {hu: "Találj ki egy vicces nevet a bevásárlólistád azon részének, amelyen csak édesség van!", en: "Invent a funny name for the sweets-only section of your shopping list!"}}
+- {id: board-0392, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki rossz helyen próbál leszállásjelzőt nyomni!", en: "Play someone trying to press the stop button in the wrong place!"}}
+- {id: board-0393, spice: 1, intimacy: 1, text: {hu: "Mondj egy mondatot, amellyel elterelnéd a szót arról, hogy elfelejtetted valaki születésnapját!", en: "Say a sentence to change the subject after forgetting someone's birthday!"}}
+- {id: board-0394, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálnál, ha egy csendes előadáson nagyon hangosan megkordulna a hasad!", en: "Show how you would react if your stomach rumbled very loudly in a quiet lecture!"}}
+- {id: board-0395, spice: 1, intimacy: 1, text: {hu: "Találj ki egy kifogást arra, miért maradt a bevásárlás a bejárat mellett egész délután!", en: "Invent an excuse for why the shopping sat by the door all afternoon!"}}
+- {id: board-0396, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki felismeri, hogy rossz ember kabátját akarta felvenni!", en: "Play someone who realises they were about to put on somebody else's coat!"}}
+- {id: board-0397, spice: 1, intimacy: 1, text: {hu: "Mondj egy udvarias választ arra, ha megkínálnak valamivel, amit nem szeretsz!", en: "Give a polite reply when offered something you don't like!"}}
+- {id: board-0398, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan próbálnád észrevétlenül lehalkítani a váratlanul megszólaló telefonodat!", en: "Show how you would try to silence your unexpectedly ringing phone unnoticed!"}}
+- {id: board-0399, spice: 1, intimacy: 1, text: {hu: "Találj ki egy nevet annak a kupacnak, amelyet vendégség előtt gyorsan elrejtesz!", en: "Name the pile you quickly hide before having guests!"}}
+- {id: board-0400, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki egy egész percig beszél, majd rájön, hogy senki sem hallotta!", en: "Play someone who talks for a full minute and then realises nobody heard!"}}
+- {id: board-0401, spice: 1, intimacy: 1, text: {hu: "Mondj egy kifogást arra, miért vettél újabb növényt, amikor a régit is alig locsolod!", en: "Give an excuse for buying another plant when you barely water the old one!"}}
+- {id: board-0402, spice: 1, intimacy: 1, text: {hu: "Mutasd be az arcoddal, amikor meglátod, hogy a barátod pont olyan ruhát visel, mint te!", en: "Show your face when you see your friend wearing the very same outfit as you!"}}
+- {id: board-0403, spice: 1, intimacy: 1, text: {hu: "Találj ki egy hivatalos elnevezést annak, amikor valaki a mosogatás helyett átrendezi a hűtőt!", en: "Invent an official term for rearranging the fridge instead of washing up!"}}
+- {id: board-0404, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki késve érkezik, és rossz helyen próbál csendben besurranni!", en: "Play someone who arrives late and tries to sneak in quietly in the wrong place!"}}
+- {id: board-0405, spice: 1, intimacy: 1, text: {hu: "Mondj egy vicces választ arra, hogy miért van még mindig becsomagolva a tavalyi ünnepi dísz!", en: "Give a funny answer to why last year's festive decoration is still in its packaging!"}}
+- {id: board-0406, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan próbálnád visszatartani a nevetést egy túl komoly családi fotón!", en: "Show how you would try to hold back laughter in a far too serious family photo!"}}
+- {id: board-0407, spice: 1, intimacy: 1, text: {hu: "Találj ki egy címet a legkevésbé sikeres házi frizurádról szóló történetnek!", en: "Invent a title for the story of your least successful home haircut!"}}
+- {id: board-0408, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki egy online megbeszélésen véletlenül rossz hátteret választ!", en: "Play someone who accidentally picks the wrong background in an online meeting!"}}
+- {id: board-0409, spice: 1, intimacy: 1, text: {hu: "Mondj egy mondatot, amellyel bevallanád, hogy nem olvastad el a közös program részleteit!", en: "Say a sentence confessing that you didn't read the details of the group plan!"}}
+- {id: board-0410, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan keresnél a táskádban egy hangosan csörgő telefont!", en: "Show how you would search your bag for a loudly ringing phone!"}}
+- {id: board-0411, spice: 1, intimacy: 1, text: {hu: "Találj ki egy kifogást arra, miért mentettél le száz képet ugyanarról a háziállatról!", en: "Invent an excuse for saving a hundred pictures of the same pet!"}}
+- {id: board-0412, spice: 1, intimacy: 1, text: {hu: "Játssz el egy embert, aki rájön, hogy rossz napon érkezett a vendégségbe!", en: "Play someone who realises they've turned up to visit on the wrong day!"}}
+- {id: board-0413, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki egy másnapos reggelen próbálja megérteni a parkolási automatát!", en: "Play someone trying to make sense of a parking meter on a hungover morning!"}}
+- {id: board-0414, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amellyel bevallanád, hogy elköltötted a félretett pénzedet!", en: "Say a sentence admitting that you spent your savings!"}}
+- {id: board-0415, spice: 2, intimacy: 1, text: {hu: "Mutasd be az arcoddal, amikor meglátod egy elfelejtett előfizetés éves díját!", en: "Show your face when you see the yearly fee of a forgotten subscription!"}}
+- {id: board-0416, spice: 2, intimacy: 1, text: {hu: "Találj ki egy kifogást arra, miért nem nyitottad meg hetekig a hivatalos leveleidet!", en: "Invent an excuse for not opening your official letters for weeks!"}}
+- {id: board-0417, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki az előző esti buli után félve ellenőrzi a telefonját!", en: "Play someone nervously checking their phone after last night's party!"}}
+- {id: board-0418, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amellyel elismernéd, hogy füllentettél egy lemondott program okáról!", en: "Say a sentence admitting that you fibbed about why you cancelled plans!"}}
+- {id: board-0419, spice: 2, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálnál, ha munkahívás közben megszólalna a mosógéped hibajelzése!", en: "Show how you would react if your washing machine's error beep went off during a work call!"}}
+- {id: board-0420, spice: 2, intimacy: 1, text: {hu: "Találj ki egy címet egy történetnek arról, amikor a lakótársak összevesznek a rezsin!", en: "Invent a title for a story about flatmates falling out over the bills!"}}
+- {id: board-0421, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki másnaposan próbálja visszaidézni, kinek ígért visszahívást!", en: "Play someone with a hangover trying to remember whom they promised to call back!"}}
+- {id: board-0422, spice: 2, intimacy: 1, text: {hu: "Mondj egy udvarias mondatot, amellyel visszakérnéd a régen kölcsönadott pénzedet!", en: "Say a polite sentence asking for money you lent long ago!"}}
+- {id: board-0423, spice: 2, intimacy: 1, text: {hu: "Mutasd be az arcoddal, amikor rájössz, hogy egy hónappal elnézted egy fontos befizetés határidejét!", en: "Show your face when you realise you got an important payment deadline wrong by a month!"}}
+- {id: board-0424, spice: 2, intimacy: 1, text: {hu: "Találj ki egy vicces nevet a „majd jövő hónapban elkezdek spórolni” tervnek!", en: "Invent a funny name for the plan “I'll start saving next month”!"}}
+- {id: board-0425, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki próbálja elmagyarázni, miért rendelt még egy csomagot a közös lakásba!", en: "Play someone trying to explain why they ordered yet another parcel to the shared flat!"}}
+- {id: board-0426, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amellyel jeleznéd egy barátnak, hogy megbántott a hátad mögötti megjegyzésével!", en: "Say a sentence telling a friend their remark behind your back hurt you!"}}
+- {id: board-0427, spice: 2, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálnál, ha egy barát megkérdezné, miért némítottad a csoportot!", en: "Show how you would react if a friend asked why you muted the group chat!"}}
+- {id: board-0428, spice: 2, intimacy: 1, text: {hu: "Találj ki egy címet egy felnőttről szóló filmnek, aki minden ügyintézést az utolsó napra hagy!", en: "Invent a title for a film about a grown-up who leaves all paperwork to the last day!"}}
+- {id: board-0429, spice: 2, intimacy: 1, text: {hu: "Játssz el egy embert, aki egy buli másnapján keresi, hol hagyta a bankkártyáját!", en: "Play someone looking for where they left their bank card the day after a party!"}}
+- {id: board-0430, spice: 2, intimacy: 1, text: {hu: "Mondj egy mondatot, amellyel visszautasítanál egy munkát, amely már nem fér bele az idődbe!", en: "Say a sentence turning down work you no longer have time for!"}}
+- {id: board-0431, spice: 3, intimacy: 1, text: {hu: "Játssz el egy embert, aki rájön, hogy a főnöke látta a róla írt, piszkozatnak szánt panaszát!", en: "Play someone who realises their boss has seen the draft complaint they wrote about them!"}}
+- {id: board-0432, spice: 3, intimacy: 1, text: {hu: "Mondj egy kétségbeesett mondatot, amikor kiderül, hogy a család meghallotta a róluk szóló kifakadásod!", en: "Say a desperate sentence when it turns out your family heard your rant about them!"}}
+- {id: board-0434, spice: 3, intimacy: 1, text: {hu: "Játssz el egy embert, aki egy vacsorán rájön, hogy a ruháján ott a vécépapír!", en: "Play someone who realises at a dinner that there's toilet paper stuck to their clothes!"}}
+- {id: board-0435, spice: 3, intimacy: 1, text: {hu: "Mondj egy mentegetőző mondatot annak, aki meghallotta, hogy őt hibáztattad a saját bakidért!", en: "Say an apologetic sentence to someone who heard you blame them for your own blunder!"}}
+- {id: board-0436, spice: 3, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálnál, ha a családod előtt indulna el a tegnapi karaokevideód!", en: "Show how you would react if last night's karaoke video started playing in front of your family!"}}
+- {id: board-0437, spice: 3, intimacy: 1, text: {hu: "Játssz el egy embert, aki tévedésből a főnökének küld szívecskét!", en: "Act out someone who sends their boss a heart by mistake!"}}
+- {id: board-0438, spice: 3, intimacy: 1, text: {hu: "Mondj egy vicces mentegetőzést, ha nyitva marad a mikrofonod!", en: "Give a funny excuse for when your mic stays open!"}}
+- {id: board-0439, spice: 3, intimacy: 1, text: {hu: "Mutasd be, ahogy kínosan bocsánatot kérsz egy rossz üzenet után!", en: "Show how you awkwardly apologise after a bad message!"}}
+- {id: board-0440, spice: 3, intimacy: 1, text: {hu: "Találj ki egy hihetetlen kifogást, miért késtél el a randiról!", en: "Invent an unbelievable excuse for being late to a date!"}}
+- {id: board-0441, spice: 3, intimacy: 1, text: {hu: "Mondj egy rövid beszédet egy képzeletbeli kínos esküvőn!", en: "Give a short speech at an imaginary awkward wedding!"}}
+- {id: board-0442, spice: 3, intimacy: 1, text: {hu: "Játszd el, ahogy véletlenül a rossz embernek mondasz szerelmet!", en: "Act out accidentally declaring love to the wrong person!"}}
+- {id: board-0443, spice: 3, intimacy: 1, text: {hu: "Mondj egy mondatot, amit sosem mondanál ki egy céges buli után!", en: "Say a sentence you would never say after a work party!"}}
+- {id: board-0444, spice: 3, intimacy: 1, text: {hu: "Mutasd be a legkínosabb tánclépésedet egy esküvőn!", en: "Show your most awkward dance move at a wedding!"}}
+- {id: board-0445, spice: 3, intimacy: 1, text: {hu: "Találj ki egy címet a legkínosabb hangüzenetedhez!", en: "Invent a title for your most embarrassing voice message!"}}
+- {id: board-0446, spice: 3, intimacy: 1, text: {hu: "Játszd el, ahogy lebuksz egy kis hazugságon!", en: "Act out getting caught in a small lie!"}}
+- {id: board-0447, spice: 3, intimacy: 1, text: {hu: "Mondj egy vicces mondatot, amivel kibékülnél egy rossz randi után!", en: "Say a funny sentence to make up after a bad date!"}}
+- {id: board-0448, spice: 3, intimacy: 1, text: {hu: "Mutasd be, hogyan reagálsz, ha meghallod, hogy kibeszélnek!", en: "Show how you react when you overhear people gossiping about you!"}}
+- {id: board-0449, spice: 3, intimacy: 1, text: {hu: "Mondj egy őszinte bókot a mellőled ülőnek, kínos hangsúllyal!", en: "Pay the person next to you an honest compliment in an awkward tone!"}}
+- {id: board-0450, spice: 3, intimacy: 1, text: {hu: "Játssz el egy felolvasást a legkínosabb gyerekkori naplóbejegyzésedből!", en: "Act out reading your most embarrassing childhood diary entry!"}}
+- {id: board-0451, spice: 3, intimacy: 1, text: {hu: "Találj ki egy slágert a kínos másnapról!", en: "Invent a hit song about an awkward morning after!"}}

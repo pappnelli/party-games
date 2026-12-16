@@ -87,6 +87,8 @@ private val NetRuleLabels = mapOf(
 
 /** Settings whose numbers stand for something. */
 private val NetOptionLabels = mapOf(
+    // Looked up by value: only 0, "until the next rule", needs words.
+    "ruleLength" to listOf(LocalizedText("a következő szabályig", "until the next rule")),
     "mode" to listOf(LocalizedText("kategória", "category"), LocalizedText("szótag", "syllable")),
     "fuse" to
         listOf(LocalizedText("rövid", "short"), LocalizedText("közepes", "medium"), LocalizedText("hosszú", "long")),

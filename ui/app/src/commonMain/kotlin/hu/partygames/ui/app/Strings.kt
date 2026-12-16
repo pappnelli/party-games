@@ -53,8 +53,8 @@ private val Hungarian = Strings(
     drinkingLevels = listOf("alkoholmentes", "kortyolgatós", "rendes", "kemény"),
     intimacy = "Ismerkedés",
     intimacyLevels = listOf("csak poén", "könnyed", "személyes", "mély"),
-    spice = "Pikantéria",
-    spiceLevels = listOf("családbarát", "enyhén csípős", "felnőtt", "nagyon felnőtt"),
+    spice = "Vadság",
+    spiceLevels = listOf("családbarát", "csípős", "felnőtt", "elvadult"),
     presets = mapOf(
         ProfilePreset.FIRST_MEETING to "Első találkozás",
         ProfilePreset.FRIENDS_NIGHT to "Haveri pia",
@@ -93,8 +93,8 @@ private val English = Strings(
     drinkingLevels = listOf("alcohol-free", "sipping", "regular", "hardcore"),
     intimacy = "Getting to know",
     intimacyLevels = listOf("just fun", "light", "personal", "deep"),
-    spice = "Spice",
-    spiceLevels = listOf("family friendly", "a bit spicy", "adult", "very adult"),
+    spice = "Wildness",
+    spiceLevels = listOf("family friendly", "a bit spicy", "adult", "wild"),
     presets = mapOf(
         ProfilePreset.FIRST_MEETING to "First meeting",
         ProfilePreset.FRIENDS_NIGHT to "Friends' night",

@@ -49,3 +49,243 @@
 - {id: green-0048, spice: 0, intimacy: 0, text: {hu: "tud bocsánatot kérni", en: "knows how to apologise"}}
 - {id: green-0049, spice: 0, intimacy: 0, text: {hu: "esőben átadja neked az esernyőjét", en: "hands you the umbrella when it rains"}}
 - {id: green-0050, spice: 0, intimacy: 0, text: {hu: "visszahozza, amit kölcsönkért", en: "returns what they borrow"}}
+- {id: green-0051, spice: 0, intimacy: 0, text: {hu: "isteni reggelit készít", en: "makes a divine breakfast"}}
+- {id: green-0052, spice: 0, intimacy: 0, text: {hu: "mindig emlékszik rá, hogyan szereted a kávédat", en: "always remembers how you take your coffee"}}
+- {id: green-0053, spice: 0, intimacy: 0, text: {hu: "magától elmosogat főzés után", en: "washes up on their own after cooking"}}
+- {id: green-0054, spice: 0, intimacy: 0, text: {hu: "tudja, mikor kell megölelni", en: "knows when to give a hug"}}
+- {id: green-0055, spice: 0, intimacy: 0, text: {hu: "végighallgat anélkül, hogy félbeszakítana", en: "listens to you without interrupting"}}
+- {id: green-0056, spice: 0, intimacy: 0, text: {hu: "elismeri, ha tévedett", en: "is able to say sorry"}}
+- {id: green-0057, spice: 0, intimacy: 0, text: {hu: "veled nevet, amikor kínos helyzetbe kerülsz", en: "laughs with you when you end up in an awkward situation"}}
+- {id: green-0058, spice: 0, intimacy: 0, text: {hu: "mindig hoz neked is valamit a boltból", en: "always brings you something from the shop too"}}
+- {id: green-0059, spice: 0, intimacy: 0, text: {hu: "örül a sikereidnek", en: "is happy about your successes"}}
+- {id: green-0060, spice: 0, intimacy: 0, text: {hu: "a legrosszabb napodon is meg tud nevettetni", en: "can make you laugh even on your worst day"}}
+- {id: green-0061, spice: 0, intimacy: 0, text: {hu: "meglep a kedvenc nassolnivalóddal", en: "surprises you with your favourite snack"}}
+- {id: green-0062, spice: 0, intimacy: 0, text: {hu: "minden kutya azonnal megszereti", en: "is instantly loved by every dog"}}
+- {id: green-0063, spice: 0, intimacy: 0, text: {hu: "tud egy jó helyet minden alkalomra", en: "knows a good place for every occasion"}}
+- {id: green-0064, spice: 0, intimacy: 0, text: {hu: "észreveszi, ha új frizurád van", en: "notices when you have a new hairstyle"}}
+- {id: green-0065, spice: 0, intimacy: 0, text: {hu: "szívesen megtanulja a kedvenc játékod szabályait", en: "happily learns the rules of your favourite game"}}
+- {id: green-0066, spice: 0, intimacy: 0, text: {hu: "mindig talál szabad konnektort", en: "always finds a free socket"}}
+- {id: green-0067, spice: 0, intimacy: 0, text: {hu: "csodásan masszírozza a válladat", en: "gives wonderful shoulder massages"}}
+- {id: green-0068, spice: 0, intimacy: 0, text: {hu: "szól, ha étel van a fogad között", en: "tells you if you have food in your teeth"}}
+- {id: green-0069, spice: 0, intimacy: 0, text: {hu: "képes kiválasztani egy filmet tíz percen belül", en: "can pick a film within ten minutes"}}
+- {id: green-0070, spice: 0, intimacy: 0, text: {hu: "megjavítja, ami elromlott", en: "fixes whatever breaks"}}
+- {id: green-0071, spice: 0, intimacy: 0, text: {hu: "sosem eszi meg az utolsó falatodat kérdés nélkül", en: "never eats your last bite without asking"}}
+- {id: green-0072, spice: 0, intimacy: 0, text: {hu: "tudja, hogyan vigasztaljon meg", en: "knows how to comfort you"}}
+- {id: green-0073, spice: 0, intimacy: 0, text: {hu: "titokban feltölti a lemerülő telefonodat", en: "secretly charges your dying phone"}}
+- {id: green-0074, spice: 0, intimacy: 0, text: {hu: "mindig emlékszik a fontos dátumokra", en: "always remembers the important dates"}}
+- {id: green-0075, spice: 0, intimacy: 0, text: {hu: "örömmel táncol veled a konyhában", en: "happily dances with you in the kitchen"}}
+- {id: green-0076, spice: 0, intimacy: 0, text: {hu: "hagy aludni, amikor fáradt vagy", en: "lets you sleep when you're tired"}}
+- {id: green-0077, spice: 0, intimacy: 0, text: {hu: "kiáll melletted egy kellemetlen helyzetben", en: "stands up for you in an awkward situation"}}
+- {id: green-0078, spice: 0, intimacy: 0, text: {hu: "minden utazásra visz rágcsálnivalót", en: "brings snacks on every trip"}}
+- {id: green-0079, spice: 0, intimacy: 0, text: {hu: "remek meglepetéseket talál ki", en: "comes up with great surprises"}}
+- {id: green-0080, spice: 0, intimacy: 0, text: {hu: "könnyen megtalálja a közös hangot a barátaiddal", en: "easily finds common ground with your friends"}}
+- {id: green-0081, spice: 1, intimacy: 1, text: {hu: "úgy néz rád, mintha egy romantikus filmben lennétek", en: "looks at you as if you were in a romantic film"}}
+- {id: green-0082, spice: 1, intimacy: 1, text: {hu: "mindig talál alkalmat egy váratlan csókra", en: "always finds a moment for an unexpected kiss"}}
+- {id: green-0083, spice: 1, intimacy: 1, text: {hu: "remekül flörtöl veled még évek múlva is", en: "still flirts brilliantly with you years later"}}
+- {id: green-0084, spice: 1, intimacy: 1, text: {hu: "kézen fog, amikor legkevésbé számítasz rá", en: "takes your hand when you least expect it"}}
+- {id: green-0085, spice: 1, intimacy: 1, text: {hu: "tudja, hogyan bókoljon úgy, hogy elpirulj", en: "knows how to compliment you so that you blush"}}
+- {id: green-0086, spice: 1, intimacy: 1, text: {hu: "örömmel szervez titkos randit", en: "loves arranging a secret date"}}
+- {id: green-0087, spice: 1, intimacy: 1, text: {hu: "egyetlen pillantással megnevettet a terem túloldaláról", en: "makes you laugh with a single glance across the room"}}
+- {id: green-0088, spice: 1, intimacy: 1, text: {hu: "olyan búcsúcsókot ad, amitől visszafordulsz", en: "gives a goodbye kiss that makes you turn back"}}
+- {id: green-0089, spice: 1, intimacy: 1, text: {hu: "még pizsamában is ellenállhatatlannak talál", en: "finds you irresistible even in pyjamas"}}
+- {id: green-0090, spice: 1, intimacy: 1, text: {hu: "imád veled összebújva elaludni", en: "loves falling asleep cuddled up with you"}}
+- {id: green-0091, spice: 2, intimacy: 1, text: {hu: "megkérdezi, mire vágysz az ágyban", en: "asks what you long for in bed"}}
+- {id: green-0092, spice: 2, intimacy: 1, text: {hu: "tiszteletben tartja a határaidat", en: "respects your boundaries"}}
+- {id: green-0093, spice: 2, intimacy: 1, text: {hu: "kedvesen beszél arról, ami egy randin félresikerült", en: "speaks kindly about what went wrong on a date"}}
+- {id: green-0094, spice: 2, intimacy: 1, text: {hu: "nem ijed meg attól, ha az intimitásról kell beszélni", en: "isn't scared off when intimacy needs to be discussed"}}
+- {id: green-0095, spice: 2, intimacy: 1, text: {hu: "emlékszik rá, milyen csókot szeretsz", en: "remembers what kind of kiss you like"}}
+- {id: green-0096, spice: 2, intimacy: 1, text: {hu: "egyértelműen jelzi, ha vonzódik hozzád", en: "makes it clear when they're attracted to you"}}
+- {id: green-0097, spice: 2, intimacy: 1, text: {hu: "figyel arra, hogy egy meghitt este neked is jóleső legyen", en: "makes sure an intimate evening feels good for you too"}}
+- {id: green-0098, spice: 2, intimacy: 1, text: {hu: "felszabadultan tud nevetni egy kínos ágyjeleneten", en: "can laugh freely about an awkward bedroom moment"}}
+- {id: green-0099, spice: 2, intimacy: 1, text: {hu: "sosem siettet egy meghitt pillanatot", en: "never rushes an intimate moment"}}
+- {id: green-0100, spice: 2, intimacy: 1, text: {hu: "őszintén meg tudja beszélni, ha valami nem esik jól", en: "can honestly say when something doesn't feel right"}}
+- {id: green-0101, spice: 3, intimacy: 1, text: {hu: "élvezi, ha elmondod, mi esik neked jól", en: "loves it when you tell them what you enjoy"}}
+- {id: green-0102, spice: 3, intimacy: 1, text: {hu: "szívesen kényeztet egy egész estén át", en: "happily pampers you all evening"}}
+- {id: green-0103, spice: 3, intimacy: 1, text: {hu: "örömmel kipróbál veled egy közös fantáziát", en: "is happy to try a shared fantasy with you"}}
+- {id: green-0104, spice: 3, intimacy: 1, text: {hu: "nem sértődik meg, ha őszintén beszélsz a vágyaidról", en: "doesn't take offence when you talk honestly about your desires"}}
+- {id: green-0105, spice: 3, intimacy: 1, text: {hu: "odafigyel rá, hogy neked is jó legyen", en: "makes sure it's good for you too"}}
+- {id: green-0106, spice: 3, intimacy: 1, text: {hu: "szívesen játszik veled hálószobai játékokat", en: "loves playing bedroom games with you"}}
+- {id: green-0107, spice: 3, intimacy: 1, text: {hu: "izgatónak találja, ha megmutatod, hol szereted az érintést", en: "finds it exciting when you show where you like to be touched"}}
+- {id: green-0108, spice: 3, intimacy: 1, text: {hu: "magabiztosan beszél a saját szexuális vágyairól", en: "talks confidently about their own desires"}}
+- {id: green-0109, spice: 3, intimacy: 1, text: {hu: "szívesen kísérletezik veled valami újjal", en: "loves experimenting with something new with you"}}
+- {id: green-0110, spice: 3, intimacy: 1, text: {hu: "tudja, hogy az előjáték nem versenyfutás", en: "knows that foreplay isn't a race"}}
+- {id: green-0111, spice: 0, intimacy: 0, text: {hu: "fejből tudja a kedvenc fagyid ízét", en: "knows your favourite ice-cream flavour by heart"}}
+- {id: green-0112, spice: 0, intimacy: 0, text: {hu: "mindig van nála egy csomag papír zsebkendő", en: "always carries a pack of tissues"}}
+- {id: green-0113, spice: 0, intimacy: 0, text: {hu: "képes összeszerelni a bútorokat veszekedés nélkül", en: "can assemble furniture without an argument"}}
+- {id: green-0114, spice: 0, intimacy: 0, text: {hu: "türelmesen elmagyarázza, amit nem értesz", en: "patiently explains what you don't understand"}}
+- {id: green-0115, spice: 0, intimacy: 0, text: {hu: "hagy neked helyet a takaró alatt", en: "makes room for you under the blanket"}}
+- {id: green-0116, spice: 0, intimacy: 0, text: {hu: "megnevetteti a nagyszüleidet", en: "makes your grandparents laugh"}}
+- {id: green-0117, spice: 0, intimacy: 0, text: {hu: "szívesen elkísér a számodra fontos eseményekre", en: "gladly goes with you to events that matter to you"}}
+- {id: green-0118, spice: 0, intimacy: 0, text: {hu: "sosem felejti el meglocsolni a növényeidet", en: "never forgets to water your plants"}}
+- {id: green-0119, spice: 0, intimacy: 0, text: {hu: "remek kirándulóhelyeket fedez fel", en: "finds great hiking spots"}}
+- {id: green-0120, spice: 0, intimacy: 0, text: {hu: "tudja, mikor van szükséged egy kis egyedüllétre", en: "knows when you need a little time alone"}}
+- {id: green-0121, spice: 0, intimacy: 0, text: {hu: "gondolkodás nélkül átadja neked az ablak melletti helyet", en: "hands you the window seat without a second thought"}}
+- {id: green-0122, spice: 0, intimacy: 0, text: {hu: "képes eltévedés közben is megőrizni a nyugalmát", en: "stays calm even when lost"}}
+- {id: green-0123, spice: 0, intimacy: 0, text: {hu: "jóízűen nevet a saját ügyetlenségén", en: "laughs heartily at their own clumsiness"}}
+- {id: green-0124, spice: 0, intimacy: 0, text: {hu: "észreveszi, ha valaki kimarad a beszélgetésből", en: "notices when someone is left out of the conversation"}}
+- {id: green-0125, spice: 0, intimacy: 0, text: {hu: "mindig visszateszi a helyére, amit elvett", en: "always puts back what they took"}}
+- {id: green-0126, spice: 0, intimacy: 0, text: {hu: "szívesen kipróbálja veled az új hobbidat", en: "happily tries your new hobby with you"}}
+- {id: green-0127, spice: 0, intimacy: 0, text: {hu: "egyetlen szatyorral is haza tud hozni egy nagybevásárlást", en: "brings home a whole big shop in a single bag"}}
+- {id: green-0128, spice: 0, intimacy: 0, text: {hu: "emlékszik a történeteid apró részleteire", en: "remembers the little details of your stories"}}
+- {id: green-0129, spice: 0, intimacy: 0, text: {hu: "sosem hagyja az ágyban a morzsákat", en: "never leaves crumbs in the bed"}}
+- {id: green-0130, spice: 0, intimacy: 0, text: {hu: "szívesen gondoskodik rólad, ha beteg vagy", en: "gladly takes care of you when you're ill"}}
+- {id: green-0131, spice: 0, intimacy: 0, text: {hu: "tudja, hogyan kell igazán jó lejátszási listát összeállítani", en: "knows how to put together a really good playlist"}}
+- {id: green-0132, spice: 0, intimacy: 0, text: {hu: "nem neheztel rád egy elvesztett társasjáték miatt", en: "doesn't hold a grudge over a lost board game"}}
+- {id: green-0133, spice: 0, intimacy: 0, text: {hu: "mindig időben szól, ha késni fog", en: "always lets you know in time if they'll be late"}}
+- {id: green-0134, spice: 0, intimacy: 0, text: {hu: "szívesen megosztja veled az esernyőjét", en: "happily shares their umbrella with you"}}
+- {id: green-0135, spice: 0, intimacy: 0, text: {hu: "képes úgy mesélni, hogy mindenki figyel rá", en: "tells stories so that everyone listens"}}
+- {id: green-0136, spice: 0, intimacy: 0, text: {hu: "gondosan kiválogatja neked a legszebb gyümölcsöt", en: "carefully picks the nicest fruit for you"}}
+- {id: green-0137, spice: 0, intimacy: 0, text: {hu: "nem felejti el megköszönni az apró szívességeket sem", en: "doesn't forget to thank you even for small favours"}}
+- {id: green-0138, spice: 0, intimacy: 0, text: {hu: "magától észreveszi, ha elfogyott a vécépapír", en: "notices on their own when the toilet paper has run out"}}
+- {id: green-0139, spice: 0, intimacy: 0, text: {hu: "lelkes közönsége a legfurcsább ötleteidnek", en: "is an enthusiastic audience for your strangest ideas"}}
+- {id: green-0140, spice: 0, intimacy: 0, text: {hu: "fejből tudja, melyik a kedvenc filmed", en: "knows your favourite film by heart"}}
+- {id: green-0141, spice: 1, intimacy: 1, text: {hu: "képes egyetlen üzenettel mosolyt csalni az arcodra", en: "can bring a smile to your face with a single message"}}
+- {id: green-0142, spice: 1, intimacy: 1, text: {hu: "mindig talál egy jó ürügyet arra, hogy megfogja a kezed", en: "always finds a good excuse to hold your hand"}}
+- {id: green-0143, spice: 1, intimacy: 1, text: {hu: "olyan szépen bókol, hogy napokig emlékszel rá", en: "compliments so nicely that you remember it for days"}}
+- {id: green-0144, spice: 1, intimacy: 1, text: {hu: "halkan a füledbe súg valami kedveset", en: "whispers something sweet in your ear"}}
+- {id: green-0145, spice: 1, intimacy: 1, text: {hu: "imád lassúzni veled egy üres szobában", en: "loves slow dancing with you in an empty room"}}
+- {id: green-0146, spice: 1, intimacy: 1, text: {hu: "puszit nyom a homlokodra, amikor rossz napod van", en: "kisses your forehead when you're having a bad day"}}
+- {id: green-0147, spice: 1, intimacy: 1, text: {hu: "még egy bevásárlásból is képes randit csinálni", en: "can turn even a shopping trip into a date"}}
+- {id: green-0148, spice: 1, intimacy: 1, text: {hu: "mindig megvárja, hogy épségben hazaérj egy randi után", en: "always waits until you get home safe after a date"}}
+- {id: green-0149, spice: 1, intimacy: 1, text: {hu: "úgy ölel meg, hogy legszívesebben ott maradnál", en: "hugs you so that you'd rather stay there"}}
+- {id: green-0150, spice: 1, intimacy: 1, text: {hu: "játékosan udvarol neked a hétköznapokon is", en: "courts you playfully even on ordinary days"}}
+- {id: green-0151, spice: 2, intimacy: 1, text: {hu: "bátran beszél arról, mit szeretne egy kapcsolatban", en: "speaks bravely about what they want in a relationship"}}
+- {id: green-0152, spice: 2, intimacy: 1, text: {hu: "nem hasonlítgat a korábbi partnereihez", en: "doesn't compare you to their exes"}}
+- {id: green-0153, spice: 2, intimacy: 1, text: {hu: "megkérdezi, hogy megcsókolhat-e", en: "asks whether they can kiss you"}}
+- {id: green-0154, spice: 2, intimacy: 1, text: {hu: "figyelmesen fogadja, ha egy együttléthez épp nincs kedved", en: "takes it well when you're simply not in the mood"}}
+- {id: green-0155, spice: 2, intimacy: 1, text: {hu: "könnyedén tud beszélni a védekezésről", en: "can easily talk about protection"}}
+- {id: green-0156, spice: 2, intimacy: 1, text: {hu: "a randin minden figyelmét neked szenteli", en: "gives you their full attention on a date"}}
+- {id: green-0157, spice: 2, intimacy: 1, text: {hu: "képes gyengéden közeledni egy vita rendezése után", en: "can approach you gently after settling an argument"}}
+- {id: green-0158, spice: 2, intimacy: 1, text: {hu: "nem szégyelli kimondani, hogy kívánatosnak talál", en: "isn't ashamed to say they find you desirable"}}
+- {id: green-0159, spice: 2, intimacy: 1, text: {hu: "kíváncsi arra, mitől érzed magad vonzónak", en: "is curious what makes you feel attractive"}}
+- {id: green-0160, spice: 2, intimacy: 1, text: {hu: "diszkréten kezeli, amit a meghitt pillanataitokról tud", en: "keeps what they know about your intimate moments discreet"}}
+- {id: green-0161, spice: 3, intimacy: 1, text: {hu: "élvezi, ha te irányítasz az ágyban", en: "loves it when you take the lead in bed"}}
+- {id: green-0162, spice: 3, intimacy: 1, text: {hu: "szívesen megmutatja, mitől érzi jól magát", en: "happily shows what makes them feel good"}}
+- {id: green-0163, spice: 3, intimacy: 1, text: {hu: "izgatónak találja, ha közösen találtok ki egy új játékot", en: "finds it exciting when you choose a new game together"}}
+- {id: green-0164, spice: 3, intimacy: 1, text: {hu: "örömmel tölti az egész estét előjátékkal", en: "happily spends the whole evening on foreplay"}}
+- {id: green-0165, spice: 3, intimacy: 1, text: {hu: "magabiztosan kérdezi meg, milyen tempó esik jól", en: "confidently asks what pace feels good"}}
+- {id: green-0166, spice: 3, intimacy: 1, text: {hu: "szívesen csókolgatja a testedet tetőtől talpig", en: "loves covering your body with kisses from head to toe"}}
+- {id: green-0167, spice: 3, intimacy: 1, text: {hu: "figyel rá, hogy minden kéznél legyen egy meghitt estéhez", en: "makes sure everything is at hand for an intimate evening"}}
+- {id: green-0168, spice: 3, intimacy: 1, text: {hu: "örömmel veszi, ha szex közben elmondod, mit szeretnél", en: "is glad when you say what you'd like during sex"}}
+- {id: green-0169, spice: 3, intimacy: 1, text: {hu: "szex után is szívesen marad veled összebújva", en: "happily stays cuddled up with you after sex"}}
+- {id: green-0170, spice: 3, intimacy: 1, text: {hu: "nem tekinti kudarcnak, ha egy együttlét orgazmus nélkül ér véget", en: "doesn't see it as failure if a night together ends quietly"}}
+- {id: green-0171, spice: 0, intimacy: 0, text: {hu: "mindig tudja, hol van a tartalék elem", en: "always knows where the spare batteries are"}}
+- {id: green-0172, spice: 0, intimacy: 0, text: {hu: "szívesen megtanít valamire, amihez ért", en: "happily teaches you something they're good at"}}
+- {id: green-0173, spice: 0, intimacy: 0, text: {hu: "eszébe jut megdicsérni mások munkáját", en: "remembers to praise other people's work"}}
+- {id: green-0174, spice: 0, intimacy: 0, text: {hu: "talál egy vidám elfoglaltságot, ha elered az eső", en: "finds a fun activity when it starts to rain"}}
+- {id: green-0175, spice: 0, intimacy: 0, text: {hu: "szépen be tud csomagolni egy ajándékot", en: "can wrap a gift beautifully"}}
+- {id: green-0176, spice: 0, intimacy: 0, text: {hu: "tudja, melyik könyvet kinek ajánlja", en: "knows which book to recommend to whom"}}
+- {id: green-0177, spice: 0, intimacy: 0, text: {hu: "tudja, melyik növénynek mennyi víz kell", en: "tells you which plant needs how much water"}}
+- {id: green-0178, spice: 0, intimacy: 0, text: {hu: "az utolsó pillanatban is képes összedobni egy vacsorát", en: "can throw together a dinner at the last minute"}}
+- {id: green-0179, spice: 0, intimacy: 0, text: {hu: "szívesen helyet cserél veled, ha onnan jobban látsz", en: "happily swaps seats with you if you see better from there"}}
+- {id: green-0180, spice: 0, intimacy: 0, text: {hu: "könnyen eligazodik egy ismeretlen városban", en: "easily finds their way around an unfamiliar city"}}
+- {id: green-0181, spice: 0, intimacy: 0, text: {hu: "hagyja, hogy végigmondd a történetedet", en: "lets you finish your story"}}
+- {id: green-0182, spice: 0, intimacy: 0, text: {hu: "mindig van nála működő toll", en: "always has a pen that works"}}
+- {id: green-0183, spice: 0, intimacy: 0, text: {hu: "tud úgy fütyülni, mint egy madár", en: "can whistle like a bird"}}
+- {id: green-0184, spice: 0, intimacy: 0, text: {hu: "gondosan elteszi a fontos használati útmutatókat", en: "carefully keeps the important manuals"}}
+- {id: green-0185, spice: 0, intimacy: 0, text: {hu: "a legunalmasabb várakozást is feldobja", en: "livens up even the dullest wait"}}
+- {id: green-0186, spice: 0, intimacy: 0, text: {hu: "pontosan érkezik a közös programokra", en: "arrives on time to shared plans"}}
+- {id: green-0187, spice: 0, intimacy: 0, text: {hu: "megjegyzi, melyik ételt nem szereted", en: "remembers which food you don't like"}}
+- {id: green-0188, spice: 0, intimacy: 0, text: {hu: "lelkesen fogadja az új vendégeket", en: "welcomes new guests with enthusiasm"}}
+- {id: green-0189, spice: 0, intimacy: 0, text: {hu: "ügyesen megjavítja az elakadt cipzárt", en: "skilfully fixes a stuck zip"}}
+- {id: green-0190, spice: 0, intimacy: 0, text: {hu: "utazás előtt ellenőrzi, mindenkinél megvan-e a jegy", en: "checks before a trip that everyone has their ticket"}}
+- {id: green-0191, spice: 0, intimacy: 0, text: {hu: "örömmel mesél a régi családi fényképekről", en: "loves telling stories about old family photos"}}
+- {id: green-0192, spice: 0, intimacy: 0, text: {hu: "játék közben sem felejti el, hogy a többiek szórakozni jöttek", en: "doesn't forget during a game that the others came to have fun"}}
+- {id: green-0193, spice: 0, intimacy: 0, text: {hu: "képes megtalálni a párját egy elkallódott zokninak", en: "can find the pair of a lost sock"}}
+- {id: green-0194, spice: 0, intimacy: 0, text: {hu: "szívesen készít képet a társaságról", en: "happily takes a photo of the group"}}
+- {id: green-0195, spice: 0, intimacy: 0, text: {hu: "jó érzékkel választ érett dinnyét", en: "has a good instinct for picking a ripe melon"}}
+- {id: green-0196, spice: 0, intimacy: 0, text: {hu: "sosem kezdi el nélküled a közösen nézett sorozat következő részét", en: "never starts the next episode of your shared series without you"}}
+- {id: green-0197, spice: 0, intimacy: 0, text: {hu: "remekül utánozza az állathangokat", en: "does brilliant animal impressions"}}
+- {id: green-0198, spice: 0, intimacy: 0, text: {hu: "egy hosszú út előtt feltölti a lejátszási listát", en: "loads up the playlist before a long journey"}}
+- {id: green-0199, spice: 0, intimacy: 0, text: {hu: "észreveszi, ha valaki fázik, és hoz neki egy takarót", en: "notices when someone is cold and brings them a blanket"}}
+- {id: green-0200, spice: 0, intimacy: 0, text: {hu: "egy rosszul sikerült tervből is kihoz valami jót", en: "makes something good out of a plan that went wrong"}}
+- {id: green-0201, spice: 1, intimacy: 1, text: {hu: "magabiztosan végigtáncol egy számot akkor is, ha senki sem követi", en: "dances a whole song confidently even if nobody joins in"}}
+- {id: green-0202, spice: 1, intimacy: 1, text: {hu: "bevallja, ha egész nap fordítva volt rajta a póló", en: "admits it if their T-shirt was on backwards all day"}}
+- {id: green-0203, spice: 1, intimacy: 1, text: {hu: "önként elmeséli, milyen kínos beceneve volt az iskolában", en: "willingly tells you their embarrassing school nickname"}}
+- {id: green-0204, spice: 1, intimacy: 1, text: {hu: "nyugodtan visszakérdez, ha harmadszor sem hallotta valaki nevét", en: "calmly asks again when they haven't caught someone's name for the third time"}}
+- {id: green-0205, spice: 1, intimacy: 1, text: {hu: "nevetve mutatja meg a félresikerült igazolványképét", en: "laughs as they show their awful ID photo"}}
+- {id: green-0206, spice: 1, intimacy: 1, text: {hu: "képes segítséget kérni, amikor eltévedt", en: "can ask for help when lost"}}
+- {id: green-0207, spice: 1, intimacy: 1, text: {hu: "elismeri, ha csak úgy tett, mintha értené a társasjáték szabályait", en: "admits they only pretended to understand the board game rules"}}
+- {id: green-0208, spice: 1, intimacy: 1, text: {hu: "vidáman fogadja, ha rajtakapják, hogy a háziállatához beszél", en: "cheerfully takes it when caught talking to their pet"}}
+- {id: green-0209, spice: 1, intimacy: 1, text: {hu: "bevallja, amikor véletlenül magának tapsolt egy videóhívásban", en: "admits clapping for themself by accident on a video call"}}
+- {id: green-0210, spice: 1, intimacy: 1, text: {hu: "nem csinál ügyet abból, ha hangosan megkordul a gyomra", en: "doesn't make a fuss when their stomach rumbles loudly"}}
+- {id: green-0211, spice: 2, intimacy: 1, text: {hu: "másnaposan is rendet rak maga után a buli helyszínén", en: "tidies up after themself at the party venue even when hungover"}}
+- {id: green-0212, spice: 2, intimacy: 1, text: {hu: "időben szól, ha nem fér bele neki egy drága közös program", en: "lets you know in time if an expensive group plan doesn't fit their budget"}}
+- {id: green-0213, spice: 2, intimacy: 1, text: {hu: "elismeri, ha kényelmetlen beszélgetés elől menekült", en: "admits when they ran away from an uncomfortable conversation"}}
+- {id: green-0214, spice: 2, intimacy: 1, text: {hu: "rendezi a tartozását anélkül, hogy emlékeztetni kellene", en: "settles their debt without needing a reminder"}}
+- {id: green-0215, spice: 2, intimacy: 1, text: {hu: "őszintén bevallja, ha elfelejtett befizetni egy számlát", en: "honestly admits when they forgot to pay a bill"}}
+- {id: green-0216, spice: 2, intimacy: 1, text: {hu: "bocsánatot kér attól, akit a háta mögött kibeszélt", en: "apologises to someone they gossiped about behind their back"}}
+- {id: green-0217, spice: 2, intimacy: 1, text: {hu: "képes segítséget kérni, ha összecsaptak a feje felett a teendők", en: "can ask for help when the to-dos pile up over their head"}}
+- {id: green-0218, spice: 2, intimacy: 1, text: {hu: "szól a munkahelyén, ha olyan hibát követett el, ami másokat is érint", en: "speaks up at work about a mistake that affects others too"}}
+- {id: green-0219, spice: 2, intimacy: 1, text: {hu: "nem titkolja, ha egy váratlan kiadás megterheli a pénztárcáját", en: "doesn't hide it when an unexpected expense strains their wallet"}}
+- {id: green-0220, spice: 2, intimacy: 1, text: {hu: "képes változtatni egy szokásán, ha az megnehezíti az együttélést", en: "can change a habit if it makes living together harder"}}
+- {id: green-0221, spice: 3, intimacy: 1, text: {hu: "bevallja a vendégeknek, ha véletlenül eltört náluk valami", en: "owns up to guests if they've accidentally broken something"}}
+- {id: green-0222, spice: 3, intimacy: 1, text: {hu: "szól, ha egy buliban valaki cipőjére öntötte az italát, és felajánlja a tisztítást", en: "tells you if they spilled a drink on someone's shoes at a party, and offers to clean them"}}
+- {id: green-0223, spice: 3, intimacy: 1, text: {hu: "vállalja, ha ő törte el a közös konyhai gépet", en: "owns up to breaking the shared kitchen appliance"}}
+- {id: green-0224, spice: 3, intimacy: 1, text: {hu: "elmeséli, amikor lámpaláztól elfelejtette a saját nevét egy állásinterjún", en: "tells the story of forgetting their own name at a job interview from nerves"}}
+- {id: green-0225, spice: 3, intimacy: 1, text: {hu: "bevallja, ha részegen elküldte a főnökének a róla szóló panaszüzenetet", en: "admits it if they drunkenly sent their boss a message complaining about them"}}
+- {id: green-0226, spice: 3, intimacy: 1, text: {hu: "őszintén elmondja, amikor a család előtt lepleződött le egy kínos titka", en: "honestly tells of the time an embarrassing secret came out in front of the family"}}
+- {id: green-0227, spice: 3, intimacy: 1, text: {hu: "képes segítséget kérni, amikor kulcs nélkül rekedt egy vendégségben", en: "can ask for help when locked out without keys at someone's house"}}
+- {id: green-0228, spice: 3, intimacy: 1, text: {hu: "szól, ha véletlenül mindenkinek elküldte a nagyon kínos keresési előzményeit", en: "tells you if they accidentally sent everyone their very embarrassing search history"}}
+- {id: green-0229, spice: 3, intimacy: 1, text: {hu: "vállalja, ha a céges bulin sírva panaszkodott a főnökének a fizetésére", en: "owns up to crying to their boss about their salary at the work party"}}
+- {id: green-0230, spice: 3, intimacy: 1, text: {hu: "elmeséli, amikor egy liftben rekedt idegenekkel", en: "tells the story of getting stuck in a lift with strangers"}}
+- {id: green-0231, spice: 0, intimacy: 0, text: {hu: "mindig tudja, mikor érdemes elindulni a dugó elkerüléséhez", en: "always knows when to set off to avoid the traffic"}}
+- {id: green-0232, spice: 0, intimacy: 0, text: {hu: "mindig talál egy árnyékos helyet a piknikhez", en: "always finds a shady spot for the picnic"}}
+- {id: green-0233, spice: 0, intimacy: 0, text: {hu: "szívesen kölcsönadja a kedvenc könyvét", en: "happily lends out their favourite book"}}
+- {id: green-0234, spice: 0, intimacy: 0, text: {hu: "felismeri a dalt már az első néhány hangból", en: "recognises a song from the first few notes"}}
+- {id: green-0235, spice: 0, intimacy: 0, text: {hu: "a legkuszább kábeleket is türelmesen kibogozza", en: "patiently untangles even the messiest cables"}}
+- {id: green-0236, spice: 0, intimacy: 0, text: {hu: "észben tartja, mikor kell elindulni a vonathoz", en: "keeps in mind when to leave for the train"}}
+- {id: green-0237, spice: 0, intimacy: 0, text: {hu: "tudja, melyik dobozban van az olló", en: "knows which box the scissors are in"}}
+- {id: green-0238, spice: 0, intimacy: 0, text: {hu: "kreatív programot talál ki egy hosszú autóútra", en: "comes up with a creative game for a long car journey"}}
+- {id: green-0239, spice: 0, intimacy: 0, text: {hu: "kedvesen megkínálja a későn érkező vendégeket is", en: "kindly offers food to late-arriving guests too"}}
+- {id: green-0240, spice: 0, intimacy: 0, text: {hu: "gondosan elrakja a maradék ételt", en: "carefully puts away the leftovers"}}
+- {id: green-0241, spice: 0, intimacy: 0, text: {hu: "mindig talál egy szabad padot a parkban", en: "always finds a free bench in the park"}}
+- {id: green-0242, spice: 0, intimacy: 0, text: {hu: "kiszúrja a legjobb ajánlatot a boltban", en: "spots the best deal in the shop"}}
+- {id: green-0243, spice: 0, intimacy: 0, text: {hu: "szívesen segít cipekedni", en: "happily helps carry things"}}
+- {id: green-0244, spice: 0, intimacy: 0, text: {hu: "pontosan tudja, melyik kulcs melyik zárba való", en: "knows exactly which key fits which lock"}}
+- {id: green-0245, spice: 0, intimacy: 0, text: {hu: "fel tud vidítani egy rosszul sikerült nap után", en: "can cheer you up after a bad day"}}
+- {id: green-0246, spice: 0, intimacy: 0, text: {hu: "mindig becsomagol egy pulóvert arra az esetre, ha lehűlne a levegő", en: "always packs a jumper in case the air cools down"}}
+- {id: green-0247, spice: 0, intimacy: 0, text: {hu: "megtalálja az elveszettnek hitt társasjáték-alkatrészeket", en: "finds the board-game pieces you thought were lost"}}
+- {id: green-0248, spice: 0, intimacy: 0, text: {hu: "észreveszi a szép apróságokat egy séta közben", en: "notices the lovely little things on a walk"}}
+- {id: green-0249, spice: 0, intimacy: 0, text: {hu: "ügyesen hajtogat papírrepülőt", en: "folds a mean paper aeroplane"}}
+- {id: green-0250, spice: 0, intimacy: 0, text: {hu: "szívesen kivárja, amíg kiválasztod a sütidet", en: "happily waits while you pick your biscuit"}}
+- {id: green-0251, spice: 0, intimacy: 0, text: {hu: "jól bánik a félénk háziállatokkal", en: "is good with shy pets"}}
+- {id: green-0252, spice: 0, intimacy: 0, text: {hu: "eszébe jut megkérdezni, mások mit ennének vacsorára", en: "remembers to ask what others would like for dinner"}}
+- {id: green-0253, spice: 0, intimacy: 0, text: {hu: "mindig tud egy érdekes kérdést egy hosszú beszélgetéshez", en: "always has an interesting question for a long conversation"}}
+- {id: green-0254, spice: 0, intimacy: 0, text: {hu: "szívesen újrajátssza veled a kedvenc társasjátékodat", en: "happily replays your favourite board game with you"}}
+- {id: green-0255, spice: 0, intimacy: 0, text: {hu: "képes egyetlen szobanövényből egész dzsungelt nevelni", en: "can grow a whole jungle from a single houseplant"}}
+- {id: green-0256, spice: 0, intimacy: 0, text: {hu: "menet közben is tud új útvonalat tervezni", en: "can plan a new route on the go"}}
+- {id: green-0257, spice: 0, intimacy: 0, text: {hu: "gondosan visszazárja a zacskókat a kamrában", en: "carefully reseals the bags in the pantry"}}
+- {id: green-0258, spice: 0, intimacy: 0, text: {hu: "emlékszik rá, melyik barátja milyen teát szeret", en: "remembers which of their friends likes which tea"}}
+- {id: green-0259, spice: 0, intimacy: 0, text: {hu: "türelmesen kivárja, míg mindenki elkészül az indulással", en: "patiently waits until everyone is ready to leave"}}
+- {id: green-0260, spice: 0, intimacy: 0, text: {hu: "szívesen megosztja a frissen sült pogácsáját", en: "happily shares their freshly baked scones"}}
+- {id: green-0261, spice: 1, intimacy: 1, text: {hu: "nevetve bevallja, ha egész nap ételfolt volt a nadrágján", en: "laughs and admits they had a food stain on their trousers all day"}}
+- {id: green-0262, spice: 1, intimacy: 1, text: {hu: "képes jókedvűen újra elénekelni egy elrontott karaoke-számot", en: "can cheerfully sing a botched karaoke song again"}}
+- {id: green-0263, spice: 1, intimacy: 1, text: {hu: "elismeri, ha véletlenül rossz személynek panaszkodott egy filmről", en: "admits it if they complained about a film to the wrong person"}}
+- {id: green-0264, spice: 1, intimacy: 1, text: {hu: "magától kijavítja, ha percekig rossz néven szólított valakit", en: "corrects themself when they called someone by the wrong name for minutes"}}
+- {id: green-0265, spice: 1, intimacy: 1, text: {hu: "bevallja, ha egy videóhívásban sokáig némítva beszélt", en: "admits it if they spoke on mute for ages on a video call"}}
+- {id: green-0266, spice: 1, intimacy: 1, text: {hu: "nem sértődik meg, ha kinevetik a saját kitalálta táncmozdulatán", en: "doesn't take offence when people laugh at their self-invented dance move"}}
+- {id: green-0267, spice: 1, intimacy: 1, text: {hu: "őszintén megmondja, ha nem emlékszik valakire, akivel már találkozott", en: "honestly says when they don't remember someone they've already met"}}
+- {id: green-0268, spice: 1, intimacy: 1, text: {hu: "mosolyogva viseli, ha kiszakad a szatyor a bolt előtt", en: "smiles through it when the bag splits outside the shop"}}
+- {id: green-0269, spice: 1, intimacy: 1, text: {hu: "meg meri kérni a társaságot, hogy magyarázzák el újra a viccet", en: "dares to ask the group to explain the joke again"}}
+- {id: green-0270, spice: 1, intimacy: 1, text: {hu: "gond nélkül bevallja, ha titokban utána kellett néznie egy közismert szónak", en: "admits without fuss they secretly had to look up a well-known word"}}
+- {id: green-0271, spice: 2, intimacy: 1, text: {hu: "elnézést kér, ha másnaposan le kellett mondania egy közös programot", en: "apologises when they had to cancel a shared plan because of a hangover"}}
+- {id: green-0272, spice: 2, intimacy: 1, text: {hu: "szól a barátjának, ha megbántotta egy részeg megjegyzéssel", en: "tells a friend if they hurt them with a drunken remark"}}
+- {id: green-0273, spice: 2, intimacy: 1, text: {hu: "vállalja a részét, ha egy közös utazás túllépte a tervezett költségkeretet", en: "takes their share when a group trip went over budget"}}
+- {id: green-0274, spice: 2, intimacy: 1, text: {hu: "nem költ mások pénzéből anélkül, hogy előbb megkérdezné őket", en: "doesn't spend other people's money without asking them first"}}
+- {id: green-0275, spice: 2, intimacy: 1, text: {hu: "képes bevallani, ha irigy egy barátja sikerére", en: "can admit to being jealous of a friend's success"}}
+- {id: green-0276, spice: 2, intimacy: 1, text: {hu: "segítséget ajánl, ha valaki kellemetlenül érzi magát egy buli után", en: "offers help when someone feels uncomfortable after a party"}}
+- {id: green-0277, spice: 2, intimacy: 1, text: {hu: "őszintén szól, ha túl fáradt ahhoz, hogy mások gondjait meghallgassa", en: "honestly says when they're too tired to listen to others' troubles"}}
+- {id: green-0278, spice: 2, intimacy: 1, text: {hu: "bevallja a lakótársának, ha véletlenül tönkretette a ruháját", en: "admits to a flatmate that they accidentally ruined their clothes"}}
+- {id: green-0279, spice: 2, intimacy: 1, text: {hu: "nem tereli másra a felelősséget egy munkahelyi baklövésért", en: "doesn't shift the blame for a blunder at work"}}
+- {id: green-0280, spice: 2, intimacy: 1, text: {hu: "őszintén megmondja, ha egy családi programra nincs lelkiereje elmenni", en: "honestly says when they don't have the energy for a family event"}}
+- {id: green-0281, spice: 3, intimacy: 1, text: {hu: "bevallja, ha vendégségben véletlenül kiöntötte a vörösbort a fehér szőnyegre", en: "owns up to spilling red wine on a white carpet while visiting"}}
+- {id: green-0282, spice: 3, intimacy: 1, text: {hu: "szól a házigazdának, ha eltörte a kedvenc tányérját", en: "tells the host if they broke their favourite plate"}}
+- {id: green-0283, spice: 3, intimacy: 1, text: {hu: "képes elmesélni, amikor a főnöke előtt szakadt szét a nadrágja", en: "can tell the story of their trousers splitting in front of their boss"}}
+- {id: green-0284, spice: 3, intimacy: 1, text: {hu: "nem titkolja, ha egy hosszú buszúton elaludt, és túlment a megállón", en: "doesn't hide it when they fell asleep on a long bus ride and missed their stop"}}
+- {id: green-0285, spice: 3, intimacy: 1, text: {hu: "vállalja, ha részegen sírva felolvasta a családi csoportnak szánt panaszait", en: "owns up when they drunkenly read their complaints aloud, in tears, to the family group"}}
+- {id: green-0286, spice: 3, intimacy: 1, text: {hu: "bocsánatot kér, ha egy buliban véletlenül tönkretette a házigazda kedvenc lámpáját", en: "apologises if they accidentally wrecked the host's favourite lamp at a party"}}
+- {id: green-0287, spice: 3, intimacy: 1, text: {hu: "elmeséli, amikor a nyitva felejtett kamerája előtt alsónadrágban táncolt", en: "tells the story of dancing in their underpants in front of a camera they'd left on"}}
+- {id: green-0288, spice: 3, intimacy: 1, text: {hu: "bevallja, ha egy nyaraláson a medencébe esett teljes ruhában, részegen", en: "admits it when they fell into the pool fully dressed, drunk, on holiday"}}
+- {id: green-0289, spice: 3, intimacy: 1, text: {hu: "szól a lakótársának, ha véletlenül megette a közös kamra összes ennivalóját", en: "tells their flatmate if they accidentally ate everything in the shared pantry"}}
+- {id: green-0290, spice: 3, intimacy: 1, text: {hu: "vállalja, ha a céges bulin hangosan előadta, pontosan miért utálja a munkáját", en: "owns up to loudly explaining at the work party exactly why they hate their job"}}

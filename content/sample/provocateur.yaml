@@ -35,3 +35,323 @@
 - {id: prov-0034, spice: 0, intimacy: 0, text: {hu: "Az emojik többet mondanak, mint a szavak.", en: "Emojis say more than words."}}
 - {id: prov-0035, spice: 0, intimacy: 0, text: {hu: "A társasjáték komoly dolog, veszíteni nem szégyen, hanem tragédia.", en: "Board games are serious: losing is no shame, it's a tragedy."}}
 - {id: prov-0036, spice: 0, intimacy: 0, text: {hu: "A mentás csoki valójában fogkrém.", en: "Mint chocolate is really toothpaste."}}
+- {id: prov-0037, spice: 0, intimacy: 0, text: {hu: "A vacsorát később érdemes enni, mint ahogy szokás.", en: "Dinner is best eaten later than is customary."}}
+- {id: prov-0038, spice: 0, intimacy: 0, text: {hu: "A sült krumpli jobb hidegen, mint frissen.", en: "Chips are better cold than fresh."}}
+- {id: prov-0039, spice: 0, intimacy: 0, text: {hu: "A leves nem számít rendes vacsorának.", en: "Soup doesn't count as a proper dinner."}}
+- {id: prov-0040, spice: 0, intimacy: 0, text: {hu: "A desszertet teljesen elfogadható a főétel előtt megenni.", en: "It is perfectly acceptable to eat dessert before the main course."}}
+- {id: prov-0041, spice: 0, intimacy: 0, text: {hu: "A torta szélén lévő krém a legjobb rész.", en: "The icing on the edge of the cake is the best part."}}
+- {id: prov-0042, spice: 0, intimacy: 0, text: {hu: "A tejet jobb hidegen inni, mint melegen.", en: "Milk is better cold than warm."}}
+- {id: prov-0043, spice: 0, intimacy: 0, text: {hu: "A csokit jobb hűtőben tartani.", en: "Chocolate is better kept in the fridge."}}
+- {id: prov-0044, spice: 0, intimacy: 0, text: {hu: "A pizzaszélre nem érdemes gyomorhelyet pazarolni.", en: "Pizza crust isn't worth the stomach space."}}
+- {id: prov-0045, spice: 0, intimacy: 0, text: {hu: "A lekvár jobb a palacsintán, mint a csoki.", en: "Jam on pancakes beats chocolate."}}
+- {id: prov-0046, spice: 0, intimacy: 0, text: {hu: "A büfében minden jobb ízű, mint egy elegáns étteremben.", en: "Everything tastes better at a snack bar than at an elegant restaurant."}}
+- {id: prov-0047, spice: 0, intimacy: 0, text: {hu: "Az étlapról rendelni jobb, mint svédasztalról válogatni.", en: "Ordering from a menu beats picking from a buffet."}}
+- {id: prov-0048, spice: 0, intimacy: 0, text: {hu: "Egy közepes házi étel többet ér, mint egy tökéletes rendelt vacsora.", en: "A decent home-cooked meal is worth more than a perfect takeaway dinner."}}
+- {id: prov-0049, spice: 0, intimacy: 0, text: {hu: "A maradék pizzát teljesen felesleges felmelegíteni.", en: "Leftover pizza doesn't need reheating at all."}}
+- {id: prov-0050, spice: 0, intimacy: 0, text: {hu: "A pattogatott kukorica sósan az igazi.", en: "Popcorn is best salted."}}
+- {id: prov-0051, spice: 0, intimacy: 0, text: {hu: "A kávé illata jobb, mint az íze.", en: "Coffee smells better than it tastes."}}
+- {id: prov-0052, spice: 0, intimacy: 0, text: {hu: "A születésnapi torta elfújása nem túl étvágygerjesztő szokás.", en: "Blowing out birthday candles isn't a very appetising custom."}}
+- {id: prov-0053, spice: 0, intimacy: 0, text: {hu: "A nyaralás legjobb része a hazajövetel.", en: "The best part of a holiday is coming home."}}
+- {id: prov-0054, spice: 0, intimacy: 0, text: {hu: "Egy jó esős nap többet ér, mint egy túl meleg strandnap.", en: "A good rainy day beats a scorching beach day."}}
+- {id: prov-0055, spice: 0, intimacy: 0, text: {hu: "Nyaraláskor hiba előre megtervezni minden napot.", en: "It's a mistake to plan every day of a holiday in advance."}}
+- {id: prov-0056, spice: 0, intimacy: 0, text: {hu: "Városnézéskor a helyi szupermarket érdekesebb, mint a legtöbb múzeum.", en: "On city breaks the local supermarket is more interesting than most museums."}}
+- {id: prov-0057, spice: 0, intimacy: 0, text: {hu: "Egy utazáson elfogadható külön programot szervezni a többiektől.", en: "On a trip it is acceptable to plan your own activities apart from the others."}}
+- {id: prov-0058, spice: 0, intimacy: 0, text: {hu: "Egy hétvégi kiránduláshoz is megéri bőröndöt vinni.", en: "A suitcase is worth taking even for a weekend trip."}}
+- {id: prov-0059, spice: 0, intimacy: 0, text: {hu: "A strandolás több készülődéssel jár, mint amennyi örömet ad.", en: "A beach day takes more preparation than the fun it gives."}}
+- {id: prov-0060, spice: 0, intimacy: 0, text: {hu: "A legjobb nyaralós fotókon nem szerepelnek emberek.", en: "The best holiday photos have no people in them."}}
+- {id: prov-0061, spice: 0, intimacy: 0, text: {hu: "A sorozatokat nyugodtan el lehet kezdeni az utolsó évadnál.", en: "You can safely start a series at its final season."}}
+- {id: prov-0062, spice: 0, intimacy: 0, text: {hu: "Teljesen elfogadható előre elolvasni egy film végét.", en: "It is perfectly acceptable to read the ending of a film in advance."}}
+- {id: prov-0063, spice: 0, intimacy: 0, text: {hu: "Egy filmet otthon nézni jobb élmény, mint moziban.", en: "Watching a film at home beats the cinema."}}
+- {id: prov-0064, spice: 0, intimacy: 0, text: {hu: "A folytatások gyakran jobbak az eredetinél.", en: "Sequels are often better than the original."}}
+- {id: prov-0065, spice: 0, intimacy: 0, text: {hu: "A sorozatok főcímét soha nem kellene átugrani.", en: "You should never skip the intro of a series."}}
+- {id: prov-0066, spice: 0, intimacy: 0, text: {hu: "Egy hosszú filmnek kötelezően kellene szünetet tartania.", en: "Every long film should be required to have an interval."}}
+- {id: prov-0067, spice: 0, intimacy: 0, text: {hu: "A valóságshow-k izgalmasabbak, mint a legtöbb krimisorozat.", en: "Reality shows are more exciting than most crime series."}}
+- {id: prov-0068, spice: 0, intimacy: 0, text: {hu: "A rossz filmekről jobb beszélgetni, mint a jókról.", en: "Bad films are better to talk about than good ones."}}
+- {id: prov-0069, spice: 0, intimacy: 0, text: {hu: "A könyvnek nem kötelessége jobbnak lennie a filmnél.", en: "A book doesn't have to be better than the film."}}
+- {id: prov-0070, spice: 0, intimacy: 0, text: {hu: "A telefonálás udvariasabb, mint a hangüzenet.", en: "Phone calls are more polite than voice messages."}}
+- {id: prov-0071, spice: 0, intimacy: 0, text: {hu: "Egy háromperces hangüzenet már telefonhívásnak számít.", en: "A three-minute voice message counts as a phone call."}}
+- {id: prov-0072, spice: 0, intimacy: 0, text: {hu: "Üzenetre másnap válaszolni teljesen rendben van.", en: "Replying to a message the next day is perfectly fine."}}
+- {id: prov-0073, spice: 0, intimacy: 0, text: {hu: "A csoportos beszélgetésekben kötelező lenne kikapcsolni az értesítéseket.", en: "Notifications should be switched off in group chats."}}
+- {id: prov-0074, spice: 0, intimacy: 0, text: {hu: "Egy program lemondásához elég indok, hogy valakinek nincs kedve elmenni.", en: "Not feeling like going is reason enough to cancel a plan."}}
+- {id: prov-0075, spice: 0, intimacy: 0, text: {hu: "A pontos érkezés fontosabb, mint hogy valaki hozzon valamit a buliba.", en: "Arriving on time matters more than bringing something to a party."}}
+- {id: prov-0076, spice: 0, intimacy: 0, text: {hu: "Vendégségben teljesen rendben van megkérdezni a wifi jelszavát érkezés után.", en: "At someone's home it is perfectly fine to ask for the wifi password after arriving."}}
+- {id: prov-0077, spice: 0, intimacy: 0, text: {hu: "A vendégeknek illik segíteniük a pakolásban.", en: "Guests should help with the tidying up."}}
+- {id: prov-0078, spice: 0, intimacy: 0, text: {hu: "Az a jó házigazda, aki megmondja, mikor ért véget a buli.", en: "A good host is one who says when the party is over."}}
+- {id: prov-0079, spice: 0, intimacy: 0, text: {hu: "Meglepetéspartit csak annak szabad szervezni, aki biztosan szereti.", en: "Only organise a surprise party for someone who will definitely like it."}}
+- {id: prov-0080, spice: 0, intimacy: 0, text: {hu: "Az ajándékot teljesen rendben van továbbajándékozni.", en: "Regifting a present is perfectly fine."}}
+- {id: prov-0081, spice: 0, intimacy: 0, text: {hu: "A közös számlát mindig egyenlően kellene elosztani.", en: "The bill should always be split equally."}}
+- {id: prov-0082, spice: 0, intimacy: 0, text: {hu: "A társasjátékban az élvezet kedvéért néha belefér nem a győzelemre játszani.", en: "In a board game it's sometimes fine not to play to win, just for fun."}}
+- {id: prov-0083, spice: 0, intimacy: 0, text: {hu: "A karaoke jobb, ha senki sem tud igazán énekelni.", en: "Karaoke is better when nobody can really sing."}}
+- {id: prov-0084, spice: 0, intimacy: 0, text: {hu: "Egy bulin a konyha érdekesebb hely, mint a nappali.", en: "At a party the kitchen is more interesting than the living room."}}
+- {id: prov-0085, spice: 0, intimacy: 0, text: {hu: "A táncparketten csak akkor jó a zene, ha beszélgetni már nem lehet mellette.", en: "The music on the dance floor is only good if you can no longer talk over it."}}
+- {id: prov-0086, spice: 0, intimacy: 0, text: {hu: "Egy jó beszélgetés megér egy félbehagyott filmet.", en: "A good conversation is worth more than a half-finished film."}}
+- {id: prov-0087, spice: 0, intimacy: 0, text: {hu: "A pizsamában töltött nap ugyanolyan hasznos lehet, mint egy programokkal teli nap.", en: "A day in pyjamas can be as useful as a day full of plans."}}
+- {id: prov-0088, spice: 0, intimacy: 0, text: {hu: "Az ágyat reggelente teljesen felesleges bevetni.", en: "There is no point making the bed in the morning."}}
+- {id: prov-0089, spice: 0, intimacy: 0, text: {hu: "Az ébresztőórán a szundi gomb többet árt, mint használ.", en: "The snooze button does more harm than good."}}
+- {id: prov-0090, spice: 0, intimacy: 0, text: {hu: "A zokniban alvás kényelmesebb, mint mezítláb.", en: "Sleeping in socks is more comfortable than sleeping barefoot."}}
+- {id: prov-0091, spice: 0, intimacy: 0, text: {hu: "A hideg szoba jobb az alváshoz, mint a meleg.", en: "A cold room is better for sleeping than a warm one."}}
+- {id: prov-0092, spice: 0, intimacy: 0, text: {hu: "A vasalás a legtöbb ruhánál időpazarlás.", en: "Ironing is a waste of time for most clothes."}}
+- {id: prov-0093, spice: 0, intimacy: 0, text: {hu: "Egy kényelmes cipő bármilyen ünnepi alkalomra megfelel.", en: "A comfortable pair of shoes suits any festive occasion."}}
+- {id: prov-0094, spice: 0, intimacy: 0, text: {hu: "Az online vásárolt ruha visszaküldése a vásárlás természetes része.", en: "Returning clothes bought online is a natural part of shopping."}}
+- {id: prov-0095, spice: 0, intimacy: 0, text: {hu: "A lakásban a legjobb hely nem a kanapé, hanem a konyhaasztal.", en: "The best spot in the flat is the kitchen table, not the sofa."}}
+- {id: prov-0096, spice: 0, intimacy: 0, text: {hu: "A szobanövény jobb ajándék, mint a vágott virág.", en: "A houseplant is a better gift than cut flowers."}}
+- {id: prov-0097, spice: 0, intimacy: 0, text: {hu: "Az ősz a legjobb évszak a bulizáshoz.", en: "Autumn is the best season for partying."}}
+- {id: prov-0098, spice: 0, intimacy: 0, text: {hu: "A hó csak addig szép, amíg nem kell kimenni benne.", en: "Snow is only pretty as long as you don't have to go out in it."}}
+- {id: prov-0099, spice: 0, intimacy: 0, text: {hu: "A spontaneitás túlértékelt: a legjobb programokat előre megszervezik.", en: "Spontaneity is overrated: the best plans are made in advance."}}
+- {id: prov-0100, spice: 0, intimacy: 0, text: {hu: "A születésnapot jobb a tényleges napon ünnepelni, mint hétvégén.", en: "It's better to celebrate your birthday on the actual day than at the weekend."}}
+- {id: prov-0101, spice: 0, intimacy: 0, text: {hu: "Egy baráti találkozóra teljesen rendben van egyedül érkezni akkor is, ha valaki párkapcsolatban él.", en: "It's perfectly fine to go to a friends' get-together alone even if you're in a relationship."}}
+- {id: prov-0102, spice: 1, intimacy: 1, text: {hu: "Az első randin jobb sétálni, mint beülni valahová.", en: "It's better to walk than to sit down somewhere on a first date."}}
+- {id: prov-0103, spice: 1, intimacy: 1, text: {hu: "Az első csóknál jobb, ha valaki előre megkérdezi, hogy lehet-e.", en: "Before a first kiss it's better to ask first."}}
+- {id: prov-0104, spice: 1, intimacy: 1, text: {hu: "Teljesen rendben van, ha egy jó randi után valaki még aznap ír.", en: "It's perfectly fine to text the same day after a good date."}}
+- {id: prov-0105, spice: 1, intimacy: 1, text: {hu: "A flörtölés akkor is szórakoztató lehet, ha senki sem akar folytatást.", en: "Flirting can be fun even if nobody wants it to go anywhere."}}
+- {id: prov-0106, spice: 1, intimacy: 1, text: {hu: "Egy kínos első randi még simán megérhet egy másodikat.", en: "An awkward first date can easily be worth a second."}}
+- {id: prov-0107, spice: 1, intimacy: 1, text: {hu: "Randin teljesen elfogadható külön fizetni.", en: "Splitting the bill on a date is perfectly acceptable."}}
+- {id: prov-0108, spice: 1, intimacy: 1, text: {hu: "A társkeresős profilban egy vicces bemutatkozás többet ér, mint egy jó fotó.", en: "On a dating profile a funny bio is worth more than a good photo."}}
+- {id: prov-0109, spice: 2, intimacy: 1, text: {hu: "Párkapcsolatban is teljesen rendben van külön nyaralni.", en: "It's perfectly fine to go on separate holidays even in a relationship."}}
+- {id: prov-0110, spice: 2, intimacy: 1, text: {hu: "Egy kapcsolat elején érdemes beszélni arról, ki mennyi egyedüllétet szeretne.", en: "At the start of a relationship it's worth talking about how much alone time each person wants."}}
+- {id: prov-0111, spice: 2, intimacy: 1, text: {hu: "Az exszel való barátság önmagában nem figyelmeztető jel.", en: "Being friends with your ex isn't a warning sign in itself."}}
+- {id: prov-0112, spice: 2, intimacy: 1, text: {hu: "A romantikus gesztusok jobbak a hétköznapokon, mint évfordulón.", en: "Romantic gestures are better on ordinary days than on anniversaries."}}
+- {id: prov-0113, spice: 3, intimacy: 1, text: {hu: "A szexről könnyebb őszintén beszélni, ha közben nevetni is lehet.", en: "It's easier to talk about sex honestly if you can laugh while doing it."}}
+- {id: prov-0114, spice: 3, intimacy: 1, text: {hu: "A szexben a jó kommunikáció fontosabb, mint a spontaneitás.", en: "Good communication in sex matters more than spontaneity."}}
+- {id: prov-0115, spice: 3, intimacy: 1, text: {hu: "Teljesen rendben van szex közben meggondolni magunkat.", en: "It's perfectly fine to change your mind during sex."}}
+- {id: prov-0116, spice: 3, intimacy: 1, text: {hu: "A szexuális vágyak megbeszélése lehet ugyanolyan izgalmas, mint maga a szex.", en: "Talking about sexual desires can be just as exciting as sex itself."}}
+- {id: prov-0117, spice: 0, intimacy: 0, text: {hu: "A palacsinta vacsorának is tökéletes.", en: "Pancakes are perfect for dinner too."}}
+- {id: prov-0118, spice: 0, intimacy: 0, text: {hu: "A legjobb szendvicsben több a töltelék, mint a kenyér.", en: "The best sandwich has more filling than bread."}}
+- {id: prov-0119, spice: 0, intimacy: 0, text: {hu: "A chipses zacskó alján lévő morzsa a legfinomabb.", en: "The crumbs at the bottom of a crisp packet are the tastiest."}}
+- {id: prov-0120, spice: 0, intimacy: 0, text: {hu: "A fagylalt télen esik igazán jól.", en: "Ice cream tastes best in winter."}}
+- {id: prov-0121, spice: 0, intimacy: 0, text: {hu: "A sütemény nyers tésztája csábítóbb, mint a kész süti.", en: "Raw cookie dough is more tempting than the finished biscuit."}}
+- {id: prov-0122, spice: 0, intimacy: 0, text: {hu: "Az étteremben mindig a legfurcsább nevű fogást érdemes választani.", en: "At a restaurant you should always pick the dish with the strangest name."}}
+- {id: prov-0123, spice: 0, intimacy: 0, text: {hu: "Az étlapon található képek inkább elveszik az étvágyat.", en: "Pictures on the menu put you off your food."}}
+- {id: prov-0124, spice: 0, intimacy: 0, text: {hu: "A házi készítésű hamburger jobb evőeszközzel, mint kézzel.", en: "A homemade burger is better with cutlery than with your hands."}}
+- {id: prov-0125, spice: 0, intimacy: 0, text: {hu: "A rántott ételek másnap még finomabbak.", en: "Fried food tastes even better the next day."}}
+- {id: prov-0126, spice: 0, intimacy: 0, text: {hu: "Az étel illata ugyanolyan fontos, mint az íze.", en: "The smell of food is as important as its taste."}}
+- {id: prov-0127, spice: 0, intimacy: 0, text: {hu: "A túlságosan szépen tálalt ételt rossz érzés megenni.", en: "It feels wrong to eat food that is plated too beautifully."}}
+- {id: prov-0128, spice: 0, intimacy: 0, text: {hu: "A reggelihez járó péksütemény jobb, ha nem édes.", en: "Pastries for breakfast are better when they're not sweet."}}
+- {id: prov-0129, spice: 0, intimacy: 0, text: {hu: "A közös nassolnivaló utolsó darabját nyugodtan el lehet venni kérdezés nélkül.", en: "It's fine to take the last piece of a shared snack without asking."}}
+- {id: prov-0130, spice: 0, intimacy: 0, text: {hu: "A mogyoróvajas szendvicshez nem kell lekvár.", en: "Peanut butter sandwiches don't need jam."}}
+- {id: prov-0131, spice: 0, intimacy: 0, text: {hu: "A víz a legjobb ital az étkezéshez.", en: "Water is the best drink with a meal."}}
+- {id: prov-0132, spice: 0, intimacy: 0, text: {hu: "A bevásárlólistától eltérni a vásárlás legjobb része.", en: "Straying from the shopping list is the best part of shopping."}}
+- {id: prov-0133, spice: 0, intimacy: 0, text: {hu: "A bevásárlókocsi használata egyetlen kosárnyi áruhoz is indokolt.", en: "Using a trolley is justified even for a single basketful."}}
+- {id: prov-0134, spice: 0, intimacy: 0, text: {hu: "A pénztárnál állva meggondolni magunkat egy termékről teljesen rendben van.", en: "Changing your mind about a product at the till is perfectly fine."}}
+- {id: prov-0135, spice: 0, intimacy: 0, text: {hu: "A vásárlás közben készített bevásárlólista is hasznos.", en: "Making a shopping list while shopping is useful too."}}
+- {id: prov-0136, spice: 0, intimacy: 0, text: {hu: "Az önkiszolgáló pénztár jobb találmány, mint a házhoz szállítás.", en: "Self-checkouts are a better invention than home delivery."}}
+- {id: prov-0137, spice: 0, intimacy: 0, text: {hu: "A születésnapi jókívánság üzenetben ugyanolyan kedves, mint telefonon.", en: "A birthday message is just as nice as a phone call."}}
+- {id: prov-0138, spice: 0, intimacy: 0, text: {hu: "A névtelen ajándékcsere szórakoztatóbb, mint a személyre szabott ajándékozás.", en: "An anonymous gift swap is more fun than personalised gifts."}}
+- {id: prov-0139, spice: 0, intimacy: 0, text: {hu: "A kívánságlista megkönnyíti az ajándékozást.", en: "A wish list makes gift-giving easier."}}
+- {id: prov-0140, spice: 0, intimacy: 0, text: {hu: "Az ajándékcsomagolást érdemes óvatosan kibontani, hogy újra lehessen használni.", en: "Wrapping paper should be opened carefully so it can be reused."}}
+- {id: prov-0141, spice: 0, intimacy: 0, text: {hu: "A kézzel írt üdvözlőkártya jobb, mint egy hosszú digitális üzenet.", en: "A handwritten card beats a long digital message."}}
+- {id: prov-0142, spice: 0, intimacy: 0, text: {hu: "Egy baráti vacsorán teljesen elfogadható előre megmondani, ki mit hozzon.", en: "At a dinner among friends it's fine to say in advance who brings what."}}
+- {id: prov-0143, spice: 0, intimacy: 0, text: {hu: "A társaságban nyugodtan lehet nemet mondani egy közös fotóra.", en: "In company it's fine to say no to a group photo."}}
+- {id: prov-0144, spice: 0, intimacy: 0, text: {hu: "A kéretlen tanácsot akkor is illik meghallgatni, ha nem kérjük megfogadni.", en: "You should listen to unsolicited advice even if you don't intend to follow it."}}
+- {id: prov-0145, spice: 0, intimacy: 0, text: {hu: "A bókot jobb egyszerűen megköszönni, mint visszabókolni.", en: "It's better to simply say thank you to a compliment than to return it."}}
+- {id: prov-0146, spice: 0, intimacy: 0, text: {hu: "Egy hosszú barátságban nem kell mindent közösen szeretni.", en: "In a long friendship you don't have to love everything together."}}
+- {id: prov-0147, spice: 0, intimacy: 0, text: {hu: "A közös program kezdetét jobb későbbre mondani, mint a tényleges érkezési idő.", en: "It's better to announce a later start for a shared plan than the real arrival time."}}
+- {id: prov-0148, spice: 0, intimacy: 0, text: {hu: "Aki megérkezik egy buliba, választhasson magának helyet az asztalnál.", en: "Whoever arrives at a party should be able to choose their own seat at the table."}}
+- {id: prov-0149, spice: 0, intimacy: 0, text: {hu: "A buli elején jobb beszélgetni, a végén jobb játszani.", en: "At the start of a party it's better to talk, and at the end to play."}}
+- {id: prov-0150, spice: 0, intimacy: 0, text: {hu: "Egy jó bulihoz nem szükséges háttérzene.", en: "A good party doesn't need background music."}}
+- {id: prov-0151, spice: 0, intimacy: 0, text: {hu: "A tánc tanulható, nem kell hozzá külön tehetség.", en: "Dancing can be learned: it doesn't need special talent."}}
+- {id: prov-0152, spice: 0, intimacy: 0, text: {hu: "A társasjáték szabályait játék közben a legkönnyebb megtanulni.", en: "The easiest way to learn board game rules is while playing."}}
+- {id: prov-0153, spice: 0, intimacy: 0, text: {hu: "Egy játékesten érdemes ugyanazzal a játékkal több kört játszani.", en: "At a games night it is worth playing the same game for several rounds."}}
+- {id: prov-0154, spice: 0, intimacy: 0, text: {hu: "A csapatjátékok szórakoztatóbbak, mint az egyéni versenyek.", en: "Team games are more fun than individual competitions."}}
+- {id: prov-0155, spice: 0, intimacy: 0, text: {hu: "A vesztés utáni visszavágó a játék legjobb része.", en: "The rematch after losing is the best part of a game."}}
+- {id: prov-0156, spice: 0, intimacy: 0, text: {hu: "Az új társasjáték kipróbálása izgalmasabb, mint egy régi kedvenc elővétele.", en: "Trying a new board game is more exciting than going back to an old favourite."}}
+- {id: prov-0157, spice: 0, intimacy: 0, text: {hu: "Az autóban az utas választhassa a zenét.", en: "In the car the passenger should choose the music."}}
+- {id: prov-0158, spice: 0, intimacy: 0, text: {hu: "Egy hosszú vonatút élvezetesebb, mint egy rövid repülőút.", en: "A long train journey is more enjoyable than a short flight."}}
+- {id: prov-0159, spice: 0, intimacy: 0, text: {hu: "Utazáskor jobb eltévedni, mint végig térképet nézni.", en: "When travelling it's better to get lost than to stare at a map the whole time."}}
+- {id: prov-0160, spice: 0, intimacy: 0, text: {hu: "Egy nyaraláson a semmittevés is teljes értékű program.", en: "Doing nothing on holiday is a full-value activity."}}
+- {id: prov-0161, spice: 0, intimacy: 0, text: {hu: "Utazásra jobb túl korán érkezni, mint éppen időben.", en: "For a journey it's better to be far too early than just in time."}}
+- {id: prov-0162, spice: 0, intimacy: 0, text: {hu: "A helyfoglalás megéri a felárat egy hosszabb úton.", en: "Reserving a seat is worth the extra charge on a longer trip."}}
+- {id: prov-0163, spice: 0, intimacy: 0, text: {hu: "Egy új várost gyalog a legjobb felfedezni.", en: "The best way to discover a new city is on foot."}}
+- {id: prov-0164, spice: 0, intimacy: 0, text: {hu: "A képeslap jobb úti emlék, mint egy hűtőmágnes.", en: "A postcard is a better souvenir than a fridge magnet."}}
+- {id: prov-0165, spice: 0, intimacy: 0, text: {hu: "A helyi ételek kipróbálása fontosabb, mint a híres látnivalók megnézése.", en: "Trying local food is more important than seeing the famous sights."}}
+- {id: prov-0166, spice: 0, intimacy: 0, text: {hu: "A hotelben a reggeli a szállás legfontosabb része.", en: "Breakfast is the most important part of a hotel stay."}}
+- {id: prov-0167, spice: 0, intimacy: 0, text: {hu: "Az ablak melletti ülés jobb, mint a folyosó melletti.", en: "A window seat is better than an aisle seat."}}
+- {id: prov-0168, spice: 0, intimacy: 0, text: {hu: "A kényelmes szállás többet ér, mint a központi elhelyezkedés.", en: "A comfortable place to stay is worth more than a central location."}}
+- {id: prov-0169, spice: 0, intimacy: 0, text: {hu: "Egy könyvet teljesen rendben van félbehagyni.", en: "It's perfectly fine to give up on a book."}}
+- {id: prov-0170, spice: 0, intimacy: 0, text: {hu: "A könyvekbe szabad jegyzetelni.", en: "It's fine to write notes in books."}}
+- {id: prov-0171, spice: 0, intimacy: 0, text: {hu: "A zenét hallgatva hatékonyabb dolgozni.", en: "Working to music is more productive."}}
+- {id: prov-0172, spice: 0, intimacy: 0, text: {hu: "Ugyanazt a filmet többször megnézni jobb, mint kockáztatni egy ismeretlennel.", en: "Watching the same film again is better than risking an unknown one."}}
+- {id: prov-0173, spice: 0, intimacy: 0, text: {hu: "Egy sorozatepizód végén a stáblistát is érdemes megnézni.", en: "At the end of a series episode it's worth watching the credits too."}}
+- {id: prov-0174, spice: 0, intimacy: 0, text: {hu: "A lejátszási listát jobb keverve hallgatni, mint sorrendben.", en: "Playlists are better on shuffle than in order."}}
+- {id: prov-0175, spice: 0, intimacy: 0, text: {hu: "A koncerteken a lassú dalok a legemlékezetesebbek.", en: "Slow songs are the most memorable at concerts."}}
+- {id: prov-0176, spice: 0, intimacy: 0, text: {hu: "Egy jó reklámot érdemes végignézni.", en: "A good advert is worth watching to the end."}}
+- {id: prov-0177, spice: 0, intimacy: 0, text: {hu: "A filmnézés közbeni beszélgetés hozzáadhat az élményhez.", en: "Chatting while watching a film can add to the experience."}}
+- {id: prov-0178, spice: 0, intimacy: 0, text: {hu: "A telefon háttérképe akkor jó, ha egyszerű.", en: "A phone wallpaper is good when it's simple."}}
+- {id: prov-0179, spice: 0, intimacy: 0, text: {hu: "A papíralapú naptár kényelmesebb, mint a digitális.", en: "A paper calendar is more convenient than a digital one."}}
+- {id: prov-0180, spice: 0, intimacy: 0, text: {hu: "Az újévi fogadalmat bármelyik hónapban el lehet kezdeni.", en: "A New Year's resolution can be started in any month."}}
+- {id: prov-0181, spice: 0, intimacy: 0, text: {hu: "A hétfő alkalmasabb a pihenésre, mint a vasárnap.", en: "Monday is better for resting than Sunday."}}
+- {id: prov-0182, spice: 1, intimacy: 1, text: {hu: "Az első randin egy egyszerű kávé jobb, mint egy elegáns vacsora.", en: "On a first date a simple coffee beats an elegant dinner."}}
+- {id: prov-0183, spice: 1, intimacy: 1, text: {hu: "Egy randi akkor is lehet sikeres, ha nem lesz belőle újabb találkozó.", en: "A date can be a success even if there's no second meeting."}}
+- {id: prov-0184, spice: 1, intimacy: 1, text: {hu: "A nyilvános szerelmi vallomás inkább kellemetlen, mint romantikus.", en: "A public declaration of love is more awkward than romantic."}}
+- {id: prov-0185, spice: 1, intimacy: 1, text: {hu: "A randi előtti hosszú üzenetváltás elveszi az első találkozó izgalmát.", en: "A long chat before a date takes the excitement out of the first meeting."}}
+- {id: prov-0186, spice: 1, intimacy: 1, text: {hu: "Egy jól sikerült bók jobb nyitás, mint egy vicces bemutatkozás.", en: "A well-judged compliment is a better opener than a funny introduction."}}
+- {id: prov-0187, spice: 1, intimacy: 1, text: {hu: "Első randin teljesen rendben van megemlíteni, hogy valaki izgul.", en: "On a first date it's perfectly fine to mention that you're nervous."}}
+- {id: prov-0188, spice: 1, intimacy: 1, text: {hu: "Egy randi végén jobb egyértelműen elköszönni, mint találgatásra hagyni a másikat.", en: "At the end of a date it's better to say a clear goodbye than to leave the other guessing."}}
+- {id: prov-0189, spice: 2, intimacy: 1, text: {hu: "A pároknak nem kell minden hobbijukat megosztaniuk egymással.", en: "Couples don't have to share all their hobbies with each other."}}
+- {id: prov-0190, spice: 2, intimacy: 1, text: {hu: "Egy kapcsolatban a külön ágyban alvás ugyanolyan jól működhet, mint a közös.", en: "In a relationship sleeping in separate beds can work as well as sharing."}}
+- {id: prov-0191, spice: 2, intimacy: 1, text: {hu: "Romantikusabb közösen vacsorát főzni, mint étterembe menni.", en: "Cooking dinner together is more romantic than going to a restaurant."}}
+- {id: prov-0192, spice: 2, intimacy: 1, text: {hu: "A párkapcsolati évforduló elfelejtése önmagában nem nagy ügy.", en: "Forgetting an anniversary isn't a big deal in itself."}}
+- {id: prov-0193, spice: 3, intimacy: 1, text: {hu: "A hálószobában a világítás fontosabb, mint a zene.", en: "In the bedroom lighting matters more than music."}}
+- {id: prov-0194, spice: 3, intimacy: 1, text: {hu: "A szexuális fantáziákat nem kell feltétlenül megvalósítani ahhoz, hogy izgalmasak legyenek.", en: "Sexual fantasies don't have to be acted out to be exciting."}}
+- {id: prov-0195, spice: 3, intimacy: 1, text: {hu: "Egy kapcsolatban teljesen rendben van előre időt szánni a szexre.", en: "In a relationship it's perfectly fine to set time aside for sex in advance."}}
+- {id: prov-0196, spice: 3, intimacy: 1, text: {hu: "Szex közben a visszajelzés vonzóbb, mint a találgatás.", en: "During sex feedback is sexier than guessing."}}
+- {id: prov-0197, spice: 0, intimacy: 0, text: {hu: "A házimunkát jobb egyetlen nagy nekifutással letudni.", en: "It's best to do the housework in one big go."}}
+- {id: prov-0198, spice: 0, intimacy: 0, text: {hu: "A kényelmes otthoni ruhát nem kell lecserélni a váratlan vendégek miatt.", en: "You don't have to change out of comfy home clothes for unexpected guests."}}
+- {id: prov-0199, spice: 0, intimacy: 0, text: {hu: "A legjobb beszélgetések akkor kezdődnek, amikor már mindenki indulna haza.", en: "The best conversations begin when everyone is about to head home."}}
+- {id: prov-0200, spice: 0, intimacy: 0, text: {hu: "Egy bulin jobb kevésféle harapnivaló, ha abból mindenki kedvence van.", en: "At a party it's better to have few snacks if everyone loves them."}}
+- {id: prov-0201, spice: 0, intimacy: 0, text: {hu: "A vendégeknek szabad beleszólniuk a buli zenéjébe.", en: "Guests should be allowed to have a say in the party music."}}
+- {id: prov-0202, spice: 0, intimacy: 0, text: {hu: "A közös programon mindenkinek legyen joga indoklás nélkül leülni pihenni.", en: "Everyone should have the right to sit down and rest on a group outing without explaining."}}
+- {id: prov-0203, spice: 0, intimacy: 0, text: {hu: "A házimunkához hangos zene kell.", en: "Housework needs loud music."}}
+- {id: prov-0204, spice: 0, intimacy: 0, text: {hu: "Aki főz, annak ne kelljen elmosogatnia.", en: "Whoever cooks shouldn't have to wash up."}}
+- {id: prov-0205, spice: 0, intimacy: 0, text: {hu: "A hűtőben mindig legyen egy polc a maradékoknak.", en: "There should always be a shelf in the fridge for leftovers."}}
+- {id: prov-0206, spice: 0, intimacy: 0, text: {hu: "Egy új receptet elsőre is szabad szemmérték alapján elkészíteni.", en: "It's fine to make a new recipe by eye the first time."}}
+- {id: prov-0207, spice: 0, intimacy: 0, text: {hu: "Az első sorban ülni jobb egy előadáson, mint hátulról figyelni.", en: "At a lecture it's better to sit in the front row than watch from the back."}}
+- {id: prov-0208, spice: 0, intimacy: 0, text: {hu: "A hosszú hétvége többet ér otthon, mint egy zsúfolt kiránduláson.", en: "A long weekend is worth more at home than on a crowded trip."}}
+- {id: prov-0209, spice: 0, intimacy: 0, text: {hu: "A vakációra vitt könyvből már az is számít, ha csak tíz oldalt olvasunk.", en: "For a book taken on holiday, even ten pages count."}}
+- {id: prov-0210, spice: 0, intimacy: 0, text: {hu: "A családi recepteken nyugodtan lehet változtatni.", en: "Family recipes can be changed."}}
+- {id: prov-0211, spice: 0, intimacy: 0, text: {hu: "A gyerekkori kedvenc ételeket felnőttként is érdemes újra megkóstolni.", en: "It's worth tasting your childhood favourite foods again as an adult."}}
+- {id: prov-0212, spice: 0, intimacy: 0, text: {hu: "A régi fényképeket jobb együtt nézegetni, mint egyedül.", en: "Old photos are better looked at together than alone."}}
+- {id: prov-0213, spice: 0, intimacy: 0, text: {hu: "A társaságban az is részt vesz a játékban, aki csak figyel.", en: "Someone who just watches is still part of the game."}}
+- {id: prov-0214, spice: 0, intimacy: 0, text: {hu: "A közös döntéseknél a szavazás jobb, mint addig beszélgetni, amíg mindenki egyetért.", en: "For group decisions voting is better than talking until everyone agrees."}}
+- {id: prov-0215, spice: 0, intimacy: 0, text: {hu: "Aki előbb ébred egy közös nyaraláson, nyugodtan induljon el egyedül reggelizni.", en: "On a shared holiday whoever wakes first can go out for breakfast alone."}}
+- {id: prov-0216, spice: 0, intimacy: 0, text: {hu: "A jövőre nézve jobb néhány rugalmas terv, mint egy részletes menetrend.", en: "For the future a few flexible plans beat a detailed timetable."}}
+- {id: prov-0217, spice: 1, intimacy: 1, text: {hu: "Aki nem emlékszik valakinek a nevére, inkább kérdezze meg újra.", en: "If you don't remember someone's name, it's better to ask again."}}
+- {id: prov-0218, spice: 1, intimacy: 1, text: {hu: "Teljesen elfogadható ugyanazt a történetet többször elmesélni, ha jó a csattanója.", en: "It's fine to tell the same story several times if the punchline is good."}}
+- {id: prov-0219, spice: 1, intimacy: 1, text: {hu: "Egy vendég nyugodtan kérheti, hogy halkítsák le a zenét.", en: "A guest can happily ask for the music to be turned down."}}
+- {id: prov-0220, spice: 1, intimacy: 1, text: {hu: "A buliban hamar elfáradni nem igényel magyarázatot.", en: "Getting tired early at a party needs no explanation."}}
+- {id: prov-0221, spice: 1, intimacy: 1, text: {hu: "Aki véletlenül rossz embernek integet, fejezze be magabiztosan az integetést.", en: "If you wave at the wrong person, finish waving with confidence."}}
+- {id: prov-0222, spice: 1, intimacy: 1, text: {hu: "A családi fotókról nyugodtan ki lehet válogatni az előnytelen képeket.", en: "It's fine to pick the unflattering pictures out of family photos."}}
+- {id: prov-0223, spice: 1, intimacy: 1, text: {hu: "A régi frizurákról készült fotókat érdemes megőrizni a jövő generációinak.", en: "Photos of old hairstyles should be kept for future generations."}}
+- {id: prov-0224, spice: 1, intimacy: 1, text: {hu: "Ha valaki elfelejti a mondandóját, jobb bevallani, mint rögtönözni.", en: "If you forget what you were saying, it's better to admit it than to improvise."}}
+- {id: prov-0225, spice: 1, intimacy: 1, text: {hu: "Az elrontott házi süteményt is ki lehet tenni a vendégek elé.", en: "A failed homemade cake can still go in front of guests."}}
+- {id: prov-0226, spice: 1, intimacy: 1, text: {hu: "A közös hűtőben minden ételre érdemes ráírni a tulajdonosa nevét.", en: "Every food in a shared fridge should have its owner's name on it."}}
+- {id: prov-0227, spice: 1, intimacy: 1, text: {hu: "Aki elalszik egy közös filmnézésen, ne követelje, hogy kezdjék újra.", en: "Whoever falls asleep during a shared film shouldn't demand a restart."}}
+- {id: prov-0228, spice: 1, intimacy: 1, text: {hu: "A munkahelyi videóhívásban teljesen rendben van kikapcsolt kamerával részt venni.", en: "At work it's perfectly fine to join a video call with your camera off."}}
+- {id: prov-0229, spice: 1, intimacy: 1, text: {hu: "A rosszul sikerült ajándéknál kedvesebb őszintén megmondani, hogy nem találták el.", en: "With a bad present it's kinder to honestly say it missed the mark."}}
+- {id: prov-0230, spice: 1, intimacy: 1, text: {hu: "Ha valaki felismer egy régi ismerőst a boltban, nem köteles odamenni beszélgetni.", en: "If you spot an old acquaintance in a shop, you don't have to go over and chat."}}
+- {id: prov-0231, spice: 1, intimacy: 1, text: {hu: "A társasjáték közben elkövetett véletlen szabályszegést utólag is érdemes kijavítani.", en: "It's worth correcting an accidental rule break in a board game afterwards."}}
+- {id: prov-0232, spice: 1, intimacy: 1, text: {hu: "Egy közös utazáson elfogadható füldugóval kizárni a többiek horkolását.", en: "On a shared trip it's acceptable to block out the others' snoring with earplugs."}}
+- {id: prov-0233, spice: 1, intimacy: 1, text: {hu: "A nyaralás alatt kapott üzenetekre ráérünk hazaérkezés után válaszolni.", en: "Messages received on holiday can wait until you're home."}}
+- {id: prov-0234, spice: 1, intimacy: 1, text: {hu: "A régi, kellemetlen internetes bejegyzéseket jobb törölni, mint magyarázkodni miattuk.", en: "Old embarrassing internet posts are better deleted than explained."}}
+- {id: prov-0235, spice: 1, intimacy: 1, text: {hu: "Aki nem érti a viccet, nyugodtan kérdezzen vissza.", en: "If you don't get a joke, just ask."}}
+- {id: prov-0236, spice: 1, intimacy: 1, text: {hu: "Jobb egy ügyetlen, de őszinte bocsánatkérés, mint egy tökéletesen megfogalmazott üzenet.", en: "A clumsy but honest apology beats a perfectly worded message."}}
+- {id: prov-0237, spice: 2, intimacy: 1, text: {hu: "A másnaposság elfogadható indok egy baráti program lemondására.", en: "A hangover is an acceptable reason to cancel a plan with friends."}}
+- {id: prov-0238, spice: 2, intimacy: 1, text: {hu: "Egy bulin a vendégeknek illik szólniuk, ha valaki szemmel láthatóan túl sokat ivott.", en: "At a party guests should say something if someone has clearly had too much to drink."}}
+- {id: prov-0239, spice: 2, intimacy: 1, text: {hu: "Teljesen rendben van alkoholmentes italt választani magyarázkodás nélkül.", en: "It's perfectly fine to choose a non-alcoholic drink without explaining."}}
+- {id: prov-0240, spice: 2, intimacy: 1, text: {hu: "Egy felnőttnek nem kell beszámolnia a családjának arról, mire költi a pénzét.", en: "An adult doesn't have to tell their family what they spend their money on."}}
+- {id: prov-0241, spice: 2, intimacy: 1, text: {hu: "A fizetésekről való beszélgetés hasznosabb, mint amennyire kellemetlen.", en: "Talking about salaries is more useful than it is uncomfortable."}}
+- {id: prov-0242, spice: 2, intimacy: 1, text: {hu: "A pénzkölcsönzés gyakrabban árt egy barátságnak, mint használ.", en: "Lending money harms friendships more often than it helps."}}
+- {id: prov-0243, spice: 2, intimacy: 1, text: {hu: "Aki anyagilag megszorult, nyugodtan mondja le a számára drága közös programot.", en: "Whoever is short of money should feel free to cancel a plan that's too expensive."}}
+- {id: prov-0244, spice: 2, intimacy: 1, text: {hu: "A munkahelyen nem kell részletesen elmondani, miért van szükségünk szabadnapra.", en: "At work you don't have to explain in detail why you need a day off."}}
+- {id: prov-0245, spice: 2, intimacy: 1, text: {hu: "A munkahelyi bulin teljesen elfogadható egyáltalán nem inni.", en: "At a work party it's perfectly acceptable not to drink at all."}}
+- {id: prov-0246, spice: 2, intimacy: 1, text: {hu: "Egy rossz főnökről szóló őszinte véleményt jobb vele négyszemközt megosztani.", en: "Honest views about a bad boss are best shared with them one to one."}}
+- {id: prov-0247, spice: 2, intimacy: 1, text: {hu: "A lakótársnak joga van tudni, ha valaki rendszeresen nála alszik vendégként.", en: "A flatmate has the right to know if someone regularly stays over."}}
+- {id: prov-0248, spice: 2, intimacy: 1, text: {hu: "A közös lakás szabályait jobb írásban rögzíteni, még barátok között is.", en: "The rules of a shared flat are better written down, even among friends."}}
+- {id: prov-0249, spice: 2, intimacy: 1, text: {hu: "A családtagoknak sem jár automatikusan kulcs egymás lakásához.", en: "Even family members don't automatically get a key to your home."}}
+- {id: prov-0250, spice: 2, intimacy: 1, text: {hu: "A közeli barátoknak is lehetnek titkaik egymás előtt.", en: "Even close friends can have secrets from one another."}}
+- {id: prov-0251, spice: 2, intimacy: 1, text: {hu: "Ha egy barátság rendszeresen kimerít, rendben van távolságot tartani.", en: "If a friendship regularly drains you, it's fine to keep your distance."}}
+- {id: prov-0252, spice: 2, intimacy: 1, text: {hu: "A családnak sem kell minden életdöntést előre bejelenteni.", en: "Even family doesn't need to be told every life decision in advance."}}
+- {id: prov-0253, spice: 2, intimacy: 1, text: {hu: "A régi hazugságot akkor is érdemes bevallani, ha már senki sem emlékszik rá.", en: "It's worth admitting an old lie even if nobody remembers it."}}
+- {id: prov-0254, spice: 2, intimacy: 1, text: {hu: "Az egészségügyi problémákat nem kell megosztani a munkatársakkal.", en: "You don't have to share health problems with colleagues."}}
+- {id: prov-0255, spice: 2, intimacy: 1, text: {hu: "Egy nyaralás költségkeretéről még a foglalás előtt beszélni kell.", en: "A holiday's budget should be discussed before booking."}}
+- {id: prov-0256, spice: 2, intimacy: 1, text: {hu: "Az előfizetéseket a közös háztartásban is mindenkinek magának kellene fizetnie.", en: "In a shared household everyone should pay for their own subscriptions."}}
+- {id: prov-0257, spice: 3, intimacy: 1, text: {hu: "A közös fürdőszobában a szabályokat jobb előre megbeszélni a lakótársakkal.", en: "Shared bathroom rules are better agreed in advance with flatmates."}}
+- {id: prov-0258, spice: 3, intimacy: 1, text: {hu: "Ha valakire rányitnak a fürdőben, neki is joga van bosszankodni.", en: "If someone walks in on you in the bathroom, you have the right to be annoyed too."}}
+- {id: prov-0259, spice: 3, intimacy: 1, text: {hu: "Aki vendégségben eltör valamit, azonnal szóljon a házigazdának.", en: "Whoever breaks something at someone's home should tell the host right away."}}
+- {id: prov-0260, spice: 3, intimacy: 1, text: {hu: "Egy közös fürdőszobában mindenki takarítson fel maga után.", en: "In a shared bathroom everyone should clean up after themselves."}}
+- {id: prov-0261, spice: 3, intimacy: 1, text: {hu: "A kínos botlásról a közeli barátnak kötelessége négyszemközt szólni.", en: "A close friend has a duty to mention an awkward slip-up quietly and in private."}}
+- {id: prov-0262, spice: 3, intimacy: 1, text: {hu: "Egy rossz nap részleteit teljesen rendben van megosztani a legjobb baráttal.", en: "It's fine to share the details of a bad day with your best friend."}}
+- {id: prov-0263, spice: 3, intimacy: 1, text: {hu: "Aki másnaposan kellemetlenséget okoz a vendéglátójának, hozza rendbe, amint képes rá.", en: "Whoever causes trouble for their host while hungover should put it right as soon as they can."}}
+- {id: prov-0264, spice: 3, intimacy: 1, text: {hu: "Egy buli utáni emlékezetkiesésből nem szabad viccet csinálni, ha közben mások aggódtak.", en: "You shouldn't joke about a memory blackout after a party if others were worried."}}
+- {id: prov-0265, spice: 3, intimacy: 1, text: {hu: "A kínos részeg üzenetet jobb másnap nyíltan megbeszélni, mint úgy tenni, mintha meg sem történt volna.", en: "An awkward drunk message is better talked about openly the next day than ignored."}}
+- {id: prov-0266, spice: 3, intimacy: 1, text: {hu: "Ha valaki a céges bulin megbántja a főnökét, hétfőn kérjen bocsánatot.", en: "If someone upsets their boss at the work party, they should apologise on Monday."}}
+- {id: prov-0267, spice: 3, intimacy: 1, text: {hu: "A családi ebéden elhangzó kínos titokért az felel, aki kifecsegi.", en: "Whoever blurts out an awkward secret at a family lunch is responsible for it."}}
+- {id: prov-0268, spice: 3, intimacy: 1, text: {hu: "Ha valaki rajtakapja a lakótársát törölközőben a folyosón, elég később megbeszélni a szabályokat.", en: "If you catch your flatmate in a towel in the hallway, it's enough to talk about the rules later."}}
+- {id: prov-0269, spice: 3, intimacy: 1, text: {hu: "A lakótársakkal előre meg kell állapodni abban, ki mikor használja a fürdőt.", en: "Flatmates should agree in advance who uses the bathroom when."}}
+- {id: prov-0270, spice: 3, intimacy: 1, text: {hu: "A nyilvános helyen elkövetett kisebb botlást jobb bevallani, mint másra nézni.", en: "It's better to admit a small public embarrassment than to blame someone else."}}
+- {id: prov-0271, spice: 3, intimacy: 1, text: {hu: "Aki véletlenül a családi csoportba küld egy nagyon kínos üzenetet, inkább magyarázza meg, mint törölje szó nélkül.", en: "Whoever sends a very awkward message to the family group should explain it, not quietly delete it."}}
+- {id: prov-0272, spice: 3, intimacy: 1, text: {hu: "Ha egy kínos üzenetet rossz ember kap meg, a címzettnek illik jeleznie, hogy tévedés történt.", en: "If the wrong person gets an awkward message, the recipient should say it was a mistake."}}
+- {id: prov-0273, spice: 3, intimacy: 1, text: {hu: "A keresési előzmények akkor is magánügyek, ha valaki más telefonján kerestünk rá valamire.", en: "Search history stays private even if you searched on someone else's phone."}}
+- {id: prov-0274, spice: 3, intimacy: 1, text: {hu: "A kényelmetlenül személyes orvosi vizsgálatokról szabad viccelődni, ha az érintett is benne van.", en: "You may joke about awkwardly personal medical appointments if the person involved joins in."}}
+- {id: prov-0275, spice: 3, intimacy: 1, text: {hu: "Egy közös nyaraláson egy eltört tárgy miatt nem kell nyomozást indítani.", en: "On a shared holiday a broken item isn't worth launching an investigation."}}
+- {id: prov-0276, spice: 3, intimacy: 1, text: {hu: "Ha egy barátunk nagyon kellemetlen állapotban kerül haza a buliból, a történetet csak az engedélyével meséljük tovább.", en: "If a friend comes home from a party in a very awkward state, only tell the story with their permission."}}
+- {id: prov-0277, spice: 0, intimacy: 0, text: {hu: "A rendrakást mindig a legkisebb feladattal érdemes kezdeni.", en: "It's best to start tidying with the smallest task."}}
+- {id: prov-0278, spice: 0, intimacy: 0, text: {hu: "A kényelmes fotel jobb, mint a nagy kanapé.", en: "A comfortable armchair is better than a big sofa."}}
+- {id: prov-0279, spice: 0, intimacy: 0, text: {hu: "Egy otthonos lakásban látszik, hogy laknak benne.", en: "You can tell a cosy home is lived in."}}
+- {id: prov-0280, spice: 0, intimacy: 0, text: {hu: "A dekorációt minden évszakban érdemes lecserélni.", en: "Decorations are worth changing every season."}}
+- {id: prov-0281, spice: 0, intimacy: 0, text: {hu: "A közös program kezdetére jobb egy konkrét időpontot kijelölni.", en: "It's better to set a specific start time for a shared plan."}}
+- {id: prov-0282, spice: 0, intimacy: 0, text: {hu: "Egy buliban legyen olyan hely, ahol nyugodtan lehet beszélgetni.", en: "A party should have somewhere you can talk in peace."}}
+- {id: prov-0283, spice: 0, intimacy: 0, text: {hu: "A házigazda kedvenc zenéje szóljon a legtöbbet a saját buliján.", en: "The host's favourite music should play most at their own party."}}
+- {id: prov-0284, spice: 0, intimacy: 0, text: {hu: "A legjobb bulikban nem kell minden pillanatot programmal kitölteni.", en: "The best parties don't need every minute filled with activities."}}
+- {id: prov-0285, spice: 0, intimacy: 0, text: {hu: "Az utazás előtti csomagolást érdemes több nappal korábban elkezdeni.", en: "It's worth starting to pack for a trip several days ahead."}}
+- {id: prov-0286, spice: 0, intimacy: 0, text: {hu: "Egy hétvégi utazáshoz elég egy hátizsák.", en: "A backpack is enough for a weekend trip."}}
+- {id: prov-0287, spice: 0, intimacy: 0, text: {hu: "A buszon jobb menetiránnyal szemben ülni.", en: "On the bus it's better to sit facing backwards."}}
+- {id: prov-0288, spice: 0, intimacy: 0, text: {hu: "Egy hosszú autóúton a megállók adják a legjobb emlékeket.", en: "On a long drive the stops make the best memories."}}
+- {id: prov-0289, spice: 0, intimacy: 0, text: {hu: "A közös vacsorán mindenki szedjen magának.", en: "At a shared dinner everyone should serve themselves."}}
+- {id: prov-0290, spice: 0, intimacy: 0, text: {hu: "Egy új ételt legalább kétszer érdemes megkóstolni, mielőtt véleményt mondunk róla.", en: "A new food is worth tasting at least twice before judging it."}}
+- {id: prov-0291, spice: 0, intimacy: 0, text: {hu: "A maradékokból készített vacsora izgalmasabb, mint követni egy receptet.", en: "A dinner made from leftovers is more exciting than following a recipe."}}
+- {id: prov-0292, spice: 0, intimacy: 0, text: {hu: "A családi történetek akkor is jók, ha már mindenki ismeri a végét.", en: "Family stories are good even if everyone knows the ending."}}
+- {id: prov-0293, spice: 0, intimacy: 0, text: {hu: "Egy régi baráttal hónapok kihagyása után is könnyű folytatni a beszélgetést.", en: "It's easy to carry on chatting with an old friend after months apart."}}
+- {id: prov-0294, spice: 0, intimacy: 0, text: {hu: "A gyerekkori játékokat érdemes megőrizni emlékbe.", en: "Childhood toys are worth keeping as keepsakes."}}
+- {id: prov-0295, spice: 0, intimacy: 0, text: {hu: "A jövő tervezéséhez jobb egy kívánságlista, mint egy ötéves terv.", en: "For planning the future a wish list beats a five-year plan."}}
+- {id: prov-0296, spice: 0, intimacy: 0, text: {hu: "Egy szabadnapon a telefon némítása többet ér, mint egy új program.", en: "On a day off, muting your phone beats a new activity."}}
+- {id: prov-0297, spice: 1, intimacy: 1, text: {hu: "Aki véletlenül rossz nevet mond, inkább rögtön javítsa ki magát.", en: "If you say the wrong name, it's better to correct yourself straight away."}}
+- {id: prov-0298, spice: 1, intimacy: 1, text: {hu: "Egy vendég nyugodtan kérhet másik helyet az asztalnál, ha kényelmetlenül ül.", en: "A guest can ask for another seat at the table if they're uncomfortable."}}
+- {id: prov-0299, spice: 1, intimacy: 1, text: {hu: "A buliban érkezéskor mindenkit egyenként köszönteni túl nagy feladat.", en: "Greeting everyone one by one on arrival at a party is too much."}}
+- {id: prov-0300, spice: 1, intimacy: 1, text: {hu: "A házigazdának nem kell bocsánatot kérnie egy kis rendetlenségért.", en: "A host doesn't need to apologise for a bit of mess."}}
+- {id: prov-0301, spice: 1, intimacy: 1, text: {hu: "A lejárt szavatosságú fűszert nem kell azonnal kidobni.", en: "Expired spices don't have to be thrown away immediately."}}
+- {id: prov-0302, spice: 1, intimacy: 1, text: {hu: "A telefonon olvasott recept miatt maszatos képernyő a főzés természetes velejárója.", en: "A smudged screen from reading a recipe on your phone is a natural part of cooking."}}
+- {id: prov-0303, spice: 1, intimacy: 1, text: {hu: "Egy közös szelfinél mindenkinek legyen vétójoga a közzététel előtt.", en: "Everyone should have a veto on a group selfie before it is posted."}}
+- {id: prov-0304, spice: 1, intimacy: 1, text: {hu: "A régi, kellemetlen e-mail-címünket nem érdemes megtartani.", en: "It's not worth keeping an old embarrassing email address."}}
+- {id: prov-0305, spice: 1, intimacy: 1, text: {hu: "Aki tévedésből lenémítva beszél egy hívásban, nyugodtan nevessen magán.", en: "Whoever speaks muted on a call by mistake should just laugh at themselves."}}
+- {id: prov-0306, spice: 1, intimacy: 1, text: {hu: "Egy rossz poén után jobb témát váltani, mint elmagyarázni.", en: "After a bad joke it's better to change the subject than explain it."}}
+- {id: prov-0307, spice: 1, intimacy: 1, text: {hu: "Ha elfelejtettünk válaszolni egy üzenetre, később is jobb válaszolni, mint hallgatni.", en: "If you forgot to reply to a message, replying later is better than staying silent."}}
+- {id: prov-0308, spice: 1, intimacy: 1, text: {hu: "A munkatársak előtt is belefér bevallani, ha valamit nem tudunk.", en: "It's fine to admit to colleagues when you don't know something."}}
+- {id: prov-0309, spice: 1, intimacy: 1, text: {hu: "A munkahelyi ünneplésen ne legyen kötelező énekelni.", en: "Singing shouldn't be compulsory at a work celebration."}}
+- {id: prov-0310, spice: 1, intimacy: 1, text: {hu: "A felnőtt ember nyugodtan kérhet segítséget egy bonyolult nyomtatványhoz.", en: "An adult can happily ask for help with a complicated form."}}
+- {id: prov-0311, spice: 1, intimacy: 1, text: {hu: "Egy közös utazáson a horkoló kapja a külön szobát, ha van ilyen.", en: "On a shared trip the snorer should get their own room if there is one."}}
+- {id: prov-0312, spice: 1, intimacy: 1, text: {hu: "A barátok nyugodtan szóljanak, ha valakinek étel ragadt a fogába.", en: "Friends should speak up if someone has food stuck in their teeth."}}
+- {id: prov-0313, spice: 1, intimacy: 1, text: {hu: "Egy régi, rosszul sikerült gyerekkori alkotást is ki lehet tenni a falra.", en: "An old, unsuccessful childhood creation can go up on the wall."}}
+- {id: prov-0314, spice: 1, intimacy: 1, text: {hu: "A régi naplókat jobb megtartani, mint újraolvasás nélkül kidobni.", en: "It's better to keep old diaries than throw them out unread."}}
+- {id: prov-0315, spice: 1, intimacy: 1, text: {hu: "Aki mindig elfelejti a születésnapokat, használjon emlékeztetőt.", en: "Whoever always forgets birthdays should use a reminder."}}
+- {id: prov-0316, spice: 1, intimacy: 1, text: {hu: "A hangos haskorgás miatt felesleges bocsánatot kérni.", en: "There's no need to apologise for a loud stomach rumble."}}
+- {id: prov-0317, spice: 2, intimacy: 1, text: {hu: "A bulin elfogyasztott italok árát mindenki a saját fogyasztása alapján fizesse.", en: "Everyone at a party should pay for the drinks they had."}}
+- {id: prov-0318, spice: 2, intimacy: 1, text: {hu: "Aki másnaposan megy munkába, ne várja el a többiektől, hogy helyette dolgozzanak.", en: "Whoever goes to work hungover shouldn't expect others to cover for them."}}
+- {id: prov-0319, spice: 2, intimacy: 1, text: {hu: "Egy barátnak szabad megmondani, ha rendszeresen kellemetlenné válik ivás után.", en: "It's fine to tell a friend if they regularly become awkward after drinking."}}
+- {id: prov-0320, spice: 2, intimacy: 1, text: {hu: "A saját pénzügyi helyzetünkről nem tartozunk beszámolóval a barátainknak.", en: "You don't owe your friends an account of your own finances."}}
+- {id: prov-0321, spice: 2, intimacy: 1, text: {hu: "A közös ajándék összegét a szervező ne szabja meg mások megkérdezése nélkül.", en: "The organiser shouldn't set the amount for a shared present without asking others."}}
+- {id: prov-0322, spice: 2, intimacy: 1, text: {hu: "Aki kölcsönkér egy baráttól, maga hozza szóba a visszafizetést.", en: "Whoever borrows from a friend should bring up the repayment themselves."}}
+- {id: prov-0323, spice: 2, intimacy: 1, text: {hu: "A családtagok közötti kölcsönt is érdemes írásban rögzíteni.", en: "Even loans between family members are worth putting in writing."}}
+- {id: prov-0324, spice: 2, intimacy: 1, text: {hu: "A lakótársaknak előre meg kell állapodniuk a rezsi megosztásáról.", en: "Flatmates must agree in advance how to split the bills."}}
+- {id: prov-0325, spice: 2, intimacy: 1, text: {hu: "Aki közös lakásban dolgozik otthonról, ne várjon egész napos csendet.", en: "Whoever works from home in a shared flat shouldn't expect silence all day."}}
+- {id: prov-0326, spice: 2, intimacy: 1, text: {hu: "Egy családi látogatás hosszát előre is meg lehet szabni.", en: "The length of a family visit can be agreed in advance."}}
+- {id: prov-0327, spice: 2, intimacy: 1, text: {hu: "Nem kell minden családi ünnepen részt venni csak azért, mert ez a szokás.", en: "You don't have to attend every family celebration just because it's tradition."}}
+- {id: prov-0328, spice: 2, intimacy: 1, text: {hu: "A baráti társaságban is elfogadható, ha két ember külön találkozik.", en: "In a group of friends it's fine for two people to meet separately."}}
+- {id: prov-0329, spice: 2, intimacy: 1, text: {hu: "Egy barátról szóló aggodalmat előbb vele kell megbeszélni, mint másokkal.", en: "A worry about a friend should be raised with them before anyone else."}}
+- {id: prov-0330, spice: 2, intimacy: 1, text: {hu: "A munkahelyi előléptetés visszautasítása lehet jó döntés.", en: "Turning down a promotion can be a good decision."}}
+- {id: prov-0331, spice: 2, intimacy: 1, text: {hu: "A fizetésemelés kéréséhez nem kell megvárni az éves értékelést.", en: "You don't have to wait for the annual review to ask for a raise."}}
+- {id: prov-0332, spice: 2, intimacy: 1, text: {hu: "Egy régi tévedésért nem jár örökös magyarázkodás.", en: "An old mistake doesn't deserve endless explaining."}}
+- {id: prov-0333, spice: 2, intimacy: 1, text: {hu: "A jövőbeli terveinket nem kell megosztani azokkal, akik folyton lebeszélnek róluk.", en: "You don't have to share your future plans with people who keep talking you out of them."}}
+- {id: prov-0334, spice: 2, intimacy: 1, text: {hu: "Az orvosi időpont miatti távollét okát nem kell részletezni a munkahelyen.", en: "You don't have to go into detail at work about the reason for a medical appointment."}}
+- {id: prov-0335, spice: 2, intimacy: 1, text: {hu: "Egy utazáson a közös költségeket jobb menet közben rendezni.", en: "On a trip it's better to settle shared costs as you go."}}
+- {id: prov-0336, spice: 2, intimacy: 1, text: {hu: "Egy kínos régi fotót akkor is kérhetünk törölni, ha másnak kedves emlék.", en: "You can ask for an embarrassing old photo to be deleted even if someone else cherishes it."}}
+- {id: prov-0337, spice: 3, intimacy: 1, text: {hu: "Ha valaki vendégségben összetör egy poharat nevetés közben, a házigazda feladata diszkréten segíteni.", en: "If someone breaks a glass while laughing at a friend's place, the host should help discreetly."}}
+- {id: prov-0338, spice: 3, intimacy: 1, text: {hu: "Aki egy buliban kiönt valamit valaki cipőjére, ajánlja fel a tisztítás árát.", en: "Whoever spills something on someone's shoes at a party should offer to pay for cleaning."}}
+- {id: prov-0339, spice: 3, intimacy: 1, text: {hu: "Egy családi ebéden a rosszullét jobb indok a távozásra, mint bármilyen udvarias kifogás.", en: "A sudden bout of illness at a family lunch is a better reason to leave than any polite excuse."}}
+- {id: prov-0340, spice: 3, intimacy: 1, text: {hu: "Ha valaki véletlenül benyitott ránk a fürdőben, nem kell utána beszélgetést kezdeményezni.", en: "If someone walks in on you in the bathroom, there's no need to start a conversation afterwards."}}
+- {id: prov-0341, spice: 3, intimacy: 1, text: {hu: "A közös szálláson nem kell szégyellni egy kis magánszférát kérni a többiektől.", en: "At shared accommodation there's no need to be shy about asking for a bit of privacy."}}
+- {id: prov-0342, spice: 3, intimacy: 1, text: {hu: "A lakótársnak joga van szólni, ha a másik felteszi a lábát a közös asztalra.", en: "A flatmate has the right to speak up if the other puts their feet up on the shared table."}}
+- {id: prov-0343, spice: 3, intimacy: 1, text: {hu: "Egy véletlenül elküldött meztelen képet a címzettnek azonnal törölnie kell, ha a küldő ezt kéri.", en: "A photo sent by mistake that the sender wants deleted should be deleted by the recipient straight away."}}
+- {id: prov-0344, spice: 3, intimacy: 1, text: {hu: "Ha valaki véletlenül kínos helyzetben jelenik meg egy videóhívásban, a többiek ne készítsenek képernyőképet.", en: "If someone appears on a video call in an awkward moment, the others shouldn't take screenshots."}}
+- {id: prov-0345, spice: 3, intimacy: 1, text: {hu: "A kínos üzenet rossz címzettjének írt őszinte magyarázat jobb, mint egy újabb kifogás.", en: "An honest explanation to the wrong recipient of an awkward message is better than another excuse."}}
+- {id: prov-0346, spice: 3, intimacy: 1, text: {hu: "Egy bulin elhangzott, nagyon személyes vallomást nem szabad másnap körbeküldeni.", en: "A very personal confession made at a party must not be passed around the next day."}}
+- {id: prov-0347, spice: 3, intimacy: 1, text: {hu: "Ha egy barátunk részegen kellemetlen dolgot vallott be, józanul ő döntse el, akar-e róla beszélni.", en: "If a friend admits something awkward while drunk, they should decide sober whether to talk about it."}}
+- {id: prov-0348, spice: 3, intimacy: 1, text: {hu: "Aki részegen összeveszett a családjával, másnap ne fogja az egészet az italra.", en: "Whoever argues with their family while drunk shouldn't blame it all on the drink the next day."}}
+- {id: prov-0349, spice: 3, intimacy: 1, text: {hu: "A céges bulin előadott kínos táncról nem kell videót küldeni a főnöknek.", en: "An awkward dance at a work party doesn't need to be sent as a video to the boss."}}
+- {id: prov-0350, spice: 3, intimacy: 1, text: {hu: "Egy kolléga kínos munkahelyi elszólásából nem érdemes belső poént csinálni.", en: "A colleague's awkward slip at work isn't worth turning into an in-joke."}}
+- {id: prov-0351, spice: 3, intimacy: 1, text: {hu: "Ha valaki véletlenül elküldi a róla szóló kibeszélést az érintettnek, jobb egyenesen bocsánatot kérni.", en: "If someone accidentally sends a message of gossip to the person involved, it's better to apologise straight away."}}
+- {id: prov-0352, spice: 3, intimacy: 1, text: {hu: "Ha valaki nyaraláson leég, a többiek ne viccelődjenek rajta, amíg fáj neki.", en: "Whoever gets sunburnt on holiday should be spared jokes while it hurts."}}
+- {id: prov-0353, spice: 3, intimacy: 1, text: {hu: "Egy zsúfolt liftben egy kínos hang miatt nem kell bűnbakot keresni.", en: "You don't need to look for a culprit for an awkward sound in a crowded lift."}}
+- {id: prov-0354, spice: 3, intimacy: 1, text: {hu: "Aki reggel rosszul érzi magát egy közös szobában, előbb szóljon, mint hogy hősiesen titkolja.", en: "Whoever wakes feeling unwell in a shared room should say so, not heroically hide it."}}
+- {id: prov-0355, spice: 3, intimacy: 1, text: {hu: "Ha valaki véletlenül a saját főnökének küld egy róla szóló csípős üzenetet, jobb nem újabb hazugsággal menteni.", en: "If someone accidentally sends a sharp message about their boss to the boss, it's better not to cover it with another lie."}}
+- {id: prov-0356, spice: 3, intimacy: 1, text: {hu: "Egy nyilvános nadrágszakadás után teljesen elfogadható kölcsönpulóvert kérni a derekunkra.", en: "After a public wardrobe malfunction it's perfectly acceptable to borrow a jumper to tie around your waist."}}

@@ -14,6 +14,7 @@ import hu.partygames.games.deck.ProvocateurAction
 import hu.partygames.games.deck.ProvocateurPhase
 import hu.partygames.games.deck.ProvocateurState
 import hu.partygames.games.deck.SpinnerAction
+import hu.partygames.games.deck.SpinnerRules
 import hu.partygames.games.deck.SpinnerState
 import hu.partygames.games.deck.TruthOrDareAction
 import hu.partygames.games.deck.TruthOrDareState
@@ -77,7 +78,11 @@ internal fun SpinnerScreen(play: Play<SpinnerAction, SpinnerState>) {
         view.activeRules.forEach { rule ->
             SectionCard {
                 Text("📌 ${render(rule.card.text, play.language, rule.names)}")
-                Note("${play.t("Még", "Rounds left")}: ${rule.roundsLeft}")
+                if (rule.roundsLeft == SpinnerRules.UNTIL_NEXT) {
+                    Note(play.t("A következő szabályig", "Until the next rule"))
+                } else {
+                    Note("${play.t("Még", "Rounds left")}: ${rule.roundsLeft}")
+                }
             }
         }
     }

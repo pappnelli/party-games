@@ -61,7 +61,7 @@ Kód: `%USERPROFILE%\party-games` (GitHub: github.com/pappnelli/party-games).
 
 - **Mit építünk:** Android-first, **ingyenes** parti-játék gyűjteményt (ivós + ismerkedős). A 48 eredeti játékötletet és 15 új játékot **12 játékcsaládba** vontam össze. Mindegyik saját nevet és saját tartalmat kap, **magyarul és angolul**.
 - **Rugalmas felállások:** egy telefon körbeadva · telefon + TV · mindenki a saját eszközéről · TV + saját eszközök · **vegyesen** (akinek nincs telefonja, a hostén játszik) · kísérő mód fizikai játékokhoz. Ugyanaz a játék több felállásban is mehet, és ezeket nem kell külön lefejleszteni.
-- **„Mi a lényeg ma este?"**: az elején csúszkákkal állítható az *ivás*, az *ismerkedés*, a *pikantéria* és a *verseny*. Minden játék ehhez igazítja a tartalmat és a büntetéseket (korty ↔ pont ↔ feladat ↔ semmi). **Házi szabályokkal** bármelyik játék testre szabható.
+- **„Mi a lényeg ma este?"**: az elején csúszkákkal állítható az *ivás*, az *ismerkedés*, a *vadság* és a *verseny*. Minden játék ehhez igazítja a tartalmat és a büntetéseket (korty ↔ pont ↔ feladat ↔ semmi). **Házi szabályokkal** bármelyik játék testre szabható.
 - **Játékosonkénti nyelv:** mindenki magyarul vagy angolul látja a saját képernyőjét, a közös képernyő pedig vegyes társaságban kétnyelvű.
 - **Technológia:** **Kotlin Multiplatform + Compose Multiplatform** (Android app + webes kliens) és **Ktor** szerver. A játékszabályokat egyetlen, közös Kotlin motor írja le, amely a telefonon offline, a szerveren és a böngészőben is fut. Később jön a **LAN mód**, ahol a host telefonja a szerver.
 - **Play-fiók nélkül is tesztelhető:** közvetlen APK-telepítés a saját telefonra, a barátoknak Firebase App Distributionnel vagy GitHub Release-szel.
@@ -144,7 +144,7 @@ Internet nélkül a host telefonja **maga futtatja a szervert** a helyi wifin va
 |---|---|---|
 | 🍺 **Ivás** | 0 – alkoholmentes · 1 – kortyolgatós · 2 – rendes · 3 – kemény | Büntetések átváltása, ivós kártyák aránya, hidratálás-emlékeztető |
 | 🤝 **Ismerkedés** | 0 – csak poén · 1 – könnyed · 2 – személyes · 3 – mély | Kérdések személyessége, „tudj meg valamit a másikról" körök aránya |
-| 🌶️ **Pikantéria** | 0 – családbarát · 1 – enyhén csípős · 2 – felnőtt · 3 – nagyon felnőtt | Tartalomszűrés címkék alapján |
+| 🌶️ **Vadság** | 0 – családbarát · 1 – csípős · 2 – felnőtt · 3 – elvadult (lásd 3.6) | Mennyire felnőttes, elvadult, ciki vagy szexi egy lap |
 | 🏆 **Verseny** | 0 – csak lazulás · 1 – vegyes · 2 – pontozott | Pontok, ranglista, győztes vs. „senki nem veszít" |
 
 Előbeállítások egy koppintással: **Első találkozás**, **Haveri pia**, **Páros este**, **Céges/családi**, **Teljes káosz**. Ehhez jön a társaság típusa (*idegenek / ismerősök / jó barátok / párok*). Idegenek között például a „Ki a legvalószínűbb…" helyett bemutatkozós kérdések jönnek.
@@ -188,6 +188,74 @@ Technikailag: minden játéknak van egy `RuleSchema`-ja (milyen beállítások v
 - **Nyelvérzékeny játékok:** ahol a játék szavak egyezésén vagy nyelvi formán múlik (Egyetlen szó, Csordaszellem, Ország-város, Bomba szótagos módja, Emojirejtvény közmondásai), ott a játék jelzi, hogy egy nyelven érdemes játszani, vagy átvált egy nyelvfüggetlen változatra (pl. Bombánál szótag helyett kategória).
 - **Nyelvtan:** a névbe illesztett mondatok nyelvenként külön sablont kapnak; magyarul a toldalék a névhez igazodik (*Annának / Péternek*, *Annával / Péterrel*, *Zsolttal*).
 
+### 3.6 A lapok szintje és témái 🆕 (2026-12-14)
+
+**A 🌶️ szint azt mutatja, mennyire felnőttes, elvadult, ciki vagy szexi egy lap.** Nem csak a szexről szól: minden témának van mind a négy fokozata.
+
+| Szint | Mit jelent | Próba |
+|---|---|---|
+| 0 | családbarát | gyerek és nagymama előtt is felolvasható |
+| 1 | csípős | kicsit ciki vagy flörtös, de bárki vállalja |
+| 2 | felnőtt | gyerek előtt már nem: másnaposság, exek, hazugságok, pénzgondok, utalás a szexre |
+| 3 | elvadult | nagyon ciki, nagyon felnőttes vagy nyíltan szexi; **családbarát lap soha nem lehet 3-as** |
+
+Ha egy 3-as lapot pirulás nélkül fel lehet olvasni a szülők előtt, akkor nem 3-as.
+
+#### Határok, a 3-as szinten is
+
+- Nem céloz csoportot (származás, vallás, szexuális irányultság, fogyatékosság, testalkat).
+- Nem biztat veszélyes ivásra vagy törvénysértésre.
+- Aki nem akar válaszolni, passzolhat.
+- Gyerekkorról és kamaszkorról szóló lap egyik szinten sem lehet szexuális.
+
+#### Témák
+
+| Téma | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| Hétköznapok | elaludtam filmen | napokig kerülgettem a mosogatót | három napig ugyanabban a ruhában mászkáltam | meztelenül futottam össze valakivel, akivel nagyon nem kellett volna |
+| Buli és ivás | elsőként mentem haza | táncoltam az asztalon | nem emlékeztem, hogyan jutottam haza | fél cipőben, idegen lakásban ébredtem |
+| Rossz szokások | rágom a körmöm | a vécén órákig telefonozom | rendszeresen hazudom, hogy úton vagyok | a zuhany alatt pisilek, és nem is bánom |
+| Ciki helyzetek | rossz embernek integettem | anyának hívtam a tanárt | rossz csoportba küldtem a kibeszélést | rám nyitottak a lehető legrosszabb pillanatban |
+| Felnőtt teendők | halogattam a porszívózást | lejárt az igazolványom | felszólítást kaptam egy elfelejtett csekk miatt | egy éjszaka alatt elment a fél fizetésem, és nem tudom, mire |
+| Munka és kötelességek | elkéstem egy megbeszélésről | kamu betegséggel maradtam otthon | másnaposan tartottam előadást | a céges bulin olyat mondtam a főnökömnek, hogy hétfőn bujkáltam |
+| Múlt | volt egy szörnyű frizurám | hazudtam a jegyeimről | eltitkoltam egy komoly kárt | van egy éjszakám, amiről máig csak a cenzúrázott változatot mesélem |
+| Jövő | szeretnék kutyát | félek, hogy 40 évesen is albérletben leszek | nem tudom, jó szakmát választottam-e | pontosan tudom, kinek mit vágnék a fejéhez, ha nyernék a lottón |
+| Barátság és család | elfelejtettem egy szülinapot | kamu indokkal mondtam le egy programot | kibeszéltem egy közeli barátot | a családi ebéden derült ki, mit műveltem szilveszterkor |
+| Randi és szex | tetszett valaki | csókolóztam egy buliban | exnek írtam éjjel | szex közben rossz nevet mondtam |
+| Pénz és vásárlás | vettem valamit, mert akciós volt | a fizetés előtt tésztán éltem | titkoltam, mennyit költöttem | olyat rendeltem, amit a szomszéd bontott ki, és elsüllyedtem |
+| Telefon és netes élet | lefekvés előtt „csak öt percet” görgettem | rákerestem saját magamra | álprofilról nézegettem valakit | majdnem meztelen képet küldtem a családi csoportba |
+| Lakótárs és együttélés | megettem más joghurtját | úgy tettem, mintha nem látnám a szemetet | más törölközőjét használtam | a lakótársam ágyát olyasmire használtam, amiről nem tud |
+| Utazás és nyaralás | otthon hagytam a töltőt | lekéstem a járatot | elvesztettem az irataimat külföldön | nyaraláson olyat műveltem, hogy kitiltottak a helyről |
+| Test és higiénia | horkolok | fürdés helyett dezodort használtam | évekig halogattam a fogorvost | az első randin jött rám a hasmenés |
+| Konyha és evés | odaégettem a rizst | a leejtett falatot megettem | lejárt ételt szolgáltam fel vendégnek | meztelenül sütöttem valamit, és azonnal megbántam |
+| Közlekedés | rossz buszra szálltam | a végállomásig aludtam | jegy nélkül kaptak el | a taxiban elaludva idegen címre vitettem magam |
+| Gyerekkor és kamaszkor | féltem a sötétben | aláírást hamisítottam az ellenőrzőbe | kiszöktem éjjel | a titkos házibulim után a szüleim új kanapét vettek |
+| Titkok és hazugságok | azt mondtam, ízlik, pedig nem | úgy tettem, mintha ismernék egy zenekart | évekig fenntartottam egy füllentést | lefeküdtem valakivel, és a barátaimnak máig letagadom |
+| Vélemények és viták | az ananász jó a pizzán | a társaság kedvenc filmje unalmas | nem minden barátságot éri meg fenntartani | megmondom, kivel nem mennék soha nyaralni a jelenlévők közül |
+| Önismeret | nehezen döntök | irigy voltam egy barátomra | félek, mit gondolnak rólam | van egy fantáziám, amit magamnak is nehéz bevallanom |
+| Mi lenne, ha | egy napig láthatatlan lennék | belenéznék valaki telefonjába | egyik napról a másikra felmondanék | kivetítenék a tévére a keresési előzményeimet |
+
+**Arány:** minden szinten a randi és szex a lapok legfeljebb 15–25%-a, a többi a többi témán oszlik el.
+
+#### Kéréssablon új ötletekhez
+
+```text
+Írj lapokat a(z) [PAKLI NEVE] paklihoz, magyarul, soronként egyet.
+A szint (0-3) azt mutatja, mennyire felnőttes, elvadult, ciki vagy szexi a lap.
+0 = családbarát. 3 = elvadult: nagyon ciki, nagyon felnőttes vagy nyíltan szexi;
+családbarát lap nem lehet 3-as.
+Témák, vegyesen minden szinten: hétköznapok, buli és ivás, rossz szokások,
+ciki helyzetek, felnőtt teendők, munka és kötelességek, múlt, jövő,
+barátság és család, randi és szex, pénz és vásárlás, telefon és netes élet,
+lakótárs és együttélés, utazás, test és higiénia, konyha és evés, közlekedés,
+gyerekkor és kamaszkor, titkok és hazugságok, vélemények és viták,
+önismeret, "mi lenne, ha".
+A randi és szex szintenként legfeljebb a lapok 15-25%-a.
+Ne célozzon csoportot, ne biztasson veszélyes ivásra vagy törvénysértésre.
+Gyerekkorról szóló lap ne legyen szexuális.
+Minden sor végére írd oda: | pikáns 0, 1, 2 vagy 3
+```
+
 ---
 
 ## 4. Építőkockák (újrahasznosítható modulok)
@@ -226,7 +294,7 @@ A végleges nevek saját nevek lesznek; az itteniek munkacímek.
 | Paranoia | **Paranoia** | **📱** | Privát kérdés a súgónak → a megnevezett kérhet animált pénzfeldobást; ha fej, kiderül a kérdés (ivós szinten ihat is érte). |
 | Drink it 🆕 | **Pörgő** | **📱** 📺 | A kijelző diktálja a tempót: „Igyál, ha… / Csináld meg, ha… / Mindenki, aki…", **játékosnevekkel** („Anna és Peti, cseréljetek helyet"). Több körön át tartó szabályok („A következő 3 körben Peti a pincér"), mini-szavazások, **villámkörök**. Ez a család „alapjárata", sok kártyatípussal; nem ivós módban pont vagy feladat jár. |
 | Ragebait 🆕 | **Provokátor** | **📱** 📺 📱📱 | Sorsolással valaki megkapja a *provokátor* szerepet és egy szándékosan megosztó állítást (vagy maga talál ki egyet). Időzített vita, majd szavazás: kit húzott fel legjobban, ki védte meg legjobban, egyetért-e a többség. Csipkelődős, de a tartalom **nem sértő csoportokra** (lásd 12.), inkább „ananász a pizzán" típusú. *Építőkocka: N.* |
-| *(plusz)* Truth or Dare | **Felelsz vagy mersz** | **📱** | Klasszikus, pikantéria-szintekkel, „a szobában maradva" szűrővel. |
+| *(plusz)* Truth or Dare | **Felelsz vagy mersz** | **📱** | Klasszikus, vadság-szintekkel, „a szobában maradva" szűrővel. |
 | *(plusz)* Would You Rather | **Ezt vagy azt?** | 📱 **📱📱** | Többeszközön a szavazás után a kisebbség iszik, vagy megvédi a döntését. |
 
 ---
@@ -634,7 +702,7 @@ Beágyazott Ktor szerver Androidon (foreground service), a webes kliens az APK-b
 - Build közben JSON-ná alakítva bekerül az appba (offline).
 - Később: távoli tartalomfrissítés app-kiadás nélkül.
 - **Tartalom = annyi munka, mint a kód**, most ráadásul két nyelven: AI-vázlat + kézi átnézés. Az angol nem szó szerinti fordítás, hanem lokalizáció (a poénoknak angolul is működniük kell).
-- **Repó:** a kód nyilvános GitHubon ✅; a teljes tartalom külön, **privát** repóban, amit a CI húz be. A nyilvános repóban egy kis mintapakli van, hogy bárki buildelhesse.
+- **Repó:** a kód és a tartalom is nyilvános GitHubon ✅ (2026-12-14: nem lesz privát tartalom-repó). A társaság saját, nem nyilvános lapjai az app „Saját paklik” részébe kerülnek. Ötletgyűjtés: [PAKLIK.md](PAKLIK.md).
 
 ### 10.10 Adatok és adatvédelem
 Nincs kötelező fiók. Társaságok, házi szabályok, statisztikák helyben (Room). A szerveren a szobaadatok csak memóriában vannak. Fotók és rajzok csak a játék idejére.
@@ -853,6 +921,15 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 
 - ✅ A mentett társaság azt is megjegyzi, melyik saját pakli volt kikapcsolva; a később készült paklik bekapcsolva maradnak
 
+**21. fázis, sok saját lap AI nélkül**
+
+Irány: az app alapból AI nélkül működik; ami beépített logikával megoldható, azt az oldja meg. Valódi AI később, kikapcsolható kiegészítőként jöhet ugyanebbe az appba.
+
+- ✅ Beépített ötletgyártó: cselekvés és helyszín párosításából új lapok az „Én még soha” és a „Ki a legvalószínűbb?” paklihoz, internet nélkül
+- ✅ Kérés másolása: kész szöveg a saját AI-appba, az app nem küld semmit sehova
+- ✅ Több lap beillesztése egyben, soronként egy (számozás, idézőjel, címsor lekerül)
+- ✅ Az emulátoros teszt mind az 51 több telefonos játékot elindítja a kiadási változaton
+
 ---
 
 ## 14. Mitől lesz ez erős az önéletrajzban
@@ -899,7 +976,7 @@ Négy részben: **5a** ✅ LAN mód (a host telefonja a szerver) · **5b** ✅ K
 | App neve | Egyelőre „Party Games", a végleges később |
 | Zenelejátszós játékok | Jegelve → PARKOLO.md |
 | Nyelvek | Magyar + angol, játékosonként választható, a fejlesztési sorrend marad |
-| GitHub | A kód nyilvános, a teljes tartalom privát repóban |
+| GitHub | A kód és a tartalom is nyilvános (2026-12-14-től) |
 | Pénz | Ingyenes, hirdetés és vásárlás nélkül |
 | minSdk | 26 |
 | Tesztelés | Play-fiók nélkül: közvetlen telepítés + Firebase App Distribution / GitHub Releases |

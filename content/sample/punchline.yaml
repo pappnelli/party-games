@@ -31,3 +31,387 @@
 - {id: punch-0030, spice: 0, intimacy: 0, text: {hu: "A titkos hozzávaló a nagymama levesében:", en: "The secret ingredient in grandma's soup:"}}
 - {id: punch-0031, spice: 0, intimacy: 0, text: {hu: "Egy szappanopera következő fordulata:", en: "The next twist in a soap opera:"}}
 - {id: punch-0032, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit a kanapé alatt találtál:", en: "The strangest thing you found under the sofa:"}}
+- {id: punch-0033, spice: 0, intimacy: 0, text: {hu: "A legrosszabb mondat, amivel egy fogorvos elkezdheti a vizsgálatot:", en: "The worst sentence a dentist could start an examination with:"}}
+- {id: punch-0034, spice: 0, intimacy: 0, text: {hu: "A liftben megszólaló hang váratlanul ezt jelenti be:", en: "A voice in the lift suddenly announces:"}}
+- {id: punch-0035, spice: 0, intimacy: 0, text: {hu: "Egy állásinterjún a legfurcsább kérdés:", en: "The strangest question at a job interview:"}}
+- {id: punch-0036, spice: 0, intimacy: 0, text: {hu: "A hűtőszekrény panaszt tesz, mert ___", en: "The fridge files a complaint because ___"}}
+- {id: punch-0037, spice: 0, intimacy: 0, text: {hu: "Egy varázsló legkiábrándítóbb mutatványa:", en: "A wizard's most disappointing trick:"}}
+- {id: punch-0038, spice: 0, intimacy: 0, text: {hu: "A legkevésbé megnyugtató felirat egy repülőgép ajtaján:", en: "The least reassuring sign on an aeroplane door:"}}
+- {id: punch-0039, spice: 0, intimacy: 0, text: {hu: "Egy macska titkos újévi fogadalma:", en: "A cat's secret New Year's resolution:"}}
+- {id: punch-0040, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy esküvői tortára írhatnak:", en: "The worst thing you could write on a wedding cake:"}}
+- {id: punch-0041, spice: 0, intimacy: 0, text: {hu: "A szomszéd azért csöngetett be éjfélkor, hogy ___", en: "The neighbour rang the bell at midnight to ___"}}
+- {id: punch-0042, spice: 0, intimacy: 0, text: {hu: "A világ legkevésbé hasznos szuperereje:", en: "The world's most useless superpower:"}}
+- {id: punch-0043, spice: 0, intimacy: 0, text: {hu: "Egy robotporszívó váratlanul felmond, mert ___", en: "A robot vacuum suddenly quits because ___"}}
+- {id: punch-0044, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy csomagautomatából kivehetsz:", en: "The strangest thing you could take out of a parcel locker:"}}
+- {id: punch-0045, spice: 0, intimacy: 0, text: {hu: "A szakács ezt mondja, amikor mindenki egyszerre elhallgat az első falat után:", en: "What the chef says when everyone falls silent after the first bite:"}}
+- {id: punch-0046, spice: 0, intimacy: 0, text: {hu: "Egy múzeumban tilos megérinteni ___", en: "In a museum it is forbidden to touch ___"}}
+- {id: punch-0047, spice: 0, intimacy: 0, text: {hu: "A legrosszabb név egy nyugalmat ígérő alkalmazásnak:", en: "The worst name for a relaxation app:"}}
+- {id: punch-0048, spice: 0, intimacy: 0, text: {hu: "A kutya ügyvédje szerint a kanapén történt baleset oka:", en: "According to the dog's lawyer, the cause of the accident on the sofa:"}}
+- {id: punch-0049, spice: 0, intimacy: 0, text: {hu: "Egy űrhajós a Holdra érve ezt felejti otthon:", en: "What an astronaut forgets at home when landing on the Moon:"}}
+- {id: punch-0050, spice: 0, intimacy: 0, text: {hu: "A világ legőszintébb időjárás-jelentése így kezdődik:", en: "The world's most honest weather forecast begins:"}}
+- {id: punch-0051, spice: 0, intimacy: 0, text: {hu: "Egy étterem meglepő házirendje:", en: "A restaurant's surprising house rule:"}}
+- {id: punch-0052, spice: 0, intimacy: 0, text: {hu: "A legrosszabb ajándék annak, aki épp költözik:", en: "The worst gift for someone who is just moving:"}}
+- {id: punch-0053, spice: 0, intimacy: 0, text: {hu: "A vonat késésének legfurcsább indoka:", en: "The strangest reason for a train delay:"}}
+- {id: punch-0054, spice: 0, intimacy: 0, text: {hu: "Egy kísértet azért nem tud ijesztgetni, mert ___", en: "A ghost can't scare anyone because ___"}}
+- {id: punch-0055, spice: 0, intimacy: 0, text: {hu: "A legkevésbé hasznos tanács, amit egy GPS adhat:", en: "The least useful advice a GPS could give:"}}
+- {id: punch-0056, spice: 0, intimacy: 0, text: {hu: "A bűvész a kalapból nyúl helyett ezt húzza elő:", en: "Instead of a rabbit, the magician pulls this out of the hat:"}}
+- {id: punch-0057, spice: 0, intimacy: 0, text: {hu: "A nagymama titkos ügynöki fedőneve:", en: "Grandma's secret agent code name:"}}
+- {id: punch-0058, spice: 0, intimacy: 0, text: {hu: "Egy hotel legfurcsább ébresztési szolgáltatása:", en: "A hotel's strangest wake-up service:"}}
+- {id: punch-0059, spice: 0, intimacy: 0, text: {hu: "A világ legrosszabb első mondata egy mesében:", en: "The worst first sentence of a fairy tale:"}}
+- {id: punch-0060, spice: 0, intimacy: 0, text: {hu: "Az okoshangszóró ettől a kérdéstől sértődik meg:", en: "The smart speaker takes offence at this question:"}}
+- {id: punch-0061, spice: 0, intimacy: 0, text: {hu: "Egy pékség új terméke, amire senki sem számított:", en: "A bakery's new product nobody expected:"}}
+- {id: punch-0062, spice: 0, intimacy: 0, text: {hu: "A parkolóautomata titokban erről álmodozik:", en: "What the parking meter secretly dreams about:"}}
+- {id: punch-0063, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy fodrász vágás közben mondhat:", en: "The worst thing a hairdresser could say mid-cut:"}}
+- {id: punch-0064, spice: 0, intimacy: 0, text: {hu: "A király váratlanul betiltja a birodalomban ezt:", en: "The king suddenly bans this in the kingdom:"}}
+- {id: punch-0065, spice: 0, intimacy: 0, text: {hu: "Egy állatkerti pingvin legnagyobb munkahelyi panasza:", en: "A zoo penguin's biggest complaint about work:"}}
+- {id: punch-0066, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy hűségkártyával gyűjthetsz:", en: "The strangest thing you could collect with a loyalty card:"}}
+- {id: punch-0067, spice: 0, intimacy: 0, text: {hu: "Az időutazó visszatér a jövőből, hogy figyelmeztessen erre:", en: "The time traveller returns from the future to warn about this:"}}
+- {id: punch-0068, spice: 0, intimacy: 0, text: {hu: "A bolti önkiszolgáló pénztár legőszintébb üzenete:", en: "The self-checkout's most honest message:"}}
+- {id: punch-0069, spice: 0, intimacy: 0, text: {hu: "Egy kalóz legfurcsább kincse:", en: "A pirate's strangest treasure:"}}
+- {id: punch-0070, spice: 0, intimacy: 0, text: {hu: "A születésnapi gyertyák elfújása után teljesülő legkínosabb kívánság:", en: "The most embarrassing wish that comes true after blowing out birthday candles:"}}
+- {id: punch-0071, spice: 0, intimacy: 0, text: {hu: "A legkevésbé megnyugtató mondat egy hajóskapitánytól:", en: "The least reassuring sentence from a ship's captain:"}}
+- {id: punch-0072, spice: 0, intimacy: 0, text: {hu: "Az első jel, hogy a növényed titokban haragszik rád:", en: "The first sign your plant is secretly angry with you:"}}
+- {id: punch-0073, spice: 0, intimacy: 0, text: {hu: "Egy társasházi közgyűlés legváratlanabb napirendi pontja:", en: "The most unexpected item on a residents' meeting agenda:"}}
+- {id: punch-0074, spice: 0, intimacy: 0, text: {hu: "A világ legfurcsább kifogása egy elkésett pizzafutártól:", en: "The world's strangest excuse from a late pizza courier:"}}
+- {id: punch-0075, spice: 0, intimacy: 0, text: {hu: "Egy sárkány legkínosabb félelme:", en: "A dragon's most embarrassing fear:"}}
+- {id: punch-0076, spice: 0, intimacy: 0, text: {hu: "A legrosszabb mondat, amit egy idegenvezető mondhat:", en: "The worst thing a tour guide could say:"}}
+- {id: punch-0077, spice: 0, intimacy: 0, text: {hu: "A mosógép szerint a zoknik eltűnésének valódi oka:", en: "According to the washing machine, the real reason socks disappear:"}}
+- {id: punch-0078, spice: 0, intimacy: 0, text: {hu: "Egy titkos társaság legnevetségesebb belépési feltétele:", en: "The most ridiculous entry requirement for a secret society:"}}
+- {id: punch-0079, spice: 0, intimacy: 0, text: {hu: "A világ legkevésbé vonzó fagyiríze:", en: "The world's least appealing ice cream flavour:"}}
+- {id: punch-0080, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy jósnő meglát a kávézaccban:", en: "The strangest thing a fortune teller sees in the coffee grounds:"}}
+- {id: punch-0081, spice: 1, intimacy: 1, text: {hu: "A legrosszabb mondat, amivel megpróbálhatsz flörtölni:", en: "The worst thing to try as a chat-up line:"}}
+- {id: punch-0082, spice: 1, intimacy: 1, text: {hu: "Egy csók után a legkínosabb első mondat:", en: "The most awkward first sentence after a kiss:"}}
+- {id: punch-0083, spice: 1, intimacy: 1, text: {hu: "A házibuli végén valaki ezt találja a kabátja zsebében:", en: "At the end of a house party someone finds this in their coat pocket:"}}
+- {id: punch-0084, spice: 1, intimacy: 1, text: {hu: "A legfurcsább ürügy, amivel valaki táncolni hív:", en: "The strangest excuse for asking someone to dance:"}}
+- {id: punch-0085, spice: 1, intimacy: 1, text: {hu: "Egy szerelmes üzenet legrosszabb automatikus javítása:", en: "The worst autocorrect in a love message:"}}
+- {id: punch-0086, spice: 1, intimacy: 1, text: {hu: "A legkínosabb dolog, amit a csókodról mondhatnak:", en: "The most embarrassing thing anyone could say about your kiss:"}}
+- {id: punch-0087, spice: 1, intimacy: 1, text: {hu: "A buli másnapján ez az egyetlen dolog látszik a fényképeken:", en: "The morning after the party, this is the only thing visible in the photos:"}}
+- {id: punch-0088, spice: 1, intimacy: 1, text: {hu: "A legrosszabb ajándék egy titkos hódolótól:", en: "The worst gift from a secret admirer:"}}
+- {id: punch-0089, spice: 1, intimacy: 1, text: {hu: "Egy flörtölős üzenet, amit véletlenül a családi csoportba küldesz:", en: "A flirty message you accidentally send to the family group:"}}
+- {id: punch-0090, spice: 1, intimacy: 1, text: {hu: "A legfurcsább ok, amiért valaki tánc közben elpirul:", en: "The strangest reason someone blushes while dancing:"}}
+- {id: punch-0091, spice: 1, intimacy: 1, text: {hu: "A buliban mindenki elhallgat, amikor megszólal a csengőd hangja:", en: "Everyone at the party falls silent when your ringtone plays:"}}
+- {id: punch-0092, spice: 1, intimacy: 1, text: {hu: "A legkevésbé romantikus mondat egy csók előtt:", en: "The least romantic sentence before a kiss:"}}
+- {id: punch-0093, spice: 1, intimacy: 1, text: {hu: "A legrosszabb felirat egy szívecskés lufin:", en: "The worst slogan on a heart-shaped balloon:"}}
+- {id: punch-0094, spice: 1, intimacy: 1, text: {hu: "A bulifotós legkínosabb kérése:", en: "The party photographer's most awkward request:"}}
+- {id: punch-0095, spice: 1, intimacy: 1, text: {hu: "Egy bók, amitől rögtön gyanakodni kezdesz:", en: "A compliment that instantly makes you suspicious:"}}
+- {id: punch-0096, spice: 1, intimacy: 1, text: {hu: "A legrosszabb pillanat arra, hogy összekeverd két ember nevét:", en: "The worst moment to mix up two people's names:"}}
+- {id: punch-0097, spice: 1, intimacy: 1, text: {hu: "Egy romantikus film legkínosabb bakija:", en: "The most embarrassing blooper in a romantic film:"}}
+- {id: punch-0098, spice: 1, intimacy: 1, text: {hu: "A házibuli legfurcsább díja, amit valaki elnyerhet:", en: "The strangest award at a house party:"}}
+- {id: punch-0099, spice: 1, intimacy: 1, text: {hu: "A legrosszabb becenév, amit egy hódolódtól kaphatsz:", en: "The worst nickname an admirer could give you:"}}
+- {id: punch-0100, spice: 1, intimacy: 1, text: {hu: "Egy csók közben megszólaló telefon legkínosabb csengőhangja:", en: "The most embarrassing ringtone to go off during a kiss:"}}
+- {id: punch-0101, spice: 1, intimacy: 1, text: {hu: "A legfurcsább üzenet egy szerelmes sütis cetlin:", en: "The strangest message on a lovey-dovey sticky note:"}}
+- {id: punch-0102, spice: 1, intimacy: 1, text: {hu: "A buli házigazdája ezt a szabályt vezeti be, miután meglátja a táncodat:", en: "The host brings in this rule after seeing your dancing:"}}
+- {id: punch-0103, spice: 1, intimacy: 1, text: {hu: "A legrosszabb módja annak, hogy valaki bókoljon a ruhádra:", en: "The worst way to compliment someone's outfit:"}}
+- {id: punch-0104, spice: 1, intimacy: 1, text: {hu: "A legrosszabb dolog, amit egy buliban egy váratlan ölelés után mondhatsz:", en: "The worst thing to say at a party after an unexpected hug:"}}
+- {id: punch-0105, spice: 2, intimacy: 1, text: {hu: "A legrosszabb dolog, amit egy randi végén az ajtóban mondhatsz:", en: "The worst thing to say at the door at the end of a date:"}}
+- {id: punch-0106, spice: 2, intimacy: 1, text: {hu: "Egy társkereső profil legkevésbé vonzó bemutatkozása:", en: "The least appealing dating profile bio:"}}
+- {id: punch-0107, spice: 2, intimacy: 1, text: {hu: "Az exed újra ír, de csak azért, hogy ___", en: "Your ex messages again, but only to ___"}}
+- {id: punch-0108, spice: 2, intimacy: 1, text: {hu: "A legkínosabb dolog, amit egy romantikus hétvégére becsomagolhatsz:", en: "The most awkward thing you could pack for a romantic weekend:"}}
+- {id: punch-0109, spice: 2, intimacy: 1, text: {hu: "Egy első randi váratlanul véget ér, amikor a pincér azt mondja:", en: "A first date ends abruptly when the waiter says:"}}
+- {id: punch-0110, spice: 2, intimacy: 1, text: {hu: "A legrosszabb pillanat, amikor véletlenül az exed nevén szólítasz valakit:", en: "The worst moment to accidentally call someone by your ex's name:"}}
+- {id: punch-0111, spice: 2, intimacy: 1, text: {hu: "Egy hálószobai hangulatgyertya legkevésbé csábító illata:", en: "The least tempting scent for a bedroom candle:"}}
+- {id: punch-0112, spice: 2, intimacy: 1, text: {hu: "A legfurcsább dolog, amit valaki az éjjeliszekrényében tart:", en: "The strangest thing someone keeps in their bedside drawer:"}}
+- {id: punch-0113, spice: 2, intimacy: 1, text: {hu: "Egy társkereső alkalmazás legőszintébb értesítése:", en: "The most honest notification from a dating app:"}}
+- {id: punch-0114, spice: 2, intimacy: 1, text: {hu: "A romantikus este akkor vesz furcsa fordulatot, amikor megszólal ___", en: "The romantic evening takes a strange turn when ___ goes off"}}
+- {id: punch-0115, spice: 2, intimacy: 1, text: {hu: "A legkevésbé csábító mondat, amit valaki az ágy szélén ülve mondhat:", en: "The least seductive sentence from someone sitting on the edge of a bed:"}}
+- {id: punch-0116, spice: 2, intimacy: 1, text: {hu: "A legrosszabb meglepetés, ami reggel a randipartnered lakásában fogad:", en: "The worst surprise waiting at your date's flat in the morning:"}}
+- {id: punch-0117, spice: 2, intimacy: 1, text: {hu: "Egy párkapcsolati tanácsadó legfurcsább házi feladata:", en: "A couples therapist's strangest homework:"}}
+- {id: punch-0118, spice: 2, intimacy: 1, text: {hu: "A legkínosabb tárgy, amit egy randi előtt véletlenül elöl hagyhatsz:", en: "The most awkward thing to leave out before a date:"}}
+- {id: punch-0119, spice: 2, intimacy: 1, text: {hu: "Egy romantikus masszázs legrosszabb háttérzenéje:", en: "The worst background music for a romantic massage:"}}
+- {id: punch-0120, spice: 2, intimacy: 1, text: {hu: "A legfurcsább ok, amiért valaki második randit kér:", en: "The strangest reason to ask for a second date:"}}
+- {id: punch-0121, spice: 2, intimacy: 1, text: {hu: "Az exeddel való kínos találkozás legrosszabb helyszíne:", en: "The worst place to bump into your ex:"}}
+- {id: punch-0122, spice: 3, intimacy: 1, text: {hu: "A legkevésbé csábító mondat szex közben:", en: "The least seductive sentence during sex:"}}
+- {id: punch-0123, spice: 3, intimacy: 1, text: {hu: "A legfurcsább használati utasítás egy szexjáték dobozán:", en: "The strangest instruction on the box of an adult toy:"}}
+- {id: punch-0124, spice: 3, intimacy: 1, text: {hu: "A legrosszabb dolog, amit egy intim pillanat csúcsán felkiálthatsz:", en: "The worst thing to shout at the peak of an intimate moment:"}}
+- {id: punch-0125, spice: 3, intimacy: 1, text: {hu: "A legkínosabb kérdés, amit közvetlenül szex után tehetsz fel:", en: "The most awkward question to ask straight after sex:"}}
+- {id: punch-0126, spice: 3, intimacy: 1, text: {hu: "Egy óvszermárka legrosszabb reklámszlogenje:", en: "The worst advertising slogan for a condom brand:"}}
+- {id: punch-0127, spice: 3, intimacy: 1, text: {hu: "A legfurcsább ok, amiért két felnőtt félbeszakítja a szexet:", en: "The strangest reason two adults stop mid-sex:"}}
+- {id: punch-0128, spice: 3, intimacy: 1, text: {hu: "A legkevésbé erotikus név egy szexpozíciónak:", en: "The least erotic name for a sex position:"}}
+- {id: punch-0129, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy elveszett tárgyak osztályán kereshetnek:", en: "The strangest thing someone might look for at a lost property office:"}}
+- {id: punch-0130, spice: 0, intimacy: 0, text: {hu: "A kenyérpirító minden reggel ezt követeli:", en: "The toaster demands this every morning:"}}
+- {id: punch-0131, spice: 0, intimacy: 0, text: {hu: "Egy detektív legkevésbé hasznos nyoma:", en: "A detective's least useful clue:"}}
+- {id: punch-0132, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy szállodai értékelésben olvashatsz:", en: "The worst thing you could read in a hotel review:"}}
+- {id: punch-0133, spice: 0, intimacy: 0, text: {hu: "Egy kirándulás váratlanul versennyé változik, amikor valaki felkiált:", en: "A trip suddenly turns into a race when someone shouts:"}}
+- {id: punch-0134, spice: 0, intimacy: 0, text: {hu: "A világ legfurcsább háziállatnevelési kézikönyvének címe:", en: "The title of the world's strangest pet-care handbook:"}}
+- {id: punch-0135, spice: 0, intimacy: 0, text: {hu: "Egy polip legnagyobb gondja kesztyűvásárláskor:", en: "An octopus's biggest problem when buying gloves:"}}
+- {id: punch-0136, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy pincér a leves felszolgálásakor mondhat:", en: "The worst thing a waiter could say when serving the soup:"}}
+- {id: punch-0137, spice: 0, intimacy: 0, text: {hu: "Egy felhő azért pereli be az időjárást, mert ___", en: "A cloud sues the weather because ___"}}
+- {id: punch-0138, spice: 0, intimacy: 0, text: {hu: "A legfurcsább tantárgy egy varázslóiskolában:", en: "The strangest subject at a wizarding school:"}}
+- {id: punch-0139, spice: 0, intimacy: 0, text: {hu: "A mosogatógép titkos álneve:", en: "The dishwasher's secret alias:"}}
+- {id: punch-0140, spice: 0, intimacy: 0, text: {hu: "A világ legkevésbé izgalmas vidámparki látványossága:", en: "The world's least exciting funfair attraction:"}}
+- {id: punch-0141, spice: 0, intimacy: 0, text: {hu: "Egy önéletrajz legmeglepőbb különleges képessége:", en: "The most surprising special skill on a CV:"}}
+- {id: punch-0142, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy születésnapi meglepetés közben kiabálhatsz:", en: "The worst thing to shout during a surprise birthday party:"}}
+- {id: punch-0143, spice: 0, intimacy: 0, text: {hu: "Egy űrlény ezt nézi emberi szokásnak, amikor először lát bevásárlóközpontot:", en: "What an alien finds strange about human habits when first seeing a shopping centre:"}}
+- {id: punch-0144, spice: 0, intimacy: 0, text: {hu: "A galambok titkos értekezletének napirendjén ez szerepel:", en: "On the agenda of the pigeons' secret meeting is this:"}}
+- {id: punch-0145, spice: 0, intimacy: 0, text: {hu: "Egy ajtókilincs legnagyobb álma:", en: "A door handle's biggest dream:"}}
+- {id: punch-0146, spice: 0, intimacy: 0, text: {hu: "A világ legfurcsább díja egy főzőversenyen:", en: "The world's strangest prize at a cooking contest:"}}
+- {id: punch-0147, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy taxisofőr induláskor megkérdezhet:", en: "The worst thing a taxi driver could ask when you get in:"}}
+- {id: punch-0148, spice: 0, intimacy: 0, text: {hu: "Egy cipőbolt legfurcsább vásárlói panasza:", en: "A shoe shop's strangest customer complaint:"}}
+- {id: punch-0149, spice: 0, intimacy: 0, text: {hu: "A könyvtárban egy könyv megszólal, és ezt kéri:", en: "In the library a book speaks up and asks for this:"}}
+- {id: punch-0150, spice: 0, intimacy: 0, text: {hu: "A legkevésbé meggyőző jelmez egy jelmezbálon:", en: "The least convincing costume at a fancy dress party:"}}
+- {id: punch-0151, spice: 0, intimacy: 0, text: {hu: "Egy titkos recept legváratlanabb hozzávalója:", en: "The most unexpected ingredient in a secret recipe:"}}
+- {id: punch-0152, spice: 0, intimacy: 0, text: {hu: "A legfurcsább üzenet, amit egy palackban találhatsz:", en: "The strangest message you could find in a bottle:"}}
+- {id: punch-0153, spice: 0, intimacy: 0, text: {hu: "Az első jel, hogy a munkahelyi kávéfőző átvette az irányítást:", en: "The first sign that the office coffee machine has taken over:"}}
+- {id: punch-0154, spice: 0, intimacy: 0, text: {hu: "Egy királyi udvar legszokatlanabb állása:", en: "The most unusual job at a royal court:"}}
+- {id: punch-0155, spice: 0, intimacy: 0, text: {hu: "A legrosszabb név egy gyors kiszállítást ígérő futárcégnek:", en: "The worst name for a courier company promising fast delivery:"}}
+- {id: punch-0156, spice: 0, intimacy: 0, text: {hu: "Egy hóember ezt csinálja, amikor senki sem figyel:", en: "A snowman does this when nobody is looking:"}}
+- {id: punch-0157, spice: 0, intimacy: 0, text: {hu: "A legkínosabb dolog, amit egy online értekezleten véletlenül megoszthatsz:", en: "The most embarrassing thing to share by accident in an online meeting:"}}
+- {id: punch-0158, spice: 0, intimacy: 0, text: {hu: "Egy teknős legmeglepőbb kifogása a késésre:", en: "A tortoise's most surprising excuse for being late:"}}
+- {id: punch-0159, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy szülinapi zsákbamacska rejt:", en: "The strangest thing a birthday lucky dip could hide:"}}
+- {id: punch-0160, spice: 0, intimacy: 0, text: {hu: "Egy zenekar legkevésbé ígéretes neve:", en: "The least promising name for a band:"}}
+- {id: punch-0161, spice: 0, intimacy: 0, text: {hu: "A világ legrosszabb szlogenje egy matracboltnak:", en: "The world's worst slogan for a mattress shop:"}}
+- {id: punch-0162, spice: 0, intimacy: 0, text: {hu: "Egy rejtélyes lábnyomsor váratlanul ide vezet:", en: "A mysterious trail of footprints suddenly leads to ___"}}
+- {id: punch-0163, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy fogtündér a párna alatt hagyhat:", en: "The strangest thing a tooth fairy could leave under the pillow:"}}
+- {id: punch-0164, spice: 0, intimacy: 0, text: {hu: "Egy ételfutár ezt írja az üzenetben a rendelésről:", en: "A food courier writes this in the message about your order:"}}
+- {id: punch-0165, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, ami egy bábműsorban megszólalhat:", en: "The worst thing that could be said in a puppet show:"}}
+- {id: punch-0166, spice: 0, intimacy: 0, text: {hu: "Egy troll legszokatlanabb kérése a hídon való átkelésért:", en: "A troll's most unusual request for crossing the bridge:"}}
+- {id: punch-0167, spice: 0, intimacy: 0, text: {hu: "A legfurcsább emlék, amit egy nyaralásról hazahozhatsz:", en: "The strangest souvenir you could bring home from a holiday:"}}
+- {id: punch-0168, spice: 0, intimacy: 0, text: {hu: "A parkban álló szobor titokban erről panaszkodik:", en: "The statue in the park secretly complains about this:"}}
+- {id: punch-0169, spice: 0, intimacy: 0, text: {hu: "Egy beszélő tükör legrosszabb reggeli köszöntése:", en: "A talking mirror's worst morning greeting:"}}
+- {id: punch-0170, spice: 0, intimacy: 0, text: {hu: "A világ legkevésbé hasznos használati utasítása ehhez készül:", en: "The world's least useful instruction manual is for this:"}}
+- {id: punch-0171, spice: 0, intimacy: 0, text: {hu: "Egy lovag legfurcsább dologgal díszített pajzsa:", en: "A knight's shield decorated with the strangest thing:"}}
+- {id: punch-0172, spice: 0, intimacy: 0, text: {hu: "A legrosszabb meglepetés egy szabadulószoba végén:", en: "The worst surprise at the end of an escape room:"}}
+- {id: punch-0173, spice: 0, intimacy: 0, text: {hu: "Egy hörcsög legnagyobb terve a hétvégére:", en: "A hamster's biggest plan for the weekend:"}}
+- {id: punch-0174, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy automata visszajáróként adhat:", en: "The strangest thing a vending machine could give as change:"}}
+- {id: punch-0175, spice: 0, intimacy: 0, text: {hu: "A világ legkiábrándítóbb térképe ehhez vezet:", en: "The world's most disappointing map leads to this:"}}
+- {id: punch-0176, spice: 0, intimacy: 0, text: {hu: "Egy séta közben talált varázsgomb megnyomására ez történik:", en: "When you press a magic button found on a walk, this happens:"}}
+- {id: punch-0177, spice: 1, intimacy: 1, text: {hu: "A legrosszabb dolog, amit egy flörtölős mosoly után véletlenül csinálhatsz:", en: "The worst thing to do accidentally after a flirty smile:"}}
+- {id: punch-0178, spice: 1, intimacy: 1, text: {hu: "Egy szerelmes levél legkínosabb megszólítása:", en: "The most embarrassing way to address a love letter:"}}
+- {id: punch-0179, spice: 1, intimacy: 1, text: {hu: "A buliban a zsebedből előkerülő cetlin ez áll:", en: "At the party, the note that falls out of your pocket says:"}}
+- {id: punch-0180, spice: 1, intimacy: 1, text: {hu: "A legfurcsább hely, ahol valaki szerelmet vallhat:", en: "The strangest place to declare your love:"}}
+- {id: punch-0181, spice: 1, intimacy: 1, text: {hu: "A legrosszabb dolog, amit egy szerenád közepén elfelejthetsz:", en: "The worst thing to forget in the middle of a serenade:"}}
+- {id: punch-0182, spice: 1, intimacy: 1, text: {hu: "A táncparketten valaki ezzel próbál lenyűgözni:", en: "On the dance floor someone tries to impress you with this:"}}
+- {id: punch-0183, spice: 1, intimacy: 1, text: {hu: "A legkínosabb váratlan hang egy romantikus jelenet közepén:", en: "The most awkward unexpected sound in the middle of a romantic scene:"}}
+- {id: punch-0184, spice: 1, intimacy: 1, text: {hu: "Egy titkos hódoló legkevésbé titokzatos álneve:", en: "A secret admirer's least mysterious alias:"}}
+- {id: punch-0185, spice: 1, intimacy: 1, text: {hu: "A legrosszabb felirat egy szerelmes üdvözlőkártyán:", en: "The worst message on a love greeting card:"}}
+- {id: punch-0186, spice: 1, intimacy: 1, text: {hu: "A buli után valaki ezt írja a közös csoportba, és mindenki elpirul:", en: "After the party someone writes this in the group chat and everyone blushes:"}}
+- {id: punch-0187, spice: 1, intimacy: 1, text: {hu: "Egy szerelmes vers legkevésbé romantikus utolsó sora:", en: "The least romantic last line of a love poem:"}}
+- {id: punch-0188, spice: 1, intimacy: 1, text: {hu: "A legfurcsább dolog, amivel valaki egy csókért cserébe alkudozna:", en: "The strangest thing someone would haggle over in exchange for a kiss:"}}
+- {id: punch-0189, spice: 1, intimacy: 1, text: {hu: "A legrosszabb bók, amit valaki tánc közben súghat a füledbe:", en: "The worst compliment someone could whisper in your ear while dancing:"}}
+- {id: punch-0190, spice: 1, intimacy: 1, text: {hu: "Egy flörtölős üzenet legkínosabb címzettje:", en: "The most awkward recipient of a flirty message:"}}
+- {id: punch-0191, spice: 1, intimacy: 1, text: {hu: "A házibuli legfurcsább beszélgetésindító mondata:", en: "The strangest conversation starter at a house party:"}}
+- {id: punch-0192, spice: 1, intimacy: 1, text: {hu: "Egy romantikus dal legrosszabb alkalommal megszólaló változata:", en: "A romantic song playing at the worst possible moment:"}}
+- {id: punch-0193, spice: 1, intimacy: 1, text: {hu: "A legkínosabb dolog, amit egy szerelmes cetlire ráejthetsz:", en: "The most embarrassing thing you could drop on a love note:"}}
+- {id: punch-0194, spice: 1, intimacy: 1, text: {hu: "Valaki egész este próbál lenyűgözni, de folyton ez történik vele:", en: "Someone tries to impress you all evening, but this keeps happening to them:"}}
+- {id: punch-0195, spice: 1, intimacy: 1, text: {hu: "A legrosszabb pillanat, amikor véletlenül hangosan felolvasod az üzenetedet:", en: "The worst moment to read your message out loud by accident:"}}
+- {id: punch-0196, spice: 1, intimacy: 1, text: {hu: "Egy csábítónak szánt pillantás legfurcsább félreértése:", en: "The strangest misunderstanding of a seductive glance:"}}
+- {id: punch-0197, spice: 1, intimacy: 1, text: {hu: "A legkevésbé romantikus hely egy első csókhoz:", en: "The least romantic place for a first kiss:"}}
+- {id: punch-0198, spice: 1, intimacy: 1, text: {hu: "Egy házibuliban ez kerül váratlanul a lejátszási lista élére:", en: "This suddenly goes to the top of the house party playlist:"}}
+- {id: punch-0199, spice: 1, intimacy: 1, text: {hu: "A legfurcsább válasz arra, hogy „szabad ez a hely melletted?”:", en: "The strangest reply to are you saving this seat next to you:"}}
+- {id: punch-0200, spice: 1, intimacy: 1, text: {hu: "A legkínosabb dolog, amit egy buliban a saját hangodon visszahallhatsz:", en: "The most embarrassing thing to hear back in your own voice at a party:"}}
+- {id: punch-0201, spice: 2, intimacy: 1, text: {hu: "A legfurcsább indok, amiért valaki törli a társkereső profilját:", en: "The strangest reason someone deletes their dating profile:"}}
+- {id: punch-0202, spice: 2, intimacy: 1, text: {hu: "Egy első randi legkevésbé biztató asztalfoglalási neve:", en: "The least encouraging table-booking name for a first date:"}}
+- {id: punch-0203, spice: 2, intimacy: 1, text: {hu: "A legrosszabb üzenet, amit véletlenül az exednek küldhetsz:", en: "The worst message you could accidentally send your ex:"}}
+- {id: punch-0204, spice: 2, intimacy: 1, text: {hu: "A randipartnered ezt teszi az asztalra a vacsora közepén:", en: "Your date puts this on the table in the middle of dinner:"}}
+- {id: punch-0205, spice: 2, intimacy: 1, text: {hu: "Egy romantikus hotelcsomag legkevésbé csábító extrája:", en: "The least tempting extra in a romantic hotel package:"}}
+- {id: punch-0206, spice: 2, intimacy: 1, text: {hu: "A legfurcsább dolog, amit egy ex visszakérhet a szakítás után:", en: "The strangest thing an ex could ask to have back after a break-up:"}}
+- {id: punch-0207, spice: 2, intimacy: 1, text: {hu: "A legrosszabb kérdés, amit egy második randin a pénzről feltehetsz:", en: "The worst question about money to ask on a second date:"}}
+- {id: punch-0208, spice: 2, intimacy: 1, text: {hu: "A legkínosabb dolog, amit a szüleidnél felejthetsz egy romantikus hétvége után:", en: "The most awkward thing to leave at your parents' after a romantic weekend:"}}
+- {id: punch-0209, spice: 2, intimacy: 1, text: {hu: "Egy társkereső profil legfurcsább szűrési feltétele:", en: "The strangest filter on a dating profile:"}}
+- {id: punch-0210, spice: 2, intimacy: 1, text: {hu: "A romantikus fürdőzés legváratlanabb kelléke:", en: "The most unexpected item for a romantic bath:"}}
+- {id: punch-0211, spice: 2, intimacy: 1, text: {hu: "A legrosszabb dolog, amit valaki a volt párjához hasonlíthat:", en: "The worst thing someone could compare you to their ex with:"}}
+- {id: punch-0212, spice: 2, intimacy: 1, text: {hu: "Egy második randi legkülönösebb helyszínjavaslata:", en: "The strangest venue suggestion for a second date:"}}
+- {id: punch-0213, spice: 2, intimacy: 1, text: {hu: "A legkevésbé romantikus dolog, amit valaki a hálószoba falára akaszthat:", en: "The least romantic thing someone could hang on a bedroom wall:"}}
+- {id: punch-0214, spice: 2, intimacy: 1, text: {hu: "Egy randi közben felbukkanó ex legfurcsább kérése:", en: "The strangest request from an ex who turns up during a date:"}}
+- {id: punch-0215, spice: 2, intimacy: 1, text: {hu: "A legrosszabb dolog, amit reggel a partnered kávéja mellé írhatsz:", en: "The worst thing to write next to your partner's morning coffee:"}}
+- {id: punch-0216, spice: 2, intimacy: 1, text: {hu: "Egy párkapcsolati évforduló legfurcsább ünnepi szokása:", en: "The strangest anniversary tradition in a relationship:"}}
+- {id: punch-0217, spice: 2, intimacy: 1, text: {hu: "A legkínosabb dolog, ami egy romantikus vacsora közben a telefonod képernyőjén megjelenhet:", en: "The most awkward thing that could appear on your phone screen during a romantic dinner:"}}
+- {id: punch-0218, spice: 3, intimacy: 1, text: {hu: "Egy szexbolt legkevésbé csábító törzsvásárlói jutalma:", en: "The least tempting loyalty reward at an adult shop:"}}
+- {id: punch-0219, spice: 3, intimacy: 1, text: {hu: "A legfurcsább kérdés, amit valaki az előjáték közepén feltehet:", en: "The strangest question someone could ask in the middle of foreplay:"}}
+- {id: punch-0220, spice: 3, intimacy: 1, text: {hu: "Egy szexjáték legrosszabb neve:", en: "The worst name for an adult toy:"}}
+- {id: punch-0221, spice: 3, intimacy: 1, text: {hu: "A legkínosabb dolog, ami véletlenül bekapcsolhat szex közben:", en: "The most awkward thing that could switch on by accident during sex:"}}
+- {id: punch-0222, spice: 3, intimacy: 1, text: {hu: "Egy erotikus segédeszköz legkevésbé megnyugtató hibaüzenete:", en: "The least reassuring error message on an erotic gadget:"}}
+- {id: punch-0223, spice: 3, intimacy: 1, text: {hu: "A legrosszabb mondat, amivel valaki óvszert kérhet:", en: "The worst sentence someone could use to ask for a condom:"}}
+- {id: punch-0224, spice: 3, intimacy: 1, text: {hu: "Egy szexről szóló kézikönyv legfurcsább fejezetcíme:", en: "The strangest chapter title in a book about sex:"}}
+- {id: punch-0225, spice: 0, intimacy: 0, text: {hu: "A legfurcsább kifogás arra, hogy miért nincs kész a vacsora:", en: "The strangest excuse for why dinner isn't ready:"}}
+- {id: punch-0226, spice: 0, intimacy: 0, text: {hu: "A kenyérsütő verseny legmeglepőbb különdíja:", en: "The most surprising special prize at a bread-baking contest:"}}
+- {id: punch-0227, spice: 0, intimacy: 0, text: {hu: "A legrosszabb hely egy hatalmas szobanövény számára:", en: "The worst place for a huge houseplant:"}}
+- {id: punch-0228, spice: 0, intimacy: 0, text: {hu: "A lakásban talált titkos ajtó mögött ez van:", en: "Behind the secret door found in the flat there is this:"}}
+- {id: punch-0229, spice: 0, intimacy: 0, text: {hu: "A társasjáték legfurcsább új szabálya:", en: "The strangest new rule in a board game:"}}
+- {id: punch-0230, spice: 0, intimacy: 0, text: {hu: "A legkevésbé hasznos dolog egy túlélőcsomagban:", en: "The least useful thing in a survival kit:"}}
+- {id: punch-0231, spice: 0, intimacy: 0, text: {hu: "Egy beszélő hűtőtáska leggyakoribb panasza:", en: "A talking cool bag's most frequent complaint:"}}
+- {id: punch-0232, spice: 0, intimacy: 0, text: {hu: "A világ legunalmasabb kincsesládájában ez lapul:", en: "In the world's most boring treasure chest lies this:"}}
+- {id: punch-0233, spice: 0, intimacy: 0, text: {hu: "A házi buli legmeglepőbb díszvendége:", en: "The most surprising guest of honour at a house party:"}}
+- {id: punch-0234, spice: 0, intimacy: 0, text: {hu: "Egy könyvelő legfurcsább álma:", en: "An accountant's strangest dream:"}}
+- {id: punch-0235, spice: 0, intimacy: 0, text: {hu: "A legrosszabb név egy takarítócéges kabalafigurának:", en: "The worst name for a cleaning company's mascot:"}}
+- {id: punch-0236, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy iskolai rajzverseny díjaként kaphatsz:", en: "The strangest thing you could get as a prize at a school drawing contest:"}}
+- {id: punch-0237, spice: 0, intimacy: 0, text: {hu: "Egy jövőbeli múzeumban a mai kor legfurcsább kiállítási tárgya:", en: "The strangest exhibit from our age in a museum of the future:"}}
+- {id: punch-0238, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit a csomagod helyett házhoz hozhatnak:", en: "The worst thing that could be delivered to your home instead of your parcel:"}}
+- {id: punch-0239, spice: 0, intimacy: 0, text: {hu: "A születésnapi bulin váratlanul mindenki ezt kezdi keresni:", en: "At the birthday party suddenly everyone starts looking for this:"}}
+- {id: punch-0240, spice: 0, intimacy: 0, text: {hu: "A legfurcsább üzenet egy üres kekszesdoboz alján:", en: "The strangest message at the bottom of an empty biscuit tin:"}}
+- {id: punch-0241, spice: 0, intimacy: 0, text: {hu: "Egy beszélő hátizsák első mondata az iskolai kiránduláson:", en: "A talking backpack's first sentence on a school trip:"}}
+- {id: punch-0242, spice: 0, intimacy: 0, text: {hu: "A legkevésbé megnyugtató név egy felhőkarcolónak:", en: "The least reassuring name for a skyscraper:"}}
+- {id: punch-0243, spice: 0, intimacy: 0, text: {hu: "A világ legfurcsább reggeli rutinja ezzel kezdődik:", en: "The world's strangest morning routine begins with this:"}}
+- {id: punch-0244, spice: 0, intimacy: 0, text: {hu: "Egy időgép legbosszantóbb alapbeállítása:", en: "A time machine's most annoying default setting:"}}
+- {id: punch-0245, spice: 0, intimacy: 0, text: {hu: "A legváratlanabb dolog, amit egy térképen úticélként megjelölhetsz:", en: "The most unexpected thing you could mark as a destination on a map:"}}
+- {id: punch-0246, spice: 0, intimacy: 0, text: {hu: "Egy zoknibábu legnagyobb szakmai sikere:", en: "A sock puppet's greatest professional success:"}}
+- {id: punch-0247, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy szomszédnak kölcsönadhatsz:", en: "The worst thing you could lend a neighbour:"}}
+- {id: punch-0248, spice: 0, intimacy: 0, text: {hu: "Egy családi társasjáték közben ezen tör ki a legfurcsább vita:", en: "The strangest argument breaks out over this during a family board game:"}}
+- {id: punch-0249, spice: 0, intimacy: 0, text: {hu: "A legmeglepőbb szabály egy csendes vonatkocsiban:", en: "The most surprising rule in a quiet train carriage:"}}
+- {id: punch-0250, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy új telefonhoz ajándékba adnak:", en: "The strangest thing given as a gift with a new phone:"}}
+- {id: punch-0251, spice: 0, intimacy: 0, text: {hu: "Egy láthatatlan ember legnagyobb hétköznapi bosszúsága:", en: "An invisible person's biggest everyday annoyance:"}}
+- {id: punch-0252, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy ünnepi beszéd első mondatában mondhatsz:", en: "The worst thing to say in the first sentence of a festive speech:"}}
+- {id: punch-0253, spice: 0, intimacy: 0, text: {hu: "Egy játszótér legkülönösebb új hintája így működik:", en: "A playground's strangest new swing works like this:"}}
+- {id: punch-0254, spice: 0, intimacy: 0, text: {hu: "Egy lakógyűlésen valaki javasolja, hogy a liftben legyen ___", en: "At a residents' meeting someone suggests having ___ in the lift"}}
+- {id: punch-0255, spice: 0, intimacy: 0, text: {hu: "A legfurcsább kifogás arra, hogy miért hiányzik egy szelet a tortából:", en: "The strangest excuse for a missing slice of cake:"}}
+- {id: punch-0256, spice: 0, intimacy: 0, text: {hu: "Egy jövőbeli iskola legmeglepőbb szakköre:", en: "The most surprising after-school club in a school of the future:"}}
+- {id: punch-0257, spice: 0, intimacy: 0, text: {hu: "A legrosszabb meglepetés egy piknikkosár alján:", en: "The worst surprise at the bottom of a picnic basket:"}}
+- {id: punch-0258, spice: 0, intimacy: 0, text: {hu: "Egy szappan legkevésbé meggyőző reklámszövege:", en: "A bar of soap's least convincing advert:"}}
+- {id: punch-0259, spice: 0, intimacy: 0, text: {hu: "A legfurcsább nyeremény egy irodai tombolán:", en: "The strangest prize in an office raffle:"}}
+- {id: punch-0260, spice: 0, intimacy: 0, text: {hu: "Egy csodálatos találmány egyetlen hibája:", en: "A wonderful invention's only flaw:"}}
+- {id: punch-0261, spice: 0, intimacy: 0, text: {hu: "A világ legrosszabb neve egy ételfotókat bemutató oldalnak:", en: "The world's worst name for a food-photo website:"}}
+- {id: punch-0262, spice: 0, intimacy: 0, text: {hu: "Egy hóesés miatt elmaradó program legfurcsább helyettesítője:", en: "The strangest replacement for a programme cancelled because of snow:"}}
+- {id: punch-0263, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit a szomszéd az erkélyén nevel:", en: "The strangest thing a neighbour grows on their balcony:"}}
+- {id: punch-0264, spice: 0, intimacy: 0, text: {hu: "A családi fotón mindenki mosolyog, kivéve ___", en: "In the family photo everyone is smiling except ___"}}
+- {id: punch-0265, spice: 0, intimacy: 0, text: {hu: "Egy váratlan utazás előtt a legrosszabb dolog, amit a bőröndbe rakhatsz:", en: "Before an unexpected trip, the worst thing you could put in your suitcase:"}}
+- {id: punch-0266, spice: 0, intimacy: 0, text: {hu: "A világ legfurcsább munkahelyi szünetét ezzel töltik:", en: "The world's strangest work break is spent doing this:"}}
+- {id: punch-0267, spice: 0, intimacy: 0, text: {hu: "A legrosszabb név egy csendes pihenést ígérő panziónak:", en: "The worst name for a guesthouse promising quiet rest:"}}
+- {id: punch-0268, spice: 0, intimacy: 0, text: {hu: "Egy kisiskolás szörny legfurcsább uzsonnája:", en: "A primary-school monster's strangest snack:"}}
+- {id: punch-0269, spice: 0, intimacy: 0, text: {hu: "A legmeglepőbb dolog, amit egy ünnepi csomagolópapír hirdet:", en: "The most surprising thing printed on festive wrapping paper:"}}
+- {id: punch-0270, spice: 0, intimacy: 0, text: {hu: "Ha a mosatlan edények szavazhatnának, az első követelésük ez lenne:", en: "If the dirty dishes could vote, their first demand would be this:"}}
+- {id: punch-0271, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy elveszett kesztyű helyett találsz:", en: "The strangest thing you find instead of a lost glove:"}}
+- {id: punch-0272, spice: 0, intimacy: 0, text: {hu: "Egy baráti kiránduláson ez a legrosszabb dolog, amit a túravezető otthon hagyhat:", en: "On a friends' hike, the worst thing the guide could leave at home:"}}
+- {id: punch-0273, spice: 1, intimacy: 1, text: {hu: "A legkínosabb kifogás, amikor észreveszik, hogy egész idő alatt némítva beszéltél:", en: "The most awkward excuse when they notice you've been speaking on mute the whole time:"}}
+- {id: punch-0274, spice: 1, intimacy: 1, text: {hu: "A buliban mindenki rád néz, miután véletlenül ezt indítod el a hangszórón:", en: "Everyone looks at you after you accidentally play this on the speaker at a party:"}}
+- {id: punch-0275, spice: 1, intimacy: 1, text: {hu: "A legrosszabb mondat, amit akkor mondhatsz, amikor valaki kihallja, hogy róla beszélsz:", en: "The worst thing to say when someone overhears you talking about them:"}}
+- {id: punch-0276, spice: 1, intimacy: 1, text: {hu: "A hűtőben hónapok óta őrzött dobozon ez áll:", en: "The label on the box that's been in the fridge for months says:"}}
+- {id: punch-0277, spice: 1, intimacy: 1, text: {hu: "Egy baráti látogatáson a házigazda váratlanul ezt fedezi fel a cipőd talpán:", en: "On a visit to friends, the host suddenly discovers this on the sole of your shoe:"}}
+- {id: punch-0278, spice: 1, intimacy: 1, text: {hu: "A legkínosabb dolog, amit véletlenül bekapcsolt kamerával csinálhatsz:", en: "The most embarrassing thing you could do with an accidentally switched-on camera:"}}
+- {id: punch-0279, spice: 1, intimacy: 1, text: {hu: "A családi ebéden a telefonod váratlanul hangosan felolvassa ezt:", en: "At a family lunch your phone suddenly reads this out loud:"}}
+- {id: punch-0280, spice: 1, intimacy: 1, text: {hu: "A legrosszabb szöveg egy meglepetésbulira küldött meghívón, amit az ünnepelt is megkap:", en: "The worst text on an invitation to a surprise party that the guest of honour also receives:"}}
+- {id: punch-0281, spice: 1, intimacy: 1, text: {hu: "A legfurcsább dolog, amit valaki a kanapé párnái alá söpör a vendégek érkezése előtt:", en: "The strangest thing someone sweeps under the sofa cushions before guests arrive:"}}
+- {id: punch-0282, spice: 1, intimacy: 1, text: {hu: "Egy munkahelyi névtáblán a legkínosabb elírás:", en: "The most embarrassing misspelling on a work name badge:"}}
+- {id: punch-0283, spice: 1, intimacy: 1, text: {hu: "A legrosszabb válasz arra, amikor valaki megkérdezi, tetszik-e az új frizurája:", en: "The worst answer when someone asks if you like their new haircut:"}}
+- {id: punch-0284, spice: 1, intimacy: 1, text: {hu: "Egy nyaralásról készült csoportképen mindenki ezt veszi észre rajtad:", en: "On a group photo from your holiday, everyone notices this about you:"}}
+- {id: punch-0285, spice: 1, intimacy: 1, text: {hu: "A legkínosabb dolog, amit a lakótársad a te polcodon talál:", en: "The most embarrassing thing your flatmate finds on your shelf:"}}
+- {id: punch-0286, spice: 1, intimacy: 1, text: {hu: "A legfurcsább magyarázat arra, hogy miért viselsz két különböző cipőt:", en: "The strangest explanation for wearing two different shoes:"}}
+- {id: punch-0287, spice: 1, intimacy: 1, text: {hu: "A legrosszabb dolog, amit egy mikrofonpróbán mondhatsz, ha a mikrofon már működik:", en: "The worst thing to say at a mic check when the mic is already working:"}}
+- {id: punch-0288, spice: 1, intimacy: 1, text: {hu: "Egy baráti játékesten ez alapján osztanak ki neked váratlan díjat:", en: "At a friendly games night, they give you a surprise award for this:"}}
+- {id: punch-0289, spice: 1, intimacy: 1, text: {hu: "A legkínosabb cím egy lejátszási listának, amely véletlenül nyilvánossá válik:", en: "The most embarrassing title for a playlist that accidentally becomes public:"}}
+- {id: punch-0290, spice: 1, intimacy: 1, text: {hu: "A legrosszabb felirat egy pólón, amit a családi ünnepség előtt veszel észre:", en: "The worst slogan on a T-shirt you notice just before a family celebration:"}}
+- {id: punch-0291, spice: 1, intimacy: 1, text: {hu: "Egy közös autóút legkínosabb pillanata, amikor mindenki meghallja ___", en: "The most embarrassing moment of a shared car journey is when everyone hears ___"}}
+- {id: punch-0292, spice: 1, intimacy: 1, text: {hu: "A legfurcsább dolog, amiről valaki túl lelkesen tart előadást egy buliban:", en: "The strangest thing someone gives an overenthusiastic lecture about at a party:"}}
+- {id: punch-0293, spice: 1, intimacy: 1, text: {hu: "A legkínosabb magyarázat arra, hogy miért tudod kívülről a reklámot:", en: "The most embarrassing explanation for knowing an advert by heart:"}}
+- {id: punch-0294, spice: 1, intimacy: 1, text: {hu: "Egy régi iskolai füzetből előkerülő legkínosabb fogadalom:", en: "The most embarrassing resolution found in an old school notebook:"}}
+- {id: punch-0295, spice: 1, intimacy: 1, text: {hu: "A legrosszabb dolog, amit akkor mondhatsz, amikor rájössz, hogy rossz ünnepeltnek gratuláltál:", en: "The worst thing to say when you realise you congratulated the wrong person:"}}
+- {id: punch-0296, spice: 1, intimacy: 1, text: {hu: "A társaság véletlenül megtudja, hogy mindig ezt csinálod, amikor egyedül vagy:", en: "The group accidentally finds out you always do this when you're alone:"}}
+- {id: punch-0297, spice: 2, intimacy: 1, text: {hu: "A másnapos vendég legkevésbé hihető magyarázata a napszemüvegre:", en: "The least believable explanation by a hungover guest for their sunglasses:"}}
+- {id: punch-0298, spice: 2, intimacy: 1, text: {hu: "A legrosszabb üzenet, amit véletlenül a munkahelyi csoportba küldhetsz a főnöködről:", en: "The worst message you could accidentally send to the work group about your boss:"}}
+- {id: punch-0299, spice: 2, intimacy: 1, text: {hu: "Egy banki alkalmazás legkellemetlenebbül őszinte értesítése fizetés előtt:", en: "A banking app's most uncomfortably honest notification before payday:"}}
+- {id: punch-0300, spice: 2, intimacy: 1, text: {hu: "A legfurcsább dolog, amire valaki másnap reggel a buliból emlékszik:", en: "The strangest thing someone remembers from the party the next morning:"}}
+- {id: punch-0301, spice: 2, intimacy: 1, text: {hu: "A legrosszabb kifogás, amikor kiderül, hogy elfelejtetted befizetni a közös számlát:", en: "The worst excuse when it turns out you forgot to pay the shared bill:"}}
+- {id: punch-0302, spice: 2, intimacy: 1, text: {hu: "Egy lakótárs váratlanul megtalálja a cetlit, amelyen ez áll:", en: "A flatmate suddenly finds the note that says:"}}
+- {id: punch-0303, spice: 2, intimacy: 1, text: {hu: "A legkínosabb dolog, amit a főnököd meghallhat a bekapcsolva maradt mikrofonodon:", en: "The most embarrassing thing your boss could overhear on your mic left on:"}}
+- {id: punch-0304, spice: 2, intimacy: 1, text: {hu: "Egy baráti kölcsön visszakérésekor elhangzó legfurcsább válasz:", en: "The strangest answer when you ask a friend to pay back a loan:"}}
+- {id: punch-0305, spice: 2, intimacy: 1, text: {hu: "A legrosszabb dolog, amit egy felnőtt ember a szülei elől rejtegethet:", en: "The worst thing an adult could hide from their parents:"}}
+- {id: punch-0306, spice: 2, intimacy: 1, text: {hu: "A másnapi bankszámlakivonaton a legmeglepőbb tétel:", en: "The most surprising item on the next-day bank statement:"}}
+- {id: punch-0307, spice: 2, intimacy: 1, text: {hu: "A legkínosabb dolog, amit egy vendég megtalálhat a fürdőszobádban:", en: "The most embarrassing thing a guest could find in your bathroom cabinet:"}}
+- {id: punch-0308, spice: 2, intimacy: 1, text: {hu: "Egy céges buli után a legrosszabb tárgysor a hétfő reggeli levélben:", en: "The worst subject line in the Monday morning email after a work party:"}}
+- {id: punch-0309, spice: 2, intimacy: 1, text: {hu: "A legfurcsább hazugság, amivel valaki egy lemondott programot indokol:", en: "The strangest lie someone uses to justify a cancelled plan:"}}
+- {id: punch-0310, spice: 2, intimacy: 1, text: {hu: "A lakótársi csoportban ez a legkínosabb dolog, amiről valaki névtelen szavazást indít:", en: "The most embarrassing thing someone starts an anonymous poll about in the flatmates' chat:"}}
+- {id: punch-0311, spice: 2, intimacy: 1, text: {hu: "A legrosszabb üzenet, amit egy online vásárlásról a családi csoportba továbbíthatsz:", en: "The worst message you could forward to the family group about an online purchase:"}}
+- {id: punch-0312, spice: 2, intimacy: 1, text: {hu: "Egy régi barátod ezt a történetet kezdi mesélni rólad a munkahelyi vacsorán:", en: "An old friend starts telling this story about you at a work dinner:"}}
+- {id: punch-0313, spice: 2, intimacy: 1, text: {hu: "A legfurcsább ok, amiért valaki vendégség előtt átnézi a fürdőszobai szekrényt:", en: "The strangest reason someone checks the bathroom cabinet before guests arrive:"}}
+- {id: punch-0314, spice: 3, intimacy: 1, text: {hu: "A családi ebéd legkínosabb pillanata, amikor körbeadják a telefonodat, és megjelenik:", en: "The most awkward moment at a family lunch is when your phone gets passed around and it shows:"}}
+- {id: punch-0315, spice: 3, intimacy: 1, text: {hu: "A legrosszabb dolog, amit a főnököd másnap visszaidéz neked a céges buliról:", en: "The worst thing your boss could remind you of the next day about the work party:"}}
+- {id: punch-0316, spice: 3, intimacy: 1, text: {hu: "A legkínosabb mondat, amit akkor kiabálhatsz, amikor rád nyitnak a fürdőben:", en: "The most embarrassing sentence to shout when someone walks in on you in the bathroom:"}}
+- {id: punch-0317, spice: 3, intimacy: 1, text: {hu: "A lakótársad a lehető legrosszabb pillanatban hazajön, miközben te épp ___", en: "Your flatmate comes home at the worst possible moment while you are ___"}}
+- {id: punch-0318, spice: 3, intimacy: 1, text: {hu: "A legrosszabb keresőkifejezés, amit véletlenül kivetíthetsz egy családi összejövetelen:", en: "The worst search term you could accidentally project at a family gathering:"}}
+- {id: punch-0319, spice: 3, intimacy: 1, text: {hu: "A legkínosabb dolog, amit egy céges videóhívás résztvevői megláthatnak a fürdőszobád tükrében:", en: "The most embarrassing thing participants of a work video call might see in your bathroom mirror:"}}
+- {id: punch-0320, spice: 3, intimacy: 1, text: {hu: "A legrosszabb magyarázat arra, hogy miért kell sürgősen másik nadrágot kérned vendégségben:", en: "The worst explanation for urgently needing different trousers at a friend's place:"}}
+- {id: punch-0321, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy családi képeslapra írhatsz:", en: "The strangest thing you could write on a family postcard:"}}
+- {id: punch-0322, spice: 0, intimacy: 0, text: {hu: "Egy beszélő seprű szerint a lakás legnagyobb rejtélye:", en: "According to a talking broom, the flat's greatest mystery:"}}
+- {id: punch-0323, spice: 0, intimacy: 0, text: {hu: "A legrosszabb hely, ahová valaki elrejthet egy születésnapi ajándékot:", en: "The worst place to hide a birthday present:"}}
+- {id: punch-0324, spice: 0, intimacy: 0, text: {hu: "Egy jövőbeli háztartási robot legmeglepőbb feladata:", en: "A future household robot's most surprising task:"}}
+- {id: punch-0325, spice: 0, intimacy: 0, text: {hu: "A legfurcsább díj egy munkahelyi süteménysütő versenyen:", en: "The strangest prize at a work baking contest:"}}
+- {id: punch-0326, spice: 0, intimacy: 0, text: {hu: "A világ legkevésbé hasznos napirendi pontja egy osztálygyűlésen:", en: "The world's least useful agenda item at a class reunion:"}}
+- {id: punch-0327, spice: 0, intimacy: 0, text: {hu: "Egy űrállomás lakói ezen vesznek össze a leggyakrabban:", en: "The residents of a space station argue most often about this:"}}
+- {id: punch-0328, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy bőrönd mérlegelés közben mondhatna:", en: "The worst thing a suitcase could say while being weighed:"}}
+- {id: punch-0329, spice: 0, intimacy: 0, text: {hu: "Egy ünnepi asztal legváratlanabb dísze:", en: "The most unexpected decoration on a festive table:"}}
+- {id: punch-0330, spice: 0, intimacy: 0, text: {hu: "A legfurcsább fogadalom, amit egy ébresztőóra tehet:", en: "The strangest vow an alarm clock could make:"}}
+- {id: punch-0331, spice: 0, intimacy: 0, text: {hu: "Egy titkos receptkönyv első oldalán ez a figyelmeztetés áll:", en: "On the first page of a secret recipe book is this warning:"}}
+- {id: punch-0332, spice: 0, intimacy: 0, text: {hu: "A legrosszabb név egy gyors tanulást ígérő tanfolyamnak:", en: "The worst name for a course promising fast learning:"}}
+- {id: punch-0333, spice: 0, intimacy: 0, text: {hu: "Egy baráti kiránduláson ezt a feladatot senki nem akarja elvállalni:", en: "On a friends' hike nobody wants to take on this job:"}}
+- {id: punch-0334, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy vonatablakból megláthatsz:", en: "The strangest thing you could see from a train window:"}}
+- {id: punch-0335, spice: 0, intimacy: 0, text: {hu: "A családi fotózás azért csúszik egy órát, mert ___", en: "The family photo is delayed by an hour because ___"}}
+- {id: punch-0336, spice: 0, intimacy: 0, text: {hu: "Egy pékség kabalafigurájának legnagyobb félelme:", en: "A bakery mascot's biggest fear:"}}
+- {id: punch-0337, spice: 0, intimacy: 0, text: {hu: "A legrosszabb üzenet, amit egy újonnan vásárolt ébresztőóra kiírhat:", en: "The worst message a newly bought alarm clock could display:"}}
+- {id: punch-0338, spice: 0, intimacy: 0, text: {hu: "A világ legfurcsább dologra szakosodott javítóműhelye ezt javítja:", en: "The world's strangest repair shop fixes this:"}}
+- {id: punch-0339, spice: 0, intimacy: 0, text: {hu: "Egy beszélő bevásárlókocsi leggyakoribb tanácsa:", en: "A talking shopping trolley's most frequent advice:"}}
+- {id: punch-0340, spice: 0, intimacy: 0, text: {hu: "A legmeglepőbb tárgy, amit egy iskolai időkapszulába tesznek:", en: "The most surprising object put in a school time capsule:"}}
+- {id: punch-0341, spice: 0, intimacy: 0, text: {hu: "Egy jövőbeli álláshirdetés legfurcsább elvárása:", en: "The strangest requirement in a future job advert:"}}
+- {id: punch-0342, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy palacsintázó kabalája viselhet:", en: "The worst thing a pancake restaurant's mascot could wear:"}}
+- {id: punch-0343, spice: 0, intimacy: 0, text: {hu: "Egy társasház lakói erről szavaznak a legnagyobb lelkesedéssel:", en: "The residents of a block of flats vote on this with the most enthusiasm:"}}
+- {id: punch-0344, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy útikalauz a bőröndbe javasol:", en: "The strangest thing a travel guide suggests packing:"}}
+- {id: punch-0345, spice: 0, intimacy: 0, text: {hu: "A családi legendárium legjelentéktelenebb hőstette:", en: "The most insignificant heroic deed in family legend:"}}
+- {id: punch-0346, spice: 0, intimacy: 0, text: {hu: "A legrosszabb tárgy, amivel egy gyerek elindulhat sárkányt eregetni:", en: "The worst thing a child could take out to fly a kite:"}}
+- {id: punch-0347, spice: 0, intimacy: 0, text: {hu: "Egy távirányító titkos gombja ezt csinálja:", en: "A remote control's secret button does this:"}}
+- {id: punch-0348, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy szálloda reggelire kínál:", en: "The strangest thing a hotel serves for breakfast:"}}
+- {id: punch-0349, spice: 0, intimacy: 0, text: {hu: "Egy mesehős legkevésbé hősies mondata:", en: "A fairy-tale hero's least heroic sentence:"}}
+- {id: punch-0350, spice: 0, intimacy: 0, text: {hu: "A legrosszabb név egy házi feladatokat rendszerező alkalmazásnak:", en: "The worst name for an app that organises homework:"}}
+- {id: punch-0351, spice: 0, intimacy: 0, text: {hu: "Egy lakásfelújítás váratlanul itt akad el:", en: "A home renovation suddenly gets stuck at this:"}}
+- {id: punch-0352, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy gyerek megmutat a „hozz be valamit” napon:", en: "The strangest thing a child shows at bring something in day:"}}
+- {id: punch-0353, spice: 0, intimacy: 0, text: {hu: "Egy jövőbeli közlekedési eszköz legbosszantóbb tulajdonsága:", en: "A future vehicle's most annoying feature:"}}
+- {id: punch-0354, spice: 0, intimacy: 0, text: {hu: "A legrosszabb ajándék egy lelkes kertésznek:", en: "The worst gift for an enthusiastic gardener:"}}
+- {id: punch-0355, spice: 0, intimacy: 0, text: {hu: "Egy baráti vita arról szól, hogy a világ legjobb illata vajon ___", en: "A friendly argument is about whether the best smell in the world is ___"}}
+- {id: punch-0356, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy üresnek hitt befőttesüvegben találsz:", en: "The strangest thing you find in a jar you thought was empty:"}}
+- {id: punch-0357, spice: 0, intimacy: 0, text: {hu: "Egy könyvesbolt legkevésbé népszerű részlegének felirata:", en: "The sign above a bookshop's least popular section:"}}
+- {id: punch-0358, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy piknikre készített szendvicsbe tehetsz:", en: "The worst thing you could put in a picnic sandwich:"}}
+- {id: punch-0359, spice: 0, intimacy: 0, text: {hu: "Egy jövőből érkezett háztartási gép erre figyelmezteti a családot:", en: "A household appliance from the future warns the family about this:"}}
+- {id: punch-0360, spice: 0, intimacy: 0, text: {hu: "A legfurcsább szabály egy csendes olvasóklubban:", en: "The strangest rule in a silent reading club:"}}
+- {id: punch-0361, spice: 0, intimacy: 0, text: {hu: "Egy barátod azzal lep meg, hogy megtanult ___", en: "A friend surprises you by having learned ___"}}
+- {id: punch-0362, spice: 0, intimacy: 0, text: {hu: "A legrosszabb dolog, amit egy kempingben a sátor mellé állíthatsz:", en: "The worst thing to put next to your tent at a campsite:"}}
+- {id: punch-0363, spice: 0, intimacy: 0, text: {hu: "Egy óvodai jelmezverseny legötletesebb házi készítésű jelmeze:", en: "The most inventive homemade costume at a nursery fancy-dress contest:"}}
+- {id: punch-0364, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy apróhirdetésben ingyen kínálnak:", en: "The strangest thing offered for free in a classified ad:"}}
+- {id: punch-0365, spice: 0, intimacy: 0, text: {hu: "Egy szobanövény szerint ezzel lehet felismerni a jó gazdát:", en: "According to a houseplant, you can recognise a good owner by this:"}}
+- {id: punch-0366, spice: 0, intimacy: 0, text: {hu: "A legrosszabb név egy családi nyaraló számára:", en: "The worst name for a family holiday home:"}}
+- {id: punch-0367, spice: 0, intimacy: 0, text: {hu: "A legmeglepőbb új hagyomány egy családi születésnapon:", en: "The most surprising new tradition at a family birthday:"}}
+- {id: punch-0368, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy jövőbeli ember a mai pénztárcádban érdekesnek találna:", en: "The strangest thing a person from the future would find interesting in your wallet today:"}}
+- {id: punch-0369, spice: 1, intimacy: 1, text: {hu: "A legrosszabb magyarázat arra, hogy miért viselsz vendégségben papucsot:", en: "The worst explanation for why you're wearing slippers at someone's house:"}}
+- {id: punch-0370, spice: 1, intimacy: 1, text: {hu: "Egy buliban valaki olyan lelkesen mesél, hogy észre sem veszi:", en: "Someone at a party tells a story so enthusiastically that they don't notice:"}}
+- {id: punch-0371, spice: 1, intimacy: 1, text: {hu: "A legkínosabb dolog, amit egy barátod születésnapján összekeverhetsz:", en: "The most embarrassing thing to mix up on a friend's birthday:"}}
+- {id: punch-0372, spice: 1, intimacy: 1, text: {hu: "A legfurcsább ürügy, amivel elkerülheted a közös mosogatást:", en: "The strangest excuse for getting out of the shared washing-up:"}}
+- {id: punch-0373, spice: 1, intimacy: 1, text: {hu: "Egy családi fotózás után mindenki ugyanazt kérdezi a hajadról:", en: "After a family photo everyone asks the same thing about your hair:"}}
+- {id: punch-0374, spice: 1, intimacy: 1, text: {hu: "A legrosszabb üzenet, amit tévedésből a munkahelyi naptárad címébe írhatsz:", en: "The worst message you could accidentally put in the title of your work calendar entry:"}}
+- {id: punch-0375, spice: 1, intimacy: 1, text: {hu: "Egy vendég váratlanul kinyit egy fiókot, és ezt találja:", en: "A guest suddenly opens a drawer and finds this:"}}
+- {id: punch-0376, spice: 1, intimacy: 1, text: {hu: "A legkínosabb pillanat arra, hogy megszólaljon a gyomrod:", en: "The most embarrassing moment for your stomach to rumble:"}}
+- {id: punch-0377, spice: 1, intimacy: 1, text: {hu: "Egy nyaraláson a barátaid ezzel a címmel nevezik el a rólad készült fotóalbumot:", en: "On a holiday your friends name the photo album of you this:"}}
+- {id: punch-0378, spice: 1, intimacy: 1, text: {hu: "A legrosszabb dolog, amit egy közös vacsorán a szakács füle hallatára suttoghatsz:", en: "The worst thing to whisper within the chef's hearing at a shared dinner:"}}
+- {id: punch-0379, spice: 1, intimacy: 1, text: {hu: "A legfurcsább ok, amiért valaki öt ébresztőt állít be:", en: "The strangest reason someone sets five alarms:"}}
+- {id: punch-0380, spice: 1, intimacy: 1, text: {hu: "Egy munkahelyi névnapi köszöntés legkínosabb félreértése:", en: "The most embarrassing misunderstanding in a work name-day greeting:"}}
+- {id: punch-0381, spice: 1, intimacy: 1, text: {hu: "A legrosszabb dolog, amit egy barátodnak szervezett meglepetésről elszólhatsz:", en: "The worst thing to let slip about a surprise party you're organising for a friend:"}}
+- {id: punch-0382, spice: 1, intimacy: 1, text: {hu: "Egy családi videóhívásban mindenki észreveszi a hátad mögött ezt:", en: "In a family video call everyone notices this behind you:"}}
+- {id: punch-0383, spice: 1, intimacy: 1, text: {hu: "A legkínosabb tárgy, amit véletlenül magaddal vihetsz egy fontos találkozóra:", en: "The most embarrassing thing you could accidentally take to an important meeting:"}}
+- {id: punch-0384, spice: 1, intimacy: 1, text: {hu: "A barátaid szerint a legfeltűnőbb jele annak, hogy álmos vagy:", en: "According to your friends, the most obvious sign you are sleepy:"}}
+- {id: punch-0385, spice: 1, intimacy: 1, text: {hu: "A legfurcsább kifogás arra, hogy miért nem válaszoltál három napig:", en: "The strangest excuse for not replying for three days:"}}
+- {id: punch-0386, spice: 1, intimacy: 1, text: {hu: "Egy közös utazáson mindenki rajtad nevet, amikor előveszed ezt:", en: "On a shared trip everyone laughs when you take this out:"}}
+- {id: punch-0387, spice: 1, intimacy: 1, text: {hu: "A legrosszabb dolog, amit egy ajándék kibontása után önkéntelenül mondhatsz:", en: "The worst thing to say involuntarily when unwrapping a present:"}}
+- {id: punch-0388, spice: 1, intimacy: 1, text: {hu: "A legkínosabb név, amit véletlenül a saját telefonodnak adhatsz:", en: "The most embarrassing name you could accidentally give your own phone:"}}
+- {id: punch-0389, spice: 1, intimacy: 1, text: {hu: "A legfurcsább házimunka, amit valaki ünnepélyes beszéddel próbál átadni másnak:", en: "The strangest chore someone tries to hand over with a solemn speech:"}}
+- {id: punch-0390, spice: 1, intimacy: 1, text: {hu: "A legrosszabb válasz arra, hogy „emlékszel, hol találkoztunk?”:", en: "The worst answer to do you remember where we met:"}}
+- {id: punch-0391, spice: 1, intimacy: 1, text: {hu: "Egy baráti vacsorán ez a legkínosabb dolog, ami a zsebedből az asztalra eshet:", en: "At a dinner among friends, the most embarrassing thing that could fall out of your pocket onto the table:"}}
+- {id: punch-0392, spice: 1, intimacy: 1, text: {hu: "A legfurcsább szokás, amiről csak összeköltözés után derül ki, hogy zavarja a másikat:", en: "The strangest habit that only turns out to annoy the other after moving in together:"}}
+- {id: punch-0393, spice: 2, intimacy: 1, text: {hu: "A legrosszabb kifogás arra, hogy miért jelentél meg másnaposan egy családi ebéden:", en: "The worst excuse for turning up hungover to a family lunch:"}}
+- {id: punch-0394, spice: 2, intimacy: 1, text: {hu: "A lakótársad ezt találja a jegyzetben, amelynek címe „Miért költöznék el”:", en: "Your flatmate finds this in a note titled Why I would move out:"}}
+- {id: punch-0395, spice: 2, intimacy: 1, text: {hu: "A legkínosabb tétel, amit egy nagy vásárlás után a közös költséglistán megláthatnak:", en: "The most embarrassing item you might see on the shared expenses list after a big purchase:"}}
+- {id: punch-0396, spice: 2, intimacy: 1, text: {hu: "Egy munkahelyi bemutatón véletlenül ez a piszkozat jelenik meg a képernyőn:", en: "By accident, this draft appears on screen during a work presentation:"}}
+- {id: punch-0397, spice: 2, intimacy: 1, text: {hu: "A legrosszabb mondat, amit egy barátodnak mondhatsz, amikor rajtakap egy füllentésen:", en: "The worst thing to say to a friend who catches you in a fib:"}}
+- {id: punch-0398, spice: 2, intimacy: 1, text: {hu: "A másnap reggeli üzenetek közül ez az, amelyiket legkevésbé szeretnéd megnyitni:", en: "Of the messages the morning after, this is the one you least want to open:"}}
+- {id: punch-0399, spice: 2, intimacy: 1, text: {hu: "Egy családi ebéden kiderül, hogy a titokban visszavitt ajándék helyett ezt vetted:", en: "At a family lunch it turns out that you bought this instead of the gift you secretly returned:"}}
+- {id: punch-0400, spice: 2, intimacy: 1, text: {hu: "A legfurcsább dolog, amit egy felnőtt ember „majd jövő hónapban” felirattal halogat:", en: "The strangest thing a grown-up puts off labelled next month:"}}
+- {id: punch-0401, spice: 2, intimacy: 1, text: {hu: "A legrosszabb mondat, amit a lakótársadtól hallhatsz, miután megkóstolta a hűtőben hagyott ételedet:", en: "The worst thing to hear from your flatmate after they taste the food you left in the fridge:"}}
+- {id: punch-0402, spice: 2, intimacy: 1, text: {hu: "Egy szabadságkérelem legkevésbé meggyőző indoklása:", en: "The least convincing reason on a leave request:"}}
+- {id: punch-0403, spice: 2, intimacy: 1, text: {hu: "A legkínosabb dolog, amit egy barátod a költözésednél véletlenül kipakol:", en: "The most embarrassing thing a friend could unpack by accident at your move:"}}
+- {id: punch-0404, spice: 2, intimacy: 1, text: {hu: "Egy nyaralás után ezen a kiadáson lepődik meg a legjobban a társaság:", en: "After a holiday, the group is most surprised by this expense:"}}
+- {id: punch-0405, spice: 2, intimacy: 1, text: {hu: "A legrosszabb dolog, amit egy késve befizetett számla mellé magyarázatként írhatsz:", en: "The worst explanation to write next to a late-paid bill:"}}
+- {id: punch-0406, spice: 2, intimacy: 1, text: {hu: "A legfurcsább nyom, amelyből reggel kiderül, hogy éjjel főztél:", en: "The strangest clue that shows in the morning you cooked in the night:"}}
+- {id: punch-0407, spice: 2, intimacy: 1, text: {hu: "Egy baráti társaság akkor döbben rá, hogy félreértették a foglalást, amikor meglátják:", en: "A group of friends realises they misunderstood the booking when they see ___"}}
+- {id: punch-0408, spice: 2, intimacy: 1, text: {hu: "A legkínosabb dolog, amit egy családtagnak szánt panaszlevélbe véletlenül beleírsz:", en: "The most embarrassing thing you might accidentally write into a complaint letter to a family member:"}}
+- {id: punch-0409, spice: 2, intimacy: 1, text: {hu: "A legrosszabb válasz, amikor egy barátod megkérdezi, miért némítottad le a beszélgetéseteket:", en: "The worst answer when a friend asks why you muted your chat:"}}
+- {id: punch-0410, spice: 3, intimacy: 1, text: {hu: "A legrosszabb dolog, amit a főnököd találhat meg a másnaposan nyitva hagyott jegyzeteidben:", en: "The worst thing your boss could find in your notes left open while hungover:"}}
+- {id: punch-0411, spice: 3, intimacy: 1, text: {hu: "A családod előtt indul el a hangüzenet, amelyben előző este ezt mondtad róluk:", en: "In front of your family a voice message plays in which you said this about them the night before:"}}
+- {id: punch-0412, spice: 3, intimacy: 1, text: {hu: "A legkínosabb dolog, amivel egy váratlan vendég a fürdőszobából kilépve a kezedben talál:", en: "The most embarrassing thing a surprise guest could find in your hand as you leave the bathroom:"}}
+- {id: punch-0413, spice: 3, intimacy: 1, text: {hu: "Egy buliról készült videón reggel azt látod, hogy ünnepélyesen bevallod:", en: "In the video of the party you see yourself solemnly confessing in the morning:"}}
+- {id: punch-0414, spice: 3, intimacy: 1, text: {hu: "A lakótársad akkor ér haza, amikor te a nappaliban egyedül, teljes hangerővel táncolsz, és éppen ___", en: "Your flatmate comes home just as you are in the living room alone, dancing at full volume, ___"}}
+- {id: punch-0415, spice: 3, intimacy: 1, text: {hu: "A legrosszabb dolog, amit véletlenül a teljes társaságnak elküldesz arról, hogy szerinted ki milyen lakótárs lenne:", en: "The worst thing you could accidentally send the whole group about who you think would be what kind of flatmate:"}}
+- {id: punch-0416, spice: 3, intimacy: 1, text: {hu: "A legkínosabb tárgy, amit egy közös nyaralás után tévedésből a barátod bőröndjéből vesznek ki a családja előtt:", en: "The most embarrassing item that could be taken from your friend's suitcase after a shared holiday in front of their family:"}}

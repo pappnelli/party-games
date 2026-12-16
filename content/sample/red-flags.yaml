@@ -45,3 +45,243 @@
 - {id: red-0044, spice: 0, intimacy: 0, text: {hu: "minden vitában előveszi a három évvel ezelőtti esetet", en: "brings up three-year-old incidents in every row"}}
 - {id: red-0045, spice: 0, intimacy: 0, text: {hu: "a kölcsönkapott könyvbe aláhúzogat", en: "underlines in borrowed books"}}
 - {id: red-0046, spice: 0, intimacy: 0, text: {hu: "a közös nasiból kiszedi a legjobb darabokat", en: "picks the best bits out of shared snacks"}}
+- {id: red-0047, spice: 0, intimacy: 0, text: {hu: "minden mondatát úgy kezdi, hogy „egyébként”", en: "starts every sentence with “by the way”"}}
+- {id: red-0048, spice: 0, intimacy: 0, text: {hu: "csak suttogva hajlandó telefonálni", en: "only agrees to phone in a whisper"}}
+- {id: red-0049, spice: 0, intimacy: 0, text: {hu: "hangosan felolvassa az összes útjelző táblát", en: "reads out every road sign aloud"}}
+- {id: red-0050, spice: 0, intimacy: 0, text: {hu: "minden filmet tízpercenként megállít, hogy kérdezzen valamit", en: "pauses every film every ten minutes to ask something"}}
+- {id: red-0051, spice: 0, intimacy: 0, text: {hu: "a hűtőben mindent ábécérendben tárol", en: "stores everything in the fridge in alphabetical order"}}
+- {id: red-0052, spice: 0, intimacy: 0, text: {hu: "mindig az utolsó pillanatban kezd cipőt keresni", en: "always starts looking for shoes at the last minute"}}
+- {id: red-0053, spice: 0, intimacy: 0, text: {hu: "minden társasjáték közben saját szabályokat talál ki", en: "invents their own rules during every board game"}}
+- {id: red-0054, spice: 0, intimacy: 0, text: {hu: "minden ételt megkóstol a te tányérodról", en: "tastes everything from your plate"}}
+- {id: red-0055, spice: 0, intimacy: 0, text: {hu: "kizárólag egyetlen bögréből hajlandó inni", en: "will only drink from one single mug"}}
+- {id: red-0056, spice: 0, intimacy: 0, text: {hu: "a kedvenc dalát egymás után ötször lejátssza", en: "plays their favourite song five times in a row"}}
+- {id: red-0057, spice: 0, intimacy: 0, text: {hu: "mindig hangosan visszaszámol, mielőtt elindul a mikró", en: "always counts down aloud before the microwave starts"}}
+- {id: red-0058, spice: 0, intimacy: 0, text: {hu: "minden fényképen ugyanazt az arckifejezést használja", en: "pulls the same face in every photo"}}
+- {id: red-0059, spice: 0, intimacy: 0, text: {hu: "az összes növényének külön esti mesét olvas", en: "reads a separate bedtime story to each of their plants"}}
+- {id: red-0060, spice: 0, intimacy: 0, text: {hu: "sosem hajlandó bevásárlólistát írni", en: "will never write a shopping list"}}
+- {id: red-0061, spice: 0, intimacy: 0, text: {hu: "minden kiránduláson legalább háromszor visszafordul valamiért", en: "turns back at least three times for something on every trip"}}
+- {id: red-0062, spice: 0, intimacy: 0, text: {hu: "a legizgalmasabb résznél elárulja a film végét", en: "gives away the ending of the film at the most exciting part"}}
+- {id: red-0063, spice: 0, intimacy: 0, text: {hu: "minden étteremben húsz percig nézi az étlapot", en: "spends twenty minutes studying the menu in every restaurant"}}
+- {id: red-0064, spice: 0, intimacy: 0, text: {hu: "a hűtő előtt állva töpreng, mit is akart kivenni", en: "stands in front of the fridge wondering what they wanted to take out"}}
+- {id: red-0065, spice: 0, intimacy: 0, text: {hu: "mindig a sorozat főcímére kezd hangosan beszélni", en: "always starts talking loudly over the series intro"}}
+- {id: red-0066, spice: 0, intimacy: 0, text: {hu: "minden ajándékot megráz, mielőtt kibontaná", en: "shakes every present before opening it"}}
+- {id: red-0067, spice: 0, intimacy: 0, text: {hu: "minden beszélgetésbe belesző egy időjárás-jelentést", en: "works a weather report into every conversation"}}
+- {id: red-0068, spice: 0, intimacy: 0, text: {hu: "a közös fotókat csak a saját jó oldala alapján válogatja ki", en: "picks the shared photos only by their own good side"}}
+- {id: red-0069, spice: 0, intimacy: 0, text: {hu: "mindent játékszabály-magyarázattal kezd, még egy sima kártyakeverést is", en: "begins everything with an explanation of the rules, even a plain shuffle of cards"}}
+- {id: red-0070, spice: 0, intimacy: 0, text: {hu: "a busz érkezéséig végig kommentálja az alkalmazás térképét", en: "commentates on the app's map the whole time until the bus arrives"}}
+- {id: red-0071, spice: 0, intimacy: 0, text: {hu: "minden családi történetet az időjárással kezd", en: "starts every family story with the weather"}}
+- {id: red-0072, spice: 0, intimacy: 0, text: {hu: "a bevásárlószatyorból először mindig csak a saját dolgait pakolja ki", en: "always unpacks only their own things first from the shopping bag"}}
+- {id: red-0073, spice: 0, intimacy: 0, text: {hu: "minden nyaralást percre pontos napirenddel tervez meg", en: "plans every holiday with a to-the-minute timetable"}}
+- {id: red-0074, spice: 0, intimacy: 0, text: {hu: "nem hajlandó kidobni egyetlen üres befőttesüveget sem", en: "refuses to throw away a single empty jam jar"}}
+- {id: red-0075, spice: 0, intimacy: 0, text: {hu: "a közös takaróból mindig sátrat épít magának", en: "always builds themself a tent out of the shared blanket"}}
+- {id: red-0076, spice: 0, intimacy: 0, text: {hu: "minden reggel ugyanazzal a hangos ébresztővel kelti az egész lakást", en: "wakes the whole flat every morning with the same loud alarm"}}
+- {id: red-0077, spice: 1, intimacy: 1, text: {hu: "minden buliban elmeséli, hogy gyerekként milyen beceneve volt", en: "tells everyone at every party what their childhood nickname was"}}
+- {id: red-0078, spice: 1, intimacy: 1, text: {hu: "idegenek előtt is hangosan kommentálja, ha megkordul a gyomrod", en: "loudly comments on your stomach rumbling even in front of strangers"}}
+- {id: red-0079, spice: 1, intimacy: 1, text: {hu: "mindig túl lelkesen integet annak, aki valaki másnak integetett", en: "always waves too enthusiastically at someone who was waving at somebody else"}}
+- {id: red-0080, spice: 1, intimacy: 1, text: {hu: "minden vendégségben kéretlenül elénekli a kedvenc karaoke-dalát", en: "sings their favourite karaoke song uninvited at every visit"}}
+- {id: red-0081, spice: 1, intimacy: 1, text: {hu: "a legcsendesebb pillanatban bömbölteti le a telefonos videókat", en: "blasts phone videos in the quietest moment"}}
+- {id: red-0082, spice: 1, intimacy: 1, text: {hu: "úgy tesz, mintha ismerné azt, akinek elfelejtette a nevét", en: "pretends to know the person whose name they've forgotten"}}
+- {id: red-0083, spice: 1, intimacy: 1, text: {hu: "minden kellemetlen csendet egy hangos csuklással tör meg", en: "breaks every awkward silence with a loud hiccup"}}
+- {id: red-0084, spice: 1, intimacy: 1, text: {hu: "társaságban is részletesen beszámol az utolsó fogorvosi látogatásáról", en: "gives a detailed account of their last dentist visit even in company"}}
+- {id: red-0085, spice: 1, intimacy: 1, text: {hu: "minden családi ebéden előveszi a legcikibb régi fotóidat", en: "digs out your most embarrassing old photos at every family lunch"}}
+- {id: red-0086, spice: 1, intimacy: 1, text: {hu: "minden elrontott vicce után elmagyarázza, miért kellett volna nevetni", en: "explains why you should have laughed after every botched joke"}}
+- {id: red-0087, spice: 2, intimacy: 1, text: {hu: "rendszeresen letagadja, hogy ő ette meg a közös vacsorát", en: "regularly denies being the one who ate the shared dinner"}}
+- {id: red-0088, spice: 2, intimacy: 1, text: {hu: "minden közös program után emlékeztetni kell, hogy adja meg a részét", en: "has to be reminded after every shared outing to pay their share"}}
+- {id: red-0089, spice: 2, intimacy: 1, text: {hu: "a családjának panaszkodik rólad, mielőtt veled megbeszélné a baját", en: "complains about you to their family before talking to you about the problem"}}
+- {id: red-0090, spice: 2, intimacy: 1, text: {hu: "másnaposan mindig rád hagyja a buli utáni takarítást", en: "always leaves you the clean-up after a party when hungover"}}
+- {id: red-0091, spice: 2, intimacy: 1, text: {hu: "a közös költségeket az utolsó felszólításig halogatja", en: "puts off shared costs until the final warning"}}
+- {id: red-0092, spice: 2, intimacy: 1, text: {hu: "rendszeresen megígéri, hogy kevesebbet költ, aztán eltitkolja a vásárlásait", en: "regularly promises to spend less, then hides their purchases"}}
+- {id: red-0093, spice: 2, intimacy: 1, text: {hu: "vita közben régi, már megbeszélt sérelmeket hoz fel", en: "brings up old, already settled grievances during an argument"}}
+- {id: red-0094, spice: 2, intimacy: 1, text: {hu: "a lakótársaira fogja, ha rendetlenséget hagy maga után", en: "blames their flatmates when they leave a mess"}}
+- {id: red-0095, spice: 2, intimacy: 1, text: {hu: "elolvassa a telefonodon felvillanó üzeneteket", en: "reads the messages that light up on your phone"}}
+- {id: red-0096, spice: 2, intimacy: 1, text: {hu: "minden kellemetlen beszélgetést napokig halogat", en: "puts off every uncomfortable conversation for days"}}
+- {id: red-0097, spice: 3, intimacy: 1, text: {hu: "vendégségben megeszi a házigazda ünnepi tortáját, mielőtt felszolgálnák", en: "eats the host's celebration cake before it is served"}}
+- {id: red-0098, spice: 3, intimacy: 1, text: {hu: "a közös zuhany forró vizét mindig elfogyasztja, és ezt büszkén be is jelenti", en: "uses up all the hot water in the shared shower and announces it proudly"}}
+- {id: red-0099, spice: 3, intimacy: 1, text: {hu: "részegen a főnökének küldi el a róla írt panaszüzeneteit", en: "drunkenly sends their boss their complaint messages about them"}}
+- {id: red-0100, spice: 3, intimacy: 1, text: {hu: "egy buli után más pulóverét viszi haza, és soha nem adja vissza", en: "takes home someone else's jumper after a party and never gives it back"}}
+- {id: red-0101, spice: 3, intimacy: 1, text: {hu: "a vendégekkel dicsekszik a legutóbbi betegsége részleteivel", en: "boasts to guests about every detail of their last illness"}}
+- {id: red-0102, spice: 3, intimacy: 1, text: {hu: "pizsamában és hajcsavarókkal nyit ajtót a futárnak", en: "answers the door to the courier in pyjamas and hair rollers"}}
+- {id: red-0103, spice: 3, intimacy: 1, text: {hu: "a közös törölközővel megtörli a cipőjét", en: "wipes their shoes with the shared towel"}}
+- {id: red-0104, spice: 3, intimacy: 1, text: {hu: "a családi vacsorán felolvassa a legkínosabb internetes kereséseit", en: "reads out their most embarrassing internet searches at a family dinner"}}
+- {id: red-0105, spice: 3, intimacy: 1, text: {hu: "egy nyilvános mosdóban hangosan telefonál, miközben mindenki hallja", en: "talks loudly on the phone in a public restroom for everyone to hear"}}
+- {id: red-0106, spice: 3, intimacy: 1, text: {hu: "a céges bulin mindenkinek elmondja, mennyit keresnek a kollégái", en: "tells everyone at the work party how much their colleagues earn"}}
+- {id: red-0107, spice: 0, intimacy: 0, text: {hu: "minden csomagot a legnehezebben bontható végén nyit ki", en: "opens every package at the hardest end"}}
+- {id: red-0108, spice: 0, intimacy: 0, text: {hu: "mindig a bevásárlás után jut eszébe, hogy miért ment a boltba", en: "always remembers why they went to the shop only after shopping"}}
+- {id: red-0109, spice: 0, intimacy: 0, text: {hu: "a közös lejátszási listáról törli, ami neki nem tetszik", en: "deletes from the shared playlist whatever they don't like"}}
+- {id: red-0110, spice: 0, intimacy: 0, text: {hu: "minden asztaltársaságnál átrendezi a székeket", en: "rearranges the chairs at every table"}}
+- {id: red-0111, spice: 0, intimacy: 0, text: {hu: "a félbehagyott bögréit az egész lakásban szétszórja", en: "scatters their half-finished mugs all over the flat"}}
+- {id: red-0112, spice: 0, intimacy: 0, text: {hu: "mindig rossz fedőt tesz az ételes dobozokra", en: "always puts the wrong lid on the food containers"}}
+- {id: red-0113, spice: 0, intimacy: 0, text: {hu: "a leghosszabb sorba áll, mert szerinte az halad a leggyorsabban", en: "joins the longest queue because they think it moves fastest"}}
+- {id: red-0114, spice: 0, intimacy: 0, text: {hu: "minden mondókát saját költésű befejezéssel ad elő", en: "performs every nursery rhyme with their own made-up ending"}}
+- {id: red-0115, spice: 0, intimacy: 0, text: {hu: "a kirakósból először mindig eldug egy darabot", en: "always hides one piece of the jigsaw first"}}
+- {id: red-0116, spice: 0, intimacy: 0, text: {hu: "az összes készüléken más nyelvre állítja a menüt", en: "sets the menu to a different language on every device"}}
+- {id: red-0117, spice: 0, intimacy: 0, text: {hu: "minden pulóverét egyetlen székre gyűjti", en: "piles all their jumpers on a single chair"}}
+- {id: red-0118, spice: 0, intimacy: 0, text: {hu: "a bevásárlókocsit mindig útban hagyja", en: "always leaves the shopping trolley in the way"}}
+- {id: red-0119, spice: 0, intimacy: 0, text: {hu: "minden történetében legalább öt mellékszereplőt mutat be", en: "introduces at least five side characters in every story"}}
+- {id: red-0120, spice: 0, intimacy: 0, text: {hu: "a vendégségbe vitt sütemény legszebb darabját azonnal megeszi", en: "immediately eats the prettiest piece of the cake they brought to a visit"}}
+- {id: red-0121, spice: 0, intimacy: 0, text: {hu: "sosem tekeri vissza a fogkrém kupakját", en: "never screws the toothpaste cap back on"}}
+- {id: red-0122, spice: 0, intimacy: 0, text: {hu: "minden túrán a térkép ellenkező irányába indul", en: "sets off in the opposite direction to the map on every hike"}}
+- {id: red-0123, spice: 0, intimacy: 0, text: {hu: "a társasjáték bábuit mindig új nevekkel látja el", en: "gives the board-game pieces new names every time"}}
+- {id: red-0124, spice: 0, intimacy: 0, text: {hu: "addig nyomkodja a lift gombját, amíg az ajtó ki nem nyílik", en: "keeps pressing the lift button until the door opens"}}
+- {id: red-0125, spice: 0, intimacy: 0, text: {hu: "a bevásárlószatyor aljára teszi a kenyeret", en: "puts the bread at the bottom of the shopping bag"}}
+- {id: red-0126, spice: 0, intimacy: 0, text: {hu: "minden növényét ugyanazon a néven szólítja", en: "calls all their plants by the same name"}}
+- {id: red-0127, spice: 0, intimacy: 0, text: {hu: "a könyvek sarkának behajtásával jelöli, hol tart", en: "marks their place in books by folding the corners"}}
+- {id: red-0128, spice: 0, intimacy: 0, text: {hu: "minden közös képen eltakarja valaki arcát egy tárggyal", en: "covers someone's face with an object in every group photo"}}
+- {id: red-0129, spice: 0, intimacy: 0, text: {hu: "mindig túl korán kezdi ünnepelni a születésnapját", en: "always starts celebrating their birthday too early"}}
+- {id: red-0130, spice: 0, intimacy: 0, text: {hu: "a süteményből előbb leszedi az összes díszítést", en: "picks off all the decorations from a cake first"}}
+- {id: red-0131, spice: 0, intimacy: 0, text: {hu: "a kiránduláson minden elágazásnál pénzfeldobással dönt", en: "decides by coin toss at every fork on a hike"}}
+- {id: red-0132, spice: 0, intimacy: 0, text: {hu: "mindig a legbonyolultabb parkolóhelyet választja", en: "always picks the trickiest parking space"}}
+- {id: red-0133, spice: 0, intimacy: 0, text: {hu: "minden elindított sorozatot félbehagy két résszel a vége előtt", en: "abandons every series they start two episodes before the end"}}
+- {id: red-0134, spice: 0, intimacy: 0, text: {hu: "a telefonján minden értesítésnek más állathangot állít be", en: "sets a different animal sound for every notification on their phone"}}
+- {id: red-0135, spice: 0, intimacy: 0, text: {hu: "a maradék egy korty tejet visszateszi a hűtőbe", en: "puts the last sip of milk back in the fridge"}}
+- {id: red-0136, spice: 0, intimacy: 0, text: {hu: "minden közös döntést szavazásra bocsát, még a vacsora helyszínét is", en: "puts every shared decision to a vote, even where to have dinner"}}
+- {id: red-0137, spice: 1, intimacy: 1, text: {hu: "nyilvános helyen túl hangosan énekel a fülhallgatójával", en: "sings too loudly with their earphones in public"}}
+- {id: red-0138, spice: 1, intimacy: 1, text: {hu: "minden társaságban előadja ugyanazt a régi bűvésztrükköt", en: "performs the same old magic trick in every company"}}
+- {id: red-0139, spice: 1, intimacy: 1, text: {hu: "hangosan megkérdezi a vendéglátótól, mennyibe került a bútor", en: "loudly asks the host how much the furniture cost"}}
+- {id: red-0140, spice: 1, intimacy: 1, text: {hu: "mások előtt meséli el, ha valaki álmában horkolt", en: "tells others in front of everyone that someone snored in their sleep"}}
+- {id: red-0141, spice: 1, intimacy: 1, text: {hu: "minden csoportképen váratlanul vicces arcot vág", en: "pulls a funny face unexpectedly in every group photo"}}
+- {id: red-0142, spice: 1, intimacy: 1, text: {hu: "egy csendes váróteremben is kihangosítva telefonál", en: "takes calls on speaker even in a quiet waiting room"}}
+- {id: red-0143, spice: 1, intimacy: 1, text: {hu: "hangosan szól, ha szerinte valakinek étel van a fogai között", en: "loudly says so if they think someone has food between their teeth"}}
+- {id: red-0144, spice: 1, intimacy: 1, text: {hu: "minden buliban megpróbálja elindítani a közös éneklést", en: "tries to start a sing-along at every party"}}
+- {id: red-0145, spice: 1, intimacy: 1, text: {hu: "a tévesen elküldött üzeneteit magyarázkodó hangüzenetekkel tetézi", en: "piles apologetic voice messages on top of messages sent by mistake"}}
+- {id: red-0146, spice: 1, intimacy: 1, text: {hu: "minden látogatáskor újra elmeséli, hogyan esett el egyszer a vendéglátó", en: "retells every visit how the host once fell over"}}
+- {id: red-0147, spice: 2, intimacy: 1, text: {hu: "a másnaposságára hivatkozva rendszeresen lemondja az előre megbeszélt segítséget", en: "regularly cancels agreed help by blaming their hangover"}}
+- {id: red-0148, spice: 2, intimacy: 1, text: {hu: "kölcsönkéri a pénzt, majd sértődésnek veszi az emlékeztetőt", en: "borrows money, then takes the reminder as an insult"}}
+- {id: red-0149, spice: 2, intimacy: 1, text: {hu: "a közös számlából vásárol magának meglepetéseket", en: "buys themself surprises from the shared account"}}
+- {id: red-0150, spice: 2, intimacy: 1, text: {hu: "egy vita után napokig csak üzenetben hajlandó kommunikálni", en: "only communicates by message for days after an argument"}}
+- {id: red-0151, spice: 2, intimacy: 1, text: {hu: "a barátai titkait szórakoztató történetként meséli tovább", en: "retells their friends' secrets as entertaining stories"}}
+- {id: red-0152, spice: 2, intimacy: 1, text: {hu: "az utolsó pillanatban közli, ha nem tudja kifizetni a közös szállás részét", en: "announces at the last minute that they can't pay their share of the shared accommodation"}}
+- {id: red-0153, spice: 2, intimacy: 1, text: {hu: "a munkahelyi hibáit rendszeresen a kollégáira keni", en: "regularly pins their work mistakes on colleagues"}}
+- {id: red-0154, spice: 2, intimacy: 1, text: {hu: "azt mondja, úton van, miközben még el sem kezdett készülődni", en: "says they're on their way while they haven't even started getting ready"}}
+- {id: red-0155, spice: 2, intimacy: 1, text: {hu: "engedély nélkül átnézi mások nyitva hagyott üzeneteit", en: "looks through other people's open messages without permission"}}
+- {id: red-0156, spice: 2, intimacy: 1, text: {hu: "a családi vitákról készült hangüzeneteket továbbküldi a barátainak", en: "forwards voice messages recorded during family arguments to their friends"}}
+- {id: red-0157, spice: 3, intimacy: 1, text: {hu: "vendégségben a díszkéztörlőbe törli a koszos kezét", en: "wipes their dirty hands on the decorative hand towel at someone's house"}}
+- {id: red-0158, spice: 3, intimacy: 1, text: {hu: "a zárt ajtón át kiabálva folytatja a beszélgetést a vendégekkel", en: "keeps shouting a conversation through a closed door at the guests"}}
+- {id: red-0159, spice: 3, intimacy: 1, text: {hu: "részegen a családi csoportba küldi, kit nem bír a rokonságból", en: "drunkenly tells the family group which relatives they can't stand"}}
+- {id: red-0160, spice: 3, intimacy: 1, text: {hu: "egy buli közepén elalszik a vendégek kabátjain", en: "falls asleep on the guests' coats in the middle of a party"}}
+- {id: red-0161, spice: 3, intimacy: 1, text: {hu: "minden családi ebédnél részletesen beszámol a legutóbbi orvosi vizsgálatáról", en: "reports in detail on their latest medical check-up at every family lunch"}}
+- {id: red-0162, spice: 3, intimacy: 1, text: {hu: "egy buliban a szőnyeg alá rejti a kiborult italt", en: "hides a spilled drink under the rug at a party"}}
+- {id: red-0163, spice: 3, intimacy: 1, text: {hu: "a lakótársa kedvenc pólójában ül a kanapén, és letagadja", en: "sits on the sofa in their flatmate's favourite T-shirt and denies it"}}
+- {id: red-0164, spice: 3, intimacy: 1, text: {hu: "a munkahelyi csoportba küldi a kollégákról írt sértő jegyzeteit", en: "sends the work group their insulting notes about colleagues"}}
+- {id: red-0165, spice: 3, intimacy: 1, text: {hu: "vendégségben kérdés nélkül felveszi a házigazda fürdőköpenyét", en: "puts on the host's bathrobe at their house without asking"}}
+- {id: red-0166, spice: 3, intimacy: 1, text: {hu: "részegen hangosan felolvassa mások jelenlétében a bankszámlakivonatát", en: "drunkenly reads their bank statement aloud in front of others"}}
+- {id: red-0167, spice: 0, intimacy: 0, text: {hu: "minden reggel ötször nyomja meg a szundi gombot", en: "presses the snooze button five times every morning"}}
+- {id: red-0168, spice: 0, intimacy: 0, text: {hu: "mindig üres jégkockatartót tesz vissza a fagyasztóba", en: "always puts an empty ice-cube tray back in the freezer"}}
+- {id: red-0169, spice: 0, intimacy: 0, text: {hu: "csak a saját tányérját teszi be a mosogatógépbe", en: "only puts their own plate in the dishwasher"}}
+- {id: red-0170, spice: 0, intimacy: 0, text: {hu: "minden kérdésre egy másik kérdéssel válaszol", en: "answers every question with another question"}}
+- {id: red-0171, spice: 0, intimacy: 0, text: {hu: "a legjobb falatot mindig lelopja a készülő ételből", en: "always steals the best bite from the food being cooked"}}
+- {id: red-0172, spice: 0, intimacy: 0, text: {hu: "minden utazáson ugyanazt a három dalt játssza le", en: "plays the same three songs on every trip"}}
+- {id: red-0173, spice: 0, intimacy: 0, text: {hu: "sosem jegyzi meg, melyik a saját pohara", en: "never remembers which glass is their own"}}
+- {id: red-0174, spice: 0, intimacy: 0, text: {hu: "minden recepthez hozzátesz egy marék mazsolát", en: "adds a handful of raisins to every recipe"}}
+- {id: red-0175, spice: 0, intimacy: 0, text: {hu: "minden megbeszélt időpontot felfelé kerekít fél órával", en: "rounds every agreed time up by half an hour"}}
+- {id: red-0176, spice: 0, intimacy: 0, text: {hu: "az összes fiókban tart egy pár ollót, de egyet sem talál", en: "keeps a pair of scissors in every drawer but can't find a single one"}}
+- {id: red-0177, spice: 0, intimacy: 0, text: {hu: "minden vitát azzal zár le, hogy „nekem akkor is igazam van”", en: "ends every argument with “I'm still right”"}}
+- {id: red-0178, spice: 0, intimacy: 0, text: {hu: "minden csomagolópapírt kisimítva eltesz későbbre", en: "smooths out every piece of wrapping paper and saves it for later"}}
+- {id: red-0179, spice: 0, intimacy: 0, text: {hu: "minden közös sétán megáll megnézni az összes kirakatot", en: "stops to look at every shop window on every shared walk"}}
+- {id: red-0180, spice: 0, intimacy: 0, text: {hu: "a maradék kávét mindig a mosatlan edényekre önti", en: "pours leftover coffee over the unwashed dishes"}}
+- {id: red-0181, spice: 0, intimacy: 0, text: {hu: "minden társasjáték közben felolvassa a teljes szabálykönyvet", en: "reads out the whole rulebook during every board game"}}
+- {id: red-0182, spice: 0, intimacy: 0, text: {hu: "minden beszélgetésre azt mondja, hogy erről eszébe jutott valami", en: "answers every conversation with “that reminds me of something”"}}
+- {id: red-0183, spice: 0, intimacy: 0, text: {hu: "a lekváros kanalat visszateszi a tiszta evőeszközök közé", en: "puts the jammy spoon back among the clean cutlery"}}
+- {id: red-0184, spice: 0, intimacy: 0, text: {hu: "mindig az utolsó korty előtt felejti el, hová tette a poharát", en: "always forgets where they put their glass just before the last sip"}}
+- {id: red-0185, spice: 0, intimacy: 0, text: {hu: "minden hétvégére új hobbit választ, amihez külön felszerelés kell", en: "picks a new hobby every weekend that needs special equipment"}}
+- {id: red-0186, spice: 0, intimacy: 0, text: {hu: "a párnákat csak dísznek tartja, és senki sem használhatja őket", en: "treats the cushions as decoration only, and nobody may use them"}}
+- {id: red-0187, spice: 0, intimacy: 0, text: {hu: "minden vendégnek megmutatja a telefonján az összes nyaralós képet", en: "shows every guest all their holiday photos on their phone"}}
+- {id: red-0188, spice: 0, intimacy: 0, text: {hu: "a ruhákat szín helyett kedv szerint rendezi a szekrényben", en: "arranges clothes in the wardrobe by mood instead of colour"}}
+- {id: red-0189, spice: 0, intimacy: 0, text: {hu: "mindenféle dobozt megtart, mert egyszer még jó lehet", en: "keeps every kind of box because it might come in handy one day"}}
+- {id: red-0190, spice: 0, intimacy: 0, text: {hu: "a közös süteményt vonalzóval méri ki", en: "measures the shared cake with a ruler"}}
+- {id: red-0191, spice: 0, intimacy: 0, text: {hu: "minden távirányítóra másik becenevet ragaszt", en: "sticks a different nickname on every remote control"}}
+- {id: red-0192, spice: 0, intimacy: 0, text: {hu: "mindig megáll a bolt kijáratában ellenőrizni a blokkot", en: "always stops at the shop exit to check the receipt"}}
+- {id: red-0193, spice: 0, intimacy: 0, text: {hu: "az összes élelmiszert saját készítésű címkével látja el", en: "labels all their food with homemade labels"}}
+- {id: red-0194, spice: 0, intimacy: 0, text: {hu: "minden programra magával hozza a kedvenc plüssállatát", en: "brings their favourite cuddly toy to every outing"}}
+- {id: red-0195, spice: 0, intimacy: 0, text: {hu: "a társasjátékban minden lépés előtt hangosan végiggondolja az összes lehetőséget", en: "thinks aloud through every possible move before each turn in a board game"}}
+- {id: red-0196, spice: 0, intimacy: 0, text: {hu: "a közös süteményből először mindig csak a krémet eszi le", en: "always eats only the icing off the shared cake first"}}
+- {id: red-0197, spice: 1, intimacy: 1, text: {hu: "minden kínos csendet egy hangos utánzással próbál megtörni", en: "tries to break every awkward silence with a loud impression"}}
+- {id: red-0198, spice: 1, intimacy: 1, text: {hu: "minden nyilvános helyen túl hangosan meséli el a napi bosszúságait", en: "tells everyone about their daily annoyances too loudly in every public place"}}
+- {id: red-0199, spice: 1, intimacy: 1, text: {hu: "vendégségben kéretlen tanácsokat ad a lakás berendezéséhez", en: "gives unsolicited advice on decorating the flat when visiting"}}
+- {id: red-0200, spice: 1, intimacy: 1, text: {hu: "minden csoportképen az utolsó pillanatban más pózt talál ki", en: "comes up with a different pose at the last second in every group photo"}}
+- {id: red-0201, spice: 1, intimacy: 1, text: {hu: "hangosan megkérdezi az ajándék árát, miközben mindenki figyel", en: "loudly asks the price of the gift while everyone is watching"}}
+- {id: red-0202, spice: 1, intimacy: 1, text: {hu: "a vonaton hangosan csócsálja a chipset", en: "crunches chips loudly on the train"}}
+- {id: red-0203, spice: 1, intimacy: 1, text: {hu: "mindig a legrosszabb pillanatban kezdi utánozni a főnökét", en: "always starts imitating their boss at the worst moment"}}
+- {id: red-0204, spice: 1, intimacy: 1, text: {hu: "minden házibuliban megpróbálja kitalálni, ki mennyit költött a ruhájára", en: "tries to guess how much everyone spent on their outfit at every house party"}}
+- {id: red-0205, spice: 1, intimacy: 1, text: {hu: "a barátai előtt rendszeresen felolvassa a félresikerült üzeneteit", en: "regularly reads their botched messages aloud in front of their friends"}}
+- {id: red-0206, spice: 1, intimacy: 1, text: {hu: "ha elfelejti valaki nevét, hangosan találgatni kezd", en: "starts loudly guessing when they forget someone's name"}}
+- {id: red-0207, spice: 2, intimacy: 1, text: {hu: "a másnaposságát napokig kifogásként használja a teendői halogatására", en: "uses their hangover as an excuse for days to put off their to-dos"}}
+- {id: red-0208, spice: 2, intimacy: 1, text: {hu: "minden közös nyaralás költségeiből a saját részét fizetné ki utoljára", en: "would pay their own share of every shared holiday's costs last"}}
+- {id: red-0209, spice: 2, intimacy: 1, text: {hu: "elhallgatja, hogy hónapok óta nem fizette be a közös számlát", en: "hides that they haven't paid the shared bill for months"}}
+- {id: red-0210, spice: 2, intimacy: 1, text: {hu: "a barátairól mondott sértéseit mindig viccnek nevezi", en: "always calls the insults they say about their friends a joke"}}
+- {id: red-0211, spice: 2, intimacy: 1, text: {hu: "egy családi vita után másokat kér meg, hogy üzenjenek helyette", en: "asks others to send messages for them after a family argument"}}
+- {id: red-0212, spice: 2, intimacy: 1, text: {hu: "úgy tesz, mintha nem emlékezne a részeg ígéreteire", en: "pretends not to remember their drunken promises"}}
+- {id: red-0213, spice: 2, intimacy: 1, text: {hu: "a lakótársait hibáztatja minden váratlan kiadásért", en: "blames their flatmates for every unexpected expense"}}
+- {id: red-0214, spice: 2, intimacy: 1, text: {hu: "titokban lemondja a közös előfizetést, de továbbra is elkéri az árát", en: "secretly cancels the shared subscription but still asks for their share"}}
+- {id: red-0215, spice: 2, intimacy: 1, text: {hu: "rendszeresen másra hagyja a másnapossága utáni rendrakást", en: "regularly leaves the post-hangover tidying to someone else"}}
+- {id: red-0216, spice: 2, intimacy: 1, text: {hu: "minden komoly beszélgetés közben a telefonját görgeti", en: "scrolls their phone during every serious conversation"}}
+- {id: red-0217, spice: 3, intimacy: 1, text: {hu: "részegen a családi vacsorán sorolja fel, kit miért nem kedvel", en: "drunkenly lists at the family dinner who they dislike and why"}}
+- {id: red-0218, spice: 3, intimacy: 1, text: {hu: "a vendég fürdőlepedőjével törli fel a kiömlött italt", en: "mops up a spilled drink with the guest's bath towel"}}
+- {id: red-0219, spice: 3, intimacy: 1, text: {hu: "hangosan elmeséli a legkínosabb titkokat a telefonján a villamoson", en: "tells embarrassing secrets loudly on the phone on the tram"}}
+- {id: red-0220, spice: 3, intimacy: 1, text: {hu: "a munkahelyi értekezleten véletlenül megosztja a főnökéről írt sértő jegyzeteit", en: "accidentally shares insulting notes about their boss at a work meeting"}}
+- {id: red-0221, spice: 3, intimacy: 1, text: {hu: "egy házibuliban a kanapén szárítja a vizes nadrágját", en: "dries wet trousers on the sofa at a house party"}}
+- {id: red-0222, spice: 3, intimacy: 1, text: {hu: "részegen a közös vacsorán jelenti be mindenki legkínosabb titkát", en: "drunkenly announces everyone's most embarrassing secret at the shared dinner"}}
+- {id: red-0223, spice: 3, intimacy: 1, text: {hu: "a lakótársa konyharuhájával törli a cipőjét", en: "wipes their shoes on their flatmate's tea towel"}}
+- {id: red-0224, spice: 3, intimacy: 1, text: {hu: "a családi csoportba küldi a legkínosabb keresési előzményeit", en: "sends the family group their most embarrassing search history"}}
+- {id: red-0225, spice: 3, intimacy: 1, text: {hu: "egy vendégségben törölközőben sétál át a nappalin, mintha otthon lenne", en: "strolls through the living room in a towel at someone's house as if at home"}}
+- {id: red-0226, spice: 3, intimacy: 1, text: {hu: "másnaposan a vendégek előtt a közös tálból eszik a kezével", en: "eats from the shared bowl with their hands in front of guests"}}
+- {id: red-0227, spice: 0, intimacy: 0, text: {hu: "minden beszélgetés közben megigazítja a körülötte lévő tárgyakat", en: "tidies the objects around them during every conversation"}}
+- {id: red-0228, spice: 0, intimacy: 0, text: {hu: "mindig pont a legfontosabbat felejti el a bevásárlásból", en: "always forgets the one most important thing at the shop"}}
+- {id: red-0229, spice: 0, intimacy: 0, text: {hu: "minden levesbe citromot csavar", en: "squeezes lemon into every soup"}}
+- {id: red-0230, spice: 0, intimacy: 0, text: {hu: "az összes játékban a leghosszabb nevű karaktert választja", en: "picks the character with the longest name in every game"}}
+- {id: red-0231, spice: 0, intimacy: 0, text: {hu: "minden indulás előtt háromszor ellenőrzi, bezárta-e az ajtót", en: "checks three times before leaving that they've locked the door"}}
+- {id: red-0232, spice: 0, intimacy: 0, text: {hu: "minden nyaralásról ugyanolyat vesz szuvenírnek", en: "buys the same souvenir from every holiday"}}
+- {id: red-0233, spice: 0, intimacy: 0, text: {hu: "a teafiltert addig hagyja a bögrében, amíg kihűl a tea", en: "leaves the tea bag in the mug until the tea goes cold"}}
+- {id: red-0234, spice: 0, intimacy: 0, text: {hu: "minden családi ünnepen ugyanazt a történetet meséli", en: "tells the same story at every family celebration"}}
+- {id: red-0235, spice: 0, intimacy: 0, text: {hu: "minden táskájában külön gyűjti a régi blokkokat", en: "collects old receipts in a separate section of every bag"}}
+- {id: red-0236, spice: 0, intimacy: 0, text: {hu: "minden képre legalább négy különböző szűrőt tesz", en: "puts at least four different filters on every photo"}}
+- {id: red-0237, spice: 0, intimacy: 0, text: {hu: "a közös puzzle-t mindig a közepén kezdi", en: "always starts the shared jigsaw from the middle"}}
+- {id: red-0238, spice: 0, intimacy: 0, text: {hu: "minden új ételt először megszagol, és hosszan véleményez", en: "sniffs every new food first and comments on it at length"}}
+- {id: red-0239, spice: 0, intimacy: 0, text: {hu: "mindig a leghidegebb vizet engedi a közös mosogatáshoz", en: "always runs the coldest water for shared washing-up"}}
+- {id: red-0240, spice: 0, intimacy: 0, text: {hu: "a könyveit méret helyett borítószín szerint rendezi", en: "arranges their books by cover colour instead of size"}}
+- {id: red-0241, spice: 0, intimacy: 0, text: {hu: "minden útvonaltervet kinyomtat, akkor is, ha a telefonján is megvan", en: "prints every route plan, even if they have it on their phone too"}}
+- {id: red-0242, spice: 0, intimacy: 0, text: {hu: "a hűtő ajtajára ragasztja az összes teendőjét", en: "sticks all their to-dos on the fridge door"}}
+- {id: red-0243, spice: 0, intimacy: 0, text: {hu: "minden közös főzésnél új szabályokat vezet be a konyhában", en: "introduces new rules in the kitchen at every shared cooking session"}}
+- {id: red-0244, spice: 0, intimacy: 0, text: {hu: "sosem eszi meg a pizza szélét", en: "never eats the pizza crust"}}
+- {id: red-0245, spice: 0, intimacy: 0, text: {hu: "minden születésnapi dalnál más tempóban kezd énekelni", en: "starts at a different tempo in every birthday song"}}
+- {id: red-0246, spice: 0, intimacy: 0, text: {hu: "a társasjáték közben folyton a rágcsálnivalókat rendezi sorba", en: "keeps lining up the snacks during every board game"}}
+- {id: red-0247, spice: 0, intimacy: 0, text: {hu: "a megmaradt szalagokat egyetlen gombolyaggá gabalyítja", en: "tangles all leftover ribbons into one big ball"}}
+- {id: red-0248, spice: 0, intimacy: 0, text: {hu: "minden ételt ugyanazzal a fakanállal kóstolgat", en: "tastes everything with the same wooden spoon"}}
+- {id: red-0249, spice: 0, intimacy: 0, text: {hu: "a közös utazásra három párnával érkezik", en: "arrives for a shared trip with three pillows"}}
+- {id: red-0250, spice: 0, intimacy: 0, text: {hu: "minden reggel öt percig keresi a szemüvegét, ami a fején van", en: "spends five minutes every morning looking for the glasses that are on their head"}}
+- {id: red-0251, spice: 0, intimacy: 0, text: {hu: "az összes videót kétszeres sebességgel nézi", en: "watches all videos at double speed"}}
+- {id: red-0252, spice: 0, intimacy: 0, text: {hu: "minden társasjáték előtt szerencserituálét végez", en: "performs a good-luck ritual before every board game"}}
+- {id: red-0253, spice: 0, intimacy: 0, text: {hu: "a szobanövényekhez hangos operát játszik le", en: "plays loud opera to their houseplants"}}
+- {id: red-0254, spice: 0, intimacy: 0, text: {hu: "minden telefonbeszélgetés közben körbe-körbe járkál", en: "paces round and round during every phone call"}}
+- {id: red-0255, spice: 0, intimacy: 0, text: {hu: "a kávézókban mindig az ablak mellé ül, bármilyen nagy a társaság", en: "always sits by the window in cafés, however big the group"}}
+- {id: red-0256, spice: 0, intimacy: 0, text: {hu: "minden új ötletét azonnal naptárbejegyzéssé alakítja", en: "turns every new idea into a calendar entry immediately"}}
+- {id: red-0257, spice: 1, intimacy: 1, text: {hu: "minden vendégségben hangosan érdeklődik a vécé pontos helyéről", en: "loudly asks about the exact location of the toilet at every visit"}}
+- {id: red-0258, spice: 1, intimacy: 1, text: {hu: "minden közös fotón kér egy újabb képet, mert nem tetszik neki az előző", en: "asks for another photo at every group shot because they don't like the last one"}}
+- {id: red-0259, spice: 1, intimacy: 1, text: {hu: "mindenki előtt kommentálja, ha valaki másodszor is szed az ételből", en: "comments in front of everyone when someone takes a second helping"}}
+- {id: red-0260, spice: 1, intimacy: 1, text: {hu: "a csendes moziban hangosan találgatja, mi fog történni", en: "loudly guesses what will happen in a quiet cinema"}}
+- {id: red-0261, spice: 1, intimacy: 1, text: {hu: "a buszon is hangosan gyakorolja az idegen nyelvű kiejtést", en: "practises foreign-language pronunciation aloud even on the bus"}}
+- {id: red-0262, spice: 1, intimacy: 1, text: {hu: "minden családi találkozón előhozza mások régi beceneveit", en: "brings up other people's old nicknames at every family gathering"}}
+- {id: red-0263, spice: 1, intimacy: 1, text: {hu: "hangosan megkérdezi a vendéglátótól, hogy bolti-e a sütemény", en: "loudly asks the host whether the cake is shop-bought"}}
+- {id: red-0264, spice: 1, intimacy: 1, text: {hu: "minden táncos buliban megpróbálja megtanítani a saját koreográfiáját", en: "tries to teach their own choreography at every dance party"}}
+- {id: red-0265, spice: 1, intimacy: 1, text: {hu: "társaságban részletesen beszámol arról, mit álmodott az éjjel", en: "gives a detailed account of last night's dream in company"}}
+- {id: red-0266, spice: 1, intimacy: 1, text: {hu: "minden kellemetlen helyzetet hangos nevetéssel próbál megoldani", en: "tries to solve every awkward situation with loud laughter"}}
+- {id: red-0267, spice: 2, intimacy: 1, text: {hu: "a másnaposságára hivatkozva rendszeresen elkésik a megbeszélt találkozókról", en: "blames their hangover for turning up late to every agreed meeting"}}
+- {id: red-0268, spice: 2, intimacy: 1, text: {hu: "titokban a közös megtakarításból fizeti a saját hobbivásárlásait", en: "secretly pays for their own hobby purchases from the shared savings"}}
+- {id: red-0269, spice: 2, intimacy: 1, text: {hu: "a barátai vitáiban mindig továbbadja az egyik fél bizalmas szavait", en: "always passes on one side's confidences in their friends' arguments"}}
+- {id: red-0270, spice: 2, intimacy: 1, text: {hu: "egy közös utazáson az utolsó napon vallja be, hogy elfogyott a pénze", en: "admits on the last day of a shared trip that they've run out of money"}}
+- {id: red-0271, spice: 2, intimacy: 1, text: {hu: "rendszeresen mások fiókjával rendel magának ételt, fizetés nélkül", en: "regularly orders food on other people's accounts without paying"}}
+- {id: red-0272, spice: 2, intimacy: 1, text: {hu: "minden komoly kérdésre azt válaszolja, hogy majd holnap megbeszélik", en: "answers every serious question with “we'll talk about it tomorrow”"}}
+- {id: red-0273, spice: 2, intimacy: 1, text: {hu: "a családi kölcsönöket ajándéknak tekinti, ha eleget vár", en: "treats family loans as gifts if they wait long enough"}}
+- {id: red-0274, spice: 2, intimacy: 1, text: {hu: "egy munkahelyi hibánál azonnal a hiányzó kollégát hibáztatja", en: "immediately blames the absent colleague for a mistake at work"}}
+- {id: red-0275, spice: 2, intimacy: 1, text: {hu: "a közös lakás rendetlenségéről fotót küld a családjának panaszkodva", en: "sends their family photos of the shared flat's mess while complaining"}}
+- {id: red-0276, spice: 2, intimacy: 1, text: {hu: "eltitkolja, ha elveszítette a másik kölcsönadott tárgyát", en: "hides it when they lost something borrowed from someone else"}}
+- {id: red-0277, spice: 3, intimacy: 1, text: {hu: "részegen a családi ebéden felolvassa, mit írt a rokonokról a jegyzeteibe", en: "drunkenly reads out at the family lunch what they wrote about the relatives in their notes"}}
+- {id: red-0278, spice: 3, intimacy: 1, text: {hu: "egy vendégségben egy párnával takarja el a leöntött bor foltját", en: "covers a wine stain with a cushion at someone's house"}}
+- {id: red-0279, spice: 3, intimacy: 1, text: {hu: "a közös fürdőben hajnalban hangosan énekel", en: "sings loudly in the shared bathroom at dawn"}}
+- {id: red-0280, spice: 3, intimacy: 1, text: {hu: "másnaposan még pizsamában nyit ajtót az érkező vendégeknek", en: "opens the door to arriving guests still in pyjamas, hungover"}}
+- {id: red-0281, spice: 3, intimacy: 1, text: {hu: "egy céges bulin hangosan felsorolja, melyik kollégáját miért nem bírja", en: "loudly lists at a work party which colleague they can't stand and why"}}
+- {id: red-0282, spice: 3, intimacy: 1, text: {hu: "kopogás nélkül belép a lakótársa szobájába", en: "walks into their flatmate's room without knocking"}}
+- {id: red-0283, spice: 3, intimacy: 1, text: {hu: "a vendég fürdőszobájában hagyja a vizes törölközőjét", en: "leaves their wet towel in the guest bathroom"}}
+- {id: red-0284, spice: 3, intimacy: 1, text: {hu: "részegen elküldi a családi csoportba a saját kínos szelfijét", en: "drunkenly sends their own embarrassing selfie to the family group"}}
+- {id: red-0285, spice: 3, intimacy: 1, text: {hu: "egy közös autóúton mezítláb felteszi a lábát a műszerfalra", en: "puts bare feet up on the dashboard on a shared car trip"}}
+- {id: red-0286, spice: 3, intimacy: 1, text: {hu: "a házibuli után a mosogatóban hagyja a koszos edényeket", en: "leaves the dirty dishes in the sink after a house party"}}

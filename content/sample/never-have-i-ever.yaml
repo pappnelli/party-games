@@ -1,59 +1,401 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: nhie-0001, spice: 0, intimacy: 0, text: {hu: "Én még soha nem aludtam el moziban.", en: "Never have I ever fallen asleep in a cinema."}}
-- {id: nhie-0002, spice: 0, intimacy: 0, text: {hu: "Én még soha nem küldtem üzenetet rossz embernek.", en: "Never have I ever sent a message to the wrong person."}}
-- {id: nhie-0003, spice: 0, intimacy: 0, text: {hu: "Én még soha nem késtem le repülőt vagy vonatot.", en: "Never have I ever missed a flight or a train."}}
-- {id: nhie-0004, spice: 0, intimacy: 0, text: {hu: "Én még soha nem énekeltem karaokét mások előtt.", en: "Never have I ever sung karaoke in front of others."}}
-- {id: nhie-0005, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ajándékoztam tovább kapott ajándékot.", en: "Never have I ever re-gifted a present."}}
-- {id: nhie-0006, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kerestem rá a saját nevemre.", en: "Never have I ever googled my own name."}}
-- {id: nhie-0007, spice: 0, intimacy: 0, text: {hu: "Én még soha nem felejtettem el valaki nevét rögtön a bemutatkozás után.", en: "Never have I ever forgotten a name right after being introduced."}}
-- {id: nhie-0008, spice: 0, intimacy: 0, text: {hu: "Én még soha nem riasztottam be a füstjelzőt főzés közben.", en: "Never have I ever set off a smoke alarm while cooking."}}
-- {id: nhie-0009, spice: 0, intimacy: 0, text: {hu: "Én még soha nem integettem vissza olyannak, aki nem is nekem integetett.", en: "Never have I ever waved back at someone who wasn't waving at me."}}
-- {id: nhie-0010, spice: 0, intimacy: 0, text: {hu: "Én még soha nem néztem végig egy egész évadot egy nap alatt.", en: "Never have I ever binged a whole season in one day."}}
-- {id: nhie-0011, spice: 0, intimacy: 0, text: {hu: "Én még soha nem mondtam, hogy „már úton vagyok”, miközben még otthon voltam.", en: "Never have I ever said I was on my way while still at home."}}
-- {id: nhie-0012, spice: 0, intimacy: 1, text: {hu: "Én még soha nem tévedtem el egy idegen városban úgy, hogy segítséget kellett kérnem.", en: "Never have I ever got so lost abroad that I had to ask for help."}}
-- {id: nhie-0013, spice: 0, intimacy: 1, text: {hu: "Én még soha nem sírtam el magam egy reklámon.", en: "Never have I ever cried at an advert."}}
-- {id: nhie-0014, spice: 0, intimacy: 2, text: {hu: "Én még soha nem olvastam bele más üzenetébe titokban.", en: "Never have I ever secretly read someone else's messages."}}
-- {id: nhie-0015, spice: 0, intimacy: 2, text: {hu: "Én még soha nem adtam tovább olyan titkot, amit meg kellett volna tartanom.", en: "Never have I ever passed on a secret I was meant to keep."}}
-- {id: nhie-0016, spice: 0, intimacy: 3, text: {hu: "Én még soha nem mondtam le egy nagy álmomról azért, mert féltem.", en: "Never have I ever given up on a big dream out of fear."}}
-- {id: nhie-0017, spice: 0, intimacy: 3, text: {hu: "Én még soha nem bántam meg, hogy nem kértem bocsánatot valakitől.", en: "Never have I ever regretted not apologising to someone."}}
-- {id: nhie-0018, spice: 1, intimacy: 0, text: {hu: "Én még soha nem ébredtem úgy, hogy nem tudtam, hol vagyok.", en: "Never have I ever woken up not knowing where I was."}}
-- {id: nhie-0019, spice: 1, intimacy: 1, text: {hu: "Én még soha nem nézegettem éjjel egy exem profilját.", en: "Never have I ever checked an ex's profile late at night."}}
-- {id: nhie-0020, spice: 1, intimacy: 1, text: {hu: "Én még soha nem menekültem el egy rossz randiról kitalált indokkal.", en: "Never have I ever escaped a bad date with a made-up excuse."}}
-- {id: nhie-0021, spice: 1, intimacy: 1, text: {hu: "Én még soha nem küldtem spicces üzenetet, amit másnap megbántam.", en: "Never have I ever sent a tipsy text I regretted the next day."}}
-- {id: nhie-0022, spice: 1, intimacy: 0, text: {hu: "Én még soha nem mentem dolgozni vagy órára egyenesen egy buliból.", en: "Never have I ever gone to work or class straight from a party."}}
-- {id: nhie-0023, spice: 2, intimacy: 1, text: {hu: "Én még soha nem csókolóztam olyannal, akinek nem tudtam a nevét.", en: "Never have I ever kissed someone whose name I didn't know."}}
-- {id: nhie-0024, spice: 2, intimacy: 2, text: {hu: "Én még soha nem volt titkos viszonyom munkatárssal vagy évfolyamtárssal.", en: "Never have I ever had a secret fling with a colleague or classmate."}}
-- {id: nhie-0025, spice: 2, intimacy: 2, text: {hu: "Én még soha nem randiztam egyszerre két emberrel.", en: "Never have I ever dated two people at the same time."}}
-- {id: nhie-0026, spice: 2, intimacy: 0, text: {hu: "Én még soha nem fürödtem meztelenül szabad vízben.", en: "Never have I ever gone skinny-dipping."}}
-- {id: nhie-0027, spice: 2, intimacy: 3, text: {hu: "Én még soha nem tetszett meg egy barátom párja.", en: "Never have I ever fancied a friend's partner."}}
-- {id: nhie-0028, spice: 3, intimacy: 1, text: {hu: "Én még soha nem kaptak rajta intim helyzetben nyilvános helyen.", en: "Never have I ever been caught in an intimate moment in public."}}
-- {id: nhie-0029, spice: 3, intimacy: 1, text: {hu: "Én még soha nem hallottak meg a szomszédok az ágyban.", en: "Never have I ever been heard in bed by the neighbours."}}
-- {id: nhie-0030, spice: 3, intimacy: 1, text: {hu: "Én még soha nem küldtem magamról merész képet.", en: "Never have I ever sent a daring photo of myself."}}
-- {id: nhie-0033, spice: 0, intimacy: 0, text: {hu: "Én még soha nem énekeltem karaokét.", en: "Never have I ever sung karaoke."}}
-- {id: nhie-0034, spice: 0, intimacy: 0, text: {hu: "Én még soha nem késtem le repülőt.", en: "Never have I ever missed a flight."}}
-- {id: nhie-0035, spice: 0, intimacy: 0, text: {hu: "Én még soha nem tettem úgy, mintha ismernék egy filmet.", en: "Never have I ever pretended to have seen a film."}}
-- {id: nhie-0036, spice: 0, intimacy: 0, text: {hu: "Én még soha nem zártam ki magam a lakásból.", en: "Never have I ever locked myself out."}}
-- {id: nhie-0037, spice: 0, intimacy: 0, text: {hu: "Én még soha nem integettem vissza valakinek, aki nem nekem intett.", en: "Never have I ever waved back at someone who wasn't waving at me."}}
-- {id: nhie-0038, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ettem meg valamit, ami a földre esett.", en: "Never have I ever eaten something off the floor."}}
-- {id: nhie-0039, spice: 0, intimacy: 0, text: {hu: "Én még soha nem felejtettem el egy közeli barát szülinapját.", en: "Never have I ever forgotten a close friend's birthday."}}
-- {id: nhie-0040, spice: 0, intimacy: 0, text: {hu: "Én még soha nem aludtam át egy ébresztőt vizsga vagy munka előtt.", en: "Never have I ever slept through an alarm before work or an exam."}}
-- {id: nhie-0041, spice: 0, intimacy: 0, text: {hu: "Én még soha nem hagytam égve a villanyt egy egész hétvégén.", en: "Never have I ever left a light on for a whole weekend."}}
-- {id: nhie-0042, spice: 0, intimacy: 0, text: {hu: "Én még soha nem küldtem hangüzenetet, ami hosszabb volt három percnél.", en: "Never have I ever sent a voice message longer than three minutes."}}
-- {id: nhie-0043, spice: 0, intimacy: 0, text: {hu: "Én még soha nem tettem úgy, mintha nem látnék valakit az utcán.", en: "Never have I ever pretended not to see someone in the street."}}
-- {id: nhie-0044, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vettem fel kifordítva egy ruhát úgy, hogy egész nap nem vettem észre.", en: "Never have I ever worn something inside out all day without noticing."}}
-- {id: nhie-0045, spice: 0, intimacy: 0, text: {hu: "Én még soha nem sírtam filmen úgy, hogy letagadtam.", en: "Never have I ever cried at a film and denied it."}}
-- {id: nhie-0046, spice: 0, intimacy: 0, text: {hu: "Én még soha nem rontottam el annyira egy ételt, hogy ki kellett dobni.", en: "Never have I ever ruined a meal so badly it went in the bin."}}
-- {id: nhie-0047, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ittam meg véletlenül más poharát.", en: "Never have I ever drunk from someone else's glass by mistake."}}
-- {id: nhie-0048, spice: 0, intimacy: 0, text: {hu: "Én még soha nem beszéltem magamban úgy, hogy rajtakaptak.", en: "Never have I ever been caught talking to myself."}}
-- {id: nhie-0049, spice: 0, intimacy: 0, text: {hu: "Én még soha nem aludtam el a tömegközlekedésen, és mentem túl a megállómon.", en: "Never have I ever dozed off on public transport and missed my stop."}}
-- {id: nhie-0050, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vettem meg valamit csak azért, mert akciós volt.", en: "Never have I ever bought something only because it was on sale."}}
-- {id: nhie-0051, spice: 0, intimacy: 0, text: {hu: "Én még soha nem hazudtam arról, hogy elolvastam egy könyvet.", en: "Never have I ever lied about having read a book."}}
-- {id: nhie-0052, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kapcsoltam ki a kamerát egy online megbeszélésen, hogy egyek.", en: "Never have I ever turned my camera off in a meeting to eat."}}
-- {id: nhie-0053, spice: 0, intimacy: 0, text: {hu: "Én még soha nem küldtem el a főnökömnek vagy tanáromnak valami nagyon nem neki szánt üzenetet.", en: "Never have I ever sent my boss or teacher a message very much not meant for them."}}
-- {id: nhie-0054, spice: 0, intimacy: 0, text: {hu: "Én még soha nem próbáltam hajat vágni magamnak.", en: "Never have I ever tried to cut my own hair."}}
-- {id: nhie-0055, spice: 0, intimacy: 0, text: {hu: "Én még soha nem énekeltem rossz szöveggel magabiztosan éveken át.", en: "Never have I ever sung the wrong lyrics with confidence for years."}}
-- {id: nhie-0056, spice: 1, intimacy: 1, text: {hu: "Én még soha nem flörtöltem, hogy ingyen italt kapjak.", en: "Never have I ever flirted to get a free drink."}}
-- {id: nhie-0057, spice: 1, intimacy: 1, text: {hu: "Én még soha nem töröltem egy üzenetet, mielőtt a másik elolvasta.", en: "Never have I ever deleted a message before the other person read it."}}
-- {id: nhie-0058, spice: 2, intimacy: 2, text: {hu: "Én még soha nem csókoltam meg valakit egy fogadás miatt.", en: "Never have I ever kissed someone for a bet."}}
-- {id: nhie-0059, spice: 2, intimacy: 2, text: {hu: "Én még soha nem szöktem meg hajnalban valaki lakásáról.", en: "Never have I ever sneaked out of someone's flat at dawn."}}
-- {id: nhie-0060, spice: 2, intimacy: 1, text: {hu: "Én még soha nem volt két randim ugyanazon a napon.", en: "Never have I ever had two dates on the same day."}}
+- {id: nhie-0001, spice: 0, intimacy: 0, text: {hu: "Én még soha nem nyertem társasjátékban az utolsó körben.", en: "Never have I ever won a board game in the last round."}}
+- {id: nhie-0002, spice: 0, intimacy: 0, text: {hu: "Én még soha nem sütöttem kenyeret másoknak.", en: "Never have I ever baked bread for other people."}}
+- {id: nhie-0003, spice: 0, intimacy: 0, text: {hu: "Én még soha nem utaztam éjszakai vonaton.", en: "Never have I ever traveled on a night train."}}
+- {id: nhie-0004, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem saját kezűleg születésnapi ajándékot.", en: "Never have I ever made a birthday present by hand."}}
+- {id: nhie-0005, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vállaltam a kvízmester szerepét.", en: "Never have I ever taken on the role of quizmaster."}}
+- {id: nhie-0006, spice: 0, intimacy: 0, text: {hu: "Én még soha nem hívtam át a szomszédomat teára.", en: "Never have I ever invited my neighbor over for tea."}}
+- {id: nhie-0007, spice: 0, intimacy: 0, text: {hu: "Én még soha nem építettem homokvárat felnőttként.", en: "Never have I ever built a sandcastle as an adult."}}
+- {id: nhie-0008, spice: 0, intimacy: 0, text: {hu: "Én még soha nem énekeltem közösen autóban.", en: "Never have I ever sung together in a car."}}
+- {id: nhie-0009, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vittem házi süteményt munkahelyi összejövetelre.", en: "Never have I ever brought homemade cake to a work gathering."}}
+- {id: nhie-0010, spice: 0, intimacy: 0, text: {hu: "Én még soha nem tanítottam meg valakinek egy kártyajátékot.", en: "Never have I ever taught someone a card game."}}
+- {id: nhie-0011, spice: 0, intimacy: 0, text: {hu: "Én még soha nem díszítettem fel meglepetésre egy szobát.", en: "Never have I ever decorated a room as a surprise."}}
+- {id: nhie-0012, spice: 0, intimacy: 0, text: {hu: "Én még soha nem főztem vacsorát tíznél több embernek.", en: "Never have I ever cooked dinner for more than ten people."}}
+- {id: nhie-0013, spice: 0, intimacy: 0, text: {hu: "Én még soha nem táboroztam sátorban a barátaimmal.", en: "Never have I ever camped in a tent with my friends."}}
+- {id: nhie-0014, spice: 0, intimacy: 0, text: {hu: "Én még soha nem választottam társasjátékban a legszínesebb bábut.", en: "Never have I ever picked the most colorful piece in a board game."}}
+- {id: nhie-0015, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem közös utazáshoz útitervet.", en: "Never have I ever made an itinerary for a group trip."}}
+- {id: nhie-0016, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ültettem fűszernövényt az ablakba.", en: "Never have I ever grown herbs on a windowsill."}}
+- {id: nhie-0017, spice: 0, intimacy: 0, text: {hu: "Én még soha nem szerveztem közös filmnézést a barátaimnak.", en: "Never have I ever organized a movie night for my friends."}}
+- {id: nhie-0018, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem repetát vendégségben.", en: "Never have I ever asked for seconds at a dinner visit."}}
+- {id: nhie-0019, spice: 0, intimacy: 0, text: {hu: "Én még soha nem próbáltam ki a barátaimmal egy szabadulószobát.", en: "Never have I ever tried an escape room with my friends."}}
+- {id: nhie-0020, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem palacsintát reggelire vendégeknek.", en: "Never have I ever made pancakes for guests for breakfast."}}
+- {id: nhie-0021, spice: 0, intimacy: 0, text: {hu: "Én még soha nem tapsoltam egy utcai zenésznek.", en: "Never have I ever applauded a street musician."}}
+- {id: nhie-0022, spice: 0, intimacy: 0, text: {hu: "Én még soha nem aludtam emeletes ágy felső szintjén.", en: "Never have I ever slept on the top bunk of a bunk bed."}}
+- {id: nhie-0023, spice: 0, intimacy: 0, text: {hu: "Én még soha nem csomagoltam be ajándékot újságpapírba.", en: "Never have I ever wrapped a gift in newspaper."}}
+- {id: nhie-0024, spice: 0, intimacy: 0, text: {hu: "Én még soha nem indítottam közös táncot egy ünnepségen.", en: "Never have I ever started a group dance at a celebration."}}
+- {id: nhie-0025, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem limonádét egy nyári összejövetelre.", en: "Never have I ever made lemonade for a summer gathering."}}
+- {id: nhie-0026, spice: 0, intimacy: 0, text: {hu: "Én még soha nem néztem végig napfelkeltét kiránduláson.", en: "Never have I ever watched the sunrise on a hike."}}
+- {id: nhie-0027, spice: 0, intimacy: 0, text: {hu: "Én még soha nem cseréltem el a desszertemet az asztalszomszédoméval.", en: "Never have I ever swapped my dessert with the person next to me."}}
+- {id: nhie-0028, spice: 0, intimacy: 0, text: {hu: "Én még soha nem szerveztem közös fényképezkedést egy találkozón.", en: "Never have I ever organized a group photo at a reunion."}}
+- {id: nhie-0029, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam tollaslabdát a tengerparton.", en: "Never have I ever played badminton on the beach."}}
+- {id: nhie-0030, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem saját kezűleg ünnepi képeslapot.", en: "Never have I ever made a holiday card by hand."}}
+- {id: nhie-0031, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kóstoltam meg a barátom tányérjáról az ételt.", en: "Never have I ever tasted food from a friend's plate."}}
+- {id: nhie-0032, spice: 0, intimacy: 0, text: {hu: "Én még soha nem utaztam komppal a családommal.", en: "Never have I ever traveled by ferry with my family."}}
+- {id: nhie-0033, spice: 0, intimacy: 0, text: {hu: "Én még soha nem adtam nevet egy szobanövénynek.", en: "Never have I ever named a houseplant."}}
+- {id: nhie-0034, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam közösen pantomimet.", en: "Never have I ever played charades together."}}
+- {id: nhie-0035, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vittem társaságot egy újonnan felfedezett kávézóba.", en: "Never have I ever taken a group to a newly discovered cafe."}}
+- {id: nhie-0036, spice: 0, intimacy: 0, text: {hu: "Én még soha nem sütöttem kukoricát kerti összejövetelen.", en: "Never have I ever roasted corn at a garden party."}}
+- {id: nhie-0037, spice: 0, intimacy: 0, text: {hu: "Én még soha nem gyűjtöttem kavicsokat közös nyaraláson.", en: "Never have I ever collected pebbles on a shared vacation."}}
+- {id: nhie-0038, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem ülésrendet egy ünnepi vacsorához.", en: "Never have I ever made a seating plan for a festive dinner."}}
+- {id: nhie-0039, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem segítséget egy kirakós befejezéséhez.", en: "Never have I ever asked for help finishing a jigsaw puzzle."}}
+- {id: nhie-0040, spice: 0, intimacy: 0, text: {hu: "Én még soha nem csatlakoztam spontán közös énekléshez.", en: "Never have I ever joined a spontaneous sing-along."}}
+- {id: nhie-0041, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem szendvicset egy kirándulócsoportnak.", en: "Never have I ever made sandwiches for a hiking group."}}
+- {id: nhie-0042, spice: 0, intimacy: 0, text: {hu: "Én még soha nem látogattam meg egy barátomat vonattal.", en: "Never have I ever visited a friend by train."}}
+- {id: nhie-0043, spice: 0, intimacy: 0, text: {hu: "Én még soha nem próbáltam ki idegen nyelven egy egyszerű köszönést utazáson.", en: "Never have I ever tried a simple greeting in a foreign language while traveling."}}
+- {id: nhie-0044, spice: 0, intimacy: 0, text: {hu: "Én még soha nem tartottam közös növénycsere-napot.", en: "Never have I ever held a plant swap day."}}
+- {id: nhie-0045, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam szókirakót a nagyszüleimmel.", en: "Never have I ever played a word-tile game with my grandparents."}}
+- {id: nhie-0046, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vittem virágot egy meghívás alkalmával.", en: "Never have I ever brought flowers when invited."}}
+- {id: nhie-0047, spice: 0, intimacy: 0, text: {hu: "Én még soha nem főztem együtt valakivel videóhívásban.", en: "Never have I ever cooked together with someone over a video call."}}
+- {id: nhie-0048, spice: 0, intimacy: 0, text: {hu: "Én még soha nem választottam ablak melletti helyet buszos kiránduláson.", en: "Never have I ever picked a window seat on a bus trip."}}
+- {id: nhie-0049, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem jelmezt egy közös ünnepségre.", en: "Never have I ever made a costume for a group celebration."}}
+- {id: nhie-0050, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vettem részt munkahelyi sütiversenyen.", en: "Never have I ever taken part in a workplace baking contest."}}
+- {id: nhie-0051, spice: 0, intimacy: 0, text: {hu: "Én még soha nem rendeztem otthon könyvcserét.", en: "Never have I ever organized a book swap at home."}}
+- {id: nhie-0052, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam csapatban kincskeresést.", en: "Never have I ever played a treasure hunt as a team."}}
+- {id: nhie-0053, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem meg egy barátomat, hogy válasszon nekem fagylaltot.", en: "Never have I ever asked a friend to pick an ice cream for me."}}
+- {id: nhie-0054, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ettem pikniken földre terített takarón.", en: "Never have I ever eaten at a picnic on a blanket on the ground."}}
+- {id: nhie-0055, spice: 0, intimacy: 0, text: {hu: "Én még soha nem néztem meg közösen egy régi családi albumot.", en: "Never have I ever looked through an old family album together."}}
+- {id: nhie-0056, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem papírdíszeket vendégek érkezése előtt.", en: "Never have I ever made paper decorations before guests arrived."}}
+- {id: nhie-0057, spice: 0, intimacy: 0, text: {hu: "Én még soha nem tanultam meg közösen egy új tánclépést.", en: "Never have I ever learned a new dance step together."}}
+- {id: nhie-0058, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ajánlottam fel a helyemet egy zsúfolt járművön.", en: "Never have I ever offered my seat on a crowded vehicle."}}
+- {id: nhie-0059, spice: 0, intimacy: 0, text: {hu: "Én még soha nem mentem el egy barátommal termelői piacra.", en: "Never have I ever gone to a farmers' market with a friend."}}
+- {id: nhie-0060, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem házi pizzát közösen választott feltétekkel.", en: "Never have I ever made homemade pizza with toppings chosen together."}}
+- {id: nhie-0061, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam sakkot parkban.", en: "Never have I ever played chess in a park."}}
+- {id: nhie-0062, spice: 0, intimacy: 0, text: {hu: "Én még soha nem szerveztem közös sétát eső után.", en: "Never have I ever organized a walk after the rain."}}
+- {id: nhie-0063, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem útbaigazítást egy kiránduláson.", en: "Never have I ever asked for directions on a hike."}}
+- {id: nhie-0064, spice: 0, intimacy: 0, text: {hu: "Én még soha nem terítettem meg ünnepélyesen egy hétköznapi vacsorához.", en: "Never have I ever set the table festively for an ordinary dinner."}}
+- {id: nhie-0065, spice: 0, intimacy: 0, text: {hu: "Én még soha nem cseréltem könyvet egy kollégámmal.", en: "Never have I ever swapped a book with a coworker."}}
+- {id: nhie-0066, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vettem részt közös kerékpártúrán.", en: "Never have I ever taken part in a group bike tour."}}
+- {id: nhie-0067, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem saját kezűleg csapatjelvényt.", en: "Never have I ever made a team badge by hand."}}
+- {id: nhie-0068, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kínáltam meg a vendégeimet házi lekvárral.", en: "Never have I ever offered my guests homemade jam."}}
+- {id: nhie-0069, spice: 0, intimacy: 0, text: {hu: "Én még soha nem választottam zenét egy közös autóútra.", en: "Never have I ever picked music for a shared car trip."}}
+- {id: nhie-0070, spice: 0, intimacy: 0, text: {hu: "Én még soha nem próbáltam ki új receptet családi összejövetelre.", en: "Never have I ever tried a new recipe for a family gathering."}}
+- {id: nhie-0071, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam homokban röplabdát.", en: "Never have I ever played volleyball in the sand."}}
+- {id: nhie-0072, spice: 0, intimacy: 0, text: {hu: "Én még soha nem segítettem valakinek sátrat felállítani.", en: "Never have I ever helped someone put up a tent."}}
+- {id: nhie-0073, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem közösen gyümölcssalátát.", en: "Never have I ever made fruit salad together."}}
+- {id: nhie-0074, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vittem magammal távcsövet kirándulásra.", en: "Never have I ever brought binoculars on a hike."}}
+- {id: nhie-0075, spice: 0, intimacy: 0, text: {hu: "Én még soha nem hirdettem ki győztest egy házi versenyen.", en: "Never have I ever announced the winner of a home contest."}}
+- {id: nhie-0076, spice: 0, intimacy: 0, text: {hu: "Én még soha nem rendeztem virágot egy vendégváró asztalra.", en: "Never have I ever arranged flowers for a table for guests."}}
+- {id: nhie-0077, spice: 0, intimacy: 0, text: {hu: "Én még soha nem utaztam barátokkal egy másik városba koncertre.", en: "Never have I ever traveled to another city with friends for a concert."}}
+- {id: nhie-0078, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem közös kívánságlistát egy ünnepre.", en: "Never have I ever made a shared wish list for a holiday."}}
+- {id: nhie-0079, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem meg valakit, hogy tanítson meg horgolni.", en: "Never have I ever asked someone to teach me to crochet."}}
+- {id: nhie-0080, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vittem haza egy társas összejövetelről maradék süteményt.", en: "Never have I ever taken home leftover cake from a gathering."}}
+- {id: nhie-0081, spice: 0, intimacy: 0, text: {hu: "Én még soha nem néztem madarakat egy közös sétán.", en: "Never have I ever watched birds on a group walk."}}
+- {id: nhie-0082, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam dominót nyaraláson.", en: "Never have I ever played dominoes on vacation."}}
+- {id: nhie-0083, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem gyümölcsös jégkockát egy vendégségre.", en: "Never have I ever made fruity ice cubes for a get-together."}}
+- {id: nhie-0084, spice: 0, intimacy: 0, text: {hu: "Én még soha nem segítettem feldíszíteni egy közösségi termet.", en: "Never have I ever helped decorate a community hall."}}
+- {id: nhie-0085, spice: 0, intimacy: 0, text: {hu: "Én még soha nem próbáltam ki közösen egy új túraútvonalat.", en: "Never have I ever tried a new hiking route together."}}
+- {id: nhie-0086, spice: 0, intimacy: 0, text: {hu: "Én még soha nem választottam társasággal egy ételt az étlapról megosztásra.", en: "Never have I ever chosen a dish to share with a group from the menu."}}
+- {id: nhie-0087, spice: 0, intimacy: 0, text: {hu: "Én még soha nem szerveztem közös rejtvényfejtést.", en: "Never have I ever organized a group puzzle-solving session."}}
+- {id: nhie-0088, spice: 0, intimacy: 0, text: {hu: "Én még soha nem csomagoltam uzsonnát egy másik embernek.", en: "Never have I ever packed a snack for another person."}}
+- {id: nhie-0089, spice: 0, intimacy: 0, text: {hu: "Én még soha nem mentem el családtaggal egy múzeumba.", en: "Never have I ever gone to a museum with a family member."}}
+- {id: nhie-0090, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem névtáblákat egy összejövetelre.", en: "Never have I ever made name tags for a gathering."}}
+- {id: nhie-0091, spice: 0, intimacy: 0, text: {hu: "Én még soha nem próbáltam ki barátokkal a korcsolyázást.", en: "Never have I ever tried ice skating with friends."}}
+- {id: nhie-0092, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vittem saját készítésű szörpöt vendégségbe.", en: "Never have I ever brought homemade syrup to a visit."}}
+- {id: nhie-0093, spice: 0, intimacy: 0, text: {hu: "Én még soha nem választottam közösen nevet egy csapatnak.", en: "Never have I ever picked a team name together."}}
+- {id: nhie-0094, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem térképet egy játékos kincsvadászathoz.", en: "Never have I ever made a map for a playful treasure hunt."}}
+- {id: nhie-0095, spice: 0, intimacy: 0, text: {hu: "Én még soha nem hívtam meg valakit egy közös reggelire.", en: "Never have I ever invited someone to a shared breakfast."}}
+- {id: nhie-0096, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ültem libegőn egy barátommal.", en: "Never have I ever ridden a chairlift with a friend."}}
+- {id: nhie-0097, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem el egy vendéglátóm receptjét.", en: "Never have I ever asked a host for their recipe."}}
+- {id: nhie-0098, spice: 0, intimacy: 0, text: {hu: "Én még soha nem próbáltam ki közösen a csillagnézést.", en: "Never have I ever tried stargazing together."}}
+- {id: nhie-0099, spice: 0, intimacy: 0, text: {hu: "Én még soha nem szerveztem társasággal közös takarítást egy rendezvény után.", en: "Never have I ever organized a group cleanup after an event."}}
+- {id: nhie-0100, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem asztali ültetőkártyát egy családi ünnepre.", en: "Never have I ever made place cards for a family celebration."}}
+- {id: nhie-0101, spice: 1, intimacy: 1, text: {hu: "Én még soha nem integettem vissza annak, aki nem nekem integetett.", en: "Never have I ever waved back at someone who wasn't waving at me."}}
+- {id: nhie-0102, spice: 1, intimacy: 1, text: {hu: "Én még soha nem vettem fel fordítva egy pólót társaságban.", en: "Never have I ever worn a shirt inside out in a group."}}
+- {id: nhie-0103, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kóstoltam bele a készülő tortába a díszítés előtt.", en: "Never have I ever tasted the cake in progress before decorating it."}}
+- {id: nhie-0104, spice: 1, intimacy: 1, text: {hu: "Én még soha nem énekeltem hamisan közös karaokén.", en: "Never have I ever sung off-key at a group karaoke."}}
+- {id: nhie-0105, spice: 1, intimacy: 1, text: {hu: "Én még soha nem tévesztettem össze két vendég kabátját.", en: "Never have I ever mixed up two guests' coats."}}
+- {id: nhie-0106, spice: 1, intimacy: 1, text: {hu: "Én még soha nem álltam be rossz sorba egy rendezvényen.", en: "Never have I ever joined the wrong line at an event."}}
+- {id: nhie-0107, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam titokban megnézni a születésnapi meglepetésemet.", en: "Never have I ever tried to secretly look at my birthday surprise."}}
+- {id: nhie-0108, spice: 1, intimacy: 1, text: {hu: "Én még soha nem rontottam el hangosan egy közmondást társaságban.", en: "Never have I ever botched a proverb out loud in a group."}}
+- {id: nhie-0109, spice: 1, intimacy: 1, text: {hu: "Én még soha nem vittem túl csípős ételt közös vacsorára.", en: "Never have I ever brought a too spicy dish to a shared dinner."}}
+- {id: nhie-0110, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem újra valaki nevét közvetlenül a bemutatkozás után.", en: "Never have I ever asked for someone's name again right after the introduction."}}
+- {id: nhie-0111, spice: 1, intimacy: 1, text: {hu: "Én még soha nem ültem le véletlenül más helyére egy előadáson.", en: "Never have I ever sat in someone else's seat at a lecture."}}
+- {id: nhie-0112, spice: 1, intimacy: 1, text: {hu: "Én még soha nem csaltam egy baráti kártyapartiban.", en: "Never have I ever cheated at a card game among friends."}}
+- {id: nhie-0113, spice: 1, intimacy: 1, text: {hu: "Én még soha nem estem ki nevetve egy közös tánc ritmusából.", en: "Never have I ever fallen out of the rhythm of a group dance laughing."}}
+- {id: nhie-0114, spice: 1, intimacy: 1, text: {hu: "Én még soha nem mondtam azt egy ajándékra, hogy már van ugyanilyen.", en: "Never have I ever told someone I already had the same gift."}}
+- {id: nhie-0115, spice: 1, intimacy: 1, text: {hu: "Én még soha nem sütöttem oda a pirítóst vendégek előtt.", en: "Never have I ever burned the toast in front of guests."}}
+- {id: nhie-0116, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem el tévedésből más italát az asztalnál.", en: "Never have I ever taken someone else's drink at the table by mistake."}}
+- {id: nhie-0117, spice: 1, intimacy: 1, text: {hu: "Én még soha nem szólítottam tanárnak egy kollégámat.", en: "Never have I ever called a coworker teacher."}}
+- {id: nhie-0118, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam úgy csomagolni egy törékeny ajándékot, hogy zörgött.", en: "Never have I ever tried to wrap a fragile gift so that it didn't rattle."}}
+- {id: nhie-0119, spice: 1, intimacy: 1, text: {hu: "Én még soha nem tapsoltam rosszkor egy előadáson.", en: "Never have I ever clapped at the wrong moment at a performance."}}
+- {id: nhie-0120, spice: 1, intimacy: 1, text: {hu: "Én még soha nem vitatkoztam a családommal a mosogatógép bepakolásáról.", en: "Never have I ever argued with my family about loading the dishwasher."}}
+- {id: nhie-0121, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kezdtem el egy viccet a társaságban a csattanó ismerete nélkül.", en: "Never have I ever started a joke in a group without knowing the punchline."}}
+- {id: nhie-0122, spice: 1, intimacy: 1, text: {hu: "Én még soha nem léptem véletlenül valaki lábára tánc közben.", en: "Never have I ever stepped on someone's foot while dancing."}}
+- {id: nhie-0123, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem segítséget egy befőttesüveg kinyitásához vendégségben.", en: "Never have I ever asked for help opening a jar at a dinner visit."}}
+- {id: nhie-0124, spice: 1, intimacy: 1, text: {hu: "Én még soha nem vittem túl nagy bőröndöt egy hétvégi útra.", en: "Never have I ever brought too big a suitcase for a weekend trip."}}
+- {id: nhie-0125, spice: 1, intimacy: 1, text: {hu: "Én még soha nem mondtam rossz választ nagy magabiztossággal egy csapatkvízen.", en: "Never have I ever given a wrong answer with great confidence in a team quiz."}}
+- {id: nhie-0126, spice: 1, intimacy: 1, text: {hu: "Én még soha nem vettem fel ünnepségre két különböző zoknit.", en: "Never have I ever worn two different socks to a celebration."}}
+- {id: nhie-0127, spice: 1, intimacy: 1, text: {hu: "Én még soha nem borítottam fel egy tál pattogatott kukoricát közös filmnézésen.", en: "Never have I ever knocked over a bowl of popcorn during a group movie night."}}
+- {id: nhie-0128, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem valakitől egy falatot az étteremben.", en: "Never have I ever asked someone for a bite at a restaurant."}}
+- {id: nhie-0129, spice: 1, intimacy: 1, text: {hu: "Én még soha nem szurkoltam véletlenül rossz csapatnak egy közös meccsnézésen.", en: "Never have I ever accidentally cheered for the wrong team while watching a game together."}}
+- {id: nhie-0130, spice: 1, intimacy: 1, text: {hu: "Én még soha nem csomagoltam be ajándékot úgy, hogy bent maradt az árcédulája.", en: "Never have I ever left the price tag inside a wrapped gift."}}
+- {id: nhie-0131, spice: 1, intimacy: 1, text: {hu: "Én még soha nem neveztem ki magam a grill felelősének egy kerti partin.", en: "Never have I ever appointed myself the grill master at a garden party."}}
+- {id: nhie-0132, spice: 1, intimacy: 1, text: {hu: "Én még soha nem mondtam túl hosszú pohárköszöntőt.", en: "Never have I ever given a toast that was too long."}}
+- {id: nhie-0133, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kevertem össze a sót a cukorral közös főzéskor.", en: "Never have I ever mixed up salt and sugar while cooking together."}}
+- {id: nhie-0134, spice: 1, intimacy: 1, text: {hu: "Én még soha nem nevettem fel rossz pillanatban egy családi ünnepségen.", en: "Never have I ever laughed at the wrong moment at a family celebration."}}
+- {id: nhie-0135, spice: 1, intimacy: 1, text: {hu: "Én még soha nem húztam rossz ajtót egy zsúfolt üzletben.", en: "Never have I ever pulled a door that I should have pushed in a crowded shop."}}
+- {id: nhie-0136, spice: 1, intimacy: 1, text: {hu: "Én még soha nem jelentkeztem önként egy feladatra a szabályok ismerete nélkül.", en: "Never have I ever volunteered for a task without knowing the rules."}}
+- {id: nhie-0137, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam más rajzából kitalálni a saját feladványomat.", en: "Never have I ever tried to guess my own riddle from someone else's drawing."}}
+- {id: nhie-0138, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kaptam rajta magam azon, hogy hangosan dúdolok a buszon.", en: "Never have I ever caught myself humming loudly on the bus."}}
+- {id: nhie-0139, spice: 1, intimacy: 1, text: {hu: "Én még soha nem vittem túl kevés ételt egy közös piknikre.", en: "Never have I ever brought too little food to a shared picnic."}}
+- {id: nhie-0140, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kezdtem el mesélni egy történetet annak, aki már hallotta tőlem.", en: "Never have I ever started telling a story to someone who had already heard it from me."}}
+- {id: nhie-0141, spice: 1, intimacy: 1, text: {hu: "Én még soha nem választottam ruhát egy barátom tanácsa alapján egy bulira.", en: "Never have I ever picked an outfit on a friend's advice for a party."}}
+- {id: nhie-0142, spice: 1, intimacy: 1, text: {hu: "Én még soha nem köszöntem el túl korán egy videóhívás végén.", en: "Never have I ever said goodbye too early at the end of a video call."}}
+- {id: nhie-0143, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem bocsánatot egy tárgytól, amelynek nekimentem.", en: "Never have I ever apologized to an object I bumped into."}}
+- {id: nhie-0144, spice: 1, intimacy: 1, text: {hu: "Én még soha nem ültem le a vendégek közé házigazdaként az étel felszolgálása előtt.", en: "Never have I ever sat down among the guests as the host before serving the food."}}
+- {id: nhie-0145, spice: 1, intimacy: 1, text: {hu: "Én még soha nem rajzoltam felismerhetetlen állatot egy partijátékban.", en: "Never have I ever drawn an unrecognizable animal in a party game."}}
+- {id: nhie-0146, spice: 1, intimacy: 1, text: {hu: "Én még soha nem ismételtem el más ötletét egy megbeszélésen.", en: "Never have I ever repeated someone else's idea in a meeting."}}
+- {id: nhie-0147, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kerestem a szemüvegemet, miközben a fejemen volt.", en: "Never have I ever looked for my glasses while they were on my head."}}
+- {id: nhie-0148, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem meg egy barátomat, hogy kóstolja meg helyettem az új ételt.", en: "Never have I ever asked a friend to taste a new dish for me."}}
+- {id: nhie-0149, spice: 1, intimacy: 1, text: {hu: "Én még soha nem mondtam rossz megállót egy közös utazás tervezésekor.", en: "Never have I ever named the wrong stop when planning a group trip."}}
+- {id: nhie-0150, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam észrevétlenül kibontani egy zajos csomagot előadás közben.", en: "Never have I ever tried to quietly unwrap a noisy package during a talk."}}
+- {id: nhie-0151, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mentem másnaposan dolgozni.", en: "Never have I ever gone to work hungover."}}
+- {id: nhie-0152, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kértem kölcsön pénzt lakbérre.", en: "Never have I ever borrowed money for rent."}}
+- {id: nhie-0153, spice: 2, intimacy: 1, text: {hu: "Én még soha nem írtam éjszaka az exemnek.", en: "Never have I ever texted my ex at night."}}
+- {id: nhie-0154, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mondtam le találkozót kitalált indokkal.", en: "Never have I ever canceled plans with an invented reason."}}
+- {id: nhie-0155, spice: 2, intimacy: 1, text: {hu: "Én még soha nem néztem meg valaki nyilvános profilját egy találkozó előtt.", en: "Never have I ever looked at someone's public profile before a meeting."}}
+- {id: nhie-0156, spice: 2, intimacy: 1, text: {hu: "Én még soha nem vitatkoztam lakótárssal a számlák elosztásán.", en: "Never have I ever argued with a roommate about splitting the bills."}}
+- {id: nhie-0157, spice: 2, intimacy: 1, text: {hu: "Én még soha nem halogattam fogorvosi időpontot félelemből.", en: "Never have I ever put off a dental appointment out of fear."}}
+- {id: nhie-0158, spice: 2, intimacy: 1, text: {hu: "Én még soha nem panaszkodtam kollégára egy másik munkatársamnak.", en: "Never have I ever complained about a coworker to another colleague."}}
+- {id: nhie-0159, spice: 2, intimacy: 1, text: {hu: "Én még soha nem olvastam bele más naplójába engedély nélkül.", en: "Never have I ever read someone's diary without permission."}}
+- {id: nhie-0160, spice: 2, intimacy: 1, text: {hu: "Én még soha nem töröltem egy bejegyzésemet a kapott reakciók miatt.", en: "Never have I ever deleted a post because of the reactions it got."}}
+- {id: nhie-0161, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kértem vissza egy barátomtól régen kölcsönadott pénzt.", en: "Never have I ever asked a friend for money I lent long ago back."}}
+- {id: nhie-0162, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mentem randira úgy, hogy előre tudtam, nem szeretnék másodikat.", en: "Never have I ever gone on a date knowing I didn't want a second one."}}
+- {id: nhie-0163, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kerültem el egy családi találkozót egy vita miatt.", en: "Never have I ever avoided a family gathering because of an argument."}}
+- {id: nhie-0164, spice: 2, intimacy: 1, text: {hu: "Én még soha nem használtam más törölközőjét lakótársi lakásban.", en: "Never have I ever used someone else's towel in a shared apartment."}}
+- {id: nhie-0165, spice: 2, intimacy: 1, text: {hu: "Én még soha nem hagytam figyelmen kívül egy barátom hívását, mert nem volt kedvem beszélgetni.", en: "Never have I ever ignored a friend's call because I didn't feel like talking."}}
+- {id: nhie-0166, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mondtam fel munkahelyen egy kollégával való konfliktus miatt.", en: "Never have I ever quit a job because of a conflict with a coworker."}}
+- {id: nhie-0167, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kerestem rá egy régi iskolatársamra kíváncsiságból.", en: "Never have I ever looked up an old schoolmate out of curiosity."}}
+- {id: nhie-0168, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mondtam igent egy meghívásra, amelyre eleve nem akartam elmenni.", en: "Never have I ever said yes to an invitation I never wanted to go to."}}
+- {id: nhie-0169, spice: 2, intimacy: 1, text: {hu: "Én még soha nem panaszkodtam egy vendéglátó főztjére a háta mögött.", en: "Never have I ever complained about a host's cooking behind their back."}}
+- {id: nhie-0170, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mentem el utazásra rendezetlen munkahelyi feladattal.", en: "Never have I ever gone on a trip with an unfinished work task."}}
+- {id: nhie-0171, spice: 2, intimacy: 1, text: {hu: "Én még soha nem szakítottam meg egy barátságot egy elhúzódó vita miatt.", en: "Never have I ever ended a friendship over a long argument."}}
+- {id: nhie-0172, spice: 2, intimacy: 1, text: {hu: "Én még soha nem használtam betegszabadságot pihenésre.", en: "Never have I ever used sick leave for rest."}}
+- {id: nhie-0173, spice: 2, intimacy: 1, text: {hu: "Én még soha nem követtem ki valakit sértettségből egy közösségi oldalon.", en: "Never have I ever unfollowed someone out of hurt feelings on social media."}}
+- {id: nhie-0174, spice: 2, intimacy: 1, text: {hu: "Én még soha nem vitatkoztam partnerrel a közös nyaralás költségein.", en: "Never have I ever argued with a partner about the cost of a shared vacation."}}
+- {id: nhie-0175, spice: 2, intimacy: 1, text: {hu: "Én még soha nem titkoltam el egy barátom elől, hogy megbántott.", en: "Never have I ever kept it from a friend that they hurt me."}}
+- {id: nhie-0176, spice: 2, intimacy: 1, text: {hu: "Én még soha nem aludtam külön szobában egy párkapcsolati vita után.", en: "Never have I ever slept in a separate room after a relationship argument."}}
+- {id: nhie-0177, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mondtam egy állásinterjún, hogy értek egy programhoz, amit nem ismertem.", en: "Never have I ever said in a job interview that I know a program I didn't know."}}
+- {id: nhie-0178, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kértem meg egy barátomat, hogy mentsen ki egy kellemetlen randiról.", en: "Never have I ever asked a friend to rescue me from an awkward date."}}
+- {id: nhie-0179, spice: 2, intimacy: 1, text: {hu: "Én még soha nem maradtam ki egy közös programból azért, mert túl drágának találtam.", en: "Never have I ever skipped a group event because I found it too expensive."}}
+- {id: nhie-0180, spice: 2, intimacy: 1, text: {hu: "Én még soha nem vitatkoztam családtaggal az ünnepek beosztásán.", en: "Never have I ever argued with a family member about holiday plans."}}
+- {id: nhie-0181, spice: 2, intimacy: 1, text: {hu: "Én még soha nem vettem részt másnaposan egy családi ünnepségen.", en: "Never have I ever gone to a family celebration hungover."}}
+- {id: nhie-0182, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kértem meg lakótársat, hogy költözzön el.", en: "Never have I ever asked a roommate to move out."}}
+- {id: nhie-0183, spice: 2, intimacy: 1, text: {hu: "Én még soha nem hasonlítottam össze magam másokkal egy közösségi oldalon.", en: "Never have I ever compared myself to others on social media."}}
+- {id: nhie-0184, spice: 2, intimacy: 1, text: {hu: "Én még soha nem hagytam abba egy tanfolyamot a kudarcélmény miatt.", en: "Never have I ever dropped a course because of a failure."}}
+- {id: nhie-0185, spice: 2, intimacy: 1, text: {hu: "Én még soha nem utasítottam vissza vendégséget egy korábbi sértődés miatt.", en: "Never have I ever turned down an invitation because of an old grudge."}}
+- {id: nhie-0186, spice: 3, intimacy: 1, text: {hu: "Én még soha nem küldtem intim üzenetet a családi csoportba.", en: "Never have I ever sent an intimate message to the family group chat."}}
+- {id: nhie-0187, spice: 3, intimacy: 1, text: {hu: "Én még soha nem mondtam rossz nevet csókolózás közben.", en: "Never have I ever said the wrong name while kissing."}}
+- {id: nhie-0188, spice: 3, intimacy: 1, text: {hu: "Én még soha nem szólítottam becenéven a főnökömet egy céges bulin.", en: "Never have I ever called my boss by a nickname at a company party."}}
+- {id: nhie-0189, spice: 3, intimacy: 1, text: {hu: "Én még soha nem ejtettem ki intim játékszert a táskámból vendégségben.", en: "Never have I ever dropped an intimate toy out of my bag at a visit."}}
+- {id: nhie-0190, spice: 3, intimacy: 1, text: {hu: "Én még soha nem hallgattam végig, ahogy a szomszédom rólam panaszkodik a folyosón.", en: "Never have I ever listened to my neighbor complain about me in the hallway."}}
+- {id: nhie-0191, spice: 3, intimacy: 1, text: {hu: "Én még soha nem mondtam kínos pohárköszöntőt egy esküvőn.", en: "Never have I ever given an embarrassing toast at a wedding."}}
+- {id: nhie-0192, spice: 3, intimacy: 1, text: {hu: "Én még soha nem botlottam bele egy ismerősömbe alkalmi partnerrel a szálloda halljában.", en: "Never have I ever run into an acquaintance with a one-night stand in the hotel lobby."}}
+- {id: nhie-0193, spice: 3, intimacy: 1, text: {hu: "Én még soha nem beszéltem ki valakit úgy, hogy meghallotta a szomszéd asztalnál.", en: "Never have I ever badmouthed someone who overheard at the next table."}}
+- {id: nhie-0194, spice: 3, intimacy: 1, text: {hu: "Én még soha nem árultam el egy családi ünnepen valakinek a titkát, amit rám bízott.", en: "Never have I ever revealed a secret someone had entrusted to me at a family celebration."}}
+- {id: nhie-0195, spice: 3, intimacy: 1, text: {hu: "Én még soha nem futottam össze a randipartneremmel egy másik randi közben.", en: "Never have I ever run into my date during another date."}}
+- {id: nhie-0196, spice: 3, intimacy: 1, text: {hu: "Én még soha nem hallgattam ki véletlenül egy rólam szóló vitát a munkahelyemen.", en: "Never have I ever accidentally overheard an argument about me at work."}}
+- {id: nhie-0197, spice: 3, intimacy: 1, text: {hu: "Én még soha nem árultam el véletlenül egy meglepetésvendég nevét a színpadon.", en: "Never have I ever accidentally revealed a surprise guest's name on stage."}}
+- {id: nhie-0198, spice: 3, intimacy: 1, text: {hu: "Én még soha nem sétáltam be egy idegen esküvői fotózásába.", en: "Never have I ever walked into a stranger's wedding photo shoot."}}
+- {id: nhie-0199, spice: 3, intimacy: 1, text: {hu: "Én még soha nem kérdeztem rá egy családi titokra az ünnepi asztalnál.", en: "Never have I ever asked about a family secret at the holiday table."}}
+- {id: nhie-0200, spice: 3, intimacy: 1, text: {hu: "Én még soha nem vallottam be egy iskolai találkozón, hogy nem ismertem fel valakit.", en: "Never have I ever admitted at a school reunion that I didn't recognize someone."}}
+- {id: nhie-0201, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem közösen házi fagylaltot.", en: "Never have I ever made homemade ice cream together."}}
+- {id: nhie-0202, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam történetmesélős játékot a barátaimmal.", en: "Never have I ever played a storytelling game with my friends."}}
+- {id: nhie-0203, spice: 0, intimacy: 0, text: {hu: "Én még soha nem utaztam hajón egy családi kiránduláson.", en: "Never have I ever traveled by boat on a family outing."}}
+- {id: nhie-0204, spice: 0, intimacy: 0, text: {hu: "Én még soha nem adtam növényt ajándékba.", en: "Never have I ever given a plant as a gift."}}
+- {id: nhie-0205, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vezettem végig egy csoportot egy kiállításon.", en: "Never have I ever led a group through an exhibition."}}
+- {id: nhie-0206, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem színes szalvétahajtogatást vendégeknek.", en: "Never have I ever folded colorful napkins for guests."}}
+- {id: nhie-0207, spice: 0, intimacy: 0, text: {hu: "Én még soha nem próbáltam ki barátokkal egy közös kerámiázást.", en: "Never have I ever tried pottery with friends."}}
+- {id: nhie-0208, spice: 0, intimacy: 0, text: {hu: "Én még soha nem választottam zenét egy családi vacsorához.", en: "Never have I ever chosen the music for a family dinner."}}
+- {id: nhie-0209, spice: 0, intimacy: 0, text: {hu: "Én még soha nem pakoltam együtt másokkal egy költözésen.", en: "Never have I ever packed with others during a move."}}
+- {id: nhie-0210, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem tanácsot egy szomszédtól a kertészkedéshez.", en: "Never have I ever asked a neighbor for gardening advice."}}
+- {id: nhie-0211, spice: 0, intimacy: 0, text: {hu: "Én még soha nem főztem levest közösen szedett zöldségekből.", en: "Never have I ever cooked soup from vegetables picked together."}}
+- {id: nhie-0212, spice: 0, intimacy: 0, text: {hu: "Én még soha nem rendeztem otthon tematikus filmestet.", en: "Never have I ever hosted a themed movie night at home."}}
+- {id: nhie-0213, spice: 0, intimacy: 0, text: {hu: "Én még soha nem jártam világítótoronynál utazás közben.", en: "Never have I ever visited a lighthouse while traveling."}}
+- {id: nhie-0214, spice: 0, intimacy: 0, text: {hu: "Én még soha nem tanítottam meg egy rokonomat korcsolyázni.", en: "Never have I ever taught a relative to ice skate."}}
+- {id: nhie-0215, spice: 0, intimacy: 0, text: {hu: "Én még soha nem választottam közösen képet egy falra.", en: "Never have I ever picked a picture for a wall together."}}
+- {id: nhie-0216, spice: 0, intimacy: 0, text: {hu: "Én még soha nem hívtam meg ismerőst házi gofrira.", en: "Never have I ever invited an acquaintance over for homemade waffles."}}
+- {id: nhie-0217, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam csapatban zászlókeresést.", en: "Never have I ever played capture the flag as a team."}}
+- {id: nhie-0218, spice: 0, intimacy: 0, text: {hu: "Én még soha nem fedeztem fel gyalog egy új városrészt a barátaimmal.", en: "Never have I ever explored a new part of a city on foot with friends."}}
+- {id: nhie-0219, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem ajándékutalványt egy közös programra.", en: "Never have I ever made a gift voucher for a shared activity."}}
+- {id: nhie-0220, spice: 0, intimacy: 0, text: {hu: "Én még soha nem osztottam be az önkéntesek feladatait egy rendezvényen.", en: "Never have I ever assigned volunteers' tasks at an event."}}
+- {id: nhie-0221, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem közösen házi tésztát.", en: "Never have I ever made homemade pasta together."}}
+- {id: nhie-0222, spice: 0, intimacy: 0, text: {hu: "Én még soha nem mentem el családtaggal egy botanikus kertbe.", en: "Never have I ever gone to a botanical garden with a family member."}}
+- {id: nhie-0223, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam kézzel készített bábokkal egy gyerekkel.", en: "Never have I ever played with handmade puppets with a child."}}
+- {id: nhie-0224, spice: 0, intimacy: 0, text: {hu: "Én még soha nem választottam társasággal célt egy hétvégi kiránduláshoz.", en: "Never have I ever picked a destination for a weekend trip with a group."}}
+- {id: nhie-0225, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vittem teát egy beteg barátomnak.", en: "Never have I ever brought tea to a sick friend."}}
+- {id: nhie-0226, spice: 0, intimacy: 0, text: {hu: "Én még soha nem sütöttem hamburgert a vendégeknek.", en: "Never have I ever grilled burgers for guests."}}
+- {id: nhie-0227, spice: 0, intimacy: 0, text: {hu: "Én még soha nem utaztam hegyi vasúton a barátaimmal.", en: "Never have I ever traveled on a mountain railway with friends."}}
+- {id: nhie-0228, spice: 0, intimacy: 0, text: {hu: "Én még soha nem találtam ki feladványt egy családi játékhoz.", en: "Never have I ever come up with a riddle for a family game."}}
+- {id: nhie-0229, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ajándékoztam meg valakit saját készítésű könyvjelzővel.", en: "Never have I ever given someone a handmade bookmark."}}
+- {id: nhie-0230, spice: 0, intimacy: 0, text: {hu: "Én még soha nem üdvözöltem érkezőket egy közösségi eseményen.", en: "Never have I ever welcomed arrivals at a community event."}}
+- {id: nhie-0231, spice: 0, intimacy: 0, text: {hu: "Én még soha nem sütöttem közösen pogácsát.", en: "Never have I ever baked savory scones together."}}
+- {id: nhie-0232, spice: 0, intimacy: 0, text: {hu: "Én még soha nem mentem el ismerőssel egy szabadtéri színházi előadásra.", en: "Never have I ever gone to an outdoor theater show with an acquaintance."}}
+- {id: nhie-0233, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam közösen városnézős kvízt.", en: "Never have I ever played a city sightseeing quiz together."}}
+- {id: nhie-0234, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem meg rokont, hogy mutasson egy családi receptet.", en: "Never have I ever asked a relative to show me a family recipe."}}
+- {id: nhie-0235, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem névre szóló meghívót egy összejövetelre.", en: "Never have I ever made a named invitation for a gathering."}}
+- {id: nhie-0236, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vittem barátot egy számomra kedves kilátóhoz.", en: "Never have I ever taken a friend to a lookout that means a lot to me."}}
+- {id: nhie-0237, spice: 0, intimacy: 0, text: {hu: "Én még soha nem osztottam meg a tízóraimat egy útitársammal.", en: "Never have I ever shared my snack with a travel companion."}}
+- {id: nhie-0238, spice: 0, intimacy: 0, text: {hu: "Én még soha nem rendeztem közös rajzolást egy esős délutánon.", en: "Never have I ever organized a group drawing session on a rainy afternoon."}}
+- {id: nhie-0239, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ültettem fát családtaggal.", en: "Never have I ever planted a tree with a family member."}}
+- {id: nhie-0240, spice: 0, intimacy: 0, text: {hu: "Én még soha nem választottam ki közösen egy vendégkönyvet.", en: "Never have I ever chosen a guest book together."}}
+- {id: nhie-0241, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem mártogatóst egy baráti találkozóra.", en: "Never have I ever made a dip for a get-together with friends."}}
+- {id: nhie-0242, spice: 0, intimacy: 0, text: {hu: "Én még soha nem mentem csónakázni egy ismerősömmel.", en: "Never have I ever gone boating with an acquaintance."}}
+- {id: nhie-0243, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam közösen memóriajátékot.", en: "Never have I ever played a memory game together."}}
+- {id: nhie-0244, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vettem részt munkahelyi könyvklubban.", en: "Never have I ever taken part in a workplace book club."}}
+- {id: nhie-0245, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem meg barátot, hogy mutassa meg a kedvenc sétálóhelyét.", en: "Never have I ever asked a friend to show me their favorite walking spot."}}
+- {id: nhie-0246, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem papírvirágot egy ünnepi asztalra.", en: "Never have I ever made paper flowers for a festive table."}}
+- {id: nhie-0247, spice: 0, intimacy: 0, text: {hu: "Én még soha nem tanultam meg közösen egy új kézműves technikát.", en: "Never have I ever learned a new craft technique together."}}
+- {id: nhie-0248, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ültem be rokonnal egy cukrászdába egy séta után.", en: "Never have I ever gone to a pastry shop with a relative after a walk."}}
+- {id: nhie-0249, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vittem gyümölcsöt egy közös munkahelyi reggelire.", en: "Never have I ever brought fruit to a shared workplace breakfast."}}
+- {id: nhie-0250, spice: 0, intimacy: 0, text: {hu: "Én még soha nem vezettem egy baráti csapatot vetélkedőn.", en: "Never have I ever led a friends' team at a quiz."}}
+- {id: nhie-0251, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem szendvicskrémet egy vendégségre.", en: "Never have I ever made a sandwich spread for a visit."}}
+- {id: nhie-0252, spice: 0, intimacy: 0, text: {hu: "Én még soha nem néztem végig egy vízesést útitárssal.", en: "Never have I ever watched a waterfall with a travel companion."}}
+- {id: nhie-0253, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ajándékoztam közös élményre szóló belépőt.", en: "Never have I ever given an experience ticket as a gift."}}
+- {id: nhie-0254, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam szóasszociációs játékot autóúton.", en: "Never have I ever played a word association game on a road trip."}}
+- {id: nhie-0255, spice: 0, intimacy: 0, text: {hu: "Én még soha nem segítettem vendégnek kiválasztani egy társasjátékot.", en: "Never have I ever helped a guest pick a board game."}}
+- {id: nhie-0256, spice: 0, intimacy: 0, text: {hu: "Én még soha nem raktam össze közösen piknikkosarat.", en: "Never have I ever made a picnic basket together."}}
+- {id: nhie-0257, spice: 0, intimacy: 0, text: {hu: "Én még soha nem csatlakoztam csoportos városnéző sétához.", en: "Never have I ever joined a group city walk."}}
+- {id: nhie-0258, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem meg egy rokont, hogy tanítson meg varrni.", en: "Never have I ever asked a relative to teach me to sew."}}
+- {id: nhie-0259, spice: 0, intimacy: 0, text: {hu: "Én még soha nem szerveztem közös palántanevelést.", en: "Never have I ever organized a group seedling-growing."}}
+- {id: nhie-0260, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam közösen zenefelismerő játékot.", en: "Never have I ever played a music recognition game together."}}
+- {id: nhie-0261, spice: 0, intimacy: 0, text: {hu: "Én még soha nem főztem forró csokoládét egy kirándulás után a társaságnak.", en: "Never have I ever made hot chocolate for the group after a hike."}}
+- {id: nhie-0262, spice: 0, intimacy: 0, text: {hu: "Én még soha nem utaztam fogaskerekűn egy barátommal.", en: "Never have I ever traveled on a cog railway with a friend."}}
+- {id: nhie-0263, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem kézzel rajzolt csomagolópapírt.", en: "Never have I ever made handdrawn wrapping paper."}}
+- {id: nhie-0264, spice: 0, intimacy: 0, text: {hu: "Én még soha nem olvastam fel mesét egy családi összejövetelen.", en: "Never have I ever read a story aloud at a family gathering."}}
+- {id: nhie-0265, spice: 0, intimacy: 0, text: {hu: "Én még soha nem mutattam meg egy vendégnek a kedvenc könyvespolcomat.", en: "Never have I ever shown a guest my favorite bookshelf."}}
+- {id: nhie-0266, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ültettem virágot egy ismerősömmel.", en: "Never have I ever planted flowers with an acquaintance."}}
+- {id: nhie-0267, spice: 0, intimacy: 0, text: {hu: "Én még soha nem választottam ki közösen egy kirándulóhelyet térképen.", en: "Never have I ever picked a hiking spot on a map together."}}
+- {id: nhie-0268, spice: 0, intimacy: 0, text: {hu: "Én még soha nem segítettem valakinek egy házi előadás díszletében.", en: "Never have I ever helped someone with scenery for a school presentation."}}
+- {id: nhie-0269, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem uzsonnát a csapattársaimnak.", en: "Never have I ever made a snack for my teammates."}}
+- {id: nhie-0270, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam közösen árnyjátékot.", en: "Never have I ever played shadow puppets together."}}
+- {id: nhie-0271, spice: 0, intimacy: 0, text: {hu: "Én még soha nem mentem el baráttal egy bolhapiacra.", en: "Never have I ever gone to a flea market with a friend."}}
+- {id: nhie-0272, spice: 0, intimacy: 0, text: {hu: "Én még soha nem tanítottam meg valakit palántát átültetni.", en: "Never have I ever taught someone to repot a seedling."}}
+- {id: nhie-0273, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem közös kedvencekből álló zenelistát.", en: "Never have I ever made a playlist of shared favorites."}}
+- {id: nhie-0274, spice: 0, intimacy: 0, text: {hu: "Én még soha nem osztottam szét a feladatokat egy családi sütésnél.", en: "Never have I ever divided up the tasks at a family baking session."}}
+- {id: nhie-0275, spice: 0, intimacy: 0, text: {hu: "Én még soha nem hívtam meg egy régi ismerőst egy sétára.", en: "Never have I ever invited an old acquaintance for a walk."}}
+- {id: nhie-0276, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam közösen papírsárkánnyal.", en: "Never have I ever played with a paper kite together."}}
+- {id: nhie-0277, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem házi müzlit ajándékba.", en: "Never have I ever made homemade muesli as a gift."}}
+- {id: nhie-0278, spice: 0, intimacy: 0, text: {hu: "Én még soha nem néztem meg útitárssal egy régi várat.", en: "Never have I ever visited an old castle with a travel companion."}}
+- {id: nhie-0279, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem meg kollégát, hogy ajánljon könyvet.", en: "Never have I ever asked a coworker to recommend a book."}}
+- {id: nhie-0280, spice: 0, intimacy: 0, text: {hu: "Én még soha nem segítettem feldíszíteni egy születésnapi asztalt.", en: "Never have I ever helped decorate a birthday table."}}
+- {id: nhie-0281, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem közösen töltött paprikát.", en: "Never have I ever made stuffed peppers together."}}
+- {id: nhie-0282, spice: 0, intimacy: 0, text: {hu: "Én még soha nem próbáltam ki családtaggal egy tanösvényt.", en: "Never have I ever tried a nature trail with a family member."}}
+- {id: nhie-0283, spice: 0, intimacy: 0, text: {hu: "Én még soha nem játszottam párosban asztaliteniszt.", en: "Never have I ever played doubles table tennis."}}
+- {id: nhie-0284, spice: 0, intimacy: 0, text: {hu: "Én még soha nem csomagoltam útravalót egy elutazó barátomnak.", en: "Never have I ever packed provisions for a friend who was leaving."}}
+- {id: nhie-0285, spice: 0, intimacy: 0, text: {hu: "Én még soha nem rendeztem közös növényültetést az erkélyen.", en: "Never have I ever organized a group planting on the balcony."}}
+- {id: nhie-0286, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem aszalt gyümölcsös nassolnivalót vendégeknek.", en: "Never have I ever made a dried fruit snack for guests."}}
+- {id: nhie-0287, spice: 0, intimacy: 0, text: {hu: "Én még soha nem néztem meg rokonnal egy helyi vásárt.", en: "Never have I ever visited a local fair with a relative."}}
+- {id: nhie-0288, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kértem meg egy barátomat, hogy ajánljon új hobbit.", en: "Never have I ever asked a friend to suggest a new hobby."}}
+- {id: nhie-0289, spice: 0, intimacy: 0, text: {hu: "Én még soha nem tartottam nyilván a pontokat egy családi vetélkedőn.", en: "Never have I ever kept score at a family quiz."}}
+- {id: nhie-0290, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem közösen madáretetőt.", en: "Never have I ever made a bird feeder together."}}
+- {id: nhie-0291, spice: 0, intimacy: 0, text: {hu: "Én még soha nem hívtam át valakit egy közös levesfőzésre.", en: "Never have I ever invited someone over for a shared soup-making."}}
+- {id: nhie-0292, spice: 0, intimacy: 0, text: {hu: "Én még soha nem utaztam barátokkal egy tó körüli vonalon.", en: "Never have I ever traveled by a lakeside line with friends."}}
+- {id: nhie-0293, spice: 0, intimacy: 0, text: {hu: "Én még soha nem írtam kedves üdvözletet egy ajándék mellé.", en: "Never have I ever written a kind greeting to go with a gift."}}
+- {id: nhie-0294, spice: 0, intimacy: 0, text: {hu: "Én még soha nem próbáltam ki közösen egy ügyességi akadálypályát.", en: "Never have I ever tried an agility obstacle course together."}}
+- {id: nhie-0295, spice: 0, intimacy: 0, text: {hu: "Én még soha nem segítettem helyet találni érkező vendégeknek.", en: "Never have I ever helped arriving guests find a place."}}
+- {id: nhie-0296, spice: 0, intimacy: 0, text: {hu: "Én még soha nem szedtem almát egy családtagommal.", en: "Never have I ever picked apples with a family member."}}
+- {id: nhie-0297, spice: 0, intimacy: 0, text: {hu: "Én még soha nem készítettem együtt mással házi kekszet.", en: "Never have I ever baked cookies together with someone."}}
+- {id: nhie-0298, spice: 0, intimacy: 0, text: {hu: "Én még soha nem kerestem kagylókat egy útitársammal.", en: "Never have I ever looked for shells with a travel companion."}}
+- {id: nhie-0299, spice: 0, intimacy: 0, text: {hu: "Én még soha nem ajánlottam fel egy ismerősömnek a kedvenc receptfüzetemet.", en: "Never have I ever offered an acquaintance my favorite recipe notebook."}}
+- {id: nhie-0300, spice: 0, intimacy: 0, text: {hu: "Én még soha nem rajzoltam le közösen egy fa levelét séta közben.", en: "Never have I ever drawn a leaf together on a walk."}}
+- {id: nhie-0301, spice: 1, intimacy: 1, text: {hu: "Én még soha nem küldtem vissza az étteremben egy ételt, amit én rendeltem rosszul.", en: "Never have I ever sent back a dish at a restaurant that I had ordered wrongly."}}
+- {id: nhie-0302, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kacérkodtam egy ismerőssel egy táncparketten.", en: "Never have I ever flirted with an acquaintance on a dance floor."}}
+- {id: nhie-0303, spice: 1, intimacy: 1, text: {hu: "Én még soha nem vettem észre társaságban, hogy kifordítva van rajtam a pulóver.", en: "Never have I ever noticed in a group that my sweater was inside out."}}
+- {id: nhie-0304, spice: 1, intimacy: 1, text: {hu: "Én még soha nem szólaltam meg egyszerre egy másik vendéggel köszöntéskor.", en: "Never have I ever spoken at the same time as another guest while toasting."}}
+- {id: nhie-0305, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem szabálymagyarázatot egy játék közepén.", en: "Never have I ever asked for an explanation of the rules in the middle of a game."}}
+- {id: nhie-0306, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam meg elrejteni egy félresikerült házi ajándékot.", en: "Never have I ever tried to hide a botched homemade gift."}}
+- {id: nhie-0307, spice: 1, intimacy: 1, text: {hu: "Én még soha nem tettem túl sok fokhagymát a közös vacsorába.", en: "Never have I ever put too much garlic into a shared dinner."}}
+- {id: nhie-0308, spice: 1, intimacy: 1, text: {hu: "Én még soha nem neveztem rossz várost egy utazós történetben.", en: "Never have I ever named the wrong city in a travel story."}}
+- {id: nhie-0309, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam elfojtani a nevetésemet jógaórán.", en: "Never have I ever tried to hold back laughter in a yoga class."}}
+- {id: nhie-0310, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem meg valakit, hogy fényképezzen le újra egy rosszul sikerült képen.", en: "Never have I ever asked someone to retake a photo that came out badly."}}
+- {id: nhie-0311, spice: 1, intimacy: 1, text: {hu: "Én még soha nem bontottam ki a saját ajándékomat a megbeszélt időpont előtt.", en: "Never have I ever opened my own gift before the agreed time."}}
+- {id: nhie-0312, spice: 1, intimacy: 1, text: {hu: "Én még soha nem löktem meg véletlenül a mellettem ülőt egy moziban.", en: "Never have I ever accidentally shoved the person next to me in a cinema."}}
+- {id: nhie-0313, spice: 1, intimacy: 1, text: {hu: "Én még soha nem játszottam tovább egy játékot úgy, hogy nem értettem a pontozást.", en: "Never have I ever kept playing a game without understanding the scoring."}}
+- {id: nhie-0314, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam meg a vendégek előtt megmenteni egy széteső süteményt.", en: "Never have I ever tried to rescue a collapsing cake in front of guests."}}
+- {id: nhie-0315, spice: 1, intimacy: 1, text: {hu: "Én még soha nem énekeltem túl hangosan egy közös születésnapi köszöntőn.", en: "Never have I ever sung too loudly at a group birthday toast."}}
+- {id: nhie-0316, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem segítséget egy jegyautomata használatához.", en: "Never have I ever asked for help using a ticket machine."}}
+- {id: nhie-0317, spice: 1, intimacy: 1, text: {hu: "Én még soha nem dicsértem meg egy ruhát, amelyet korábban már láttam ugyanazon az emberen.", en: "Never have I ever complimented a dress I'd already seen on the same person."}}
+- {id: nhie-0318, spice: 1, intimacy: 1, text: {hu: "Én még soha nem vitatkoztam játék közben azon, ki következik.", en: "Never have I ever argued during a game about whose turn it is."}}
+- {id: nhie-0319, spice: 1, intimacy: 1, text: {hu: "Én még soha nem köszöntem hangosan egy próbababának.", en: "Never have I ever said hello out loud to a mannequin."}}
+- {id: nhie-0320, spice: 1, intimacy: 1, text: {hu: "Én még soha nem használtam kész szószt úgy, hogy házinak tűnjön a vacsorán.", en: "Never have I ever used store-bought sauce and made it seem homemade at dinner."}}
+- {id: nhie-0321, spice: 1, intimacy: 1, text: {hu: "Én még soha nem választottam túl nehéz dalt egy közös énekléshez.", en: "Never have I ever picked too difficult a song for a group sing-along."}}
+- {id: nhie-0322, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem meg útitársat, hogy cipelje helyettem a csomagomat.", en: "Never have I ever asked a travel companion to carry my luggage for me."}}
+- {id: nhie-0323, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam meg kikukucskálni a szemkötő alól egy játékban.", en: "Never have I ever tried to peek from under a blindfold during a game."}}
+- {id: nhie-0324, spice: 1, intimacy: 1, text: {hu: "Én még soha nem nyitottam be tévedésből egy foglalt próbafülkébe.", en: "Never have I ever walked into an occupied fitting room by mistake."}}
+- {id: nhie-0325, spice: 1, intimacy: 1, text: {hu: "Én még soha nem írtam helytelenül egy vendég nevét az üdvözlőkártyára.", en: "Never have I ever misspelled a guest's name on a welcome card."}}
+- {id: nhie-0326, spice: 1, intimacy: 1, text: {hu: "Én még soha nem nevettem el magam egy csendes múzeumi teremben.", en: "Never have I ever burst out laughing in a quiet museum room."}}
+- {id: nhie-0327, spice: 1, intimacy: 1, text: {hu: "Én még soha nem ettem meg a vendégeknek szánt desszert utolsó darabját.", en: "Never have I ever eaten the last piece of the dessert meant for guests."}}
+- {id: nhie-0328, spice: 1, intimacy: 1, text: {hu: "Én még soha nem bíztam másra az útvonaltervezést, mert nem értettem a térképet.", en: "Never have I ever left the route planning to someone else because I didn't understand the map."}}
+- {id: nhie-0329, spice: 1, intimacy: 1, text: {hu: "Én még soha nem mondtam véleményt egy filmről a végét nem látva.", en: "Never have I ever shared an opinion about a movie without seeing the end."}}
+- {id: nhie-0330, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem kölcsön ünnepi ruhadarabot egy baráttól.", en: "Never have I ever borrowed a festive piece of clothing from a friend."}}
+- {id: nhie-0331, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam kitalálni egy meglepetésprogram helyszínét útközben.", en: "Never have I ever tried to guess the location of a surprise outing along the way."}}
+- {id: nhie-0332, spice: 1, intimacy: 1, text: {hu: "Én még soha nem koccintottam véletlenül üres pohárral.", en: "Never have I ever clinked glasses with an empty glass by accident."}}
+- {id: nhie-0333, spice: 1, intimacy: 1, text: {hu: "Én még soha nem adtam túl hangos utasításokat egy közös játékban.", en: "Never have I ever given too loud instructions in a group game."}}
+- {id: nhie-0334, spice: 1, intimacy: 1, text: {hu: "Én még soha nem tévesztettem össze a lisztet a porcukorral sütés közben.", en: "Never have I ever mixed up flour and powdered sugar while baking."}}
+- {id: nhie-0335, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem meg a társaságot, hogy várjon rám öltözködés közben.", en: "Never have I ever asked the group to wait for me while I got dressed."}}
+- {id: nhie-0336, spice: 1, intimacy: 1, text: {hu: "Én még soha nem gyakoroltam tükör előtt egy bemutatkozást.", en: "Never have I ever practiced an introduction in front of a mirror."}}
+- {id: nhie-0337, spice: 1, intimacy: 1, text: {hu: "Én még soha nem köszöntöttem valakit egy nappal korábban a születésnapján.", en: "Never have I ever wished someone a happy birthday a day early."}}
+- {id: nhie-0338, spice: 1, intimacy: 1, text: {hu: "Én még soha nem választottam szándékosan könnyebb feladatot egy csapatversenyben.", en: "Never have I ever deliberately picked an easier task in a team competition."}}
+- {id: nhie-0339, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam meg halkan felnyitni egy üdítőt előadás közben.", en: "Never have I ever tried to quietly open a soda during a talk."}}
+- {id: nhie-0340, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem meg valakit, hogy javítsa meg az elrontott frizurámat.", en: "Never have I ever asked someone to fix my botched haircut."}}
+- {id: nhie-0341, spice: 1, intimacy: 1, text: {hu: "Én még soha nem ültem túl sokáig egy vendégségben a búcsúzkodás után.", en: "Never have I ever stayed too long at a visit after saying goodbye."}}
+- {id: nhie-0342, spice: 1, intimacy: 1, text: {hu: "Én még soha nem hagytam abba egy közös táncot a lépések összekeverése miatt.", en: "Never have I ever quit a group dance because of mixing up the steps."}}
+- {id: nhie-0343, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem mástól segítséget egy ajándék becsomagolásához.", en: "Never have I ever asked someone for help wrapping a gift."}}
+- {id: nhie-0344, spice: 1, intimacy: 1, text: {hu: "Én még soha nem jelentkeztem utolsóként a közös mosogatáshoz.", en: "Never have I ever been the last to volunteer for the shared washing up."}}
+- {id: nhie-0345, spice: 1, intimacy: 1, text: {hu: "Én még soha nem mondtam tévesen, hogy jártam már egy étteremben.", en: "Never have I ever wrongly said I'd been to a restaurant."}}
+- {id: nhie-0346, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam meg felidézni egy ismerősöm foglalkozását beszélgetés közben.", en: "Never have I ever tried to remember an acquaintance's job during a conversation."}}
+- {id: nhie-0347, spice: 1, intimacy: 1, text: {hu: "Én még soha nem választottam túl bonyolult receptet egy közös főzéshez.", en: "Never have I ever picked a recipe too complicated for a group cooking session."}}
+- {id: nhie-0348, spice: 1, intimacy: 1, text: {hu: "Én még soha nem kértem meg egy barátomat, hogy mondjon véleményt a flörtölésemről.", en: "Never have I ever asked a friend for an opinion on my flirting."}}
+- {id: nhie-0349, spice: 1, intimacy: 1, text: {hu: "Én még soha nem olvastam fel rossz oldalt egy közös felolvasáson.", en: "Never have I ever read from the wrong page in a group reading."}}
+- {id: nhie-0350, spice: 1, intimacy: 1, text: {hu: "Én még soha nem próbáltam meg csendben kimenni egy koncert közepén.", en: "Never have I ever tried to leave quietly in the middle of a concert."}}
+- {id: nhie-0351, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kerültem egy barátomat, mert nem tudtam visszafizetni a tartozásomat.", en: "Never have I ever avoided a friend because I couldn't pay back what I owed."}}
+- {id: nhie-0352, spice: 2, intimacy: 1, text: {hu: "Én még soha nem vállaltam el olyan munkahelyi feladatot, amelyhez nem éreztem magam felkészültnek.", en: "Never have I ever taken on a work task I didn't feel prepared for."}}
+- {id: nhie-0353, spice: 2, intimacy: 1, text: {hu: "Én még soha nem néztem meg az exem új párjának nyilvános profilját.", en: "Never have I ever looked at my ex's new partner's public profile."}}
+- {id: nhie-0354, spice: 2, intimacy: 1, text: {hu: "Én még soha nem vitatkoztam lakótárssal a közösen használt helyiségek takarításáról.", en: "Never have I ever argued with a roommate about cleaning the shared rooms."}}
+- {id: nhie-0355, spice: 2, intimacy: 1, text: {hu: "Én még soha nem halogattam orvosi vizsgálatot a lelettől való félelem miatt.", en: "Never have I ever put off a medical exam out of fear of the results."}}
+- {id: nhie-0356, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mondtam le randit az utolsó pillanatban.", en: "Never have I ever canceled a date at the last minute."}}
+- {id: nhie-0357, spice: 2, intimacy: 1, text: {hu: "Én még soha nem bántam meg, hogy egy kollégámnak panaszkodtam a fizetésemről.", en: "Never have I ever regretted complaining to a coworker about my salary."}}
+- {id: nhie-0358, spice: 2, intimacy: 1, text: {hu: "Én még soha nem hagytam válasz nélkül egy barátom békülési kísérletét.", en: "Never have I ever left a friend's attempt at making up unanswered."}}
+- {id: nhie-0359, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mentem másnaposan hosszú vonatútra.", en: "Never have I ever gone on a long train trip hungover."}}
+- {id: nhie-0360, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mondtam más összeget egy vásárlás áráról a páromnak.", en: "Never have I ever told my partner a different amount for the price of a purchase."}}
+- {id: nhie-0361, spice: 2, intimacy: 1, text: {hu: "Én még soha nem hasonlítottam össze a munkámat egy volt osztálytársaméval.", en: "Never have I ever compared my work to a former classmate's."}}
+- {id: nhie-0362, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kértem visszatérítést egy utazáson félrevezető szálláshirdetés miatt.", en: "Never have I ever asked for a refund because of a misleading accommodation ad on a trip."}}
+- {id: nhie-0363, spice: 2, intimacy: 1, text: {hu: "Én még soha nem töröltem valakit a követőim közül egy vita után.", en: "Never have I ever removed someone from my followers after an argument."}}
+- {id: nhie-0364, spice: 2, intimacy: 1, text: {hu: "Én még soha nem egyeztem bele családi programba kötelességtudatból.", en: "Never have I ever agreed to a family event out of duty."}}
+- {id: nhie-0365, spice: 2, intimacy: 1, text: {hu: "Én még soha nem beszéltem rá egy barátomat, hogy hagyjon ki egy találkozót.", en: "Never have I ever talked a friend into skipping a meeting."}}
+- {id: nhie-0366, spice: 2, intimacy: 1, text: {hu: "Én még soha nem tartottam meg véletlenül egy lakótársamtól kapott csomagot napokig.", en: "Never have I ever kept a package from a roommate for days by accident."}}
+- {id: nhie-0367, spice: 2, intimacy: 1, text: {hu: "Én még soha nem fogadtam el állásajánlatot kizárólag a fizetés miatt.", en: "Never have I ever accepted a job offer only because of the pay."}}
+- {id: nhie-0368, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kezdtem újra beszélgetést egy régi randipartnerrel unalomból.", en: "Never have I ever started chatting with an old date out of boredom."}}
+- {id: nhie-0369, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kértem részletfizetést egy váratlan kiadásra.", en: "Never have I ever asked for an installment plan for an unexpected expense."}}
+- {id: nhie-0370, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mentem el egy baráti vacsoráról egy vita miatt.", en: "Never have I ever left a dinner with friends because of an argument."}}
+- {id: nhie-0371, spice: 2, intimacy: 1, text: {hu: "Én még soha nem hallgattam el családtag elől, hogy munkahelyet váltok.", en: "Never have I ever kept it from a family member that I'm changing jobs."}}
+- {id: nhie-0372, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kértem meg kollégát, hogy fedezze a késésemet.", en: "Never have I ever asked a coworker to cover for my lateness."}}
+- {id: nhie-0373, spice: 2, intimacy: 1, text: {hu: "Én még soha nem néztem meg egy állásra pályázó ismerősöm nyilvános profilját.", en: "Never have I ever looked at the public profile of an acquaintance applying for a job."}}
+- {id: nhie-0374, spice: 2, intimacy: 1, text: {hu: "Én még soha nem aludtam át egy megbeszélt baráti reggelit egy hosszú buli után.", en: "Never have I ever slept through a planned breakfast with friends after a long party."}}
+- {id: nhie-0375, spice: 2, intimacy: 1, text: {hu: "Én még soha nem utasítottam vissza közös utazást egy útitárs személye miatt.", en: "Never have I ever turned down a group trip because of a travel companion."}}
+- {id: nhie-0376, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kértem külön polcot a lakótársamtól a hűtőben.", en: "Never have I ever asked my roommate for a separate shelf in the fridge."}}
+- {id: nhie-0377, spice: 2, intimacy: 1, text: {hu: "Én még soha nem mondtam le egészségügyi időpontot a vizsgálattól való félelem miatt.", en: "Never have I ever canceled a medical appointment out of fear of the exam."}}
+- {id: nhie-0378, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kértem tanácsot baráttól egy párkapcsolati vitához.", en: "Never have I ever asked a friend for advice about a relationship argument."}}
+- {id: nhie-0379, spice: 2, intimacy: 1, text: {hu: "Én még soha nem beszéltem napokig egy családtaggal egy sértő megjegyzés miatt.", en: "Never have I ever stopped talking to a family member for days over a hurtful remark."}}
+- {id: nhie-0380, spice: 2, intimacy: 1, text: {hu: "Én még soha nem halogattam egy kellemetlen beszélgetést a munkabeosztásomról.", en: "Never have I ever put off an awkward conversation about my work schedule."}}
+- {id: nhie-0381, spice: 2, intimacy: 1, text: {hu: "Én még soha nem hagytam ki osztálytalálkozót azért, mert féltem az összehasonlítástól.", en: "Never have I ever skipped a class reunion because I feared comparison."}}
+- {id: nhie-0382, spice: 2, intimacy: 1, text: {hu: "Én még soha nem hagytam napokig elolvasatlanul egy fontos üzenetet, mert féltem a tartalmától.", en: "Never have I ever left an important message unread for days because I feared its contents."}}
+- {id: nhie-0383, spice: 2, intimacy: 1, text: {hu: "Én még soha nem kértem meg egy vendéget, hogy a tervezettnél korábban induljon haza.", en: "Never have I ever asked a guest to leave earlier than planned."}}
+- {id: nhie-0384, spice: 2, intimacy: 1, text: {hu: "Én még soha nem változtattam meg a terveimet egy korábbi partner jelenléte miatt.", en: "Never have I ever changed my plans because a former partner would be there."}}
+- {id: nhie-0385, spice: 2, intimacy: 1, text: {hu: "Én még soha nem bántam meg egy nyilvános hozzászólásomat egy családi vitában.", en: "Never have I ever regretted a public comment in a family argument."}}
+- {id: nhie-0386, spice: 3, intimacy: 1, text: {hu: "Én még soha nem hagytam bekapcsolva a mikrofont, miközben kibeszéltem a megbeszélést.", en: "Never have I ever left my microphone on while badmouthing a meeting."}}
+- {id: nhie-0387, spice: 3, intimacy: 1, text: {hu: "Én még soha nem találkoztam a szüleimmel egy alkalmi partner lakása előtt.", en: "Never have I ever met my parents outside a one-night stand's apartment."}}
+- {id: nhie-0388, spice: 3, intimacy: 1, text: {hu: "Én még soha nem kértem számon egy rokont a vendégek előtt egy régi sértésért.", en: "Never have I ever confronted a relative in front of guests over an old insult."}}
+- {id: nhie-0389, spice: 3, intimacy: 1, text: {hu: "Én még soha nem kaptam rajta egy ismerősömet, hogy kihallgatja a róla szóló beszélgetésemet.", en: "Never have I ever caught an acquaintance listening in on a conversation about them."}}
+- {id: nhie-0390, spice: 3, intimacy: 1, text: {hu: "Én még soha nem jelentettem be egy munkahelyi ünnepségen, hogy felmondok.", en: "Never have I ever announced at a work celebration that I'm quitting."}}
+- {id: nhie-0391, spice: 3, intimacy: 1, text: {hu: "Én még soha nem néztem végig, ahogy a bőröndömből fehérnemű kerül elő a reptéri ellenőrzésen.", en: "Never have I ever watched underwear tumble out of my suitcase at airport security."}}
+- {id: nhie-0392, spice: 3, intimacy: 1, text: {hu: "Én még soha nem mondtam el egy esküvőn, hogy ellenzem a házasságot.", en: "Never have I ever said at a wedding that I oppose marriage."}}
+- {id: nhie-0393, spice: 3, intimacy: 1, text: {hu: "Én még soha nem vallottam be egy társaság előtt, hogy vonzódom az egyik jelenlévőhöz.", en: "Never have I ever admitted in front of a group that I'm attracted to someone present."}}
+- {id: nhie-0394, spice: 3, intimacy: 1, text: {hu: "Én még soha nem hallottam meg az öltözőben, hogy a fellépésemet gúnyolják.", en: "Never have I ever overheard in the changing room that my performance was being mocked."}}
+- {id: nhie-0395, spice: 3, intimacy: 1, text: {hu: "Én még soha nem kérdeztem rá hangosan egy étteremben, hogy ki nem fizette ki a részét.", en: "Never have I ever asked loudly in a restaurant who hadn't paid their share."}}
+- {id: nhie-0396, spice: 3, intimacy: 1, text: {hu: "Én még soha nem találtam szembe magam a randipartnerem családjával egy közös éjszaka után.", en: "Never have I ever come face to face with my date's family after a shared night."}}
+- {id: nhie-0397, spice: 3, intimacy: 1, text: {hu: "Én még soha nem ismertem be családi ünnepen, hogy nem hívtam meg egy jelen lévő rokont.", en: "Never have I ever admitted at a family celebration that I hadn't invited a relative who was there."}}
+- {id: nhie-0398, spice: 3, intimacy: 1, text: {hu: "Én még soha nem hallottam vissza a szomszédtól egy hangos otthoni veszekedésemet.", en: "Never have I ever heard my loud home argument repeated by my neighbor."}}
+- {id: nhie-0399, spice: 3, intimacy: 1, text: {hu: "Én még soha nem neveztem meg egy osztálytalálkozón, hogy kit nem kedveltem az iskolában.", en: "Never have I ever named at a reunion who I hadn't liked at school."}}
+- {id: nhie-0400, spice: 3, intimacy: 1, text: {hu: "Én még soha nem szóltam be egy előadónak úgy, hogy az egész közönség meghallotta.", en: "Never have I ever shouted something at a performer so that the whole audience heard."}}

@@ -49,3 +49,324 @@
 - {id: fa-0048, spice: 0, intimacy: 0, text: {hu: "Mese: korona", en: "Fairy tale: crown"}}
 - {id: fa-0049, spice: 0, intimacy: 0, text: {hu: "Mese: seprűn repülő boszorkány", en: "Fairy tale: witch on a broom"}}
 - {id: fa-0050, spice: 0, intimacy: 0, text: {hu: "Ünnep: karácsonyfa", en: "Holiday: Christmas tree"}}
+- {id: fa-0051, spice: 0, intimacy: 0, text: {hu: "Tárgyak: fogkefe", en: "Objects: toothbrush"}}
+- {id: fa-0052, spice: 0, intimacy: 0, text: {hu: "Tárgyak: hajszárító", en: "Objects: hairdryer"}}
+- {id: fa-0053, spice: 0, intimacy: 0, text: {hu: "Tárgyak: ruhacsipesz", en: "Objects: clothes peg"}}
+- {id: fa-0054, spice: 0, intimacy: 0, text: {hu: "Tárgyak: vasaló", en: "Objects: iron"}}
+- {id: fa-0055, spice: 0, intimacy: 0, text: {hu: "Tárgyak: seprű", en: "Objects: broom"}}
+- {id: fa-0056, spice: 0, intimacy: 0, text: {hu: "Ruha: gumicsizma", en: "Clothes: wellies"}}
+- {id: fa-0057, spice: 0, intimacy: 0, text: {hu: "Tárgyak: hálózsák", en: "Objects: sleeping bag"}}
+- {id: fa-0058, spice: 0, intimacy: 0, text: {hu: "Tárgyak: bőrönd", en: "Objects: suitcase"}}
+- {id: fa-0059, spice: 0, intimacy: 0, text: {hu: "Tárgyak: ébresztőóra", en: "Objects: alarm clock"}}
+- {id: fa-0060, spice: 0, intimacy: 0, text: {hu: "Tárgyak: bevásárlókocsi", en: "Objects: shopping trolley"}}
+- {id: fa-0061, spice: 0, intimacy: 0, text: {hu: "Tárgyak: pénztárgép", en: "Objects: till"}}
+- {id: fa-0062, spice: 0, intimacy: 0, text: {hu: "Konyha: kávéfőző", en: "Kitchen: coffee maker"}}
+- {id: fa-0063, spice: 0, intimacy: 0, text: {hu: "Konyha: kenyérpirító", en: "Kitchen: toaster"}}
+- {id: fa-0064, spice: 0, intimacy: 0, text: {hu: "Konyha: konzervnyitó", en: "Kitchen: tin opener"}}
+- {id: fa-0065, spice: 0, intimacy: 0, text: {hu: "Konyha: dugóhúzó", en: "Kitchen: corkscrew"}}
+- {id: fa-0066, spice: 0, intimacy: 0, text: {hu: "Konyha: habverő", en: "Kitchen: whisk"}}
+- {id: fa-0067, spice: 0, intimacy: 0, text: {hu: "Konyha: reszelő", en: "Kitchen: grater"}}
+- {id: fa-0068, spice: 0, intimacy: 0, text: {hu: "Konyha: tölcsér", en: "Kitchen: funnel"}}
+- {id: fa-0069, spice: 0, intimacy: 0, text: {hu: "Ételek: palacsinta", en: "Food: pancake"}}
+- {id: fa-0070, spice: 0, intimacy: 0, text: {hu: "Ételek: fagylalttölcsér", en: "Food: ice cream cone"}}
+- {id: fa-0071, spice: 0, intimacy: 0, text: {hu: "Ételek: görögdinnyeszelet", en: "Food: watermelon slice"}}
+- {id: fa-0072, spice: 0, intimacy: 0, text: {hu: "Ételek: pattogatott kukorica", en: "Food: popcorn"}}
+- {id: fa-0073, spice: 0, intimacy: 0, text: {hu: "Ételek: születésnapi torta", en: "Food: birthday cake"}}
+- {id: fa-0074, spice: 0, intimacy: 0, text: {hu: "Ételek: kifli", en: "Food: croissant"}}
+- {id: fa-0075, spice: 0, intimacy: 0, text: {hu: "Ételek: sushi", en: "Food: sushi"}}
+- {id: fa-0076, spice: 0, intimacy: 0, text: {hu: "Ételek: mézescsupor", en: "Food: honey pot"}}
+- {id: fa-0077, spice: 0, intimacy: 0, text: {hu: "Állatok: flamingó", en: "Animals: flamingo"}}
+- {id: fa-0078, spice: 0, intimacy: 0, text: {hu: "Állatok: kaméleon", en: "Animals: chameleon"}}
+- {id: fa-0079, spice: 0, intimacy: 0, text: {hu: "Állatok: medúza", en: "Animals: jellyfish"}}
+- {id: fa-0080, spice: 0, intimacy: 0, text: {hu: "Állatok: rák", en: "Animals: crab"}}
+- {id: fa-0081, spice: 0, intimacy: 0, text: {hu: "Állatok: denevér", en: "Animals: bat"}}
+- {id: fa-0082, spice: 0, intimacy: 0, text: {hu: "Állatok: pingvin", en: "Animals: penguin"}}
+- {id: fa-0083, spice: 0, intimacy: 0, text: {hu: "Járművek: hőlégballon", en: "Vehicles: hot-air balloon"}}
+- {id: fa-0084, spice: 0, intimacy: 0, text: {hu: "Járművek: lakókocsi", en: "Vehicles: caravan"}}
+- {id: fa-0085, spice: 0, intimacy: 0, text: {hu: "Járművek: gördeszka", en: "Vehicles: skateboard"}}
+- {id: fa-0086, spice: 0, intimacy: 0, text: {hu: "Tárgyak: talicska", en: "Objects: wheelbarrow"}}
+- {id: fa-0087, spice: 0, intimacy: 0, text: {hu: "Vidámpark: hullámvasút", en: "Fairground: roller coaster"}}
+- {id: fa-0088, spice: 0, intimacy: 0, text: {hu: "Vidámpark: körhinta", en: "Fairground: carousel"}}
+- {id: fa-0089, spice: 0, intimacy: 0, text: {hu: "Strand: homokvár", en: "Beach: sandcastle"}}
+- {id: fa-0090, spice: 0, intimacy: 0, text: {hu: "Épületek: faház", en: "Buildings: log cabin"}}
+- {id: fa-0091, spice: 0, intimacy: 0, text: {hu: "Tárgyak: függőágy", en: "Objects: hammock"}}
+- {id: fa-0092, spice: 0, intimacy: 0, text: {hu: "Tárgyak: kempingsátor", en: "Objects: camping tent"}}
+- {id: fa-0093, spice: 0, intimacy: 0, text: {hu: "Természet: gomba", en: "Nature: mushroom"}}
+- {id: fa-0094, spice: 0, intimacy: 0, text: {hu: "Természet: napraforgó", en: "Nature: sunflower"}}
+- {id: fa-0095, spice: 0, intimacy: 0, text: {hu: "Űr: hullócsillag", en: "Space: shooting star"}}
+- {id: fa-0096, spice: 0, intimacy: 0, text: {hu: "Természet: jéghegy", en: "Nature: iceberg"}}
+- {id: fa-0097, spice: 0, intimacy: 0, text: {hu: "Tél: hóember", en: "Winter: snowman"}}
+- {id: fa-0098, spice: 0, intimacy: 0, text: {hu: "Mese: kincsesláda", en: "Fairy tale: treasure chest"}}
+- {id: fa-0099, spice: 0, intimacy: 0, text: {hu: "Járművek: kalózhajó", en: "Vehicles: pirate ship"}}
+- {id: fa-0100, spice: 0, intimacy: 0, text: {hu: "Mese: sellő", en: "Fairy tale: mermaid"}}
+- {id: fa-0101, spice: 0, intimacy: 0, text: {hu: "Űr: űrhajós", en: "Space: astronaut"}}
+- {id: fa-0102, spice: 0, intimacy: 0, text: {hu: "Mese: varázspálca", en: "Fairy tale: magic wand"}}
+- {id: fa-0103, spice: 0, intimacy: 0, text: {hu: "Mese: lovagi sisak", en: "Fairy tale: knight's helmet"}}
+- {id: fa-0104, spice: 0, intimacy: 0, text: {hu: "Mese: szuperhősköpeny", en: "Fairy tale: superhero cape"}}
+- {id: fa-0105, spice: 0, intimacy: 0, text: {hu: "Tárgyak: diszkógömb", en: "Objects: disco ball"}}
+- {id: fa-0106, spice: 0, intimacy: 0, text: {hu: "Ünnep: konfetti", en: "Celebration: confetti"}}
+- {id: fa-0107, spice: 0, intimacy: 0, text: {hu: "Ünnep: partycsákó", en: "Celebration: party hat"}}
+- {id: fa-0108, spice: 0, intimacy: 0, text: {hu: "Tárgyak: álarc", en: "Objects: mask"}}
+- {id: fa-0109, spice: 0, intimacy: 0, text: {hu: "Tárgyak: fényképezőgép", en: "Objects: camera"}}
+- {id: fa-0110, spice: 0, intimacy: 0, text: {hu: "Tárgyak: szelfibot", en: "Objects: selfie stick"}}
+- {id: fa-0111, spice: 0, intimacy: 0, text: {hu: "Hangszerek: mikrofon", en: "Instruments: microphone"}}
+- {id: fa-0112, spice: 0, intimacy: 0, text: {hu: "Tárgyak: fejhallgató", en: "Objects: headphones"}}
+- {id: fa-0113, spice: 0, intimacy: 0, text: {hu: "Hangszerek: lemezjátszó", en: "Instruments: record player"}}
+- {id: fa-0114, spice: 0, intimacy: 0, text: {hu: "Hangszerek: dobfelszerelés", en: "Instruments: drum kit"}}
+- {id: fa-0115, spice: 0, intimacy: 0, text: {hu: "Tárgyak: távcső", en: "Objects: binoculars"}}
+- {id: fa-0116, spice: 0, intimacy: 0, text: {hu: "Tárgyak: nagyító", en: "Objects: magnifying glass"}}
+- {id: fa-0117, spice: 0, intimacy: 0, text: {hu: "Tárgyak: iránytű", en: "Objects: compass"}}
+- {id: fa-0118, spice: 0, intimacy: 0, text: {hu: "Játékok: labirintus", en: "Toys: maze"}}
+- {id: fa-0119, spice: 0, intimacy: 0, text: {hu: "Játékok: kirakós", en: "Toys: jigsaw"}}
+- {id: fa-0120, spice: 0, intimacy: 0, text: {hu: "Játékok: dominó", en: "Toys: dominoes"}}
+- {id: fa-0121, spice: 0, intimacy: 0, text: {hu: "Játékok: bumeráng", en: "Toys: boomerang"}}
+- {id: fa-0122, spice: 0, intimacy: 0, text: {hu: "Játékok: bűvös kocka", en: "Toys: Rubik's cube"}}
+- {id: fa-0123, spice: 0, intimacy: 0, text: {hu: "Játékok: papírsárkány", en: "Toys: kite"}}
+- {id: fa-0124, spice: 0, intimacy: 0, text: {hu: "Tárgyak: hógömb", en: "Objects: snow globe"}}
+- {id: fa-0125, spice: 0, intimacy: 0, text: {hu: "Játékok: szappanbuborék", en: "Toys: bubbles"}}
+- {id: fa-0126, spice: 0, intimacy: 0, text: {hu: "Tárgyak: ragtapasz", en: "Objects: plaster"}}
+- {id: fa-0127, spice: 0, intimacy: 0, text: {hu: "Tárgyak: wC-papír", en: "Objects: toilet roll"}}
+- {id: fa-0128, spice: 0, intimacy: 0, text: {hu: "Játékok: fürdőkacsa", en: "Toys: rubber duck"}}
+- {id: fa-0129, spice: 0, intimacy: 0, text: {hu: "Tárgyak: kerti törpe", en: "Objects: garden gnome"}}
+- {id: fa-0130, spice: 0, intimacy: 0, text: {hu: "Tárgyak: madáretető", en: "Objects: bird feeder"}}
+- {id: fa-0131, spice: 0, intimacy: 0, text: {hu: "Épületek: kutyaház", en: "Buildings: kennel"}}
+- {id: fa-0132, spice: 0, intimacy: 0, text: {hu: "Tárgyak: kaparófa", en: "Objects: scratching post"}}
+- {id: fa-0133, spice: 0, intimacy: 0, text: {hu: "Tárgyak: akvárium", en: "Objects: aquarium"}}
+- {id: fa-0134, spice: 0, intimacy: 0, text: {hu: "Tárgyak: kulcscsomó", en: "Objects: bunch of keys"}}
+- {id: fa-0135, spice: 0, intimacy: 0, text: {hu: "Tárgyak: lakat", en: "Objects: padlock"}}
+- {id: fa-0136, spice: 0, intimacy: 0, text: {hu: "Tárgyak: zseblámpa", en: "Objects: torch"}}
+- {id: fa-0137, spice: 0, intimacy: 0, text: {hu: "Tárgyak: gyertya", en: "Objects: candle"}}
+- {id: fa-0138, spice: 0, intimacy: 0, text: {hu: "Tárgyak: gyufásdoboz", en: "Objects: matchbox"}}
+- {id: fa-0139, spice: 0, intimacy: 0, text: {hu: "Tárgyak: lábtörlő", en: "Objects: doormat"}}
+- {id: fa-0140, spice: 0, intimacy: 0, text: {hu: "Tárgyak: kilincs", en: "Objects: door handle"}}
+- {id: fa-0141, spice: 0, intimacy: 0, text: {hu: "Tárgyak: csengő", en: "Objects: doorbell"}}
+- {id: fa-0142, spice: 0, intimacy: 0, text: {hu: "Tárgyak: postafiók", en: "Objects: letterbox"}}
+- {id: fa-0143, spice: 0, intimacy: 0, text: {hu: "Tárgyak: ruhafogas", en: "Objects: coat rack"}}
+- {id: fa-0144, spice: 0, intimacy: 0, text: {hu: "Tárgyak: vállfa", en: "Objects: coat hanger"}}
+- {id: fa-0145, spice: 0, intimacy: 0, text: {hu: "Tárgyak: varrótű", en: "Objects: needle"}}
+- {id: fa-0146, spice: 0, intimacy: 0, text: {hu: "Tárgyak: cérnaspulni", en: "Objects: reel of thread"}}
+- {id: fa-0147, spice: 0, intimacy: 0, text: {hu: "Tárgyak: gomb", en: "Objects: button"}}
+- {id: fa-0148, spice: 0, intimacy: 0, text: {hu: "Tárgyak: cipzár", en: "Objects: zip"}}
+- {id: fa-0149, spice: 0, intimacy: 0, text: {hu: "Tárgyak: gyűszű", en: "Objects: thimble"}}
+- {id: fa-0150, spice: 0, intimacy: 0, text: {hu: "Tárgyak: locsolókanna", en: "Objects: watering can"}}
+- {id: fa-0151, spice: 0, intimacy: 0, text: {hu: "Tárgyak: virágcserép", en: "Objects: flowerpot"}}
+- {id: fa-0152, spice: 0, intimacy: 0, text: {hu: "Tárgyak: kerti slag", en: "Objects: garden hose"}}
+- {id: fa-0153, spice: 0, intimacy: 0, text: {hu: "Szerszámok: gereblye", en: "Tools: rake"}}
+- {id: fa-0154, spice: 0, intimacy: 0, text: {hu: "Szerszámok: lapát", en: "Tools: spade"}}
+- {id: fa-0155, spice: 0, intimacy: 0, text: {hu: "Szerszámok: metszőolló", en: "Tools: secateurs"}}
+- {id: fa-0156, spice: 0, intimacy: 0, text: {hu: "Szerszámok: létra", en: "Tools: ladder"}}
+- {id: fa-0157, spice: 0, intimacy: 0, text: {hu: "Szerszámok: kalapács", en: "Tools: hammer"}}
+- {id: fa-0158, spice: 0, intimacy: 0, text: {hu: "Szerszámok: csavarhúzó", en: "Tools: screwdriver"}}
+- {id: fa-0159, spice: 0, intimacy: 0, text: {hu: "Szerszámok: ecset", en: "Tools: paintbrush"}}
+- {id: fa-0160, spice: 0, intimacy: 0, text: {hu: "Szerszámok: festékesvödör", en: "Tools: paint bucket"}}
+- {id: fa-0161, spice: 0, intimacy: 0, text: {hu: "Szerszámok: fűrész", en: "Tools: saw"}}
+- {id: fa-0162, spice: 0, intimacy: 0, text: {hu: "Szerszámok: mérőszalag", en: "Tools: tape measure"}}
+- {id: fa-0163, spice: 0, intimacy: 0, text: {hu: "Szerszámok: szög", en: "Tools: nail"}}
+- {id: fa-0164, spice: 0, intimacy: 0, text: {hu: "Szerszámok: csavar", en: "Tools: screw"}}
+- {id: fa-0165, spice: 0, intimacy: 0, text: {hu: "Szerszámok: szerszámosláda", en: "Tools: toolbox"}}
+- {id: fa-0166, spice: 0, intimacy: 0, text: {hu: "Tárgyak: ventilátor", en: "Objects: fan"}}
+- {id: fa-0167, spice: 0, intimacy: 0, text: {hu: "Ételek: tükörtojás", en: "Food: fried egg"}}
+- {id: fa-0168, spice: 0, intimacy: 0, text: {hu: "Ételek: muffin", en: "Food: muffin"}}
+- {id: fa-0169, spice: 0, intimacy: 0, text: {hu: "Ételek: sajtszelet", en: "Food: slice of cheese"}}
+- {id: fa-0170, spice: 0, intimacy: 0, text: {hu: "Ételek: kukoricacső", en: "Food: corn on the cob"}}
+- {id: fa-0171, spice: 0, intimacy: 0, text: {hu: "Ételek: brokkoli", en: "Food: broccoli"}}
+- {id: fa-0172, spice: 0, intimacy: 0, text: {hu: "Ételek: padlizsán", en: "Food: aubergine"}}
+- {id: fa-0173, spice: 0, intimacy: 0, text: {hu: "Ételek: cseresznyepár", en: "Food: cherries"}}
+- {id: fa-0174, spice: 0, intimacy: 0, text: {hu: "Ételek: banánhéj", en: "Food: banana peel"}}
+- {id: fa-0175, spice: 0, intimacy: 0, text: {hu: "Ételek: kókuszdió", en: "Food: coconut"}}
+- {id: fa-0176, spice: 0, intimacy: 0, text: {hu: "Ételek: mézeskalácsfigura", en: "Food: gingerbread man"}}
+- {id: fa-0177, spice: 0, intimacy: 0, text: {hu: "Ételek: nyalóka", en: "Food: lollipop"}}
+- {id: fa-0178, spice: 0, intimacy: 0, text: {hu: "Ételek: csokoládétábla", en: "Food: chocolate bar"}}
+- {id: fa-0179, spice: 0, intimacy: 0, text: {hu: "Konyha: befőttesüveg", en: "Kitchen: jam jar"}}
+- {id: fa-0180, spice: 0, intimacy: 0, text: {hu: "Konyha: sodrófa", en: "Kitchen: rolling pin"}}
+- {id: fa-0181, spice: 0, intimacy: 0, text: {hu: "Konyha: konyhai mérleg", en: "Kitchen: kitchen scales"}}
+- {id: fa-0182, spice: 0, intimacy: 0, text: {hu: "Állatok: mosómedve", en: "Animals: raccoon"}}
+- {id: fa-0183, spice: 0, intimacy: 0, text: {hu: "Állatok: lajhár", en: "Animals: sloth"}}
+- {id: fa-0184, spice: 0, intimacy: 0, text: {hu: "Állatok: hód", en: "Animals: beaver"}}
+- {id: fa-0185, spice: 0, intimacy: 0, text: {hu: "Állatok: kenguru", en: "Animals: kangaroo"}}
+- {id: fa-0186, spice: 0, intimacy: 0, text: {hu: "Állatok: koala", en: "Animals: koala"}}
+- {id: fa-0187, spice: 0, intimacy: 0, text: {hu: "Állatok: strucc", en: "Animals: ostrich"}}
+- {id: fa-0188, spice: 0, intimacy: 0, text: {hu: "Állatok: tukán", en: "Animals: toucan"}}
+- {id: fa-0189, spice: 0, intimacy: 0, text: {hu: "Állatok: bagoly", en: "Animals: owl"}}
+- {id: fa-0190, spice: 0, intimacy: 0, text: {hu: "Állatok: páva", en: "Animals: peacock"}}
+- {id: fa-0191, spice: 0, intimacy: 0, text: {hu: "Állatok: hattyú", en: "Animals: swan"}}
+- {id: fa-0192, spice: 0, intimacy: 0, text: {hu: "Állatok: béka", en: "Animals: frog"}}
+- {id: fa-0193, spice: 0, intimacy: 0, text: {hu: "Állatok: tengeri csillag", en: "Animals: starfish"}}
+- {id: fa-0194, spice: 0, intimacy: 0, text: {hu: "Állatok: csikóhal", en: "Animals: seahorse"}}
+- {id: fa-0195, spice: 0, intimacy: 0, text: {hu: "Állatok: rája", en: "Animals: stingray"}}
+- {id: fa-0196, spice: 0, intimacy: 0, text: {hu: "Állatok: kardhal", en: "Animals: swordfish"}}
+- {id: fa-0197, spice: 0, intimacy: 0, text: {hu: "Állatok: delfin", en: "Animals: dolphin"}}
+- {id: fa-0198, spice: 0, intimacy: 0, text: {hu: "Állatok: hernyó", en: "Animals: caterpillar"}}
+- {id: fa-0199, spice: 0, intimacy: 0, text: {hu: "Állatok: szitakötő", en: "Animals: dragonfly"}}
+- {id: fa-0200, spice: 0, intimacy: 0, text: {hu: "Járművek: rendőrautó", en: "Vehicles: police car"}}
+- {id: fa-0201, spice: 0, intimacy: 0, text: {hu: "Járművek: tűzoltóautó", en: "Vehicles: fire engine"}}
+- {id: fa-0202, spice: 0, intimacy: 0, text: {hu: "Járművek: mentőautó", en: "Vehicles: ambulance"}}
+- {id: fa-0203, spice: 0, intimacy: 0, text: {hu: "Járművek: vonat", en: "Vehicles: train"}}
+- {id: fa-0204, spice: 0, intimacy: 0, text: {hu: "Járművek: villamos", en: "Vehicles: tram"}}
+- {id: fa-0205, spice: 0, intimacy: 0, text: {hu: "Járművek: kenu", en: "Vehicles: canoe"}}
+- {id: fa-0206, spice: 0, intimacy: 0, text: {hu: "Járművek: gumicsónak", en: "Vehicles: inflatable boat"}}
+- {id: fa-0207, spice: 0, intimacy: 0, text: {hu: "Járművek: hószán", en: "Vehicles: sledge"}}
+- {id: fa-0208, spice: 0, intimacy: 0, text: {hu: "Sport: ejtőernyő", en: "Sport: parachute"}}
+- {id: fa-0209, spice: 0, intimacy: 0, text: {hu: "Sport: ugrókötél", en: "Sport: skipping rope"}}
+- {id: fa-0210, spice: 0, intimacy: 0, text: {hu: "Sport: hullahoppkarika", en: "Sport: hula hoop"}}
+- {id: fa-0211, spice: 0, intimacy: 0, text: {hu: "Sport: bowlingbábu", en: "Sport: bowling pin"}}
+- {id: fa-0212, spice: 0, intimacy: 0, text: {hu: "Sport: biliárdasztal", en: "Sport: pool table"}}
+- {id: fa-0213, spice: 0, intimacy: 0, text: {hu: "Sport: trambulin", en: "Sport: trampoline"}}
+- {id: fa-0214, spice: 0, intimacy: 0, text: {hu: "Sport: futballkapu", en: "Sport: football goal"}}
+- {id: fa-0215, spice: 0, intimacy: 0, text: {hu: "Sport: kosárlabdapalánk", en: "Sport: basketball hoop"}}
+- {id: fa-0216, spice: 0, intimacy: 0, text: {hu: "Sport: pingpongütő", en: "Sport: table tennis bat"}}
+- {id: fa-0217, spice: 0, intimacy: 0, text: {hu: "Játszótér: hinta", en: "Playground: swing"}}
+- {id: fa-0218, spice: 0, intimacy: 0, text: {hu: "Játszótér: csúszda", en: "Playground: slide"}}
+- {id: fa-0219, spice: 0, intimacy: 0, text: {hu: "Játszótér: libikóka", en: "Playground: seesaw"}}
+- {id: fa-0220, spice: 0, intimacy: 0, text: {hu: "Játszótér: ugróiskola", en: "Playground: hopscotch"}}
+- {id: fa-0221, spice: 0, intimacy: 0, text: {hu: "Játékok: dobókocka", en: "Toys: dice"}}
+- {id: fa-0222, spice: 0, intimacy: 0, text: {hu: "Játékok: kártyavár", en: "Toys: house of cards"}}
+- {id: fa-0223, spice: 0, intimacy: 0, text: {hu: "Játékok: jojó", en: "Toys: yo-yo"}}
+- {id: fa-0224, spice: 0, intimacy: 0, text: {hu: "Játékok: pörgettyű", en: "Toys: spinning top"}}
+- {id: fa-0225, spice: 0, intimacy: 0, text: {hu: "Vidámpark: óriáskerék", en: "Fairground: Ferris wheel"}}
+- {id: fa-0226, spice: 0, intimacy: 0, text: {hu: "Sport: céltábla", en: "Sport: target"}}
+- {id: fa-0227, spice: 0, intimacy: 0, text: {hu: "Ünnep: léggömbcsokor", en: "Celebration: bunch of balloons"}}
+- {id: fa-0228, spice: 0, intimacy: 0, text: {hu: "Ünnep: ajándékdoboz", en: "Celebration: present"}}
+- {id: fa-0229, spice: 0, intimacy: 0, text: {hu: "Mese: varázskalap", en: "Fairy tale: magic hat"}}
+- {id: fa-0230, spice: 0, intimacy: 0, text: {hu: "Cirkusz: bohócorr", en: "Circus: clown nose"}}
+- {id: fa-0231, spice: 0, intimacy: 0, text: {hu: "Konyha: teáskanna", en: "Kitchen: teapot"}}
+- {id: fa-0232, spice: 0, intimacy: 0, text: {hu: "Strand: strandlabda", en: "Beach: beach ball"}}
+- {id: fa-0233, spice: 0, intimacy: 0, text: {hu: "Strand: úszógumi", en: "Beach: swim ring"}}
+- {id: fa-0234, spice: 0, intimacy: 0, text: {hu: "Strand: strandpapucs", en: "Beach: flip-flop"}}
+- {id: fa-0235, spice: 0, intimacy: 0, text: {hu: "Strand: hűtőtáska", en: "Beach: cool bag"}}
+- {id: fa-0236, spice: 0, intimacy: 0, text: {hu: "Strand: piknikkosár", en: "Beach: picnic basket"}}
+- {id: fa-0237, spice: 0, intimacy: 0, text: {hu: "Ruha: kilyukadt zokni", en: "Clothes: holey sock"}}
+- {id: fa-0238, spice: 0, intimacy: 0, text: {hu: "Tárgyak: bögre", en: "Objects: mug"}}
+- {id: fa-0239, spice: 0, intimacy: 0, text: {hu: "Ételek: kakaó", en: "Food: cocoa"}}
+- {id: fa-0240, spice: 0, intimacy: 0, text: {hu: "Állatok: madárfészek", en: "Animals: bird's nest"}}
+- {id: fa-0241, spice: 0, intimacy: 0, text: {hu: "Állatok: méhkas", en: "Animals: beehive"}}
+- {id: fa-0242, spice: 0, intimacy: 0, text: {hu: "Állatok: méhecske", en: "Animals: bee"}}
+- {id: fa-0243, spice: 0, intimacy: 0, text: {hu: "Állatok: róka", en: "Animals: fox"}}
+- {id: fa-0244, spice: 0, intimacy: 0, text: {hu: "Állatok: vidra", en: "Animals: otter"}}
+- {id: fa-0245, spice: 0, intimacy: 0, text: {hu: "Állatok: fóka", en: "Animals: seal"}}
+- {id: fa-0246, spice: 0, intimacy: 0, text: {hu: "Állatok: macska", en: "Animals: cat"}}
+- {id: fa-0247, spice: 0, intimacy: 0, text: {hu: "Játékok: papírrepülő", en: "Toys: paper plane"}}
+- {id: fa-0248, spice: 1, intimacy: 1, text: {hu: "Ruha: fordított póló", en: "Clothes: inside-out T-shirt"}}
+- {id: fa-0249, spice: 1, intimacy: 1, text: {hu: "Ruha: két különböző zokni", en: "Clothes: odd socks"}}
+- {id: fa-0250, spice: 1, intimacy: 1, text: {hu: "Tárgyak: árcédula", en: "Objects: price tag"}}
+- {id: fa-0251, spice: 1, intimacy: 1, text: {hu: "Tárgyak: beragadt cipzár", en: "Objects: stuck zip"}}
+- {id: fa-0252, spice: 1, intimacy: 1, text: {hu: "Ünnep: eldőlt torta", en: "Celebration: toppled cake"}}
+- {id: fa-0253, spice: 1, intimacy: 1, text: {hu: "Tárgyak: pizzásdoboz", en: "Objects: pizza boxes"}}
+- {id: fa-0254, spice: 1, intimacy: 1, text: {hu: "Tárgyak: szennyeskosár", en: "Objects: laundry basket"}}
+- {id: fa-0255, spice: 1, intimacy: 1, text: {hu: "Tárgyak: mosatlan", en: "Objects: pile of dishes"}}
+- {id: fa-0256, spice: 1, intimacy: 1, text: {hu: "Tárgyak: távirányító", en: "Objects: remote control"}}
+- {id: fa-0257, spice: 1, intimacy: 1, text: {hu: "Tárgyak: bevásárlókosár", en: "Objects: shopping basket"}}
+- {id: fa-0258, spice: 1, intimacy: 1, text: {hu: "Tárgyak: papírszatyor", en: "Objects: paper bag"}}
+- {id: fa-0259, spice: 1, intimacy: 1, text: {hu: "Tárgyak: kulcs a zárban", en: "Objects: key in a lock"}}
+- {id: fa-0260, spice: 2, intimacy: 1, text: {hu: "Tárgyak: felszólító levél", en: "Objects: reminder letter"}}
+- {id: fa-0261, spice: 2, intimacy: 1, text: {hu: "Tárgyak: naptár", en: "Objects: calendar"}}
+- {id: fa-0262, spice: 2, intimacy: 1, text: {hu: "Tárgyak: bankkártya", en: "Objects: bank card"}}
+- {id: fa-0263, spice: 2, intimacy: 1, text: {hu: "Tárgyak: aprópénz", en: "Objects: coins"}}
+- {id: fa-0264, spice: 2, intimacy: 1, text: {hu: "Tárgyak: repedt telefon", en: "Objects: cracked phone screen"}}
+- {id: fa-0265, spice: 2, intimacy: 1, text: {hu: "Tárgyak: tejesdoboz", en: "Objects: carton of milk"}}
+- {id: fa-0266, spice: 2, intimacy: 1, text: {hu: "Tárgyak: névjegykártya", en: "Objects: business card"}}
+- {id: fa-0267, spice: 3, intimacy: 1, text: {hu: "Ruha: alsónadrág", en: "Clothes: underpants"}}
+- {id: fa-0268, spice: 3, intimacy: 1, text: {hu: "Tárgyak: törölköző", en: "Objects: towel"}}
+- {id: fa-0269, spice: 0, intimacy: 0, text: {hu: "Állatok: kiscica", en: "Animals: kitten"}}
+- {id: fa-0270, spice: 0, intimacy: 0, text: {hu: "Állatok: kutya", en: "Animals: dog"}}
+- {id: fa-0271, spice: 0, intimacy: 0, text: {hu: "Állatok: nyúl", en: "Animals: rabbit"}}
+- {id: fa-0272, spice: 0, intimacy: 0, text: {hu: "Természet: pitypang", en: "Nature: dandelion"}}
+- {id: fa-0273, spice: 0, intimacy: 0, text: {hu: "Játékok: szélkerék", en: "Toys: pinwheel"}}
+- {id: fa-0274, spice: 0, intimacy: 0, text: {hu: "Természet: esőcsepp", en: "Nature: raindrop"}}
+- {id: fa-0275, spice: 0, intimacy: 0, text: {hu: "Természet: falevélkupac", en: "Nature: pile of leaves"}}
+- {id: fa-0276, spice: 0, intimacy: 0, text: {hu: "Természet: jégvirág", en: "Nature: frost"}}
+- {id: fa-0277, spice: 0, intimacy: 0, text: {hu: "Konyha: villa", en: "Kitchen: fork"}}
+- {id: fa-0278, spice: 0, intimacy: 0, text: {hu: "Konyha: teafilter", en: "Kitchen: teabag"}}
+- {id: fa-0279, spice: 0, intimacy: 0, text: {hu: "Tárgyak: tolltartó", en: "Objects: pencil case"}}
+- {id: fa-0280, spice: 0, intimacy: 0, text: {hu: "Tárgyak: radír", en: "Objects: rubber"}}
+- {id: fa-0281, spice: 0, intimacy: 0, text: {hu: "Ruha: kötény", en: "Clothes: apron"}}
+- {id: fa-0282, spice: 0, intimacy: 0, text: {hu: "Ünnep: papírszív", en: "Celebration: paper heart"}}
+- {id: fa-0283, spice: 0, intimacy: 0, text: {hu: "Tárgyak: képeslap", en: "Objects: postcard"}}
+- {id: fa-0284, spice: 0, intimacy: 0, text: {hu: "Tárgyak: meghívó", en: "Objects: invitation"}}
+- {id: fa-0285, spice: 0, intimacy: 0, text: {hu: "Tárgyak: uzsonnásdoboz", en: "Objects: lunch box"}}
+- {id: fa-0286, spice: 0, intimacy: 0, text: {hu: "Állatok: kiskutya", en: "Animals: puppy"}}
+- {id: fa-0287, spice: 0, intimacy: 0, text: {hu: "Játékok: papírhajó", en: "Toys: paper boat"}}
+- {id: fa-0288, spice: 0, intimacy: 0, text: {hu: "Tél: szánkó", en: "Winter: sledge"}}
+- {id: fa-0289, spice: 0, intimacy: 0, text: {hu: "Állatok: madár", en: "Animals: bird"}}
+- {id: fa-0290, spice: 0, intimacy: 0, text: {hu: "Ruha: kötött sapka", en: "Clothes: bobble hat"}}
+- {id: fa-0291, spice: 0, intimacy: 0, text: {hu: "Tél: hópehely", en: "Winter: snowflake"}}
+- {id: fa-0292, spice: 1, intimacy: 1, text: {hu: "Tárgyak: napszemüveg", en: "Objects: sunglasses"}}
+- {id: fa-0293, spice: 1, intimacy: 1, text: {hu: "Tárgyak: fésű", en: "Objects: comb"}}
+- {id: fa-0294, spice: 1, intimacy: 1, text: {hu: "Tárgyak: telefon", en: "Objects: phone"}}
+- {id: fa-0295, spice: 1, intimacy: 1, text: {hu: "Tárgyak: szatyor", en: "Objects: shopping bag"}}
+- {id: fa-0296, spice: 1, intimacy: 1, text: {hu: "Konyha: fakanál", en: "Kitchen: wooden spoon"}}
+- {id: fa-0297, spice: 1, intimacy: 1, text: {hu: "Ünnep: gyertya", en: "Celebration: birthday candle"}}
+- {id: fa-0298, spice: 1, intimacy: 1, text: {hu: "Tárgyak: rágógumi", en: "Objects: chewing gum"}}
+- {id: fa-0299, spice: 1, intimacy: 1, text: {hu: "Ruha: papucs", en: "Clothes: slipper"}}
+- {id: fa-0300, spice: 1, intimacy: 1, text: {hu: "Ruha: cipő", en: "Clothes: shoe"}}
+- {id: fa-0301, spice: 2, intimacy: 1, text: {hu: "Tárgyak: pénztárca", en: "Objects: wallet"}}
+- {id: fa-0302, spice: 2, intimacy: 1, text: {hu: "Járművek: lerobbant autó", en: "Vehicles: broken-down car"}}
+- {id: fa-0303, spice: 2, intimacy: 1, text: {hu: "Tárgyak: defektes kerék", en: "Objects: flat tyre"}}
+- {id: fa-0304, spice: 2, intimacy: 1, text: {hu: "Ételek: penészes kenyér", en: "Food: mouldy bread"}}
+- {id: fa-0305, spice: 2, intimacy: 1, text: {hu: "Tárgyak: matrac", en: "Objects: mattress"}}
+- {id: fa-0306, spice: 2, intimacy: 1, text: {hu: "Tárgyak: jelszó", en: "Objects: password"}}
+- {id: fa-0307, spice: 3, intimacy: 1, text: {hu: "Tárgyak: vécépumpa", en: "Objects: plunger"}}
+- {id: fa-0308, spice: 3, intimacy: 1, text: {hu: "Tárgyak: hányózacskó", en: "Objects: sick bag"}}
+- {id: fa-0309, spice: 3, intimacy: 1, text: {hu: "Tárgyak: műfogsor", en: "Objects: dentures"}}
+- {id: fa-0310, spice: 3, intimacy: 1, text: {hu: "Tárgyak: borosüveg", en: "Objects: wine bottle"}}
+- {id: fa-0311, spice: 3, intimacy: 1, text: {hu: "Tárgyak: malacpersely", en: "Objects: piggy bank"}}
+- {id: fa-0312, spice: 3, intimacy: 1, text: {hu: "Játékok: póker", en: "Games: poker"}}
+- {id: fa-0313, spice: 3, intimacy: 1, text: {hu: "Ruha: melltartó", en: "Clothes: bra"}}
+- {id: fa-0314, spice: 3, intimacy: 1, text: {hu: "Ruha: fürdőruha", en: "Clothes: swimsuit"}}
+- {id: fa-0315, spice: 3, intimacy: 1, text: {hu: "Fürdőszoba: fogkefe", en: "Bathroom: toothbrush"}}
+- {id: fa-0316, spice: 3, intimacy: 1, text: {hu: "Fürdőszoba: törölköző", en: "Bathroom: towel"}}
+- {id: fa-0317, spice: 3, intimacy: 1, text: {hu: "Fürdőszoba: zuhanyfüggöny", en: "Bathroom: shower curtain"}}
+- {id: fa-0318, spice: 3, intimacy: 1, text: {hu: "Fürdőszoba: borotva", en: "Bathroom: razor"}}
+- {id: fa-0319, spice: 3, intimacy: 1, text: {hu: "Ágy: párna", en: "Bed: pillow"}}
+- {id: fa-0320, spice: 3, intimacy: 1, text: {hu: "Ágy: takaró", en: "Bed: blanket"}}
+- {id: fa-0321, spice: 3, intimacy: 1, text: {hu: "Ágy: horkolás", en: "Bed: snoring"}}
+- {id: fa-0322, spice: 3, intimacy: 1, text: {hu: "Buli: kupak", en: "Party: bottle cap"}}
+- {id: fa-0323, spice: 3, intimacy: 1, text: {hu: "Buli: korsó", en: "Party: beer mug"}}
+- {id: fa-0324, spice: 3, intimacy: 1, text: {hu: "Buli: pálinkás pohár", en: "Party: schnapps glass"}}
+- {id: fa-0325, spice: 3, intimacy: 1, text: {hu: "Buli: konfetti", en: "Party: confetti"}}
+- {id: fa-0326, spice: 3, intimacy: 1, text: {hu: "Buli: szalagos fej", en: "Party: headband"}}
+- {id: fa-0327, spice: 3, intimacy: 1, text: {hu: "Buli: karaoke mikrofon", en: "Party: karaoke mic"}}
+- {id: fa-0328, spice: 3, intimacy: 1, text: {hu: "Randi: csokor", en: "Date: bouquet"}}
+- {id: fa-0329, spice: 3, intimacy: 1, text: {hu: "Randi: gyertya", en: "Date: candle"}}
+- {id: fa-0330, spice: 3, intimacy: 1, text: {hu: "Randi: puszi", en: "Date: kiss on the cheek"}}
+- {id: fa-0331, spice: 3, intimacy: 1, text: {hu: "Randi: szerelmes levél", en: "Date: love letter"}}
+- {id: fa-0332, spice: 3, intimacy: 1, text: {hu: "Randi: gyűrű", en: "Date: ring"}}
+- {id: fa-0333, spice: 3, intimacy: 1, text: {hu: "Randi: szív alakú doboz", en: "Date: heart-shaped box"}}
+- {id: fa-0334, spice: 3, intimacy: 1, text: {hu: "Randi: pezsgős pohár", en: "Date: champagne glass"}}
+- {id: fa-0335, spice: 3, intimacy: 1, text: {hu: "Másnap: aszpirin", en: "Morning after: aspirin"}}
+- {id: fa-0336, spice: 3, intimacy: 1, text: {hu: "Másnap: napszemüveg", en: "Morning after: sunglasses"}}
+- {id: fa-0337, spice: 3, intimacy: 1, text: {hu: "Másnap: kávé", en: "Morning after: coffee"}}
+- {id: fa-0338, spice: 3, intimacy: 1, text: {hu: "Munkahely: kivetítő", en: "Work: projector"}}
+- {id: fa-0339, spice: 3, intimacy: 1, text: {hu: "Munkahely: névtábla", en: "Work: name badge"}}
+- {id: fa-0340, spice: 3, intimacy: 1, text: {hu: "Munkahely: nyakkendő", en: "Work: tie"}}
+- {id: fa-0341, spice: 2, intimacy: 1, text: {hu: "Konyha: lejárt tej", en: "Kitchen: expired milk"}}
+- {id: fa-0342, spice: 2, intimacy: 1, text: {hu: "Konyha: penészes kenyér", en: "Kitchen: mouldy bread"}}
+- {id: fa-0343, spice: 2, intimacy: 1, text: {hu: "Háztartás: porszívó", en: "Home: vacuum cleaner"}}
+- {id: fa-0344, spice: 2, intimacy: 1, text: {hu: "Szoba: rendetlen ruhák", en: "Room: pile of clothes"}}
+- {id: fa-0345, spice: 2, intimacy: 1, text: {hu: "Szoba: kidobott pizzásdoboz", en: "Room: old pizza box"}}
+- {id: fa-0346, spice: 2, intimacy: 1, text: {hu: "Pénz: pénztárca", en: "Money: wallet"}}
+- {id: fa-0347, spice: 2, intimacy: 1, text: {hu: "Pénz: számla", en: "Money: bill"}}
+- {id: fa-0348, spice: 2, intimacy: 1, text: {hu: "Pénz: bankkártya", en: "Money: bank card"}}
+- {id: fa-0349, spice: 2, intimacy: 1, text: {hu: "Pénz: malacpersely", en: "Money: piggy bank"}}
+- {id: fa-0350, spice: 2, intimacy: 1, text: {hu: "Telefon: töltő", en: "Phone: charger"}}
+- {id: fa-0351, spice: 2, intimacy: 1, text: {hu: "Telefon: törött kijelző", en: "Phone: cracked screen"}}
+- {id: fa-0352, spice: 2, intimacy: 1, text: {hu: "Utazás: elveszett bőrönd", en: "Travel: lost suitcase"}}
+- {id: fa-0353, spice: 2, intimacy: 1, text: {hu: "Utazás: jegyellenőr", en: "Travel: ticket inspector"}}
+- {id: fa-0354, spice: 2, intimacy: 1, text: {hu: "Orvos: fecskendő", en: "Doctor: syringe"}}
+- {id: fa-0355, spice: 2, intimacy: 1, text: {hu: "Orvos: hőmérő", en: "Doctor: thermometer"}}
+- {id: fa-0356, spice: 2, intimacy: 1, text: {hu: "Szerepek: bohóc", en: "Roles: clown"}}
+- {id: fa-0357, spice: 2, intimacy: 1, text: {hu: "Szerepek: szellem", en: "Roles: ghost"}}
+- {id: fa-0358, spice: 2, intimacy: 1, text: {hu: "Szerepek: szuperhős", en: "Roles: superhero"}}
+- {id: fa-0359, spice: 1, intimacy: 1, text: {hu: "Étterem: számla", en: "Restaurant: bill"}}
+- {id: fa-0360, spice: 1, intimacy: 1, text: {hu: "Étterem: étlap", en: "Restaurant: menu"}}
+- {id: fa-0361, spice: 1, intimacy: 1, text: {hu: "Étterem: pincér", en: "Restaurant: waiter"}}
+- {id: fa-0362, spice: 1, intimacy: 1, text: {hu: "Fodrász: olló", en: "Hairdresser: scissors"}}
+- {id: fa-0363, spice: 1, intimacy: 1, text: {hu: "Fodrász: hajszárító", en: "Hairdresser: hair dryer"}}
+- {id: fa-0364, spice: 1, intimacy: 1, text: {hu: "Strand: napernyő", en: "Beach: parasol"}}
+- {id: fa-0365, spice: 1, intimacy: 1, text: {hu: "Strand: gumimatrac", en: "Beach: air mattress"}}
+- {id: fa-0366, spice: 1, intimacy: 1, text: {hu: "Reggel: ébresztőóra", en: "Morning: alarm clock"}}
+- {id: fa-0367, spice: 1, intimacy: 1, text: {hu: "Reggel: kávéfőző", en: "Morning: coffee maker"}}
+- {id: fa-0368, spice: 1, intimacy: 1, text: {hu: "Kert: slag", en: "Garden: hose"}}
+- {id: fa-0369, spice: 1, intimacy: 1, text: {hu: "Kert: kerti törpe", en: "Garden: garden gnome"}}
+- {id: fa-0370, spice: 1, intimacy: 1, text: {hu: "Iroda: nyomtató", en: "Office: printer"}}
+- {id: fa-0371, spice: 1, intimacy: 1, text: {hu: "Iroda: tűzőgép", en: "Office: stapler"}}

@@ -36,3 +36,349 @@
 - {id: cat-0036, spice: 0, intimacy: 0, text: {hu: "Dolgok egy sátorban", en: "Things in a tent"}}
 - {id: cat-0037, spice: 0, intimacy: 0, text: {hu: "Hideg dolgok", en: "Cold things"}}
 - {id: cat-0038, spice: 0, intimacy: 0, text: {hu: "Szavak, amiket egy edző kiabál", en: "Things a coach shouts"}}
+- {id: cat-0039, spice: 0, intimacy: 0, text: {hu: "Palacsintatöltelékek", en: "Pancake fillings"}}
+- {id: cat-0040, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket szendvicsbe tehetsz", en: "Things you can put in a sandwich"}}
+- {id: cat-0041, spice: 0, intimacy: 0, text: {hu: "Levesek", en: "Soups"}}
+- {id: cat-0042, spice: 0, intimacy: 0, text: {hu: "Tésztaszószok", en: "Pasta sauces"}}
+- {id: cat-0043, spice: 0, intimacy: 0, text: {hu: "Saláta-összetevők", en: "Salad ingredients"}}
+- {id: cat-0044, spice: 0, intimacy: 0, text: {hu: "Reggeli ételek", en: "Breakfast foods"}}
+- {id: cat-0045, spice: 0, intimacy: 0, text: {hu: "Utcai ételek", en: "Street foods"}}
+- {id: cat-0046, spice: 0, intimacy: 0, text: {hu: "Ételek, amiket kézzel eszel", en: "Foods you eat with your hands"}}
+- {id: cat-0047, spice: 0, intimacy: 0, text: {hu: "Ételek, amiket pálcikával eszel", en: "Foods you eat with chopsticks"}}
+- {id: cat-0048, spice: 0, intimacy: 0, text: {hu: "Kerek ételek", en: "Round foods"}}
+- {id: cat-0049, spice: 0, intimacy: 0, text: {hu: "Csípős ételek", en: "Foods that can be spicy"}}
+- {id: cat-0050, spice: 0, intimacy: 0, text: {hu: "Ételek, amikből könnyű túl sokat főzni", en: "Foods that are easy to overcook in quantity"}}
+- {id: cat-0051, spice: 0, intimacy: 0, text: {hu: "Hideg italok", en: "Drinks served cold"}}
+- {id: cat-0052, spice: 0, intimacy: 0, text: {hu: "Koktélok", en: "Cocktails"}}
+- {id: cat-0053, spice: 0, intimacy: 0, text: {hu: "Gyümölcsök turmixhoz", en: "Fruits for smoothies"}}
+- {id: cat-0054, spice: 0, intimacy: 0, text: {hu: "Magvak és diófélék", en: "Edible seeds and nuts"}}
+- {id: cat-0055, spice: 0, intimacy: 0, text: {hu: "Erős illatú ételek", en: "Strong-smelling foods"}}
+- {id: cat-0056, spice: 0, intimacy: 0, text: {hu: "Állatok, amik tojást raknak", en: "Animals that lay eggs"}}
+- {id: cat-0057, spice: 0, intimacy: 0, text: {hu: "Állatok, amik tudnak úszni", en: "Animals that can swim"}}
+- {id: cat-0058, spice: 0, intimacy: 0, text: {hu: "Hosszú farkú állatok", en: "Animals with long tails"}}
+- {id: cat-0059, spice: 0, intimacy: 0, text: {hu: "Állatok az állatkertben", en: "Animals you see at the zoo"}}
+- {id: cat-0060, spice: 0, intimacy: 0, text: {hu: "Dolgok a vízparton", en: "Things you find by the water"}}
+- {id: cat-0061, spice: 0, intimacy: 0, text: {hu: "Dolgok az éjszakai égen", en: "Things in the night sky"}}
+- {id: cat-0062, spice: 0, intimacy: 0, text: {hu: "Időjárási jelenségek", en: "Weather phenomena"}}
+- {id: cat-0063, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket elfúj a szél", en: "Things the wind can blow away"}}
+- {id: cat-0064, spice: 0, intimacy: 0, text: {hu: "Konyhai eszközök", en: "Kitchen tools"}}
+- {id: cat-0065, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket a hűtőben tartasz", en: "Things you keep in the fridge"}}
+- {id: cat-0066, spice: 0, intimacy: 0, text: {hu: "Dolgok egy fürdőszobában", en: "Things in a bathroom"}}
+- {id: cat-0067, spice: 0, intimacy: 0, text: {hu: "Dolgok az ágy alatt", en: "Things under the bed"}}
+- {id: cat-0068, spice: 0, intimacy: 0, text: {hu: "Dolgok a kanapé párnái között", en: "Things between the sofa cushions"}}
+- {id: cat-0069, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket konnektorba dugsz", en: "Things you plug into a socket"}}
+- {id: cat-0070, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiknek fedele van", en: "Things with a lid"}}
+- {id: cat-0071, spice: 0, intimacy: 0, text: {hu: "Elemmel működő dolgok", en: "Battery-powered things"}}
+- {id: cat-0072, spice: 0, intimacy: 0, text: {hu: "Dolgok, amik könnyen eltörnek", en: "Things that break easily"}}
+- {id: cat-0073, spice: 0, intimacy: 0, text: {hu: "Dolgok, amik világítanak", en: "Things that light up"}}
+- {id: cat-0074, spice: 0, intimacy: 0, text: {hu: "Dolgok, amik idegesítő hangot adnak", en: "Things that make annoying noises"}}
+- {id: cat-0075, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket kölcsönkérünk", en: "Things we borrow"}}
+- {id: cat-0076, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket indulás előtt keresünk", en: "Things we look for before leaving"}}
+- {id: cat-0077, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket elfelejtünk becsomagolni", en: "Things we forget to pack"}}
+- {id: cat-0078, spice: 0, intimacy: 0, text: {hu: "Dolgok egy táskában", en: "Things in a bag"}}
+- {id: cat-0079, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket a zsebedben felejtesz", en: "Things you forget in your pocket"}}
+- {id: cat-0080, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket utazásra viszel", en: "Things you take on a trip"}}
+- {id: cat-0081, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket strandra viszel", en: "Things you take to the beach"}}
+- {id: cat-0082, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket piknikre viszel", en: "Things you take on a picnic"}}
+- {id: cat-0083, spice: 0, intimacy: 0, text: {hu: "Dolgok, amik elázhatnak az esőben", en: "Things that get ruined in the rain"}}
+- {id: cat-0084, spice: 0, intimacy: 0, text: {hu: "Zsebes ruhadarabok", en: "Clothes with pockets"}}
+- {id: cat-0085, spice: 0, intimacy: 0, text: {hu: "Ruhadarabok egy esküvőre", en: "Clothes for a wedding"}}
+- {id: cat-0086, spice: 0, intimacy: 0, text: {hu: "Jelmezek egy beöltözős bulira", en: "Costumes for a fancy-dress party"}}
+- {id: cat-0087, spice: 0, intimacy: 0, text: {hu: "Ajándékok, amik elférnek egy cipősdobozban", en: "Gifts that fit in a shoebox"}}
+- {id: cat-0088, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket ajándékba csomagolsz", en: "Things you can gift-wrap"}}
+- {id: cat-0089, spice: 0, intimacy: 0, text: {hu: "Születésnapi buli kellékei", en: "Birthday party supplies"}}
+- {id: cat-0090, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket feldíszítesz", en: "Things you can decorate"}}
+- {id: cat-0091, spice: 0, intimacy: 0, text: {hu: "Kártyajátékok", en: "Card games"}}
+- {id: cat-0092, spice: 0, intimacy: 0, text: {hu: "Labdás sportok", en: "Sports with a ball"}}
+- {id: cat-0093, spice: 0, intimacy: 0, text: {hu: "Vízi sportok", en: "Water sports"}}
+- {id: cat-0094, spice: 0, intimacy: 0, text: {hu: "Hobbik otthonra", en: "Hobbies you can do at home"}}
+- {id: cat-0095, spice: 0, intimacy: 0, text: {hu: "Hangszerek", en: "Musical instruments"}}
+- {id: cat-0096, spice: 0, intimacy: 0, text: {hu: "Filmműfajok", en: "Film genres"}}
+- {id: cat-0097, spice: 0, intimacy: 0, text: {hu: "Mesebeli lények", en: "Fairy-tale creatures"}}
+- {id: cat-0098, spice: 0, intimacy: 0, text: {hu: "Szuperképességek", en: "Superpowers"}}
+- {id: cat-0099, spice: 0, intimacy: 0, text: {hu: "Híres kitalált nyomozók", en: "Famous fictional detectives"}}
+- {id: cat-0100, spice: 0, intimacy: 0, text: {hu: "Dolgok egy kalózmesében", en: "Things in a pirate story"}}
+- {id: cat-0101, spice: 0, intimacy: 0, text: {hu: "Dolgok egy űrhajón", en: "Things on a spaceship"}}
+- {id: cat-0102, spice: 0, intimacy: 0, text: {hu: "Helyek, ahol sorban állsz", en: "Places where you queue"}}
+- {id: cat-0103, spice: 0, intimacy: 0, text: {hu: "Helyek, ahol suttogni szokás", en: "Places where you whisper"}}
+- {id: cat-0104, spice: 0, intimacy: 0, text: {hu: "Helyek, ahová nem illik elkésni", en: "Places you shouldn't be late for"}}
+- {id: cat-0105, spice: 0, intimacy: 0, text: {hu: "Helyek egy első randira", en: "Places for a first date"}}
+- {id: cat-0106, spice: 0, intimacy: 0, text: {hu: "Helyek, ahol összefuthatsz egy ismerőssel", en: "Places where you might bump into an acquaintance"}}
+- {id: cat-0107, spice: 0, intimacy: 0, text: {hu: "Egyenruhás foglalkozások", en: "Jobs with a uniform"}}
+- {id: cat-0108, spice: 0, intimacy: 0, text: {hu: "Sokat beszélős foglalkozások", en: "Jobs with lots of talking"}}
+- {id: cat-0109, spice: 0, intimacy: 0, text: {hu: "Közlekedési eszközök", en: "Means of transport"}}
+- {id: cat-0110, spice: 0, intimacy: 0, text: {hu: "Dolgok, amik késést okoznak", en: "Things that cause delays"}}
+- {id: cat-0111, spice: 0, intimacy: 0, text: {hu: "Okok, amiért taxit hívsz", en: "Reasons to take a taxi"}}
+- {id: cat-0112, spice: 0, intimacy: 0, text: {hu: "Okok, amiért lemondasz egy programot", en: "Reasons to cancel plans"}}
+- {id: cat-0113, spice: 0, intimacy: 0, text: {hu: "Kifogások egy meghívás elutasítására", en: "Excuses for turning down an invitation"}}
+- {id: cat-0114, spice: 0, intimacy: 0, text: {hu: "Mondatok egy rossz randin", en: "Things you hear on a bad date"}}
+- {id: cat-0115, spice: 1, intimacy: 1, text: {hu: "Jelek, hogy valaki flörtöl", en: "Signs someone is flirting"}}
+- {id: cat-0116, spice: 1, intimacy: 1, text: {hu: "Bókok egy első randira", en: "Compliments for a first date"}}
+- {id: cat-0117, spice: 1, intimacy: 1, text: {hu: "Helyek egy csókhoz", en: "Places to kiss"}}
+- {id: cat-0118, spice: 1, intimacy: 1, text: {hu: "Dolgok, amik kínossá tesznek egy első csókot", en: "Things that make a first kiss awkward"}}
+- {id: cat-0119, spice: 2, intimacy: 1, text: {hu: "Dolgok, amik az exedre emlékeztetnek", en: "Things that remind you of an ex"}}
+- {id: cat-0120, spice: 1, intimacy: 1, text: {hu: "Hobbik egy társkereső profilban", en: "Hobbies on a dating profile"}}
+- {id: cat-0121, spice: 1, intimacy: 1, text: {hu: "Okok, amiért jobbra húzol", en: "Reasons to swipe right"}}
+- {id: cat-0122, spice: 1, intimacy: 1, text: {hu: "Módok, hogy meglepd a párodat", en: "Ways to surprise your partner"}}
+- {id: cat-0123, spice: 1, intimacy: 1, text: {hu: "Dolgok, amik romantikus hangulatot teremtenek", en: "Things that set a romantic mood"}}
+- {id: cat-0124, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket elront az automatikus javítás", en: "Things autocorrect ruins"}}
+- {id: cat-0125, spice: 0, intimacy: 0, text: {hu: "Üzenetek, amiket rossz embernek küldesz", en: "Messages sent to the wrong person"}}
+- {id: cat-0126, spice: 0, intimacy: 0, text: {hu: "Okok, amiért lenémítod a telefonod", en: "Reasons to mute your phone"}}
+- {id: cat-0127, spice: 0, intimacy: 0, text: {hu: "Dolgok, amikről túl sok fotót készítünk", en: "Things we take too many photos of"}}
+- {id: cat-0128, spice: 0, intimacy: 0, text: {hu: "Értesítések, amik felébresztenek", en: "Notifications that wake you up"}}
+- {id: cat-0129, spice: 0, intimacy: 0, text: {hu: "Mondatok egy videóhívásban", en: "Things said on video calls"}}
+- {id: cat-0130, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket egy buli végén összeszedsz", en: "Things to pick up after a party"}}
+- {id: cat-0131, spice: 0, intimacy: 0, text: {hu: "Ételek sajttal", en: "Foods you can put cheese in"}}
+- {id: cat-0132, spice: 0, intimacy: 0, text: {hu: "Sütőben készült ételek", en: "Foods made in the oven"}}
+- {id: cat-0133, spice: 0, intimacy: 0, text: {hu: "Ételek nyárson", en: "Foods you can put on a skewer"}}
+- {id: cat-0134, spice: 0, intimacy: 0, text: {hu: "Ételek mártogatóssal", en: "Foods that go with a dip"}}
+- {id: cat-0135, spice: 0, intimacy: 0, text: {hu: "Ételek egy szülinapra", en: "Foods for a birthday party"}}
+- {id: cat-0136, spice: 0, intimacy: 0, text: {hu: "Ropogós ételek", en: "Crispy foods"}}
+- {id: cat-0137, spice: 0, intimacy: 0, text: {hu: "Ételek, amiket hidegen is megeszel", en: "Foods you can eat cold"}}
+- {id: cat-0138, spice: 0, intimacy: 0, text: {hu: "Tojásos ételek", en: "Foods with eggs"}}
+- {id: cat-0139, spice: 0, intimacy: 0, text: {hu: "Ételek, amiket kanállal eszel", en: "Foods you eat with a spoon"}}
+- {id: cat-0140, spice: 0, intimacy: 0, text: {hu: "Ételek, amik összekenik a ruhát", en: "Foods that stain clothes"}}
+- {id: cat-0141, spice: 0, intimacy: 0, text: {hu: "Sütemények", en: "Cakes and pastries"}}
+- {id: cat-0142, spice: 0, intimacy: 0, text: {hu: "Kenyérfélék", en: "Types of bread"}}
+- {id: cat-0143, spice: 0, intimacy: 0, text: {hu: "Magvas gyümölcsök", en: "Fruits with seeds"}}
+- {id: cat-0144, spice: 0, intimacy: 0, text: {hu: "Zöldségek, amiket nyersen is megeszel", en: "Vegetables you can eat raw"}}
+- {id: cat-0145, spice: 0, intimacy: 0, text: {hu: "Gombóc alakú ételek", en: "Dumpling-shaped foods"}}
+- {id: cat-0146, spice: 0, intimacy: 0, text: {hu: "Zabkása feltétek", en: "Porridge toppings"}}
+- {id: cat-0147, spice: 0, intimacy: 0, text: {hu: "Házi limonádé hozzávalói", en: "Ingredients for homemade lemonade"}}
+- {id: cat-0148, spice: 0, intimacy: 0, text: {hu: "Ételek, amikhez illik a citrom", en: "Foods that go well with lemon"}}
+- {id: cat-0149, spice: 0, intimacy: 0, text: {hu: "Konzervben kapható ételek", en: "Foods sold in cans"}}
+- {id: cat-0150, spice: 0, intimacy: 0, text: {hu: "Ételek édesen és sósan", en: "Foods with sweet and savoury versions"}}
+- {id: cat-0151, spice: 0, intimacy: 0, text: {hu: "Csíkos állatok", en: "Striped animals"}}
+- {id: cat-0152, spice: 0, intimacy: 0, text: {hu: "Éjszakai állatok", en: "Nocturnal animals"}}
+- {id: cat-0153, spice: 0, intimacy: 0, text: {hu: "Föld alatt élő állatok", en: "Animals that live underground"}}
+- {id: cat-0154, spice: 0, intimacy: 0, text: {hu: "Páncélos állatok", en: "Animals with a shell or armour"}}
+- {id: cat-0155, spice: 0, intimacy: 0, text: {hu: "Állatok, amik fára másznak", en: "Animals that climb trees"}}
+- {id: cat-0156, spice: 0, intimacy: 0, text: {hu: "Rovarok", en: "Insects"}}
+- {id: cat-0157, spice: 0, intimacy: 0, text: {hu: "Tengeri élőlények", en: "Sea creatures"}}
+- {id: cat-0158, spice: 0, intimacy: 0, text: {hu: "Szobanövények", en: "Houseplants"}}
+- {id: cat-0159, spice: 0, intimacy: 0, text: {hu: "Dolgok az erdőben", en: "Things in a forest"}}
+- {id: cat-0160, spice: 0, intimacy: 0, text: {hu: "Dolgok egy játszótéren", en: "Things on a playground"}}
+- {id: cat-0161, spice: 0, intimacy: 0, text: {hu: "Dolgok egy szállodai szobában", en: "Things in a hotel room"}}
+- {id: cat-0162, spice: 0, intimacy: 0, text: {hu: "Dolgok egy irodai asztalon", en: "Things on an office desk"}}
+- {id: cat-0163, spice: 0, intimacy: 0, text: {hu: "Dolgok egy kesztyűtartóban", en: "Things in a car glove box"}}
+- {id: cat-0164, spice: 0, intimacy: 0, text: {hu: "Dolgok egy szerszámosládában", en: "Things in a toolbox"}}
+- {id: cat-0165, spice: 0, intimacy: 0, text: {hu: "Dolgok egy varródobozban", en: "Things in a sewing kit"}}
+- {id: cat-0166, spice: 0, intimacy: 0, text: {hu: "Dolgok egy pénztárcában", en: "Things in a wallet"}}
+- {id: cat-0167, spice: 0, intimacy: 0, text: {hu: "Dolgok a bejárati ajtó mellett", en: "Things by the front door"}}
+- {id: cat-0168, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket a falra akasztasz", en: "Things you hang on a wall"}}
+- {id: cat-0169, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket összehajtasz", en: "Things you can fold"}}
+- {id: cat-0170, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket fel lehet fújni", en: "Things you can inflate"}}
+- {id: cat-0171, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket felhúzol", en: "Things you wind up"}}
+- {id: cat-0172, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket kihegyezel", en: "Things you sharpen"}}
+- {id: cat-0173, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket vízzel töltesz meg", en: "Things you fill with water"}}
+- {id: cat-0174, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket ollóval vágsz", en: "Things you cut with scissors"}}
+- {id: cat-0175, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiknek kereke van", en: "Things with wheels"}}
+- {id: cat-0176, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiknek cipzárjuk van", en: "Things with a zip"}}
+- {id: cat-0177, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiknek fogantyúja van", en: "Things with a handle"}}
+- {id: cat-0178, spice: 0, intimacy: 0, text: {hu: "Dolgok, amik jó illatúak", en: "Things that smell nice"}}
+- {id: cat-0179, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket rendszeresen tisztítasz", en: "Things you clean regularly"}}
+- {id: cat-0180, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket mosógépben mosol", en: "Things you can machine-wash"}}
+- {id: cat-0181, spice: 0, intimacy: 0, text: {hu: "Dolgok, amikből gyakran kifogysz", en: "Things you often run out of"}}
+- {id: cat-0182, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket költözéskor dobozolsz", en: "Things you pack when moving"}}
+- {id: cat-0183, spice: 0, intimacy: 0, text: {hu: "Dolgok egy új lakásba", en: "Things you buy for a new flat"}}
+- {id: cat-0184, spice: 0, intimacy: 0, text: {hu: "Emléktárgyak", en: "Keepsakes"}}
+- {id: cat-0185, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket nyaralásról hozol", en: "Things you bring back from holiday"}}
+- {id: cat-0186, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket újra lehet használni", en: "Things you can reuse"}}
+- {id: cat-0187, spice: 0, intimacy: 0, text: {hu: "Papírból készült dolgok", en: "Things made of paper"}}
+- {id: cat-0188, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket megkötsz madzaggal", en: "Things you tie with string"}}
+- {id: cat-0189, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiken dobolni lehet", en: "Things you can drum on"}}
+- {id: cat-0190, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket indulás előtt feltöltesz", en: "Things to charge before leaving"}}
+- {id: cat-0191, spice: 0, intimacy: 0, text: {hu: "Párban használt dolgok", en: "Things used in pairs"}}
+- {id: cat-0192, spice: 0, intimacy: 0, text: {hu: "Fejre való dolgok", en: "Things you wear on your head"}}
+- {id: cat-0193, spice: 0, intimacy: 0, text: {hu: "Gombos ruhadarabok", en: "Clothes with buttons"}}
+- {id: cat-0194, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket edzésre viszel", en: "Things you take to the gym"}}
+- {id: cat-0195, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket egy házibuli előtt előkészítesz", en: "Things you prepare before a house party"}}
+- {id: cat-0196, spice: 0, intimacy: 0, text: {hu: "Dalok, amikre mindenki táncol", en: "Songs people love to dance to"}}
+- {id: cat-0197, spice: 0, intimacy: 0, text: {hu: "Dalok, amik címében szín van", en: "Songs with a colour in the title"}}
+- {id: cat-0198, spice: 0, intimacy: 0, text: {hu: "Űrben játszódó filmek", en: "Films set in space"}}
+- {id: cat-0199, spice: 0, intimacy: 0, text: {hu: "Kitalált varázslók és boszorkányok", en: "Fictional wizards and witches"}}
+- {id: cat-0200, spice: 0, intimacy: 0, text: {hu: "Tárgyak a mesékben", en: "Objects in fairy tales"}}
+- {id: cat-0201, spice: 0, intimacy: 0, text: {hu: "Szerepek egy színdarabban", en: "Roles in a play"}}
+- {id: cat-0202, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket karaokén csinálsz", en: "Things you do at karaoke"}}
+- {id: cat-0203, spice: 0, intimacy: 0, text: {hu: "Párban játszott sportok", en: "Sports played in pairs"}}
+- {id: cat-0204, spice: 0, intimacy: 0, text: {hu: "Játékok eszköz nélkül", en: "Games that need no equipment"}}
+- {id: cat-0205, spice: 0, intimacy: 0, text: {hu: "Esős napi játékok otthon", en: "Indoor games for a rainy day"}}
+- {id: cat-0206, spice: 0, intimacy: 0, text: {hu: "Dolgok egy szabad délutánra", en: "Things to do on a free afternoon"}}
+- {id: cat-0207, spice: 0, intimacy: 0, text: {hu: "Helyek, ahol jegy kell", en: "Places where you need a ticket"}}
+- {id: cat-0208, spice: 0, intimacy: 0, text: {hu: "Helyek, ahol leveszed a cipőd", en: "Places where you take off your shoes"}}
+- {id: cat-0209, spice: 0, intimacy: 0, text: {hu: "Helyek, ahol kutyával találkozol", en: "Places where you can meet a dog"}}
+- {id: cat-0210, spice: 0, intimacy: 0, text: {hu: "Helyek, ahol zenét hallasz", en: "Places where you hear music"}}
+- {id: cat-0211, spice: 0, intimacy: 0, text: {hu: "Védőruhás foglalkozások", en: "Jobs that need protective clothing"}}
+- {id: cat-0212, spice: 0, intimacy: 0, text: {hu: "Állatokkal dolgozó foglalkozások", en: "Jobs working with animals"}}
+- {id: cat-0213, spice: 0, intimacy: 0, text: {hu: "Okok, amiért korán fekszel", en: "Reasons to go to bed early"}}
+- {id: cat-0214, spice: 0, intimacy: 0, text: {hu: "Okok, amiért felhívsz egy barátot", en: "Reasons to call a friend"}}
+- {id: cat-0215, spice: 0, intimacy: 0, text: {hu: "Témák egy hosszú autóútra", en: "Topics for a long car journey"}}
+- {id: cat-0216, spice: 0, intimacy: 0, text: {hu: "Kérdések egy állásinterjún", en: "Job interview questions"}}
+- {id: cat-0217, spice: 0, intimacy: 0, text: {hu: "Mondatok egy étteremben", en: "Things you hear in a restaurant"}}
+- {id: cat-0218, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket vendégek előtt elpakolsz", en: "Things you tidy away before guests arrive"}}
+- {id: cat-0219, spice: 1, intimacy: 1, text: {hu: "Apró figyelmességek egy első randin", en: "Little gestures on a first date"}}
+- {id: cat-0220, spice: 1, intimacy: 1, text: {hu: "Témák egy első randin", en: "First date topics"}}
+- {id: cat-0221, spice: 1, intimacy: 1, text: {hu: "Dolgok, amik zavarba hoznak flörtölés közben", en: "Things that make you blush when flirting"}}
+- {id: cat-0222, spice: 1, intimacy: 1, text: {hu: "Üzenetek egy jó randi után", en: "Messages after a good date"}}
+- {id: cat-0223, spice: 1, intimacy: 1, text: {hu: "Dolgok egy romantikus estére", en: "Things to do on a romantic evening"}}
+- {id: cat-0224, spice: 1, intimacy: 1, text: {hu: "Dolgok, amik közelebb hoznak két embert", en: "Things that bring two people closer"}}
+- {id: cat-0225, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket reggel keresünk", en: "Things we look for in the morning"}}
+- {id: cat-0226, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket emlékeztetőbe írsz", en: "Things you put in a reminder"}}
+- {id: cat-0227, spice: 0, intimacy: 0, text: {hu: "Kerti parti kellékei", en: "Garden party supplies"}}
+- {id: cat-0228, spice: 0, intimacy: 0, text: {hu: "Alkoholmentes italok egy buliban", en: "Non-alcoholic party drinks"}}
+- {id: cat-0229, spice: 0, intimacy: 0, text: {hu: "Okok, amiért korán hazamész egy buliból", en: "Reasons to leave a party early"}}
+- {id: cat-0230, spice: 0, intimacy: 0, text: {hu: "Szokások, amik segítenek időben indulni", en: "Habits that help you leave on time"}}
+- {id: cat-0231, spice: 0, intimacy: 0, text: {hu: "Bevásárlási bakik", en: "Shopping mishaps"}}
+- {id: cat-0232, spice: 0, intimacy: 0, text: {hu: "Házimunkák zenehallgatás közben", en: "Chores you can do to music"}}
+- {id: cat-0233, spice: 0, intimacy: 0, text: {hu: "Dolgok egy munkanap elején", en: "Things you do at the start of the workday"}}
+- {id: cat-0234, spice: 0, intimacy: 0, text: {hu: "Gyerekkori labdajátékok", en: "Childhood games with a ball"}}
+- {id: cat-0235, spice: 0, intimacy: 0, text: {hu: "Gyerekkori gyűjtemények", en: "Childhood collections"}}
+- {id: cat-0236, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket megtanulnál jövőre", en: "Things to learn next year"}}
+- {id: cat-0237, spice: 0, intimacy: 0, text: {hu: "Kirándulási célpontok", en: "Day trip destinations"}}
+- {id: cat-0238, spice: 0, intimacy: 0, text: {hu: "Ételek családi ünnepeken", en: "Foods at family celebrations"}}
+- {id: cat-0239, spice: 0, intimacy: 0, text: {hu: "Apró kedvességek egy barátnak", en: "Little kindnesses for a friend"}}
+- {id: cat-0240, spice: 0, intimacy: 0, text: {hu: "Dolgok, amikre spórolunk", en: "Things people save up for"}}
+- {id: cat-0241, spice: 0, intimacy: 0, text: {hu: "Dolgok egy pékségben", en: "Things sold at a bakery"}}
+- {id: cat-0242, spice: 0, intimacy: 0, text: {hu: "Hasznos utazós appok", en: "Useful travel apps"}}
+- {id: cat-0243, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket egy lakásban megosztotok", en: "Things you share in a flat"}}
+- {id: cat-0244, spice: 0, intimacy: 0, text: {hu: "Nyaralási programok autó nélkül", en: "Holiday activities without a car"}}
+- {id: cat-0245, spice: 0, intimacy: 0, text: {hu: "Dolgok fogmosáshoz", en: "Things you use to brush your teeth"}}
+- {id: cat-0246, spice: 0, intimacy: 0, text: {hu: "Konyhai feladatok kettesben", en: "Kitchen jobs for two"}}
+- {id: cat-0247, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket egy vasútállomáson hallasz", en: "Things you hear at a train station"}}
+- {id: cat-0248, spice: 0, intimacy: 0, text: {hu: "Dolgok, amikben a barátok vitatkoznak", en: "Things friends disagree on"}}
+- {id: cat-0249, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket repülve csinálnál", en: "Things you'd do if you could fly"}}
+- {id: cat-0250, spice: 1, intimacy: 1, text: {hu: "Házimunkák, amiket könnyű halogatni", en: "Chores that are easy to put off"}}
+- {id: cat-0251, spice: 1, intimacy: 1, text: {hu: "Dolgok, amiket buli előtt elrejtesz", en: "Things you hide before a party"}}
+- {id: cat-0252, spice: 1, intimacy: 1, text: {hu: "Jelek, hogy egy buli kifullad", en: "Signs a party is dying"}}
+- {id: cat-0253, spice: 1, intimacy: 1, text: {hu: "Kifogások a rendrakás megúszására", en: "Excuses to skip the clean-up"}}
+- {id: cat-0254, spice: 1, intimacy: 1, text: {hu: "Szokások, amik idegesítik a lakótársat", en: "Habits that annoy flatmates"}}
+- {id: cat-0255, spice: 1, intimacy: 1, text: {hu: "Kínos helyzetek, amikor elfelejted valaki nevét", en: "Awkward moments when you forget a name"}}
+- {id: cat-0256, spice: 1, intimacy: 1, text: {hu: "Kifogások, amiért nem hívsz vissza", en: "Excuses for not calling back"}}
+- {id: cat-0257, spice: 1, intimacy: 1, text: {hu: "Kifogások a házi feladatra", en: "Excuses for no homework"}}
+- {id: cat-0258, spice: 1, intimacy: 1, text: {hu: "Régi divatok, amiken ma mosolyogsz", en: "Old fashions you smile at in photos"}}
+- {id: cat-0259, spice: 1, intimacy: 1, text: {hu: "Újévi fogadalmak, amiket megszegünk", en: "New Year's resolutions people break"}}
+- {id: cat-0260, spice: 1, intimacy: 1, text: {hu: "Okok, amiért lemondasz egy baráti programot", en: "Reasons to cancel on friends"}}
+- {id: cat-0261, spice: 1, intimacy: 1, text: {hu: "Vásárlások, amiket nehéz megindokolni", en: "Purchases that are hard to justify"}}
+- {id: cat-0262, spice: 1, intimacy: 1, text: {hu: "Dolgok, amiket akció miatt veszel meg", en: "Things you buy because of a sale"}}
+- {id: cat-0263, spice: 1, intimacy: 1, text: {hu: "Dolgok, amiken a lakótársak összevesznek", en: "Things flatmates argue over"}}
+- {id: cat-0264, spice: 1, intimacy: 1, text: {hu: "Dolgok, amiket egy szállodában felejtesz", en: "Things you forget in a hotel"}}
+- {id: cat-0265, spice: 1, intimacy: 1, text: {hu: "Kifogások a hajmosás halogatására", en: "Excuses for not washing your hair"}}
+- {id: cat-0266, spice: 1, intimacy: 1, text: {hu: "Konyhai bakik", en: "Kitchen mishaps"}}
+- {id: cat-0267, spice: 1, intimacy: 1, text: {hu: "Kínos helyzetek tömegközlekedésen", en: "Awkward moments on public transport"}}
+- {id: cat-0268, spice: 1, intimacy: 1, text: {hu: "Népszerű ételek, amiket sokan nem szeretnek", en: "Popular foods people dislike"}}
+- {id: cat-0269, spice: 1, intimacy: 1, text: {hu: "Dolgok, amiket kipróbálnál, ha senki sem nevetne", en: "Things you'd try if nobody laughed"}}
+- {id: cat-0270, spice: 2, intimacy: 1, text: {hu: "Kifogások, ha egész nap otthon maradtál", en: "Excuses for staying in all day"}}
+- {id: cat-0271, spice: 2, intimacy: 1, text: {hu: "Jelek, hogy túl sokáig tartott a buli", en: "Signs a party lasted too long"}}
+- {id: cat-0272, spice: 2, intimacy: 1, text: {hu: "Másnaposság jelei", en: "Signs of a hangover"}}
+- {id: cat-0273, spice: 2, intimacy: 1, text: {hu: "Rossz szokások, amiket eltitkolsz", en: "Bad habits you hide from flatmates"}}
+- {id: cat-0274, spice: 2, intimacy: 1, text: {hu: "Felnőtt teendők, amiket nem érdemes halogatni", en: "Adult tasks you shouldn't put off"}}
+- {id: cat-0275, spice: 2, intimacy: 1, text: {hu: "Ki nem fizetett számlák", en: "Unpaid bills"}}
+- {id: cat-0276, spice: 2, intimacy: 1, text: {hu: "Kifogások egy meg nem tanult megbeszélésre", en: "Excuses for being unprepared for a meeting"}}
+- {id: cat-0277, spice: 2, intimacy: 1, text: {hu: "Témák, amik vitát szülnek egy családi ebéden", en: "Topics that cause arguments at family lunch"}}
+- {id: cat-0278, spice: 2, intimacy: 1, text: {hu: "Vásárlások, amiket szégyellünk", en: "Purchases people are ashamed of"}}
+- {id: cat-0279, spice: 2, intimacy: 1, text: {hu: "Előfizetések, amiket nem használsz", en: "Subscriptions you never use"}}
+- {id: cat-0280, spice: 2, intimacy: 1, text: {hu: "Üzenetek, amiket dühében küld az ember", en: "Messages you send in anger"}}
+- {id: cat-0281, spice: 2, intimacy: 1, text: {hu: "Dolgok a böngészési előzményeidben", en: "Things in your browser history"}}
+- {id: cat-0282, spice: 2, intimacy: 1, text: {hu: "Higiéniai teendők, amiket halogatunk", en: "Hygiene chores people put off"}}
+- {id: cat-0283, spice: 2, intimacy: 1, text: {hu: "Ételek, amik elfelejtődnek a hűtőben", en: "Foods forgotten at the back of the fridge"}}
+- {id: cat-0284, spice: 2, intimacy: 1, text: {hu: "Füllentések, amik egyre rosszabbak lesznek", en: "Lies that get worse over time"}}
+- {id: cat-0285, spice: 2, intimacy: 1, text: {hu: "Témák, amikről nehéz beszélni egy baráttal", en: "Topics that are hard to discuss with a friend"}}
+- {id: cat-0286, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket vendégek előtt elrejtesz", en: "Things you hide before guests arrive"}}
+- {id: cat-0287, spice: 3, intimacy: 1, text: {hu: "Egy vad buli nyomai", en: "Clues of a wild party"}}
+- {id: cat-0288, spice: 3, intimacy: 1, text: {hu: "Dolgok, amik kínosak egy céges buli felvételén", en: "Things awkward to hear on a recording of a work party"}}
+- {id: cat-0289, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket nem vallanál be egy családi vacsorán", en: "Things you wouldn't admit at a family dinner"}}
+- {id: cat-0290, spice: 3, intimacy: 1, text: {hu: "Vásárlások, amiket eltitkolsz a családod elől", en: "Purchases you would hide from family"}}
+- {id: cat-0291, spice: 3, intimacy: 1, text: {hu: "Üzenetek, amiket sosem küldenél a családi csoportba", en: "Messages you'd never send to a family group"}}
+- {id: cat-0292, spice: 3, intimacy: 1, text: {hu: "Fotók, amiket elrejtenél a telefonodon", en: "Photos you'd hide on your phone"}}
+- {id: cat-0293, spice: 3, intimacy: 1, text: {hu: "Keresési előzmények, amiket nem mutatnál meg", en: "Search history you'd never show"}}
+- {id: cat-0294, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket egy véletlen hangüzenet rögzíthet", en: "Things a voice message might record"}}
+- {id: cat-0295, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket nem akarsz taxiban felejteni", en: "Things you don't want to leave in a taxi"}}
+- {id: cat-0296, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket este kikészítesz", en: "Things to lay out the night before"}}
+- {id: cat-0297, spice: 0, intimacy: 0, text: {hu: "Dolgok, amikről listát írsz", en: "Things you can make a list of"}}
+- {id: cat-0298, spice: 0, intimacy: 0, text: {hu: "Témák egy jelmezes bulihoz", en: "Themes for a costume party"}}
+- {id: cat-0299, spice: 0, intimacy: 0, text: {hu: "Falatkák vendégeknek", en: "Party snacks"}}
+- {id: cat-0300, spice: 0, intimacy: 0, text: {hu: "Dolgok, amiket locsolásnál elfelejtesz", en: "Things you forget when watering"}}
+- {id: cat-0301, spice: 0, intimacy: 0, text: {hu: "Hibák sütés közben", en: "Baking mistakes"}}
+- {id: cat-0302, spice: 0, intimacy: 0, text: {hu: "Dokumentumok egy ügyintézéshez", en: "Documents to take to an appointment"}}
+- {id: cat-0303, spice: 0, intimacy: 0, text: {hu: "Kézzel készített ajándékok", en: "Handmade gifts"}}
+- {id: cat-0304, spice: 0, intimacy: 0, text: {hu: "Családi programok otthon", en: "Family activities at home"}}
+- {id: cat-0305, spice: 0, intimacy: 0, text: {hu: "Havi háztartási kiadások", en: "Monthly household costs"}}
+- {id: cat-0306, spice: 0, intimacy: 0, text: {hu: "Hasznos telefonos funkciók", en: "Useful phone features"}}
+- {id: cat-0307, spice: 0, intimacy: 0, text: {hu: "Házimunkák, amiket felosztotok", en: "Chores to share in a flat"}}
+- {id: cat-0308, spice: 0, intimacy: 0, text: {hu: "Dolgok egy kempingben", en: "Things at a campsite"}}
+- {id: cat-0309, spice: 0, intimacy: 0, text: {hu: "Helyek, ahol kezet mosol", en: "Places where you wash your hands"}}
+- {id: cat-0310, spice: 0, intimacy: 0, text: {hu: "Ételek, amiket le lehet fagyasztani", en: "Foods you can freeze"}}
+- {id: cat-0311, spice: 0, intimacy: 0, text: {hu: "Járművek, amiken utazhatsz", en: "Vehicles you can ride in"}}
+- {id: cat-0312, spice: 0, intimacy: 0, text: {hu: "Játékok szünetben", en: "Playground break games"}}
+- {id: cat-0313, spice: 0, intimacy: 0, text: {hu: "Meglepetések, amiket titokban tartasz", en: "Surprises you keep secret"}}
+- {id: cat-0314, spice: 0, intimacy: 0, text: {hu: "Tulajdonságok a csapatmunkához", en: "Qualities for teamwork"}}
+- {id: cat-0315, spice: 0, intimacy: 0, text: {hu: "Dolgok egy saját vidámparkban", en: "Things to do in your own theme park"}}
+- {id: cat-0316, spice: 1, intimacy: 1, text: {hu: "Kifogások az ágyneműcsere halogatására", en: "Excuses for not changing the bedsheets"}}
+- {id: cat-0317, spice: 1, intimacy: 1, text: {hu: "Jelek, hogy egy vendég unatkozik", en: "Signs a guest is bored at a party"}}
+- {id: cat-0318, spice: 1, intimacy: 1, text: {hu: "Dalok, amiket zuhany alatt énekelünk", en: "Songs people sing in the shower"}}
+- {id: cat-0319, spice: 1, intimacy: 1, text: {hu: "Szokások, amik késést okoznak", en: "Habits that make you late"}}
+- {id: cat-0320, spice: 1, intimacy: 1, text: {hu: "Dolgok, amiket egy vendég leverhet", en: "Things a guest might knock over"}}
+- {id: cat-0321, spice: 1, intimacy: 1, text: {hu: "Dolgok, amiket folyton elfelejtesz elintézni", en: "Things you keep forgetting to do"}}
+- {id: cat-0322, spice: 1, intimacy: 1, text: {hu: "Mondatok, ha nem tudsz válaszolni a munkahelyeden", en: "Things to say when you can't answer at work"}}
+- {id: cat-0323, spice: 1, intimacy: 1, text: {hu: "Régi hobbik, amikre mosolyogva gondolsz", en: "Old hobbies you remember fondly"}}
+- {id: cat-0324, spice: 1, intimacy: 1, text: {hu: "Nagy tervek, amikből lista lett", en: "Big plans that became a list"}}
+- {id: cat-0325, spice: 1, intimacy: 1, text: {hu: "Kifogások egy családi program kihagyására", en: "Excuses to skip a family event"}}
+- {id: cat-0326, spice: 1, intimacy: 1, text: {hu: "Ajándékok, amiket úgy teszel, mintha tetszenének", en: "Gifts you pretend to like"}}
+- {id: cat-0327, spice: 1, intimacy: 1, text: {hu: "Konyhai kütyük, amiket nem használsz", en: "Kitchen gadgets you never use"}}
+- {id: cat-0328, spice: 1, intimacy: 1, text: {hu: "Üzenetek, amiket megírsz, de nem küldesz el", en: "Messages you write but don't send"}}
+- {id: cat-0329, spice: 1, intimacy: 1, text: {hu: "Dolgok, amik miatt cetlit hagysz a lakótársnak", en: "Things that cause passive-aggressive notes"}}
+- {id: cat-0330, spice: 1, intimacy: 1, text: {hu: "Nyaralási bakik, amiken utólag nevetsz", en: "Holiday mishaps you laugh at later"}}
+- {id: cat-0331, spice: 1, intimacy: 1, text: {hu: "Furcsa helyek, ahol elalszol utazás közben", en: "Odd places to fall asleep while travelling"}}
+- {id: cat-0332, spice: 1, intimacy: 1, text: {hu: "Ételek, amik evés közben szétesnek", en: "Foods that fall apart while eating"}}
+- {id: cat-0333, spice: 2, intimacy: 1, text: {hu: "Kifogások, ha egész hétvégén ágyban maradtál", en: "Excuses for staying in bed all weekend"}}
+- {id: cat-0334, spice: 2, intimacy: 1, text: {hu: "Jelek, hogy valaki túl sokat költ bulizásra", en: "Signs someone spends too much on partying"}}
+- {id: cat-0335, spice: 2, intimacy: 1, text: {hu: "Szokások, amiket szégyellsz vendég előtt", en: "Habits you're ashamed to show guests"}}
+- {id: cat-0336, spice: 2, intimacy: 1, text: {hu: "Hazugságok egy lemaradt határidőre", en: "Lies about a missed deadline"}}
+- {id: cat-0337, spice: 2, intimacy: 1, text: {hu: "Elhanyagolt levelek, amikből baj lehet", en: "Ignored letters that cause trouble"}}
+- {id: cat-0338, spice: 2, intimacy: 1, text: {hu: "Munkahelyi hibák, amiket eltitkolnak", en: "Work mistakes people hide"}}
+- {id: cat-0339, spice: 2, intimacy: 1, text: {hu: "Munkahelyi dolgok, amikről panaszkodunk", en: "Things to complain about at work"}}
+- {id: cat-0340, spice: 2, intimacy: 1, text: {hu: "Pénzügyek barátok között", en: "Money issues between friends"}}
+- {id: cat-0341, spice: 2, intimacy: 1, text: {hu: "Családi titkok", en: "Family secrets"}}
+- {id: cat-0342, spice: 2, intimacy: 1, text: {hu: "Költségek, amiket szégyellsz elmondani a családnak", en: "Costs you'd be embarrassed to tell family"}}
+- {id: cat-0343, spice: 2, intimacy: 1, text: {hu: "Pénzügyi döntések, amiket megbánsz", en: "Money decisions you regret"}}
+- {id: cat-0344, spice: 2, intimacy: 1, text: {hu: "Okok, amiért töröl az ember egy üzenetet", en: "Reasons to delete a sent message"}}
+- {id: cat-0345, spice: 2, intimacy: 1, text: {hu: "Dolgok, amikről a lakótársak nem beszélnek", en: "Things flatmates avoid talking about"}}
+- {id: cat-0346, spice: 2, intimacy: 1, text: {hu: "Dolgok, amik elvesznek egy külföldi úton", en: "Lost things that ruin a trip abroad"}}
+- {id: cat-0347, spice: 2, intimacy: 1, text: {hu: "Elfelejtett ételek a hűtőben", en: "Forgotten foods in the fridge"}}
+- {id: cat-0348, spice: 2, intimacy: 1, text: {hu: "Vélemények, amiket megtartasz magadnak", en: "Opinions you keep to yourself"}}
+- {id: cat-0349, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket nem akarsz, hogy vendég lásson", en: "Things you'd hide before guests see"}}
+- {id: cat-0350, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiktől tartasz egy buli videóján", en: "Things you'd dread seeing on a party video"}}
+- {id: cat-0351, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket elrejtenél, ha betoppannak a szüleid", en: "Things you'd hide when parents drop by"}}
+- {id: cat-0352, spice: 3, intimacy: 1, text: {hu: "Üzenetek, amik után csend lesz egy családi ebéden", en: "Messages that cause silence at family lunch"}}
+- {id: cat-0353, spice: 3, intimacy: 1, text: {hu: "Vásárlások, amiket nem akarsz egy költségelszámolásban látni", en: "Purchases you'd hate to see on an expense report"}}
+- {id: cat-0354, spice: 3, intimacy: 1, text: {hu: "Tételek egy közös számlakivonaton", en: "Items on a shared bank statement you'd have to explain"}}
+- {id: cat-0355, spice: 3, intimacy: 1, text: {hu: "Értesítések, amik rossz pillanatban érkeznek", en: "Notifications that pop up at a bad moment"}}
+- {id: cat-0356, spice: 3, intimacy: 1, text: {hu: "Hangfelvételek, amiket nem akarsz kihangosítva hallani", en: "Recordings you'd hate to play out loud"}}
+- {id: cat-0357, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket egy takarító talál egy szállodai szobában", en: "Things a hotel cleaner might find"}}
+- {id: cat-0358, spice: 3, intimacy: 1, text: {hu: "Dolgok, amik kiesnek a táskádból a buszon", en: "Things falling out of your bag on a bus"}}
+- {id: cat-0359, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket törölnél, mielőtt kivetítenéd a telefonod", en: "Things you'd delete before screen sharing"}}
+- {id: cat-0360, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket nem akarsz a családi csoportba küldeni", en: "Things you don't want to send to the family group"}}
+- {id: cat-0361, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket a főnököd ne lásson a telefonodon", en: "Things your boss should not see on your phone"}}
+- {id: cat-0362, spice: 3, intimacy: 1, text: {hu: "Dolgok, amik kínosak egy nyitott mikrofonon", en: "Things that are awkward on an open mic"}}
+- {id: cat-0363, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket a szüleid ne találjanak a szobádban", en: "Things your parents should not find in your room"}}
+- {id: cat-0364, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket másnap szégyellsz egy buliról", en: "Things you are ashamed of after a party"}}
+- {id: cat-0365, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket kínos elveszíteni egy buliban", en: "Things that are embarrassing to lose at a party"}}
+- {id: cat-0366, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket egy esküvői beszédben nem mondasz", en: "Things you don't say in a wedding speech"}}
+- {id: cat-0367, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket az exed még tud rólad", en: "Things your ex still knows about you"}}
+- {id: cat-0368, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket szégyellsz, hogy még mindig csinálsz", en: "Things you are embarrassed to still do"}}
+- {id: cat-0369, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket egy állásinterjún nem mondasz", en: "Things you don't say at a job interview"}}
+- {id: cat-0370, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket a szomszéd meghallhat", en: "Things the neighbours might overhear"}}
+- {id: cat-0371, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket a pincér meghallhat egy randin", en: "Things a waiter might overhear on a date"}}
+- {id: cat-0372, spice: 3, intimacy: 1, text: {hu: "Dolgok, amik kínosak egy kihangosított hívásban", en: "Things that are awkward on speakerphone"}}
+- {id: cat-0373, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket a keresési előzményeidben nem mutatnál meg", en: "Things in your search history you would not show"}}
+- {id: cat-0374, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket tévedésből kivetítenek a munkahelyen", en: "Things accidentally projected at work"}}
+- {id: cat-0375, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket a házigazda megtalál egy buli után", en: "Things a host finds after a party"}}
+- {id: cat-0376, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket kínos a taxiban hagyni", en: "Things embarrassing to leave in a taxi"}}
+- {id: cat-0377, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket kínos a nagyid előtt elszólni", en: "Things embarrassing to blurt out in front of your gran"}}
+- {id: cat-0378, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket a lakótársad kiposztolhat rólad", en: "Things your flatmate could post about you"}}
+- {id: cat-0379, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket másnap letörölnél a telefonodról", en: "Things you would delete from your phone the next day"}}
+- {id: cat-0380, spice: 3, intimacy: 1, text: {hu: "Dolgok, amik kínosak egy videóhívásban", en: "Things that are awkward on a video call"}}
+- {id: cat-0381, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket egy kínos hangüzenetben mondanál", en: "Things you would say in an embarrassing voice message"}}
+- {id: cat-0382, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket a vendégek ne lássanak a fürdődben", en: "Things guests should not see in your bathroom"}}
+- {id: cat-0383, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket letagadnál", en: "Things you would deny"}}
+- {id: cat-0384, spice: 3, intimacy: 1, text: {hu: "Dolgok, amiket a kollégád ne tudjon rólad", en: "Things your colleague should not know about you"}}

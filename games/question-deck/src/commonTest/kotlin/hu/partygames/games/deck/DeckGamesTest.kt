@@ -28,6 +28,18 @@ class DeckGamesTest {
     }
 
     @Test
+    fun spinnerRuleCanLastUntilTheNextOne() {
+        val rules = mapOf(SpinnerRules.RULE_LENGTH to SpinnerRules.UNTIL_NEXT)
+        val one = session(Spinner(cards(1, "rule") + cards(10)), rules = rules)
+        repeat(11) { one.send(SpinnerAction.Next) }
+        assertEquals(1, one.view.value.activeRules.size)
+
+        val many = session(Spinner(cards(40, "rule")), rules = rules)
+        repeat(5) { many.send(SpinnerAction.Next) }
+        assertEquals(1, many.view.value.activeRules.size)
+    }
+
+    @Test
     fun refusingADareCosts() {
         val game = session(TruthOrDare(truthsAndDares))
         val who = game.view.value.current.id

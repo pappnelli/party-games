@@ -58,3 +58,374 @@
 - {id: ins-0057, spice: 0, intimacy: 0, text: {hu: "Űrállomás", en: "Space station"}}
 - {id: ins-0058, spice: 0, intimacy: 0, text: {hu: "Napelem", en: "Solar panel"}}
 - {id: ins-0059, spice: 0, intimacy: 0, text: {hu: "Kakukkos óra", en: "Cuckoo clock"}}
+- {id: ins-0060, spice: 0, intimacy: 0, text: {hu: "Fogkefe", en: "Toothbrush"}}
+- {id: ins-0061, spice: 0, intimacy: 0, text: {hu: "Dugóhúzó", en: "Corkscrew"}}
+- {id: ins-0062, spice: 0, intimacy: 0, text: {hu: "Hajszárító", en: "Hairdryer"}}
+- {id: ins-0063, spice: 0, intimacy: 0, text: {hu: "Zokni", en: "Sock"}}
+- {id: ins-0064, spice: 0, intimacy: 0, text: {hu: "Cipőkanál", en: "Shoehorn"}}
+- {id: ins-0065, spice: 0, intimacy: 0, text: {hu: "Zseblámpa", en: "Torch"}}
+- {id: ins-0066, spice: 0, intimacy: 0, text: {hu: "Kulcstartó", en: "Key ring"}}
+- {id: ins-0067, spice: 0, intimacy: 0, text: {hu: "Napszemüveg", en: "Sunglasses"}}
+- {id: ins-0068, spice: 0, intimacy: 0, text: {hu: "Sebtapasz", en: "Plaster"}}
+- {id: ins-0069, spice: 0, intimacy: 0, text: {hu: "Palacknyitó", en: "Bottle opener"}}
+- {id: ins-0070, spice: 0, intimacy: 0, text: {hu: "Jégkockatartó", en: "Ice cube tray"}}
+- {id: ins-0071, spice: 0, intimacy: 0, text: {hu: "Habverő", en: "Whisk"}}
+- {id: ins-0072, spice: 0, intimacy: 0, text: {hu: "Szűrőkanál", en: "Slotted spoon"}}
+- {id: ins-0073, spice: 0, intimacy: 0, text: {hu: "Vágódeszka", en: "Chopping board"}}
+- {id: ins-0074, spice: 0, intimacy: 0, text: {hu: "Sütőkesztyű", en: "Oven glove"}}
+- {id: ins-0075, spice: 0, intimacy: 0, text: {hu: "Kenyérpirító", en: "Toaster"}}
+- {id: ins-0076, spice: 0, intimacy: 0, text: {hu: "Kávédaráló", en: "Coffee grinder"}}
+- {id: ins-0077, spice: 0, intimacy: 0, text: {hu: "Sótartó", en: "Salt cellar"}}
+- {id: ins-0078, spice: 0, intimacy: 0, text: {hu: "Teafilter", en: "Teabag"}}
+- {id: ins-0079, spice: 0, intimacy: 0, text: {hu: "Citromfacsaró", en: "Lemon squeezer"}}
+- {id: ins-0080, spice: 0, intimacy: 0, text: {hu: "Hógömb", en: "Snow globe"}}
+- {id: ins-0081, spice: 0, intimacy: 0, text: {hu: "Lávalámpa", en: "Lava lamp"}}
+- {id: ins-0082, spice: 0, intimacy: 0, text: {hu: "Párnahuzat", en: "Pillowcase"}}
+- {id: ins-0083, spice: 0, intimacy: 0, text: {hu: "Ébresztőóra", en: "Alarm clock"}}
+- {id: ins-0084, spice: 0, intimacy: 0, text: {hu: "Függöny", en: "Curtain"}}
+- {id: ins-0085, spice: 0, intimacy: 0, text: {hu: "Kilincs", en: "Door handle"}}
+- {id: ins-0086, spice: 0, intimacy: 0, text: {hu: "Lábtörlő", en: "Doormat"}}
+- {id: ins-0087, spice: 0, intimacy: 0, text: {hu: "Ruhacsipesz", en: "Clothes peg"}}
+- {id: ins-0088, spice: 0, intimacy: 0, text: {hu: "Vállfa", en: "Coat hanger"}}
+- {id: ins-0089, spice: 0, intimacy: 0, text: {hu: "Felmosóvödör", en: "Mop bucket"}}
+- {id: ins-0090, spice: 0, intimacy: 0, text: {hu: "Szennyeskosár", en: "Laundry basket"}}
+- {id: ins-0091, spice: 0, intimacy: 0, text: {hu: "Vécépumpa", en: "Plunger"}}
+- {id: ins-0092, spice: 0, intimacy: 0, text: {hu: "Tükör", en: "Mirror"}}
+- {id: ins-0093, spice: 0, intimacy: 0, text: {hu: "Szappanadagoló", en: "Soap dispenser"}}
+- {id: ins-0094, spice: 0, intimacy: 0, text: {hu: "Zuhanyfüggöny", en: "Shower curtain"}}
+- {id: ins-0095, spice: 0, intimacy: 0, text: {hu: "Hajgumi", en: "Hair tie"}}
+- {id: ins-0096, spice: 0, intimacy: 0, text: {hu: "Körömcsipesz", en: "Nail clippers"}}
+- {id: ins-0097, spice: 0, intimacy: 0, text: {hu: "Varrótű", en: "Sewing needle"}}
+- {id: ins-0098, spice: 0, intimacy: 0, text: {hu: "Biztosítótű", en: "Safety pin"}}
+- {id: ins-0099, spice: 0, intimacy: 0, text: {hu: "Ragasztószalag", en: "Sticky tape"}}
+- {id: ins-0100, spice: 0, intimacy: 0, text: {hu: "Gemkapocs", en: "Paperclip"}}
+- {id: ins-0101, spice: 0, intimacy: 0, text: {hu: "Postabélyeg", en: "Postage stamp"}}
+- {id: ins-0102, spice: 0, intimacy: 0, text: {hu: "Radír", en: "Rubber"}}
+- {id: ins-0103, spice: 0, intimacy: 0, text: {hu: "Hegyező", en: "Pencil sharpener"}}
+- {id: ins-0104, spice: 0, intimacy: 0, text: {hu: "Iratmegsemmisítő", en: "Shredder"}}
+- {id: ins-0105, spice: 0, intimacy: 0, text: {hu: "Buborékfólia", en: "Bubble wrap"}}
+- {id: ins-0106, spice: 0, intimacy: 0, text: {hu: "Ajándékszalag", en: "Gift ribbon"}}
+- {id: ins-0107, spice: 0, intimacy: 0, text: {hu: "Luftballon", en: "Balloon"}}
+- {id: ins-0108, spice: 0, intimacy: 0, text: {hu: "Konfetti", en: "Confetti"}}
+- {id: ins-0109, spice: 0, intimacy: 0, text: {hu: "Születésnapi gyertya", en: "Birthday candle"}}
+- {id: ins-0110, spice: 0, intimacy: 0, text: {hu: "Diszkógömb", en: "Disco ball"}}
+- {id: ins-0111, spice: 0, intimacy: 0, text: {hu: "Társasjáték-dobókocka", en: "Dice"}}
+- {id: ins-0112, spice: 0, intimacy: 0, text: {hu: "Játékkártya", en: "Playing card"}}
+- {id: ins-0113, spice: 0, intimacy: 0, text: {hu: "Kirakós darabja", en: "Jigsaw piece"}}
+- {id: ins-0114, spice: 0, intimacy: 0, text: {hu: "Szappanbuborék", en: "Soap bubble"}}
+- {id: ins-0115, spice: 0, intimacy: 0, text: {hu: "Papírsárkány", en: "Kite"}}
+- {id: ins-0116, spice: 0, intimacy: 0, text: {hu: "Ugrálókötél", en: "Skipping rope"}}
+- {id: ins-0117, spice: 0, intimacy: 0, text: {hu: "Frizbi", en: "Frisbee"}}
+- {id: ins-0118, spice: 0, intimacy: 0, text: {hu: "Pingpongütő", en: "Table tennis bat"}}
+- {id: ins-0119, spice: 0, intimacy: 0, text: {hu: "Úszógumi", en: "Swim ring"}}
+- {id: ins-0120, spice: 0, intimacy: 0, text: {hu: "Búvárszemüveg", en: "Diving mask"}}
+- {id: ins-0121, spice: 0, intimacy: 0, text: {hu: "Strandsátor", en: "Beach tent"}}
+- {id: ins-0122, spice: 0, intimacy: 0, text: {hu: "Naptej", en: "Sun cream"}}
+- {id: ins-0123, spice: 0, intimacy: 0, text: {hu: "Hálózsák", en: "Sleeping bag"}}
+- {id: ins-0124, spice: 0, intimacy: 0, text: {hu: "Termosz", en: "Thermos flask"}}
+- {id: ins-0125, spice: 0, intimacy: 0, text: {hu: "Zsebkés", en: "Pocket knife"}}
+- {id: ins-0126, spice: 0, intimacy: 0, text: {hu: "Sátorcövek", en: "Tent peg"}}
+- {id: ins-0127, spice: 0, intimacy: 0, text: {hu: "Biciklicsengő", en: "Bicycle bell"}}
+- {id: ins-0128, spice: 0, intimacy: 0, text: {hu: "Bukósisak", en: "Crash helmet"}}
+- {id: ins-0129, spice: 0, intimacy: 0, text: {hu: "Gördeszka", en: "Skateboard"}}
+- {id: ins-0130, spice: 0, intimacy: 0, text: {hu: "Bevásárlókocsi", en: "Shopping trolley"}}
+- {id: ins-0131, spice: 0, intimacy: 0, text: {hu: "Parkolójegy", en: "Parking ticket"}}
+- {id: ins-0132, spice: 0, intimacy: 0, text: {hu: "Buszmegálló", en: "Bus stop"}}
+- {id: ins-0133, spice: 0, intimacy: 0, text: {hu: "Mozgólépcső", en: "Escalator"}}
+- {id: ins-0134, spice: 0, intimacy: 0, text: {hu: "Forgóajtó", en: "Revolving door"}}
+- {id: ins-0135, spice: 0, intimacy: 0, text: {hu: "Postaláda", en: "Postbox"}}
+- {id: ins-0136, spice: 0, intimacy: 0, text: {hu: "Jelzőlámpa", en: "Traffic light"}}
+- {id: ins-0137, spice: 0, intimacy: 0, text: {hu: "Tűzcsap", en: "Fire hydrant"}}
+- {id: ins-0138, spice: 0, intimacy: 0, text: {hu: "Hullámvasút", en: "Roller coaster"}}
+- {id: ins-0139, spice: 0, intimacy: 0, text: {hu: "Óriáskerék", en: "Ferris wheel"}}
+- {id: ins-0140, spice: 0, intimacy: 0, text: {hu: "Popcorn", en: "Popcorn"}}
+- {id: ins-0141, spice: 0, intimacy: 0, text: {hu: "Vattacukor", en: "Candy floss"}}
+- {id: ins-0142, spice: 0, intimacy: 0, text: {hu: "Perec", en: "Pretzel"}}
+- {id: ins-0143, spice: 0, intimacy: 0, text: {hu: "Fagylalttölcsér", en: "Ice cream cone"}}
+- {id: ins-0144, spice: 0, intimacy: 0, text: {hu: "Savanyú uborka", en: "Pickled cucumber"}}
+- {id: ins-0145, spice: 0, intimacy: 0, text: {hu: "Születésnapi torta", en: "Birthday cake"}}
+- {id: ins-0146, spice: 0, intimacy: 0, text: {hu: "Mézeskalácsfigura", en: "Gingerbread figure"}}
+- {id: ins-0147, spice: 0, intimacy: 0, text: {hu: "Kókuszdió", en: "Coconut"}}
+- {id: ins-0148, spice: 0, intimacy: 0, text: {hu: "Tojáshéj", en: "Eggshell"}}
+- {id: ins-0149, spice: 0, intimacy: 0, text: {hu: "Csigaház", en: "Snail shell"}}
+- {id: ins-0150, spice: 0, intimacy: 0, text: {hu: "Pókháló", en: "Cobweb"}}
+- {id: ins-0151, spice: 0, intimacy: 0, text: {hu: "Tollpihe", en: "Down feather"}}
+- {id: ins-0152, spice: 0, intimacy: 0, text: {hu: "Madárfészek", en: "Bird's nest"}}
+- {id: ins-0153, spice: 0, intimacy: 0, text: {hu: "Pitypang", en: "Dandelion"}}
+- {id: ins-0154, spice: 0, intimacy: 0, text: {hu: "Négylevelű lóhere", en: "Four-leaf clover"}}
+- {id: ins-0155, spice: 0, intimacy: 0, text: {hu: "Fenyőtoboz", en: "Pine cone"}}
+- {id: ins-0156, spice: 0, intimacy: 0, text: {hu: "Lábnyom", en: "Footprint"}}
+- {id: ins-0157, spice: 0, intimacy: 0, text: {hu: "Ujjlenyomat", en: "Fingerprint"}}
+- {id: ins-0158, spice: 0, intimacy: 0, text: {hu: "Fogselyem", en: "Dental floss"}}
+- {id: ins-0159, spice: 0, intimacy: 0, text: {hu: "Szájvíz", en: "Mouthwash"}}
+- {id: ins-0160, spice: 0, intimacy: 0, text: {hu: "Fogkrémes tubus", en: "Toothpaste tube"}}
+- {id: ins-0161, spice: 0, intimacy: 0, text: {hu: "Fürdőköpeny", en: "Bathrobe"}}
+- {id: ins-0162, spice: 0, intimacy: 0, text: {hu: "Papucs", en: "Slippers"}}
+- {id: ins-0163, spice: 0, intimacy: 0, text: {hu: "Cipőfűző", en: "Shoelace"}}
+- {id: ins-0164, spice: 0, intimacy: 0, text: {hu: "Zsebkendő", en: "Handkerchief"}}
+- {id: ins-0165, spice: 0, intimacy: 0, text: {hu: "Kesztyű", en: "Glove"}}
+- {id: ins-0166, spice: 0, intimacy: 0, text: {hu: "Sál", en: "Scarf"}}
+- {id: ins-0167, spice: 0, intimacy: 0, text: {hu: "Nyakkendő", en: "Tie"}}
+- {id: ins-0168, spice: 0, intimacy: 0, text: {hu: "Övcsat", en: "Belt buckle"}}
+- {id: ins-0169, spice: 0, intimacy: 0, text: {hu: "Pénztárca", en: "Wallet"}}
+- {id: ins-0170, spice: 0, intimacy: 0, text: {hu: "Útlevél", en: "Passport"}}
+- {id: ins-0171, spice: 0, intimacy: 0, text: {hu: "Beszállókártya", en: "Boarding pass"}}
+- {id: ins-0172, spice: 0, intimacy: 0, text: {hu: "Vonatjegy", en: "Train ticket"}}
+- {id: ins-0173, spice: 0, intimacy: 0, text: {hu: "Biciklilakat", en: "Bike lock"}}
+- {id: ins-0174, spice: 0, intimacy: 0, text: {hu: "Kulcscsomó", en: "Bunch of keys"}}
+- {id: ins-0175, spice: 0, intimacy: 0, text: {hu: "Kaputelefon", en: "Intercom"}}
+- {id: ins-0176, spice: 0, intimacy: 0, text: {hu: "Csengőgomb", en: "Doorbell button"}}
+- {id: ins-0177, spice: 0, intimacy: 0, text: {hu: "Levélnyitó", en: "Letter opener"}}
+- {id: ins-0178, spice: 0, intimacy: 0, text: {hu: "Boríték", en: "Envelope"}}
+- {id: ins-0179, spice: 0, intimacy: 0, text: {hu: "Naptár", en: "Calendar"}}
+- {id: ins-0180, spice: 0, intimacy: 0, text: {hu: "Homokóra", en: "Hourglass"}}
+- {id: ins-0181, spice: 0, intimacy: 0, text: {hu: "Falióra", en: "Wall clock"}}
+- {id: ins-0182, spice: 0, intimacy: 0, text: {hu: "Képkeret", en: "Picture frame"}}
+- {id: ins-0183, spice: 0, intimacy: 0, text: {hu: "Virágcserép", en: "Flowerpot"}}
+- {id: ins-0184, spice: 0, intimacy: 0, text: {hu: "Locsolókanna", en: "Watering can"}}
+- {id: ins-0185, spice: 0, intimacy: 0, text: {hu: "Virágváza", en: "Vase"}}
+- {id: ins-0186, spice: 0, intimacy: 0, text: {hu: "Gyufa", en: "Matches"}}
+- {id: ins-0187, spice: 0, intimacy: 0, text: {hu: "Hosszabbító", en: "Extension lead"}}
+- {id: ins-0188, spice: 0, intimacy: 0, text: {hu: "Elosztó", en: "Power strip"}}
+- {id: ins-0189, spice: 0, intimacy: 0, text: {hu: "Konnektor", en: "Socket"}}
+- {id: ins-0190, spice: 0, intimacy: 0, text: {hu: "Villanykapcsoló", en: "Light switch"}}
+- {id: ins-0191, spice: 0, intimacy: 0, text: {hu: "Távirányító", en: "Remote control"}}
+- {id: ins-0192, spice: 0, intimacy: 0, text: {hu: "Fejhallgató", en: "Headphones"}}
+- {id: ins-0193, spice: 0, intimacy: 0, text: {hu: "Hangszóró", en: "Loudspeaker"}}
+- {id: ins-0194, spice: 0, intimacy: 0, text: {hu: "Telefontok", en: "Phone case"}}
+- {id: ins-0195, spice: 0, intimacy: 0, text: {hu: "Töltőkábel", en: "Charging cable"}}
+- {id: ins-0196, spice: 0, intimacy: 0, text: {hu: "Webkamera", en: "Webcam"}}
+- {id: ins-0197, spice: 0, intimacy: 0, text: {hu: "Számítógépes egér", en: "Computer mouse"}}
+- {id: ins-0198, spice: 0, intimacy: 0, text: {hu: "Billentyűzet", en: "Keyboard"}}
+- {id: ins-0199, spice: 0, intimacy: 0, text: {hu: "Pendrive", en: "USB stick"}}
+- {id: ins-0200, spice: 0, intimacy: 0, text: {hu: "Jegyzetfüzet", en: "Notebook"}}
+- {id: ins-0201, spice: 0, intimacy: 0, text: {hu: "Szövegkiemelő", en: "Highlighter"}}
+- {id: ins-0202, spice: 0, intimacy: 0, text: {hu: "Vonalzó", en: "Ruler"}}
+- {id: ins-0203, spice: 0, intimacy: 0, text: {hu: "Körző", en: "Compasses"}}
+- {id: ins-0204, spice: 0, intimacy: 0, text: {hu: "Olló", en: "Scissors"}}
+- {id: ins-0205, spice: 0, intimacy: 0, text: {hu: "Tűzőgép", en: "Stapler"}}
+- {id: ins-0206, spice: 0, intimacy: 0, text: {hu: "Lyukasztó", en: "Hole punch"}}
+- {id: ins-0207, spice: 0, intimacy: 0, text: {hu: "Parafatábla", en: "Cork board"}}
+- {id: ins-0208, spice: 0, intimacy: 0, text: {hu: "Mágnes", en: "Magnet"}}
+- {id: ins-0209, spice: 0, intimacy: 0, text: {hu: "Hűtőmágnes", en: "Fridge magnet"}}
+- {id: ins-0210, spice: 0, intimacy: 0, text: {hu: "Receptkönyv", en: "Recipe book"}}
+- {id: ins-0211, spice: 0, intimacy: 0, text: {hu: "Kötény", en: "Apron"}}
+- {id: ins-0212, spice: 0, intimacy: 0, text: {hu: "Konyhai mérleg", en: "Kitchen scales"}}
+- {id: ins-0213, spice: 0, intimacy: 0, text: {hu: "Mérőpohár", en: "Measuring jug"}}
+- {id: ins-0214, spice: 0, intimacy: 0, text: {hu: "Sodrófa", en: "Rolling pin"}}
+- {id: ins-0215, spice: 0, intimacy: 0, text: {hu: "Reszelő", en: "Grater"}}
+- {id: ins-0216, spice: 0, intimacy: 0, text: {hu: "Krumplihámozó", en: "Potato peeler"}}
+- {id: ins-0217, spice: 0, intimacy: 0, text: {hu: "Konzervnyitó", en: "Tin opener"}}
+- {id: ins-0218, spice: 0, intimacy: 0, text: {hu: "Tésztaszűrő", en: "Colander"}}
+- {id: ins-0219, spice: 0, intimacy: 0, text: {hu: "Merőkanál", en: "Ladle"}}
+- {id: ins-0220, spice: 0, intimacy: 0, text: {hu: "Tortalapát", en: "Cake slice"}}
+- {id: ins-0221, spice: 0, intimacy: 0, text: {hu: "Fagylaltoskanál", en: "Ice cream scoop"}}
+- {id: ins-0222, spice: 0, intimacy: 0, text: {hu: "Süteménykiszúró", en: "Cookie cutter"}}
+- {id: ins-0223, spice: 0, intimacy: 0, text: {hu: "Muffinformázó", en: "Muffin tin"}}
+- {id: ins-0224, spice: 0, intimacy: 0, text: {hu: "Szívószál", en: "Straw"}}
+- {id: ins-0225, spice: 0, intimacy: 0, text: {hu: "Alátét", en: "Coaster"}}
+- {id: ins-0226, spice: 0, intimacy: 0, text: {hu: "Szalvétatartó", en: "Napkin holder"}}
+- {id: ins-0227, spice: 0, intimacy: 0, text: {hu: "Uzsonnásdoboz", en: "Lunch box"}}
+- {id: ins-0228, spice: 0, intimacy: 0, text: {hu: "Befőttesüveg", en: "Jam jar"}}
+- {id: ins-0229, spice: 0, intimacy: 0, text: {hu: "Befőttesgumi", en: "Rubber band"}}
+- {id: ins-0230, spice: 0, intimacy: 0, text: {hu: "Üvegdugó", en: "Bottle stopper"}}
+- {id: ins-0231, spice: 0, intimacy: 0, text: {hu: "Tükörtojás", en: "Fried egg"}}
+- {id: ins-0232, spice: 0, intimacy: 0, text: {hu: "Pirítós", en: "Toast"}}
+- {id: ins-0233, spice: 0, intimacy: 0, text: {hu: "Sajtkocka", en: "Cheese cube"}}
+- {id: ins-0234, spice: 0, intimacy: 0, text: {hu: "Spagetti", en: "Spaghetti"}}
+- {id: ins-0235, spice: 0, intimacy: 0, text: {hu: "Fahéjrúd", en: "Cinnamon stick"}}
+- {id: ins-0236, spice: 0, intimacy: 0, text: {hu: "Olívabogyó", en: "Olive"}}
+- {id: ins-0237, spice: 0, intimacy: 0, text: {hu: "Ananászkarika", en: "Pineapple ring"}}
+- {id: ins-0238, spice: 0, intimacy: 0, text: {hu: "Görögdinnyeszelet", en: "Watermelon slice"}}
+- {id: ins-0239, spice: 0, intimacy: 0, text: {hu: "Csokitojás", en: "Chocolate egg"}}
+- {id: ins-0240, spice: 0, intimacy: 0, text: {hu: "Nyalóka", en: "Lollipop"}}
+- {id: ins-0241, spice: 0, intimacy: 0, text: {hu: "Gumicukor", en: "Gummy sweet"}}
+- {id: ins-0242, spice: 0, intimacy: 0, text: {hu: "Madáretető", en: "Bird feeder"}}
+- {id: ins-0243, spice: 0, intimacy: 0, text: {hu: "Mókus", en: "Squirrel"}}
+- {id: ins-0244, spice: 0, intimacy: 0, text: {hu: "Sün", en: "Hedgehog"}}
+- {id: ins-0245, spice: 0, intimacy: 0, text: {hu: "Katicabogár", en: "Ladybird"}}
+- {id: ins-0246, spice: 0, intimacy: 0, text: {hu: "Szentjánosbogár", en: "Firefly"}}
+- {id: ins-0247, spice: 0, intimacy: 0, text: {hu: "Szitakötő", en: "Dragonfly"}}
+- {id: ins-0248, spice: 0, intimacy: 0, text: {hu: "Medúza", en: "Jellyfish"}}
+- {id: ins-0249, spice: 0, intimacy: 0, text: {hu: "Tengeri csillag", en: "Starfish"}}
+- {id: ins-0250, spice: 0, intimacy: 0, text: {hu: "Kagylóhéj", en: "Seashell"}}
+- {id: ins-0251, spice: 0, intimacy: 0, text: {hu: "Kavics", en: "Pebble"}}
+- {id: ins-0252, spice: 0, intimacy: 0, text: {hu: "Jégcsap", en: "Icicle"}}
+- {id: ins-0253, spice: 0, intimacy: 0, text: {hu: "Falevél", en: "Leaf"}}
+- {id: ins-0254, spice: 0, intimacy: 0, text: {hu: "Virágszirom", en: "Petal"}}
+- {id: ins-0255, spice: 0, intimacy: 0, text: {hu: "Esőkabát", en: "Raincoat"}}
+- {id: ins-0256, spice: 0, intimacy: 0, text: {hu: "Kulacs", en: "Water bottle"}}
+- {id: ins-0257, spice: 0, intimacy: 0, text: {hu: "Kempingszék", en: "Camping chair"}}
+- {id: ins-0258, spice: 0, intimacy: 0, text: {hu: "Szalvéta", en: "Napkin"}}
+- {id: ins-0259, spice: 0, intimacy: 0, text: {hu: "Ételhordó", en: "Food carrier"}}
+- {id: ins-0260, spice: 0, intimacy: 0, text: {hu: "Kenyérdoboz", en: "Bread bin"}}
+- {id: ins-0261, spice: 0, intimacy: 0, text: {hu: "Vízforraló", en: "Kettle"}}
+- {id: ins-0262, spice: 0, intimacy: 0, text: {hu: "Konyhai időzítő", en: "Kitchen timer"}}
+- {id: ins-0263, spice: 0, intimacy: 0, text: {hu: "Fűszertartó", en: "Spice rack"}}
+- {id: ins-0264, spice: 0, intimacy: 0, text: {hu: "Sajtharang", en: "Cheese dome"}}
+- {id: ins-0265, spice: 0, intimacy: 0, text: {hu: "Citromhéj", en: "Lemon peel"}}
+- {id: ins-0266, spice: 0, intimacy: 0, text: {hu: "Kukoricacső", en: "Corn on the cob"}}
+- {id: ins-0267, spice: 0, intimacy: 0, text: {hu: "Hógolyó", en: "Snowball"}}
+- {id: ins-0268, spice: 0, intimacy: 0, text: {hu: "Esőcsepp", en: "Raindrop"}}
+- {id: ins-0269, spice: 0, intimacy: 0, text: {hu: "Villám", en: "Lightning"}}
+- {id: ins-0270, spice: 0, intimacy: 0, text: {hu: "Napraforgó", en: "Sunflower"}}
+- {id: ins-0271, spice: 0, intimacy: 0, text: {hu: "Gesztenye", en: "Chestnut"}}
+- {id: ins-0272, spice: 0, intimacy: 0, text: {hu: "Fatörzs", en: "Tree trunk"}}
+- {id: ins-0273, spice: 0, intimacy: 0, text: {hu: "Madártoll", en: "Bird feather"}}
+- {id: ins-0274, spice: 0, intimacy: 0, text: {hu: "Pillangóbáb", en: "Chrysalis"}}
+- {id: ins-0275, spice: 0, intimacy: 0, text: {hu: "Vakondtúrás", en: "Molehill"}}
+- {id: ins-0276, spice: 0, intimacy: 0, text: {hu: "Buszbérlet", en: "Bus pass"}}
+- {id: ins-0277, spice: 0, intimacy: 0, text: {hu: "Zebra", en: "Zebra crossing"}}
+- {id: ins-0278, spice: 0, intimacy: 0, text: {hu: "Vasúti sorompó", en: "Level crossing barrier"}}
+- {id: ins-0279, spice: 0, intimacy: 0, text: {hu: "Könyvtári pecsét", en: "Library stamp"}}
+- {id: ins-0280, spice: 0, intimacy: 0, text: {hu: "Iskolacsengő", en: "School bell"}}
+- {id: ins-0281, spice: 0, intimacy: 0, text: {hu: "Bábu", en: "Game piece"}}
+- {id: ins-0282, spice: 0, intimacy: 0, text: {hu: "Építőkocka", en: "Building block"}}
+- {id: ins-0283, spice: 1, intimacy: 1, text: {hu: "Hamis bajusz", en: "Fake moustache"}}
+- {id: ins-0284, spice: 1, intimacy: 1, text: {hu: "Paróka", en: "Wig"}}
+- {id: ins-0285, spice: 1, intimacy: 1, text: {hu: "Pizsamanadrág", en: "Pyjama bottoms"}}
+- {id: ins-0286, spice: 1, intimacy: 1, text: {hu: "Mamusz", en: "Slippers"}}
+- {id: ins-0287, spice: 1, intimacy: 1, text: {hu: "Foltos ing", en: "Stained shirt"}}
+- {id: ins-0288, spice: 1, intimacy: 1, text: {hu: "Szakadt nadrág", en: "Ripped trousers"}}
+- {id: ins-0289, spice: 1, intimacy: 1, text: {hu: "Beszorult cipzár", en: "Stuck zip"}}
+- {id: ins-0290, spice: 1, intimacy: 1, text: {hu: "Hajcsavaró", en: "Hair curler"}}
+- {id: ins-0291, spice: 1, intimacy: 1, text: {hu: "Arcmaszk", en: "Face mask"}}
+- {id: ins-0292, spice: 1, intimacy: 1, text: {hu: "Fogszabályozó", en: "Brace"}}
+- {id: ins-0293, spice: 1, intimacy: 1, text: {hu: "Orrtapasz", en: "Nasal strip"}}
+- {id: ins-0294, spice: 1, intimacy: 1, text: {hu: "Szöszös pulóver", en: "Bobbly jumper"}}
+- {id: ins-0295, spice: 1, intimacy: 1, text: {hu: "Elázott frizura", en: "Soggy hairdo"}}
+- {id: ins-0296, spice: 1, intimacy: 1, text: {hu: "Kócos haj", en: "Messy hair"}}
+- {id: ins-0297, spice: 1, intimacy: 1, text: {hu: "Kiömlött üdítő", en: "Spilled drink"}}
+- {id: ins-0298, spice: 1, intimacy: 1, text: {hu: "Csákó", en: "Party hat"}}
+- {id: ins-0299, spice: 1, intimacy: 1, text: {hu: "Partysíp", en: "Party horn"}}
+- {id: ins-0300, spice: 1, intimacy: 1, text: {hu: "Karaoke-mikrofon", en: "Karaoke microphone"}}
+- {id: ins-0301, spice: 1, intimacy: 1, text: {hu: "Családi fotó", en: "Family photo"}}
+- {id: ins-0302, spice: 1, intimacy: 1, text: {hu: "Rossz szelfi", en: "Bad selfie"}}
+- {id: ins-0303, spice: 1, intimacy: 1, text: {hu: "Félrehallott dalszöveg", en: "Misheard lyrics"}}
+- {id: ins-0304, spice: 1, intimacy: 1, text: {hu: "Elfelejtett név", en: "Forgotten name"}}
+- {id: ins-0305, spice: 1, intimacy: 1, text: {hu: "Penészes uzsonna", en: "Mouldy snack"}}
+- {id: ins-0306, spice: 1, intimacy: 1, text: {hu: "Vécépapír a cipőn", en: "Toilet paper on a shoe"}}
+- {id: ins-0307, spice: 2, intimacy: 1, text: {hu: "Lejárt igazolvány", en: "Expired ID card"}}
+- {id: ins-0308, spice: 2, intimacy: 1, text: {hu: "Fizetési felszólítás", en: "Payment reminder"}}
+- {id: ins-0309, spice: 2, intimacy: 1, text: {hu: "Hitelkeret", en: "Credit limit"}}
+- {id: ins-0310, spice: 2, intimacy: 1, text: {hu: "Elutasított kártya", en: "Declined card"}}
+- {id: ins-0311, spice: 2, intimacy: 1, text: {hu: "Közüzemi számla", en: "Utility bill"}}
+- {id: ins-0312, spice: 2, intimacy: 1, text: {hu: "Zálogcédula", en: "Pawn ticket"}}
+- {id: ins-0313, spice: 2, intimacy: 1, text: {hu: "Felmondólevél", en: "Resignation letter"}}
+- {id: ins-0314, spice: 2, intimacy: 1, text: {hu: "Figyelmeztetés", en: "Formal warning"}}
+- {id: ins-0315, spice: 2, intimacy: 1, text: {hu: "Határidő", en: "Deadline"}}
+- {id: ins-0316, spice: 2, intimacy: 1, text: {hu: "Állásinterjú", en: "Job interview"}}
+- {id: ins-0317, spice: 2, intimacy: 1, text: {hu: "Másnaposság", en: "Hangover"}}
+- {id: ins-0318, spice: 2, intimacy: 1, text: {hu: "Javítási számla", en: "Repair bill"}}
+- {id: ins-0319, spice: 2, intimacy: 1, text: {hu: "Elázott útlevél", en: "Soaked passport"}}
+- {id: ins-0320, spice: 2, intimacy: 1, text: {hu: "Lekésett járat", en: "Missed flight"}}
+- {id: ins-0321, spice: 2, intimacy: 1, text: {hu: "Beutaló", en: "Referral"}}
+- {id: ins-0322, spice: 2, intimacy: 1, text: {hu: "Fogorvosi számla", en: "Dentist's bill"}}
+- {id: ins-0323, spice: 2, intimacy: 1, text: {hu: "Lábgomba krém", en: "Athlete's foot cream"}}
+- {id: ins-0324, spice: 2, intimacy: 1, text: {hu: "Korpásodás", en: "Dandruff"}}
+- {id: ins-0325, spice: 2, intimacy: 1, text: {hu: "Izzadságfolt", en: "Sweat patch"}}
+- {id: ins-0326, spice: 2, intimacy: 1, text: {hu: "Tartozás", en: "Debt"}}
+- {id: ins-0327, spice: 2, intimacy: 1, text: {hu: "Bocsánatkérés", en: "Apology"}}
+- {id: ins-0328, spice: 2, intimacy: 1, text: {hu: "Panasz", en: "Complaint"}}
+- {id: ins-0329, spice: 2, intimacy: 1, text: {hu: "Családi veszekedés", en: "Family row"}}
+- {id: ins-0330, spice: 2, intimacy: 1, text: {hu: "Meglepetésbuli", en: "Surprise party"}}
+- {id: ins-0331, spice: 3, intimacy: 1, text: {hu: "Kibeszélés", en: "Gossiping"}}
+- {id: ins-0332, spice: 3, intimacy: 1, text: {hu: "Hangüzenet", en: "Voice message"}}
+- {id: ins-0333, spice: 3, intimacy: 1, text: {hu: "Keresési előzmény", en: "Search history"}}
+- {id: ins-0334, spice: 3, intimacy: 1, text: {hu: "Vécéöblítés", en: "Toilet flush"}}
+- {id: ins-0335, spice: 3, intimacy: 1, text: {hu: "Céges videó", en: "Office party video"}}
+- {id: ins-0336, spice: 3, intimacy: 1, text: {hu: "Részeg üzenet", en: "Drunk text"}}
+- {id: ins-0337, spice: 3, intimacy: 1, text: {hu: "Naplóbejegyzés", en: "Diary entry"}}
+- {id: ins-0338, spice: 3, intimacy: 1, text: {hu: "Titkos adósság", en: "Secret debt"}}
+- {id: ins-0339, spice: 3, intimacy: 1, text: {hu: "Elveszett fizetés", en: "Lost salary"}}
+- {id: ins-0340, spice: 3, intimacy: 1, text: {hu: "Lehányt kanapé", en: "Vomit on the sofa"}}
+- {id: ins-0341, spice: 3, intimacy: 1, text: {hu: "Hányás a liftben", en: "Being sick in a lift"}}
+- {id: ins-0342, spice: 3, intimacy: 1, text: {hu: "Eldugult vécé", en: "Blocked loo"}}
+- {id: ins-0343, spice: 3, intimacy: 1, text: {hu: "Leszakadt nadrág", en: "Split trousers"}}
+- {id: ins-0344, spice: 3, intimacy: 1, text: {hu: "Hasmenés", en: "Diarrhoea"}}
+- {id: ins-0345, spice: 3, intimacy: 1, text: {hu: "Vécére nyitás", en: "Walking in on someone"}}
+- {id: ins-0346, spice: 3, intimacy: 1, text: {hu: "Macskaalom", en: "Cat litter"}}
+- {id: ins-0347, spice: 3, intimacy: 1, text: {hu: "Hányás", en: "Vomit"}}
+- {id: ins-0348, spice: 3, intimacy: 1, text: {hu: "Romlott étel", en: "Rotten food"}}
+- {id: ins-0349, spice: 0, intimacy: 0, text: {hu: "Zsebnaptár", en: "Pocket diary"}}
+- {id: ins-0350, spice: 0, intimacy: 0, text: {hu: "Ceruzatartó", en: "Pencil pot"}}
+- {id: ins-0351, spice: 0, intimacy: 0, text: {hu: "Akvarellfesték", en: "Watercolour paint"}}
+- {id: ins-0352, spice: 0, intimacy: 0, text: {hu: "Festőecset", en: "Paintbrush"}}
+- {id: ins-0353, spice: 0, intimacy: 0, text: {hu: "Rajzszög", en: "Drawing pin"}}
+- {id: ins-0354, spice: 0, intimacy: 0, text: {hu: "Gyurma", en: "Modelling clay"}}
+- {id: ins-0355, spice: 0, intimacy: 0, text: {hu: "Dominó", en: "Dominoes"}}
+- {id: ins-0356, spice: 0, intimacy: 0, text: {hu: "Sakkóra", en: "Chess clock"}}
+- {id: ins-0357, spice: 0, intimacy: 0, text: {hu: "Jojó", en: "Yo-yo"}}
+- {id: ins-0358, spice: 0, intimacy: 0, text: {hu: "Síp", en: "Whistle"}}
+- {id: ins-0359, spice: 0, intimacy: 0, text: {hu: "Triangulum", en: "Triangle"}}
+- {id: ins-0360, spice: 0, intimacy: 0, text: {hu: "Szájharmonika", en: "Harmonica"}}
+- {id: ins-0361, spice: 0, intimacy: 0, text: {hu: "Madárodú", en: "Birdhouse"}}
+- {id: ins-0362, spice: 0, intimacy: 0, text: {hu: "Hangyaboly", en: "Anthill"}}
+- {id: ins-0363, spice: 0, intimacy: 0, text: {hu: "Falevélkupac", en: "Pile of leaves"}}
+- {id: ins-0364, spice: 0, intimacy: 0, text: {hu: "Falevélkoszorú", en: "Leaf wreath"}}
+- {id: ins-0365, spice: 0, intimacy: 0, text: {hu: "Makk", en: "Acorn"}}
+- {id: ins-0366, spice: 0, intimacy: 0, text: {hu: "Eperpalánta", en: "Strawberry plant"}}
+- {id: ins-0367, spice: 0, intimacy: 0, text: {hu: "Gombakalap", en: "Mushroom cap"}}
+- {id: ins-0368, spice: 0, intimacy: 0, text: {hu: "Szélforgó", en: "Windmill toy"}}
+- {id: ins-0369, spice: 0, intimacy: 0, text: {hu: "Kerti hinta", en: "Garden swing"}}
+- {id: ins-0370, spice: 0, intimacy: 0, text: {hu: "Homokozólapát", en: "Sandpit spade"}}
+- {id: ins-0371, spice: 0, intimacy: 0, text: {hu: "Piknikkosár", en: "Picnic basket"}}
+- {id: ins-0372, spice: 0, intimacy: 0, text: {hu: "Térkép", en: "Map"}}
+- {id: ins-0373, spice: 0, intimacy: 0, text: {hu: "Vonatablak", en: "Train window"}}
+- {id: ins-0374, spice: 1, intimacy: 1, text: {hu: "Fordított pulóver", en: "Inside-out jumper"}}
+- {id: ins-0375, spice: 1, intimacy: 1, text: {hu: "Felemás kesztyű", en: "Odd gloves"}}
+- {id: ins-0376, spice: 1, intimacy: 1, text: {hu: "Ajándékkártya", en: "Gift card"}}
+- {id: ins-0377, spice: 1, intimacy: 1, text: {hu: "Üdvözlőlap", en: "Greeting card"}}
+- {id: ins-0378, spice: 1, intimacy: 1, text: {hu: "Névcímke", en: "Name tag"}}
+- {id: ins-0379, spice: 1, intimacy: 1, text: {hu: "Spenót a fogban", en: "Spinach in your teeth"}}
+- {id: ins-0380, spice: 1, intimacy: 1, text: {hu: "Rágógumi a kabáton", en: "Gum on a coat"}}
+- {id: ins-0381, spice: 1, intimacy: 1, text: {hu: "Szétpukkadt lufi", en: "Burst balloon"}}
+- {id: ins-0382, spice: 1, intimacy: 1, text: {hu: "Furulya", en: "Recorder"}}
+- {id: ins-0383, spice: 1, intimacy: 1, text: {hu: "Kapucsengő", en: "Gate buzzer"}}
+- {id: ins-0384, spice: 1, intimacy: 1, text: {hu: "Automatafotó", en: "Photo booth strip"}}
+- {id: ins-0385, spice: 1, intimacy: 1, text: {hu: "Jelmezfotó", en: "Costume photo"}}
+- {id: ins-0386, spice: 1, intimacy: 1, text: {hu: "Kiborított váza", en: "Knocked-over vase"}}
+- {id: ins-0387, spice: 1, intimacy: 1, text: {hu: "Megégett torta", en: "Burnt cake"}}
+- {id: ins-0388, spice: 1, intimacy: 1, text: {hu: "Taxi", en: "Taxi"}}
+- {id: ins-0389, spice: 1, intimacy: 1, text: {hu: "Rossz emelet", en: "Wrong floor"}}
+- {id: ins-0390, spice: 1, intimacy: 1, text: {hu: "Elfelejtett kulcs", en: "Forgotten key"}}
+- {id: ins-0391, spice: 1, intimacy: 1, text: {hu: "Felborított tábla", en: "Overturned board"}}
+- {id: ins-0392, spice: 2, intimacy: 1, text: {hu: "Hátralék", en: "Arrears"}}
+- {id: ins-0393, spice: 2, intimacy: 1, text: {hu: "Hitelkérelem", en: "Loan application"}}
+- {id: ins-0394, spice: 2, intimacy: 1, text: {hu: "Munkaszerződés", en: "Employment contract"}}
+- {id: ins-0395, spice: 2, intimacy: 1, text: {hu: "Adóbevallás", en: "Tax return"}}
+- {id: ins-0396, spice: 2, intimacy: 1, text: {hu: "Téves átutalás", en: "Wrong transfer"}}
+- {id: ins-0397, spice: 2, intimacy: 1, text: {hu: "Állásajánlat", en: "Job offer"}}
+- {id: ins-0398, spice: 2, intimacy: 1, text: {hu: "Pályázat", en: "Application"}}
+- {id: ins-0399, spice: 2, intimacy: 1, text: {hu: "Biztosítási díj", en: "Insurance premium"}}
+- {id: ins-0400, spice: 2, intimacy: 1, text: {hu: "Lakbéremelés", en: "Rent rise"}}
+- {id: ins-0401, spice: 2, intimacy: 1, text: {hu: "Kölcsön", en: "Loan"}}
+- {id: ins-0402, spice: 2, intimacy: 1, text: {hu: "Örökség", en: "Inheritance"}}
+- {id: ins-0403, spice: 2, intimacy: 1, text: {hu: "Munkahelyi hiba", en: "Work mistake"}}
+- {id: ins-0404, spice: 2, intimacy: 1, text: {hu: "Önéletrajz", en: "CV"}}
+- {id: ins-0405, spice: 2, intimacy: 1, text: {hu: "Elveszett zakó", en: "Lost jacket"}}
+- {id: ins-0406, spice: 2, intimacy: 1, text: {hu: "Albérleti szerződés", en: "Tenancy agreement"}}
+- {id: ins-0407, spice: 2, intimacy: 1, text: {hu: "Lakáskulcs", en: "House key"}}
+- {id: ins-0408, spice: 2, intimacy: 1, text: {hu: "Foglalási díj", en: "Booking fee"}}
+- {id: ins-0409, spice: 2, intimacy: 1, text: {hu: "Lejárt gyógyszer", en: "Expired medicine"}}
+- {id: ins-0410, spice: 2, intimacy: 1, text: {hu: "Fejfájáscsillapító", en: "Painkiller"}}
+- {id: ins-0411, spice: 2, intimacy: 1, text: {hu: "Lehelet", en: "Bad breath"}}
+- {id: ins-0412, spice: 2, intimacy: 1, text: {hu: "Körömgomba", en: "Nail fungus"}}
+- {id: ins-0413, spice: 2, intimacy: 1, text: {hu: "Izzadt ágynemű", en: "Sweaty bedding"}}
+- {id: ins-0414, spice: 2, intimacy: 1, text: {hu: "Mosatlan kabát", en: "Unwashed coat"}}
+- {id: ins-0415, spice: 2, intimacy: 1, text: {hu: "Lakótársi étel", en: "Flatmate's food"}}
+- {id: ins-0416, spice: 3, intimacy: 1, text: {hu: "Álláskeresési terv", en: "Job-hunting plan"}}
+- {id: ins-0417, spice: 3, intimacy: 1, text: {hu: "Felmondási fantázia", en: "Resignation fantasy"}}
+- {id: ins-0418, spice: 3, intimacy: 1, text: {hu: "Bankszámlaegyenleg", en: "Bank balance"}}
+- {id: ins-0419, spice: 3, intimacy: 1, text: {hu: "Hitelkártyatartozás", en: "Credit card debt"}}
+- {id: ins-0420, spice: 3, intimacy: 1, text: {hu: "Orvosi levél", en: "Medical letter"}}
+- {id: ins-0421, spice: 3, intimacy: 1, text: {hu: "Nadrág ülepe", en: "Seat of the trousers"}}
+- {id: ins-0422, spice: 3, intimacy: 1, text: {hu: "Leszakadt szoknya", en: "Ripped skirt"}}
+- {id: ins-0423, spice: 3, intimacy: 1, text: {hu: "Elfogyott vécépapír", en: "No toilet paper"}}
+- {id: ins-0424, spice: 3, intimacy: 1, text: {hu: "Túlcsorduló vécé", en: "Overflowing loo"}}
+- {id: ins-0425, spice: 3, intimacy: 1, text: {hu: "Szemeteszsák", en: "Bin bag"}}
+- {id: ins-0426, spice: 3, intimacy: 1, text: {hu: "Hányózacskó", en: "Sick bag"}}
+- {id: ins-0427, spice: 3, intimacy: 1, text: {hu: "Használt zsebkendő", en: "Used tissue"}}
+- {id: ins-0428, spice: 3, intimacy: 1, text: {hu: "Koszos alsónemű", en: "Dirty underwear"}}
+- {id: ins-0429, spice: 3, intimacy: 1, text: {hu: "Műfogsor", en: "Dentures"}}
+- {id: ins-0430, spice: 3, intimacy: 1, text: {hu: "Szennyes bőrönd", en: "Suitcase of dirty laundry"}}
