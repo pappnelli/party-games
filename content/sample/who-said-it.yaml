@@ -1,191 +1,121 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: who-0001, spice: 0, intimacy: 0, text: {hu: "Írj egy furcsa véleményt, amit tényleg gondolsz.", en: "Write a weird opinion you really hold."}}
-- {id: who-0002, spice: 0, intimacy: 0, text: {hu: "Írd le a tipikus mondatod.", en: "Write the sentence you say all the time."}}
-- {id: who-0003, spice: 0, intimacy: 0, text: {hu: "Mi lenne a sírfeliratod?", en: "What would your epitaph be?"}}
-- {id: who-0004, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amitől irracionálisan félsz.", en: "Write something you are irrationally afraid of."}}
-- {id: who-0005, spice: 0, intimacy: 0, text: {hu: "Milyen szuperképességet kérnél, és mire használnád?", en: "Which superpower would you take, and what for?"}}
-- {id: who-0006, spice: 0, intimacy: 0, text: {hu: "Írj egy aranyköpést, mintha híres lennél.", en: "Write a quote as if you were famous."}}
-- {id: who-0007, spice: 0, intimacy: 0, text: {hu: "Mi a legfurcsább dolog, amit gyűjtenél?", en: "What is the oddest thing you would collect?"}}
-- {id: who-0008, spice: 0, intimacy: 0, text: {hu: "Írd le a tökéletes vasárnapodat egy mondatban.", en: "Describe your perfect Sunday in one sentence."}}
-- {id: who-0009, spice: 0, intimacy: 0, text: {hu: "Mi lenne a könyved címe, ha az életedről szólna?", en: "What would the book about your life be called?"}}
-- {id: who-0010, spice: 0, intimacy: 0, text: {hu: "Mit vinnél magaddal egy lakatlan szigetre?", en: "What would you take to a desert island?"}}
-- {id: who-0011, spice: 0, intimacy: 0, text: {hu: "Írj egy törvényt, amit azonnal bevezetnél.", en: "Write a law you would pass today."}}
-- {id: who-0012, spice: 0, intimacy: 0, text: {hu: "Mi a legrosszabb ajándék, amit adni lehet?", en: "What is the worst possible present?"}}
-- {id: who-0013, spice: 0, intimacy: 0, text: {hu: "Milyen illat juttatja eszedbe a gyerekkorodat?", en: "Which smell takes you back to childhood?"}}
-- {id: who-0014, spice: 0, intimacy: 0, text: {hu: "Mi az a dolog, amit mindenki szeret, te viszont nem?", en: "What does everyone love that you don't?"}}
-- {id: who-0015, spice: 0, intimacy: 0, text: {hu: "Ha lenne egy saját boltod, mit árulnál?", en: "If you had a shop, what would it sell?"}}
-- {id: who-0016, spice: 0, intimacy: 0, text: {hu: "Írj egy mondatot, amit soha nem hallanának tőled.", en: "Write a sentence nobody would ever hear from you."}}
-- {id: who-0017, spice: 0, intimacy: 0, text: {hu: "Milyen állat lennél egy hétre?", en: "Which animal would you be for a week?"}}
-- {id: who-0018, spice: 0, intimacy: 0, text: {hu: "Mi a titkos fegyvered a konyhában?", en: "What is your secret weapon in the kitchen?"}}
-- {id: who-0019, spice: 0, intimacy: 0, text: {hu: "Mi volt a legjobb dolog, amit valaha ettél? Írd le egy mondatban.", en: "Describe the best thing you ever ate in one sentence."}}
-- {id: who-0020, spice: 0, intimacy: 0, text: {hu: "Írj egy szabályt, amit a lakótársaidnak adnál.", en: "Write one rule you would give your flatmates."}}
-- {id: who-0021, spice: 0, intimacy: 0, text: {hu: "Mit kiáltanál, ha megnyernéd a lottót?", en: "What would you shout if you won the lottery?"}}
-- {id: who-0022, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit sosem fogsz megérteni.", en: "Write one thing you will never understand."}}
-- {id: who-0023, spice: 0, intimacy: 0, text: {hu: "Mi lenne a saját parfümöd neve?", en: "What would your own perfume be called?"}}
-- {id: who-0024, spice: 0, intimacy: 0, text: {hu: "Írj egy kifogást, amit már használtál.", en: "Write an excuse you have really used."}}
-- {id: who-0025, spice: 0, intimacy: 0, text: {hu: "Ha lenne egy szobrod, mit csinálnál rajta?", en: "If you had a statue, what would it be doing?"}}
-- {id: who-0026, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amiben titokban versenyzel másokkal.", en: "Write something you secretly compete at."}}
-- {id: who-0027, spice: 0, intimacy: 0, text: {hu: "Mi a tökéletes reggeli három szóban?", en: "The perfect breakfast in three words."}}
-- {id: who-0028, spice: 0, intimacy: 0, text: {hu: "Írj egy tanácsot a tízéves önmagadnak.", en: "Write one piece of advice to your ten-year-old self."}}
-- {id: who-0029, spice: 0, intimacy: 0, text: {hu: "Mi lenne az első dolgod láthatatlanként?", en: "What would you do first if you were invisible?"}}
-- {id: who-0030, spice: 0, intimacy: 0, text: {hu: "Írj egy mondatot, amivel a reggeledet jellemeznéd.", en: "Sum up your mornings in one sentence."}}
-- {id: who-0031, spice: 0, intimacy: 0, text: {hu: "Írj egy apróságot, amin indokolatlanul fel tudod húzni magad.", en: "Write a trifle you can get unreasonably annoyed by."}}
-- {id: who-0032, spice: 0, intimacy: 0, text: {hu: "Írj egy népszerű ételt, amit te bármikor kihagynál.", en: "Write a popular food you would skip any time."}}
-- {id: who-0033, spice: 0, intimacy: 0, text: {hu: "Írj egy ételkombinációt, amit mások furcsának találnának.", en: "Write a food combination others would find odd."}}
-- {id: who-0034, spice: 0, intimacy: 0, text: {hu: "Írj egy házimunkát, amit mindig az utolsó pillanatig halogatsz.", en: "Write a chore you always put off until the last moment."}}
-- {id: who-0035, spice: 0, intimacy: 0, text: {hu: "Írj egy mondatot, amit túl gyakran mondasz.", en: "Write a sentence you say too often."}}
-- {id: who-0036, spice: 0, intimacy: 0, text: {hu: "Írj egy apró dolgot, amitől rögtön jobb kedved lesz.", en: "Write a small thing that instantly puts you in a better mood."}}
-- {id: who-0037, spice: 0, intimacy: 0, text: {hu: "Írj egy szokást, amivel titokban időt pazarolsz.", en: "Write a habit with which you secretly waste time."}}
-- {id: who-0038, spice: 0, intimacy: 0, text: {hu: "Írj egy teljesen hétköznapi dolgot, amiben meglepően ügyetlen vagy.", en: "Write a completely ordinary thing you're surprisingly clumsy at."}}
-- {id: who-0039, spice: 0, intimacy: 0, text: {hu: "Írj egy vásárlást, amit a boltban még remek ötletnek hittél.", en: "Write a purchase you still thought was a great idea in the shop."}}
-- {id: who-0040, spice: 0, intimacy: 0, text: {hu: "Írj egy kifogást, amit legszívesebben használnál egy lemondott programhoz.", en: "Write an excuse you'd most like to use for a cancelled plan."}}
-- {id: who-0041, spice: 0, intimacy: 0, text: {hu: "Írj egy hétköznapi szabályt, amit legszívesebben azonnal eltörölnél.", en: "Write an everyday rule you'd abolish at once."}}
-- {id: who-0042, spice: 0, intimacy: 0, text: {hu: "Írj egy apró, ártalmatlan luxust, amire szívesen költesz.", en: "Write a small, harmless luxury you gladly spend money on."}}
-- {id: who-0043, spice: 0, intimacy: 0, text: {hu: "Írj egy népszerű időtöltést, aminek sosem értetted a vonzerejét.", en: "Write a popular pastime whose appeal you never understood."}}
-- {id: who-0044, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit akkor csinálsz, amikor biztosan senki sem lát.", en: "Write something you do when you're sure nobody is watching."}}
-- {id: who-0045, spice: 0, intimacy: 0, text: {hu: "Írj egy tehetséget, amivel egy teljesen haszontalan versenyt megnyernél.", en: "Write a talent with which you'd win a completely useless contest."}}
-- {id: who-0046, spice: 0, intimacy: 0, text: {hu: "Írj egy mondatot, amit egy rosszul sikerült vacsorán udvariasságból mondanál.", en: "Write a sentence you'd say out of politeness at a failed dinner."}}
-- {id: who-0047, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amitől azonnal otthon érzed magad valahol.", en: "Write something that instantly makes you feel at home somewhere."}}
-- {id: who-0048, spice: 0, intimacy: 0, text: {hu: "Írj egy apró szokást, amit nehezen viselsz másokban.", en: "Write a small habit you find hard to bear in others."}}
-- {id: who-0049, spice: 0, intimacy: 0, text: {hu: "Írj egy témát, amiről túl sokáig tudnál lelkesen beszélni.", en: "Write a topic you could talk about enthusiastically for far too long."}}
-- {id: who-0050, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amiben indokolatlanul válogatós vagy.", en: "Write something you're unreasonably picky about."}}
-- {id: who-0051, spice: 1, intimacy: 1, text: {hu: "Írj egy ártatlan mondatot, amivel szerinted jól lehet flörtölni.", en: "Write an innocent sentence you think works well for flirting."}}
-- {id: who-0052, spice: 1, intimacy: 1, text: {hu: "Írj egy bókot, amitől biztosan zavarba jönnél.", en: "Write a compliment that would definitely embarrass you."}}
-- {id: who-0053, spice: 1, intimacy: 1, text: {hu: "Írj egy jelet, amiből szerinted észrevehető, ha valaki flörtöl.", en: "Write a sign by which you think you can tell someone is flirting."}}
-- {id: who-0054, spice: 1, intimacy: 1, text: {hu: "Írj egy dalt, amit egy kínosan romantikus pillanat alá választanál.", en: "Write a song you'd pick for an awkwardly romantic moment."}}
-- {id: who-0055, spice: 1, intimacy: 1, text: {hu: "Írj egy dolgot, amitől számodra azonnal vonzóbb lesz valaki.", en: "Write something that instantly makes someone more attractive to you."}}
-- {id: who-0056, spice: 1, intimacy: 1, text: {hu: "Írj egy helyet, ahol szívesen csókolóznál.", en: "Write a place where you'd gladly kiss."}}
-- {id: who-0057, spice: 2, intimacy: 1, text: {hu: "Írj egy randiötletet, amire gondolkodás nélkül igent mondanál.", en: "Write a date idea you'd say yes to without thinking."}}
-- {id: who-0058, spice: 2, intimacy: 1, text: {hu: "Írj egy mondatot, amit sosem szeretnél hallani az első randin.", en: "Write a sentence you never want to hear on a first date."}}
-- {id: who-0059, spice: 2, intimacy: 1, text: {hu: "Írj egy apróságot, ami miatt egy randi közben elillanhat a lelkesedésed.", en: "Write a trifle that could make your enthusiasm vanish during a date."}}
-- {id: who-0060, spice: 2, intimacy: 1, text: {hu: "Írj egy üzenetet, amit szívesen kapnál egy jól sikerült randi után.", en: "Write a message you'd love to get after a date that went well."}}
-- {id: who-0061, spice: 2, intimacy: 1, text: {hu: "Írj egy dolgot, amitől szerinted igazán jó lehet egy csók.", en: "Write something that you think makes a kiss really good."}}
-- {id: who-0062, spice: 2, intimacy: 1, text: {hu: "Írj egy romantikus gesztust, amit a filmek túlértékelnek.", en: "Write a romantic gesture that films overrate."}}
-- {id: who-0063, spice: 2, intimacy: 1, text: {hu: "Írj egy ártatlan helyzetet, ami számodra meglepően érzéki lehet.", en: "Write an innocent situation that could be surprisingly sensual to you."}}
-- {id: who-0064, spice: 2, intimacy: 1, text: {hu: "Írj egy mondatot, amivel finoman jeleznéd, hogy szeretnél valakit megcsókolni.", en: "Write a sentence with which you'd gently signal you want to kiss someone."}}
-- {id: who-0065, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, amit szívesen hallanál szex közben.", en: "Write something you'd gladly hear during sex."}}
-- {id: who-0066, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, amit nagyon nem szeretnél hallani szex közben.", en: "Write something you'd really not want to hear during sex."}}
-- {id: who-0067, spice: 3, intimacy: 1, text: {hu: "Írj egy zenét, ami szerinted teljesen tönkretenné a hangulatot szex közben.", en: "Write a piece of music that you think would completely ruin the mood during sex."}}
-- {id: who-0068, spice: 3, intimacy: 1, text: {hu: "Írj egy helyet a hálószobán kívül, ahol szívesen szexelnél.", en: "Write a place outside the bedroom where you'd gladly have sex."}}
-- {id: who-0069, spice: 3, intimacy: 1, text: {hu: "Írj egy apróságot, ami szerinted szex előtt különösen vonzó lehet.", en: "Write a trifle you think is especially attractive before sex."}}
-- {id: who-0070, spice: 3, intimacy: 1, text: {hu: "Írj egy kedves mondatot, amivel jeleznéd, hogy szex közben változtatnál valamin.", en: "Write a kind sentence with which you'd signal you'd change something during sex."}}
-- {id: who-0071, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit mindig ellenőrzöl, mielőtt elindulsz otthonról.", en: "Write something you always check before leaving home."}}
-- {id: who-0072, spice: 0, intimacy: 0, text: {hu: "Írj egy ételt, amit bármilyen napszakban szívesen ennél.", en: "Write a food you'd gladly eat at any time of day."}}
-- {id: who-0073, spice: 0, intimacy: 0, text: {hu: "Írj egy tárgyat, ami szerinted indokolatlanul sok helyet foglal otthon.", en: "Write an object you think takes up unreasonably much space at home."}}
-- {id: who-0074, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit rendszeresen keresel a lakásban.", en: "Write something you regularly look for in the flat."}}
-- {id: who-0075, spice: 0, intimacy: 0, text: {hu: "Írj egy helyzetet, amikor szinte mindig elkésel.", en: "Write a situation in which you're almost always late."}}
-- {id: who-0076, spice: 0, intimacy: 0, text: {hu: "Írj egy illatot, amitől rögtön megéhezel.", en: "Write a smell that makes you hungry at once."}}
-- {id: who-0077, spice: 0, intimacy: 0, text: {hu: "Írj egy konyhai feladatot, amit szívesen átadnál másnak.", en: "Write a kitchen task you'd gladly hand to someone else."}}
-- {id: who-0078, spice: 0, intimacy: 0, text: {hu: "Írj egy bolti terméket, amiből rendszeresen többet veszel a tervezettnél.", en: "Write a shop product you regularly buy more of than planned."}}
-- {id: who-0079, spice: 0, intimacy: 0, text: {hu: "Írj egy hétköznapi hangot, amit meglepően megnyugtatónak találsz.", en: "Write an everyday sound you find surprisingly calming."}}
-- {id: who-0080, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit gyerekként egészen máshogy képzeltél el a felnőttéletről.", en: "Write something you imagined quite differently about adult life as a child."}}
-- {id: who-0081, spice: 0, intimacy: 0, text: {hu: "Írj egy filmtípust, amit szinte lehetetlen veled megnézetni.", en: "Write a type of film it's nearly impossible to get you to watch."}}
-- {id: who-0082, spice: 0, intimacy: 0, text: {hu: "Írj egy apróságot, ami alapján azonnal szimpatikus lesz neked egy hely.", en: "Write a trifle that makes you like a place at once."}}
-- {id: who-0083, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit szerinted minden nyaralásra felesleges bepakolni.", en: "Write something you think is pointless to pack for any holiday."}}
-- {id: who-0084, spice: 0, intimacy: 0, text: {hu: "Írj egy helyzetet, amiben meglepően versengővé válsz.", en: "Write a situation in which you become surprisingly competitive."}}
-- {id: who-0085, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit túl komolyan szoktál megtervezni.", en: "Write something you tend to plan too seriously."}}
-- {id: who-0086, spice: 0, intimacy: 0, text: {hu: "Írj egy helyzetet, amikor legszívesebben láthatatlanná válnál.", en: "Write a situation when you'd most like to become invisible."}}
-- {id: who-0087, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit szerinted túl korán kezdenek ünnepelni az emberek.", en: "Write something you think people start celebrating too early."}}
-- {id: who-0088, spice: 0, intimacy: 0, text: {hu: "Írj egy témát, amiben rendszeresen kikérik a tanácsodat.", en: "Write a topic on which people regularly ask your advice."}}
-- {id: who-0089, spice: 0, intimacy: 0, text: {hu: "Írj egy feladatot, amihez mindig kedvet kell gyűjtened.", en: "Write a task you always have to gather the will for."}}
-- {id: who-0090, spice: 0, intimacy: 0, text: {hu: "Írj egy címet annak a filmnek, amelyik a mai napodról szólna.", en: "Write a title for the film that would be about your day today."}}
-- {id: who-0091, spice: 1, intimacy: 1, text: {hu: "Írj egy helyzetet, amelyben szerinted nehéz észrevenni a flörtöt.", en: "Write a situation in which you think it's hard to notice flirting."}}
-- {id: who-0092, spice: 1, intimacy: 1, text: {hu: "Írj egy tulajdonságot, ami miatt szívesen kezdeményeznél beszélgetést valakivel.", en: "Write a quality that would make you gladly start a conversation with someone."}}
-- {id: who-0093, spice: 1, intimacy: 1, text: {hu: "Írj egy kérdést, amivel játékosan beszélgetést kezdeményeznél valakivel, aki tetszik.", en: "Write a question with which you'd playfully start a conversation with someone you like."}}
-- {id: who-0094, spice: 1, intimacy: 1, text: {hu: "Írj egy filmes helyszínt, ahol szívesen átélnél egy romantikus jelenetet.", en: "Write a film location where you'd gladly live out a romantic scene."}}
-- {id: who-0095, spice: 1, intimacy: 1, text: {hu: "Írj egy ártatlan ürügyet, amivel folytatnál egy jól alakuló beszélgetést.", en: "Write an innocent excuse with which you'd continue a conversation that's going well."}}
-- {id: who-0096, spice: 1, intimacy: 1, text: {hu: "Írj egy jelet, amiből szerinted látszik, hogy két ember között működik a kémia.", en: "Write a sign by which you think you can see chemistry between two people."}}
-- {id: who-0097, spice: 2, intimacy: 1, text: {hu: "Írj egy programot, ami szerinted túl nagy vállalás lenne első randinak.", en: "Write a plan you think would be too big a commitment for a first date."}}
-- {id: who-0098, spice: 2, intimacy: 1, text: {hu: "Írj egy apró figyelmességet, amitől különlegesnek éreznéd magad egy randin.", en: "Write a small gesture that would make you feel special on a date."}}
-- {id: who-0099, spice: 2, intimacy: 1, text: {hu: "Írj egy kérdést, amit szívesen feltennél egy jól sikerült első randin.", en: "Write a question you'd gladly ask on a first date that went well."}}
-- {id: who-0100, spice: 2, intimacy: 1, text: {hu: "Írj egy rövid üzenetet, amivel kedvesen visszautasítanál egy második randit.", en: "Write a short message with which you'd kindly turn down a second date."}}
-- {id: who-0101, spice: 2, intimacy: 1, text: {hu: "Írj egy dolgot, ami segít neked ellazulni egy intim pillanatban.", en: "Write something that helps you relax in an intimate moment."}}
-- {id: who-0102, spice: 2, intimacy: 1, text: {hu: "Írj egy öltözéket, amiben különösen vonzónak érzed magad.", en: "Write an outfit in which you feel especially attractive."}}
-- {id: who-0103, spice: 2, intimacy: 1, text: {hu: "Írj egy apró gesztust, ami számodra romantikusabb egy nagy ajándéknál.", en: "Write a small gesture that's more romantic to you than a big present."}}
-- {id: who-0104, spice: 2, intimacy: 1, text: {hu: "Írj egy dolgot, ami szerinted segít, hogy két ember között kialakuljon a vonzalom.", en: "Write something you think helps attraction develop between two people."}}
-- {id: who-0105, spice: 3, intimacy: 1, text: {hu: "Írj egy kérdést, amivel szex előtt kedvesen rákérdeznél a másik vágyaira.", en: "Write a question with which you'd kindly ask about the other's wishes before sex."}}
-- {id: who-0106, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, amitől számodra kényelmesebb lehet beszélni a szexről.", en: "Write something that would make it more comfortable for you to talk about sex."}}
-- {id: who-0107, spice: 3, intimacy: 1, text: {hu: "Írj egy érzéki érintést, amit szívesen kérnél szex közben.", en: "Write a sensual touch you'd gladly ask for during sex."}}
-- {id: who-0108, spice: 3, intimacy: 1, text: {hu: "Írj egy hétköznapi tárgyat, ami szerinted furcsán nézne ki az ágy mellett szex közben.", en: "Write an everyday object you think would look odd by the bed during sex."}}
-- {id: who-0109, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, ami segítene visszatalálni a hangulathoz egy nevetős szexuális baki után.", en: "Write something that would help you find the mood again after a funny bedroom blooper."}}
-- {id: who-0110, spice: 3, intimacy: 1, text: {hu: "Írj egy mondatot, amivel szex előtt jeleznéd, hogy mire nincs kedved.", en: "Write a sentence with which you'd signal before sex what you're not in the mood for."}}
-- {id: who-0111, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit rendszeresen otthon felejtesz.", en: "Write something you regularly leave at home."}}
-- {id: who-0112, spice: 0, intimacy: 0, text: {hu: "Írj egy zenét, amitől rögtön táncolni támad kedved.", en: "Write a piece of music that instantly makes you want to dance."}}
-- {id: who-0113, spice: 0, intimacy: 0, text: {hu: "Írj egy szokást, amihez akkor is ragaszkodsz, ha sietsz.", en: "Write a habit you cling to even when you're in a hurry."}}
-- {id: who-0114, spice: 0, intimacy: 0, text: {hu: "Írj egy munkát, amit kíváncsiságból egy napig kipróbálnál.", en: "Write a job you'd try for a day out of curiosity."}}
-- {id: who-0115, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit gyerekként nagyon szerettél gyűjteni.", en: "Write something you loved collecting as a child."}}
-- {id: who-0116, spice: 0, intimacy: 0, text: {hu: "Írj egy családi ételt, aminek az illatát azonnal felismernéd.", en: "Write a family dish whose smell you'd recognise at once."}}
-- {id: who-0117, spice: 0, intimacy: 0, text: {hu: "Írj egy úticélt, ahová szívesen visszatérnél.", en: "Write a destination you'd gladly return to."}}
-- {id: who-0118, spice: 0, intimacy: 0, text: {hu: "Írj egy ételt, amit szívesen megtanulnál elkészíteni.", en: "Write a food you'd gladly learn to cook."}}
-- {id: who-0119, spice: 0, intimacy: 0, text: {hu: "Írj egy tárgyat, amit nehezen dobnál ki.", en: "Write an object you'd find hard to throw away."}}
-- {id: who-0120, spice: 0, intimacy: 0, text: {hu: "Írj egy hétköznapi bosszúságot, amit egy varázslattal megszüntetnél.", en: "Write an everyday annoyance you'd get rid of with a spell."}}
-- {id: who-0121, spice: 1, intimacy: 1, text: {hu: "Írj egy kifogást, amivel időt nyernél, ha még pizsamában érkeznének a vendégek.", en: "Write an excuse with which you'd buy time if guests arrived while you were still in pyjamas."}}
-- {id: who-0122, spice: 1, intimacy: 1, text: {hu: "Írj egy dolgot, amit pánikból bedobnál egy szekrénybe a vendégek érkezése előtt.", en: "Write something you'd throw in a cupboard in a panic before guests arrive."}}
-- {id: who-0123, spice: 1, intimacy: 1, text: {hu: "Írj egy dalt, amit teljes átéléssel énekelnél, ha senki sem hallaná.", en: "Write a song you'd sing with full feeling if nobody could hear."}}
-- {id: who-0124, spice: 1, intimacy: 1, text: {hu: "Írj egy dolgot, amit titokban ellenőriznél magadon egy videóhívás közben.", en: "Write something you'd secretly check on yourself during a video call."}}
-- {id: who-0125, spice: 1, intimacy: 1, text: {hu: "Írj egy kínos félrehallást, ami akár veled is megtörténhetne.", en: "Write an embarrassing mishearing that could happen to you too."}}
-- {id: who-0126, spice: 1, intimacy: 1, text: {hu: "Írj egy ruhadarabot, amit csak otthon mernél viselni.", en: "Write a piece of clothing you'd only dare to wear at home."}}
-- {id: who-0127, spice: 1, intimacy: 1, text: {hu: "Írj egy dolgot, amit udvariasságból végighallgatnál, pedig nagyon unnád.", en: "Write something you'd politely sit through though you'd be very bored."}}
-- {id: who-0128, spice: 1, intimacy: 1, text: {hu: "Írj egy mondatot, amit akkor mondanál, ha véletlenül rossz asztalhoz ülnél egy étteremben.", en: "Write a sentence you'd say if you accidentally sat at the wrong table in a restaurant."}}
-- {id: who-0129, spice: 1, intimacy: 1, text: {hu: "Írj egy ártalmatlan dolgot, amiről túl magabiztosan szoktál véleményt mondani.", en: "Write a harmless thing you give your opinion on with too much confidence."}}
-- {id: who-0130, spice: 1, intimacy: 1, text: {hu: "Írj egy dolgot, amit akkor tennél, ha egy napra te oszthatnád be mindenki munkaidejét.", en: "Write what you'd do if you could set everyone's working hours for a day."}}
-- {id: who-0131, spice: 2, intimacy: 1, text: {hu: "Írj egy kifogást, amivel már leplezted, hogy nincs kedved találkozni valakivel.", en: "Write an excuse with which you've already covered up not feeling like meeting someone."}}
-- {id: who-0132, spice: 2, intimacy: 1, text: {hu: "Írj egy dolgot, amire szerinted túl könnyű elkölteni az utolsó tartalékodat.", en: "Write something you think it's too easy to spend your last reserve on."}}
-- {id: who-0133, spice: 2, intimacy: 1, text: {hu: "Írj egy üzenetet, amit másnaposan semmiképp sem szeretnél megtalálni a telefonodban.", en: "Write a message you'd never want to find in your phone when hungover."}}
-- {id: who-0134, spice: 2, intimacy: 1, text: {hu: "Írj egy témát, amiről inkább hallgatsz egy családi ebéden a vita elkerülése miatt.", en: "Write a topic you stay quiet about at a family lunch to avoid an argument."}}
-- {id: who-0135, spice: 2, intimacy: 1, text: {hu: "Írj egy dolgot, amit kellemetlen lenne elmagyaráznod, ha a főnököd meglátná a böngésződben.", en: "Write something it would be awkward to explain if your boss saw it in your browser."}}
-- {id: who-0136, spice: 2, intimacy: 1, text: {hu: "Írj egy felnőtt teendőt, amit a következményei ellenére is hajlamos vagy halogatni.", en: "Write an adult chore you tend to put off despite the consequences."}}
-- {id: who-0137, spice: 2, intimacy: 1, text: {hu: "Írj egy dolgot, amiről nehezen ismernéd be egy barátodnak, hogy irigy vagy rá.", en: "Write something you'd find hard to admit to a friend that you're jealous of."}}
-- {id: who-0138, spice: 2, intimacy: 1, text: {hu: "Írj egy vásárlást, aminek az árát kényelmetlen lenne elárulnod a veled élőknek.", en: "Write a purchase whose price you'd be uncomfortable telling the people you live with."}}
-- {id: who-0139, spice: 2, intimacy: 1, text: {hu: "Írj egy hazugságot, amibe szerinted könnyű belebonyolódni a munkahelyen.", en: "Write a lie you think it's easy to get tangled in at work."}}
-- {id: who-0140, spice: 2, intimacy: 1, text: {hu: "Írj egy döntést, amitől tartanál, ha holnap új városba kellene költöznöd.", en: "Write a decision you'd fear if you had to move to a new city tomorrow."}}
-- {id: who-0141, spice: 3, intimacy: 1, text: {hu: "Írj egy magyarázatot, amitől még kínosabb lenne, ha valaki rád nyitna egy próbafülkében.", en: "Write an explanation that would make it even more embarrassing if someone walked in on you in a changing room."}}
-- {id: who-0142, spice: 3, intimacy: 1, text: {hu: "Írj egy mondatot, amit rémálom lenne másnap visszahallani magadtól a céges buli felvételén.", en: "Write a sentence that would be a nightmare to hear back from yourself on the work-party recording the next day."}}
-- {id: who-0143, spice: 3, intimacy: 1, text: {hu: "Írj egy fürdőszobai bakit, amit a legszívesebben örökre eltitkolnál a vendéglátód elől.", en: "Write a bathroom blunder you'd most like to hide forever from your host."}}
-- {id: who-0144, spice: 3, intimacy: 1, text: {hu: "Írj egy mondatot, amitől lefagynál, ha véletlenül a családi csoportba küldenéd.", en: "Write a sentence that would freeze you if you accidentally sent it to the family group."}}
-- {id: who-0145, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, amit nagyon ciki lenne a főnöködnek megtalálnia a munkahelyi fiókodban.", en: "Write something that would be really embarrassing for your boss to find in your work drawer."}}
-- {id: who-0146, spice: 3, intimacy: 1, text: {hu: "Írj egy kifogást, amit másnap adnál elő, ha a bulin sírva összevesztél volna a születésnapi tortával.", en: "Write an excuse you'd give the next day if you'd tearfully fallen out with the birthday cake at a party."}}
-- {id: who-0147, spice: 3, intimacy: 1, text: {hu: "Írj egy kínos jelenetet, amitől legszívesebben elsüllyednél egy zsúfolt buszon.", en: "Write an awkward scene that would make you want to sink into the ground on a crowded bus."}}
-- {id: who-0148, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, amitől kínos lenne egy családi ebéden kivetíteni a keresési előzményeidet.", en: "Write something that would make it awkward to project your search history at a family lunch."}}
-- {id: who-0149, spice: 3, intimacy: 1, text: {hu: "Írj egy mondatot, amit senki nem szeretne a lakótársától hallani, miközben a fürdőszobát takarítja.", en: "Write a sentence nobody would want to hear from their flatmate while they clean the bathroom."}}
-- {id: who-0150, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, ami miatt elsüllyednél, ha egy szállodában fizetéskor hangosan felolvasnák a számládat.", en: "Write something you'd sink into the ground over if your hotel bill were read out loud at check-out."}}
-- {id: who-0151, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit mindig magaddal viszel egy hosszabb útra.", en: "Write something you always take with you on a longer trip."}}
-- {id: who-0152, spice: 0, intimacy: 0, text: {hu: "Írj egy játékot, amit bármikor szívesen elővennél egy összejövetelen.", en: "Write a game you'd gladly bring out at any gathering."}}
-- {id: who-0153, spice: 0, intimacy: 0, text: {hu: "Írj egy házimunkát, amit zenehallgatás közben könnyebben elvégzel.", en: "Write a chore you do more easily while listening to music."}}
-- {id: who-0154, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amit jó lenne még idén megtanulnod.", en: "Write something it would be good to learn this year."}}
-- {id: who-0155, spice: 0, intimacy: 0, text: {hu: "Írj egy gyerekkori ételt, amit ma is szívesen ennél.", en: "Write a childhood food you'd still gladly eat today."}}
-- {id: who-0156, spice: 0, intimacy: 0, text: {hu: "Írj egy ajándékot, aminek szerinted szinte bárki örülne.", en: "Write a present you think nearly anyone would love."}}
-- {id: who-0157, spice: 0, intimacy: 0, text: {hu: "Írj egy helyet, ahol szívesen töltenél el egy esős délutánt.", en: "Write a place where you'd gladly spend a rainy afternoon."}}
-- {id: who-0158, spice: 0, intimacy: 0, text: {hu: "Írj egy alkalmazást, amit a legtöbbször nyitsz meg a telefonodon.", en: "Write the app you open most on your phone."}}
-- {id: who-0159, spice: 0, intimacy: 0, text: {hu: "Írj egy apróságot, amit szívesen gyűjtenél az utazásaidról.", en: "Write a trifle you'd gladly collect from your travels."}}
-- {id: who-0160, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, amitől szerinted igazán finom lesz egy szendvics.", en: "Write what you think makes a sandwich really delicious."}}
-- {id: who-0161, spice: 1, intimacy: 1, text: {hu: "Írj egy feladatot, amiről szívesen elhitetnéd, hogy bonyolultabb, mint valójában.", en: "Write a task you'd gladly make people believe is more complicated than it is."}}
-- {id: who-0162, spice: 1, intimacy: 1, text: {hu: "Írj egy keresőkérdést, amin jót nevetne, aki a vállad fölött olvasná.", en: "Write a search query that would make anyone reading over your shoulder laugh."}}
-- {id: who-0163, spice: 1, intimacy: 1, text: {hu: "Írj egy mondatot, amit akkor mondanál, ha elfelejtenéd annak a nevét, akit be kellene mutatnod.", en: "Write a sentence you'd say if you forgot the name of the person you were supposed to introduce."}}
-- {id: who-0164, spice: 1, intimacy: 1, text: {hu: "Írj egy apróságot, amin meglepően sokáig tudsz töprengeni vásárlás közben.", en: "Write a trifle you can ponder surprisingly long over while shopping."}}
-- {id: who-0165, spice: 1, intimacy: 1, text: {hu: "Írj egy családi történetet, amit rólad már túl sokszor meséltek el.", en: "Write a family story that's been told about you too many times."}}
-- {id: who-0166, spice: 1, intimacy: 1, text: {hu: "Írj egy dolgot, amit megpróbálnál elrejteni, ha váratlanul belépne valaki a szobádba.", en: "Write something you'd try to hide if someone suddenly walked into your room."}}
-- {id: who-0167, spice: 1, intimacy: 1, text: {hu: "Írj egy hétköznapi helyzetet, amikor gyakran úgy teszel, mintha tudnád, mit csinálsz.", en: "Write an everyday situation in which you often pretend to know what you're doing."}}
-- {id: who-0168, spice: 1, intimacy: 1, text: {hu: "Írj egy dolgot, amit utazás előtt mindig túlzásba viszel a készülődésnél.", en: "Write something you overdo when getting ready before a trip."}}
-- {id: who-0169, spice: 1, intimacy: 1, text: {hu: "Írj egy mondatot, amivel lepleznéd, hogy nem hallottad, mit kérdeztek tőled.", en: "Write a sentence you'd use to cover up that you didn't hear what you were asked."}}
-- {id: who-0170, spice: 1, intimacy: 1, text: {hu: "Írj egy apró győzelmet, amit túl látványosan ünnepelnél meg.", en: "Write a small victory you'd celebrate far too showily."}}
-- {id: who-0171, spice: 2, intimacy: 1, text: {hu: "Írj egy dolgot, amit egy buli másnapján legszívesebben egész nap halogatnál.", en: "Write something you'd gladly put off all day the day after a party."}}
-- {id: who-0172, spice: 2, intimacy: 1, text: {hu: "Írj egy témát, amiről nehezen mondanád meg egy barátodnak az igazat.", en: "Write a topic on which you'd find it hard to tell a friend the truth."}}
-- {id: who-0173, spice: 2, intimacy: 1, text: {hu: "Írj egy kiadást, amit kellemetlen lenne megmagyaráznod annak, akivel közösen gazdálkodsz.", en: "Write an expense it would be awkward to explain to the person you share finances with."}}
-- {id: who-0174, spice: 2, intimacy: 1, text: {hu: "Írj egy mondatot, amivel hárítanál, ha valaki rákérdezne, miért kerülted az üzeneteit.", en: "Write a sentence with which you'd deflect if someone asked why you'd avoided their messages."}}
-- {id: who-0175, spice: 2, intimacy: 1, text: {hu: "Írj egy munkahelyi hibát, amitől tartanál, hogy csak napokkal később veszel észre.", en: "Write a work mistake you fear you'd only notice days later."}}
-- {id: who-0176, spice: 2, intimacy: 1, text: {hu: "Írj egy dolgot, amit kényelmetlen lenne bevallanod annak, akivel együtt laksz.", en: "Write something you'd find uncomfortable to admit to the person you live with."}}
-- {id: who-0177, spice: 2, intimacy: 1, text: {hu: "Írj egy vitatott véleményt a pénzkölcsönzésről barátok között.", en: "Write a controversial opinion about lending money between friends."}}
-- {id: who-0178, spice: 2, intimacy: 1, text: {hu: "Írj egy üzenetet, amit megbánnál, ha egy családtagodnak küldenéd a barátod helyett.", en: "Write a message you'd regret sending to a family member instead of your partner."}}
-- {id: who-0179, spice: 2, intimacy: 1, text: {hu: "Írj egy tulajdonságot, amit nehéz lenne beismerned magadról egy állásinterjún.", en: "Write a quality you'd find hard to admit to at a job interview."}}
-- {id: who-0180, spice: 2, intimacy: 1, text: {hu: "Írj egy dolgot, amit megváltoztatnál az életeden, ha nem kellene mások véleményével foglalkoznod.", en: "Write something you'd change in your life if you didn't have to care about others' opinions."}}
-- {id: who-0181, spice: 3, intimacy: 1, text: {hu: "Írj egy mondatot, amitől elsüllyednél, ha véletlenül bekapcsolt mikrofonnal mondanád a főnöködről.", en: "Write a sentence that would make you sink into the ground if you said it about your boss on an open microphone."}}
-- {id: who-0182, spice: 3, intimacy: 1, text: {hu: "Írj egy ürügyet, amivel megpróbálnád kimagyarázni, hogy kiöntötted a vörösbort a házigazda szőnyegére egy házibuliban.", en: "Write an excuse with which you'd try to explain spilling red wine on the host's rug at a house party."}}
-- {id: who-0183, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, amit nagyon kínos lenne egy buliban visszahallani magadról a következő hétfőn.", en: "Write something that would be very embarrassing to hear back about yourself at a party the following Monday."}}
-- {id: who-0184, spice: 3, intimacy: 1, text: {hu: "Írj egy mondatot, amitől lefagynál, ha véletlenül annak küldenéd el, akit épp kibeszélsz.", en: "Write a sentence that would freeze you if you accidentally sent it to the person you're gossiping about."}}
-- {id: who-0185, spice: 3, intimacy: 1, text: {hu: "Írj egy vásárlást, amit kínos lenne kibontani egy teljes családi ebéd előtt.", en: "Write a purchase that would be embarrassing to unwrap in front of a whole family lunch."}}
-- {id: who-0186, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, ami miatt borzasztóan kínos lenne, ha élőben közvetítenék, mit csinálsz egyedül otthon.", en: "Write something that would be terribly embarrassing if a live stream showed what you do alone at home."}}
-- {id: who-0187, spice: 3, intimacy: 1, text: {hu: "Írj egy magyarázatot, amitől még rosszabb lenne, ha valaki éjjel zokniban és hajcsavarókkal találna a saját konyhádban.", en: "Write an explanation that would make it even worse if someone found you in socks and hair rollers in your kitchen at night."}}
-- {id: who-0188, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, amitől pánikba esnél, ha egy barátod hangosan felolvasná a telefonodon lévő piszkozatokat.", en: "Write something that would make you panic if a friend read out the drafts on your phone aloud."}}
-- {id: who-0189, spice: 3, intimacy: 1, text: {hu: "Írj egy mondatot, amitől nagyon kellemetlen lenne, ha egy családi vacsorán szó szerint idéznének téged.", en: "Write a sentence that would be very uncomfortable to be quoted word for word at a family dinner."}}
-- {id: who-0190, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, amitől rém kellemetlen lenne találkozni a szomszédoddal egy szálloda folyosóján.", en: "Write something that would make it really awkward to meet your neighbour in a hotel corridor."}}
+- {id: who-0001, spice: 0, intimacy: 0, text: {hu: "Melyik ételt készíted el legszívesebben másoknak?", en: "What dish do you most enjoy making for others?"}}
+- {id: who-0002, spice: 0, intimacy: 0, text: {hu: "Milyen társasjátékban érzed magad igazán elemedben?", en: "In which board game do you feel truly in your element?"}}
+- {id: who-0003, spice: 0, intimacy: 0, text: {hu: "Hová térnél vissza a legszívesebben azok közül a helyek közül, ahol már jártál?", en: "Of the places you've been, where would you most like to go back to?"}}
+- {id: who-0004, spice: 0, intimacy: 0, text: {hu: "Írj egy játékot, amellyel gyerekként órákig elvoltál!", en: "Write down a game you could play for hours as a child!"}}
+- {id: who-0005, spice: 0, intimacy: 0, text: {hu: "Melyik napszakban van a legtöbb energiád?", en: "What time of day do you have the most energy?"}}
+- {id: who-0006, spice: 0, intimacy: 0, text: {hu: "Milyen zenét választasz, amikor vendégeket fogadsz?", en: "What music do you put on when you have guests?"}}
+- {id: who-0007, spice: 0, intimacy: 0, text: {hu: "Milyen mondatot hallanak tőled a leggyakrabban munka közben?", en: "What sentence do people hear from you most while working?"}}
+- {id: who-0008, spice: 0, intimacy: 0, text: {hu: "Milyen ajándéknak örülsz a legjobban?", en: "What kind of present makes you happiest?"}}
+- {id: who-0009, spice: 0, intimacy: 0, text: {hu: "Melyik illat emlékeztet a leginkább az otthonodra?", en: "What smell reminds you most of home?"}}
+- {id: who-0010, spice: 0, intimacy: 0, text: {hu: "Hogyan szereted kezdeni a szabadnapodat?", en: "How do you like to start a day off?"}}
+- {id: who-0011, spice: 0, intimacy: 0, text: {hu: "Milyen feltétet kérsz legszívesebben a pizzádra?", en: "What topping do you most like on your pizza?"}}
+- {id: who-0012, spice: 0, intimacy: 0, text: {hu: "Mi az a házimunka, amit szívesen átveszel másoktól?", en: "Which chore do you gladly take over from others?"}}
+- {id: who-0013, spice: 0, intimacy: 0, text: {hu: "Melyik állattal találkoznál szívesen természetes környezetében?", en: "Which animal would you love to meet in its natural habitat?"}}
+- {id: who-0014, spice: 0, intimacy: 0, text: {hu: "Írj egy tantárgyat, amelytől a mai napig kiráz a hideg!", en: "Write down a school subject that still gives you the shivers!"}}
+- {id: who-0015, spice: 0, intimacy: 0, text: {hu: "Hogyan választasz filmet egy közös estéhez?", en: "How do you pick a film for a night in together?"}}
+- {id: who-0016, spice: 0, intimacy: 0, text: {hu: "Milyen időben szeretsz a legjobban sétálni?", en: "What weather do you most like walking in?"}}
+- {id: who-0017, spice: 0, intimacy: 0, text: {hu: "Melyik ünnepi szokást tartod meg minden évben?", en: "Which festive custom do you keep every year?"}}
+- {id: who-0018, spice: 0, intimacy: 0, text: {hu: "Milyen szerepet vállalsz szívesen egy kirándulás szervezésében?", en: "What role do you like taking when planning a trip?"}}
+- {id: who-0019, spice: 0, intimacy: 0, text: {hu: "Mi az a reggeli, amelyet bármikor szívesen megennél?", en: "What breakfast would you happily eat any time?"}}
+- {id: who-0020, spice: 0, intimacy: 0, text: {hu: "Melyik könyvre emlékszel különösen szívesen?", en: "Which book do you remember especially fondly?"}}
+- {id: who-0021, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, ami vendégségben titkon idegesít!", en: "Write down something that secretly annoys you as a guest!"}}
+- {id: who-0022, spice: 0, intimacy: 0, text: {hu: "Milyen közlekedési eszközzel szeretsz utazni?", en: "How do you like to travel?"}}
+- {id: who-0023, spice: 0, intimacy: 0, text: {hu: "Melyik évszak illik hozzád a legjobban?", en: "Which season suits you best?"}}
+- {id: who-0024, spice: 0, intimacy: 0, text: {hu: "Mit gyűjtöttél szívesen gyerekkorodban?", en: "What did you enjoy collecting as a child?"}}
+- {id: who-0025, spice: 0, intimacy: 0, text: {hu: "Milyen aprósággal teszed hangulatosabbá az otthonodat?", en: "What little thing do you use to make your home cosy?"}}
+- {id: who-0026, spice: 0, intimacy: 0, text: {hu: "Melyik sportot nézed a legszívesebben?", en: "Which sport do you most enjoy watching?"}}
+- {id: who-0027, spice: 0, intimacy: 0, text: {hu: "Mi az a készség, amelyet örömmel tanítasz meg másnak?", en: "Which skill do you love teaching others?"}}
+- {id: who-0028, spice: 0, intimacy: 0, text: {hu: "Milyen desszertet választasz egy ünnepi vacsora végén?", en: "What dessert do you choose after a festive dinner?"}}
+- {id: who-0029, spice: 0, intimacy: 0, text: {hu: "Hol szeretsz a legjobban beszélgetni a barátaiddal?", en: "Where do you most like chatting with friends?"}}
+- {id: who-0030, spice: 0, intimacy: 0, text: {hu: "Melyik szín jelenik meg leggyakrabban a ruháid között?", en: "Which colour turns up most often in your wardrobe?"}}
+- {id: who-0031, spice: 0, intimacy: 0, text: {hu: "Mire költenél gondolkodás nélkül egy váratlan kis pénzt?", en: "What would you spend a small windfall on without thinking?"}}
+- {id: who-0032, spice: 0, intimacy: 0, text: {hu: "Milyen feladatot választasz szívesen egy csapatjátékban?", en: "What task do you like taking on in a team game?"}}
+- {id: who-0033, spice: 0, intimacy: 0, text: {hu: "Írj egy mesehőst, akiben gyerekként magadra ismertél!", en: "Write down a story hero you saw yourself in as a child!"}}
+- {id: who-0034, spice: 0, intimacy: 0, text: {hu: "Milyen italt kínálsz szívesen a vendégeidnek?", en: "What drink do you like offering your guests?"}}
+- {id: who-0035, spice: 0, intimacy: 0, text: {hu: "Melyik kézműves tevékenységet próbáltad ki örömmel?", en: "Which craft have you enjoyed trying?"}}
+- {id: who-0036, spice: 0, intimacy: 0, text: {hu: "Mit nézel meg először egy számodra új városban?", en: "What do you visit first in a city that's new to you?"}}
+- {id: who-0037, spice: 0, intimacy: 0, text: {hu: "Mivel lehet téged öt perc alatt levenni a lábadról?", en: "What wins you over in five minutes?"}}
+- {id: who-0038, spice: 0, intimacy: 0, text: {hu: "Hogyan szoktál dönteni, ha több jó program közül választhatsz?", en: "How do you usually decide when there are several good things on?"}}
+- {id: who-0039, spice: 0, intimacy: 0, text: {hu: "Milyen leves kerülne nálad az ünnepi asztalra?", en: "Which soup would you put on a festive table?"}}
+- {id: who-0040, spice: 0, intimacy: 0, text: {hu: "Gyerekként mit mondtál, mi leszel, ha nagy leszel?", en: "As a child, what did you say you'd be when you grew up?"}}
+- {id: who-0041, spice: 0, intimacy: 0, text: {hu: "Mi segít neked összpontosítani munka vagy tanulás közben?", en: "What helps you concentrate while working or studying?"}}
+- {id: who-0042, spice: 0, intimacy: 0, text: {hu: "Milyen virágot látsz legszívesebben egy csokorban?", en: "Which flower do you most like to see in a bouquet?"}}
+- {id: who-0043, spice: 0, intimacy: 0, text: {hu: "Melyik közös programot ajánlanád egy esős délutánra?", en: "What would you suggest doing together on a rainy afternoon?"}}
+- {id: who-0044, spice: 0, intimacy: 0, text: {hu: "Mit szeretsz leginkább egy könyvtárban vagy könyvesboltban?", en: "What do you like most about a library or bookshop?"}}
+- {id: who-0045, spice: 0, intimacy: 0, text: {hu: "Milyen kirándulóhelyen érzed magad a legjobban?", en: "What kind of hiking spot do you feel best in?"}}
+- {id: who-0046, spice: 0, intimacy: 0, text: {hu: "Írj egy gyerekkori nassolnivalót, amit ma is megennél!", en: "Write down a childhood snack you would still eat today!"}}
+- {id: who-0047, spice: 0, intimacy: 0, text: {hu: "Melyik hangszert hallgatod a legszívesebben?", en: "Which instrument do you most like listening to?"}}
+- {id: who-0048, spice: 0, intimacy: 0, text: {hu: "Mi az első, amit egy rossz nap után csinálsz?", en: "What is the first thing you do after a bad day?"}}
+- {id: who-0049, spice: 0, intimacy: 0, text: {hu: "Milyen friss gyümölcsöt választasz legszívesebben?", en: "Which fresh fruit do you pick first?"}}
+- {id: who-0050, spice: 0, intimacy: 0, text: {hu: "Melyik dalt énekled a leggyakrabban, amikor azt hiszed, senki sem hallja?", en: "Which song do you sing most when you think nobody can hear?"}}
+- {id: who-0051, spice: 0, intimacy: 0, text: {hu: "Hogyan ünnepelsz meg egy közös sikert?", en: "How do you celebrate a shared success?"}}
+- {id: who-0052, spice: 0, intimacy: 0, text: {hu: "Milyen ruhadarabban érzed magad a legkényelmesebben?", en: "Which piece of clothing do you feel most comfortable in?"}}
+- {id: who-0053, spice: 0, intimacy: 0, text: {hu: "Melyik gyerekkori kirándulásodra emlékszel szívesen?", en: "Which childhood trip do you remember fondly?"}}
+- {id: who-0054, spice: 0, intimacy: 0, text: {hu: "Írj egy apróságot, ami azonnal felbosszant mások viselkedésében!", en: "Write down a small thing in other people's behaviour that instantly annoys you!"}}
+- {id: who-0055, spice: 0, intimacy: 0, text: {hu: "Milyen ízű fagylaltot kérsz leggyakrabban?", en: "What ice cream flavour do you order most?"}}
+- {id: who-0056, spice: 0, intimacy: 0, text: {hu: "Melyik szabadidős tevékenység kapcsol ki a legjobban?", en: "Which pastime relaxes you the most?"}}
+- {id: who-0057, spice: 0, intimacy: 0, text: {hu: "Mit szeretsz a legjobban előkészíteni egy vendégséghez?", en: "What do you most like preparing before having people over?"}}
+- {id: who-0058, spice: 0, intimacy: 0, text: {hu: "Milyen kilátást nézegetnél szívesen egy ablakból?", en: "What view would you love to look at from a window?"}}
+- {id: who-0059, spice: 0, intimacy: 0, text: {hu: "Melyik családi hagyomány áll hozzád a legközelebb?", en: "Which family tradition are you closest to?"}}
+- {id: who-0060, spice: 0, intimacy: 0, text: {hu: "Mi az a kedves gesztus, amellyel könnyen örömet lehet szerezni neked?", en: "What kind gesture easily makes you happy?"}}
+- {id: who-0061, spice: 1, intimacy: 1, text: {hu: "Melyik közismert filmet nem érted, miért szeretik annyian?", en: "Which famous film do you not understand why so many love?"}}
+- {id: who-0062, spice: 1, intimacy: 1, text: {hu: "Mi volt a legfurcsább ételpárosítás, amit tényleg ízletesnek találtál?", en: "What was the oddest food combination you actually enjoyed?"}}
+- {id: who-0063, spice: 1, intimacy: 1, text: {hu: "Milyen ürüggyel mondtál már le egy baráti programot?", en: "What excuse have you used to cancel plans with friends?"}}
+- {id: who-0064, spice: 1, intimacy: 1, text: {hu: "Melyik házimunkát halogatod a legtovább?", en: "Which chore do you put off the longest?"}}
+- {id: who-0065, spice: 1, intimacy: 1, text: {hu: "Milyen ártalmatlan szokásodért szoktak ugratni?", en: "Which harmless habit do people tease you about?"}}
+- {id: who-0066, spice: 1, intimacy: 1, text: {hu: "Mi volt a legcikibb beceneved az iskolában?", en: "What was your most embarrassing nickname at school?"}}
+- {id: who-0067, spice: 1, intimacy: 1, text: {hu: "Milyen zenét hallgatsz szívesen, amit kevesen néznének ki belőled?", en: "What music do you love that few would expect of you?"}}
+- {id: who-0068, spice: 1, intimacy: 1, text: {hu: "Melyik ruhadarabodat bántad meg röviddel a megvásárlása után?", en: "Which item of clothing did you regret soon after buying it?"}}
+- {id: who-0069, spice: 1, intimacy: 1, text: {hu: "Miben szoktál túl versengő lenni játék közben?", en: "What do you get too competitive about in games?"}}
+- {id: who-0070, spice: 1, intimacy: 1, text: {hu: "Mi volt a legkínosabb ártalmatlan félreértésed egy utazáson?", en: "What was your most awkward harmless mix-up on a trip?"}}
+- {id: who-0071, spice: 1, intimacy: 1, text: {hu: "Milyen bóktól jössz legkönnyebben zavarba?", en: "Which compliment embarrasses you most easily?"}}
+- {id: who-0072, spice: 1, intimacy: 1, text: {hu: "Mi az a népszerű ünnepi szokás, amelyet szívesen kihagynál?", en: "Which popular festive custom would you happily skip?"}}
+- {id: who-0073, spice: 1, intimacy: 1, text: {hu: "Melyik feladatot vállalod el vonakodva egy közös főzésnél?", en: "Which job do you take on reluctantly when cooking together?"}}
+- {id: who-0074, spice: 1, intimacy: 1, text: {hu: "Milyen apróságon sértődtél már meg fölöslegesen?", en: "What small thing have you sulked about for no good reason?"}}
+- {id: who-0075, spice: 1, intimacy: 1, text: {hu: "Melyik táncmozdulatodat találod a legnevetségesebbnek?", en: "Which of your dance moves do you find the silliest?"}}
+- {id: who-0076, spice: 1, intimacy: 1, text: {hu: "Írj egy frizurát vagy hajszínt, amit ma már letagadnál!", en: "Write down a haircut or hair colour you would now deny!"}}
+- {id: who-0077, spice: 1, intimacy: 1, text: {hu: "Milyen szokásoddal zavarhatsz másokat egy közös utazáson?", en: "Which of your habits might annoy others on a group trip?"}}
+- {id: who-0078, spice: 1, intimacy: 1, text: {hu: "Melyik divatirányzatot követted úgy, hogy ma már mosolyogsz rajta?", en: "Which fashion trend did you follow that makes you smile now?"}}
+- {id: who-0079, spice: 1, intimacy: 1, text: {hu: "Mi az a népszerű étel, amelyet udvariasságból sem kérsz szívesen?", en: "Which popular dish would you not ask for even out of politeness?"}}
+- {id: who-0080, spice: 1, intimacy: 1, text: {hu: "Hogyan viselkedsz, amikor valaki rád énekli a születésnapi köszöntőt?", en: "How do you behave when someone sings you happy birthday?"}}
+- {id: who-0081, spice: 1, intimacy: 1, text: {hu: "Milyen feladattól tartasz leginkább egy csapatépítőn?", en: "What task do you dread most at a team-building day?"}}
+- {id: who-0082, spice: 1, intimacy: 1, text: {hu: "Írj egy ajándékot, aminek máig nem tudtad mire vélni a célját!", en: "Write down a present whose purpose you still cannot work out!"}}
+- {id: who-0083, spice: 1, intimacy: 1, text: {hu: "Melyik alkalmazással töltöd a kelleténél több időt?", en: "Which app do you spend more time on than you should?"}}
+- {id: who-0084, spice: 1, intimacy: 1, text: {hu: "Írj egy bakit, amelyet a barátaid sosem fognak elfelejteni!", en: "Write down a blunder your friends will never let you forget!"}}
+- {id: who-0085, spice: 1, intimacy: 1, text: {hu: "Mi az a hétköznapi teendő, amelyben meglepően ügyetlen vagy?", en: "Which everyday task are you surprisingly clumsy at?"}}
+- {id: who-0086, spice: 1, intimacy: 1, text: {hu: "Milyen kedves közeledésből értetted meg csak későn, hogy flört volt?", en: "Which kind approach did you only later realise was flirting?"}}
+- {id: who-0087, spice: 1, intimacy: 1, text: {hu: "Melyik régi hobbidat hagytad abba a leggyorsabban?", en: "Which old hobby did you drop the fastest?"}}
+- {id: who-0088, spice: 1, intimacy: 1, text: {hu: "Mi volt a legfurcsább dolog, amit egy vendégségen megkóstoltál?", en: "What was the strangest thing you've tasted at someone's home?"}}
+- {id: who-0089, spice: 1, intimacy: 1, text: {hu: "Milyen ártalmatlan vitában ragaszkodsz makacsul a saját véleményedhez?", en: "In which harmless argument do you stubbornly stick to your view?"}}
+- {id: who-0090, spice: 1, intimacy: 1, text: {hu: "Melyik közös programon érezted magad leginkább kívülállónak?", en: "At which group event did you feel most like an outsider?"}}
+- {id: who-0091, spice: 2, intimacy: 1, text: {hu: "Írj egy dolgot, amit fáradtan is kifogástalanul megcsinálsz a munkádban!", en: "Write down something at work you can do flawlessly even half asleep!"}}
+- {id: who-0092, spice: 2, intimacy: 1, text: {hu: "Mi volt a legnehezebb pénzügyi döntésed az elmúlt évben?", en: "What was your hardest money decision of the past year?"}}
+- {id: who-0093, spice: 2, intimacy: 1, text: {hu: "Melyik tulajdonságod okozta a legtöbb vitát egy együttélés során?", en: "Which of your traits caused the most arguments when living with someone?"}}
+- {id: who-0094, spice: 2, intimacy: 1, text: {hu: "Milyen okból távolodtál el egy régi barátodtól?", en: "Why did you drift away from an old friend?"}}
+- {id: who-0095, spice: 2, intimacy: 1, text: {hu: "Mi az a munkahelyi konfliktus, amelyet túl sokáig kerültél?", en: "Which work conflict did you avoid for too long?"}}
+- {id: who-0096, spice: 2, intimacy: 1, text: {hu: "Milyen tanácsot bánsz, hogy nem fogadtál meg egy kapcsolatod végén?", en: "Which advice do you wish you'd taken at the end of a relationship?"}}
+- {id: who-0097, spice: 2, intimacy: 1, text: {hu: "Melyik családi elvárásnak volt a legnehezebb nemet mondanod?", en: "Which family expectation was hardest to say no to?"}}
+- {id: who-0098, spice: 2, intimacy: 1, text: {hu: "Írj egy fontos teendőt, amit szégyenletesen régóta halogatsz!", en: "Write down an important task you have put off for shamefully long!"}}
+- {id: who-0099, spice: 2, intimacy: 1, text: {hu: "Milyen szokásod miatt aggódsz időnként?", en: "Which habit of yours do you sometimes worry about?"}}
+- {id: who-0100, spice: 2, intimacy: 1, text: {hu: "Meddig görgettél már vissza valakinek a profilján, és miért?", en: "How far back have you scrolled on someone's profile, and why?"}}
+- {id: who-0101, spice: 2, intimacy: 1, text: {hu: "Melyik utazási döntésed került többe, mint tervezted?", en: "Which travel decision cost you more than you planned?"}}
+- {id: who-0102, spice: 2, intimacy: 1, text: {hu: "Mi volt a legnehezebb bocsánatkérésed egy barátod felé?", en: "What was the hardest apology you've made to a friend?"}}
+- {id: who-0103, spice: 2, intimacy: 1, text: {hu: "Miben hitted magad jónak, amíg ki nem derült az ellenkezője?", en: "What did you think you were good at until proven otherwise?"}}
+- {id: who-0104, spice: 2, intimacy: 1, text: {hu: "Melyik kiadásodról volt kellemetlen beszélned otthon?", en: "Which expense was awkward to talk about at home?"}}
+- {id: who-0105, spice: 2, intimacy: 1, text: {hu: "Milyen indokkal mentél el korábban egy vendégségből, amikor nem érezted jól magad?", en: "What excuse did you use to leave a party early when you weren't enjoying it?"}}
+- {id: who-0106, spice: 2, intimacy: 1, text: {hu: "Mi volt az a lakótársi vagy családi szokás, ami kiborított?", en: "Which habit of a flatmate or relative drove you up the wall?"}}
+- {id: who-0107, spice: 2, intimacy: 1, text: {hu: "Melyik döntésed miatt kételkedtél a pályaválasztásodban?", en: "Which decision made you doubt your career choice?"}}
+- {id: who-0108, spice: 2, intimacy: 1, text: {hu: "Milyen felnőttkori füllentésedet volt a legnehezebb helyrehozni?", en: "Which adult fib was hardest to put right?"}}
+- {id: who-0109, spice: 2, intimacy: 1, text: {hu: "Mi az a randin tapasztalt szokás, amely nálad kizáró ok?", en: "Which habit on a date is a dealbreaker for you?"}}
+- {id: who-0110, spice: 2, intimacy: 1, text: {hu: "Milyen családi vitában maradtál csendben, pedig volt véleményed?", en: "In which family row did you stay quiet although you had an opinion?"}}
+- {id: who-0111, spice: 3, intimacy: 1, text: {hu: "Mi a legkínosabb mondat, ami valaha kicsúszott a szádon randin?", en: "What is the most awkward thing you have blurted out on a date?"}}
+- {id: who-0112, spice: 3, intimacy: 1, text: {hu: "Mire kerestél rá utoljára, amit nem szívesen mutatnál meg?", en: "What did you last search for that you would rather not show?"}}
+- {id: who-0113, spice: 3, intimacy: 1, text: {hu: "Mi volt a legmerészebb dolog, amit egy vonzó emberért tettél?", en: "What is the boldest thing you have done for someone you fancied?"}}
+- {id: who-0114, spice: 3, intimacy: 1, text: {hu: "Mivel lehet téged a leggyorsabban zavarba hozni az ágyban?", en: "What is the quickest way to fluster you in bed?"}}
+- {id: who-0115, spice: 3, intimacy: 1, text: {hu: "Írj egy őszinte mondatot arról, hogyan csókolsz!", en: "Write one honest sentence about how you kiss!"}}
+- {id: who-0116, spice: 3, intimacy: 1, text: {hu: "Mi a legfurcsább hely, ahol valaha csókolóztál?", en: "What is the strangest place you have ever kissed someone?"}}
+- {id: who-0117, spice: 3, intimacy: 1, text: {hu: "Írj egy dolgot, ami nálad biztosan elrontja a romantikus hangulatot!", en: "Write down one thing that is sure to kill the mood for you!"}}
+- {id: who-0118, spice: 3, intimacy: 1, text: {hu: "Mi az a titkos vonzódásod, amin a barátaid meglepődnének?", en: "What secret attraction of yours would surprise your friends?"}}
+- {id: who-0119, spice: 3, intimacy: 1, text: {hu: "Mi volt a legkínosabb üzenet, amit valaha rossz embernek küldtél?", en: "What is the most embarrassing message you've sent to the wrong person?"}}
+- {id: who-0120, spice: 3, intimacy: 1, text: {hu: "Mi volt a legkínosabb pillanatod egy alkalmi kapcsolat után?", en: "What was your most awkward moment after a casual fling?"}}

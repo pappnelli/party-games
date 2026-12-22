@@ -1,271 +1,161 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: darkp-0001, spice: 0, intimacy: 0, text: {hu: "Az esküvőmet tönkretette ___.", en: "My wedding was ruined by ___."}}
-- {id: darkp-0002, spice: 0, intimacy: 0, text: {hu: "A nagymamám titkos hobbija: ___.", en: "My grandma's secret hobby: ___."}}
-- {id: darkp-0003, spice: 0, intimacy: 0, text: {hu: "Az állásinterjún véletlenül megemlítettem: ___.", en: "At the job interview I accidentally mentioned ___."}}
-- {id: darkp-0004, spice: 0, intimacy: 0, text: {hu: "A világvégét végül ___ okozza.", en: "The world will finally end because of ___."}}
-- {id: darkp-0005, spice: 0, intimacy: 0, text: {hu: "A legrosszabb randim akkor kezdődött, amikor előkerült ___.", en: "My worst date began when ___ showed up."}}
-- {id: darkp-0006, spice: 0, intimacy: 0, text: {hu: "Az űrlények elmenekültek, amikor meglátták: ___.", en: "The aliens fled when they saw ___."}}
-- {id: darkp-0007, spice: 0, intimacy: 0, text: {hu: "A házibuli fénypontja kétségkívül ___ volt.", en: "The highlight of the house party was clearly ___."}}
-- {id: darkp-0008, spice: 0, intimacy: 0, text: {hu: "A főnököm szerint a siker titka: ___.", en: "My boss says the secret of success is ___."}}
-- {id: darkp-0009, spice: 0, intimacy: 0, text: {hu: "Amit sosem teszek ki a közösségi oldalra: ___.", en: "What I will never post online: ___."}}
-- {id: darkp-0010, spice: 0, intimacy: 0, text: {hu: "Az orvos komoly arccal azt mondta: „Önnek ___ van.”", en: "The doctor said gravely: “You have ___.”"}}
-- {id: darkp-0011, spice: 0, intimacy: 0, text: {hu: "A múzeum új kiállítása: „___ rövid története”.", en: "The museum's new show: “A brief history of ___”."}}
-- {id: darkp-0012, spice: 0, intimacy: 0, text: {hu: "Reggel arra ébredtem, hogy mellettem ___.", en: "I woke up next to ___."}}
-- {id: darkp-0013, spice: 0, intimacy: 0, text: {hu: "A bankot végül ___ segítségével raboltuk ki.", en: "In the end we robbed the bank using ___."}}
-- {id: darkp-0014, spice: 0, intimacy: 0, text: {hu: "Az új diéta lényege: csak ___.", en: "The new diet is simple: only ___."}}
-- {id: darkp-0015, spice: 0, intimacy: 0, text: {hu: "A szomszéd azért hívta ki a rendőröket, mert ___.", en: "The neighbour called the police because of ___."}}
-- {id: darkp-0016, spice: 0, intimacy: 0, text: {hu: "A végrendeletemben mindenkire ___ marad.", en: "In my will everybody gets ___."}}
-- {id: darkp-0017, spice: 0, intimacy: 0, text: {hu: "Az IT-s válasza minden problémára: ___.", en: "The IT guy's answer to everything: ___."}}
-- {id: darkp-0018, spice: 0, intimacy: 0, text: {hu: "A repülőn a pilóta bemondta: „Elfelejtettük ___.”", en: "The pilot announced: “We forgot ___.”"}}
-- {id: darkp-0019, spice: 0, intimacy: 0, text: {hu: "A csapatépítőn kötelező program volt: ___.", en: "The mandatory team-building activity: ___."}}
-- {id: darkp-0020, spice: 0, intimacy: 0, text: {hu: "Gyerekként azt hittem, a felnőttek titka ___.", en: "As a child I thought the grown-ups' secret was ___."}}
-- {id: darkp-0021, spice: 0, intimacy: 0, text: {hu: "A nyaralás akkor fordult rosszra, amikor elővettem ___.", en: "The holiday went wrong when I got out ___."}}
-- {id: darkp-0022, spice: 0, intimacy: 0, text: {hu: "A titkos összetevő a családi receptben: ___.", en: "The secret ingredient in the family recipe: ___."}}
-- {id: darkp-0023, spice: 0, intimacy: 0, text: {hu: "A tanári szoba legmélyén ___ rejtőzik.", en: "Deep in the staff room hides ___."}}
-- {id: darkp-0024, spice: 0, intimacy: 0, text: {hu: "A jövő régészei értetlenül állnak majd ___ előtt.", en: "Future archaeologists will be baffled by ___."}}
-- {id: darkp-0025, spice: 0, intimacy: 0, text: {hu: "Az űrhajó egyetlen mentőkabinjában már ott ült ___.", en: "The only escape pod was already taken by ___."}}
-- {id: darkp-0026, spice: 0, intimacy: 0, text: {hu: "A horoszkópom szerint ma találkozom vele: ___.", en: "My horoscope says today I will meet ___."}}
-- {id: darkp-0027, spice: 0, intimacy: 0, text: {hu: "A lift elakadt, és csak ___ volt velem.", en: "The lift got stuck and all I had with me was ___."}}
-- {id: darkp-0028, spice: 0, intimacy: 0, text: {hu: "A polgármester kampányígérete: mindenkinek ___.", en: "The mayor's campaign promise: ___ for everyone."}}
-- {id: darkp-0029, spice: 0, intimacy: 0, text: {hu: "A legújabb wellnesstrend: fürdés ___ között.", en: "The latest wellness trend: bathing in ___."}}
-- {id: darkp-0030, spice: 0, intimacy: 0, text: {hu: "Azt mondták, a bulira hozzak valamit. Vittem ___.", en: "They told me to bring something to the party. I brought ___."}}
-- {id: darkp-0031, spice: 0, intimacy: 0, text: {hu: "A családi vacsorán akkor vált feszülté a hangulat, amikor anya elővette: ___.", en: "The mood at the family dinner turned tense when Mum took out ___."}}
-- {id: darkp-0032, spice: 0, intimacy: 0, text: {hu: "A temetésemen kérem, hogy a gyászbeszéd helyett olvassák fel: ___.", en: "At my funeral, instead of a eulogy, please read out ___."}}
-- {id: darkp-0033, spice: 0, intimacy: 0, text: {hu: "A pszichológusom szerint a problémáim gyökere: ___.", en: "According to my psychologist, the root of my problems is ___."}}
-- {id: darkp-0034, spice: 0, intimacy: 0, text: {hu: "A főnököm „családias légkörnek” nevezi, én inkább ___ néven ismerem.", en: "My boss calls it a “family atmosphere”, but I know it as ___."}}
-- {id: darkp-0035, spice: 0, intimacy: 0, text: {hu: "A randipartnerem profilján még vonzónak tűnt, élőben viszont kiderült, hogy ___.", en: "My date looked attractive on their profile, but in person it turned out that ___."}}
-- {id: darkp-0036, spice: 0, intimacy: 0, text: {hu: "Az utolsó akaratom egyszerű: senki ne találja meg ___.", en: "My last wish is simple: nobody must ever find ___."}}
-- {id: darkp-0037, spice: 0, intimacy: 0, text: {hu: "A családi örökségből nekem mindössze ___ jutott.", en: "From the family inheritance I got nothing but ___."}}
-- {id: darkp-0038, spice: 0, intimacy: 0, text: {hu: "Az orvosom szerint a leleteimre csak egy magyarázat van: ___.", en: "My doctor says there is only one explanation for my test results: ___."}}
-- {id: darkp-0039, spice: 0, intimacy: 0, text: {hu: "A sírkövemre ennyi kerüljön: „Legalább ___ véget ért.”", en: "Put this on my gravestone: “At least ___ is over.”"}}
-- {id: darkp-0040, spice: 0, intimacy: 0, text: {hu: "A pokol recepcióján azzal fogadtak, hogy náluk minden nap ___ van.", en: "At the reception of hell they told me that every day there is ___."}}
-- {id: darkp-0041, spice: 0, intimacy: 0, text: {hu: "A lakásom legbiztonságosabb pontja a betörő szerint ___.", en: "According to the burglar, the safest spot in my flat is ___."}}
-- {id: darkp-0042, spice: 2, intimacy: 1, text: {hu: "A párom szerint a kapcsolatunkat egyedül ___ tarthatná össze.", en: "My partner thinks only ___ could hold our relationship together."}}
-- {id: darkp-0043, spice: 0, intimacy: 0, text: {hu: "A gyerekkoromból leginkább ___ készített fel a felnőtt életre.", en: "What prepared me best for adult life from my childhood was ___."}}
-- {id: darkp-0044, spice: 0, intimacy: 0, text: {hu: "A munkahelyi elégedettségi felmérésen minden kérdésre azt válaszoltam: ___.", en: "In the workplace satisfaction survey I answered every question with ___."}}
-- {id: darkp-0045, spice: 0, intimacy: 0, text: {hu: "A fogadalmat akkor szegtem meg, amikor az oltárnál megláttam ___.", en: "I broke my vow at the altar when I saw ___."}}
-- {id: darkp-0046, spice: 0, intimacy: 0, text: {hu: "A családi csoportban azóta csend van, hogy nagyi elküldte ___ fényképét.", en: "The family group chat has been silent since Grandma sent a photo of ___."}}
-- {id: darkp-0047, spice: 0, intimacy: 0, text: {hu: "Az állásinterjún az egyetlen gyengeségemként ___ említettem.", en: "At the job interview I named ___ as my only weakness."}}
-- {id: darkp-0048, spice: 0, intimacy: 0, text: {hu: "A kísértet három nap után önként költözött ki, mert nem bírta ___.", en: "The ghost moved out voluntarily after three days because it couldn't stand ___."}}
-- {id: darkp-0049, spice: 2, intimacy: 1, text: {hu: "A titkos fiókomban a párom végül csak ___ találta meg.", en: "In my secret drawer my partner eventually found only ___."}}
-- {id: darkp-0050, spice: 0, intimacy: 0, text: {hu: "A romantikus hétvégénket váratlanul tönkretette ___.", en: "Our romantic weekend was suddenly ruined by ___."}}
-- {id: darkp-0051, spice: 0, intimacy: 0, text: {hu: "A végrendelet legvitatottabb pontja egyértelműen ___ volt.", en: "The most disputed point of the will was clearly ___."}}
-- {id: darkp-0052, spice: 0, intimacy: 0, text: {hu: "A túlvilágon a személyes büntetésem az, hogy örökké ___ kell hallgatnom.", en: "My personal punishment in the afterlife is having to listen to ___ forever."}}
-- {id: darkp-0053, spice: 0, intimacy: 0, text: {hu: "A házassági tanácsadó már az első alkalommal ___ javasolta.", en: "The marriage counsellor recommended ___ in the very first session."}}
-- {id: darkp-0054, spice: 3, intimacy: 1, text: {hu: "Az exem szerint az ágyban az a legrosszabb bennem, hogy folyton ___ emlegetem.", en: "My ex says the worst thing about me in bed is that I keep mentioning ___."}}
-- {id: darkp-0055, spice: 0, intimacy: 0, text: {hu: "A lakótársam szerint nem normális, hogy ___ a hűtőben tartom.", en: "My flatmate thinks it's not normal that I keep ___ in the fridge."}}
-- {id: darkp-0056, spice: 0, intimacy: 0, text: {hu: "A karrierem akkor indult igazán lefelé, amikor mindenki előtt ___ neveztem a főnököt.", en: "My career really went downhill when I called the boss ___ in front of everyone."}}
-- {id: darkp-0057, spice: 0, intimacy: 0, text: {hu: "A családi fotóról azért vágtak le, mert a kezemben volt ___.", en: "I was cut out of the family photo because I was holding ___."}}
-- {id: darkp-0058, spice: 3, intimacy: 1, text: {hu: "A nászéjszaka legemlékezetesebb pillanata az volt, amikor előkerült ___.", en: "The most memorable moment of the wedding night was when ___ came out."}}
-- {id: darkp-0059, spice: 0, intimacy: 0, text: {hu: "Az önéletrajzomban a „különleges képességek” rovatba ___ írtam.", en: "In the “special skills” section of my CV I wrote ___."}}
-- {id: darkp-0060, spice: 0, intimacy: 0, text: {hu: "A nagymamám szerint minden problémára gyógyír ___.", en: "According to my grandmother, the cure for every problem is ___."}}
-- {id: darkp-0061, spice: 0, intimacy: 0, text: {hu: "A szomszédok azóta kerülnek, hogy megláttak ___ hazavinni.", en: "The neighbours have avoided me ever since they saw me carrying ___ home."}}
-- {id: darkp-0062, spice: 0, intimacy: 0, text: {hu: "A párterápián abban végre egyetértettünk, hogy mindenről ___ tehet.", en: "In couples therapy we finally agreed that ___ is to blame for everything."}}
-- {id: darkp-0063, spice: 2, intimacy: 1, text: {hu: "Az ágy alatt találtam valamit, amit az exem csak úgy nevezett: ___.", en: "Under the bed I found something my ex only called ___."}}
-- {id: darkp-0064, spice: 0, intimacy: 0, text: {hu: "A halálom után azt szeretném, ha az emberek így emlékeznének rám: ___.", en: "After I die, I'd like people to remember me as ___."}}
-- {id: darkp-0065, spice: 0, intimacy: 0, text: {hu: "A nyaralásunkat egyetlen apróság rontotta el: ___.", en: "Only one small thing spoiled our holiday: ___."}}
-- {id: darkp-0066, spice: 0, intimacy: 0, text: {hu: "Az apokalipszis első napján rájöttem, hogy teljesen feleslegesen halmoztam fel ___.", en: "On the first day of the apocalypse I realised I had stockpiled ___ completely in vain."}}
-- {id: darkp-0067, spice: 0, intimacy: 0, text: {hu: "A munkahelyi csapatépítőn derült ki, hogy a főnök legnagyobb félelme ___.", en: "At the team-building event it turned out that the boss's greatest fear is ___."}}
-- {id: darkp-0068, spice: 0, intimacy: 0, text: {hu: "A randim akkor ért véget, amikor fizetéskor elővettem ___.", en: "My date ended when I took out ___ to pay."}}
-- {id: darkp-0069, spice: 3, intimacy: 1, text: {hu: "A szexi üzenetet véletlenül anyámnak küldtem el, aki csak ennyit válaszolt: ___.", en: "I accidentally sent the sexy message to my mother, who replied only: ___."}}
-- {id: darkp-0070, spice: 0, intimacy: 0, text: {hu: "A családunkban generációk óta hagyomány, hogy karácsonykor eltűnik ___.", en: "In our family it has been a tradition for generations that ___ disappears at Christmas."}}
-- {id: darkp-0071, spice: 0, intimacy: 0, text: {hu: "A titkom biztonságban volt egészen addig, amíg meg nem szólalt ___.", en: "My secret was safe until ___ spoke up."}}
-- {id: darkp-0072, spice: 0, intimacy: 0, text: {hu: "A mennyország kapujában azért fordítottak vissza, mert nálam volt ___.", en: "I was turned back at the gates of heaven because I had ___ on me."}}
-- {id: darkp-0073, spice: 3, intimacy: 1, text: {hu: "A párom szerint az előjátékhoz nem tartozik hozzá ___.", en: "My partner says foreplay doesn't include ___."}}
-- {id: darkp-0074, spice: 0, intimacy: 0, text: {hu: "A születésnapi tortámon a gyertyák helyett idén ___ volt.", en: "Instead of candles, this year my birthday cake had ___."}}
-- {id: darkp-0075, spice: 0, intimacy: 0, text: {hu: "Az esküvőn mindenki sírt, amikor a DJ lejátszotta ___ hangfelvételét.", en: "Everyone cried at the wedding when the DJ played a recording of ___."}}
-- {id: darkp-0076, spice: 0, intimacy: 0, text: {hu: "A fogorvosom szerint a számban látottakra csak ___ lehet a magyarázat.", en: "My dentist says the only explanation for what he saw in my mouth is ___."}}
-- {id: darkp-0077, spice: 0, intimacy: 0, text: {hu: "A családi békét végleg helyreállította ___ váratlan eltűnése.", en: "Family peace was finally restored by the sudden disappearance of ___."}}
-- {id: darkp-0078, spice: 0, intimacy: 0, text: {hu: "A szállodai szoba leírásából valahogy kimaradt ___.", en: "Somehow ___ was left out of the hotel room description."}}
-- {id: darkp-0079, spice: 0, intimacy: 0, text: {hu: "A terapeutám felmondott, miután harmadszor is ___ hibáztattam.", en: "My therapist quit after I blamed ___ for the third time."}}
-- {id: darkp-0080, spice: 0, intimacy: 0, text: {hu: "A szakítás után az exem csak ___ követelte vissza.", en: "After the break-up my ex demanded back only ___."}}
-- {id: darkp-0081, spice: 3, intimacy: 1, text: {hu: "A hálószobában kimondott biztonsági szavunk ___ lett.", en: "The safe word we agreed on in the bedroom became ___."}}
-- {id: darkp-0082, spice: 0, intimacy: 0, text: {hu: "A saját meglepetéspartimon akkor kezdtem gyanakodni, amikor megláttam ___.", en: "I started to suspect something at my own surprise party when I saw ___."}}
-- {id: darkp-0083, spice: 0, intimacy: 0, text: {hu: "Az utolsó családi nyaralás óta senki sem beszél ___.", en: "Nobody has spoken about ___ since the last family holiday."}}
-- {id: darkp-0084, spice: 3, intimacy: 1, text: {hu: "A csábító vetkőzésnek az vetett véget, hogy a zoknimban ott lapult ___.", en: "The seductive striptease ended when ___ turned up in my sock."}}
-- {id: darkp-0085, spice: 0, intimacy: 0, text: {hu: "A munkahelyemen azóta nincs titkos mikulásozás, hogy valaki ___ ajándékozott a főnöknek.", en: "There has been no Secret Santa at work since someone gave ___ to the boss."}}
-- {id: darkp-0086, spice: 0, intimacy: 0, text: {hu: "A túlvilági ügyfélszolgálat szerint a panaszomat kizárólag ___ keresztül nyújthatom be.", en: "According to the afterlife customer service, I can only file my complaint through ___."}}
-- {id: darkp-0087, spice: 0, intimacy: 0, text: {hu: "A szüleim végre büszkék lennének rám, ha nem tudnának ___.", en: "My parents would finally be proud of me if they didn't know about ___."}}
-- {id: darkp-0088, spice: 0, intimacy: 0, text: {hu: "A házassági évfordulónkat idén ___ emlékének szenteltük.", en: "This year we dedicated our wedding anniversary to the memory of ___."}}
-- {id: darkp-0089, spice: 0, intimacy: 0, text: {hu: "A legkínosabb csend akkor állt be, amikor a pap megkérdezte, kié ___.", en: "The most awkward silence fell when the priest asked whose ___ it was."}}
-- {id: darkp-0090, spice: 3, intimacy: 1, text: {hu: "Az ágyban minden jól ment, amíg a párom meg nem kérdezte: „___ is csatlakozik?”", en: "Everything was going well in bed until my partner asked: “Is ___ joining us too?”"}}
-- {id: darkp-0091, spice: 0, intimacy: 0, text: {hu: "A halotti toron akkor tört ki a vita, amikor elfogyott ___.", en: "At the wake a fight broke out when ___ ran out."}}
-- {id: darkp-0092, spice: 0, intimacy: 0, text: {hu: "A főnök búcsúlevelében név szerint is megköszönte ___.", en: "In his farewell letter the boss thanked ___ by name."}}
-- {id: darkp-0093, spice: 0, intimacy: 0, text: {hu: "A családi legendárium szerint minden bajunk ___ kezdődött.", en: "According to family legend, all our troubles began with ___."}}
-- {id: darkp-0094, spice: 0, intimacy: 0, text: {hu: "A jövőmet megjósoló jósnő meglátta ___, és azonnal visszaadta a pénzem.", en: "The fortune teller saw ___ in my future and immediately gave me my money back."}}
-- {id: darkp-0095, spice: 0, intimacy: 0, text: {hu: "A régi naplómat olvasva rájöttem, hogy már gyerekként is féltem ___.", en: "Reading my old diary I realised that even as a child I was afraid of ___."}}
-- {id: darkp-0096, spice: 0, intimacy: 0, text: {hu: "Az első közös lakásunkban hamar kiderült, hogy ketten vagyunk, de csak egyikünk szereti ___.", en: "In our first flat it quickly turned out that there were two of us, but only one of us liked ___."}}
-- {id: darkp-0097, spice: 0, intimacy: 0, text: {hu: "A sírásó szerint ilyen gyakran csak ___ szokott visszajárni.", en: "According to the gravedigger, only ___ comes back this often."}}
-- {id: darkp-0098, spice: 0, intimacy: 0, text: {hu: "A családi fotózás azért csúszott három órát, mert senki nem akart ___ mellett állni.", en: "The family photo was delayed by three hours because nobody wanted to stand next to ___."}}
-- {id: darkp-0099, spice: 0, intimacy: 0, text: {hu: "A munkahelyi automatából kávé helyett megint ___ esett ki.", en: "The office vending machine again dropped ___ instead of coffee."}}
-- {id: darkp-0100, spice: 0, intimacy: 0, text: {hu: "Az orvosom szerint a stressz ellen leginkább ___ kellene kerülnöm.", en: "My doctor says that to fight stress I should mostly avoid ___."}}
-- {id: darkp-0101, spice: 2, intimacy: 1, text: {hu: "A titkos viszonyunknak az vetett véget, hogy mindketten ___ ajándékoztunk a másiknak.", en: "Our secret affair ended when we both gave each other ___ as a gift."}}
-- {id: darkp-0102, spice: 0, intimacy: 0, text: {hu: "A gyerekkori álmaim közül végül egyetlenegy teljesült: ___.", en: "Of my childhood dreams only one finally came true: ___."}}
-- {id: darkp-0103, spice: 0, intimacy: 0, text: {hu: "A temetésen valaki véletlenül bekapcsolta ___.", en: "At the funeral someone accidentally switched on ___."}}
-- {id: darkp-0104, spice: 0, intimacy: 0, text: {hu: "A párom szerint a kapcsolatunkban a harmadik fél valójában ___.", en: "My partner says the third party in our relationship is really ___."}}
-- {id: darkp-0105, spice: 0, intimacy: 0, text: {hu: "A világvége előtt még szeretném bevallani, hogy én törtem el ___.", en: "Before the end of the world I'd like to confess that I broke ___."}}
-- {id: darkp-0106, spice: 0, intimacy: 0, text: {hu: "Az új szomszéd bemutatkozás helyett rögtön kölcsönkérte ___.", en: "Instead of introducing himself, the new neighbour immediately borrowed ___."}}
-- {id: darkp-0107, spice: 0, intimacy: 0, text: {hu: "Az állásomat egy félreértés miatt vesztettem el: a céges bulira magammal vittem ___.", en: "I lost my job because of a misunderstanding: I brought ___ to the office party."}}
-- {id: darkp-0108, spice: 0, intimacy: 0, text: {hu: "A családi ünnepen nagypapa akkor kérte vissza az ajándékát, amikor meglátta ___.", en: "At the family celebration Grandpa asked for his gift back when he saw ___."}}
-- {id: darkp-0109, spice: 0, intimacy: 0, text: {hu: "A luxushotelben a párnámra csokoládé helyett ___ készítettek.", en: "In the luxury hotel they left ___ on my pillow instead of a chocolate."}}
-- {id: darkp-0110, spice: 2, intimacy: 1, text: {hu: "Az exem új párja felhívott, és megkérdezte, hogy nálam is mindig előkerült-e ___.", en: "My ex's new partner called me and asked whether ___ always came up with me too."}}
-- {id: darkp-0111, spice: 0, intimacy: 0, text: {hu: "A síromat csak akkor látogatják majd, ha a közelben lesz ___.", en: "My grave will only be visited if ___ is nearby."}}
-- {id: darkp-0112, spice: 0, intimacy: 0, text: {hu: "A társasházi közgyűlésen egyhangúlag megszavazták ___ betiltását.", en: "At the residents' meeting they unanimously voted to ban ___."}}
-- {id: darkp-0113, spice: 0, intimacy: 0, text: {hu: "A családi titkot végül a véletlenül elindított ___ buktatta le.", en: "The family secret was finally exposed by ___ that someone started by accident."}}
-- {id: darkp-0114, spice: 0, intimacy: 0, text: {hu: "A romantikus vacsorán gyertyafény helyett ___ teremtette meg a hangulatot.", en: "At the romantic dinner, instead of candlelight, ___ set the mood."}}
-- {id: darkp-0115, spice: 0, intimacy: 0, text: {hu: "A főnököm szerint az előléptetésem egyetlen akadálya ___.", en: "My boss says the only obstacle to my promotion is ___."}}
-- {id: darkp-0116, spice: 3, intimacy: 1, text: {hu: "Az ágyban akkor tört meg a varázs, amikor véletlenül ___ nevét mondtam.", en: "The magic in bed broke when I accidentally said ___'s name."}}
-- {id: darkp-0117, spice: 0, intimacy: 0, text: {hu: "A szellemidézésen nem az elhunyt jelent meg, hanem ___.", en: "At the séance it was not the deceased who appeared, but ___."}}
-- {id: darkp-0118, spice: 0, intimacy: 0, text: {hu: "A szülinapi kívánságom idén az volt, hogy végre ne kapjak ___.", en: "My birthday wish this year was to never get ___ again."}}
-- {id: darkp-0119, spice: 0, intimacy: 0, text: {hu: "Az első randin akkor kezdtem aggódni, amikor a másik fél asztalt foglalt ___ számára is.", en: "On the first date I started to worry when the other person booked a table for ___ too."}}
-- {id: darkp-0120, spice: 0, intimacy: 0, text: {hu: "Az önsegítő könyvem első tanácsa: soha ne bízd ___ a rokonaidra.", en: "The first piece of advice in my self-help book: never entrust ___ to your relatives."}}
-- {id: darkp-0121, spice: 0, intimacy: 0, text: {hu: "A családi ebéden azért kellett új ülésrendet készíteni, mert senki sem bírta ___.", en: "At the family lunch we had to make a new seating plan because nobody could stand ___."}}
-- {id: darkp-0122, spice: 0, intimacy: 0, text: {hu: "A végrendelet szerint a kutyám örököl mindent, kivéve ___.", en: "According to the will, my dog inherits everything except ___."}}
-- {id: darkp-0123, spice: 0, intimacy: 0, text: {hu: "A munkahelyemen azóta zárják a tárgyalót, hogy eltűnt belőle ___.", en: "The meeting room at work has been locked ever since ___ disappeared from it."}}
-- {id: darkp-0124, spice: 0, intimacy: 0, text: {hu: "A nászút után egyetlen közös emlékünk maradt: ___ fényképe.", en: "After the honeymoon only one shared memory remained: a photo of ___."}}
-- {id: darkp-0125, spice: 0, intimacy: 0, text: {hu: "A terapeuta szerint túl sok jelentőséget tulajdonítok ___.", en: "My therapist says I attach too much importance to ___."}}
-- {id: darkp-0126, spice: 3, intimacy: 1, text: {hu: "A pikáns képet végül nem küldtem el, mert a háttérben jól látszott ___.", en: "In the end I didn't send the racy picture because ___ was clearly visible in the background."}}
-- {id: darkp-0127, spice: 0, intimacy: 0, text: {hu: "A túlvilágon az első kérdésem az lesz, hogy visszakaphatom-e ___.", en: "In the afterlife my first question will be whether I can have ___ back."}}
-- {id: darkp-0128, spice: 0, intimacy: 0, text: {hu: "A családi vacsorán a desszerttel együtt felszolgálták ___ is.", en: "At the family dinner ___ was served along with the dessert."}}
-- {id: darkp-0129, spice: 0, intimacy: 0, text: {hu: "A szomszéd szerint a falon át minden este ugyanaz hallatszik: ___.", en: "According to the neighbour, the same thing can be heard through the wall every night: ___."}}
-- {id: darkp-0130, spice: 0, intimacy: 0, text: {hu: "A szakításunk után még hónapokig kézbesítették hozzám ___.", en: "After our break-up ___ was still being delivered to me for months."}}
-- {id: darkp-0131, spice: 0, intimacy: 0, text: {hu: "A pszichológusom jegyzetfüzetében a nevem mellett csak ennyi állt: ___.", en: "In my psychologist's notebook, next to my name it only says: ___."}}
-- {id: darkp-0132, spice: 0, intimacy: 0, text: {hu: "A randialkalmazáson azért jelentettek, mert a bemutatkozásomba beleírtam ___.", en: "I was reported on the dating app because I wrote ___ in my bio."}}
-- {id: darkp-0133, spice: 3, intimacy: 1, text: {hu: "A felnőttboltban az eladó szerint ___ kezdőknek is megfelelő.", en: "In the adult shop the assistant said ___ is suitable for beginners too."}}
-- {id: darkp-0134, spice: 0, intimacy: 0, text: {hu: "A családi örökség legértékesebb darabjáról kiderült, hogy valójában ___.", en: "The most valuable piece of the family inheritance turned out to actually be ___."}}
-- {id: darkp-0135, spice: 0, intimacy: 0, text: {hu: "A világvége esetére összeállított csomagomból csak ___ hiányzik.", en: "In my apocalypse survival kit only ___ is missing."}}
-- {id: darkp-0136, spice: 0, intimacy: 0, text: {hu: "A főnököm szerint a következő fizetésemelésre akkor kerül sor, ha ___.", en: "My boss says the next pay rise will come when ___."}}
-- {id: darkp-0137, spice: 0, intimacy: 0, text: {hu: "A szerelmes levél végén az aláírás helyén ez állt: ___.", en: "Instead of a signature, the end of the love letter said: ___."}}
-- {id: darkp-0138, spice: 0, intimacy: 0, text: {hu: "Az exemmel abban maradtunk, hogy a szakítás után közösen használjuk ___.", en: "My ex and I agreed to keep sharing ___ after the break-up."}}
-- {id: darkp-0139, spice: 3, intimacy: 1, text: {hu: "A hálószobában új szabályt kellett bevezetnünk: semmiképp sem kerülhet elő ___.", en: "In the bedroom we had to introduce a new rule: under no circumstances may ___ come out."}}
-- {id: darkp-0140, spice: 0, intimacy: 0, text: {hu: "A lakásavató után három napig kerestük ___.", en: "After the housewarming we spent three days looking for ___."}}
-- {id: darkp-0141, spice: 0, intimacy: 0, text: {hu: "A gyászjelentésbe véletlenül a megszokott idézet helyett ___ került.", en: "By mistake, ___ appeared in the obituary instead of the usual quote."}}
-- {id: darkp-0142, spice: 0, intimacy: 0, text: {hu: "A családunkban akkor számít valaki felnőttnek, amikor először örökli meg ___.", en: "In our family someone counts as an adult when they first inherit ___."}}
-- {id: darkp-0143, spice: 2, intimacy: 1, text: {hu: "A randipartnerem szerint túl gyorsan haladunk, mert már az első este szóba hoztam ___.", en: "My date says we're moving too fast because on the first evening I already brought up ___."}}
-- {id: darkp-0144, spice: 0, intimacy: 0, text: {hu: "A csoportos önismereti foglalkozáson mindenki rám nézett, amikor megemlítették ___.", en: "At the group therapy session everyone looked at me when ___ was mentioned."}}
-- {id: darkp-0145, spice: 0, intimacy: 0, text: {hu: "A temetkezési vállalkozó szerint egyre többen kérik utolsó útravalóként ___.", en: "According to the undertaker, more and more people ask for ___ as a last provision."}}
-- {id: darkp-0146, spice: 0, intimacy: 0, text: {hu: "A szerelmi életemről készült dokumentumfilm címe ez lenne: ___.", en: "The documentary about my love life would be titled: ___."}}
-- {id: darkp-0147, spice: 3, intimacy: 1, text: {hu: "A házasság előtti beszélgetésekből számomra sajnos teljesen kimaradt ___.", en: "From the conversations before marriage, I unfortunately missed ___ entirely."}}
-- {id: darkp-0148, spice: 0, intimacy: 0, text: {hu: "Az esküvői fogadalomból csak azt a részt nem sikerült betartani, amelyikben megígértem ___.", en: "The only part of my wedding vows I couldn't keep was the one where I promised ___."}}
-- {id: darkp-0149, spice: 0, intimacy: 0, text: {hu: "A családi csoportban a „soha többé ne említsük” lista élén ___ áll.", en: "At the top of the “never mention again” list in the family chat is ___."}}
-- {id: darkp-0150, spice: 3, intimacy: 1, text: {hu: "A párkapcsolati tanácsadónk szerint a hálószobából elsőként ___ kellene eltávolítani.", en: "According to our relationship counsellor, the first thing to remove from the bedroom should be ___."}}
-- {id: darkp-0151, spice: 0, intimacy: 0, text: {hu: "A családi társasjáték akkor ért véget, amikor előkerült ___.", en: "The family board game ended when ___ came out."}}
-- {id: darkp-0152, spice: 0, intimacy: 0, text: {hu: "A gyerekkori rejtekhelyemen a kincsek között csak ___ maradt.", en: "In my childhood hiding place, among the treasures only ___ remained."}}
-- {id: darkp-0153, spice: 0, intimacy: 0, text: {hu: "A hűtőben talált dobozra valaki csak ennyit írt: „___”.", en: "Someone wrote only this on the box found in the fridge: “___”."}}
-- {id: darkp-0154, spice: 0, intimacy: 0, text: {hu: "A családi legenda szerint a konyhában mindent meg lehet javítani ___ segítségével.", en: "According to family legend, everything in the kitchen can be fixed with ___."}}
-- {id: darkp-0155, spice: 0, intimacy: 0, text: {hu: "Az osztálykirándulásról mindenkinek ___ maradt a legélénkebb emléke.", en: "What everyone remembers most vividly from the school trip is ___."}}
-- {id: darkp-0156, spice: 0, intimacy: 0, text: {hu: "Az elveszett csomagom helyett a reptéren ___ kaptam.", en: "At the airport I got ___ instead of my lost luggage."}}
-- {id: darkp-0157, spice: 0, intimacy: 0, text: {hu: "A nagytakarítás során egy rég kihaltnak hitt dolog került elő: ___.", en: "During the big clean-up something long thought extinct turned up: ___."}}
-- {id: darkp-0158, spice: 0, intimacy: 0, text: {hu: "A születésnapi bulim váratlan sztárja ___ lett.", en: "The surprise star of my birthday party was ___."}}
-- {id: darkp-0159, spice: 0, intimacy: 0, text: {hu: "A munkahelyi konyhában kitett új szabály egyedül ___ miatt született.", en: "The new rule posted in the office kitchen exists solely because of ___."}}
-- {id: darkp-0160, spice: 0, intimacy: 0, text: {hu: "A családban mindenki másra emlékszik, de abban egyetértünk, hogy ott volt ___.", en: "Everyone in the family remembers differently, but we agree that ___ was there."}}
-- {id: darkp-0161, spice: 0, intimacy: 0, text: {hu: "A jövő múzeuma a korunkat ___ képviseli majd.", en: "The museum of the future will represent our age with ___."}}
-- {id: darkp-0162, spice: 0, intimacy: 0, text: {hu: "A gyerekkori szobámban a legfélelmetesebb dolog nem a sötét volt, hanem ___.", en: "The scariest thing in my childhood room wasn't the dark, but ___."}}
-- {id: darkp-0163, spice: 0, intimacy: 0, text: {hu: "A szomszéd szerint a lépcsőházban csak akkor lesz béke, ha eltűnik ___.", en: "According to the neighbour, there will only be peace in the stairwell if ___ disappears."}}
-- {id: darkp-0164, spice: 0, intimacy: 0, text: {hu: "A vendégek udvariasan mosolyogtak, amikor az asztalra került ___.", en: "The guests smiled politely when ___ was put on the table."}}
-- {id: darkp-0165, spice: 0, intimacy: 0, text: {hu: "A buszon mindenki egyszerre fordult felém, amikor megszólalt ___.", en: "On the bus everyone turned to me at the same moment when ___ went off."}}
-- {id: darkp-0166, spice: 1, intimacy: 1, text: {hu: "A céges videóhívás alatt elfelejtettem kikapcsolni ___, és mindenki látta.", en: "During the work video call I forgot to turn off ___, and everyone saw."}}
-- {id: darkp-0167, spice: 1, intimacy: 1, text: {hu: "A családi csoportba szánt kedves üzenetem helyére véletlenül ___ került.", en: "In place of my kind message to the family group, ___ was accidentally sent."}}
-- {id: darkp-0168, spice: 1, intimacy: 1, text: {hu: "A barátaim azóta sem hagyják, hogy én intézzem ___ a közös utazáson.", en: "My friends still won't let me organise ___ on shared trips."}}
-- {id: darkp-0169, spice: 1, intimacy: 1, text: {hu: "A vendégek érkezése előtt gyorsan elrejtettem ___ a sütőben.", en: "Before the guests arrived I quickly hid ___ in the oven."}}
-- {id: darkp-0170, spice: 1, intimacy: 1, text: {hu: "A munkahelyi mosdóból kilépve vettem észre, hogy végig látszott ___.", en: "Stepping out of the office restroom I noticed that ___ had been visible the whole time."}}
-- {id: darkp-0171, spice: 1, intimacy: 1, text: {hu: "A családi ebéden mindenki udvariasan hallgatott, amikor megérkezett ___.", en: "Everyone at the family lunch kept politely quiet when ___ arrived."}}
-- {id: darkp-0172, spice: 1, intimacy: 1, text: {hu: "A jövőbeli önmagam valószínűleg számonkéri rajtam ___ halogatását.", en: "My future self will probably hold me to account for putting off ___."}}
-- {id: darkp-0173, spice: 1, intimacy: 1, text: {hu: "A gyerekkori bizonyítványom mellé a tanárom legszívesebben ___ csatolta volna.", en: "My teacher would most gladly have attached ___ to my childhood school report."}}
-- {id: darkp-0174, spice: 1, intimacy: 1, text: {hu: "A szomszédom kopogásából rájöttem, hogy már megint túl hangos ___.", en: "From the knocking I realised that ___ is too loud again."}}
-- {id: darkp-0175, spice: 1, intimacy: 1, text: {hu: "A telefonos ügyintéző hosszú csend után csak ennyit kérdezett: „___?”", en: "After a long silence the call-centre agent only asked: “___?”"}}
-- {id: darkp-0176, spice: 1, intimacy: 1, text: {hu: "A családi recept titka állítólag ___, de senki nem meri megkóstolni.", en: "The secret of the family recipe is supposedly ___, but nobody dares to taste it."}}
-- {id: darkp-0177, spice: 1, intimacy: 1, text: {hu: "A barátaim szerint a legkevésbé hasznos túlélési képességem ___.", en: "My friends say my least useful survival skill is ___."}}
-- {id: darkp-0178, spice: 1, intimacy: 1, text: {hu: "A buli másnapján egyetlen emlékeztetőm maradt: ___ a kabátzsebemben.", en: "The morning after the party my only reminder was ___ in my coat pocket."}}
-- {id: darkp-0179, spice: 1, intimacy: 1, text: {hu: "A lakótársam üzenetben kérte, hogy többé ne hagyjam ___ a fürdőben.", en: "My flatmate asked in a message that I never leave ___ in the bathroom again."}}
-- {id: darkp-0180, spice: 1, intimacy: 1, text: {hu: "A pénztárnál vettem észre, hogy otthon hagytam ___, és mögöttem már hosszú a sor.", en: "At the till I noticed I'd left ___ at home, and the queue behind me was already long."}}
-- {id: darkp-0181, spice: 2, intimacy: 1, text: {hu: "A másnapos családi ebédet egyedül ___ látványa tette még nehezebbé.", en: "The hungover family lunch was made even harder by the sight of ___."}}
-- {id: darkp-0182, spice: 2, intimacy: 1, text: {hu: "A banki egyenlegemet meglátva hirtelen világossá vált, hogy ___ nem volt jó befektetés.", en: "Seeing my bank balance, it suddenly became clear that ___ was not a good investment."}}
-- {id: darkp-0183, spice: 2, intimacy: 1, text: {hu: "A főnökömnek azt mondtam, beteg vagyok, majd aznap meglátott ___ társaságában.", en: "I told my boss I was ill, then that day he saw me with ___."}}
-- {id: darkp-0184, spice: 2, intimacy: 1, text: {hu: "Az albérlet átadásakor a tulajdonos először ___ miatt kérdezte, mi történt itt.", en: "At the flat handover the landlord first asked about ___ and what had happened here."}}
-- {id: darkp-0185, spice: 2, intimacy: 1, text: {hu: "A családi béke kedvéért évek óta titkolom, hogy valójában én voltam felelős ___ miatt.", en: "For the sake of family peace I've been hiding for years that I was actually responsible for ___."}}
-- {id: darkp-0186, spice: 2, intimacy: 1, text: {hu: "A céges buli után egyetlen embernek sem mertem megmutatni ___ felvételét.", en: "After the office party I didn't dare show anyone the recording of ___."}}
-- {id: darkp-0187, spice: 2, intimacy: 1, text: {hu: "A lejárt számlák közül végül ___ miatt kellett magyarázkodnom.", en: "Out of the overdue bills, it was ___ I eventually had to explain."}}
-- {id: darkp-0188, spice: 2, intimacy: 1, text: {hu: "A telefonomban külön mappát hoztam létre azoknak a képernyőképeknek, amelyeket ___ elől rejtegetek.", en: "On my phone I made a separate folder for screenshots I'm hiding from ___."}}
-- {id: darkp-0189, spice: 2, intimacy: 1, text: {hu: "A közös nyaralás költségvetését végleg tönkretette, hogy valaki titokban kifizette ___ árát.", en: "The holiday budget was finally wrecked when someone secretly paid for ___."}}
-- {id: darkp-0190, spice: 2, intimacy: 1, text: {hu: "A barátom azóta nem kér kölcsön, amióta megtudta, mire költöttem ___ árát.", en: "My friend hasn't asked for a loan since he found out what I spent ___ on."}}
-- {id: darkp-0191, spice: 2, intimacy: 1, text: {hu: "A lakótársam akkor jött rá, hogy hazudtam a takarításról, amikor megtalálta ___.", en: "My flatmate realised I'd lied about cleaning when they found ___."}}
-- {id: darkp-0192, spice: 2, intimacy: 1, text: {hu: "A másnaposságom legrosszabb része az volt, hogy reggel ___ kellett magyaráznom.", en: "The worst part of my hangover was having to explain ___ in the morning."}}
-- {id: darkp-0193, spice: 2, intimacy: 1, text: {hu: "A munkahelyi értékelésen óvatosan jelezték, hogy ideje lenne leszoknom ___ titkolásáról.", en: "At my work review they carefully hinted it was time I stopped hiding ___."}}
-- {id: darkp-0194, spice: 2, intimacy: 1, text: {hu: "A családi összejövetelen véletlenül bevallottam, mennyit költöttem ___, és mindenki elhallgatott.", en: "At a family gathering I accidentally admitted how much I'd spent on ___, and everyone went quiet."}}
-- {id: darkp-0195, spice: 2, intimacy: 1, text: {hu: "A legdrágább tanulságom az volt, hogy soha ne rendeljünk ___ éjfél után.", en: "My most expensive lesson was never to order ___ after midnight."}}
-- {id: darkp-0196, spice: 3, intimacy: 1, text: {hu: "A céges bulin részletesen elmagyaráztam a főnökömnek, mit gondolok ___, és hétfőn visszahallottam.", en: "At the office party I explained to my boss in detail what I think of ___, and on Monday I heard it played back."}}
-- {id: darkp-0197, spice: 3, intimacy: 1, text: {hu: "A családi ebéden felolvasták azt az üzenetemet, amelyben őszintén leírtam, mit gondolok ___ viselkedéséről.", en: "At the family lunch they read out my message in which I honestly wrote what I think of ___'s behaviour."}}
-- {id: darkp-0198, spice: 3, intimacy: 1, text: {hu: "A vendégek távozása után derült ki, hogy egész este ___ volt a nadrágom hátuljára tapadva.", en: "After the guests left it turned out that ___ had been stuck to the back of my trousers all evening."}}
-- {id: darkp-0199, spice: 3, intimacy: 1, text: {hu: "A hosszú buszúton pont akkor romlott el ___, amikor a legjobban szükségem lett volna rá.", en: "On the long bus ride, ___ broke down just when I needed it most."}}
-- {id: darkp-0200, spice: 3, intimacy: 1, text: {hu: "A főnökömnek küldtem el azt a hangüzenetet, amelyben percekig panaszkodtam ___ miatt.", en: "I sent my boss the voice message in which I complained for minutes about ___."}}
-- {id: darkp-0201, spice: 3, intimacy: 1, text: {hu: "A családi fotók közé véletlenül bekerült az a kép, amelyen titokban ___ csinálok.", en: "A picture accidentally got into the family photos in which I'm secretly doing ___."}}
-- {id: darkp-0202, spice: 3, intimacy: 1, text: {hu: "A lakótársam akkor ért haza, amikor a nappaliban négykézláb próbáltam kiszabadítani ___ a kanapé alól.", en: "My flatmate came home just as I was on all fours trying to dig ___ out from under the sofa."}}
-- {id: darkp-0203, spice: 3, intimacy: 1, text: {hu: "A szállodában a takarító akkor nyitott rám, amikor éppen titokban ___ próbáltam elrejteni.", en: "At the hotel the cleaner walked in just as I was trying to secretly hide ___."}}
-- {id: darkp-0204, spice: 3, intimacy: 1, text: {hu: "A családi csoportban véletlenül megosztottam a képernyőmet, rajta azzal, amit épp ___ írtam.", en: "In the family chat I accidentally shared my screen, showing what I was writing about ___."}}
-- {id: darkp-0205, spice: 3, intimacy: 1, text: {hu: "A barátaim előtt derült ki, hogy hónapok óta hazudok arról, mennyit költök ___ havonta.", en: "It came out in front of my friends that I've been lying for months about how much I spend on ___ a month."}}
-- {id: darkp-0206, spice: 3, intimacy: 1, text: {hu: "Az állásinterjún véletlenül kihangosított a telefonom, és mindenki meghallotta, mit mondtam korábban ___ kapcsán.", en: "During the job interview my phone accidentally went on speaker and everyone heard what I'd said earlier about ___."}}
-- {id: darkp-0207, spice: 3, intimacy: 1, text: {hu: "A családi ünnepen a gyomrom végül hangosabban tiltakozott ___ ellen, mint én valaha mertem.", en: "At the family celebration my stomach protested against ___ more loudly than I ever dared."}}
-- {id: darkp-0208, spice: 3, intimacy: 1, text: {hu: "A buliról készült videón jól látszik, ahogy sírva kérem vissza ___ egykori gazdájától.", en: "In the video of the party you can clearly see me tearfully asking for ___ back from its former owner."}}
-- {id: darkp-0209, spice: 3, intimacy: 1, text: {hu: "A taxiból kiszállva vettem észre, hogy az egyetlen szatyromban ___ van.", en: "Getting out of the taxi I noticed that in my only carrier bag there is ___."}}
-- {id: darkp-0210, spice: 3, intimacy: 1, text: {hu: "A közös nyaraláson mindenki előtt derült ki, hogy hónapok óta félretettem a pénzt ___ helyett.", en: "On the shared holiday it came out in front of everyone that I'd been saving money for months instead of ___."}}
-- {id: darkp-0211, spice: 0, intimacy: 0, text: {hu: "A családi időkapzulába mindenki tett valamit, én titokban ___ rejtettem bele.", en: "Everyone put something in the family time capsule, and I secretly hid ___ in it."}}
-- {id: darkp-0212, spice: 0, intimacy: 0, text: {hu: "A gyerekkori születésnapomon azért sírtam, mert a tortán ___ volt.", en: "At my childhood birthday I cried because there was ___ on the cake."}}
-- {id: darkp-0213, spice: 0, intimacy: 0, text: {hu: "A lakógyűlésen az egyetlen napirendi pont ___ rejtélyes eltűnése volt.", en: "The only item on the agenda at the residents' meeting was the mysterious disappearance of ___."}}
-- {id: darkp-0214, spice: 0, intimacy: 0, text: {hu: "Ha egyszer híres leszek, a rólam készült szobor kezébe ___ tegyenek.", en: "If I ever become famous, put ___ in the hand of my statue."}}
-- {id: darkp-0215, spice: 0, intimacy: 0, text: {hu: "A legrosszabb utazós játéknak végül ___ bizonyult.", en: "In the end the worst road-trip game turned out to be ___."}}
-- {id: darkp-0216, spice: 0, intimacy: 0, text: {hu: "A családi ebédnél mindenki akkor kezdett tapsolni, amikor végre megérkezett ___.", en: "At the family lunch everyone started clapping when ___ finally arrived."}}
-- {id: darkp-0217, spice: 0, intimacy: 0, text: {hu: "A gyerekkori titkos klubunk azért oszlott fel, mert senki nem értett egyet ___ ügyében.", en: "Our childhood secret club broke up because nobody agreed about ___."}}
-- {id: darkp-0218, spice: 0, intimacy: 0, text: {hu: "A főnököm szerint az iroda hangulatán sokat javítana ___.", en: "My boss says ___ would greatly improve the mood in the office."}}
-- {id: darkp-0219, spice: 0, intimacy: 0, text: {hu: "A hűtőm tartalma alapján bárki megállapíthatja, hogy rajongok ___ iránt.", en: "Looking at the contents of my fridge, anyone can tell that I'm crazy about ___."}}
-- {id: darkp-0220, spice: 0, intimacy: 0, text: {hu: "Ha a gondolataimnak csengőhangja lenne, biztosan ___ szólna.", en: "If my thoughts had a ringtone, it would surely be ___."}}
-- {id: darkp-0221, spice: 0, intimacy: 0, text: {hu: "A családi kiránduláson mindenki engem hibáztatott, amiért elmaradt ___.", en: "On the family trip everyone blamed me for the cancellation of ___."}}
-- {id: darkp-0222, spice: 0, intimacy: 0, text: {hu: "Az újévi fogadalmamat már január másodikán feladtam ___ miatt.", en: "I gave up my New Year's resolution on the second of January because of ___."}}
-- {id: darkp-0223, spice: 0, intimacy: 0, text: {hu: "A kísértetházban még a szellemeket is megijesztette ___.", en: "In the haunted house, even the ghosts were frightened by ___."}}
-- {id: darkp-0224, spice: 0, intimacy: 0, text: {hu: "A kedvenc gyerekkori mesémből nekem leginkább ___ maradt meg.", en: "Of my favourite childhood fairy tale, what stuck with me most is ___."}}
-- {id: darkp-0225, spice: 0, intimacy: 0, text: {hu: "A képzeletbeli asszisztensem első munkanapján felmondott ___ miatt.", en: "My imaginary assistant quit on their first day because of ___."}}
-- {id: darkp-0226, spice: 1, intimacy: 1, text: {hu: "A barátaim előtt büszkén jelentettem ki, hogy értek ___, majd öt perc alatt bebizonyítottam az ellenkezőjét.", en: "I proudly told my friends that I'm good at ___, then disproved it within five minutes."}}
-- {id: darkp-0227, spice: 1, intimacy: 1, text: {hu: "A munkahelyi ajtón egész héten ott volt a cetli: „Kérjük, ne tegye ide ___!”", en: "All week there was a note on the office door: “Please don't leave ___ here!”"}}
-- {id: darkp-0228, spice: 1, intimacy: 1, text: {hu: "A családi videóhívásban mindenki látta, hogy az elegáns ingem alatt ___ viselek.", en: "On the family video call everyone saw that I'm wearing ___ under my elegant shirt."}}
-- {id: darkp-0229, spice: 1, intimacy: 1, text: {hu: "A szomszédnak megígértem, hogy vigyázok ___, aztán rögtön elfelejtettem.", en: "I promised the neighbour I'd look after ___, then immediately forgot."}}
-- {id: darkp-0230, spice: 1, intimacy: 1, text: {hu: "A vendégek megérkezése előtt gyorsan áttettem ___ a szennyeskosárba.", en: "Before the guests arrived I quickly moved ___ into the laundry basket."}}
-- {id: darkp-0231, spice: 1, intimacy: 1, text: {hu: "A buszon egész úton úgy tettem, mintha nem ismerném fel ___ a csengőhangomban.", en: "On the bus I pretended all the way not to recognise ___ in my ringtone."}}
-- {id: darkp-0232, spice: 1, intimacy: 1, text: {hu: "A családi vacsorán valaki megkérdezte, ki főzte ___, és mindenki a tányérját kezdte nézni.", en: "At the family dinner someone asked who cooked ___, and everyone started staring at their plate."}}
-- {id: darkp-0233, spice: 1, intimacy: 1, text: {hu: "A bulin annyira beleéltem magam ___, hogy csak későn vettem észre: mindenki engem néz.", en: "At the party I got so into ___ that I only noticed late that everyone was watching me."}}
-- {id: darkp-0234, spice: 1, intimacy: 1, text: {hu: "A gyerekkori fellépésemen akkor felejtettem el a szöveget, amikor megláttam ___ az első sorban.", en: "At my childhood performance I forgot my lines when I saw ___ in the front row."}}
-- {id: darkp-0235, spice: 1, intimacy: 1, text: {hu: "A barátaim szerint a lakásomban a legfurcsább vendégváró szokás ___.", en: "According to my friends, the strangest hosting habit in my flat is ___."}}
-- {id: darkp-0236, spice: 1, intimacy: 1, text: {hu: "Az önkiszolgáló pénztár hangosan segítséget kért, amikor megpróbáltam beolvasni ___.", en: "The self-checkout loudly asked for help when I tried to scan ___."}}
-- {id: darkp-0237, spice: 1, intimacy: 1, text: {hu: "A fodrásznál azt mondtam, tetszik az eredmény, majd hazaérve rögtön elővettem ___.", en: "At the hairdresser I said I liked the result, then as soon as I got home I reached for ___."}}
-- {id: darkp-0238, spice: 1, intimacy: 1, text: {hu: "A közös fotón azért vágok rémült arcot, mert éppen akkor vettem észre ___.", en: "In the group photo I look terrified because I had just noticed ___."}}
-- {id: darkp-0239, spice: 1, intimacy: 1, text: {hu: "A takarítási tervem addig működött, amíg rá nem ültem ___.", en: "My cleaning plan worked until I sat down on ___."}}
-- {id: darkp-0240, spice: 1, intimacy: 1, text: {hu: "A nyaralásról küldött képeslapomon véletlenül rosszul írtam le ___ nevét.", en: "On the postcard I sent from holiday I accidentally misspelled the name of ___."}}
-- {id: darkp-0241, spice: 2, intimacy: 1, text: {hu: "A fizetésem megérkezése után tíz perccel rájöttem, hogy máris elköltöttem ___ árát.", en: "Ten minutes after my salary arrived I realised I had already spent the price of ___."}}
-- {id: darkp-0242, spice: 2, intimacy: 1, text: {hu: "A másnapos reggelemen a telefonom emlékeztetett, hogy aznap nekem kell intéznem ___.", en: "On my hungover morning my phone reminded me that today I had to take care of ___."}}
-- {id: darkp-0243, spice: 2, intimacy: 1, text: {hu: "A főnökömnek azt mondtam, dugóban állok, miközben valójában ___ kerestem otthon.", en: "I told my boss I was stuck in traffic while I was actually looking for ___ at home."}}
-- {id: darkp-0244, spice: 2, intimacy: 1, text: {hu: "A családomnak nem mertem bevallani, mennyi pénzem ment el ___ javítására.", en: "I didn't dare tell my family how much money went on repairing ___."}}
-- {id: darkp-0245, spice: 2, intimacy: 1, text: {hu: "A közös kasszából fizetett tételt végül ___ néven tüntettem fel.", en: "In the end I listed the item paid from the shared pot under the name ___."}}
-- {id: darkp-0246, spice: 2, intimacy: 1, text: {hu: "A vendégeim csak evés után tudták meg, hogy ___ már napok óta lejárt.", en: "My guests only found out after eating that ___ had expired days ago."}}
-- {id: darkp-0247, spice: 2, intimacy: 1, text: {hu: "A barátomnak hónapokig nem mondtam el, hogy véletlenül tönkretettem ___.", en: "For months I didn't tell my friend that I had accidentally ruined ___."}}
-- {id: darkp-0248, spice: 2, intimacy: 1, text: {hu: "A másnaposságom közepén jött az üzenet, hogy sürgősen be kell ugranom ___ helyett.", en: "In the middle of my hangover came a message that I urgently had to stand in for ___."}}
-- {id: darkp-0249, spice: 2, intimacy: 1, text: {hu: "A lakótársamnak azt mondtam, nem láttam ___, pedig én dobtam ki.", en: "I told my flatmate I hadn't seen ___, when in fact I was the one who threw it out."}}
-- {id: darkp-0250, spice: 2, intimacy: 1, text: {hu: "A nyaralásunk első estéjén rájöttünk, hogy valaki rossz hónapra foglalta le ___.", en: "On the first evening of our holiday we realised that someone had booked ___ for the wrong month."}}
-- {id: darkp-0251, spice: 2, intimacy: 1, text: {hu: "A családi ebéden azt hazudtam, minden rendben a munkámban, aztán megszólalt ___.", en: "At the family lunch I lied that everything was fine at work, then ___ spoke up."}}
-- {id: darkp-0252, spice: 2, intimacy: 1, text: {hu: "A telefonomban azért némítottam le a családi csoportot, mert minden nap előkerült ___.", en: "I muted the family group on my phone because ___ came up every day."}}
-- {id: darkp-0253, spice: 2, intimacy: 1, text: {hu: "A munkahelyi búcsúztatón csak én tudtam, hogy az ünnepelt valójában ___ miatt távozik.", en: "At the leaving do only I knew that the guest of honour was actually leaving because of ___."}}
-- {id: darkp-0254, spice: 2, intimacy: 1, text: {hu: "A lakásunkban azért nincs közös bevásárlólista, mert mindenki másnak számolta el ___.", en: "There is no shared shopping list in our flat because everyone accounted for ___ differently."}}
-- {id: darkp-0255, spice: 2, intimacy: 1, text: {hu: "A banki alkalmazásom szerint idén meglepően sok pénzt költöttem ___ eltüntetésére.", en: "According to my banking app, this year I spent a surprising amount of money on getting rid of ___."}}
-- {id: darkp-0256, spice: 3, intimacy: 1, text: {hu: "A munkahelyi tárgyalóban rekedtem, miközben odakint a főnököm épp ___ miatt keresett.", en: "I got stuck in the office meeting room while outside my boss was looking for me because of ___."}}
-- {id: darkp-0257, spice: 3, intimacy: 1, text: {hu: "A céges vacsorán hangosan elmondtam, hogy szerintem ki alkalmatlan ___, és az illető mögöttem állt.", en: "At the company dinner I said out loud who I think is unfit for ___, and that person was standing behind me."}}
-- {id: darkp-0258, spice: 3, intimacy: 1, text: {hu: "A családi tévén véletlenül megnyitottam a böngészési előzményeimet, amelyek tetején ___ szerepelt.", en: "On the family TV I accidentally opened my browsing history, and at the top was ___."}}
-- {id: darkp-0259, spice: 3, intimacy: 1, text: {hu: "Vendégségben eltörtem a házigazda kedvenc tárgyát, és kénytelen voltam ___ segítségét kérni.", en: "At a friend's place I broke the host's favourite item and had to ask ___ for help."}}
-- {id: darkp-0260, spice: 3, intimacy: 1, text: {hu: "A baráti csoportba véletlenül elküldtem azt a hangüzenetet, amelyben ___ szidtam.", en: "I accidentally sent the voice message in which I badmouthed ___ to the friends' group."}}
-- {id: darkp-0261, spice: 3, intimacy: 1, text: {hu: "A családi ebéd közepén hangosan megszólalt a telefonom, és a kijelzőn ez állt: ___.", en: "In the middle of the family lunch my phone rang loudly and the screen said: ___."}}
-- {id: darkp-0262, spice: 3, intimacy: 1, text: {hu: "A fürdőből kilépve futottam össze a szerelővel, aki éppen ___ kért tőlem.", en: "Stepping out of the bathroom I bumped into the repairman, who was just asking me for ___."}}
-- {id: darkp-0263, spice: 3, intimacy: 1, text: {hu: "A céges buli másnapján megtudtam, hogy könnyek között kértem számon a vezetőségen ___.", en: "The morning after the company party I learned that I had tearfully demanded ___ from management."}}
-- {id: darkp-0264, spice: 3, intimacy: 1, text: {hu: "A családi ebéden mindenki megtudta, hogy évek óta hazudok ___ valódi áráról.", en: "At the family lunch everyone found out that I've been lying for years about the real price of ___."}}
-- {id: darkp-0265, spice: 3, intimacy: 1, text: {hu: "A barátaimnak tartott diavetítésen felugrott az üzenet, amelyben épp ___ panaszkodtam.", en: "During the slideshow for my friends a message popped up in which I was complaining about ___."}}
-- {id: darkp-0266, spice: 3, intimacy: 1, text: {hu: "A lakótársam szülei akkor érkeztek meg, amikor éppen a nappali közepén próbáltam eltüntetni ___.", en: "My flatmate's parents arrived just as I was trying to hide ___ in the middle of the living room."}}
-- {id: darkp-0267, spice: 3, intimacy: 1, text: {hu: "A reggeli értekezleten csak akkor vettem észre a pólómon ___, amikor a főnököm rámutatott.", en: "At the morning meeting I only noticed ___ on my T-shirt when my boss pointed it out."}}
-- {id: darkp-0268, spice: 3, intimacy: 1, text: {hu: "A családi chatbe véletlenül azt a képernyőképet küldtem, amelyen épp ___ beszéltük ki.", en: "I accidentally sent the screenshot to the family chat in which we were just gossiping about ___."}}
-- {id: darkp-0269, spice: 3, intimacy: 1, text: {hu: "A nyaraláson a szállásadónak kellett bevallanom, hogy véletlenül tönkretettem ___.", en: "On holiday I had to confess to the host that I had accidentally ruined ___."}}
-- {id: darkp-0270, spice: 3, intimacy: 1, text: {hu: "A buli utáni reggelen az egész társaság végignézte, ahogy megpróbálom megmagyarázni ___ a fürdőkádban.", en: "The morning after the party the whole group watched me try to explain ___ in the bathtub."}}
+- {id: darkp-0001, spice: 0, intimacy: 0, text: {hu: "Az esküvőt végül ___ tette tönkre.", en: "In the end the wedding was ruined by ___."}}
+- {id: darkp-0002, spice: 0, intimacy: 0, text: {hu: "A temetésen mindenki meglepődött, amikor megszólalt ___.", en: "Everyone at the funeral was startled when ___ spoke up."}}
+- {id: darkp-0003, spice: 0, intimacy: 0, text: {hu: "Az osztálykirándulás váratlan idegenvezetője ___.", en: "The surprise guide of the class trip was ___."}}
+- {id: darkp-0004, spice: 0, intimacy: 0, text: {hu: "A szomszédom pincéjében ___ várakozik.", en: "Something is waiting in my neighbour's cellar: ___."}}
+- {id: darkp-0005, spice: 0, intimacy: 0, text: {hu: "Születésnapomon a torta mellé érkezett: ___.", en: "With my birthday cake came: ___."}}
+- {id: darkp-0006, spice: 0, intimacy: 0, text: {hu: "A vonaton mellettem utazott ___, az alkalmi karmester.", en: "On the train next to me sat ___, the stand-in conductor."}}
+- {id: darkp-0007, spice: 0, intimacy: 0, text: {hu: "A családunk legsötétebb titka ___.", en: "My family's darkest secret is ___."}}
+- {id: darkp-0008, spice: 0, intimacy: 0, text: {hu: "A munkahelyi pikniken ___ vitte el a műsort.", en: "At the work picnic, ___ stole the show."}}
+- {id: darkp-0009, spice: 0, intimacy: 0, text: {hu: "A boltban a bevásárlólistám élére került: ___.", en: "At the shop, top of my shopping list was: ___."}}
+- {id: darkp-0010, spice: 0, intimacy: 0, text: {hu: "A nagypapa végrendeletében csak ennyi állt: ___.", en: "Grandpa's will said nothing but: ___."}}
+- {id: darkp-0011, spice: 0, intimacy: 0, text: {hu: "Kiránduláskor ___ mutatta meg a legrövidebb utat.", en: "On the hike, ___ showed us the shortest way."}}
+- {id: darkp-0012, spice: 0, intimacy: 0, text: {hu: "Az iskolai előadást ___ miatt kellett félbeszakítani.", en: "The school play had to be stopped because of ___."}}
+- {id: darkp-0013, spice: 0, intimacy: 0, text: {hu: "Vasárnap a leves receptjébe váratlanul belekerült: ___.", en: "On Sunday something unexpected went into the soup recipe: ___."}}
+- {id: darkp-0014, spice: 0, intimacy: 0, text: {hu: "A társaság szerint a legjobb csapatnév ez: ___.", en: "The group thinks the best team name is: ___."}}
+- {id: darkp-0015, spice: 0, intimacy: 0, text: {hu: "A repülőn a kapitány helyett ___ köszöntött minket.", en: "On the plane, instead of the captain, ___ welcomed us."}}
+- {id: darkp-0016, spice: 0, intimacy: 0, text: {hu: "A karácsonyt idén ___ mentette meg a teljes összeomlástól.", en: "This year ___ saved Christmas from total collapse."}}
+- {id: darkp-0017, spice: 0, intimacy: 0, text: {hu: "A szomszédunk szerint a lépcsőház éke ___.", en: "Our neighbour says the pride of the stairwell is ___."}}
+- {id: darkp-0018, spice: 0, intimacy: 0, text: {hu: "A meglepetéspartin a függöny mögül előlépett: ___.", en: "At the surprise party, out from behind the curtain stepped: ___."}}
+- {id: darkp-0019, spice: 0, intimacy: 0, text: {hu: "A családi fotón mindenki mellett ott vigyorog ___.", en: "Grinning next to everyone in the family photo is ___."}}
+- {id: darkp-0020, spice: 0, intimacy: 0, text: {hu: "Túratársaink közül ___ választotta a pihenőhelyet.", en: "Of our hiking companions, it was ___ who picked the rest stop."}}
+- {id: darkp-0021, spice: 0, intimacy: 0, text: {hu: "Az ajándékcsomagolásért idén ___ felelt.", en: "This year ___ was in charge of the gift wrapping."}}
+- {id: darkp-0022, spice: 0, intimacy: 0, text: {hu: "A terapeutám szerint minden bajom forrása ___.", en: "My therapist says the root of all my problems is ___."}}
+- {id: darkp-0023, spice: 0, intimacy: 0, text: {hu: "A táncverseny zsűrijének elnöke ___.", en: "The head judge of the dance contest is ___."}}
+- {id: darkp-0024, spice: 0, intimacy: 0, text: {hu: "A tűzoltók végül ___ miatt vonultak ki hozzánk.", en: "The fire brigade finally came round because of ___."}}
+- {id: darkp-0025, spice: 0, intimacy: 0, text: {hu: "A buszon az útitervet felolvasta ___.", en: "On the bus, the itinerary was read out by ___."}}
+- {id: darkp-0026, spice: 0, intimacy: 0, text: {hu: "A születésnapi meghívón ez állt díszítésként: ___.", en: "The birthday invitation was decorated with: ___."}}
+- {id: darkp-0027, spice: 0, intimacy: 0, text: {hu: "Csapatunk zászlajára ___ került.", en: "Our team flag was given ___."}}
+- {id: darkp-0028, spice: 0, intimacy: 0, text: {hu: "A konyhában ma ___ osztotta ki a feladatokat.", en: "Today in the kitchen, ___ handed out the jobs."}}
+- {id: darkp-0029, spice: 0, intimacy: 0, text: {hu: "Az évzáró bulin ___ kért elnézést mindenkitől.", en: "At the end-of-year party ___ apologised to everyone."}}
+- {id: darkp-0030, spice: 0, intimacy: 0, text: {hu: "Piknikünkre valaki ezt hozta meglepetésnek: ___.", en: "Someone brought this to our picnic as a surprise: ___."}}
+- {id: darkp-0031, spice: 0, intimacy: 0, text: {hu: "A biztosító nem hajlandó fizetni, mert a kárt ___ okozta.", en: "The insurer won't pay because the damage was caused by ___."}}
+- {id: darkp-0032, spice: 0, intimacy: 0, text: {hu: "Családi kiruccanásunk úticélját ___ javasolta.", en: "The destination of our family outing was suggested by ___."}}
+- {id: darkp-0033, spice: 0, intimacy: 0, text: {hu: "A híradó ma ___ miatt szakította meg az adást.", en: "The news broke into the broadcast today because of ___."}}
+- {id: darkp-0034, spice: 0, intimacy: 0, text: {hu: "Az új kávézónk kabalája ___.", en: "The mascot of our new café is ___."}}
+- {id: darkp-0035, spice: 0, intimacy: 0, text: {hu: "Az utolsó kívánságom: ___.", en: "My last wish is: ___."}}
+- {id: darkp-0036, spice: 0, intimacy: 0, text: {hu: "A síromra ezt vésessétek: ___.", en: "Carve this on my gravestone: ___."}}
+- {id: darkp-0037, spice: 0, intimacy: 0, text: {hu: "A közös főzésen ___ vállalta a kóstolást.", en: "While cooking together, ___ volunteered to taste."}}
+- {id: darkp-0038, spice: 0, intimacy: 0, text: {hu: "A mentőautóban ___ tartotta bennem a lelket.", en: "In the ambulance, what kept me going was ___."}}
+- {id: darkp-0039, spice: 0, intimacy: 0, text: {hu: "A kirándulócsapat jelvényét ___ tervezte.", en: "The hiking team's badge was designed by ___."}}
+- {id: darkp-0040, spice: 0, intimacy: 0, text: {hu: "A tanári szoba zárt szekrényében ___ lapul.", en: "Locked in the staff-room cupboard is ___."}}
+- {id: darkp-0041, spice: 0, intimacy: 0, text: {hu: "A társas est végén ezt választottuk győztesnek: ___.", en: "At the end of game night we declared this the winner: ___."}}
+- {id: darkp-0042, spice: 0, intimacy: 0, text: {hu: "Otthon a vendégek fogadását ___ irányította.", en: "At home, the welcoming of guests was run by ___."}}
+- {id: darkp-0043, spice: 0, intimacy: 0, text: {hu: "A rendőrségi jegyzőkönyvbe végül ez került: ___.", en: "What ended up in the police report was: ___."}}
+- {id: darkp-0044, spice: 0, intimacy: 0, text: {hu: "A munkahelyi csapatversenyen a titkos fegyverünk ___ volt.", en: "Our winning weapon in the work contest was ___."}}
+- {id: darkp-0045, spice: 0, intimacy: 0, text: {hu: "A lomtalanításon senki nem merte elvinni ___.", en: "At the bulky waste collection nobody dared to take ___."}}
+- {id: darkp-0046, spice: 0, intimacy: 0, text: {hu: "A szomszéd kerti partiján ___ vezette a kvízt.", en: "At the neighbour's garden party, ___ hosted the quiz."}}
+- {id: darkp-0047, spice: 0, intimacy: 0, text: {hu: "Farsangkor a jelmezverseny meglepetése ___.", en: "The surprise of the carnival costume contest is ___."}}
+- {id: darkp-0048, spice: 0, intimacy: 0, text: {hu: "A közös reggelinél ___ mondott pohárköszöntőt.", en: "At breakfast together, ___ gave a toast."}}
+- {id: darkp-0049, spice: 0, intimacy: 0, text: {hu: "A gyerekkori traumámért ___ felel.", en: "The one to blame for my childhood trauma is ___."}}
+- {id: darkp-0050, spice: 0, intimacy: 0, text: {hu: "A szállásunk kulcstartóján ez lógott: ___.", en: "Hanging from our room key ring was: ___."}}
+- {id: darkp-0051, spice: 0, intimacy: 0, text: {hu: "A családi vetélkedő utolsó kérdését ___ írta.", en: "The last question of the family quiz was written by ___."}}
+- {id: darkp-0052, spice: 0, intimacy: 0, text: {hu: "Kertészkedés közben ___ lett a segítőnk.", en: "While gardening, ___ became our helper."}}
+- {id: darkp-0053, spice: 0, intimacy: 0, text: {hu: "A telefonos kvíz első helyezettje ___.", en: "The winner of the phone quiz is ___."}}
+- {id: darkp-0054, spice: 0, intimacy: 0, text: {hu: "A munkahelyi süteménynapon ___ kapta a fődíjat.", en: "On cake day at work, ___ took first prize."}}
+- {id: darkp-0055, spice: 0, intimacy: 0, text: {hu: "Hazaérve a konyhaasztalnál ___ fogadott.", en: "I got home to find ___ at the kitchen table."}}
+- {id: darkp-0056, spice: 0, intimacy: 0, text: {hu: "A tábor esti programját ___ vezette.", en: "The camp's evening programme was led by ___."}}
+- {id: darkp-0057, spice: 0, intimacy: 0, text: {hu: "A banki ügyintéző sírva fakadt, amikor meglátta: ___.", en: "The bank clerk burst into tears on seeing: ___."}}
+- {id: darkp-0058, spice: 0, intimacy: 0, text: {hu: "A hajó elsüllyedt, de ___ megmaradt.", en: "The ship sank, but ___ survived."}}
+- {id: darkp-0059, spice: 0, intimacy: 0, text: {hu: "A szomszédsági ünnepség plakátjára ___ került.", en: "The poster for the neighbourhood party featured ___."}}
+- {id: darkp-0060, spice: 0, intimacy: 0, text: {hu: "A vacsora után a program ez volt: ___.", en: "After dinner the programme was: ___."}}
+- {id: darkp-0061, spice: 0, intimacy: 0, text: {hu: "Az orvos aggódva nézte a leletet, rajta ez állt: ___.", en: "The doctor frowned at my results, which read: ___."}}
+- {id: darkp-0062, spice: 0, intimacy: 0, text: {hu: "Az osztálytabló sarkában ___ pózolt.", en: "In the corner of the class photo board, ___ was posing."}}
+- {id: darkp-0063, spice: 0, intimacy: 0, text: {hu: "Utazásunk első állomásán ___ fogadott minket.", en: "At the first stop of our trip, ___ welcomed us."}}
+- {id: darkp-0064, spice: 0, intimacy: 0, text: {hu: "A padláson talált dobozban ___ volt.", en: "The box in the attic contained ___."}}
+- {id: darkp-0065, spice: 0, intimacy: 0, text: {hu: "A születésnapi dal után ___ következett.", en: "After the birthday song came ___."}}
+- {id: darkp-0066, spice: 0, intimacy: 0, text: {hu: "A parkban rendezett verseny bírája ___.", en: "The judge of the contest in the park is ___."}}
+- {id: darkp-0067, spice: 0, intimacy: 0, text: {hu: "A családi filmest választását ___ döntötte el.", en: "The choice for family film night was settled by ___."}}
+- {id: darkp-0068, spice: 0, intimacy: 0, text: {hu: "Az irodai növény halálát ___ okozta.", en: "The office plant was killed by ___."}}
+- {id: darkp-0069, spice: 0, intimacy: 0, text: {hu: "A kirakatban a legfeltűnőbb áru ez volt: ___.", en: "The most eye-catching item in the window was: ___."}}
+- {id: darkp-0070, spice: 0, intimacy: 0, text: {hu: "A játszótéri csapatpróbát ___ nyerte.", en: "The team challenge at the playground was won by ___."}}
+- {id: darkp-0071, spice: 0, intimacy: 0, text: {hu: "A tanú vallomása szerint ___ látta utoljára a tortát.", en: "According to the witness, the last to see the cake was ___."}}
+- {id: darkp-0072, spice: 0, intimacy: 0, text: {hu: "A nyaralás utolsó estéjén ___ lett a műsorvezető.", en: "On the last evening of the holiday, ___ became the host."}}
+- {id: darkp-0073, spice: 0, intimacy: 0, text: {hu: "Az ünnepi terítő mintáját ___ ihlette.", en: "The pattern of the festive tablecloth was inspired by ___."}}
+- {id: darkp-0074, spice: 0, intimacy: 0, text: {hu: "A közös uzsonna után ___ találta ki a következő játékot.", en: "After the snack, ___ came up with the next game."}}
+- {id: darkp-0075, spice: 0, intimacy: 0, text: {hu: "A tanári asztalon ma ___ foglalta el a főhelyet.", en: "Today on the teacher's desk, ___ took pride of place."}}
+- {id: darkp-0076, spice: 0, intimacy: 0, text: {hu: "Negyven év munka után a jutalmam ___.", en: "My reward after forty years of work is ___."}}
+- {id: darkp-0077, spice: 0, intimacy: 0, text: {hu: "A válóperben a legnagyobb vita azon folyt, kié legyen ___.", en: "The biggest fight in the divorce was over who gets ___."}}
+- {id: darkp-0078, spice: 0, intimacy: 0, text: {hu: "A hétvégi családi műsor konferansziéja ___.", en: "The compère of the weekend family show is ___."}}
+- {id: darkp-0079, spice: 0, intimacy: 0, text: {hu: "A csapatunk új indulójának címe ez lett: ___.", en: "The title of our team's new anthem is: ___."}}
+- {id: darkp-0080, spice: 0, intimacy: 0, text: {hu: "A kísértetház új lakója ___.", en: "The new resident of the haunted house is ___."}}
+- {id: darkp-0081, spice: 1, intimacy: 1, text: {hu: "A jelmezbálon ___ ismert fel először.", en: "At the costume ball, ___ was the first to recognise me."}}
+- {id: darkp-0082, spice: 1, intimacy: 1, text: {hu: "A konyhai bemutatón a titkos hozzávaló ez lett: ___.", en: "At the cooking demo the secret ingredient turned out to be: ___."}}
+- {id: darkp-0083, spice: 1, intimacy: 1, text: {hu: "A céges csapatépítőn ___ nevezett ki tánctanárnak.", en: "At the team-building day, ___ appointed me dance teacher."}}
+- {id: darkp-0084, spice: 1, intimacy: 1, text: {hu: "Az utazásunkon a legfurcsább útitárs ___.", en: "The strangest travel companion on our trip is ___."}}
+- {id: darkp-0085, spice: 1, intimacy: 1, text: {hu: "A családi vetítésen ___ választotta ki a rólam készült felvételt.", en: "At the family screening, ___ picked the footage of me."}}
+- {id: darkp-0086, spice: 1, intimacy: 1, text: {hu: "A randimon a beszélgetést végül ___ mentette meg.", en: "On my date, ___ finally saved the conversation."}}
+- {id: darkp-0087, spice: 1, intimacy: 1, text: {hu: "Az osztálytalálkozón a becenevemet ___ kiáltotta el.", en: "At the reunion, ___ shouted out my nickname."}}
+- {id: darkp-0088, spice: 1, intimacy: 1, text: {hu: "A szomszéd előtt ___ szakította félbe az énekpróbámat.", en: "In front of the neighbour, ___ interrupted my singing practice."}}
+- {id: darkp-0089, spice: 1, intimacy: 1, text: {hu: "Ünnepi öltözékem legmerészebb része ___.", en: "The boldest part of my party outfit is ___."}}
+- {id: darkp-0090, spice: 1, intimacy: 1, text: {hu: "A buliban a táncpartnerem hirtelen ___ lett.", en: "At the party my dance partner was suddenly ___."}}
+- {id: darkp-0091, spice: 1, intimacy: 1, text: {hu: "A vásárlás végén a pénztárnál ez került a kosaramba: ___.", en: "At the checkout this ended up in my basket: ___."}}
+- {id: darkp-0092, spice: 1, intimacy: 1, text: {hu: "A közös nyaraláson reggel ___ ébresztett fel.", en: "On the group holiday, ___ woke me up in the morning."}}
+- {id: darkp-0093, spice: 1, intimacy: 1, text: {hu: "A munkatársaim szerint az irodai tehetségem ___.", en: "My colleagues say my greatest office talent is ___."}}
+- {id: darkp-0094, spice: 1, intimacy: 1, text: {hu: "A vendégek előtt ___ leplezte le a félresikerült vacsorát.", en: "In front of the guests, ___ exposed the failed dinner."}}
+- {id: darkp-0095, spice: 1, intimacy: 1, text: {hu: "Az iskolai ünnepségen a fellépésem csúcspontja ___.", en: "The high point of my performance at the school show is ___."}}
+- {id: darkp-0096, spice: 1, intimacy: 1, text: {hu: "A szomszéd ablaka alatt ___ indította el a szerenádot.", en: "Under the neighbour's window, ___ started the serenade."}}
+- {id: darkp-0097, spice: 1, intimacy: 1, text: {hu: "Születésnapomon a kínos köszöntő szerzője ___.", en: "The author of the awkward toast on my birthday is ___."}}
+- {id: darkp-0098, spice: 1, intimacy: 1, text: {hu: "A társaság előtt ___ magyarázta el újra a szabályt, amit elrontottam.", en: "In front of everyone, ___ explained again the rule I'd got wrong."}}
+- {id: darkp-0099, spice: 1, intimacy: 1, text: {hu: "A kávézóban a rendelésemet végül ___ ismételte meg helyettem.", en: "At the café, ___ finally repeated my order for me."}}
+- {id: darkp-0100, spice: 1, intimacy: 1, text: {hu: "A kiránduláson a poénomon egyedül ___ nevetett.", en: "On the trip, the only one who laughed at my joke was ___."}}
+- {id: darkp-0101, spice: 1, intimacy: 1, text: {hu: "A buli után a kabátom zsebéből előkerült: ___.", en: "After the party, out of my coat pocket came: ___."}}
+- {id: darkp-0102, spice: 1, intimacy: 1, text: {hu: "Családi ebédnél ___ említette fel a régi frizurámat.", en: "At family lunch, ___ mentioned my old hairstyle."}}
+- {id: darkp-0103, spice: 1, intimacy: 1, text: {hu: "A csoportos játékban a titkos küldetésem ez volt: ___.", en: "My secret mission in the group game was: ___."}}
+- {id: darkp-0104, spice: 1, intimacy: 1, text: {hu: "Az ajándékcserén nekem jutott ___.", en: "In the gift swap I got ___."}}
+- {id: darkp-0105, spice: 1, intimacy: 1, text: {hu: "A vonaton ___ hallgatta végig a hangos telefonálásomat.", en: "On the train, ___ listened to my whole loud phone call."}}
+- {id: darkp-0106, spice: 1, intimacy: 1, text: {hu: "A munkahelyi jelmezversenyen ___ választotta a ruhámat.", en: "For the office costume contest, ___ chose my outfit."}}
+- {id: darkp-0107, spice: 1, intimacy: 1, text: {hu: "A főzőversenyen a csapatom szerint ___ volt a gyenge pontom.", en: "My team says my weak point at the cooking contest was ___."}}
+- {id: darkp-0108, spice: 1, intimacy: 1, text: {hu: "A randi végén a búcsúmondatom ez lett: ___.", en: "My parting line at the end of the date was: ___."}}
+- {id: darkp-0109, spice: 1, intimacy: 1, text: {hu: "A szomszédsági gyűlésen ___ javasolta a különös házirendet.", en: "At the residents' meeting, ___ proposed the odd house rule."}}
+- {id: darkp-0110, spice: 1, intimacy: 1, text: {hu: "Az ünnepi koccintásnál csak ez jutott eszembe: ___.", en: "At the festive toast, all I could think of was: ___."}}
+- {id: darkp-0111, spice: 1, intimacy: 1, text: {hu: "A közösségi oldalon a bemutatkozásom végére került: ___.", en: "At the end of my online bio went: ___."}}
+- {id: darkp-0112, spice: 1, intimacy: 1, text: {hu: "A társas vacsorán ___ vette észre először a fordítva felvett pólómat.", en: "At the dinner party, ___ was first to notice my top was on backwards."}}
+- {id: darkp-0113, spice: 1, intimacy: 1, text: {hu: "Az iskolai vetélkedőn a legkínosabb válaszom ___.", en: "My most embarrassing answer in the school quiz is ___."}}
+- {id: darkp-0114, spice: 1, intimacy: 1, text: {hu: "A közös táncóra után ___ tapsolt nekem a leghangosabban.", en: "After the dance class, ___ clapped loudest for me."}}
+- {id: darkp-0115, spice: 1, intimacy: 1, text: {hu: "A nyaralási tervek közül mindenki ezt szavazta le: ___.", en: "Of the holiday plans, everyone voted this one down: ___."}}
+- {id: darkp-0116, spice: 1, intimacy: 1, text: {hu: "A munkahelyi ebédnél ___ árulta el a furcsa ételpárosításomat.", en: "At the work lunch, ___ revealed my odd food combination."}}
+- {id: darkp-0117, spice: 1, intimacy: 1, text: {hu: "A vendégségben a házigazda meglepetése ___.", en: "The host's surprise at the party is ___."}}
+- {id: darkp-0118, spice: 1, intimacy: 1, text: {hu: "A bolti próbafülkén kívül ___ várta a divatbemutatómat.", en: "Outside the fitting room, ___ was waiting for my fashion show."}}
+- {id: darkp-0119, spice: 1, intimacy: 1, text: {hu: "A baráti kvízben rólam ez lett a megfejtés: ___.", en: "In the friends' quiz, the answer about me was: ___."}}
+- {id: darkp-0120, spice: 1, intimacy: 1, text: {hu: "A születésnapi tortám tetején ___ keltette a legnagyobb derültséget.", en: "On top of my birthday cake, ___ caused the most laughter."}}
+- {id: darkp-0121, spice: 2, intimacy: 1, text: {hu: "Másnaposan a munkahelyemen ___ várta az előadásomat.", en: "Hungover at work, I found ___ waiting for my presentation."}}
+- {id: darkp-0122, spice: 2, intimacy: 1, text: {hu: "A lakótársi vitánk váratlan békítője ___.", en: "The unexpected peacemaker in our flatmate row is ___."}}
+- {id: darkp-0123, spice: 2, intimacy: 1, text: {hu: "Éjjel az exemnek küldött üzenetben ez szerepelt: ___.", en: "The night-time message to my ex said: ___."}}
+- {id: darkp-0124, spice: 2, intimacy: 1, text: {hu: "A kölcsönkért pénz visszafizetését ___ tette különösen kellemetlenné.", en: "Paying back the borrowed money was made especially awkward by ___."}}
+- {id: darkp-0125, spice: 2, intimacy: 1, text: {hu: "A baráti programot lemondtam, és az indokom ez volt: ___.", en: "I cancelled plans with friends, and my excuse was: ___."}}
+- {id: darkp-0126, spice: 2, intimacy: 1, text: {hu: "A közösségi oldalon a régi bejegyzéseim közül ___ került újra elő.", en: "Of my old posts online, ___ resurfaced."}}
+- {id: darkp-0127, spice: 2, intimacy: 1, text: {hu: "A családi vitában ___ állt mellém.", en: "In the family argument, ___ took my side."}}
+- {id: darkp-0128, spice: 2, intimacy: 1, text: {hu: "A nyaralás költségvetéséből a legnehezebben indokolható tétel ___.", en: "The hardest item to justify in the holiday budget is ___."}}
+- {id: darkp-0129, spice: 2, intimacy: 1, text: {hu: "A munkahelyi konfliktusunkban ___ próbált közvetíteni.", en: "In our work conflict, ___ tried to mediate."}}
+- {id: darkp-0130, spice: 2, intimacy: 1, text: {hu: "A randin a legrosszabbkor szóba került: ___.", en: "At the worst moment of the date, up came: ___."}}
+- {id: darkp-0131, spice: 2, intimacy: 1, text: {hu: "A vendégség után a házigazda ezt kérte számon: ___.", en: "After the party the host asked me to explain: ___."}}
+- {id: darkp-0132, spice: 2, intimacy: 1, text: {hu: "Az orvosi váróban ___ hallgatta végig a kínos panaszomat.", en: "In the doctor's waiting room, ___ heard my whole awkward complaint."}}
+- {id: darkp-0133, spice: 2, intimacy: 1, text: {hu: "Az iskolai találkozón ___ hozta szóba a régi füllentésemet.", en: "At the reunion, ___ brought up my old fib."}}
+- {id: darkp-0134, spice: 2, intimacy: 1, text: {hu: "A közös albérletben a vitánk tárgya ___.", en: "The subject of our argument in the shared flat is ___."}}
+- {id: darkp-0135, spice: 2, intimacy: 1, text: {hu: "A fizetésem érkezése előtt a legnagyobb kísértés ___.", en: "The biggest temptation before payday is ___."}}
+- {id: darkp-0136, spice: 2, intimacy: 1, text: {hu: "A barátomnak végül ___ árulta el, mit mondtam róla.", en: "In the end, ___ told my friend what I'd said."}}
+- {id: darkp-0137, spice: 2, intimacy: 1, text: {hu: "Egy családi titkot éveken át őrzött ___.", en: "A family secret was kept for years by ___."}}
+- {id: darkp-0138, spice: 2, intimacy: 1, text: {hu: "A szállásfoglalás félreértését ___ vette észre először.", en: "The booking mix-up was first noticed by ___."}}
+- {id: darkp-0139, spice: 2, intimacy: 1, text: {hu: "A munkahelyemen a felmondásom mellett ez szólt: ___.", en: "Alongside my resignation at work, the argument was: ___."}}
+- {id: darkp-0140, spice: 2, intimacy: 1, text: {hu: "A vacsoravendégeim szerint az estét az tette emlékezetessé, hogy előkerült ___.", en: "My dinner guests say the thing that made my dinner memorable was ___."}}
+- {id: darkp-0141, spice: 2, intimacy: 1, text: {hu: "Egy régi naplóban váratlanul erre bukkantam: ___.", en: "In an old diary I unexpectedly came across: ___."}}
+- {id: darkp-0142, spice: 2, intimacy: 1, text: {hu: "A fogorvosi időpont halogatására a kifogásom ___.", en: "My excuse for putting off the dentist is ___."}}
+- {id: darkp-0143, spice: 2, intimacy: 1, text: {hu: "A közös utazáson ___ vállalta magára a rossz foglalást.", en: "On the trip, ___ took the blame for the bad booking."}}
+- {id: darkp-0144, spice: 2, intimacy: 1, text: {hu: "A közösségi profilomon ___ árulta el, hogy mást állítottam magamról.", en: "On my profile, ___ revealed that I'd claimed something else about myself."}}
+- {id: darkp-0145, spice: 2, intimacy: 1, text: {hu: "Az állásinterjún a legnehezebben megmagyarázható döntésem ___.", en: "The hardest decision to explain at the job interview is ___."}}
+- {id: darkp-0146, spice: 2, intimacy: 1, text: {hu: "A baráti kölcsönről szóló beszélgetést ___ vezette kényes irányba.", en: "The talk about the loan between friends was steered somewhere touchy by ___."}}
+- {id: darkp-0147, spice: 2, intimacy: 1, text: {hu: "A randipartnerem szerint a legfurcsább szokásom ___.", en: "My date says my strangest habit is ___."}}
+- {id: darkp-0148, spice: 2, intimacy: 1, text: {hu: "A családi összejövetelen ___ kérdezett rá a régóta kerülgetett témára.", en: "At the family get-together, ___ asked about the long-avoided subject."}}
+- {id: darkp-0149, spice: 3, intimacy: 1, text: {hu: "Az esküvői pohárköszöntőmben kicsúszott: ___.", en: "In my wedding toast, out slipped: ___."}}
+- {id: darkp-0150, spice: 3, intimacy: 1, text: {hu: "A céges bulin a főnökömet mindenki előtt így becéztem: ___.", en: "At the office party I called my boss this in front of everyone: ___."}}
+- {id: darkp-0151, spice: 3, intimacy: 1, text: {hu: "Az étteremben ___ hallotta meg a kifejezetten rá vonatkozó vallomásomat.", en: "At the restaurant, ___ heard my confession about them."}}
+- {id: darkp-0152, spice: 3, intimacy: 1, text: {hu: "A családi csoportba küldött intim üzenetem első sora ez volt: ___.", en: "The first line of the intimate message I sent to the family chat was: ___."}}
+- {id: darkp-0153, spice: 3, intimacy: 1, text: {hu: "A szállodában ___ nyitott rám egy nagyon bensőséges pillanatban.", en: "At the hotel, ___ walked in on me at a very intimate moment."}}
+- {id: darkp-0154, spice: 3, intimacy: 1, text: {hu: "A lakótársam az ágyamon talált bizonyítékból erre következtetett: ___.", en: "From the evidence found on my bed, my flatmate concluded: ___."}}
+- {id: darkp-0155, spice: 3, intimacy: 1, text: {hu: "Az osztálytalálkozón ___ mesélte el mindenki előtt a felnőttkori botrányomat.", en: "At the reunion, ___ told everyone about my grown-up scandal."}}
+- {id: darkp-0156, spice: 3, intimacy: 1, text: {hu: "A vendégségben a táskámból előkerült intim játékszerre ___ kérdezett rá.", en: "When an intimate toy fell out of my bag at the party, ___ asked about it."}}
+- {id: darkp-0157, spice: 3, intimacy: 1, text: {hu: "A nyitva maradt mikrofonon keresztül mindenki ezt hallotta: ___.", en: "Through the open mic everyone heard: ___."}}
+- {id: darkp-0158, spice: 3, intimacy: 1, text: {hu: "A vonaton ___ ismerte fel bennem a tegnap éjszakai alkalmi partnerét.", en: "On the train, ___ recognised me as last night's fling."}}
+- {id: darkp-0159, spice: 3, intimacy: 1, text: {hu: "A szomszédom véletlenül kibontotta a csomagomat, és ezt találta benne: ___.", en: "My neighbour opened my parcel by mistake and found inside: ___."}}
+- {id: darkp-0160, spice: 3, intimacy: 1, text: {hu: "A családi ünnepen ___ mondta el, mi történt velem szilveszter éjjelén.", en: "At the family celebration, ___ told everyone what happened to me on New Year's Eve."}}

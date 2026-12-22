@@ -1,241 +1,241 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: para-0001, spice: 0, intimacy: 0, text: {hu: "Ki találna ki új szabályt egy társasjátékhoz?", en: "Who here would come up with a new rule for a board game?"}}
-- {id: para-0002, spice: 0, intimacy: 0, text: {hu: "Ki készítene reggelit az egész társaságnak?", en: "Who here would make breakfast for the whole group?"}}
-- {id: para-0003, spice: 0, intimacy: 0, text: {hu: "Ki vezetné a csapatot egy kiránduláson?", en: "Who here would lead the group on a hike?"}}
-- {id: para-0004, spice: 0, intimacy: 0, text: {hu: "Ki választaná a legszokatlanabb ajándékot?", en: "Who here would pick the most unusual gift?"}}
-- {id: para-0005, spice: 0, intimacy: 0, text: {hu: "Ki táncolna elsőként egy buliban?", en: "Who here would be the first to dance at a party?"}}
-- {id: para-0006, spice: 0, intimacy: 0, text: {hu: "Ki találna barátot egy hosszú vonatúton?", en: "Who here would make a friend on a long train ride?"}}
-- {id: para-0007, spice: 0, intimacy: 0, text: {hu: "Ki rendezné át a bútorokat egy vendégség kedvéért?", en: "Who here would rearrange the furniture for a party?"}}
-- {id: para-0008, spice: 0, intimacy: 0, text: {hu: "Ki állítana össze közös utazáshoz útitervet?", en: "Who here would put together an itinerary for a shared trip?"}}
-- {id: para-0009, spice: 0, intimacy: 0, text: {hu: "Ki sütne tortát egy családi ünnepre?", en: "Who here would bake a cake for a family celebration?"}}
-- {id: para-0010, spice: 0, intimacy: 0, text: {hu: "Ki beszélne legtovább egy szomszéddal a folyosón?", en: "Who here would talk the longest with a neighbour in the hallway?"}}
-- {id: para-0011, spice: 0, intimacy: 0, text: {hu: "Ki venne meg valamit csak azért, mert akciós?", en: "Who here would buy something just because it is on sale?"}}
-- {id: para-0012, spice: 0, intimacy: 0, text: {hu: "Ki oldana meg elsőként egy csapatfeladványt?", en: "Who here would be the first to solve a team puzzle?"}}
-- {id: para-0013, spice: 0, intimacy: 0, text: {hu: "Ki választana mindenki helyett filmet?", en: "Who here would choose the movie for everyone?"}}
-- {id: para-0014, spice: 0, intimacy: 0, text: {hu: "Ki kérne még egy adagot a kedvenc ételéből?", en: "Who here would ask for another portion of their favourite dish?"}}
-- {id: para-0015, spice: 0, intimacy: 0, text: {hu: "Ki szervezne meglepetéskirándulást a barátainak?", en: "Who here would organise a surprise trip for their friends?"}}
-- {id: para-0016, spice: 0, intimacy: 0, text: {hu: "Ki hozna magával túl sok holmit egy hétvégére?", en: "Who here would bring too much stuff for a weekend?"}}
-- {id: para-0017, spice: 0, intimacy: 0, text: {hu: "Ki kérne tanácsot a családjától egy döntéshez?", en: "Who here would ask their family for advice about a decision?"}}
-- {id: para-0018, spice: 0, intimacy: 0, text: {hu: "Ki készítene saját kezűleg üdvözlőkártyát?", en: "Who here would make a greeting card by hand?"}}
-- {id: para-0019, spice: 0, intimacy: 0, text: {hu: "Ki vállalná a műsorvezetést egy munkahelyi rendezvényen?", en: "Who here would host a work event?"}}
-- {id: para-0020, spice: 0, intimacy: 0, text: {hu: "Ki állna sorba a leghosszabban egy desszertért?", en: "Who here would queue the longest for a dessert?"}}
-- {id: para-0021, spice: 0, intimacy: 0, text: {hu: "Ki gyűjtene kagylókat a tengerparton?", en: "Who here would collect shells on the beach?"}}
-- {id: para-0022, spice: 0, intimacy: 0, text: {hu: "Ki készítene közös lejátszási listát a bulira?", en: "Who here would make a shared playlist for the party?"}}
-- {id: para-0023, spice: 0, intimacy: 0, text: {hu: "Ki nevetné el magát egy komoly jelenet közepén?", en: "Who here would burst out laughing in the middle of a serious scene?"}}
-- {id: para-0024, spice: 0, intimacy: 0, text: {hu: "Ki próbálna ki először egy új telefonos alkalmazást?", en: "Who here would be the first to try a new phone app?"}}
-- {id: para-0025, spice: 0, intimacy: 0, text: {hu: "Ki ajánlana fel segítséget a házigazdának?", en: "Who here would offer help to the host?"}}
-- {id: para-0026, spice: 0, intimacy: 0, text: {hu: "Ki tudna a legtöbbet beszélni a kedvenc hobbijáról?", en: "Who here would talk the most about their favourite hobby?"}}
-- {id: para-0027, spice: 0, intimacy: 0, text: {hu: "Ki találna ki becenevet egy háziállatnak?", en: "Who here would think up a nickname for a pet?"}}
-- {id: para-0028, spice: 0, intimacy: 0, text: {hu: "Ki választana ablak melletti helyet a buszon?", en: "Who here would choose a window seat on the bus?"}}
-- {id: para-0029, spice: 0, intimacy: 0, text: {hu: "Ki szervezne ruhacserét a barátok között?", en: "Who here would organise a clothes swap among friends?"}}
-- {id: para-0030, spice: 0, intimacy: 0, text: {hu: "Ki díszítené fel leglelkesebben az ünnepi asztalt?", en: "Who here would decorate the festive table most enthusiastically?"}}
-- {id: para-0031, spice: 0, intimacy: 0, text: {hu: "Ki kérne útbaigazítást egy ismeretlen városban?", en: "Who here would ask for directions in an unfamiliar city?"}}
-- {id: para-0032, spice: 0, intimacy: 0, text: {hu: "Ki készítene óriási szendvicset egy piknikre?", en: "Who here would make a giant sandwich for a picnic?"}}
-- {id: para-0033, spice: 0, intimacy: 0, text: {hu: "Ki indítana éneklést egy közös autóúton?", en: "Who here would start a singalong on a shared car ride?"}}
-- {id: para-0034, spice: 0, intimacy: 0, text: {hu: "Ki tanulna meg kedvéért egy új táncot?", en: "Who here would learn a new dance for someone's sake?"}}
-- {id: para-0035, spice: 0, intimacy: 0, text: {hu: "Ki tartana szünetet a vásárlás közben egy süteményért?", en: "Who here would take a break from shopping for a cake?"}}
-- {id: para-0036, spice: 0, intimacy: 0, text: {hu: "Ki választana mesét egy családi filmestére?", en: "Who here would choose a cartoon for a family movie night?"}}
-- {id: para-0037, spice: 0, intimacy: 0, text: {hu: "Ki vállalná a kincskeresés térképének rajzolását?", en: "Who here would take on drawing the map for a treasure hunt?"}}
-- {id: para-0038, spice: 0, intimacy: 0, text: {hu: "Ki próbálna ki egy különleges fűszert a főzésnél?", en: "Who here would try an unusual spice while cooking?"}}
-- {id: para-0039, spice: 0, intimacy: 0, text: {hu: "Ki nevezné el a csapatot egy vetélkedőn?", en: "Who here would name the team at a quiz night?"}}
-- {id: para-0040, spice: 0, intimacy: 0, text: {hu: "Ki vinne társasjátékot egy nyaralásra?", en: "Who here would bring a board game on holiday?"}}
-- {id: para-0041, spice: 0, intimacy: 0, text: {hu: "Ki küldene képeslapot egy barátjának?", en: "Who here would send a postcard to a friend?"}}
-- {id: para-0042, spice: 0, intimacy: 0, text: {hu: "Ki építene a legmagasabb homokvárat?", en: "Who here would build the tallest sandcastle?"}}
-- {id: para-0043, spice: 0, intimacy: 0, text: {hu: "Ki kérne repetát egy családi vacsorán?", en: "Who here would ask for seconds at a family dinner?"}}
-- {id: para-0044, spice: 0, intimacy: 0, text: {hu: "Ki fedezne fel elsőként egy rejtett ösvényt?", en: "Who here would be the first to discover a hidden trail?"}}
-- {id: para-0045, spice: 0, intimacy: 0, text: {hu: "Ki próbálna saját kezűleg megjavítani egy széket?", en: "Who here would try to fix a chair by hand?"}}
-- {id: para-0046, spice: 0, intimacy: 0, text: {hu: "Ki készülne a legtöbb ötlettel egy jelmezbálra?", en: "Who here would come to a costume party with the most ideas?"}}
-- {id: para-0047, spice: 0, intimacy: 0, text: {hu: "Ki mutatna be új játékot a szomszédoknak?", en: "Who here would introduce a new game to the neighbours?"}}
-- {id: para-0048, spice: 0, intimacy: 0, text: {hu: "Ki örülne legjobban egy váratlan szabadnapnak?", en: "Who here would be happiest about an unexpected day off?"}}
-- {id: para-0049, spice: 0, intimacy: 0, text: {hu: "Ki állítana össze kvízt a baráti társaságnak?", en: "Who here would put together a quiz for the group of friends?"}}
-- {id: para-0050, spice: 0, intimacy: 0, text: {hu: "Ki választana egy apró kávézót egy nagy étterem helyett?", en: "Who here would choose a tiny café over a big restaurant?"}}
-- {id: para-0051, spice: 0, intimacy: 0, text: {hu: "Ki próbálna ki egy új sportot a kollégáival?", en: "Who here would try a new sport with their colleagues?"}}
-- {id: para-0052, spice: 0, intimacy: 0, text: {hu: "Ki töltene el egy egész délutánt egy könyvesboltban?", en: "Who here would spend a whole afternoon in a bookshop?"}}
-- {id: para-0053, spice: 0, intimacy: 0, text: {hu: "Ki vinne növényt ajándékba egy házavatóra?", en: "Who here would bring a plant as a housewarming gift?"}}
-- {id: para-0054, spice: 0, intimacy: 0, text: {hu: "Ki szavazna először egy közös programról?", en: "Who here would be the first to vote on a shared plan?"}}
-- {id: para-0055, spice: 0, intimacy: 0, text: {hu: "Ki indulna el legszívesebben egy hajókirándulásra?", en: "Who here would be most keen to go on a boat trip?"}}
-- {id: para-0056, spice: 0, intimacy: 0, text: {hu: "Ki találna ki történetet egy régi tárgyhoz?", en: "Who here would make up a story about an old object?"}}
-- {id: para-0057, spice: 0, intimacy: 0, text: {hu: "Ki kérné meg a többieket, hogy tanítsák meg kártyázni?", en: "Who here would ask the others to teach them to play cards?"}}
-- {id: para-0058, spice: 0, intimacy: 0, text: {hu: "Ki választana különleges bögrét a munkahelyére?", en: "Who here would choose a special mug for work?"}}
-- {id: para-0059, spice: 0, intimacy: 0, text: {hu: "Ki tudná a legjobban megnyugtatni egy izgatott barátját?", en: "Who here would be best at calming down an excited friend?"}}
-- {id: para-0060, spice: 0, intimacy: 0, text: {hu: "Ki szeretne egyszer megtanulni egy új nyelvet?", en: "Who here would like to learn a new language one day?"}}
-- {id: para-0061, spice: 1, intimacy: 1, text: {hu: "Ki próbálna lenyűgözni valakit a tánctudásával?", en: "Who here would try to impress someone with their dancing?"}}
-- {id: para-0062, spice: 1, intimacy: 1, text: {hu: "Ki csatlakozna túl lelkesen egy karaokeelőadáshoz?", en: "Who here would join a karaoke performance too eagerly?"}}
-- {id: para-0063, spice: 1, intimacy: 1, text: {hu: "Ki kóstolná meg főzés közben a fél vacsorát?", en: "Who here would taste half the dinner while cooking?"}}
-- {id: para-0064, spice: 1, intimacy: 1, text: {hu: "Ki szólítana rossz néven egy új kollégát?", en: "Who here would call a new colleague by the wrong name?"}}
-- {id: para-0065, spice: 1, intimacy: 1, text: {hu: "Ki kezdene alkudozni egy bolhapiacon?", en: "Who here would start haggling at a flea market?"}}
-- {id: para-0066, spice: 1, intimacy: 1, text: {hu: "Ki foglalná el elsőként a legkényelmesebb helyet a nyaralóban?", en: "Who here would be first to take the comfiest spot at the holiday house?"}}
-- {id: para-0067, spice: 1, intimacy: 1, text: {hu: "Ki venne fel feltűnő jelmezt egy baráti buliba?", en: "Who here would wear an eye-catching costume to a party with friends?"}}
-- {id: para-0068, spice: 1, intimacy: 1, text: {hu: "Ki beszélne túl hosszan egy családi köszöntőben?", en: "Who here would talk too long in a family toast?"}}
-- {id: para-0069, spice: 1, intimacy: 1, text: {hu: "Ki nézné meg többször, hányan kedvelték a bejegyzését?", en: "Who here would check several times how many people liked their post?"}}
-- {id: para-0070, spice: 1, intimacy: 1, text: {hu: "Ki versengene leginkább egy ártatlan kvízben?", en: "Who here would compete hardest in an innocent quiz?"}}
-- {id: para-0071, spice: 1, intimacy: 1, text: {hu: "Ki próbálna viccelődni, miközben mindenki csendben vár?", en: "Who here would try to joke while everyone waits in silence?"}}
-- {id: para-0072, spice: 1, intimacy: 1, text: {hu: "Ki kérné el egy vonzó ember telefonszámát?", en: "Who here would ask a charming person for their phone number?"}}
-- {id: para-0073, spice: 1, intimacy: 1, text: {hu: "Ki adna túl részletes tanácsot a barátja öltözékéhez?", en: "Who here would give too detailed advice on a friend's outfit?"}}
-- {id: para-0074, spice: 1, intimacy: 1, text: {hu: "Ki érkezne a házavatóra a legfurcsább ajándékkal?", en: "Who here would arrive at a housewarming with the weirdest gift?"}}
-- {id: para-0075, spice: 1, intimacy: 1, text: {hu: "Ki kóstolna bele mindenki desszertjébe engedéllyel?", en: "Who here would taste everyone's dessert with permission?"}}
-- {id: para-0076, spice: 1, intimacy: 1, text: {hu: "Ki vállalna szólót a munkahelyi énekkarban?", en: "Who here would take a solo in the work choir?"}}
-- {id: para-0077, spice: 1, intimacy: 1, text: {hu: "Ki készülődne a legtovább egy közös indulás előtt?", en: "Who here would take the longest to get ready before leaving together?"}}
-- {id: para-0078, spice: 1, intimacy: 1, text: {hu: "Ki intene vissza valakinek, aki nem neki integetett?", en: "Who here would wave back at someone who was not waving at them?"}}
-- {id: para-0079, spice: 1, intimacy: 1, text: {hu: "Ki költene túl sokat egy új hobbi felszerelésére?", en: "Who here would spend too much on equipment for a new hobby?"}}
-- {id: para-0080, spice: 1, intimacy: 1, text: {hu: "Ki próbálna vicces nyitómondattal ismerkedni?", en: "Who here would try a funny opening line to get to know someone?"}}
-- {id: para-0081, spice: 1, intimacy: 1, text: {hu: "Ki ragaszkodna a saját útvonalához egy közös túrán?", en: "Who here would insist on their own route on a group hike?"}}
-- {id: para-0082, spice: 1, intimacy: 1, text: {hu: "Ki kérne segítséget a legegyszerűbb bútor összeszereléséhez?", en: "Who here would ask for help assembling the simplest piece of furniture?"}}
-- {id: para-0083, spice: 1, intimacy: 1, text: {hu: "Ki kezdene hosszú történetbe egy rövid válasz helyett?", en: "Who here would start a long story instead of a short answer?"}}
-- {id: para-0084, spice: 1, intimacy: 1, text: {hu: "Ki vállalná a csapat kabalájának szerepét?", en: "Who here would take on the role of the team mascot?"}}
-- {id: para-0085, spice: 1, intimacy: 1, text: {hu: "Ki mondaná ki elsőként, hogy nem tetszik neki a közösen választott film?", en: "Who here would be the first to say they do not like the film the group chose?"}}
-- {id: para-0086, spice: 1, intimacy: 1, text: {hu: "Ki vinne túl csípős ételt egy közös vacsorára?", en: "Who here would bring food that is too spicy to a shared dinner?"}}
-- {id: para-0087, spice: 1, intimacy: 1, text: {hu: "Ki bókolna úgy, hogy közben zavarba jön?", en: "Who here would pay a compliment and get embarrassed doing it?"}}
-- {id: para-0088, spice: 1, intimacy: 1, text: {hu: "Ki készítene túl lelkes értékelést egy apró vásárlásról?", en: "Who here would write an overly enthusiastic review for a tiny purchase?"}}
-- {id: para-0089, spice: 1, intimacy: 1, text: {hu: "Ki kezdene beszélgetni a mellette ülővel egy hosszú utazáson?", en: "Who here would start chatting to the person next to them on a long journey?"}}
-- {id: para-0090, spice: 1, intimacy: 1, text: {hu: "Ki követelne visszavágót egy elveszített játék után?", en: "Who here would demand a rematch after losing a game?"}}
-- {id: para-0091, spice: 2, intimacy: 1, text: {hu: "Ki menne be másnaposan dolgozni egy ünneplés után?", en: "Who here would go to work hungover after a celebration?"}}
-- {id: para-0092, spice: 2, intimacy: 1, text: {hu: "Ki írna éjszaka az exének?", en: "Who here would write to their ex at night?"}}
-- {id: para-0093, spice: 2, intimacy: 1, text: {hu: "Ki kérne kölcsön egy barátjától egy váratlan kiadásra?", en: "Who here would borrow from a friend for an unexpected expense?"}}
-- {id: para-0094, spice: 2, intimacy: 1, text: {hu: "Ki mondana le egy programot kitalált indokkal?", en: "Who here would cancel plans with a made-up excuse?"}}
-- {id: para-0095, spice: 2, intimacy: 1, text: {hu: "Ki nézné meg egy régi ismerőse nyilvános profilját egy álprofilról?", en: "Who here would look at an old acquaintance's public profile from a fake account?"}}
-- {id: para-0096, spice: 2, intimacy: 1, text: {hu: "Ki vitatkozna a lakótársával a közös kiadásokon?", en: "Who here would argue with their flatmate about shared expenses?"}}
-- {id: para-0097, spice: 2, intimacy: 1, text: {hu: "Ki halogatná legtovább a fogorvosi időpontot?", en: "Who here would put off the dentist appointment the longest?"}}
-- {id: para-0098, spice: 2, intimacy: 1, text: {hu: "Ki bánná meg, hogy túl drága szállást foglalt?", en: "Who here would regret booking too expensive a place to stay?"}}
-- {id: para-0099, spice: 2, intimacy: 1, text: {hu: "Ki beszélne ki egy közeli barátot a háta mögött?", en: "Who here would talk about a close friend behind their back?"}}
-- {id: para-0100, spice: 2, intimacy: 1, text: {hu: "Ki kételkedne abban, hogy jó pályát választott?", en: "Who here would doubt that they chose the right career?"}}
-- {id: para-0101, spice: 2, intimacy: 1, text: {hu: "Ki költözne hirtelen másik városba egy szakítás után?", en: "Who here would suddenly move to another city after a breakup?"}}
-- {id: para-0102, spice: 2, intimacy: 1, text: {hu: "Ki sértődne meg egy családi örökségről szóló vitában?", en: "Who here would take offence in an argument about a family inheritance?"}}
-- {id: para-0103, spice: 2, intimacy: 1, text: {hu: "Ki járna el randira úgy, hogy közben még nem tette túl magát az előző kapcsolatán?", en: "Who here would go on a date before getting over their previous relationship?"}}
-- {id: para-0104, spice: 2, intimacy: 1, text: {hu: "Ki kerülne kellemetlen helyzetbe egy munkahelyi fizetésemelés miatt?", en: "Who here would get into an awkward situation over a pay rise at work?"}}
-- {id: para-0105, spice: 2, intimacy: 1, text: {hu: "Ki bánná meg másnap, hogy elvállalta a buli szervezését?", en: "Who here would regret the next day that they agreed to organise the party?"}}
-- {id: para-0106, spice: 2, intimacy: 1, text: {hu: "Ki halogatna egy kényelmetlen beszélgetést egy barátjával?", en: "Who here would put off an uncomfortable conversation with a friend?"}}
-- {id: para-0107, spice: 2, intimacy: 1, text: {hu: "Ki érezné magát kívülállónak egy régi osztálytalálkozón?", en: "Who here would feel like an outsider at an old class reunion?"}}
-- {id: para-0108, spice: 2, intimacy: 1, text: {hu: "Ki rendelne rendszeresen vacsorát ahelyett, hogy befizetné az edzőtermet?", en: "Who here would order dinner regularly instead of paying for the gym?"}}
-- {id: para-0109, spice: 2, intimacy: 1, text: {hu: "Ki kerülne vitába a vendéglátójával egy túlságosan hosszú látogatás miatt?", en: "Who here would end up arguing with their host about an overly long visit?"}}
-- {id: para-0110, spice: 2, intimacy: 1, text: {hu: "Ki gondolná meg magát az összeköltözés előtti napon?", en: "Who here would change their mind the day before moving in together?"}}
-- {id: para-0111, spice: 2, intimacy: 1, text: {hu: "Ki olvasna bele engedély nélkül más naplójába?", en: "Who here would read someone's diary without permission?"}}
-- {id: para-0112, spice: 3, intimacy: 1, text: {hu: "Ki árulná el véletlenül egy esküvőn, hogy korábban randizott a vőlegénnyel?", en: "Who here would let slip at a wedding that they once dated the groom?"}}
-- {id: para-0113, spice: 3, intimacy: 1, text: {hu: "Ki becézné a főnökét egy céges buli mikrofonjába?", en: "Who here would give their boss a pet name into the microphone at a company party?"}}
-- {id: para-0114, spice: 3, intimacy: 1, text: {hu: "Kit hallanának meg a szomszédok, amint a legvadabb fantáziájáról mesél?", en: "Who would the neighbours overhear describing their wildest fantasy?"}}
-- {id: para-0115, spice: 3, intimacy: 1, text: {hu: "Kinek nyitva maradt mikrofonján hallaná az egész megbeszélés az intim telefonbeszélgetését?", en: "Whose open microphone would let the whole meeting hear their intimate phone call?"}}
-- {id: para-0116, spice: 3, intimacy: 1, text: {hu: "Ki találna intim játékszert a táskájában a repülőtéri ellenőrzésnél?", en: "Who here would find an intimate toy in their bag at airport security?"}}
-- {id: para-0117, spice: 3, intimacy: 1, text: {hu: "Ki vallaná be egy családi ünnepen, hogy viszonya volt egy házas emberrel?", en: "Who here would confess at a family celebration that they had an affair with a married person?"}}
-- {id: para-0118, spice: 3, intimacy: 1, text: {hu: "Kit leplezne le a lakótársa, amint a randevúja előtt csókolózást gyakorol a tükörrel?", en: "Who would their flatmate catch practising kissing in the mirror before a date?"}}
-- {id: para-0119, spice: 3, intimacy: 1, text: {hu: "Ki felejtene el kijelentkezni egy közös gépen egy intim beszélgetés után?", en: "Who here would forget to log out of a shared computer after an intimate chat?"}}
-- {id: para-0120, spice: 3, intimacy: 1, text: {hu: "Ki olvasná fel véletlenül a saját intim vallomását egy éttermi köszöntő helyett?", en: "Who here would read out their own intimate confession instead of a restaurant toast?"}}
-- {id: para-0121, spice: 0, intimacy: 0, text: {hu: "Ki vállalná egy közös vacsora ültetési rendjének elkészítését?", en: "Who here would take on making the seating plan for a shared dinner?"}}
-- {id: para-0122, spice: 0, intimacy: 0, text: {hu: "Ki tervezne vonatos körutat a barátainak?", en: "Who here would plan a train tour for their friends?"}}
-- {id: para-0123, spice: 0, intimacy: 0, text: {hu: "Ki készítene saját bábut egy társasjátékhoz?", en: "Who here would make their own pawn for a board game?"}}
-- {id: para-0124, spice: 0, intimacy: 0, text: {hu: "Ki tanítaná meg a családját egy új receptre?", en: "Who here would teach their family a new recipe?"}}
-- {id: para-0125, spice: 0, intimacy: 0, text: {hu: "Ki próbálna ki minden interaktív kiállítást egy múzeumban?", en: "Who here would try every interactive exhibit in a museum?"}}
-- {id: para-0126, spice: 0, intimacy: 0, text: {hu: "Ki szervezne közös palántázást a szomszédokkal?", en: "Who here would organise a shared seedling planting with the neighbours?"}}
-- {id: para-0127, spice: 0, intimacy: 0, text: {hu: "Ki állítana össze zenés találós kérdéseket egy bulira?", en: "Who here would put together musical riddles for a party?"}}
-- {id: para-0128, spice: 0, intimacy: 0, text: {hu: "Ki választana közös ajándékot egy kollégának?", en: "Who here would pick a shared gift for a colleague?"}}
-- {id: para-0129, spice: 0, intimacy: 0, text: {hu: "Ki kérne helyet egy helyi főzőtanfolyamon nyaralás közben?", en: "Who here would sign up for a local cooking class on holiday?"}}
-- {id: para-0130, spice: 0, intimacy: 0, text: {hu: "Ki tanulná meg elsőként egy új társasjáték szabályait?", en: "Who here would be the first to learn the rules of a new board game?"}}
-- {id: para-0131, spice: 0, intimacy: 0, text: {hu: "Ki találna ki saját ünnepi hagyományt?", en: "Who here would invent their own festive tradition?"}}
-- {id: para-0132, spice: 0, intimacy: 0, text: {hu: "Ki készítene papírdíszeket egy születésnapra?", en: "Who here would make paper decorations for a birthday?"}}
-- {id: para-0133, spice: 0, intimacy: 0, text: {hu: "Ki ajánlana fel fuvart egy barátjának?", en: "Who here would offer a friend a lift?"}}
-- {id: para-0134, spice: 0, intimacy: 0, text: {hu: "Ki szavazna egy közös sátorozásra?", en: "Who here would vote for a shared camping trip?"}}
-- {id: para-0135, spice: 0, intimacy: 0, text: {hu: "Ki választana új csengőhangot a családjának?", en: "Who here would choose a new ringtone for the family?"}}
-- {id: para-0136, spice: 0, intimacy: 0, text: {hu: "Ki alapítana munkahelyi könyvklubot?", en: "Who here would start a book club at work?"}}
-- {id: para-0137, spice: 0, intimacy: 0, text: {hu: "Ki kérne tanácsot egy eladótól ajándékvásárláskor?", en: "Who here would ask a shop assistant for advice when buying a gift?"}}
-- {id: para-0138, spice: 0, intimacy: 0, text: {hu: "Ki kóstolna meg először egy ismeretlen gyümölcsöt?", en: "Who here would be the first to taste an unfamiliar fruit?"}}
-- {id: para-0139, spice: 0, intimacy: 0, text: {hu: "Ki vállalná a pontok számolását egy vetélkedőn?", en: "Who here would take on keeping score at a quiz?"}}
-- {id: para-0140, spice: 0, intimacy: 0, text: {hu: "Ki szervezne közös csillagnézést?", en: "Who here would organise a shared stargazing evening?"}}
-- {id: para-0141, spice: 0, intimacy: 0, text: {hu: "Ki terítene meg különösen ötletesen egy baráti vacsorán?", en: "Who here would set the table most imaginatively at a dinner with friends?"}}
-- {id: para-0142, spice: 0, intimacy: 0, text: {hu: "Ki mesélne a legtovább egy régi iskolai kirándulásról?", en: "Who here would talk the longest about an old school trip?"}}
-- {id: para-0143, spice: 0, intimacy: 0, text: {hu: "Ki próbálna kézzel készített csomagolópapírt készíteni?", en: "Who here would try to make handmade wrapping paper?"}}
-- {id: para-0144, spice: 0, intimacy: 0, text: {hu: "Ki kezdeményezne közös reggeli sétát nyaraláskor?", en: "Who here would suggest a morning walk together on holiday?"}}
-- {id: para-0145, spice: 0, intimacy: 0, text: {hu: "Ki hozna magával saját készítésű süteményt a munkahelyére?", en: "Who here would bring homemade cake to work?"}}
-- {id: para-0146, spice: 0, intimacy: 0, text: {hu: "Ki választana először játékot egy játékboltban?", en: "Who here would be first to pick a game in a toy shop?"}}
-- {id: para-0147, spice: 0, intimacy: 0, text: {hu: "Ki segítene egy barátjának kiválasztani egy szobanövényt?", en: "Who here would help a friend choose a houseplant?"}}
-- {id: para-0148, spice: 0, intimacy: 0, text: {hu: "Ki rendezne teázást a családjának?", en: "Who here would host a tea party for their family?"}}
-- {id: para-0149, spice: 0, intimacy: 0, text: {hu: "Ki tanulna meg néhány szót az úti célja nyelvén?", en: "Who here would learn a few words of the language of their destination?"}}
-- {id: para-0150, spice: 0, intimacy: 0, text: {hu: "Ki rejtené el legötletesebben a kincset egy születésnapi kincskeresésnél?", en: "Who here would hide the treasure most cleverly at a birthday treasure hunt?"}}
-- {id: para-0151, spice: 0, intimacy: 0, text: {hu: "Ki választana saját kezűleg készített ajándékot egy bolti helyett?", en: "Who here would choose a handmade gift over a shop-bought one?"}}
-- {id: para-0152, spice: 0, intimacy: 0, text: {hu: "Ki kérné meg a többieket, hogy mutassák meg a kedvenc nyújtógyakorlatukat?", en: "Who here would ask the others to show their favourite stretching exercise?"}}
-- {id: para-0153, spice: 0, intimacy: 0, text: {hu: "Ki ajánlana fel csapatnevet egy munkahelyi sportnapra?", en: "Who here would suggest a team name for a work sports day?"}}
-- {id: para-0154, spice: 0, intimacy: 0, text: {hu: "Ki készítene gyümölcsös italt egy kerti összejövetelre?", en: "Who here would make a fruit drink for a garden party?"}}
-- {id: para-0155, spice: 0, intimacy: 0, text: {hu: "Ki gyűjtene belépőjegyeket emlékbe egy közös utazásról?", en: "Who here would collect entry tickets as a souvenir of a shared trip?"}}
-- {id: para-0156, spice: 0, intimacy: 0, text: {hu: "Ki kezdeményezne növénycserét a szomszédok között?", en: "Who here would start a plant swap among the neighbours?"}}
-- {id: para-0157, spice: 0, intimacy: 0, text: {hu: "Ki tanítana meg egy barátot biciklizni?", en: "Who here would teach a friend to ride a bike?"}}
-- {id: para-0158, spice: 0, intimacy: 0, text: {hu: "Ki próbálná ki először a közösen bérelt csónakot?", en: "Who here would be the first to try the boat they rented together?"}}
-- {id: para-0159, spice: 0, intimacy: 0, text: {hu: "Ki díszítene apró zászlókkal egy ünnepi süteményt?", en: "Who here would decorate a festive cake with tiny flags?"}}
-- {id: para-0160, spice: 0, intimacy: 0, text: {hu: "Ki javasolna közös rajzolást egy esős délutánon?", en: "Who here would suggest drawing together on a rainy afternoon?"}}
-- {id: para-0161, spice: 0, intimacy: 0, text: {hu: "Ki készítene névre szóló helykártyákat a vendégeknek?", en: "Who here would make name place cards for the guests?"}}
-- {id: para-0162, spice: 0, intimacy: 0, text: {hu: "Ki kezdene sakkozni egy családtagjával egy hosszú hétvégén?", en: "Who here would start playing chess with a relative over a long weekend?"}}
-- {id: para-0163, spice: 0, intimacy: 0, text: {hu: "Ki választana természetfilmet egy közös mozizáshoz?", en: "Who here would choose a nature film for a shared movie night?"}}
-- {id: para-0164, spice: 0, intimacy: 0, text: {hu: "Ki ajánlana fel közös bevásárlást egy barátjának?", en: "Who here would offer a friend to go shopping together?"}}
-- {id: para-0165, spice: 0, intimacy: 0, text: {hu: "Ki nevezne be a csapatával egy jótékonysági sétára?", en: "Who here would enter a charity walk with their team?"}}
-- {id: para-0166, spice: 0, intimacy: 0, text: {hu: "Ki tanulna meg egy egyszerű bűvészmutatványt a társaság kedvéért?", en: "Who here would learn a simple magic trick for the group?"}}
-- {id: para-0167, spice: 0, intimacy: 0, text: {hu: "Ki választana másik útvonalat, hogy szebb legyen a közös séta?", en: "Who here would pick a different route to make the shared walk prettier?"}}
-- {id: para-0168, spice: 0, intimacy: 0, text: {hu: "Ki hozna házi limonádét egy közösségi programra?", en: "Who here would bring homemade lemonade to a community event?"}}
-- {id: para-0169, spice: 0, intimacy: 0, text: {hu: "Ki olvasna fel hangosan egy mesét a családjának?", en: "Who here would read a story aloud to their family?"}}
-- {id: para-0170, spice: 0, intimacy: 0, text: {hu: "Ki kérne segítséget egy barátjától egy rejtvény megfejtéséhez?", en: "Who here would ask a friend for help solving a puzzle?"}}
-- {id: para-0171, spice: 0, intimacy: 0, text: {hu: "Ki készítene színes naptárt a közös programokhoz?", en: "Who here would make a colourful calendar for shared plans?"}}
-- {id: para-0172, spice: 0, intimacy: 0, text: {hu: "Ki vinné el a kollégáit a kedvenc pékségébe?", en: "Who here would take their colleagues to their favourite bakery?"}}
-- {id: para-0173, spice: 0, intimacy: 0, text: {hu: "Ki javasolna közös madármegfigyelést egy kiránduláson?", en: "Who here would suggest bird watching on a hike?"}}
-- {id: para-0174, spice: 0, intimacy: 0, text: {hu: "Ki választana új tányérokat egy családi ünnepre?", en: "Who here would choose new plates for a family celebration?"}}
-- {id: para-0175, spice: 0, intimacy: 0, text: {hu: "Ki találna ki vicces díjakat egy baráti vetélkedő végére?", en: "Who here would come up with funny awards for the end of a friendly quiz?"}}
-- {id: para-0176, spice: 0, intimacy: 0, text: {hu: "Ki próbálna megtanulni egy dallamot hangszeren a többiekkel?", en: "Who here would try to learn a tune on an instrument with the others?"}}
-- {id: para-0177, spice: 0, intimacy: 0, text: {hu: "Ki ajánlana fel esernyőt egy barátjának az esőben?", en: "Who here would offer a friend an umbrella in the rain?"}}
-- {id: para-0178, spice: 0, intimacy: 0, text: {hu: "Ki rendezné sorba színek szerint a közös kirakós darabjait?", en: "Who here would sort the pieces of a shared jigsaw by colour?"}}
-- {id: para-0179, spice: 0, intimacy: 0, text: {hu: "Ki beszélne rá másokat egy napfelkeltenézésre?", en: "Who here would talk others into watching the sunrise?"}}
-- {id: para-0180, spice: 0, intimacy: 0, text: {hu: "Ki készítene otthoni akadálypályát egy családi játékhoz?", en: "Who here would build a home obstacle course for a family game?"}}
-- {id: para-0181, spice: 1, intimacy: 1, text: {hu: "Ki gyakorolna sokáig egy bókot, mielőtt kimondja?", en: "Who here would practise a compliment for a long time before saying it?"}}
-- {id: para-0182, spice: 1, intimacy: 1, text: {hu: "Ki izgulna legjobban egy baráti főzőverseny eredménye miatt?", en: "Who here would be the most nervous about the result of a friendly cooking contest?"}}
-- {id: para-0183, spice: 1, intimacy: 1, text: {hu: "Ki próbálna titokban előnyt szerezni egy ártatlan társasjátékban?", en: "Who here would try to secretly get an edge in an innocent board game?"}}
-- {id: para-0184, spice: 1, intimacy: 1, text: {hu: "Ki nevezne be lelkesedésből egy jelmezversenyre rögtönzött öltözékben?", en: "Who here would enter a costume contest on impulse in an improvised outfit?"}}
-- {id: para-0185, spice: 1, intimacy: 1, text: {hu: "Ki adna túl hangosan értékelést egy filmről a mozi előterében?", en: "Who here would rate a film too loudly in the cinema foyer?"}}
-- {id: para-0186, spice: 1, intimacy: 1, text: {hu: "Ki kérne harmadszor is útbaigazítást ugyanazon a kiránduláson?", en: "Who here would ask for directions a third time on the same hike?"}}
-- {id: para-0187, spice: 1, intimacy: 1, text: {hu: "Ki gyűjtene túl sok ingyenes mintát egy vásáron?", en: "Who here would collect too many free samples at a fair?"}}
-- {id: para-0188, spice: 1, intimacy: 1, text: {hu: "Ki jönne zavarba, ha a családja felidézne róla egy régi történetet?", en: "Who here would get embarrassed if their family recalled an old story about them?"}}
-- {id: para-0189, spice: 1, intimacy: 1, text: {hu: "Ki próbálná meggyőzni a többieket, hogy az ő pizzafeltéte a legjobb?", en: "Who here would try to convince the others that their pizza topping is the best?"}}
-- {id: para-0190, spice: 1, intimacy: 1, text: {hu: "Ki kezdene túl bonyolult magyarázatba egy egyszerű kártyajáték közben?", en: "Who here would launch into an overly complicated explanation during a simple card game?"}}
-- {id: para-0191, spice: 1, intimacy: 1, text: {hu: "Ki küldene el egy szelfit három barátjának, mielőtt kiválasztja a kedvencét?", en: "Who here would send a selfie to three friends before picking their favourite?"}}
-- {id: para-0192, spice: 1, intimacy: 1, text: {hu: "Ki vállalna rögtönzött beszédet egy kolléga búcsúztatásán?", en: "Who here would give an impromptu speech at a colleague's farewell?"}}
-- {id: para-0193, spice: 1, intimacy: 1, text: {hu: "Ki kérne még egy próbát egy sikertelen csapatfeladat után?", en: "Who here would ask for another try after a failed team task?"}}
-- {id: para-0194, spice: 1, intimacy: 1, text: {hu: "Ki vásárolna feltűnő szuvenírt egy közös utazáson?", en: "Who here would buy a flashy souvenir on a shared trip?"}}
-- {id: para-0195, spice: 1, intimacy: 1, text: {hu: "Ki várná a legizgatottabban, hogy visszamosolyog-e rá valaki?", en: "Who here would wait most anxiously to see whether someone smiles back?"}}
-- {id: para-0196, spice: 1, intimacy: 1, text: {hu: "Ki állítana össze túl hosszú vendéglistát egy apró lakásba?", en: "Who here would put together too long a guest list for a tiny flat?"}}
-- {id: para-0197, spice: 1, intimacy: 1, text: {hu: "Ki kérne külön tányért a kedvenc köretéből egy közös vacsorán?", en: "Who here would ask for a separate plate of their favourite side at a shared dinner?"}}
-- {id: para-0198, spice: 1, intimacy: 1, text: {hu: "Ki tapsolna elsőként egy nem túl sikeres fellépés után?", en: "Who here would be the first to clap after a not very successful performance?"}}
-- {id: para-0199, spice: 1, intimacy: 1, text: {hu: "Ki ragaszkodna egy családi fotón a számára legelőnyösebb helyhez?", en: "Who here would insist on the most flattering spot in a family photo?"}}
-- {id: para-0200, spice: 1, intimacy: 1, text: {hu: "Ki vitatkozna a barátaival egy kitalált szereplő döntésén?", en: "Who here would argue with friends about the decision of a fictional character?"}}
-- {id: para-0201, spice: 1, intimacy: 1, text: {hu: "Ki próbálna meg tánclépéseket tanítani a kollégáinak egy bulin?", en: "Who here would try to teach their colleagues dance steps at a party?"}}
-- {id: para-0202, spice: 1, intimacy: 1, text: {hu: "Ki nézné meg többször az étlapot, mielőtt ugyanazt rendeli, mint máskor?", en: "Who here would check the menu several times before ordering the same thing as always?"}}
-- {id: para-0203, spice: 1, intimacy: 1, text: {hu: "Ki próbálná meg kitalálni az ajándékát, mielőtt kibontja?", en: "Who here would try to guess their present before unwrapping it?"}}
-- {id: para-0204, spice: 1, intimacy: 1, text: {hu: "Ki nevetne a saját viccén a leghangosabban?", en: "Who here would laugh the loudest at their own joke?"}}
-- {id: para-0205, spice: 1, intimacy: 1, text: {hu: "Ki állna ki egy barátja mellett egy jelentéktelen, de heves vitában?", en: "Who here would stand up for a friend in a trivial but heated argument?"}}
-- {id: para-0206, spice: 1, intimacy: 1, text: {hu: "Ki választana feltűnő kalapot egy közös kirándulásra?", en: "Who here would pick an eye-catching hat for a shared hike?"}}
-- {id: para-0207, spice: 1, intimacy: 1, text: {hu: "Ki kérne tanácsot a barátaitól egy első randis öltözékhez?", en: "Who here would ask their friends for advice on a first-date outfit?"}}
-- {id: para-0208, spice: 1, intimacy: 1, text: {hu: "Ki vállalná a legfurcsább hangot egy csapatjátékban?", en: "Who here would take on the weirdest voice in a team game?"}}
-- {id: para-0209, spice: 1, intimacy: 1, text: {hu: "Ki nevezné át tréfásan a saját telefonját, hogy mindenki lássa a közös hálózaton?", en: "Who here would jokingly rename their own phone so everyone sees it on the shared network?"}}
-- {id: para-0210, spice: 1, intimacy: 1, text: {hu: "Ki hívná át a szomszédot, mert túl sok süteményt sütött?", en: "Who here would invite the neighbour over because they baked too many cakes?"}}
-- {id: para-0211, spice: 2, intimacy: 1, text: {hu: "Ki kérne fizetésemelést közvetlenül egy sikeres projekt után?", en: "Who here would ask for a pay rise right after a successful project?"}}
-- {id: para-0212, spice: 2, intimacy: 1, text: {hu: "Ki kerülne kellemetlen helyzetbe, mert nem tudja visszafizetni időben a kölcsönt?", en: "Who here would get into an awkward situation because they cannot repay a loan on time?"}}
-- {id: para-0213, spice: 2, intimacy: 1, text: {hu: "Ki nézné meg újra és újra az exe nyilvános bejegyzéseit?", en: "Who here would look at their ex's public posts again and again?"}}
-- {id: para-0214, spice: 2, intimacy: 1, text: {hu: "Ki beszélné meg a lakótársával, hogy ideje külön költözniük?", en: "Who here would bring up with their flatmate that it is time to move out separately?"}}
-- {id: para-0215, spice: 2, intimacy: 1, text: {hu: "Ki mondaná meg egy barátjának, hogy nem szeretne vele nyaralni?", en: "Who here would tell a friend they do not want to go on holiday with them?"}}
-- {id: para-0216, spice: 2, intimacy: 1, text: {hu: "Ki menne el fejfájással egy előző esti buli után egy családi ünnepre?", en: "Who here would go to a family celebration with a headache after the previous night's party?"}}
-- {id: para-0217, spice: 2, intimacy: 1, text: {hu: "Ki bánná meg, hogy részletre vett meg valamit, amire nem volt szüksége?", en: "Who here would regret buying something in instalments that they did not need?"}}
-- {id: para-0218, spice: 2, intimacy: 1, text: {hu: "Ki kérne bocsánatot egy kollégától egy elhamarkodott vád miatt?", en: "Who here would apologise to a colleague for a hasty accusation?"}}
-- {id: para-0219, spice: 2, intimacy: 1, text: {hu: "Ki halogatná egy kínos egészségügyi panasz megbeszélését az orvosával?", en: "Who here would put off discussing an embarrassing health problem with their doctor?"}}
-- {id: para-0220, spice: 2, intimacy: 1, text: {hu: "Ki vitatkozna a testvérével egy idős rokon gondozásának megszervezésén?", en: "Who here would argue with their sibling about arranging care for an elderly relative?"}}
-- {id: para-0221, spice: 2, intimacy: 1, text: {hu: "Ki jönne zavarba, ha egy régi randipartnere szolgálná ki egy étteremben?", en: "Who here would get embarrassed if an old date served them in a restaurant?"}}
-- {id: para-0222, spice: 2, intimacy: 1, text: {hu: "Ki törölné egy korábbi álláskeresős bejegyzését, amikor jelentkezik egy új helyre?", en: "Who here would delete an old job-hunting post when applying for a new place?"}}
-- {id: para-0223, spice: 2, intimacy: 1, text: {hu: "Ki vállalna túl sok műszakot azért, hogy kifizesse a tartozását?", en: "Who here would take on too many shifts to pay off a debt?"}}
-- {id: para-0224, spice: 2, intimacy: 1, text: {hu: "Ki találkozna szívesen egykori tanárával, hogy elmondja, pályát módosított?", en: "Who here would like to meet their former teacher to tell them they changed careers?"}}
-- {id: para-0225, spice: 2, intimacy: 1, text: {hu: "Ki kérné meg a vendégeit, hogy a megbeszéltnél korábban induljanak haza?", en: "Who here would ask their guests to leave earlier than agreed?"}}
-- {id: para-0226, spice: 2, intimacy: 1, text: {hu: "Ki hagyna ott egy baráti társaságot egy visszatérő konfliktus miatt?", en: "Who here would walk away from a group of friends because of a recurring conflict?"}}
-- {id: para-0227, spice: 2, intimacy: 1, text: {hu: "Ki vállalna külön szobát egy utazáson, miután összeveszett az útitársával?", en: "Who here would take a separate room on a trip after falling out with their travel companion?"}}
-- {id: para-0228, spice: 2, intimacy: 1, text: {hu: "Ki szokna rá arra, hogy munka után órákig vásárolgasson az interneten?", en: "Who here would get hooked on shopping online for hours after work?"}}
-- {id: para-0229, spice: 2, intimacy: 1, text: {hu: "Ki vallaná be egy randin, hogy még nem áll készen komoly kapcsolatra?", en: "Who here would admit on a date that they are not ready for a serious relationship?"}}
-- {id: para-0230, spice: 2, intimacy: 1, text: {hu: "Ki kérne segítséget a családjától, amikor gondjai vannak a lakbérrel?", en: "Who here would ask their family for help when they have trouble with the rent?"}}
-- {id: para-0231, spice: 2, intimacy: 1, text: {hu: "Ki szembesítené a barátját azzal, hogy rendszeresen kihasználja a vendégszeretetét?", en: "Who here would confront a friend about regularly taking advantage of their hospitality?"}}
-- {id: para-0232, spice: 3, intimacy: 1, text: {hu: "Ki szólítaná fel véletlenül a saját alkalmi partnerét az esküvőn, hogy mondjon beszédet?", en: "Who here would accidentally ask their casual partner to give a speech at a wedding?"}}
-- {id: para-0233, spice: 3, intimacy: 1, text: {hu: "Ki mesélne el egy céges díjátadón egy intim kalandot, mert nem vette észre a nyitva maradt mikrofont?", en: "Who here would tell an intimate adventure at a company awards night because they did not notice the open microphone?"}}
-- {id: para-0234, spice: 3, intimacy: 1, text: {hu: "Kit hallanának meg a próbafülkéből, amint részletesen egy titkos viszonyáról beszél?", en: "Who would be overheard from the fitting room describing a secret affair in detail?"}}
-- {id: para-0235, spice: 3, intimacy: 1, text: {hu: "Ki küldene erotikus hangüzenetet tévedésből a családi csoportba?", en: "Who here would send an erotic voice message to the family group chat by mistake?"}}
-- {id: para-0236, spice: 3, intimacy: 1, text: {hu: "Kinek esne ki egy síkosító a táskájából a szálloda recepcióján?", en: "Whose lubricant would fall out of their bag at the hotel reception?"}}
-- {id: para-0237, spice: 3, intimacy: 1, text: {hu: "Ki vallaná be a családi ünnepen, hogy együtt töltötte az éjszakát egy közös ismerőssel?", en: "Who here would confess at a family celebration that they spent the night with a mutual acquaintance?"}}
-- {id: para-0238, spice: 3, intimacy: 1, text: {hu: "Kit lepne meg a lakótársa, miközben egy randipartnerének szánt csábító táncot gyakorol?", en: "Whom would their flatmate walk in on practising a seductive dance for a date?"}}
-- {id: para-0239, spice: 3, intimacy: 1, text: {hu: "Ki hívná véletlenül rossz néven a partnerét csókolózás közben?", en: "Who here would call their partner by the wrong name while kissing?"}}
-- {id: para-0240, spice: 3, intimacy: 1, text: {hu: "Ki fedné fel egy éttermi koccintáskor, hogy korábban együtt járt az ünnepelttel?", en: "Who here would reveal at a restaurant toast that they used to date the guest of honour?"}}
+- {id: para-0001, spice: 0, intimacy: 0, text: {hu: "Ki csalna egy társasjátékban, majd tagadná a végsőkig?", en: "Who here would cheat at a board game and deny it to the bitter end?"}}
+- {id: para-0002, spice: 0, intimacy: 0, text: {hu: "Ki hozna magával három bőröndöt egy hétvégi kirándulásra?", en: "Who here would bring three suitcases on a weekend trip?"}}
+- {id: para-0003, spice: 0, intimacy: 0, text: {hu: "Ki beszélne a szobanövényeihez, amikor senki sem hallja?", en: "Who here would talk to their houseplants when nobody can hear?"}}
+- {id: para-0004, spice: 0, intimacy: 0, text: {hu: "Ki változtatná versennyé a közös mosogatást?", en: "Who here would turn doing the dishes together into a competition?"}}
+- {id: para-0005, spice: 0, intimacy: 0, text: {hu: "Ki számolná meg titokban a kapott születésnapi ajándékokat?", en: "Who here would secretly count their birthday presents?"}}
+- {id: para-0006, spice: 0, intimacy: 0, text: {hu: "Ki lenne elviselhetetlen, ha egyszer híres lenne?", en: "Who here would be unbearable if they ever got famous?"}}
+- {id: para-0007, spice: 0, intimacy: 0, text: {hu: "Ki ismerné fel utolsóként a saját hangját egy felvételen?", en: "Who here would be the last to recognize their own voice on a recording?"}}
+- {id: para-0008, spice: 0, intimacy: 0, text: {hu: "Ki tartana beszédet egy elveszett plüssállat búcsúztatásán?", en: "Who here would give a speech at the farewell for a lost stuffed animal?"}}
+- {id: para-0009, spice: 0, intimacy: 0, text: {hu: "Ki osztaná be percre pontosan a családi kirándulást?", en: "Who here would schedule a family outing down to the minute?"}}
+- {id: para-0010, spice: 0, intimacy: 0, text: {hu: "Ki enne desszertet a főétel előtt, ha senki sem figyelne?", en: "Who here would eat dessert before the main course if nobody was watching?"}}
+- {id: para-0011, spice: 0, intimacy: 0, text: {hu: "Ki nevezné át a csoportos beszélgetést valami teljesen érthetetlenre?", en: "Who here would rename the group chat to something completely incomprehensible?"}}
+- {id: para-0012, spice: 0, intimacy: 0, text: {hu: "Ki versenyezne a gyerekekkel egy ugróiskolában?", en: "Who here would compete with the kids at hopscotch?"}}
+- {id: para-0013, spice: 0, intimacy: 0, text: {hu: "Ki ellenőrizné háromszor, hogy tényleg ő nyerte-e a vetélkedőt?", en: "Who here would check three times that they really won the quiz?"}}
+- {id: para-0014, spice: 0, intimacy: 0, text: {hu: "Ki csomagolna ajándékot annyi rétegbe, hogy elfogyjon a ragasztó?", en: "Who here would wrap a present in so many layers that the tape runs out?"}}
+- {id: para-0015, spice: 0, intimacy: 0, text: {hu: "Ki reklamálna tréfából, ha túl kicsi szelet tortát kapna?", en: "Who here would jokingly file a complaint if their slice of cake was too small?"}}
+- {id: para-0016, spice: 0, intimacy: 0, text: {hu: "Ki rajzolna bajuszt minden arcra egy közös rajzon?", en: "Who here would draw a mustache on every face in a group drawing?"}}
+- {id: para-0017, spice: 0, intimacy: 0, text: {hu: "Ki felelne a leghosszabban egy egyszerű köszönésre?", en: "Who here would give the longest answer to a simple hello?"}}
+- {id: para-0018, spice: 0, intimacy: 0, text: {hu: "Ki rendezne ünnepélyes díjátadót a háziállatának?", en: "Who here would hold a solemn awards ceremony for their pet?"}}
+- {id: para-0019, spice: 0, intimacy: 0, text: {hu: "Ki követelne visszavágót egy sakkvereség után?", en: "Who here would demand a rematch after losing at chess?"}}
+- {id: para-0020, spice: 0, intimacy: 0, text: {hu: "Ki állítaná, hogy nem éhes, aztán más tányérjáról enne?", en: "Who here would claim they're not hungry, then eat off someone else's plate?"}}
+- {id: para-0021, spice: 0, intimacy: 0, text: {hu: "Ki nézne meg huszonöt előzetest, majd mégis a régi kedvencét indítaná el?", en: "Who here would watch twenty-five trailers and then put on the same old favorite?"}}
+- {id: para-0022, spice: 0, intimacy: 0, text: {hu: "Ki ragasztana szemeket a hűtőben lévő gyümölcsökre?", en: "Who here would stick googly eyes on the fruit in the fridge?"}}
+- {id: para-0023, spice: 0, intimacy: 0, text: {hu: "Ki tenne úgy, mintha figyelne, és közben végig a saját lépését tervezné?", en: "Who here would pretend to listen while planning their own next move the whole time?"}}
+- {id: para-0024, spice: 0, intimacy: 0, text: {hu: "Ki fogadná meg, hogy többet nem játszik, aztán elsőként kérne új kört?", en: "Who here would swear they'll never play again, then be the first to ask for another round?"}}
+- {id: para-0025, spice: 0, intimacy: 0, text: {hu: "Ki bontaná fel az ajándékát titokban, majd ragasztaná vissza?", en: "Who here would secretly unwrap their present early and tape it back up?"}}
+- {id: para-0026, spice: 0, intimacy: 0, text: {hu: "Ki cserélné le a telefonja csengőhangját valami teljesen váratlanra?", en: "Who here would change their ringtone to something completely unexpected?"}}
+- {id: para-0027, spice: 0, intimacy: 0, text: {hu: "Ki rakná sorrendbe a cukorkákat szín szerint, mielőtt enne belőlük?", en: "Who here would sort their candy by color before eating any?"}}
+- {id: para-0028, spice: 0, intimacy: 0, text: {hu: "Ki maradna le egy sétán, mert minden kutyát meg akar nézni?", en: "Who here would fall behind on a walk because they need to see every dog?"}}
+- {id: para-0029, spice: 0, intimacy: 0, text: {hu: "Ki veszekedne komoly arccal egy robotporszívóval?", en: "Who here would have a serious argument with a robot vacuum?"}}
+- {id: para-0030, spice: 0, intimacy: 0, text: {hu: "Ki olvasná fel drámai hangon a bevásárlólistát?", en: "Who here would read the shopping list aloud in a dramatic voice?"}}
+- {id: para-0031, spice: 0, intimacy: 0, text: {hu: "Ki állítana fel világrekordot kifogások keresésében egy futóverseny előtt?", en: "Who here would set a world record for excuses before a running race?"}}
+- {id: para-0032, spice: 0, intimacy: 0, text: {hu: "Ki tapsolna saját magának egy sikeres palacsintafordítás után?", en: "Who here would applaud themselves after flipping a pancake successfully?"}}
+- {id: para-0033, spice: 0, intimacy: 0, text: {hu: "Ki fordítana hátat a fényképezőnek egy csoportképen véletlenül?", en: "Who here would accidentally turn their back to the camera in a group photo?"}}
+- {id: para-0034, spice: 0, intimacy: 0, text: {hu: "Ki akarna bíró lenni minden családi vitában?", en: "Who here would want to be the judge in every family argument?"}}
+- {id: para-0035, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legrosszabb túsztárgyaló?", en: "Who here would be the worst hostage negotiator?"}}
+- {id: para-0036, spice: 0, intimacy: 0, text: {hu: "Ki mondaná be leghamarabb a választ egy kvízben, még a kérdés vége előtt?", en: "Who here would blurt out the quiz answer before the question is finished?"}}
+- {id: para-0037, spice: 0, intimacy: 0, text: {hu: "Ki magyarázná el a viccet, miután mindenki nevetett?", en: "Who here would explain the joke after everyone has already laughed?"}}
+- {id: para-0038, spice: 0, intimacy: 0, text: {hu: "Ki olvasná el hangosan az összes feliratot egy kiállításon?", en: "Who here would read every single label aloud at an exhibition?"}}
+- {id: para-0039, spice: 0, intimacy: 0, text: {hu: "Ki szólna hozzá egy filmhez úgy, mintha a szereplők hallanák?", en: "Who here would talk to a movie as if the characters could hear them?"}}
+- {id: para-0040, spice: 0, intimacy: 0, text: {hu: "Ki követelné, hogy az ő rajza kerüljön a hűtőre?", en: "Who here would demand that their drawing goes on the fridge?"}}
+- {id: para-0041, spice: 0, intimacy: 0, text: {hu: "Ki élvezné legjobban, ha egy napra ő lenne az iskolaigazgató?", en: "Who here would love being school principal for a day the most?"}}
+- {id: para-0042, spice: 0, intimacy: 0, text: {hu: "Ki mondaná leggyakrabban, hogy „ezt előre megmondtam”?", en: "Who here would say “I told you so” the most?"}}
+- {id: para-0043, spice: 0, intimacy: 0, text: {hu: "Ki csomagolna uzsonnát egy félórás útra is?", en: "Who here would pack snacks even for a half-hour trip?"}}
+- {id: para-0044, spice: 0, intimacy: 0, text: {hu: "Ki választaná a legnagyobb szeletet, majd mentegetőzne miatta?", en: "Who here would take the biggest slice, then apologize for it?"}}
+- {id: para-0045, spice: 0, intimacy: 0, text: {hu: "Ki mesélne húsz percig egy kétperces álomról?", en: "Who here would spend twenty minutes describing a two-minute dream?"}}
+- {id: para-0046, spice: 0, intimacy: 0, text: {hu: "Ki írná rá a nevét a közös hűtőben minden ételére?", en: "Who here would write their name on all their food in the shared fridge?"}}
+- {id: para-0047, spice: 0, intimacy: 0, text: {hu: "Ki kérne külön széket a táskájának egy családi összejövetelen?", en: "Who here would ask for a separate chair for their bag at a family gathering?"}}
+- {id: para-0048, spice: 0, intimacy: 0, text: {hu: "Ki kapna először örök kitiltást egy szabadulószobából?", en: "Who here would be the first to get banned for life from an escape room?"}}
+- {id: para-0049, spice: 0, intimacy: 0, text: {hu: "Ki ragaszkodna ahhoz, hogy ő vezesse a pontszámokat?", en: "Who here would insist on being the one who keeps score?"}}
+- {id: para-0050, spice: 0, intimacy: 0, text: {hu: "Ki árulná el elsőként a csapatot egy nyereményért?", en: "Who here would be the first to betray the team for a prize?"}}
+- {id: para-0051, spice: 0, intimacy: 0, text: {hu: "Ki panaszkodna a leghangosabban egy túl rövid szünet miatt?", en: "Who here would complain the loudest about a break being too short?"}}
+- {id: para-0052, spice: 0, intimacy: 0, text: {hu: "Ki kérdezné meg először, hogy mikor érnek oda?", en: "Who here would be the first to ask when we'll get there?"}}
+- {id: para-0053, spice: 0, intimacy: 0, text: {hu: "Ki ülne le a földre egy kényelmes szék mellé?", en: "Who here would sit on the floor next to a perfectly comfortable chair?"}}
+- {id: para-0054, spice: 0, intimacy: 0, text: {hu: "Ki tudná a legmeggyőzőbben előadni a hamis alibijét?", en: "Who here would give the most convincing fake alibi?"}}
+- {id: para-0055, spice: 0, intimacy: 0, text: {hu: "Ki sikítana a legnagyobbat egy apró póktól?", en: "Who here would scream the loudest at a tiny spider?"}}
+- {id: para-0056, spice: 0, intimacy: 0, text: {hu: "Ki győzködné a többieket arról, hogy a puzzle széleivel kell kezdeni?", en: "Who here would lecture everyone that a puzzle must be started from the edges?"}}
+- {id: para-0057, spice: 0, intimacy: 0, text: {hu: "Ki nevezné ki magát a közös nasi őrének?", en: "Who here would appoint themselves guardian of the shared snacks?"}}
+- {id: para-0058, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legveszélyesebb, ha megafont adnánk a kezébe?", en: "Who here would be the most dangerous if you handed them a megaphone?"}}
+- {id: para-0059, spice: 1, intimacy: 1, text: {hu: "Ki mondaná egy ismeretlen társaságban, hogy ismeri a játékot, pedig nem?", en: "Who here would tell a group of strangers they know the game when they don't?"}}
+- {id: para-0060, spice: 1, intimacy: 1, text: {hu: "Ki nézné meg újra és újra, hányan reagáltak a bejegyzésére?", en: "Who here would check over and over how many people reacted to their post?"}}
+- {id: para-0061, spice: 1, intimacy: 1, text: {hu: "Ki hagyná az árcédulát az ajándékon véletlenül?", en: "Who here would accidentally leave the price tag on a present?"}}
+- {id: para-0062, spice: 1, intimacy: 1, text: {hu: "Ki bólogatna egy történethez, miközben teljesen elvesztette a fonalat?", en: "Who here would nod along to a story after completely losing the thread?"}}
+- {id: para-0063, spice: 1, intimacy: 1, text: {hu: "Ki hinné el a legképtelenebb álhírt is?", en: "Who here would believe even the most ridiculous fake news?"}}
+- {id: para-0064, spice: 1, intimacy: 1, text: {hu: "Ki keresné meg magát az interneten egy unalmas délutánon?", en: "Who here would google themselves on a boring afternoon?"}}
+- {id: para-0065, spice: 1, intimacy: 1, text: {hu: "Ki hasonlítaná össze titokban a saját ajándékát másokéval?", en: "Who here would secretly compare their present with everyone else's?"}}
+- {id: para-0066, spice: 1, intimacy: 1, text: {hu: "Ki szólítana valakit rossz néven egy bemutatkozás után?", en: "Who here would call someone by the wrong name right after being introduced?"}}
+- {id: para-0067, spice: 1, intimacy: 1, text: {hu: "Ki kérdezne vissza harmadszor is, mert nem hallotta a választ?", en: "Who here would ask “what?” a third time because they didn't hear the answer?"}}
+- {id: para-0068, spice: 1, intimacy: 1, text: {hu: "Ki tenne úgy egy kiránduláson, mintha nem lenne fáradt?", en: "Who here would pretend they're not tired on a hike?"}}
+- {id: para-0069, spice: 1, intimacy: 1, text: {hu: "Ki ellenőrizné az öltözékét minden tükröződő felületen?", en: "Who here would check their outfit in every reflective surface?"}}
+- {id: para-0070, spice: 1, intimacy: 1, text: {hu: "Ki mesélne el egy viccet, majd nevetne rajta leghangosabban?", en: "Who here would tell a joke, then laugh at it the loudest?"}}
+- {id: para-0071, spice: 1, intimacy: 1, text: {hu: "Ki próbálná titokban meglesni a születésnapi tortát?", en: "Who here would try to sneak a peek at the birthday cake?"}}
+- {id: para-0072, spice: 1, intimacy: 1, text: {hu: "Ki küldene mosolygós jelet egy teljesen komoly munkahelyi kérdésre?", en: "Who here would reply with a smiley to a completely serious work question?"}}
+- {id: para-0073, spice: 1, intimacy: 1, text: {hu: "Ki mondaná, hogy mindjárt indul, miközben még cipőt keres?", en: "Who here would say they're just leaving while still looking for their shoes?"}}
+- {id: para-0074, spice: 1, intimacy: 1, text: {hu: "Ki ülne közelebb ahhoz, aki éppen tetszik neki?", en: "Who here would sit a little closer to whoever they fancy at the moment?"}}
+- {id: para-0075, spice: 1, intimacy: 1, text: {hu: "Ki dicsérné túl hangosan a saját főztjét?", en: "Who here would praise their own cooking a bit too loudly?"}}
+- {id: para-0076, spice: 1, intimacy: 1, text: {hu: "Ki vallaná be csak a harmadik találkozáson, hogy elfelejtette a neved?", en: "Who here would admit only on the third meeting that they forgot your name?"}}
+- {id: para-0077, spice: 1, intimacy: 1, text: {hu: "Ki próbálna feltűnés nélkül közelebb ülni a büféhez?", en: "Who here would try to move closer to the buffet without anyone noticing?"}}
+- {id: para-0078, spice: 1, intimacy: 1, text: {hu: "Ki javítaná ki a navigációt, majd derülne ki, hogy rosszul emlékszik?", en: "Who here would correct the GPS, then turn out to be misremembering?"}}
+- {id: para-0079, spice: 1, intimacy: 1, text: {hu: "Ki mondana le egy baráti programot kitalált indokkal?", en: "Who here would cancel plans with friends using a made-up excuse?"}}
+- {id: para-0080, spice: 1, intimacy: 1, text: {hu: "Ki nevetne egy viccen akkor is, ha nem érti?", en: "Who here would laugh at a joke even when they don't get it?"}}
+- {id: para-0081, spice: 1, intimacy: 1, text: {hu: "Ki szervezne meglepetést, aztán majdnem elszólná magát?", en: "Who here would plan a surprise, then almost give it away?"}}
+- {id: para-0082, spice: 1, intimacy: 1, text: {hu: "Ki kérdezné meg a többiektől, hogy túl hangosan beszél-e?", en: "Who here would ask the others whether they're talking too loudly?"}}
+- {id: para-0083, spice: 1, intimacy: 1, text: {hu: "Ki pirulna el legkönnyebben egy váratlan bóktól?", en: "Who here would blush the most easily at an unexpected compliment?"}}
+- {id: para-0084, spice: 1, intimacy: 1, text: {hu: "Ki írna át egy egyszerű üzenetet legalább ötször?", en: "Who here would rewrite a simple message at least five times?"}}
+- {id: para-0085, spice: 1, intimacy: 1, text: {hu: "Ki kérne bocsánatot egy széktől, miután nekiment?", en: "Who here would apologize to a chair after walking into it?"}}
+- {id: para-0086, spice: 1, intimacy: 1, text: {hu: "Ki adná elő úgy a hétköznapi történetét, mintha kalandfilm lenne?", en: "Who here would tell an everyday story as if it were an adventure movie?"}}
+- {id: para-0087, spice: 2, intimacy: 1, text: {hu: "Ki tartana másnaposan munkahelyi előadást?", en: "Who here would give a presentation at work while hungover?"}}
+- {id: para-0088, spice: 2, intimacy: 1, text: {hu: "Ki nézegetné az exe új párjának közösségi oldalát?", en: "Who here would check out their ex's new partner on social media?"}}
+- {id: para-0089, spice: 2, intimacy: 1, text: {hu: "Ki költene többet egy utazáson, mint amennyit előre bevallott?", en: "Who here would spend more on a trip than they admitted beforehand?"}}
+- {id: para-0090, spice: 2, intimacy: 1, text: {hu: "Ki mosolyogna a legkedvesebben arra, akit az imént kibeszélt?", en: "Who here would smile most sweetly at the person they were just gossiping about?"}}
+- {id: para-0091, spice: 2, intimacy: 1, text: {hu: "Ki fogadna el meghívást egy buliba csak az ingyenes vacsora miatt?", en: "Who here would accept a party invitation just for the free dinner?"}}
+- {id: para-0092, spice: 2, intimacy: 1, text: {hu: "Ki mondana fel hirtelen egy rosszul sikerült munkanap után?", en: "Who here would quit on the spot after one bad day at work?"}}
+- {id: para-0093, spice: 2, intimacy: 1, text: {hu: "Ki tartaná meg a volt párjától kapott ajándékokat egy új kapcsolatban?", en: "Who here would keep the gifts from an ex while in a new relationship?"}}
+- {id: para-0094, spice: 2, intimacy: 1, text: {hu: "Ki kérne kölcsön egy baráttól, majd érezné magát kellemetlenül?", en: "Who here would borrow money from a friend, then feel awkward about it?"}}
+- {id: para-0095, spice: 2, intimacy: 1, text: {hu: "Ki rejtené el egy sikertelen vizsga eredményét a családja elől?", en: "Who here would hide a failed exam result from their family?"}}
+- {id: para-0096, spice: 2, intimacy: 1, text: {hu: "Ki rendelne éjszaka drága ételt, majd bánná meg reggel?", en: "Who here would order expensive food at night and regret it in the morning?"}}
+- {id: para-0097, spice: 2, intimacy: 1, text: {hu: "Ki olvasná el más naplóját, ha nyitva találná?", en: "Who here would read someone else's diary if they found it open?"}}
+- {id: para-0098, spice: 2, intimacy: 1, text: {hu: "Ki maradna túl sokáig egy vendégségben, mert nem mer elköszönni?", en: "Who here would stay far too long at someone's place because they don't dare say goodbye?"}}
+- {id: para-0099, spice: 2, intimacy: 1, text: {hu: "Ki keresne rá egy régi randipartnerére évek múltán?", en: "Who here would look up someone they dated years ago?"}}
+- {id: para-0100, spice: 2, intimacy: 1, text: {hu: "Ki szégyellné bevallani, mennyi előfizetést fizet havonta?", en: "Who here would be embarrassed to admit how many subscriptions they pay for?"}}
+- {id: para-0101, spice: 2, intimacy: 1, text: {hu: "Ki nézne utána egy orvosi tünetének, majd aggódna egész éjjel?", en: "Who here would look up a symptom online, then worry all night?"}}
+- {id: para-0102, spice: 2, intimacy: 1, text: {hu: "Ki mondaná egy állásinterjún, hogy kedveli a csapatmunkát, pedig egyedül dolgozna?", en: "Who here would say in a job interview that they love teamwork when they'd rather work alone?"}}
+- {id: para-0103, spice: 2, intimacy: 1, text: {hu: "Ki írná át a bemutatkozását egy társkereső oldalon minden héten?", en: "Who here would rewrite their dating profile bio every week?"}}
+- {id: para-0104, spice: 2, intimacy: 1, text: {hu: "Ki kerülne vitába a barátaival egy közösen fizetett számla miatt?", en: "Who here would get into an argument with friends over splitting the bill?"}}
+- {id: para-0105, spice: 2, intimacy: 1, text: {hu: "Ki vállalna be bármit egy jó fizetésemelésért?", en: "Who here would agree to almost anything for a good pay rise?"}}
+- {id: para-0106, spice: 3, intimacy: 1, text: {hu: "Ki mondana kínos becenevet a főnökére a céges buli mikrofonjába?", en: "Who here would use an embarrassing nickname for their boss into the mic at the office party?"}}
+- {id: para-0107, spice: 3, intimacy: 1, text: {hu: "Ki küldene intim üzenetet véletlenül a családi csoportba?", en: "Who here would accidentally send an intimate message to the family group chat?"}}
+- {id: para-0108, spice: 3, intimacy: 1, text: {hu: "Ki bukna le egy esküvőn azzal, hogy ajándék nélkül is aláírta a közös lapot?", en: "Who here would be caught at a wedding having signed the card without chipping in for the present?"}}
+- {id: para-0109, spice: 3, intimacy: 1, text: {hu: "Ki nyitná ki a bőröndjét a szálloda előterében, és ejtene ki belőle egy intim játékszert?", en: "Who here would open their suitcase in a hotel lobby and have a sex toy fall out?"}}
+- {id: para-0110, spice: 3, intimacy: 1, text: {hu: "Ki venné észre utolsóként, hogy nyitva maradt a mikrofonja egy kényes beszélgetés alatt?", en: "Who here would be the last to notice their mic was on during a delicate conversation?"}}
+- {id: para-0111, spice: 3, intimacy: 1, text: {hu: "Ki jelentené be az eljegyzését valaki más esküvőjén?", en: "Who here would announce their engagement at someone else's wedding?"}}
+- {id: para-0112, spice: 3, intimacy: 1, text: {hu: "Ki látná viszont a keresési előzményeit kivetítve egy baráti bulin?", en: "Who here would see their search history projected on the wall at a party with friends?"}}
+- {id: para-0113, spice: 3, intimacy: 1, text: {hu: "Ki keveredne egy repülőn hangos vitába a karfa miatt, és kerülne fel a netre?", en: "Who here would end up online after a loud fight over an armrest on a plane?"}}
+- {id: para-0114, spice: 0, intimacy: 0, text: {hu: "Ki nevezné ki magát egy társasjáték szabályainak végső bírájává?", en: "Who here would appoint themselves the supreme judge of a board game's rules?"}}
+- {id: para-0115, spice: 0, intimacy: 0, text: {hu: "Ki rejtené el a zöldséget a tányérján a krumpli alá?", en: "Who here would hide the vegetables under the potatoes on their plate?"}}
+- {id: para-0116, spice: 0, intimacy: 0, text: {hu: "Ki beszélgetne egy bolti próbababával, amíg várakozik?", en: "Who here would chat with a shop mannequin while waiting?"}}
+- {id: para-0117, spice: 0, intimacy: 0, text: {hu: "Ki vitatkozna a navigációval egy ismerős útvonalon?", en: "Who here would argue with the GPS on a route they know?"}}
+- {id: para-0118, spice: 0, intimacy: 0, text: {hu: "Ki rázogatná meg az összes csomagot az ünnep előtt?", en: "Who here would shake every single present before the holidays?"}}
+- {id: para-0119, spice: 0, intimacy: 0, text: {hu: "Ki tartana sajtótájékoztatót egy apró győzelme után?", en: "Who here would hold a press conference after a tiny victory?"}}
+- {id: para-0120, spice: 0, intimacy: 0, text: {hu: "Ki keresné a szemüvegét, miközben a fején van?", en: "Who here would search for their glasses while wearing them on their head?"}}
+- {id: para-0121, spice: 0, intimacy: 0, text: {hu: "Ki vágná fel a palacsintát mértani pontossággal?", en: "Who here would cut a pancake with geometric precision?"}}
+- {id: para-0122, spice: 0, intimacy: 0, text: {hu: "Ki tiltakozna leghangosabban, ha bújócskában ő a hunyó?", en: "Who here would protest the loudest if they have to be the seeker in hide-and-seek?"}}
+- {id: para-0123, spice: 0, intimacy: 0, text: {hu: "Ki gyanakodna csalásra egy váratlan vereség után?", en: "Who here would suspect cheating after an unexpected loss?"}}
+- {id: para-0124, spice: 0, intimacy: 0, text: {hu: "Ki szagolna meg mindent a piacon vásárlás előtt?", en: "Who here would smell everything at the market before buying?"}}
+- {id: para-0125, spice: 0, intimacy: 0, text: {hu: "Ki írná rá az ajándékára, hogy melyik oldala legyen felül?", en: "Who here would write “this side up” on the present they're giving?"}}
+- {id: para-0126, spice: 0, intimacy: 0, text: {hu: "Ki kérne igazolást egy baráti fogadás megnyeréséről?", en: "Who here would ask for written proof that they won a bet with a friend?"}}
+- {id: para-0127, spice: 0, intimacy: 0, text: {hu: "Ki bukna le elsőként titkos ügynökként?", en: "Who here would be the first to blow their cover as a secret agent?"}}
+- {id: para-0128, spice: 0, intimacy: 0, text: {hu: "Ki szólalna meg véletlenül a legcsendesebb pillanatban?", en: "Who here would accidentally speak up at the quietest moment?"}}
+- {id: para-0129, spice: 0, intimacy: 0, text: {hu: "Ki gyakorolná a fürdőszobában a díjátvevő beszédét?", en: "Who here would practice an award speech in the bathroom?"}}
+- {id: para-0130, spice: 0, intimacy: 0, text: {hu: "Ki tenne ki útjelző táblákat a saját születésnapi buliján?", en: "Who here would put up signposts at their own birthday party?"}}
+- {id: para-0131, spice: 0, intimacy: 0, text: {hu: "Ki olvasná el a regény végét, aztán el is árulná neked?", en: "Who here would read the last page of a novel and then spoil the ending for you?"}}
+- {id: para-0132, spice: 0, intimacy: 0, text: {hu: "Ki ülne a legközelebb a süteményes tálhoz?", en: "Who here would sit closest to the plate of cookies?"}}
+- {id: para-0133, spice: 0, intimacy: 0, text: {hu: "Ki tűnne el a buliból, hogy a konyhában a kutyával barátkozzon?", en: "Who here would disappear from a party to befriend the dog in the kitchen?"}}
+- {id: para-0134, spice: 0, intimacy: 0, text: {hu: "Ki mentene el több száz receptet, majd főzne mindig ugyanazt?", en: "Who here would save hundreds of recipes, then always cook the same thing?"}}
+- {id: para-0135, spice: 0, intimacy: 0, text: {hu: "Ki vitatkozna a bíróval úgy, hogy pontosan tudja, nincs igaza?", en: "Who here would argue with a referee while knowing full well they're wrong?"}}
+- {id: para-0136, spice: 0, intimacy: 0, text: {hu: "Ki lenne a fő gyanúsított egy krimiben, pedig semmit sem csinált?", en: "Who here would be the prime suspect in a murder mystery despite doing nothing?"}}
+- {id: para-0137, spice: 0, intimacy: 0, text: {hu: "Ki lenne az első, aki beadja a derekát, ha valaki csokival vesztegeti meg?", en: "Who here would be the first to cave if someone bribed them with chocolate?"}}
+- {id: para-0138, spice: 0, intimacy: 0, text: {hu: "Ki érkezne egy jelmezes buliba a legnagyobb kalapban?", en: "Who here would show up to a costume party in the biggest hat?"}}
+- {id: para-0139, spice: 0, intimacy: 0, text: {hu: "Ki keresne kibúvót egy ártatlan fogócska előtt?", en: "Who here would look for a way out of a harmless game of tag?"}}
+- {id: para-0140, spice: 0, intimacy: 0, text: {hu: "Ki igazítaná meg a képeket egy idegen nappaliban?", en: "Who here would straighten the pictures in a stranger's living room?"}}
+- {id: para-0141, spice: 0, intimacy: 0, text: {hu: "Ki mondaná, hogy imádja az ajándékodat, és játszaná el csapnivalóan?", en: "Who here would say they love your present and be terrible at faking it?"}}
+- {id: para-0142, spice: 0, intimacy: 0, text: {hu: "Ki tudna bárkit rábeszélni egy rettenetes ötletre?", en: "Who here would talk anyone into a truly terrible idea?"}}
+- {id: para-0143, spice: 0, intimacy: 0, text: {hu: "Ki tudna eladni neked valami teljesen használhatatlant?", en: "Who here would manage to sell you something completely useless?"}}
+- {id: para-0144, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legidegesítőbb szellem, ha minket kísértene?", en: "Who here would be the most annoying ghost if they haunted us?"}}
+- {id: para-0145, spice: 0, intimacy: 0, text: {hu: "Ki kezdene parancsolgatni, ha lakatlan szigeten ragadnánk?", en: "Who here would start bossing everyone around if we were stranded on an island?"}}
+- {id: para-0146, spice: 0, intimacy: 0, text: {hu: "Ki bírná a legtovább egy kísértetházban?", en: "Who here would survive the longest in a haunted house?"}}
+- {id: para-0147, spice: 0, intimacy: 0, text: {hu: "Ki válaszolna túl gyorsan egy beugratós kérdésre?", en: "Who here would answer a trick question way too fast?"}}
+- {id: para-0148, spice: 0, intimacy: 0, text: {hu: "Ki nyitná ki a ládát, amire ráírták, hogy „ne nyisd ki”?", en: "Who here would open a box labeled “do not open”?"}}
+- {id: para-0149, spice: 0, intimacy: 0, text: {hu: "Ki írna olyan panaszlevelet, amitől a címzett tényleg megijedne?", en: "Who here would write a complaint letter that would genuinely scare the recipient?"}}
+- {id: para-0150, spice: 0, intimacy: 0, text: {hu: "Ki nevetné el magát egy halálosan komoly pillanatban, és nem tudná abbahagyni?", en: "Who here would start laughing at a deadly serious moment and not be able to stop?"}}
+- {id: para-0151, spice: 0, intimacy: 0, text: {hu: "Ki sértődne meg, ha nem nevetnek a viccén?", en: "Who here would get offended if nobody laughed at their joke?"}}
+- {id: para-0152, spice: 0, intimacy: 0, text: {hu: "Ki kérdezné meg egy kiállításon, mennyit érne otthon a kedvenc tárgya?", en: "Who here would ask at an exhibition how much their favorite piece would fetch?"}}
+- {id: para-0153, spice: 0, intimacy: 0, text: {hu: "Ki nyomná meg a piros gombot, csak hogy lássa, mi történik?", en: "Who here would press the red button just to see what happens?"}}
+- {id: para-0154, spice: 0, intimacy: 0, text: {hu: "Ki gyakorolna titokban egy családi vetélkedő előtt?", en: "Who here would secretly practice before a family quiz night?"}}
+- {id: para-0155, spice: 0, intimacy: 0, text: {hu: "Ki veszne össze egy idegennel a parkolóhelyen, aztán derülne ki, hogy a főnöke?", en: "Who here would fight a stranger over a parking space and find out it is their new boss?"}}
+- {id: para-0156, spice: 0, intimacy: 0, text: {hu: "Ki látna arcokat a fürdőszobai csempék mintájában?", en: "Who here would see faces in the pattern of the bathroom tiles?"}}
+- {id: para-0157, spice: 0, intimacy: 0, text: {hu: "Ki állítaná, hogy csak hagyott téged nyerni?", en: "Who here would claim they let you win?"}}
+- {id: para-0158, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legrosszabb lakótárs egy űrállomáson?", en: "Who here would be the worst roommate on a space station?"}}
+- {id: para-0159, spice: 0, intimacy: 0, text: {hu: "Ki ragaszkodna a pontos kezdéshez egy teljesen kötetlen programon?", en: "Who here would insist on a punctual start to a completely informal hangout?"}}
+- {id: para-0160, spice: 0, intimacy: 0, text: {hu: "Ki lenne a legrosszabb bankrabló, mert mindenkitől elnézést kérne?", en: "Who here would be the worst bank robber because they keep apologizing?"}}
+- {id: para-0161, spice: 0, intimacy: 0, text: {hu: "Ki tudna elaludni bárhol, akár állva is?", en: "Who here would fall asleep anywhere, even standing up?"}}
+- {id: para-0162, spice: 0, intimacy: 0, text: {hu: "Ki állítana ki saját oklevelet egy megnyert játék után?", en: "Who here would issue themselves a certificate after winning a game?"}}
+- {id: para-0163, spice: 0, intimacy: 0, text: {hu: "Ki vitatkozna szenvedélyesen egy könyvről, amit nem is olvasott?", en: "Who here would argue passionately about a book they never read?"}}
+- {id: para-0164, spice: 0, intimacy: 0, text: {hu: "Ki esne ki elsőként egy valóságshow-ból?", en: "Who here would be the first one voted off a reality show?"}}
+- {id: para-0165, spice: 0, intimacy: 0, text: {hu: "Ki emlékezne sértődötten egy tíz évvel ezelőtti megjegyzésre?", en: "Who here would still hold a grudge over a remark from ten years ago?"}}
+- {id: para-0166, spice: 0, intimacy: 0, text: {hu: "Ki kapná meg a főgonosz szerepét egy rajzfilmben?", en: "Who here would be cast as the villain in a cartoon?"}}
+- {id: para-0167, spice: 0, intimacy: 0, text: {hu: "Ki vágna olyan arcot, amiből rögtön kiderül, mit gondol rólad?", en: "Who here would make a face that instantly tells you what they think of you?"}}
+- {id: para-0168, spice: 0, intimacy: 0, text: {hu: "Ki csatlakozna gondolkodás nélkül egy gyanús szektához, ha jó a süti?", en: "Who here would join a suspicious cult without a second thought if the cake is good?"}}
+- {id: para-0169, spice: 0, intimacy: 0, text: {hu: "Ki mondaná, hogy „nem haragszom”, miközben nagyon haragszik?", en: "Who here would say “I'm not mad” while being extremely mad?"}}
+- {id: para-0170, spice: 0, intimacy: 0, text: {hu: "Ki nem szólna hozzád egy hétig, mert elvetted a sült krumpliját?", en: "Who here would stop talking to you for a week over a stolen fry?"}}
+- {id: para-0171, spice: 0, intimacy: 0, text: {hu: "Ki rontaná el egy bűvész mutatványát azzal, hogy hangosan elárulja a trükköt?", en: "Who here would ruin a magician's act by loudly revealing the trick?"}}
+- {id: para-0172, spice: 0, intimacy: 0, text: {hu: "Ki vinne haza egy üres befőttesüveget, mert még biztos jó lesz valamire?", en: "Who here would take home an empty jar because it'll surely come in handy?"}}
+- {id: para-0173, spice: 0, intimacy: 0, text: {hu: "Ki kezdene ki egy libával, és húzná a rövidebbet?", en: "Who here would pick a fight with a goose?"}}
+- {id: para-0174, spice: 0, intimacy: 0, text: {hu: "Ki veszítene vitát egy ötévessel szemben?", en: "Who here would lose an argument to a five-year-old?"}}
+- {id: para-0175, spice: 0, intimacy: 0, text: {hu: "Ki bukna meg a leggyorsabban egy hazugságvizsgálón?", en: "Who here would do the worst on a lie detector test?"}}
+- {id: para-0176, spice: 1, intimacy: 1, text: {hu: "Ki mondaná, hogy csak egy órára jött, és menne haza utolsóként?", en: "Who here would say they're only staying an hour and be the last to leave?"}}
+- {id: para-0177, spice: 1, intimacy: 1, text: {hu: "Ki dicsérne meg egy frizurát, majd jönne rá, hogy paróka?", en: "Who here would compliment a haircut, then realize it's a wig?"}}
+- {id: para-0178, spice: 1, intimacy: 1, text: {hu: "Ki posztolná ki a vacsoráját, miközben az már kihűlt?", en: "Who here would keep photographing their dinner until it goes cold?"}}
+- {id: para-0179, spice: 1, intimacy: 1, text: {hu: "Ki táncolna teljes komolysággal egy üres táncparketten?", en: "Who here would dance with total seriousness on an empty dance floor?"}}
+- {id: para-0180, spice: 1, intimacy: 1, text: {hu: "Ki hazudná el az életkorát, csak hogy okosabbnak tűnjön?", en: "Who here would lie about their age just to seem wiser?"}}
+- {id: para-0181, spice: 1, intimacy: 1, text: {hu: "Ki adna tovább egy ajándékot, amelyet ő maga kapott?", en: "Who here would regift a present they received?"}}
+- {id: para-0182, spice: 1, intimacy: 1, text: {hu: "Ki integetne vissza valakinek, aki nem is neki integetett?", en: "Who here would wave back at someone who was waving at somebody else?"}}
+- {id: para-0183, spice: 1, intimacy: 1, text: {hu: "Ki tapsolna rossz pillanatban egy előadás alatt?", en: "Who here would clap at the wrong moment during a performance?"}}
+- {id: para-0184, spice: 1, intimacy: 1, text: {hu: "Ki küldene hangüzenetet hat percben arról, hogy mindjárt ír?", en: "Who here would send a six-minute voice message to say they will text soon?"}}
+- {id: para-0185, spice: 1, intimacy: 1, text: {hu: "Ki beszélgetne fél órát valakivel, akinek nem tudja a nevét?", en: "Who here would chat for half an hour with someone whose name they don't know?"}}
+- {id: para-0186, spice: 1, intimacy: 1, text: {hu: "Ki fizetne drága edzőbérletet, és csak a szaunát használná?", en: "Who here would pay for an expensive gym and only use the sauna?"}}
+- {id: para-0187, spice: 1, intimacy: 1, text: {hu: "Ki felejtené el a története csattanóját mesélés közben?", en: "Who here would forget the punchline halfway through their story?"}}
+- {id: para-0188, spice: 1, intimacy: 1, text: {hu: "Ki próbálná észrevétlenül lecserélni a nem ízlő italát?", en: "Who here would try to discreetly swap a drink they don't like?"}}
+- {id: para-0189, spice: 1, intimacy: 1, text: {hu: "Ki válaszolna egy régi üzenetre úgy, mintha tegnap érkezett volna?", en: "Who here would reply to an old message as if it had arrived yesterday?"}}
+- {id: para-0190, spice: 1, intimacy: 1, text: {hu: "Ki indulna el rossz irányba, majd várná, hogy mindenki kövesse?", en: "Who here would set off in the wrong direction and expect everyone to follow?"}}
+- {id: para-0191, spice: 1, intimacy: 1, text: {hu: "Ki próbálna különösen szellemes lenni valaki előtt, aki tetszik neki?", en: "Who here would try to be extra witty in front of someone they fancy?"}}
+- {id: para-0192, spice: 1, intimacy: 1, text: {hu: "Ki sózná meg az ételt még kóstolás előtt?", en: "Who here would salt their food before even tasting it?"}}
+- {id: para-0193, spice: 1, intimacy: 1, text: {hu: "Ki játszaná el, hogy telefonál, csak hogy elkerüljön valakit?", en: "Who here would pretend to be on the phone just to avoid someone?"}}
+- {id: para-0194, spice: 1, intimacy: 1, text: {hu: "Ki ülne át észrevétlenül egy hosszú társasjáték közben?", en: "Who here would quietly change seats during a long board game?"}}
+- {id: para-0195, spice: 1, intimacy: 1, text: {hu: "Ki ragaszkodna egy rövidebb úthoz, majd kötne ki egy zsákutcában?", en: "Who here would insist on a shortcut and end up in a dead end?"}}
+- {id: para-0196, spice: 1, intimacy: 1, text: {hu: "Ki lájkolna be véletlenül egy hatéves fotót nyomozás közben?", en: "Who here would accidentally like a six-year-old photo while snooping on a profile?"}}
+- {id: para-0197, spice: 1, intimacy: 1, text: {hu: "Ki bólintana rá egy programra, majd reménykedne, hogy elmarad?", en: "Who here would say yes to plans, then hope they get canceled?"}}
+- {id: para-0198, spice: 1, intimacy: 1, text: {hu: "Ki mesélné el a saját sztorijaként azt, ami veled történt?", en: "Who here would tell your story as if it had happened to them?"}}
+- {id: para-0199, spice: 1, intimacy: 1, text: {hu: "Ki mondaná el ugyanazt a történetet ugyanannak az embernek újra?", en: "Who here would tell the same person the same story again?"}}
+- {id: para-0200, spice: 1, intimacy: 1, text: {hu: "Ki állna be a sor elejére, és tenne úgy, mintha nem látta volna a sort?", en: "Who here would cut in line and act as if they never saw the line?"}}
+- {id: para-0201, spice: 1, intimacy: 1, text: {hu: "Ki kérdezne rá, hogy illik-e levenni a cipőt, miután már levette?", en: "Who here would ask whether they should take their shoes off after already doing it?"}}
+- {id: para-0202, spice: 1, intimacy: 1, text: {hu: "Ki felelné azt, hogy „neked is”, amikor a pincér jó étvágyat kíván?", en: "Who here would say “you too” when the waiter tells them to enjoy their meal?"}}
+- {id: para-0203, spice: 1, intimacy: 1, text: {hu: "Ki jönne zavarba, ha valaki megdicsérné az illatát?", en: "Who here would get flustered if someone complimented how they smell?"}}
+- {id: para-0204, spice: 1, intimacy: 1, text: {hu: "Ki törölne egy hozzászólást, mert túl kevés reakciót kapott?", en: "Who here would delete a comment because it got too few reactions?"}}
+- {id: para-0205, spice: 1, intimacy: 1, text: {hu: "Ki kritizálná a vezetésedet úgy, hogy jogsija sincs?", en: "Who here would criticize your driving without even having a license?"}}
+- {id: para-0206, spice: 1, intimacy: 1, text: {hu: "Ki húzná kitartóan azt az ajtót, amire ki van írva, hogy tolni?", en: "Who here would keep pulling a door that clearly says push?"}}
+- {id: para-0207, spice: 1, intimacy: 1, text: {hu: "Ki venné észre elsőként, hogy két ember között alakul valami?", en: "Who here would be the first to notice something is going on between two people?"}}
+- {id: para-0208, spice: 2, intimacy: 1, text: {hu: "Ki tenne olyan megjegyzést a párodra, amin napokig gondolkodnál?", en: "Who here would make a remark about your partner that you'd think about for days?"}}
+- {id: para-0209, spice: 2, intimacy: 1, text: {hu: "Ki őrizné meg az exe telefonszámát új név alatt?", en: "Who here would keep their ex's number saved under a new name?"}}
+- {id: para-0210, spice: 2, intimacy: 1, text: {hu: "Ki hagyná szó nélkül, hogy a lakótársa mindig elhasználja a kávét?", en: "Who here would say nothing while their roommate always finishes the coffee?"}}
+- {id: para-0211, spice: 2, intimacy: 1, text: {hu: "Ki beszélne ki téged, majd egy perccel később megölelne?", en: "Who here would talk about you behind your back and hug you a minute later?"}}
+- {id: para-0212, spice: 2, intimacy: 1, text: {hu: "Ki törölne az ismerősei közül egyetlen vita után?", en: "Who here would unfriend you after a single argument?"}}
+- {id: para-0213, spice: 2, intimacy: 1, text: {hu: "Ki nem hívna meg az esküvőjére, és meg sem magyarázná?", en: "Who here would not invite you to their wedding and never explain why?"}}
+- {id: para-0214, spice: 2, intimacy: 1, text: {hu: "Ki mutatná meg másnak a képernyőképet arról, amit bizalmasan írtál neki?", en: "Who here would show someone a screenshot of what you told them in confidence?"}}
+- {id: para-0215, spice: 2, intimacy: 1, text: {hu: "Ki kezdene randizni a legjobb barátja exével?", en: "Who here would start dating their best friend's ex?"}}
+- {id: para-0216, spice: 2, intimacy: 1, text: {hu: "Ki örülne titokban egy kicsit, ha neked nem jönne össze valami?", en: "Who here would be a little glad in secret if something didn't work out for you?"}}
+- {id: para-0217, spice: 2, intimacy: 1, text: {hu: "Ki tartana fenn hónapokig egy hazugságot, mert kínos lenne visszavonni?", en: "Who here would keep a lie going for months because taking it back would be awkward?"}}
+- {id: para-0218, spice: 2, intimacy: 1, text: {hu: "Ki olvasná el a párja üzeneteit, ha biztosan nem derülne ki?", en: "Who here would read their partner's messages if they knew they'd never be caught?"}}
+- {id: para-0219, spice: 2, intimacy: 1, text: {hu: "Ki bontana fel egy másnak címzett levelet kíváncsiságból?", en: "Who here would open a letter addressed to someone else out of curiosity?"}}
+- {id: para-0220, spice: 2, intimacy: 1, text: {hu: "Ki írná meg éjszaka az exének, hogy még gondol rá?", en: "Who here would text their ex at night to say they still think about them?"}}
+- {id: para-0221, spice: 2, intimacy: 1, text: {hu: "Ki rejtené el egy vásárlás blokkját a párja elől?", en: "Who here would hide a shopping receipt from their partner?"}}
+- {id: para-0222, spice: 2, intimacy: 1, text: {hu: "Ki hallgatna, ha látná, hogy a párod mással flörtöl?", en: "Who here would keep quiet if they saw your partner flirting with someone else?"}}
+- {id: para-0223, spice: 2, intimacy: 1, text: {hu: "Ki aratná le a dicséretet a te munkádért?", en: "Who here would take the credit for your work?"}}
+- {id: para-0224, spice: 2, intimacy: 1, text: {hu: "Ki gratulálna az eljegyzésedhez, majd otthon adna neki két évet?", en: "Who here would congratulate you on your engagement, then give it two years tops at home?"}}
+- {id: para-0225, spice: 2, intimacy: 1, text: {hu: "Ki hagyna ki egy közös nyaralásból úgy, hogy a képekről tudd meg?", en: "Who here would leave you out of a group trip so you'd find out from the photos?"}}
+- {id: para-0226, spice: 2, intimacy: 1, text: {hu: "Ki tartana fenn beszélgetést egy társkeresőn csak az önbizalma miatt?", en: "Who here would keep a dating app chat going just for the ego boost?"}}
+- {id: para-0227, spice: 2, intimacy: 1, text: {hu: "Ki tűnne el hónapokra, amint párja lesz?", en: "Who here would vanish for months the moment they're in a relationship?"}}
+- {id: para-0228, spice: 2, intimacy: 1, text: {hu: "Ki adná tovább a titkodat azzal, hogy „de ne mondd el senkinek”?", en: "Who here would pass on your secret with the words “but don't tell anyone”?"}}
+- {id: para-0229, spice: 2, intimacy: 1, text: {hu: "Ki érezne féltékenységet egy barátja új társasága miatt?", en: "Who here would feel jealous of a friend's new crowd?"}}
+- {id: para-0230, spice: 2, intimacy: 1, text: {hu: "Ki mondaná meg pár pohár után, mit gondol igazából a párodról?", en: "Who here would tell you after a few drinks what they really think of your partner?"}}
+- {id: para-0231, spice: 3, intimacy: 1, text: {hu: "Ki küldené el magának a főnöknek azt az üzenetet, amelyben a főnököt szidja?", en: "Who here would send a message complaining about their boss to their boss?"}}
+- {id: para-0232, spice: 3, intimacy: 1, text: {hu: "Ki osztaná meg véletlenül a társkereső profilját a munkahelyi képernyőmegosztáson?", en: "Who here would accidentally show their dating profile while screen sharing at work?"}}
+- {id: para-0233, spice: 3, intimacy: 1, text: {hu: "Ki hallgatna végig kihangosítva egy pikáns hangüzenetet, miközben az anyósát fuvarozza?", en: "Who here would have a steamy voice message play in the car while driving their mother-in-law?"}}
+- {id: para-0234, spice: 3, intimacy: 1, text: {hu: "Ki árulná el egy esküvői pohárköszöntőben a pár egyik kínos titkát?", en: "Who here would reveal one of the couple's embarrassing secrets in a wedding toast?"}}
+- {id: para-0235, spice: 3, intimacy: 1, text: {hu: "Ki ébredne egy görbe este után egy vadidegen szálloda recepcióján?", en: "Who here would wake up after a wild night in the lobby of a completely unknown hotel?"}}
+- {id: para-0236, spice: 3, intimacy: 1, text: {hu: "Ki állna fel egy esküvőn annál a résznél, hogy „aki ellenzi, most szóljon”?", en: "Who here would stand up at a wedding at the “speak now or forever hold your peace” part?"}}
+- {id: para-0237, spice: 3, intimacy: 1, text: {hu: "Ki hagyná a zsebében a telefont, ami épp a főnökét hívja, miközben őt szidja?", en: "Who here would pocket-dial their boss while complaining about them?"}}
+- {id: para-0238, spice: 3, intimacy: 1, text: {hu: "Ki buktatna le egy titkos viszonyt egy rossz csoportba küldött fotóval?", en: "Who here would expose a secret affair by posting the wrong photo in the group chat?"}}
+- {id: para-0239, spice: 3, intimacy: 1, text: {hu: "Ki találná meg magát a randipartnere telefonjában „B terv” néven elmentve?", en: "Who here would discover they're saved in their date's phone as “Plan B”?"}}
+- {id: para-0240, spice: 3, intimacy: 1, text: {hu: "Ki olvasná fel véletlenül hangosan egy zsúfolt vonaton a banki egyenlegét?", en: "Who here would accidentally play their bank balance out loud on a packed train?"}}

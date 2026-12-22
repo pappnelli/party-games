@@ -1,301 +1,301 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: spin-0001, spice: 0, intimacy: 0, text: {hu: "Igyon, aki ma segített elkészíteni valamilyen ételt!", en: "Drink if you helped prepare some food today!"}}
+- {id: spin-0001, spice: 0, intimacy: 0, text: {hu: "Igyon, aki adott már nevet egy használati tárgyának!", en: "Drink if you have ever given a name to an object you own!"}}
 - {id: spin-0002, spice: 0, intimacy: 0, text: {hu: "{1} mutasson be {2:dat} egy győzelmi táncot!", en: "{1}, show {2} a victory dance."}}
-- {id: spin-0003, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret csapatban társasjátékozni!", en: "Drink if you like playing board games in a team!"}}
-- {id: spin-0004, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mutasson egy választott állatot!", en: "{1} and {2}, act out a chosen animal at the same time!"}}
-- {id: spin-0005, spice: 0, intimacy: 0, text: {hu: "Igyon, aki ült már ablak mellett vonaton!", en: "Drink if you have sat by the window on a train!"}}
-- {id: spin-0006, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2:dat} egy esőcsepp hangját!", en: "{1}, imitate the sound of a raindrop for {2}."}}
-- {id: spin-0007, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szívesen szervez közös kirándulást!", en: "Drink if you like organising group trips!"}}
-- {id: spin-0008, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy kedves tulajdonságot!", en: "{1}, tell {2} a kind quality of theirs."}}
-- {id: spin-0009, spice: 0, intimacy: 0, text: {hu: "Igyon, aki ma gombos ruhát visel!", en: "Drink if you are wearing a buttoned garment today!"}}
-- {id: spin-0010, spice: 0, intimacy: 0, text: {hu: "{1} és {2} tapsoljon egyszerre háromszor!", en: "{1} and {2}, clap three times at the same time!"}}
-- {id: spin-0011, spice: 0, intimacy: 0, text: {hu: "Igyon, aki sütött már tortát másnak!", en: "Drink if you have baked a cake for someone!"}}
-- {id: spin-0012, spice: 0, intimacy: 0, text: {hu: "{1} mutassa meg {2:dat}, hogyan repül egy papírsárkány!", en: "{1}, show {2} how a paper kite flies."}}
-- {id: spin-0013, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeretett iskolai csoportmunkában dolgozni!", en: "Drink if you liked group work at school!"}}
-- {id: spin-0014, spice: 0, intimacy: 0, text: {hu: "{1} találjon ki {2:dat} egy mókás királyi címet!", en: "{1}, come up with a funny royal title for {2}."}}
-- {id: spin-0015, spice: 0, intimacy: 0, text: {hu: "Igyon, aki valaha kórusban énekelt!", en: "Drink if you have ever sung in a choir!"}}
-- {id: spin-0016, spice: 0, intimacy: 0, text: {hu: "{1} és {2} mondjon felváltva egy-egy gyümölcsöt, összesen négyet!", en: "{1} and {2}, take turns naming one fruit each, four in total!"}}
-- {id: spin-0017, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szívesen fogad vendégeket!", en: "Drink if you like having guests over!"}}
-- {id: spin-0018, spice: 0, intimacy: 0, text: {hu: "{1} mutassa meg {2:dat}, hogyan jár egy álmos pingvin!", en: "{1}, show {2} how a sleepy penguin walks."}}
-- {id: spin-0019, spice: 0, intimacy: 0, text: {hu: "Igyon, aki most keresztbe tett lábbal ül!", en: "Drink if you are sitting with your legs crossed right now!"}}
-- {id: spin-0020, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy köszöntőt egy képzeletbeli díjátadón!", en: "{1}, give {2} a toast at an imaginary awards ceremony."}}
-- {id: spin-0021, spice: 0, intimacy: 0, text: {hu: "Igyon, aki valaha közösen ültetett virágot valakivel!", en: "Drink if you have ever planted flowers together with someone!"}}
-- {id: spin-0022, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre válasszon: hegy vagy tenger!", en: "{1} and {2}, choose at the same time: mountains or sea!"}}
-- {id: spin-0023, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret új szabályokat tanítani egy játékban!", en: "Drink if you like teaching new rules in a game!"}}
-- {id: spin-0024, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2:dat} egy óra ketyegését!", en: "{1}, imitate a ticking clock for {2}."}}
-- {id: spin-0025, spice: 0, intimacy: 0, text: {hu: "Igyon, aki ma már beszélt valamelyik szomszédjával!", en: "Drink if you have already talked to a neighbour today!"}}
-- {id: spin-0026, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy egyszavas nyaralási úti célt!", en: "{1}, name a one-word holiday destination to {2}."}}
-- {id: spin-0027, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szívesen néz csillagokat másokkal!", en: "Drink if you like stargazing with others!"}}
-- {id: spin-0028, spice: 0, intimacy: 0, text: {hu: "{1} és {2} próbáljon egyszerre csettinteni!", en: "{1} and {2}, try to snap your fingers at the same time!"}}
-- {id: spin-0029, spice: 0, intimacy: 0, text: {hu: "Igyon, aki készített már kézzel ajándékot!", en: "Drink if you have made a handmade gift!"}}
-- {id: spin-0030, spice: 0, intimacy: 0, text: {hu: "{1} rajzoljon a levegőbe egy házat, {2} pedig találja ki, mi az!", en: "{1}, draw a house in the air and let {2} guess what it is."}}
-- {id: spin-0031, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szívesen vezetne kvízestet!", en: "Drink if you would happily host a quiz night!"}}
-- {id: spin-0032, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy olyan szót, amely a napfényre emlékezteti!", en: "{1}, say a word to {2} that reminds you of sunshine."}}
-- {id: spin-0033, spice: 0, intimacy: 0, text: {hu: "Igyon, aki játszott már közös zenekarban!", en: "Drink if you have played in a band!"}}
-- {id: spin-0034, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mutassa meg, mekkora halat fogna!", en: "{1} and {2}, show at the same time how big a fish you would catch!"}}
-- {id: spin-0035, spice: 0, intimacy: 0, text: {hu: "Igyon, aki ma sportcipőt visel!", en: "Drink if you are wearing sneakers today!"}}
-- {id: spin-0036, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2:dat} egy vonat indulását!", en: "{1}, imitate a train pulling out for {2}."}}
-- {id: spin-0037, spice: 0, intimacy: 0, text: {hu: "Igyon, aki részt vett már jelmezes összejövetelen!", en: "Drink if you have been to a costume party!"}}
-- {id: spin-0038, spice: 0, intimacy: 0, text: {hu: "{1} találjon ki {2:dat} egy szuperhősnevet!", en: "{1}, come up with a superhero name for {2}."}}
-- {id: spin-0039, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret piknikezni!", en: "Drink if you like picnics!"}}
-- {id: spin-0040, spice: 0, intimacy: 0, text: {hu: "{1} és {2} mondjon egyszerre egy színt!", en: "{1} and {2}, say a colour at the same time!"}}
-- {id: spin-0041, spice: 0, intimacy: 0, text: {hu: "Igyon, aki valaha segített útba igazítani valakit!", en: "Drink if you have ever helped someone with directions!"}}
-- {id: spin-0042, spice: 0, intimacy: 0, text: {hu: "{1} mutasson {2:dat} egy ünnepélyes meghajlást!", en: "{1}, show {2} a solemn bow."}}
-- {id: spin-0043, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szívesen játszik szabadulós játékot!", en: "Drink if you like playing escape games!"}}
-- {id: spin-0044, spice: 0, intimacy: 0, text: {hu: "{1} találjon ki {2:dat} egy fagylaltízt!", en: "{1}, come up with an ice cream flavour for {2}."}}
-- {id: spin-0045, spice: 0, intimacy: 0, text: {hu: "Igyon, aki valaha családi recept alapján főzött!", en: "Drink if you have cooked from a family recipe!"}}
-- {id: spin-0046, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mutasson egy sportmozdulatot!", en: "{1} and {2}, show a sport move at the same time!"}}
-- {id: spin-0047, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret korán érkezni találkozókra!", en: "Drink if you like arriving early to meetings!"}}
-- {id: spin-0048, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2:dat} egy macska nyújtózkodását!", en: "{1}, imitate a cat stretching for {2}."}}
-- {id: spin-0049, spice: 0, intimacy: 0, text: {hu: "Igyon, aki ma már hallgatott zenét másokkal!", en: "Drink if you have already listened to music with others today!"}}
-- {id: spin-0050, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy rövid, biztató csatakiáltást!", en: "{1}, give {2} a short, encouraging battle cry."}}
-- {id: spin-0051, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeretett felelni az iskolában!", en: "Drink if you liked answering questions at school!"}}
-- {id: spin-0052, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mutassa meg a kedvenc évszakát egy mozdulattal!", en: "{1} and {2}, show your favourite season with a move at the same time!"}}
-- {id: spin-0053, spice: 0, intimacy: 0, text: {hu: "Igyon, aki valaha részt vett közös takarításon!", en: "Drink if you have ever taken part in a group clean-up!"}}
-- {id: spin-0054, spice: 0, intimacy: 0, text: {hu: "{1} mutassa meg {2:dat}, hogyan integetne egy hajóról!", en: "{1}, show {2} how you would wave from a ship."}}
-- {id: spin-0055, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret új szavakat tanulni!", en: "Drink if you like learning new words!"}}
-- {id: spin-0056, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy bókot a nevetéséről!", en: "{1}, pay {2} a compliment about their laugh."}}
-- {id: spin-0057, spice: 0, intimacy: 0, text: {hu: "Igyon, aki valaha közönség előtt szerepelt!", en: "Drink if you have ever performed in front of an audience!"}}
-- {id: spin-0058, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre válasszon: reggel vagy este!", en: "{1} and {2}, choose at the same time: morning or evening!"}}
-- {id: spin-0059, spice: 0, intimacy: 0, text: {hu: "Igyon, aki most karórát visel!", en: "Drink if you are wearing a wristwatch right now!"}}
-- {id: spin-0060, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2:dat} egy méhecske zümmögését!", en: "{1}, imitate the buzz of a bee for {2}."}}
-- {id: spin-0061, spice: 1, intimacy: 1, text: {hu: "Igyon, aki valaha túl hangosan énekelt közös autózás közben!", en: "Drink if you have ever sung too loudly on a shared car ride!"}}
-- {id: spin-0062, spice: 1, intimacy: 1, text: {hu: "{1} mutasson {2:dat} egy túlzottan magabiztos kifutósétát!", en: "{1}, strut an overconfident catwalk for {2}."}}
-- {id: spin-0063, spice: 1, intimacy: 1, text: {hu: "Igyon, aki megkóstolta a vendégeknek szánt ételt tálalás előtt!", en: "Drink if you have tasted the food meant for guests before serving!"}}
-- {id: spin-0064, spice: 1, intimacy: 1, text: {hu: "{1} mondjon {2:dat} egy szándékosan túlzó bókot!", en: "{1}, give {2} a deliberately over-the-top compliment."}}
-- {id: spin-0065, spice: 1, intimacy: 1, text: {hu: "Igyon, aki integetett már vissza valakinek, aki másnak integetett!", en: "Drink if you have waved back at someone who was waving at someone else!"}}
-- {id: spin-0066, spice: 1, intimacy: 1, text: {hu: "{1} és {2} egyszerre mutassa meg a legfurcsább táncmozdulatát!", en: "{1} and {2}, show your weirdest dance move at the same time!"}}
-- {id: spin-0067, spice: 1, intimacy: 1, text: {hu: "Igyon, aki valaha rossz néven szólított egy vendéget!", en: "Drink if you have ever called a guest by the wrong name!"}}
-- {id: spin-0068, spice: 1, intimacy: 1, text: {hu: "{1} utánozza {2:dat} egy túl lelkes sportriporter hangját!", en: "{1}, imitate an overenthusiastic sports commentator for {2}."}}
-- {id: spin-0069, spice: 1, intimacy: 1, text: {hu: "Igyon, aki játék közben túl komolyan vette a versenyt!", en: "Drink if you have taken a game too seriously!"}}
-- {id: spin-0070, spice: 1, intimacy: 1, text: {hu: "{1} adjon {2:dat} egy játékos becenevet!", en: "{1}, give {2} a playful nickname."}}
-- {id: spin-0071, spice: 1, intimacy: 1, text: {hu: "Igyon, aki elrontott már közös fényképet egy grimaszával!", en: "Drink if you have ruined a group photo with a grimace!"}}
-- {id: spin-0072, spice: 1, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük beszél többet!", en: "{1} and {2}, say at the same time which of you talks more!"}}
-- {id: spin-0073, spice: 1, intimacy: 1, text: {hu: "Igyon, aki valaha rosszkor nevetett fel egy csendes teremben!", en: "Drink if you have ever laughed at the wrong moment in a quiet room!"}}
-- {id: spin-0074, spice: 1, intimacy: 1, text: {hu: "{1} mutassa meg {2:dat} a legteátrálisabb meglepődését!", en: "{1}, show {2} your most theatrical surprise."}}
-- {id: spin-0075, spice: 1, intimacy: 1, text: {hu: "Igyon, aki titokban versenyt csinált egy baráti sétából!", en: "Drink if you have secretly turned a friendly walk into a competition!"}}
-- {id: spin-0076, spice: 1, intimacy: 1, text: {hu: "{1} mondjon {2:dat} egy rövid, flörtös bókot!", en: "{1}, pay {2} a short, flirty compliment."}}
-- {id: spin-0077, spice: 1, intimacy: 1, text: {hu: "Igyon, aki egyszer túl sokáig kereste a napszemüvegét, miközben viselte!", en: "Drink if you once searched for your sunglasses for ages while wearing them!"}}
-- {id: spin-0078, spice: 1, intimacy: 1, text: {hu: "{1} és {2} egyszerre mutassa meg a legfurcsább üdvözlését!", en: "{1} and {2}, show your weirdest greeting at the same time!"}}
-- {id: spin-0079, spice: 1, intimacy: 1, text: {hu: "Igyon, aki véletlenül rossz asztalhoz ült egy összejövetelen!", en: "Drink if you have accidentally sat at the wrong table at a gathering!"}}
-- {id: spin-0080, spice: 1, intimacy: 1, text: {hu: "{1} utánozza {2:dat} egy túlságosan izgatott idegenvezető hangját!", en: "{1}, imitate an overexcited tour guide for {2}."}}
-- {id: spin-0081, spice: 1, intimacy: 1, text: {hu: "Igyon, aki tett már úgy, mintha értene egy beszélgetés témájához!", en: "Drink if you have pretended to understand the topic of a conversation!"}}
-- {id: spin-0082, spice: 1, intimacy: 1, text: {hu: "{1} találjon ki {2:dat} egy különös étteremnevet!", en: "{1}, come up with an unusual restaurant name for {2}."}}
-- {id: spin-0083, spice: 1, intimacy: 1, text: {hu: "Igyon, aki túl hangosan tapsolt egy előadáson!", en: "Drink if you have clapped too loudly at a performance!"}}
-- {id: spin-0084, spice: 1, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük késne el hamarabb!", en: "{1} and {2}, say at the same time which of you would be late first!"}}
-- {id: spin-0085, spice: 1, intimacy: 1, text: {hu: "Igyon, aki valaha rossz dallamot kezdett dúdolni közös éneklésnél!", en: "Drink if you have started humming the wrong tune during a singalong!"}}
-- {id: spin-0086, spice: 1, intimacy: 1, text: {hu: "{1} mutasson {2:dat} egy büszke pózt egy képzeletbeli díjjal!", en: "{1}, strike a proud pose with an imaginary trophy for {2}."}}
-- {id: spin-0087, spice: 1, intimacy: 1, text: {hu: "Igyon, aki elküldött már egy túl lelkes rajongói hozzászólást!", en: "Drink if you have sent an overenthusiastic fan comment!"}}
-- {id: spin-0088, spice: 1, intimacy: 1, text: {hu: "{1} mondjon {2:dat} egy mókás indokot, miért lenne jó kalózkapitány!", en: "{1}, give {2} a funny reason why they would make a good pirate captain."}}
-- {id: spin-0089, spice: 1, intimacy: 1, text: {hu: "Igyon, aki valaha megijedt a saját árnyékától mások előtt!", en: "Drink if you have been startled by your own shadow in front of others!"}}
-- {id: spin-0090, spice: 1, intimacy: 1, text: {hu: "{1} és {2} egyszerre válasszon: éneklés vagy táncolás közönség előtt!", en: "{1} and {2}, choose at the same time: singing or dancing in front of an audience!"}}
-- {id: spin-0091, spice: 2, intimacy: 1, text: {hu: "Igyon, aki másnaposan ment már dolgozni!", en: "Drink if you have gone to work hungover!"}}
-- {id: spin-0092, spice: 2, intimacy: 1, text: {hu: "Igyon, aki írt már éjszaka egy volt párjának!", en: "Drink if you have written to an ex at night!"}}
-- {id: spin-0093, spice: 2, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük nagyobb halogató!", en: "{1} and {2}, say at the same time which of you procrastinates more!"}}
-- {id: spin-0094, spice: 2, intimacy: 1, text: {hu: "Igyon, aki kölcsönkért pénz visszaadásával késett már!", en: "Drink if you have been late returning borrowed money!"}}
-- {id: spin-0095, spice: 2, intimacy: 1, text: {hu: "Igyon, aki kitalált indokkal mondott már le programot!", en: "Drink if you have cancelled plans with a made-up excuse!"}}
-- {id: spin-0096, spice: 2, intimacy: 1, text: {hu: "Igyon, aki összekülönbözött már a lakótársával a közös feladatokon!", en: "Drink if you have fallen out with a flatmate over shared chores!"}}
-- {id: spin-0097, spice: 2, intimacy: 1, text: {hu: "{1} fejezze be {2:dat}: Egy rossz szokásom, amin változtatnék, hogy …!", en: "{1}, finish this for {2}: One bad habit I would change is that …."}}
-- {id: spin-0098, spice: 2, intimacy: 1, text: {hu: "Igyon, aki utazáson veszett már össze az útitársával!", en: "Drink if you have fallen out with a travel companion on a trip!"}}
-- {id: spin-0099, spice: 2, intimacy: 1, text: {hu: "Igyon, aki megbánt már egy munkahelyi vitában kimondott mondatot!", en: "Drink if you have regretted something you said in a work dispute!"}}
-- {id: spin-0100, spice: 2, intimacy: 1, text: {hu: "Igyon, aki közösségi oldalon nézte már meg titokban egy régi ismerőse profilját!", en: "Drink if you have secretly looked at an old acquaintance's profile on social media!"}}
-- {id: spin-0101, spice: 2, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük kérne hamarabb bocsánatot!", en: "{1} and {2}, say at the same time which of you would apologise first!"}}
-- {id: spin-0102, spice: 2, intimacy: 1, text: {hu: "Igyon, aki halogatott már egy kellemetlen orvosi időpontot!", en: "Drink if you have put off an unpleasant medical appointment!"}}
-- {id: spin-0103, spice: 2, intimacy: 1, text: {hu: "Igyon, aki bánatában vásárolt már olyasmit, amire nem volt szüksége!", en: "Drink if you have bought something you did not need out of sadness!"}}
-- {id: spin-0104, spice: 2, intimacy: 1, text: {hu: "Igyon, aki elhallgatta már egy barátja előtt, hogy megsértődött!", en: "Drink if you have hidden from a friend that you were offended!"}}
-- {id: spin-0105, spice: 2, intimacy: 1, text: {hu: "{1} nevezzen meg {2:dat} egy felnőtt feladatot, amelyet mindig halogat!", en: "{1}, name an adult task to {2} that you always put off."}}
-- {id: spin-0106, spice: 2, intimacy: 1, text: {hu: "Igyon, aki vendégségben bánta már meg, hogy elfogadta a meghívást!", en: "Drink if you have regretted accepting an invitation to a visit!"}}
-- {id: spin-0107, spice: 2, intimacy: 1, text: {hu: "Igyon, aki egy találkozón összehasonlította már magát a volt osztálytársaival!", en: "Drink if you have compared yourself to former classmates at a reunion!"}}
-- {id: spin-0108, spice: 2, intimacy: 1, text: {hu: "Igyon, aki randevún rájött már, hogy nincs kedve folytatni az estét!", en: "Drink if you have realised on a date that you did not want to continue the evening!"}}
-- {id: spin-0109, spice: 2, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük mondana fel hamarabb!", en: "{1} and {2}, say at the same time which of you would quit first!"}}
-- {id: spin-0110, spice: 2, intimacy: 1, text: {hu: "Igyon, aki olvasott már bele más naplójába engedély nélkül!", en: "Drink if you have read someone's diary without permission!"}}
-- {id: spin-0111, spice: 2, intimacy: 1, text: {hu: "Igyon, aki egy családi döntésben másra hárította már a felelősséget!", en: "Drink if you have shifted the responsibility to someone else in a family decision!"}}
-- {id: spin-0112, spice: 3, intimacy: 1, text: {hu: "Igyon, aki nyitva maradt mikrofon mellett beszélt már ki valakit!", en: "Drink if you have talked about someone behind their back while a microphone was left on!"}}
-- {id: spin-0113, spice: 3, intimacy: 1, text: {hu: "Igyon, aki esküvőn mondott már olyan beszédet, amit azonnal visszaszívott volna!", en: "Drink if you have given a wedding speech you wanted to take back immediately!"}}
-- {id: spin-0114, spice: 3, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük pirulna el előbb egy merész vallomástól!", en: "{1} and {2}, say at the same time which of you would blush first at a bold confession!"}}
-- {id: spin-0115, spice: 3, intimacy: 1, text: {hu: "Igyon, aki családi összejövetelen lebukott már egy titkos alkalmi kapcsolatával!", en: "Drink if you have been caught out at a family gathering over a secret fling!"}}
-- {id: spin-0116, spice: 3, intimacy: 1, text: {hu: "Igyon, aki céges bulin véletlenül túl bizalmas becenéven szólította a főnökét!", en: "Drink if you have accidentally called your boss by an overly familiar nickname at a company party!"}}
-- {id: spin-0117, spice: 3, intimacy: 1, text: {hu: "Igyon, aki szállodában találkozott már kínos helyzetben egy ismerősével!", en: "Drink if you have run into an acquaintance in an awkward situation at a hotel!"}}
-- {id: spin-0118, spice: 3, intimacy: 1, text: {hu: "{1} fejezze be {2:dat}: A legkínosabb felnőtt vallomásom az lenne, hogy …!", en: "{1}, finish this for {2}: The most embarrassing adult confession of mine would be that …."}}
-- {id: spin-0119, spice: 3, intimacy: 1, text: {hu: "Igyon, aki étteremben hallotta már vissza hangosan a saját bizalmas beszélgetését!", en: "Drink if you have heard your own private conversation repeated loudly in a restaurant!"}}
-- {id: spin-0120, spice: 3, intimacy: 1, text: {hu: "Igyon, aki közösségi oldalon véletlenül nyilvánossá tett már egy intimnek szánt bejegyzést!", en: "Drink if you have accidentally made an intimate post public on social media!"}}
-- {id: spin-0121, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki tapsoljon egyszer, mielőtt megszólal, amíg három kör el nem telik!", en: "Everyone claps once before speaking, for three rounds!"}}
-- {id: spin-0122, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki köszönje meg a neki adott bókot meghajlással, amíg három kör el nem telik!", en: "Everyone thanks someone for a compliment with a bow, for three rounds!"}}
-- {id: spin-0123, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki emelje fel a kezét, mielőtt kérdez, amíg három kör el nem telik!", en: "Everyone raises a hand before asking a question, for three rounds!"}}
-- {id: spin-0124, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki beszéljen suttogva, amíg három kör el nem telik!", en: "Everyone whispers, for three rounds!"}}
-- {id: spin-0125, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mosolyogva mondja ki az igent, amíg három kör el nem telik!", en: "Everyone says “yes” with a smile, for three rounds!"}}
-- {id: spin-0126, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki koppintson a térdére, mielőtt választ ad, amíg három kör el nem telik!", en: "Everyone taps their knee before answering, for three rounds!"}}
-- {id: spin-0127, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki szólítsa a mellette ülőt kapitánynak, amíg három kör el nem telik!", en: "Everyone calls the person next to them “captain”, for three rounds!"}}
-- {id: spin-0128, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mutasson hüvelykujjat, ha egyetért, amíg három kör el nem telik!", en: "Everyone shows a thumb when they agree, for three rounds!"}}
-- {id: spin-0129, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki bólogasson, amikor üdvözöl valakit, amíg három kör el nem telik!", en: "Everyone nods when greeting someone, for three rounds!"}}
-- {id: spin-0130, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki kezdje a kérdéseit azzal, hogy „áruld el”, amíg három kör el nem telik!", en: "Everyone starts their questions with “tell me”, for three rounds!"}}
-- {id: spin-0131, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki tartsa összekulcsolva a kezét, amíg három kör el nem telik!", en: "Everyone keeps their hands clasped, for three rounds!"}}
-- {id: spin-0132, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mondja énekelve a nemet, amíg három kör el nem telik!", en: "Everyone sings the word “no”, for three rounds!"}}
-- {id: spin-0133, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki forduljon a beszélő felé, amíg három kör el nem telik!", en: "Everyone turns toward whoever is speaking, for three rounds!"}}
-- {id: spin-0134, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki emelje fel mindkét szemöldökét, ha meglepődik, amíg három kör el nem telik!", en: "Everyone raises both eyebrows when surprised, for three rounds!"}}
-- {id: spin-0135, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki zárja a saját válaszát egy biccentéssel, amíg három kör el nem telik!", en: "Everyone ends their answer with a nod, for three rounds!"}}
-- {id: spin-0136, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki tegyen drámai szünetet a saját neve kimondása előtt, amíg három kör el nem telik!", en: "Everyone pauses dramatically before saying their own name, for three rounds!"}}
-- {id: spin-0137, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki üdvözölje királyi integetéssel az újonnan megszólalót, amíg három kör el nem telik!", en: "Everyone greets a newly speaking person with a royal wave, for three rounds!"}}
-- {id: spin-0138, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja színpadias hangon, hogy „micsoda”, ha meglepődik, amíg három kör el nem telik!", en: "Everyone says “what a thing” in a theatrical voice when surprised, for three rounds!"}}
-- {id: spin-0139, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki érintse meg az orrát, mielőtt nevetni kezd, amíg három kör el nem telik!", en: "Everyone touches their nose before laughing, for three rounds!"}}
-- {id: spin-0140, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja egy dicséretre, hogy „tudom”, amíg három kör el nem telik!", en: "Everyone says “I know” in reply to a compliment, for three rounds!"}}
-- {id: spin-0141, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki szólítsa a jobb oldali szomszédját sztárnak, amíg három kör el nem telik!", en: "Everyone calls their right-hand neighbour “star”, for three rounds!"}}
-- {id: spin-0142, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki emelje magasba az állát, amikor igent mond, amíg három kör el nem telik!", en: "Everyone lifts their chin when saying yes, for three rounds!"}}
-- {id: spin-0143, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki kísérje apró vállrándítással a kérdéseit, amíg három kör el nem telik!", en: "Everyone accompanies their questions with a tiny shrug, for three rounds!"}}
-- {id: spin-0144, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja a „bevallom” szót, mielőtt egy szokásáról beszél, amíg három kör el nem telik!", en: "Everyone says “I admit” before talking about one of their habits, for three rounds!"}}
-- {id: spin-0145, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki tegye a szívére a kezét, amikor bocsánatot kér, amíg három kör el nem telik!", en: "Everyone puts a hand on their heart when apologising, for three rounds!"}}
-- {id: spin-0146, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja a „nehéz döntés” kifejezést, mielőtt választ két lehetőség közül, amíg három kör el nem telik!", en: "Everyone says “tough decision” before choosing between two options, for three rounds!"}}
-- {id: spin-0147, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki sóhajtson egyet, amikor munkáról beszél, amíg három kör el nem telik!", en: "Everyone sighs when talking about work, for three rounds!"}}
-- {id: spin-0148, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki emelje fel egy ujját, amikor pénzről beszél, amíg három kör el nem telik!", en: "Everyone raises a finger when talking about money, for three rounds!"}}
-- {id: spin-0149, spice: 3, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja halkan, hogy „ez bizalmas”, mielőtt randiról beszél, amíg három kör el nem telik!", en: "Everyone says “this is confidential” quietly before talking about dating, for three rounds!"}}
-- {id: spin-0150, spice: 3, intimacy: 1, tags: [rule], text: {hu: "Mindenki takarja el egy pillanatra az arcát, amikor kínos történetet említ, amíg három kör el nem telik!", en: "Everyone covers their face for a moment when mentioning an embarrassing story, for three rounds!"}}
-- {id: spin-0151, spice: 0, intimacy: 0, text: {hu: "Igyon, aki már vezetett csapatot egy közös játékban!", en: "Drink if you have led a team in a shared game!"}}
-- {id: spin-0152, spice: 0, intimacy: 0, text: {hu: "{1} mutasson {2:dat} egy mozdulatot, amelyet ő utánozzon!", en: "{1}, show {2} a move for them to imitate."}}
-- {id: spin-0153, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret másoknak reggelit készíteni!", en: "Drink if you like making breakfast for others!"}}
-- {id: spin-0154, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy találós kérdést a napról!", en: "{1}, tell {2} a riddle about the day."}}
-- {id: spin-0155, spice: 0, intimacy: 0, text: {hu: "Igyon, aki társaságban inkább az árnyékban ül!", en: "Drink if you prefer sitting in the shade in company!"}}
-- {id: spin-0156, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mutasson egy választott hangszert!", en: "{1} and {2}, act out a chosen instrument at the same time!"}}
-- {id: spin-0157, spice: 0, intimacy: 0, text: {hu: "Igyon, aki már segített feldíszíteni egy termet!", en: "Drink if you have helped decorate a hall!"}}
-- {id: spin-0158, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2:dat} egy béka brekegését!", en: "{1}, imitate a frog croaking for {2}."}}
-- {id: spin-0159, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szívesen tanul új tánclépéseket!", en: "Drink if you like learning new dance steps!"}}
-- {id: spin-0160, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy kedves jókívánságot a következő hétre!", en: "{1}, give {2} a kind good wish for next week."}}
-- {id: spin-0161, spice: 0, intimacy: 0, text: {hu: "Igyon, aki járt már közös hajókiránduláson!", en: "Drink if you have been on a shared boat trip!"}}
-- {id: spin-0162, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre válasszon: palacsinta vagy gofri!", en: "{1} and {2}, choose at the same time: pancakes or waffles!"}}
-- {id: spin-0163, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szokott segíteni a vendégeknek teríteni!", en: "Drink if you usually help guests set the table!"}}
-- {id: spin-0164, spice: 0, intimacy: 0, text: {hu: "{1} mutassa meg {2:dat}, hogyan mozog egy szélmalom!", en: "{1}, show {2} how a windmill moves."}}
-- {id: spin-0165, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret közösen rejtvényt fejteni!", en: "Drink if you like solving puzzles together!"}}
-- {id: spin-0166, spice: 0, intimacy: 0, text: {hu: "{1} találjon ki {2:dat} egy vidám cirkuszi művésznevet!", en: "{1}, come up with a cheerful circus stage name for {2}."}}
-- {id: spin-0167, spice: 0, intimacy: 0, text: {hu: "Igyon, aki most csíkos ruhát visel!", en: "Drink if you are wearing something striped right now!"}}
-- {id: spin-0168, spice: 0, intimacy: 0, text: {hu: "{1} és {2} felváltva nevezzen meg négy virágot!", en: "{1} and {2}, take turns naming four flowers!"}}
-- {id: spin-0169, spice: 0, intimacy: 0, text: {hu: "Igyon, aki volt már közös múzeumlátogatáson!", en: "Drink if you have been on a shared museum visit!"}}
-- {id: spin-0170, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2:dat} egy ajtócsengő hangját!", en: "{1}, imitate a doorbell for {2}."}}
-- {id: spin-0171, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret másokkal közösen kenyeret sütni!", en: "Drink if you like baking bread with others!"}}
-- {id: spin-0172, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy bókot a választott ruhájáról!", en: "{1}, pay {2} a compliment on the outfit they chose."}}
-- {id: spin-0173, spice: 0, intimacy: 0, text: {hu: "Igyon, aki valaha szurkolt egy ismerősének versenyen!", en: "Drink if you have ever cheered on an acquaintance at a contest!"}}
-- {id: spin-0174, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mutassa meg, hogyan úszik egy hal!", en: "{1} and {2}, show at the same time how a fish swims!"}}
-- {id: spin-0175, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szereti a hosszú közös sétákat!", en: "Drink if you like long walks together!"}}
-- {id: spin-0176, spice: 0, intimacy: 0, text: {hu: "{1} mutassa meg {2:dat}, hogyan gurul egy labda!", en: "{1}, show {2} how a ball rolls."}}
-- {id: spin-0177, spice: 0, intimacy: 0, text: {hu: "Igyon, aki küldött már képeslapot nyaralásból!", en: "Drink if you have sent a postcard from holiday!"}}
-- {id: spin-0178, spice: 0, intimacy: 0, text: {hu: "{1} találjon ki {2:dat} egy mesebeli foglalkozást!", en: "{1}, come up with a fairy-tale job for {2}."}}
-- {id: spin-0179, spice: 0, intimacy: 0, text: {hu: "Igyon, aki részt vett már közös faültetésben!", en: "Drink if you have taken part in a group tree planting!"}}
-- {id: spin-0180, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mondjon egy zöldséget!", en: "{1} and {2}, name a vegetable at the same time!"}}
-- {id: spin-0181, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret közösen filmet választani!", en: "Drink if you like choosing a film together!"}}
-- {id: spin-0182, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2:dat} a szél hangját!", en: "{1}, imitate the sound of the wind for {2}."}}
-- {id: spin-0183, spice: 0, intimacy: 0, text: {hu: "Igyon, aki valaha készített közös ajándékot munkatársakkal!", en: "Drink if you have made a shared gift with colleagues!"}}
-- {id: spin-0184, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy bátorító mondatot egy verseny előtt!", en: "{1}, say an encouraging sentence to {2} before a contest."}}
-- {id: spin-0185, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szívesen szervez közös uzsonnát!", en: "Drink if you would happily organise a shared snack time!"}}
-- {id: spin-0186, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre válasszon: erdő vagy rét!", en: "{1} and {2}, choose at the same time: forest or meadow!"}}
-- {id: spin-0187, spice: 0, intimacy: 0, text: {hu: "Igyon, aki játszott már tollaslabdát barátokkal!", en: "Drink if you have played badminton with friends!"}}
-- {id: spin-0188, spice: 0, intimacy: 0, text: {hu: "{1} rajzoljon a levegőbe egy csillagot, {2} pedig találja ki!", en: "{1}, draw a star in the air and let {2} guess it."}}
-- {id: spin-0189, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret együtt kézműveskedni másokkal!", en: "Drink if you like crafting together with others!"}}
-- {id: spin-0190, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy kedves köszönetet a közös játékért!", en: "{1}, say a kind thank-you to {2} for the shared game."}}
-- {id: spin-0191, spice: 0, intimacy: 0, text: {hu: "Igyon, aki már együtt készített jelmezt valakivel!", en: "Drink if you have made a costume together with someone!"}}
-- {id: spin-0192, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mutasson egy vidám arckifejezést!", en: "{1} and {2}, show a happy face at the same time!"}}
-- {id: spin-0193, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret társaságban naplementét nézni!", en: "Drink if you like watching the sunset in company!"}}
-- {id: spin-0194, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2:dat} egy bagoly hangját!", en: "{1}, imitate an owl for {2}."}}
-- {id: spin-0195, spice: 0, intimacy: 0, text: {hu: "Igyon, aki már közösen állított össze zenelistát!", en: "Drink if you have put together a playlist together!"}}
-- {id: spin-0196, spice: 0, intimacy: 0, text: {hu: "{1} találjon ki {2:dat} egy pékségnevet!", en: "{1}, come up with a bakery name for {2}."}}
-- {id: spin-0197, spice: 0, intimacy: 0, text: {hu: "Igyon, aki segített már valakinek összerakni egy bútort!", en: "Drink if you have helped someone assemble furniture!"}}
-- {id: spin-0198, spice: 0, intimacy: 0, text: {hu: "{1} és {2} felváltva nevezzen meg négy folyóvizet!", en: "{1} and {2}, take turns naming four rivers!"}}
-- {id: spin-0199, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szívesen ül a tábortűz körül másokkal!", en: "Drink if you like sitting around a campfire with others!"}}
-- {id: spin-0200, spice: 0, intimacy: 0, text: {hu: "{1} mutassa meg {2:dat}, hogyan nyílik ki egy virág!", en: "{1}, show {2} how a flower opens."}}
-- {id: spin-0201, spice: 0, intimacy: 0, text: {hu: "Igyon, aki valaha közösen készített fényképalbumot!", en: "Drink if you have made a photo album together!"}}
-- {id: spin-0202, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy kellemes hangulatot idéző szót!", en: "{1}, say a word to {2} that evokes a pleasant mood."}}
-- {id: spin-0203, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret másokkal együtt piacra járni!", en: "Drink if you like going to the market with others!"}}
-- {id: spin-0204, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre válasszon: tea vagy forró csokoládé!", en: "{1} and {2}, choose at the same time: tea or hot chocolate!"}}
-- {id: spin-0205, spice: 0, intimacy: 0, text: {hu: "Igyon, aki vett már részt közös könyvbeszélgetésen!", en: "Drink if you have taken part in a shared book discussion!"}}
-- {id: spin-0206, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2:dat} a ló patadobogását!", en: "{1}, imitate the hoofbeats of a horse for {2}."}}
-- {id: spin-0207, spice: 0, intimacy: 0, text: {hu: "Igyon, aki most hosszú ujjú felsőt visel!", en: "Drink if you are wearing a long-sleeved top right now!"}}
-- {id: spin-0208, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy rövid köszöntőt egy új otthonhoz!", en: "{1}, give {2} a short toast for a new home."}}
-- {id: spin-0209, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret közösen kirakózni!", en: "Drink if you like doing jigsaws together!"}}
-- {id: spin-0210, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mutassa meg, hogyan nyitna ki egy nehéz kaput!", en: "{1} and {2}, show at the same time how you would open a heavy gate!"}}
-- {id: spin-0211, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már hamis hangon kezdett énekelni mások előtt!", en: "Drink if you have started singing off-key in front of others!"}}
-- {id: spin-0212, spice: 1, intimacy: 1, text: {hu: "{1} mutasson {2:dat} egy túlzottan ünnepélyes kézcsókot a levegőbe!", en: "{1}, blow {2} an overly solemn kiss on the hand into the air."}}
-- {id: spin-0213, spice: 1, intimacy: 1, text: {hu: "Igyon, aki vacsoránál véletlenül felborított már egy széket!", en: "Drink if you have accidentally knocked over a chair at dinner!"}}
-- {id: spin-0214, spice: 1, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük választana feltűnőbb jelmezt!", en: "{1} and {2}, say at the same time which of you would pick the more eye-catching costume!"}}
-- {id: spin-0215, spice: 1, intimacy: 1, text: {hu: "Igyon, aki egy játék szabályait túl magabiztosan magyarázta el rosszul!", en: "Drink if you have explained the rules of a game wrongly with too much confidence!"}}
-- {id: spin-0216, spice: 1, intimacy: 1, text: {hu: "{1} mondjon {2:dat} egy bókot egy képzeletbeli koronáról!", en: "{1}, give {2} a compliment on an imaginary crown."}}
-- {id: spin-0217, spice: 1, intimacy: 1, text: {hu: "Igyon, aki egyszer rossz bejáratnál várta a társaságát!", en: "Drink if you once waited at the wrong entrance for your group!"}}
-- {id: spin-0218, spice: 1, intimacy: 1, text: {hu: "{1} utánozza {2:dat} egy lelkes árverező hangját!", en: "{1}, imitate an enthusiastic auctioneer for {2}."}}
-- {id: spin-0219, spice: 1, intimacy: 1, text: {hu: "Igyon, aki túl korán indult tapsolni egy műsorban!", en: "Drink if you started clapping too early at a show!"}}
-- {id: spin-0220, spice: 1, intimacy: 1, text: {hu: "{1} és {2} egyszerre mutassa meg a legfurcsább futómozdulatát!", en: "{1} and {2}, show your weirdest running move at the same time!"}}
-- {id: spin-0221, spice: 1, intimacy: 1, text: {hu: "Igyon, aki vendégként véletlenül összekeverte a sót és a cukrot!", en: "Drink if you have mixed up salt and sugar as a guest!"}}
-- {id: spin-0222, spice: 1, intimacy: 1, text: {hu: "{1} találjon ki {2:dat} egy mókás filmsztárnevet!", en: "{1}, come up with a funny film star name for {2}."}}
-- {id: spin-0223, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már túl sokáig integetett búcsúzáskor!", en: "Drink if you have waved goodbye for too long!"}}
-- {id: spin-0224, spice: 1, intimacy: 1, text: {hu: "{1} mondjon {2:dat} egy kedves, játékosan eltúlzott meghívást táncra!", en: "{1}, give {2} a kind, playfully exaggerated invitation to dance."}}
-- {id: spin-0225, spice: 1, intimacy: 1, text: {hu: "Igyon, aki kiránduláson rossz irányba vezette a csoportot!", en: "Drink if you have led the group the wrong way on a hike!"}}
-- {id: spin-0226, spice: 1, intimacy: 1, text: {hu: "{1} és {2} egyszerre mutassa meg, hogyan pózolna egy festményen!", en: "{1} and {2}, show at the same time how you would pose in a painting!"}}
-- {id: spin-0227, spice: 1, intimacy: 1, text: {hu: "Igyon, aki egy közös vacsorán rosszul ejtette ki az étel nevét!", en: "Drink if you mispronounced the name of a dish at a shared dinner!"}}
-- {id: spin-0228, spice: 1, intimacy: 1, text: {hu: "{1} utánozza {2:dat} egy izgatott vetélkedővezető hangját!", en: "{1}, imitate an excited quiz host for {2}."}}
-- {id: spin-0229, spice: 1, intimacy: 1, text: {hu: "Igyon, aki egyszer túl korán gratulált valakinek valamihez!", en: "Drink if you once congratulated someone on something too early!"}}
-- {id: spin-0230, spice: 1, intimacy: 1, text: {hu: "{1} mutasson {2:dat} egy mulatságosan merev tánclépést!", en: "{1}, show {2} a hilariously stiff dance step."}}
-- {id: spin-0231, spice: 1, intimacy: 1, text: {hu: "Igyon, aki felpróbált már egy furcsa kalapot mások kedvéért!", en: "Drink if you have tried on a funny hat for others!"}}
-- {id: spin-0232, spice: 1, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük készülődne tovább egy bulira!", en: "{1} and {2}, say at the same time which of you would spend longer getting ready for a party!"}}
-- {id: spin-0233, spice: 1, intimacy: 1, text: {hu: "Igyon, aki véletlenül félbeszakította már a saját meglepetésének előkészítését!", en: "Drink if you have accidentally interrupted preparing your own surprise!"}}
-- {id: spin-0234, spice: 1, intimacy: 1, text: {hu: "{1} mondjon {2:dat} egy egymondatos reklámot egy láthatatlan esernyőről!", en: "{1}, give {2} a one-sentence advert for an invisible umbrella."}}
-- {id: spin-0235, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már összekevert két hasonló csomagot ajándékozáskor!", en: "Drink if you have mixed up two similar parcels when giving gifts!"}}
-- {id: spin-0236, spice: 1, intimacy: 1, text: {hu: "{1} mutassa meg {2:dat}, hogyan fogadna egy váratlan díjat!", en: "{1}, show {2} how you would accept an unexpected award."}}
-- {id: spin-0237, spice: 1, intimacy: 1, text: {hu: "Igyon, aki mások előtt botlott már bele egy teljesen lapos felületbe!", en: "Drink if you have tripped over a perfectly flat surface in front of others!"}}
-- {id: spin-0238, spice: 1, intimacy: 1, text: {hu: "{1} és {2} egyszerre válasszon: szerenád vagy nyilvános szerelmes vers!", en: "{1} and {2}, choose at the same time: a serenade or a public love poem!"}}
-- {id: spin-0239, spice: 1, intimacy: 1, text: {hu: "Igyon, aki egy beszélgetésben rosszul emlékezett arra, honnan ismer valakit!", en: "Drink if you misremembered where you know someone from in a conversation!"}}
-- {id: spin-0240, spice: 1, intimacy: 1, text: {hu: "{1} találjon ki {2:dat} egy túlzó, de kedves lovagi címet!", en: "{1}, come up with an exaggerated but kind knightly title for {2}."}}
-- {id: spin-0241, spice: 2, intimacy: 1, text: {hu: "Igyon, aki már másnaposan mondott le egy találkozót!", en: "Drink if you have cancelled a meeting because of a hangover!"}}
-- {id: spin-0242, spice: 2, intimacy: 1, text: {hu: "Igyon, aki megbánta már, hogy visszament egy volt párjához!", en: "Drink if you have regretted going back to an ex!"}}
-- {id: spin-0243, spice: 2, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük költene hamarabb egy hirtelen ötletre!", en: "{1} and {2}, say at the same time which of you would spend faster on a sudden whim!"}}
-- {id: spin-0244, spice: 2, intimacy: 1, text: {hu: "Igyon, aki elhallgatta már, hogy nem engedhet meg magának egy közös programot!", en: "Drink if you have hidden that you cannot afford a shared activity!"}}
-- {id: spin-0245, spice: 2, intimacy: 1, text: {hu: "Igyon, aki munkahelyen vállalt már más helyett hibát a békesség kedvéért!", en: "Drink if you have taken the blame for someone else at work to keep the peace!"}}
-- {id: spin-0246, spice: 2, intimacy: 1, text: {hu: "Igyon, aki nyaraláson külön programot választott, hogy elkerülje egy barátját!", en: "Drink if you have picked a separate activity on holiday to avoid a friend!"}}
-- {id: spin-0247, spice: 2, intimacy: 1, text: {hu: "{1} fejezze be {2:dat}: Egy felnőtt döntés, amit nehezen hoztam meg, az volt, hogy …!", en: "{1}, finish this for {2}: One adult decision that was hard for me was that …."}}
-- {id: spin-0248, spice: 2, intimacy: 1, text: {hu: "Igyon, aki lakótárssal vitázott már egy váratlan vendég miatt!", en: "Drink if you have argued with a flatmate about an unexpected guest!"}}
-- {id: spin-0249, spice: 2, intimacy: 1, text: {hu: "Igyon, aki családi ünnepen visszatartott már egy bántó véleményt!", en: "Drink if you have held back a hurtful opinion at a family celebration!"}}
-- {id: spin-0250, spice: 2, intimacy: 1, text: {hu: "Igyon, aki törölt már saját bejegyzést, mert megbánta!", en: "Drink if you have deleted one of your own posts because you regretted it!"}}
-- {id: spin-0251, spice: 2, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük kérne hamarabb fizetésemelést!", en: "{1} and {2}, say at the same time which of you would ask for a pay rise sooner!"}}
-- {id: spin-0252, spice: 2, intimacy: 1, text: {hu: "Igyon, aki randin jött már rá, hogy nem volt őszinte a másikhoz!", en: "Drink if you realised on a date that you had not been honest with the other person!"}}
-- {id: spin-0253, spice: 2, intimacy: 1, text: {hu: "Igyon, aki egy régi barátságot csak megszokásból tartott fenn!", en: "Drink if you kept up an old friendship only out of habit!"}}
-- {id: spin-0254, spice: 2, intimacy: 1, text: {hu: "Igyon, aki vendégségben akaratlanul meghallott már egy komoly vitát!", en: "Drink if you have accidentally overheard a serious argument at a visit!"}}
-- {id: spin-0255, spice: 2, intimacy: 1, text: {hu: "{1} nevezzen meg {2:dat} egy feladatot, amelyet nehezen mer másra bízni!", en: "{1}, name a task to {2} that you find hard to hand over to someone else."}}
-- {id: spin-0256, spice: 2, intimacy: 1, text: {hu: "Igyon, aki aggódott már egy ártalmatlan tünet miatt a szükségesnél tovább!", en: "Drink if you have worried longer than necessary about a harmless symptom!"}}
-- {id: spin-0257, spice: 2, intimacy: 1, text: {hu: "Igyon, aki kihagyott már egy fontos határidőt tanulás közben!", en: "Drink if you have missed an important deadline while studying!"}}
-- {id: spin-0258, spice: 2, intimacy: 1, text: {hu: "Igyon, aki megbánta már, hogy nem állt ki valaki mellett!", en: "Drink if you have regretted not standing up for someone!"}}
-- {id: spin-0259, spice: 2, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük vallaná be hamarabb a tévedését!", en: "{1} and {2}, say at the same time which of you would admit a mistake sooner!"}}
-- {id: spin-0260, spice: 2, intimacy: 1, text: {hu: "Igyon, aki titokban remélte már, hogy elmarad egy meghívás!", en: "Drink if you have secretly hoped an invitation would be cancelled!"}}
-- {id: spin-0261, spice: 2, intimacy: 1, text: {hu: "Igyon, aki megnézte már, kivel tölti az idejét egy régi ismerőse a közösségi oldalon!", en: "Drink if you have checked who an old acquaintance spends time with on social media!"}}
-- {id: spin-0262, spice: 3, intimacy: 1, text: {hu: "Igyon, akinek képernyőmegosztás közben jelent meg egy intim társkereső profilja!", en: "Drink if an intimate dating profile of yours appeared during a screen share!"}}
-- {id: spin-0263, spice: 3, intimacy: 1, text: {hu: "Igyon, aki iskolai találkozón árult már el magáról egy túl merész felnőttkori történetet!", en: "Drink if you have told an overly bold adult story about yourself at a school reunion!"}}
-- {id: spin-0264, spice: 3, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük vállalna be előbb egy merész csókot!", en: "{1} and {2}, say at the same time which of you would dare a bold kiss first!"}}
-- {id: spin-0265, spice: 3, intimacy: 1, text: {hu: "Igyon, aki munkahelyi összejövetelen hallotta már vissza a saját pikáns történetét!", en: "Drink if you have heard your own spicy story repeated at a work gathering!"}}
-- {id: spin-0266, spice: 3, intimacy: 1, text: {hu: "Igyon, aki vonaton beszélt már túl hangosan egy titkos szerelmi kalandjáról!", en: "Drink if you have talked too loudly on a train about a secret romantic fling!"}}
-- {id: spin-0267, spice: 3, intimacy: 1, text: {hu: "Igyon, akinek vendégségben látták meg a táskájában az intim játékszerét!", en: "Drink if your intimate toy was spotted in your bag at someone's home!"}}
-- {id: spin-0268, spice: 3, intimacy: 1, text: {hu: "{1} fejezze be {2:dat}: A legmerészebb bók, amit elfogadnék, az lenne, hogy …!", en: "{1}, finish this for {2}: The boldest compliment I would accept would be that …."}}
-- {id: spin-0269, spice: 3, intimacy: 1, text: {hu: "Igyon, aki családi ünnepen szembesült már egy felnőttkori bulijáról szóló leleplezéssel!", en: "Drink if you have been confronted at a family celebration with a revelation about an adult party of yours!"}}
-- {id: spin-0270, spice: 3, intimacy: 1, text: {hu: "Igyon, aki koncerten véletlenül másvalakit ölelt át szenvedélyesen!", en: "Drink if you have accidentally hugged someone else passionately at a concert!"}}
-- {id: spin-0271, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mondja azt, hogy „rendben”, mielőtt elfogad egy feladatot, amíg három kör el nem telik!", en: "Everyone says “alright” before accepting a task, for three rounds!"}}
-- {id: spin-0272, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki érintse meg a vállát, mielőtt új játékost szólít meg, amíg három kör el nem telik!", en: "Everyone touches their shoulder before addressing a new player, for three rounds!"}}
-- {id: spin-0273, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki beszéljen lassan, amikor számot mond, amíg három kör el nem telik!", en: "Everyone speaks slowly when saying a number, for three rounds!"}}
-- {id: spin-0274, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki rajzoljon egy kört a levegőbe, amikor egyetért, amíg három kör el nem telik!", en: "Everyone draws a circle in the air when agreeing, for three rounds!"}}
-- {id: spin-0275, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mondjon „hurrá” szót, ha valaki sikeresen teljesít egy feladatot, amíg három kör el nem telik!", en: "Everyone says “hooray” when someone completes a task successfully, for three rounds!"}}
-- {id: spin-0276, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki tartsa a tenyerét felfelé, amikor kérdez, amíg három kör el nem telik!", en: "Everyone holds their palm up when asking a question, for three rounds!"}}
-- {id: spin-0277, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki szólítsa a bal oldali szomszédját bajnoknak, amíg három kör el nem telik!", en: "Everyone calls the neighbour on their left “champion”, for three rounds!"}}
-- {id: spin-0278, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki csukja be a szemét egy pillanatra, mielőtt dönt, amíg három kör el nem telik!", en: "Everyone closes their eyes for a moment before deciding, for three rounds!"}}
-- {id: spin-0279, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki tegye a kezét a térdére, amikor hallgatja a többieket, amíg három kör el nem telik!", en: "Everyone puts their hands on their knees when listening to the others, for three rounds!"}}
-- {id: spin-0280, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki kezdje a köszönetét azzal, hogy „nagyon”, amíg három kör el nem telik!", en: "Everyone starts their thank-you with “very”, for three rounds!"}}
-- {id: spin-0281, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mutasson felfelé egy ujjal, ha eszébe jut valami, amíg három kör el nem telik!", en: "Everyone points a finger up when something occurs to them, for three rounds!"}}
-- {id: spin-0282, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mondja mély hangon a „talán” szót, amíg három kör el nem telik!", en: "Everyone says “maybe” in a deep voice, for three rounds!"}}
-- {id: spin-0283, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki üljön egyenes háttal, amikor beszél, amíg három kör el nem telik!", en: "Everyone sits up straight when speaking, for three rounds!"}}
-- {id: spin-0284, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki érintse össze az ujjbegyeit, mielőtt választ ad, amíg három kör el nem telik!", en: "Everyone touches their fingertips together before answering, for three rounds!"}}
-- {id: spin-0285, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mondjon „szívesen” szót, amikor megköszönnek neki valamit, amíg három kör el nem telik!", en: "Everyone says “you are welcome” when thanked for something, for three rounds!"}}
-- {id: spin-0286, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja színpadiasan, hogy „nahát”, ha valaki meglepi, amíg három kör el nem telik!", en: "Everyone says “well, well” theatrically when someone surprises them, for three rounds!"}}
-- {id: spin-0287, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki hajtson fejet, amikor saját magáról mond valami dicsérőt, amíg három kör el nem telik!", en: "Everyone bows their head when saying something praising about themselves, for three rounds!"}}
-- {id: spin-0288, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki tegyen apró kézmozdulatot, mintha kalapot emelne, amikor köszön, amíg három kör el nem telik!", en: "Everyone makes a small gesture as if tipping a hat when greeting, for three rounds!"}}
-- {id: spin-0289, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki nyújtsa el a „bizony” szót, amikor megerősít valamit, amíg három kör el nem telik!", en: "Everyone stretches out the word “indeed” when confirming something, for three rounds!"}}
-- {id: spin-0290, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki mutasson szívet a kezével, amikor kedveset mond, amíg három kör el nem telik!", en: "Everyone makes a heart with their hands when saying something kind, for three rounds!"}}
-- {id: spin-0291, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki szólítsa a vele szemben ülőt hírességnek, amíg három kör el nem telik!", en: "Everyone calls the person opposite them “celebrity”, for three rounds!"}}
-- {id: spin-0292, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki emelje fel a vállát, amikor nem tudja a választ, amíg három kör el nem telik!", en: "Everyone shrugs when they do not know the answer, for three rounds!"}}
-- {id: spin-0293, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja ünnepélyes hangon a „megérkeztem” szót, ha visszaül a helyére, amíg három kör el nem telik!", en: "Everyone says “I have arrived” in a solemn voice when sitting back down, for three rounds!"}}
-- {id: spin-0294, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja, hogy „őszintén”, mielőtt véleményt mond egy szokásról, amíg három kör el nem telik!", en: "Everyone says “honestly” before giving an opinion about a habit, for three rounds!"}}
-- {id: spin-0295, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki kulcsolja össze a kezét, amikor döntésről beszél, amíg három kör el nem telik!", en: "Everyone clasps their hands when talking about a decision, for three rounds!"}}
-- {id: spin-0296, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja, hogy „előfordul”, ha egy hibáról mesél, amíg három kör el nem telik!", en: "Everyone says “it happens” when telling about a mistake, for three rounds!"}}
-- {id: spin-0297, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki érintse meg az állát, amikor tanácsot ad, amíg három kör el nem telik!", en: "Everyone touches their chin when giving advice, for three rounds!"}}
-- {id: spin-0298, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja lassan a „holnap” szót, amikor halogatásról beszél, amíg három kör el nem telik!", en: "Everyone says “tomorrow” slowly when talking about procrastination, for three rounds!"}}
-- {id: spin-0299, spice: 3, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja, hogy „merész”, amikor csókról hall, amíg három kör el nem telik!", en: "Everyone says “bold” when hearing about a kiss, for three rounds!"}}
-- {id: spin-0300, spice: 3, intimacy: 1, tags: [rule], text: {hu: "Mindenki legyezze meg magát a kezével, amikor pikáns vallomás hangzik el, amíg három kör el nem telik!", en: "Everyone fans themselves with a hand when a spicy confession is made, for three rounds!"}}
+- {id: spin-0003, spice: 0, intimacy: 0, text: {hu: "Igyon, aki egyszer rossz vonatra szállt!", en: "Drink if you once got on the wrong train!"}}
+- {id: spin-0004, spice: 0, intimacy: 0, text: {hu: "{1} adjon {2:dat} időjáráshoz illő becenevet!", en: "{1}, give {2} a nickname that suits the weather."}}
+- {id: spin-0005, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szokott a növényeihez beszélni!", en: "Drink if you talk to your plants!"}}
+- {id: spin-0006, spice: 0, intimacy: 0, text: {hu: "{1} és {2} párbajozzon kő-papír-ollóban!", en: "{1} and {2}, duel at rock-paper-scissors!"}}
+- {id: spin-0007, spice: 0, intimacy: 0, text: {hu: "Igyon, aki már szervezett meglepetéspartit!", en: "Drink if you have organised a surprise party!"}}
+- {id: spin-0008, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2} előtt egy béka hangját!", en: "{1}, imitate a frog in front of {2}."}}
+- {id: spin-0009, spice: 0, intimacy: 0, text: {hu: "Igyon, aki három ébresztőnél többet állít be reggelre!", en: "Drink if you set more than three alarms for the morning!"}}
+- {id: spin-0010, spice: 0, intimacy: 0, text: {hu: "{1} adjon el {2:dat} egy kiskanalat, mintha tévéshopban lenne!", en: "{1}, sell {2} a teaspoon as if on a shopping channel."}}
+- {id: spin-0011, spice: 0, intimacy: 0, text: {hu: "Igyon, aki vissza szokta nézni, tényleg bezárta-e az ajtót!", en: "Drink if you go back to check that you really locked the door!"}}
+- {id: spin-0012, spice: 0, intimacy: 0, text: {hu: "{1} tapsoljon egy ritmust, és {2} ismételje meg!", en: "{1}, clap a rhythm and have {2} repeat it."}}
+- {id: spin-0013, spice: 0, intimacy: 0, text: {hu: "Igyon, aki még soha nem nyert semmit sorsoláson!", en: "Drink if you have never won anything in a raffle!"}}
+- {id: spin-0014, spice: 0, intimacy: 0, text: {hu: "{1} mutassa el {2:dat} a palacsintafordítást!", en: "{1}, mime flipping a pancake for {2}."}}
+- {id: spin-0015, spice: 0, intimacy: 0, text: {hu: "Igyon, akinek most 20 százalék alatt van a telefonja!", en: "Drink if your phone battery is below 20 percent right now!"}}
+- {id: spin-0016, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy kedves üdvözlést királyi stílusban!", en: "{1}, give {2} a kind royal greeting."}}
+- {id: spin-0017, spice: 0, intimacy: 0, text: {hu: "Igyon, aki adott már tovább kapott ajándékot!", en: "Drink if you have ever regifted a present!"}}
+- {id: spin-0018, spice: 0, intimacy: 0, text: {hu: "{1} és {2} mutasson egyszerre egy számot: ha egyezik, mindketten osztanak egy kortyot!", en: "{1} and {2}, show a number at once: if they match, you both hand out a sip!"}}
+- {id: spin-0019, spice: 0, intimacy: 0, text: {hu: "Igyon, aki egy sorozatot egyetlen hétvége alatt végignézett!", en: "Drink if you have binged a whole series in one weekend!"}}
+- {id: spin-0020, spice: 0, intimacy: 0, text: {hu: "{1} találjon ki {2:dat} egy hajónevet!", en: "{1}, come up with a ship name for {2}."}}
+- {id: spin-0021, spice: 0, intimacy: 0, text: {hu: "Igyon, aki bocsánatot kért már egy széktől vagy asztaltól, amikor nekiment!", en: "Drink if you have ever said sorry to a chair or table after bumping into it!"}}
+- {id: spin-0022, spice: 0, intimacy: 0, text: {hu: "{1} súgjon {2:dat} egy állatnevet, amit a másik elmutogat a körnek!", en: "{1}, whisper an animal to {2}, who then acts it out for the group."}}
+- {id: spin-0023, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szeret társasjátékban szabályt magyarázni!", en: "Drink if you like explaining the rules of board games!"}}
+- {id: spin-0024, spice: 0, intimacy: 0, text: {hu: "{1} magyarázza el {2:dat} a mai időjárást tévés meteorológusként!", en: "{1}, give {2} today's weather forecast like a TV presenter."}}
+- {id: spin-0025, spice: 0, intimacy: 0, text: {hu: "Igyon, akinek a zsebében vagy táskájában most van egy régi blokk!", en: "Drink if there is an old receipt in your pocket or bag right now!"}}
+- {id: spin-0026, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mutasson egy választott tánclépést!", en: "{1} and {2}, show a dance step of your choice at the same time!"}}
+- {id: spin-0027, spice: 0, intimacy: 0, text: {hu: "Igyon, aki evett már reggelire hideg pizzát!", en: "Drink if you have had cold pizza for breakfast!"}}
+- {id: spin-0028, spice: 0, intimacy: 0, text: {hu: "{1} mutassa meg {2:dat}, hogyan jár egy pingvin a jégen!", en: "{1}, show {2} how a penguin walks on ice."}}
+- {id: spin-0029, spice: 0, intimacy: 0, text: {hu: "Igyon, aki GPS-szel is el tud tévedni!", en: "Drink if you can get lost even with satnav!"}}
+- {id: spin-0030, spice: 0, intimacy: 0, text: {hu: "{1} tegye fel {2:dat} a kérdést: Ha állat lennél, melyik lennél, és miért?", en: "{1}, ask {2}: If you were an animal, which would you be and why?"}}
+- {id: spin-0031, spice: 0, intimacy: 0, text: {hu: "Igyon, aki valaha énekelt kórusban!", en: "Drink if you have ever sung in a choir!"}}
+- {id: spin-0032, spice: 0, intimacy: 0, text: {hu: "{1} mutasson {2:dat} egy szoborszerű pózt!", en: "{1}, strike a statue-like pose for {2}."}}
+- {id: spin-0033, spice: 0, intimacy: 0, text: {hu: "Igyon, aki a neten olyat rendelt, ami egészen máshogy nézett ki élőben!", en: "Drink if something you ordered online looked nothing like that in real life!"}}
+- {id: spin-0034, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy bókot a mai öltözékéről!", en: "{1}, compliment {2} on today's outfit."}}
+- {id: spin-0035, spice: 0, intimacy: 0, text: {hu: "Igyon, aki most zoknit visel, aminek nincs meg a párja!", en: "Drink if you are wearing odd socks right now!"}}
+- {id: spin-0036, spice: 0, intimacy: 0, text: {hu: "{1} és {2} tartson egymás tekintetét, amíg valaki el nem neveti magát!", en: "{1} and {2}, hold each other's gaze until one of you laughs!"}}
+- {id: spin-0037, spice: 0, intimacy: 0, text: {hu: "Igyon, akinek több mint száz olvasatlan üzenete vagy e-mailje van!", en: "Drink if you have over a hundred unread messages or emails!"}}
+- {id: spin-0038, spice: 0, intimacy: 0, text: {hu: "{1} mondja el {2:dat} a kedvenc nyelvtörőjét háromszor, gyorsan!", en: "{1}, say your favourite tongue twister to {2} three times fast."}}
+- {id: spin-0039, spice: 0, intimacy: 0, text: {hu: "Igyon, aki írt már teendőt a listájára csak azért, hogy rögtön kihúzhassa!", en: "Drink if you have added a task to your list just to cross it off!"}}
+- {id: spin-0040, spice: 0, intimacy: 0, text: {hu: "{1} találjon ki {2:dat} egy mesebeli foglalkozást!", en: "{1}, come up with a fairy-tale job for {2}."}}
+- {id: spin-0041, spice: 0, intimacy: 0, text: {hu: "Igyon, aki énekelt már a zuhany alatt képzelt közönségnek!", en: "Drink if you have sung in the shower to an imaginary audience!"}}
+- {id: spin-0042, spice: 0, intimacy: 0, text: {hu: "{1} mutassa el {2:dat}, hogyan próbál valaki kinyitni egy makacs befőttesüveget!", en: "{1}, mime for {2} someone struggling to open a stubborn jar."}}
+- {id: spin-0043, spice: 0, intimacy: 0, text: {hu: "Igyon, aki gyakorolt már tükör előtt egy beszélgetést!", en: "Drink if you have rehearsed a conversation in front of the mirror!"}}
+- {id: spin-0044, spice: 0, intimacy: 0, text: {hu: "{1} mondjon egy betűt, {2} pedig öt másodpercen belül egy ezzel kezdődő ételt!", en: "{1}, say a letter and have {2} name a food starting with it within five seconds."}}
+- {id: spin-0045, spice: 0, intimacy: 0, text: {hu: "Igyon, akinek a telefonján több mint ezer fotó van!", en: "Drink if you have more than a thousand photos on your phone!"}}
+- {id: spin-0046, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2} előtt egy mikrohullámú sütőt, egészen a csipogásig!", en: "{1}, imitate a microwave in front of {2}, right up to the beep."}}
+- {id: spin-0047, spice: 0, intimacy: 0, text: {hu: "Igyon, aki soha nem olvassa el a használati utasítást!", en: "Drink if you never read the instructions!"}}
+- {id: spin-0048, spice: 0, intimacy: 0, text: {hu: "{1} rajzoljon a levegőbe egy formát, amit {2} megnevez!", en: "{1}, draw a shape in the air for {2} to name."}}
+- {id: spin-0049, spice: 0, intimacy: 0, text: {hu: "Igyon, aki többször is feltette már a vízforralót, mert elfelejtette!", en: "Drink if you have boiled the kettle again because you forgot about it!"}}
+- {id: spin-0050, spice: 0, intimacy: 0, text: {hu: "{1} mondjon egy szót, {2} pedig vágja rá, mi jut róla eszébe!", en: "{1}, say a word and have {2} blurt out what it brings to mind!"}}
+- {id: spin-0051, spice: 0, intimacy: 0, text: {hu: "Igyon, aki játszott már iskolai színdarabban!", en: "Drink if you have acted in a school play!"}}
+- {id: spin-0052, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy jókívánságot tengeri kalózként!", en: "{1}, give {2} a good wish as a pirate."}}
+- {id: spin-0053, spice: 0, intimacy: 0, text: {hu: "Igyon, aki a hűtőt nyitogatja, pedig nem is éhes!", en: "Drink if you keep opening the fridge without being hungry!"}}
+- {id: spin-0054, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy mondatot úgy, mintha titkos ügynök lenne!", en: "{1}, say a sentence to {2} like a secret agent."}}
+- {id: spin-0055, spice: 0, intimacy: 0, text: {hu: "Igyon, akinek most fekete a felsője!", en: "Drink if you are wearing a black top right now!"}}
+- {id: spin-0056, spice: 0, intimacy: 0, text: {hu: "{1} mutasson {2:dat} egy lassított integetést!", en: "{1}, give {2} a slow-motion wave."}}
+- {id: spin-0057, spice: 0, intimacy: 0, text: {hu: "Igyon, aki jobban ismeri egy kedvenc film szövegét, mint a saját telefonszámát!", en: "Drink if you know the lines of a favourite film better than your own phone number!"}}
+- {id: spin-0058, spice: 0, intimacy: 0, text: {hu: "{1} és {2} mondjon felváltva olyan szót, amely az előző utolsó betűjével kezdődik, amíg valaki megakad!", en: "{1} and {2}, take turns saying words that start with the last letter of the previous one until someone gets stuck!"}}
+- {id: spin-0059, spice: 0, intimacy: 0, text: {hu: "Igyon, aki szerepel már idegenek nyaralási fotóján!", en: "Drink if you appear in strangers' holiday photos!"}}
+- {id: spin-0060, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mondjon egy számot egytől ötig: a nagyobb oszt egy kortyot!", en: "{1} and {2}, say a number from one to five at once: the higher one hands out a sip!"}}
+- {id: spin-0061, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már túl hangosan nevetett egy csendes helyen!", en: "Drink if you have laughed too loudly in a quiet place!"}}
+- {id: spin-0062, spice: 1, intimacy: 1, text: {hu: "{1} mutasson {2:dat} egy túlzottan ünnepélyes meghajlást!", en: "{1}, give {2} an overly solemn bow."}}
+- {id: spin-0063, spice: 1, intimacy: 1, text: {hu: "Igyon, aki tévedésből rossz ajtón kopogtatott!", en: "Drink if you have knocked on the wrong door by mistake!"}}
+- {id: spin-0064, spice: 1, intimacy: 1, text: {hu: "{1} tegye fel {2:dat} a kérdést: Melyik a legfurcsább ártatlan szokásod?", en: "{1}, ask {2}: What is your weirdest harmless habit?"}}
+- {id: spin-0065, spice: 1, intimacy: 1, text: {hu: "Igyon, aki odaégetett már ételt, miközben a telefonját nézte!", en: "Drink if you have burnt food while looking at your phone!"}}
+- {id: spin-0066, spice: 1, intimacy: 1, text: {hu: "{1} és {2} nézzen farkasszemet öt másodpercig!", en: "{1} and {2}, have a five-second staring contest!"}}
+- {id: spin-0067, spice: 1, intimacy: 1, text: {hu: "Igyon, aki szerepelt már kínos táncos videón!", en: "Drink if you have appeared in an embarrassing dance video!"}}
+- {id: spin-0068, spice: 1, intimacy: 1, text: {hu: "{1} találjon ki {2:dat} egy játékos birkózónevet!", en: "{1}, come up with a playful wrestler name for {2}."}}
+- {id: spin-0069, spice: 1, intimacy: 1, text: {hu: "Igyon, aki vendégként összetévesztette a kabátját máséval!", en: "Drink if you have mixed up your coat with someone else's as a guest!"}}
+- {id: spin-0070, spice: 1, intimacy: 1, text: {hu: "{1} utánozza {2} előtt egy álmos macska mozgását!", en: "{1}, imitate the movements of a sleepy cat in front of {2}."}}
+- {id: spin-0071, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már elaludt egy közös filmnézésen!", en: "Drink if you have fallen asleep during a shared film night!"}}
+- {id: spin-0072, spice: 1, intimacy: 1, text: {hu: "{1} mondjon {2:dat} bókot úgy, mint egy sportriporter!", en: "{1}, compliment {2} like a sports commentator."}}
+- {id: spin-0073, spice: 1, intimacy: 1, text: {hu: "Igyon, aki túl sokáig keresett egy rajta lévő szemüveget!", en: "Drink if you have searched for ages for glasses you were wearing!"}}
+- {id: spin-0074, spice: 1, intimacy: 1, text: {hu: "{1} fejezze be {2} előtt a mondatot: A legfurcsább kifogásom az volt, hogy …", en: "{1}, finish this sentence in front of {2}: The strangest excuse I ever gave was …"}}
+- {id: spin-0075, spice: 1, intimacy: 1, text: {hu: "Igyon, aki énekelt már hamisan mások előtt!", en: "Drink if you have sung off-key in front of others!"}}
+- {id: spin-0076, spice: 1, intimacy: 1, text: {hu: "{1} mutasson be {2:dat} egy eltúlzott kifutós vonulást!", en: "{1}, do an exaggerated catwalk for {2}."}}
+- {id: spin-0077, spice: 1, intimacy: 1, text: {hu: "Igyon, aki eltévesztette már egy ismerőse nevét bemutatkozáskor!", en: "Drink if you have got an acquaintance's name wrong while introducing them!"}}
+- {id: spin-0078, spice: 1, intimacy: 1, text: {hu: "{1} mondjon {2:dat} hétfő reggeli motivációs beszédet tíz másodpercben!", en: "{1}, give {2} a ten-second Monday-morning pep talk."}}
+- {id: spin-0079, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már megkóstolta a vendégeknek szánt desszertet tálalás előtt!", en: "Drink if you have tasted the guests' dessert before serving it!"}}
+- {id: spin-0080, spice: 1, intimacy: 1, text: {hu: "{1} ajánljon {2:dat} egy kitalált ételt az étlapról, pincérhangon!", en: "{1}, recommend {2} a made-up dish in a waiter's voice."}}
+- {id: spin-0081, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már félreértett egy integetést az utcán!", en: "Drink if you have misread a wave in the street!"}}
+- {id: spin-0082, spice: 1, intimacy: 1, text: {hu: "{1} adjon elő {2:dat} egy néma rajongói ovációt!", en: "{1}, give {2} a silent fan ovation."}}
+- {id: spin-0083, spice: 1, intimacy: 1, text: {hu: "Igyon, aki verseny közben túl korán ünnepelt!", en: "Drink if you have celebrated too early during a competition!"}}
+- {id: spin-0084, spice: 1, intimacy: 1, text: {hu: "{1} tegye fel {2:dat} a kérdést: Melyik dalra táncolnál gondolkodás nélkül?", en: "{1}, ask {2}: Which song would you dance to without thinking?"}}
+- {id: spin-0085, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már összekeverte egy ünnepség időpontját!", en: "Drink if you have mixed up the time of a celebration!"}}
+- {id: spin-0086, spice: 1, intimacy: 1, text: {hu: "{1} és {2} találjon ki közösen egy kézfogást!", en: "{1} and {2}, invent a handshake together!"}}
+- {id: spin-0087, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már fülig pirult egy bóktól!", en: "Drink if you have blushed to your ears at a compliment!"}}
+- {id: spin-0088, spice: 1, intimacy: 1, text: {hu: "{1} adjon át {2:dat} egy képzeletbeli díjat, és mondja meg, miért érdemli meg!", en: "{1}, present {2} with an imaginary award and say why they deserve it."}}
+- {id: spin-0089, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már túl sokat pakolt egy rövid útra!", en: "Drink if you have overpacked for a short trip!"}}
+- {id: spin-0090, spice: 1, intimacy: 1, text: {hu: "{1} mutassa meg {2:dat} a legdrámaibb meglepett arckifejezését!", en: "{1}, show {2} your most dramatic surprised face."}}
+- {id: spin-0091, spice: 2, intimacy: 1, text: {hu: "Igyon, aki dolgozott már másnaposan!", en: "Drink if you have worked with a hangover!"}}
+- {id: spin-0092, spice: 2, intimacy: 1, text: {hu: "Igyon, aki küldött már munkahelyi e-mailt rossz címzettnek!", en: "Drink if you have sent a work email to the wrong person!"}}
+- {id: spin-0093, spice: 2, intimacy: 1, text: {hu: "Igyon, aki írt már éjszaka az exének!", en: "Drink if you have texted your ex at night!"}}
+- {id: spin-0094, spice: 2, intimacy: 1, text: {hu: "Igyon, aki kitalált indokkal mondott le egy programot!", en: "Drink if you have cancelled plans with a made-up excuse!"}}
+- {id: spin-0095, spice: 2, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük költ könnyebben!", en: "{1} and {2}, say at the same time which of you spends money more easily!"}}
+- {id: spin-0096, spice: 2, intimacy: 1, text: {hu: "Igyon, aki kölcsönadott pénzt, amit nehéz volt visszakérnie!", en: "Drink if you have lent money that was hard to ask back!"}}
+- {id: spin-0097, spice: 2, intimacy: 1, text: {hu: "Igyon, aki már elolvasta más naplóját engedély nélkül!", en: "Drink if you have read someone's diary without permission!"}}
+- {id: spin-0098, spice: 2, intimacy: 1, text: {hu: "{1} mondja meg {2:dat} őszintén, melyik rossz szokása zavarja a legjobban a saját magában!", en: "{1}, tell {2} honestly which of your own bad habits annoys you most."}}
+- {id: spin-0099, spice: 2, intimacy: 1, text: {hu: "Igyon, aki eltitkolta egy barátja elől, hogy haragszik rá!", en: "Drink if you have hidden from a friend that you were angry with them!"}}
+- {id: spin-0100, spice: 2, intimacy: 1, text: {hu: "Igyon, aki törölt már egy bejegyzést, mert túl kevesen reagáltak rá!", en: "Drink if you have deleted a post because too few people reacted!"}}
+- {id: spin-0101, spice: 2, intimacy: 1, text: {hu: "{1} és {2} döntse el fél perc alatt, melyikük bírná tovább telefon nélkül!", en: "{1} and {2}, decide in half a minute who would last longer without a phone!"}}
+- {id: spin-0102, spice: 2, intimacy: 1, text: {hu: "Igyon, aki hagyta már, hogy más mosogasson el helyette, és úgy tett, mintha nem látná!", en: "Drink if you have let someone else do the washing up and pretended not to notice!"}}
+- {id: spin-0103, spice: 2, intimacy: 1, text: {hu: "Igyon, aki elmondta már a családjának, hogy jól megy a munka, pedig nem!", en: "Drink if you have told your family that work was fine when it was not!"}}
+- {id: spin-0104, spice: 2, intimacy: 1, text: {hu: "{1} tegye fel {2:dat} a kérdést: Mit halogatsz már több mint egy hónapja?", en: "{1}, ask {2}: What have you been putting off for over a month?"}}
+- {id: spin-0105, spice: 2, intimacy: 1, text: {hu: "Igyon, aki egy közös nyaraláson titokban alig várta, hogy hazaérjen!", en: "Drink if you secretly could not wait to get home from a group holiday!"}}
+- {id: spin-0106, spice: 2, intimacy: 1, text: {hu: "Igyon, aki keresett már betegségtünetet az interneten, és rögtön a legrosszabbra gondolt!", en: "Drink if you have looked up symptoms online and assumed the worst!"}}
+- {id: spin-0107, spice: 2, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük a nagyobb halogató!", en: "{1} and {2}, say at once which of you is the bigger procrastinator!"}}
+- {id: spin-0108, spice: 2, intimacy: 1, text: {hu: "Igyon, aki bejelentkezett már egy megbeszélésre úgy, hogy közben mást csinált!", en: "Drink if you have joined a meeting while doing something else!"}}
+- {id: spin-0109, spice: 2, intimacy: 1, text: {hu: "Igyon, aki nem merte visszaküldeni a hibás rendelést!", en: "Drink if you have not dared to send back a faulty order!"}}
+- {id: spin-0110, spice: 2, intimacy: 1, text: {hu: "{1} fejezze be {2} előtt a mondatot: Egy randin nekem azonnali kizáró ok, ha …", en: "{1}, finish this sentence in front of {2}: An instant deal-breaker on a date for me is when …"}}
+- {id: spin-0111, spice: 2, intimacy: 1, text: {hu: "Igyon, aki mondott már valami kínosat valakiről, aki a háta mögött állt!", en: "Drink if you have said something awkward about someone standing right behind you!"}}
+- {id: spin-0112, spice: 3, intimacy: 1, text: {hu: "Igyon, akinek nyitva maradt a mikrofonja, miközben kínosat mondott!", en: "Drink if your microphone was left on while you said something embarrassing!"}}
+- {id: spin-0113, spice: 3, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük pirulna el előbb egy erotikus jeleneten!", en: "{1} and {2}, say at the same time which of you would blush first at an erotic scene!"}}
+- {id: spin-0114, spice: 3, intimacy: 1, text: {hu: "Igyon, akinek intim üzenete véletlenül a családi csoportba került!", en: "Drink if an intimate message of yours ended up in the family group chat!"}}
+- {id: spin-0115, spice: 3, intimacy: 1, text: {hu: "Igyon, akinek képernyőmegosztás közben felugrott egy társkereső értesítés!", en: "Drink if a dating app notification popped up while you were sharing your screen!"}}
+- {id: spin-0116, spice: 3, intimacy: 1, text: {hu: "{1} tegye fel {2:dat} a kérdést: Mi a legkínosabb, amit valaha a telefonodon találtak?", en: "{1}, ask {2}: What is the most embarrassing thing anyone has found on your phone?"}}
+- {id: spin-0117, spice: 3, intimacy: 1, text: {hu: "Igyon, aki céges bulin véletlenül becézte a főnökét!", en: "Drink if you have accidentally called your boss by a pet name at a company party!"}}
+- {id: spin-0118, spice: 3, intimacy: 1, text: {hu: "Igyon, akinek egy esküvőn kihangosították a kínos megjegyzését!", en: "Drink if your embarrassing remark was broadcast over the speakers at a wedding!"}}
+- {id: spin-0119, spice: 3, intimacy: 1, text: {hu: "Igyon, akinek a szállodában más előtt került elő intim játékszer a táskájából!", en: "Drink if an intimate toy fell out of your bag in front of someone at a hotel!"}}
+- {id: spin-0120, spice: 3, intimacy: 1, text: {hu: "Igyon, aki csókolt már meg olyat, akiről azt hitte, másvalaki!", en: "Drink if you have kissed someone thinking they were somebody else!"}}
+- {id: spin-0121, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki tapsoljon egyet, mielőtt megszólal, amíg a szabály érvényes!", en: "Everyone claps once before speaking, while the rule is in effect!"}}
+- {id: spin-0122, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Aki kérdést tesz fel, előtte mondja azt, hogy elnézést, amíg a szabály érvényes!", en: "Anyone asking a question first says excuse me, while the rule is in effect!"}}
+- {id: spin-0123, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki emelje fel a kezét, mielőtt kérdez, amíg a szabály érvényes!", en: "Everyone raises a hand before asking a question, while the rule is in effect!"}}
+- {id: spin-0124, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki beszéljen suttogva, amikor ételt említ, amíg a szabály érvényes!", en: "Everyone whispers when mentioning food, while the rule is in effect!"}}
+- {id: spin-0125, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki bólogasson egyet, ha valaki a nevén szólítja, amíg a szabály érvényes!", en: "Everyone nods once when someone says their name, while the rule is in effect!"}}
+- {id: spin-0126, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mondja azt, hogy „hurrá”, amikor játékot említ, amíg a szabály érvényes!", en: "Everyone says “hooray” when mentioning a game, while the rule is in effect!"}}
+- {id: spin-0127, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki tegye a kezét a vállára, amikor nevet, amíg a szabály érvényes!", en: "Everyone puts a hand on their shoulder when laughing, while the rule is in effect!"}}
+- {id: spin-0128, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki szólítsa „kapitánynak” a bal oldali szomszédját, amíg a szabály érvényes!", en: "Everyone calls their left-hand neighbour “captain”, while the rule is in effect!"}}
+- {id: spin-0129, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki csettintsen egyet, ha egyetért valakivel, amíg a szabály érvényes!", en: "Everyone snaps their fingers once when they agree with someone, while the rule is in effect!"}}
+- {id: spin-0130, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mondja ki a saját nevét, mielőtt kortyol, amíg a szabály érvényes!", en: "Everyone says their own name before taking a sip, while the rule is in effect!"}}
+- {id: spin-0131, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki nézzen ki az ablakon, ha valaki az időjárást említi, amíg a szabály érvényes!", en: "Everyone looks at the window when someone mentions the weather, while the rule is in effect!"}}
+- {id: spin-0132, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki lassan mondja ki a számokat, amíg a szabály érvényes!", en: "Everyone says numbers slowly, while the rule is in effect!"}}
+- {id: spin-0133, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki csak a bal kezével nyúlhat a poharához, amíg a szabály érvényes!", en: "Everyone may only touch their glass with their left hand, while the rule is in effect!"}}
+- {id: spin-0134, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Senki sem mutathat ujjal senkire, amíg a szabály érvényes!", en: "No one may point a finger at anyone, while the rule is in effect!"}}
+- {id: spin-0135, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki kezdje a történeteit azzal, hogy „figyeljetek, igaz”, amíg a szabály érvényes!", en: "Everyone starts their stories with “listen, true story”, while the rule is in effect!"}}
+- {id: spin-0136, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki kacsintson egyet, amikor bókot kap, amíg a szabály érvényes!", en: "Everyone winks when they get a compliment, while the rule is in effect!"}}
+- {id: spin-0137, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki tegye a kezét a szívére, amikor bocsánatot kér, amíg a szabály érvényes!", en: "Everyone puts a hand on their heart when apologising, while the rule is in effect!"}}
+- {id: spin-0138, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja ki ünnepélyesen, hogy „vallom”, mielőtt bevall valamit, amíg a szabály érvényes!", en: "Everyone says “I avow” solemnly before confessing something, while the rule is in effect!"}}
+- {id: spin-0139, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Senki sem mondhatja ki, hogy igen, amíg a szabály érvényes!", en: "No one may say the word yes, while the rule is in effect!"}}
+- {id: spin-0140, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja azt, hogy „izgalmas”, ha meglepődik, amíg a szabály érvényes!", en: "Everyone says “exciting” when surprised, while the rule is in effect!"}}
+- {id: spin-0141, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki legyezze meg magát egyszer, amikor táncról beszél, amíg a szabály érvényes!", en: "Everyone fans themselves once when talking about dancing, while the rule is in effect!"}}
+- {id: spin-0142, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki beszéljen mély hangon, amikor hírességet említ, amíg a szabály érvényes!", en: "Everyone speaks in a deep voice when mentioning a celebrity, while the rule is in effect!"}}
+- {id: spin-0143, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Aki a telefonjához nyúl, kortyol egyet, amíg a szabály érvényes!", en: "Whoever touches their phone takes a sip, while the rule is in effect!"}}
+- {id: spin-0144, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja azt, hogy „őszintén”, mielőtt munkáról panaszkodik, amíg a szabály érvényes!", en: "Everyone says “honestly” before complaining about work, while the rule is in effect!"}}
+- {id: spin-0145, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki emelje fel mindkét kezét, amikor az exét említi, amíg a szabály érvényes!", en: "Everyone raises both hands when mentioning their ex, while the rule is in effect!"}}
+- {id: spin-0146, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Senki sem mondhatja ki a munka szót, amíg a szabály érvényes!", en: "No one may say the word work, while the rule is in effect!"}}
+- {id: spin-0147, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki kisujját eltartva igyon, amíg a szabály érvényes!", en: "Everyone drinks with their little finger sticking out, while the rule is in effect!"}}
+- {id: spin-0148, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki csak suttogva beszélhet a munkájáról, amíg a szabály érvényes!", en: "Everyone may only whisper when talking about their job, while the rule is in effect!"}}
+- {id: spin-0149, spice: 3, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja azt, hogy „forró téma”, ha csókról beszél, amíg a szabály érvényes!", en: "Everyone says “hot topic” when talking about a kiss, while the rule is in effect!"}}
+- {id: spin-0150, spice: 3, intimacy: 1, tags: [rule], text: {hu: "Mindenki takarja el egy pillanatra a szemét, ha kínos vallomást hall, amíg a szabály érvényes!", en: "Everyone covers their eyes for a moment when hearing an embarrassing confession, while the rule is in effect!"}}
+- {id: spin-0151, spice: 0, intimacy: 0, text: {hu: "Igyon, aki az utolsó pillanatban szokott csomagolni!", en: "Drink if you always pack at the last minute!"}}
+- {id: spin-0152, spice: 0, intimacy: 0, text: {hu: "{1} mutasson {2:dat} egy képzeletbeli koronázást!", en: "{1}, perform an imaginary coronation for {2}."}}
+- {id: spin-0153, spice: 0, intimacy: 0, text: {hu: "Igyon, aki integetett már vissza valakinek, aki nem is neki integetett!", en: "Drink if you have waved back at someone who was not waving at you!"}}
+- {id: spin-0154, spice: 0, intimacy: 0, text: {hu: "{1} és {2} állítsa össze közösen az este mottóját öt szóban!", en: "{1} and {2}, put together a five-word motto for tonight!"}}
+- {id: spin-0155, spice: 0, intimacy: 0, text: {hu: "Igyon, aki gyakran indul el otthonról, aztán visszafordul valamiért!", en: "Drink if you often leave home and turn back for something!"}}
+- {id: spin-0156, spice: 0, intimacy: 0, text: {hu: "{1} beszéljen {2:inst} három mondaton át úgy, mint egy robot!", en: "{1}, talk to {2} like a robot for three sentences."}}
+- {id: spin-0157, spice: 0, intimacy: 0, text: {hu: "Igyon, aki adott már ötcsillagos értékelést csak udvariasságból!", en: "Drink if you have given five stars just to be polite!"}}
+- {id: spin-0158, spice: 0, intimacy: 0, text: {hu: "{1} mutasson {2:dat} egy reggeli ébredést lassított felvételben!", en: "{1}, show {2} a slow-motion replay of waking up."}}
+- {id: spin-0159, spice: 0, intimacy: 0, text: {hu: "Igyon, aki a térképet a haladási irányba forgatja!", en: "Drink if you turn the map to face the way you are walking!"}}
+- {id: spin-0160, spice: 0, intimacy: 0, text: {hu: "{1} találjon ki {2:dat} egy virágbolthoz illő nevet!", en: "{1}, come up with a flower-shop name for {2}."}}
+- {id: spin-0161, spice: 0, intimacy: 0, text: {hu: "Igyon, aki elfelejtette már, mit akart, amikor belépett egy szobába!", en: "Drink if you have walked into a room and forgotten why!"}}
+- {id: spin-0162, spice: 0, intimacy: 0, text: {hu: "{1} magyarázza el {2:dat}, hogyan kell cipőfűzőt kötni, kézmozdulat nélkül!", en: "{1}, explain to {2} how to tie shoelaces without using your hands."}}
+- {id: spin-0163, spice: 0, intimacy: 0, text: {hu: "Igyon, aki az autóban teli torokból szokott énekelni!", en: "Drink if you sing at the top of your voice in the car!"}}
+- {id: spin-0164, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy kedves köszöntőt űrhajós stílusban!", en: "{1}, give {2} a kind greeting as an astronaut."}}
+- {id: spin-0165, spice: 0, intimacy: 0, text: {hu: "Igyon, aki megette már más félretett ételét a közös hűtőből!", en: "Drink if you have eaten someone else's saved food from a shared fridge!"}}
+- {id: spin-0166, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mutasson egy-egy állatot: ha ugyanaz, mindenki iszik!", en: "{1} and {2}, mime an animal at once: if it is the same one, everyone drinks!"}}
+- {id: spin-0167, spice: 0, intimacy: 0, text: {hu: "Igyon, akinek a székén vagy a fotelében most ruhakupac áll otthon!", en: "Drink if there is a pile of clothes on a chair at home right now!"}}
+- {id: spin-0168, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy nevetséges, de meggyőző érvet, miért jobb a hétfő a szombatnál!", en: "{1}, give {2} a silly but convincing reason why Monday beats Saturday."}}
+- {id: spin-0169, spice: 0, intimacy: 0, text: {hu: "Igyon, aki nyert már társasjátékban úgy, hogy egy kicsit csalt!", en: "Drink if you have won a board game by cheating a little!"}}
+- {id: spin-0170, spice: 0, intimacy: 0, text: {hu: "{1} mutassa el {2:dat}, hogyan megy be valaki egy túl erős szélben a boltba!", en: "{1}, mime for {2} someone walking into a shop against a howling wind."}}
+- {id: spin-0171, spice: 0, intimacy: 0, text: {hu: "Igyon, aki ananászt tesz a pizzára!", en: "Drink if you put pineapple on pizza!"}}
+- {id: spin-0172, spice: 0, intimacy: 0, text: {hu: "{1} mondja el {2:dat} egy perc alatt a kedvenc meséjét, a végét elrontva!", en: "{1}, tell {2} a favourite fairy tale in a minute and ruin the ending."}}
+- {id: spin-0173, spice: 0, intimacy: 0, text: {hu: "Igyon, aki mindig elsőként érkezik a megbeszélt helyre!", en: "Drink if you are always the first to arrive!"}}
+- {id: spin-0174, spice: 0, intimacy: 0, text: {hu: "{1} dúdoljon {2:dat} egy ismert dalt, amíg ki nem találja!", en: "{1}, hum a well-known song for {2} until they guess it."}}
+- {id: spin-0175, spice: 0, intimacy: 0, text: {hu: "Igyon, aki még őriz egy régi, nem működő telefont a fiókban!", en: "Drink if you still keep an old dead phone in a drawer!"}}
+- {id: spin-0176, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2} előtt egy dühös libát!", en: "{1}, imitate an angry goose in front of {2}."}}
+- {id: spin-0177, spice: 0, intimacy: 0, text: {hu: "Igyon, aki kapott már izomlázat attól, hogy egyszer elment edzeni!", en: "Drink if you got sore muscles from going to the gym just once!"}}
+- {id: spin-0178, spice: 0, intimacy: 0, text: {hu: "{1} és {2} mondja ki egyszerre a kedvenc pizzafeltétjét: ha egyezik, mindenki iszik!", en: "{1} and {2}, say your favourite pizza topping at once: if it matches, everyone drinks!"}}
+- {id: spin-0179, spice: 0, intimacy: 0, text: {hu: "Igyon, aki fotózza az ételt, mielőtt megenné!", en: "Drink if you photograph your food before eating it!"}}
+- {id: spin-0180, spice: 0, intimacy: 0, text: {hu: "{1} kérjen {2:inst} együtt autogramot egy képzelt hírességtől!", en: "{1}, ask an imaginary celebrity for an autograph together with {2}."}}
+- {id: spin-0181, spice: 0, intimacy: 0, text: {hu: "Igyon, aki már látott hullócsillagot!", en: "Drink if you have seen a shooting star!"}}
+- {id: spin-0182, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} pohárköszöntőt úgy, mintha a nagymamája lenne!", en: "{1}, give {2} a toast as if you were their grandma."}}
+- {id: spin-0183, spice: 0, intimacy: 0, text: {hu: "Igyon, aki alva ment már túl a megállóján!", en: "Drink if you have slept past your stop!"}}
+- {id: spin-0184, spice: 0, intimacy: 0, text: {hu: "{1} írja le {2:dat} egy jelenlévő tárgyat három szóval, hátha kitalálja!", en: "{1}, describe an object in the room to {2} in three words and see if they guess it."}}
+- {id: spin-0185, spice: 0, intimacy: 0, text: {hu: "Igyon, aki most az ablakhoz ül a legközelebb!", en: "Drink if you are sitting closest to the window!"}}
+- {id: spin-0186, spice: 0, intimacy: 0, text: {hu: "{1} nevezzen meg {2:dat} három dolgot, ami nem fér be egy hátizsákba!", en: "{1}, name three things to {2} that would not fit in a backpack."}}
+- {id: spin-0187, spice: 0, intimacy: 0, text: {hu: "Igyon, aki küldött már hangüzenetet, ami két percnél hosszabb volt!", en: "Drink if you have sent a voice message over two minutes long!"}}
+- {id: spin-0188, spice: 0, intimacy: 0, text: {hu: "{1} és {2} számoljon felváltva húszig, de a hetesek helyett tapsoljon!", en: "{1} and {2}, count to twenty in turns, clapping instead of saying sevens!"}}
+- {id: spin-0189, spice: 0, intimacy: 0, text: {hu: "Igyon, aki egy idegen nyelven csak bólogatott, pedig semmit sem értett!", en: "Drink if you have just nodded along in a foreign language without understanding a word!"}}
+- {id: spin-0190, spice: 0, intimacy: 0, text: {hu: "{1} mutassa meg {2:dat} a leglassabb robotmozdulatát!", en: "{1}, show {2} your slowest robot move."}}
+- {id: spin-0191, spice: 0, intimacy: 0, text: {hu: "Igyon, aki a saját nevére keresett már rá az interneten!", en: "Drink if you have searched for your own name online!"}}
+- {id: spin-0192, spice: 0, intimacy: 0, text: {hu: "{1} találjon ki {2:dat} egy kalandos könyvcímet!", en: "{1}, come up with an adventurous book title for {2}."}}
+- {id: spin-0193, spice: 0, intimacy: 0, text: {hu: "Igyon, aki vett már valamit, mert akciós volt, és még sosem használta!", en: "Drink if you have bought something on sale and never used it!"}}
+- {id: spin-0194, spice: 0, intimacy: 0, text: {hu: "{1} mondjon {2:dat} egy feltalált magyarázatot arra, miért kék az ég!", en: "{1}, give {2} a made-up explanation of why the sky is blue."}}
+- {id: spin-0195, spice: 0, intimacy: 0, text: {hu: "Igyon, aki a repülőn vagy buszon azonnal elalszik!", en: "Drink if you fall asleep at once on a plane or bus!"}}
+- {id: spin-0196, spice: 0, intimacy: 0, text: {hu: "{1} utánozza {2} előtt egy szúnyogot, amely éjjel a fül körül köröz!", en: "{1}, imitate a mosquito circling an ear at night in front of {2}."}}
+- {id: spin-0197, spice: 0, intimacy: 0, text: {hu: "Igyon, aki puskázott már az iskolában!", en: "Drink if you have ever cheated on a school test!"}}
+- {id: spin-0198, spice: 0, intimacy: 0, text: {hu: "{1} és {2} egyszerre mutassa meg, milyen arcot vág, ha citromba harap!", en: "{1} and {2}, show at once the face you make biting into a lemon!"}}
+- {id: spin-0199, spice: 0, intimacy: 0, text: {hu: "Igyon, aki most mezítláb vagy zokniban van!", en: "Drink if you are barefoot or in your socks right now!"}}
+- {id: spin-0200, spice: 0, intimacy: 0, text: {hu: "{1} adjon {2:dat} egy bókot úgy, hogy egy betűt sem mond ki, csak mutogat!", en: "{1}, compliment {2} without saying a word, gestures only."}}
+- {id: spin-0201, spice: 0, intimacy: 0, text: {hu: "Igyon, aki belekóstolt már a süteménytésztába sütés előtt!", en: "Drink if you have tasted cake batter before baking it!"}}
+- {id: spin-0202, spice: 0, intimacy: 0, text: {hu: "{1} rajzoljon ujjal egy betűt {2:dat} a hátára, aztán várja meg, hogy kitalálja!", en: "{1}, trace a letter on {2}'s back with a finger and wait for the guess."}}
+- {id: spin-0203, spice: 0, intimacy: 0, text: {hu: "Igyon, aki a sorban mindig a leglassabbat választja!", en: "Drink if you always pick the slowest queue!"}}
+- {id: spin-0204, spice: 0, intimacy: 0, text: {hu: "{1} adjon {2:dat} tíz másodpercet, hogy találjon valami sárgát a szobában!", en: "{1}, give {2} ten seconds to find something yellow in the room."}}
+- {id: spin-0205, spice: 0, intimacy: 0, text: {hu: "Igyon, aki fejben már megnyert egy vitát a zuhany alatt!", en: "Drink if you have won an argument in your head in the shower!"}}
+- {id: spin-0206, spice: 0, intimacy: 0, text: {hu: "{1} énekeljen {2:dat} egy sort arról, amit éppen lát!", en: "{1}, sing {2} one line about whatever you can see."}}
+- {id: spin-0207, spice: 0, intimacy: 0, text: {hu: "Igyon, aki most színes zoknit visel!", en: "Drink if you are wearing colourful socks right now!"}}
+- {id: spin-0208, spice: 0, intimacy: 0, text: {hu: "{1} és {2} koccintson úgy, mintha egy középkori lakomán lennének!", en: "{1} and {2}, clink glasses as if at a medieval banquet!"}}
+- {id: spin-0209, spice: 0, intimacy: 0, text: {hu: "Igyon, aki kölcsönkért könyvet még mindig nem adott vissza!", en: "Drink if you still have not returned a borrowed book!"}}
+- {id: spin-0210, spice: 0, intimacy: 0, text: {hu: "{1} mutassa be {2:dat}, hogyan viselkedik egy macska, amikor nem hívják!", en: "{1}, show {2} how a cat behaves when nobody calls it."}}
+- {id: spin-0211, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már túl hangosan énekelt fülhallgatóval!", en: "Drink if you have sung too loudly with headphones on!"}}
+- {id: spin-0212, spice: 1, intimacy: 1, text: {hu: "{1} találja ki, mi {2} titkos tehetsége, és indokolja meg egy mondatban!", en: "{1}, guess what {2}’s secret talent is and justify it in one sentence."}}
+- {id: spin-0213, spice: 1, intimacy: 1, text: {hu: "Igyon, aki percekig tolt egy ajtót, amit húzni kellett volna!", en: "Drink if you have kept pushing a door that needed pulling!"}}
+- {id: spin-0214, spice: 1, intimacy: 1, text: {hu: "{1} és {2} meséljen el közösen egy kitalált nyaralást, mondatonként váltva!", en: "{1} and {2}, tell the story of a made-up holiday together, one sentence each!"}}
+- {id: spin-0215, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már rossz ütemre tapsolt egy előadáson!", en: "Drink if you have clapped off the beat at a performance!"}}
+- {id: spin-0216, spice: 1, intimacy: 1, text: {hu: "{1} tegye fel {2:dat} a kérdést: Melyik dal a titkos kedvenced?", en: "{1}, ask {2}: Which song is your secret favourite?"}}
+- {id: spin-0217, spice: 1, intimacy: 1, text: {hu: "Igyon, aki vendégségben a más poharából ivott!", en: "Drink if you have drunk from someone else's glass as a guest!"}}
+- {id: spin-0218, spice: 1, intimacy: 1, text: {hu: "{1} közvetítse élőben, ahogy {2} iszik egy kortyot!", en: "{1}, give a live commentary while {2} takes a sip."}}
+- {id: spin-0219, spice: 1, intimacy: 1, text: {hu: "Igyon, aki írt már üzenetet valakiről, és pont neki küldte el!", en: "Drink if you have written a message about someone and sent it straight to them!"}}
+- {id: spin-0220, spice: 1, intimacy: 1, text: {hu: "{1} mondjon {2:dat} egy bókot operai hangon!", en: "{1}, compliment {2} in an opera voice."}}
+- {id: spin-0221, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már elnézte egy jelmezes buli öltözködési szabályát!", en: "Drink if you have got the dress code of a costume party wrong!"}}
+- {id: spin-0222, spice: 1, intimacy: 1, text: {hu: "{1} mutassa be {2:dat} magát úgy, mint egy bokszmeccs bemondója!", en: "{1}, introduce yourself to {2} like a boxing announcer."}}
+- {id: spin-0223, spice: 1, intimacy: 1, text: {hu: "Igyon, aki idegen nyelven rossz szót használt rendeléskor!", en: "Drink if you have used the wrong word when ordering in a foreign language!"}}
+- {id: spin-0224, spice: 1, intimacy: 1, text: {hu: "{1} fejezze be {2} előtt a mondatot: A legmulatságosabb rossz szokásom az, hogy …", en: "{1}, finish this sentence in front of {2}: My funniest bad habit is …"}}
+- {id: spin-0225, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már túl korán állt fel leszállni a buszról!", en: "Drink if you have stood up to get off the bus much too early!"}}
+- {id: spin-0226, spice: 1, intimacy: 1, text: {hu: "{1} és {2} párbajozzon néma, eltúlzott szemöldökmozdulatokkal!", en: "{1} and {2}, duel with silent, exaggerated eyebrow moves!"}}
+- {id: spin-0227, spice: 1, intimacy: 1, text: {hu: "Igyon, aki lenémítva magyarázott hosszan egy online hívásban!", en: "Drink if you have given a long explanation on an online call while muted!"}}
+- {id: spin-0228, spice: 1, intimacy: 1, text: {hu: "{1} mondja el {2:dat} a mai napját úgy, mintha filmelőzetes lenne!", en: "{1}, tell {2} about your day as if it were a film trailer."}}
+- {id: spin-0229, spice: 1, intimacy: 1, text: {hu: "Igyon, aki családi játékban túl komolyan vette a versenyt!", en: "Drink if you have taken a family game far too seriously!"}}
+- {id: spin-0230, spice: 1, intimacy: 1, text: {hu: "{1} mondja el {2:dat}, mit mondana a hűtőszekrénye, ha beszélni tudna!", en: "{1}, tell {2} what your fridge would say if it could talk."}}
+- {id: spin-0231, spice: 1, intimacy: 1, text: {hu: "Igyon, aki megköszönt már egy ajándékot annak, aki nem is tőle kapta!", en: "Drink if you have thanked the wrong person for a present!"}}
+- {id: spin-0232, spice: 1, intimacy: 1, text: {hu: "{1} mutassa meg {2:dat} azt a táncmozdulatot, amit csak egyedül mer!", en: "{1}, show {2} the dance move you only dare to do alone."}}
+- {id: spin-0233, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már visszaköszönt egy automata hangnak!", en: "Drink if you have said hello back to an automated voice!"}}
+- {id: spin-0234, spice: 1, intimacy: 1, text: {hu: "{1} és {2} egyszerre mutassa meg, hogyan ünnepel, ha megtalálja a kulcsát!", en: "{1} and {2}, show at once how you celebrate finding your keys!"}}
+- {id: spin-0235, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már véletlenül összekeverte a sót a cukorral közös főzéskor!", en: "Drink if you have mixed up salt and sugar while cooking together!"}}
+- {id: spin-0236, spice: 1, intimacy: 1, text: {hu: "{1} mondjon {2:dat} egy játékos bókot a nevetéséről!", en: "{1}, pay {2} a playful compliment about their laugh."}}
+- {id: spin-0237, spice: 1, intimacy: 1, text: {hu: "Igyon, aki túl lelkesen indult el rossz irányba egy csoport előtt!", en: "Drink if you have set off far too eagerly in the wrong direction in front of a group!"}}
+- {id: spin-0238, spice: 1, intimacy: 1, text: {hu: "{1} reklámozza {2:dat} a legközelebbi tárgyat húsz másodpercben!", en: "{1}, pitch the nearest object to {2} in twenty seconds."}}
+- {id: spin-0239, spice: 1, intimacy: 1, text: {hu: "Igyon, aki már félreértett egy ártatlan flörtöt!", en: "Drink if you have misread an innocent flirt!"}}
+- {id: spin-0240, spice: 1, intimacy: 1, text: {hu: "{1} és {2} adja elő, hogyan viselkedik a győztes és a vesztes egy társasjáték végén!", en: "{1} and {2}, act out the winner and the loser at the end of a board game!"}}
+- {id: spin-0241, spice: 2, intimacy: 1, text: {hu: "Igyon, aki lemondott már egy egész hétvégi programot, mert túl jól sikerült a péntek!", en: "Drink if you have cancelled a whole weekend plan because Friday went too well!"}}
+- {id: spin-0242, spice: 2, intimacy: 1, text: {hu: "{1} tegye fel {2:dat} a kérdést: Melyik üzenetedet vonnád vissza az elmúlt évből?", en: "{1}, ask {2}: Which message from the past year would you take back?"}}
+- {id: spin-0243, spice: 2, intimacy: 1, text: {hu: "Igyon, aki megtartott már valamit az exétől, és máig használja!", en: "Drink if you have kept something from an ex and still use it!"}}
+- {id: spin-0244, spice: 2, intimacy: 1, text: {hu: "Igyon, aki hazudott már arról, mennyibe került valami, amit vett!", en: "Drink if you have lied about how much something you bought cost!"}}
+- {id: spin-0245, spice: 2, intimacy: 1, text: {hu: "{1} és {2} mondja meg egymásnak őszintén, melyikük lenne rosszabb lakótárs, és miért!", en: "{1} and {2}, tell each other honestly which of you would be the worse flatmate, and why!"}}
+- {id: spin-0246, spice: 2, intimacy: 1, text: {hu: "Igyon, akinek van olyan csoportos beszélgetése, amiből egy barátja szándékosan kimaradt!", en: "Drink if you have a group chat that a friend of yours was left out of on purpose!"}}
+- {id: spin-0247, spice: 2, intimacy: 1, text: {hu: "Igyon, aki belenézett már más telefonjába, amíg az nem volt a szobában!", en: "Drink if you have looked into someone’s phone while they were out of the room!"}}
+- {id: spin-0248, spice: 2, intimacy: 1, text: {hu: "{1} fejezze be {2} előtt a mondatot: Egy barátságnak nálam akkor van vége, ha …", en: "{1}, finish this sentence in front of {2}: A friendship is over for me when …"}}
+- {id: spin-0249, spice: 2, intimacy: 1, text: {hu: "Igyon, aki már hallgatott egy családi vitában, pedig más volt a véleménye!", en: "Drink if you have stayed silent in a family argument although you disagreed!"}}
+- {id: spin-0250, spice: 2, intimacy: 1, text: {hu: "Igyon, aki összeveszett egy lakótársával a közös kiadásokon!", en: "Drink if you have argued with a flatmate about shared expenses!"}}
+- {id: spin-0251, spice: 2, intimacy: 1, text: {hu: "{1} és {2} egyezzen meg fél perc alatt, mire költenének el közösen egymillió forintot!", en: "{1} and {2}, agree in half a minute on how you would spend a million forints together!"}}
+- {id: spin-0252, spice: 2, intimacy: 1, text: {hu: "Igyon, aki némított már le egy ismerőst, hogy ne kelljen látnia, milyen jól megy neki!", en: "Drink if you have muted an acquaintance so you would not have to see how well they are doing!"}}
+- {id: spin-0253, spice: 2, intimacy: 1, text: {hu: "Igyon, aki megnézte már egy exe új párjának az összes fotóját!", en: "Drink if you have scrolled through all the photos of an ex's new partner!"}}
+- {id: spin-0254, spice: 2, intimacy: 1, text: {hu: "{1} tegye fel {2:dat} a kérdést: Mi volt a legdrágább rossz döntésed?", en: "{1}, ask {2}: What was your most expensive bad decision?"}}
+- {id: spin-0255, spice: 2, intimacy: 1, text: {hu: "Igyon, aki nem mert szólni, amikor vendégségben kellemetlenül érezte magát!", en: "Drink if you have not dared to speak up when you felt uncomfortable at someone's home!"}}
+- {id: spin-0256, spice: 2, intimacy: 1, text: {hu: "Igyon, aki fizet olyan előfizetésért, amit hónapok óta nem használ!", en: "Drink if you have paid for a subscription you have not used in months!"}}
+- {id: spin-0257, spice: 2, intimacy: 1, text: {hu: "{1} és {2} egyszerre mondja ki, melyikük nehezebben kér segítséget!", en: "{1} and {2}, say at the same time which of you finds it harder to ask for help!"}}
+- {id: spin-0258, spice: 2, intimacy: 1, text: {hu: "Igyon, aki írt már az önéletrajzába olyat, ami erős túlzás volt!", en: "Drink if you have put something on your CV that was a serious exaggeration!"}}
+- {id: spin-0259, spice: 2, intimacy: 1, text: {hu: "Igyon, aki örült már titokban annak, hogy egy barátja szakított!", en: "Drink if you have been secretly glad that a friend broke up with someone!"}}
+- {id: spin-0260, spice: 2, intimacy: 1, text: {hu: "{1} fejezze be {2} előtt a mondatot: A családomnak máig nem mondtam el, hogy …", en: "{1}, finish this sentence in front of {2}: I still have not told my family that …"}}
+- {id: spin-0261, spice: 2, intimacy: 1, text: {hu: "Igyon, aki már úgy tett, mintha érdekelné egy munkahelyi beszélgetés!", en: "Drink if you have pretended to be interested in a conversation at work!"}}
+- {id: spin-0262, spice: 3, intimacy: 1, text: {hu: "Igyon, akinek a keresési előzményei felugrottak, amikor másnak adta oda a telefonját!", en: "Drink if your search history popped up when you handed your phone to someone!"}}
+- {id: spin-0263, spice: 3, intimacy: 1, text: {hu: "{1} és {2} egyszerre mutasson arra a játékosra, akinek szerintük a legvadabb titka van!", en: "{1} and {2}, point at the same time at the player you think has the wildest secret!"}}
+- {id: spin-0264, spice: 3, intimacy: 1, text: {hu: "Igyon, akire rányitottak már a lehető legrosszabb pillanatban!", en: "Drink if someone has walked in on you at the worst possible moment!"}}
+- {id: spin-0265, spice: 3, intimacy: 1, text: {hu: "Igyon, aki összefutott már az egyéjszakás kalandjával egy családi rendezvényen!", en: "Drink if you have run into your one-night stand at a family event!"}}
+- {id: spin-0266, spice: 3, intimacy: 1, text: {hu: "Igyon, akinek hangosan felolvasták már egy flörtölős üzenetét a társaság előtt!", en: "Drink if a flirty message of yours has been read out loud to a group!"}}
+- {id: spin-0267, spice: 3, intimacy: 1, text: {hu: "Igyon, aki lopakodott már haza másnap reggel a tegnapi ruhájában!", en: "Drink if you have sneaked home the next morning in last night's clothes!"}}
+- {id: spin-0268, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki ismételje meg az előtte szóló utolsó szavát, mielőtt megszólal, amíg a szabály érvényes!", en: "Everyone repeats the previous speaker’s last word before speaking, while the rule is in effect!"}}
+- {id: spin-0269, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mondja azt, hogy „remek”, ha valaki új ötlettel áll elő, amíg a szabály érvényes!", en: "Everyone says “great” when someone comes up with a new idea, while the rule is in effect!"}}
+- {id: spin-0270, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki érintse meg a könyökét, amikor állatot említ, amíg a szabály érvényes!", en: "Everyone touches their elbow when mentioning an animal, while the rule is in effect!"}}
+- {id: spin-0271, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Senki sem szólíthat senkit a nevén, amíg a szabály érvényes!", en: "No one may call anyone by their name, while the rule is in effect!"}}
+- {id: spin-0272, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Aki helynevet mond, mutasson rá az ujjával egy képzeletbeli térképre, amíg a szabály érvényes!", en: "Whoever names a place points to it on an imaginary map, while the rule is in effect!"}}
+- {id: spin-0273, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki integetéssel köszönjön, ha valaki visszatér a körbe, amíg a szabály érvényes!", en: "Everyone waves hello when someone returns to the circle, while the rule is in effect!"}}
+- {id: spin-0274, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki koppintson egyet a térdén, mielőtt válaszol, amíg a szabály érvényes!", en: "Everyone taps their knee once before answering, while the rule is in effect!"}}
+- {id: spin-0275, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki fordítsa a tenyerét felfelé, amikor kérdez, amíg a szabály érvényes!", en: "Everyone turns their palm up when asking a question, while the rule is in effect!"}}
+- {id: spin-0276, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki mondja azt, hogy „hűha”, ha számot hall, amíg a szabály érvényes!", en: "Everyone says “wow” when they hear a number, while the rule is in effect!"}}
+- {id: spin-0277, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki úgy tegye le a poharát, hogy ne koppanjon, amíg a szabály érvényes!", en: "Everyone puts their glass down without a sound, while the rule is in effect!"}}
+- {id: spin-0278, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Aki dalt vagy zenekart említ, játsszon egy rövid légzongora-szólót, amíg a szabály érvényes!", en: "Whoever mentions a song or band plays a short air piano solo, while the rule is in effect!"}}
+- {id: spin-0279, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki kezdje a kérdéseit a „kíváncsi vagyok” szavakkal, amíg a szabály érvényes!", en: "Everyone starts their questions with “I wonder”, while the rule is in effect!"}}
+- {id: spin-0280, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Aki színt mond, mutasson a szobában valami ugyanolyat, amíg a szabály érvényes!", en: "Whoever names a colour points to something that colour in the room, while the rule is in effect!"}}
+- {id: spin-0281, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Aki elsőnek neveti el magát egy vicc után, mondjon egy bókot, amíg a szabály érvényes!", en: "Whoever laughs first after a joke pays a compliment, while the rule is in effect!"}}
+- {id: spin-0282, spice: 0, intimacy: 0, tags: [rule], text: {hu: "Mindenki fejezze be a mondatait egy halk „tudod” szóval, amíg a szabály érvényes!", en: "Everyone ends their sentences with a quiet “you know”, while the rule is in effect!"}}
+- {id: spin-0283, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki koccintson, mielőtt kortyol, amíg a szabály érvényes!", en: "Everyone clinks glasses with someone before sipping, while the rule is in effect!"}}
+- {id: spin-0284, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja azt, hogy „ó, jaj”, amikor saját bakiról mesél, amíg a szabály érvényes!", en: "Everyone says “oh dear” when telling about their own blunder, while the rule is in effect!"}}
+- {id: spin-0285, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki tegye a kezét az arcára, ha zavarba jön, amíg a szabály érvényes!", en: "Everyone puts a hand on their face when embarrassed, while the rule is in effect!"}}
+- {id: spin-0286, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki szólítsa „sztárnak” azt, aki éppen énekelt, amíg a szabály érvényes!", en: "Everyone calls whoever just sang “star”, while the rule is in effect!"}}
+- {id: spin-0287, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Aki buliról mesél, közben a poharát mikrofonként tartsa, amíg a szabály érvényes!", en: "Whoever talks about a party holds their glass like a microphone, while the rule is in effect!"}}
+- {id: spin-0288, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki mutasson szívet a kezével, ha bókot mond, amíg a szabály érvényes!", en: "Everyone makes a heart with their hands when paying a compliment, while the rule is in effect!"}}
+- {id: spin-0289, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Senki sem keresztezheti a karját, amíg a szabály érvényes!", en: "No one may cross their arms, while the rule is in effect!"}}
+- {id: spin-0290, spice: 1, intimacy: 1, tags: [rule], text: {hu: "Mindenki kezdje a kifogását azzal, hogy „becsületszavamra”, amíg a szabály érvényes!", en: "Everyone starts their excuses with “on my honour”, while the rule is in effect!"}}
+- {id: spin-0291, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki beszéljen magáról harmadik személyben, amikor a munkájáról beszél, amíg a szabály érvényes!", en: "Everyone talks about themselves in the third person when talking about their job, while the rule is in effect!"}}
+- {id: spin-0292, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Aki ásít, álljon fel és hajoljon meg, amíg a szabály érvényes!", en: "Whoever yawns stands up and takes a bow, while the rule is in effect!"}}
+- {id: spin-0293, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki emelje fel a szemöldökét, ha randit említenek, amíg a szabály érvényes!", en: "Everyone raises their eyebrows when a date is mentioned, while the rule is in effect!"}}
+- {id: spin-0294, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Mindenki nézzen mélyen a telefonjára, mintha lebukott volna, ha exet említenek, amíg a szabály érvényes!", en: "Everyone stares at their phone as if caught out when an ex is mentioned, while the rule is in effect!"}}
+- {id: spin-0295, spice: 2, intimacy: 1, tags: [rule], text: {hu: "Aki panaszkodik valamire, mindenki emelje rá a poharát, amíg a szabály érvényes!", en: "When someone complains, everyone raises a glass to them, while the rule is in effect!"}}
+- {id: spin-0296, spice: 3, intimacy: 1, tags: [rule], text: {hu: "Mindenki nézzen jelentőségteljesen valakire, ha elhangzik a „csók” szó, amíg a szabály érvényes!", en: "Everyone gives someone a meaningful look when the word “kiss” is said, while the rule is in effect!"}}
+- {id: spin-0297, spice: 3, intimacy: 1, tags: [rule], text: {hu: "Mindenki mondja azt, hogy „merész”, ha valaki intim vallomást tesz, amíg a szabály érvényes!", en: "Everyone says “bold” when someone makes an intimate confession, while the rule is in effect!"}}
+- {id: spin-0298, spice: 3, intimacy: 1, text: {hu: "Igyon, aki küldött már flörtölős üzenetet a teljesen rossz embernek!", en: "Drink if you have sent a flirty message to completely the wrong person!"}}
+- {id: spin-0299, spice: 3, intimacy: 1, text: {hu: "{1} fejezze be {2} előtt a mondatot: A legvadabb hely, ahol valaha csókolóztam, az …", en: "{1}, finish this sentence in front of {2}: The wildest place I have ever kissed someone is …"}}
+- {id: spin-0300, spice: 3, intimacy: 1, text: {hu: "Igyon, akinek a lakótársa vagy a szomszédja célzott már arra, mennyire vékonyak a falak!", en: "Drink if a flatmate or neighbour has hinted at how thin your walls are!"}}

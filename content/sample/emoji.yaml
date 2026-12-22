@@ -1,60 +1,281 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: emo-0001, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦁👑|Az oroszlánkirály", en: "🦁👑|The Lion King"}}
-- {id: emo-0002, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚢🧊💔|Titanic", en: "🚢🧊💔|Titanic"}}
-- {id: emo-0003, spice: 0, intimacy: 0, tags: [film], text: {hu: "🕷️🧑|Pókember", en: "🕷️🧑|Spider-Man"}}
-- {id: emo-0004, spice: 0, intimacy: 0, tags: [film], text: {hu: "❄️👸⛄|Jégvarázs", en: "❄️👸⛄|Frozen"}}
-- {id: emo-0005, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐠🔍🌊|Némó nyomában", en: "🐠🔍🌊|Finding Nemo"}}
-- {id: emo-0006, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧙‍♂️💍🌋|A Gyűrűk Ura", en: "🧙‍♂️💍🌋|The Lord of the Rings"}}
-- {id: emo-0007, spice: 0, intimacy: 0, tags: [film], text: {hu: "👻🚫🔫|Szellemirtók", en: "👻🚫🔫|Ghostbusters"}}
-- {id: emo-0008, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦖🏝️|Jurassic Park", en: "🦖🏝️|Jurassic Park"}}
-- {id: emo-0009, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐭👨‍🍳🇫🇷|L'ecsó", en: "🐭👨‍🍳🇫🇷|Ratatouille"}}
-- {id: emo-0010, spice: 0, intimacy: 0, tags: [film], text: {hu: "🎈🏠👴|Fel!", en: "🎈🏠👴|Up"}}
-- {id: emo-0011, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦇🌃🦸|Batman", en: "🦇🌃🦸|Batman"}}
-- {id: emo-0012, spice: 0, intimacy: 0, tags: [film], text: {hu: "⚡👓🧙|Harry Potter", en: "⚡👓🧙|Harry Potter"}}
-- {id: emo-0013, spice: 0, intimacy: 0, tags: [film], text: {hu: "🏴‍☠️🚢💀|A Karib-tenger kalózai", en: "🏴‍☠️🚢💀|Pirates of the Caribbean"}}
-- {id: emo-0014, spice: 0, intimacy: 0, tags: [film], text: {hu: "🤖🌱🚀|WALL-E", en: "🤖🌱🚀|WALL-E"}}
-- {id: emo-0015, spice: 0, intimacy: 0, tags: [film], text: {hu: "🥊🇮🇹🏃|Rocky", en: "🥊🇮🇹🏃|Rocky"}}
-- {id: emo-0016, spice: 0, intimacy: 0, tags: [film], text: {hu: "🍫🏭🎫|Charlie és a csokigyár", en: "🍫🏭🎫|Charlie and the Chocolate Factory"}}
-- {id: emo-0017, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧸🍯🐝|Micimackó", en: "🧸🍯🐝|Winnie the Pooh"}}
-- {id: emo-0018, spice: 0, intimacy: 0, tags: [film], text: {hu: "👽📞🏠|E. T.", en: "👽📞🏠|E.T."}}
-- {id: emo-0019, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🌅⏰🥇|Ki korán kel, aranyat lel", en: "🐦⏰🪱|The early bird catches the worm"}}
-- {id: emo-0020, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🍎📅👨‍⚕️🚫|Napi egy alma az orvost távol tartja", en: "🍎📅👨‍⚕️🚫|An apple a day keeps the doctor away"}}
-- {id: emo-0021, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦈🌊😱|A cápa", en: "🦈🌊😱|Jaws"}}
-- {id: emo-0022, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚗⚡⏰|Vissza a jövőbe", en: "🚗⚡⏰|Back to the Future"}}
-- {id: emo-0023, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐼🥋🍜|Kung Fu Panda", en: "🐼🥋🍜|Kung Fu Panda"}}
-- {id: emo-0024, spice: 0, intimacy: 0, tags: [film], text: {hu: "👦🏠🪤🎄|Reszkessetek, betörők!", en: "👦🏠🪤🎄|Home Alone"}}
-- {id: emo-0025, spice: 0, intimacy: 0, tags: [film], text: {hu: "🤠🚀🧸|Toy Story", en: "🤠🚀🧸|Toy Story"}}
-- {id: emo-0026, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧊🐘🐿️|Jégkorszak", en: "🧊🐘🐿️|Ice Age"}}
-- {id: emo-0027, spice: 0, intimacy: 0, tags: [film], text: {hu: "👹🧅🐴|Shrek", en: "👹🧅🐴|Shrek"}}
-- {id: emo-0028, spice: 0, intimacy: 0, tags: [film], text: {hu: "💊🕶️🐇|Mátrix", en: "💊🕶️🐇|The Matrix"}}
-- {id: emo-0029, spice: 0, intimacy: 0, tags: [film], text: {hu: "🕵️🍸🔫|James Bond", en: "🕵️🍸🔫|James Bond"}}
-- {id: emo-0030, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐕🗣️🚫🦷|Amelyik kutya ugat, az nem harap", en: "🐕🗣️🚫🦷|A barking dog never bites"}}
-- {id: emo-0031, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🍎🌳📏|Nem esik messze az alma a fájától", en: "🍎🌳📏|The apple doesn't fall far from the tree"}}
-- {id: emo-0032, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👥👥🍲🔥|Sok szakács elsózza a levest", en: "👨‍🍳👨‍🍳👨‍🍳🍲|Too many cooks spoil the broth"}}
-- {id: emo-0033, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐢🏁🥇|Lassan járj, tovább érsz", en: "🐢🏁🥇|Slow and steady wins the race"}}
-- {id: emo-0034, spice: 0, intimacy: 0, tags: [saying], text: {hu: "✨≠🥇|Nem mind arany, ami fénylik", en: "✨≠🥇|All that glitters is not gold"}}
-- {id: emo-0035, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🤝🆘👬|Bajban ismerszik meg a barát", en: "🤝🆘👬|A friend in need is a friend indeed"}}
-- {id: emo-0036, spice: 0, intimacy: 0, tags: [song], text: {hu: "👑🎤🌌|Bohemian Rhapsody", en: "👑🎤🌌|Bohemian Rhapsody"}}
-- {id: emo-0037, spice: 0, intimacy: 0, tags: [song], text: {hu: "💛🌊⚓|Yellow Submarine", en: "💛🌊⚓|Yellow Submarine"}}
-- {id: emo-0038, spice: 0, intimacy: 0, tags: [song], text: {hu: "☂️🌧️👩|Umbrella", en: "☂️🌧️👩|Umbrella"}}
-- {id: emo-0039, spice: 0, intimacy: 0, tags: [song], text: {hu: "👁️🐯🥊|Eye of the Tiger", en: "👁️🐯🥊|Eye of the Tiger"}}
-- {id: emo-0040, spice: 0, intimacy: 0, tags: [song], text: {hu: "🧟🌙🕺|Thriller", en: "🧟🌙🕺|Thriller"}}
-- {id: emo-0041, spice: 0, intimacy: 0, tags: [song], text: {hu: "🔔🔔🛷|Jingle Bells", en: "🔔🔔🛷|Jingle Bells"}}
-- {id: emo-0042, spice: 0, intimacy: 0, tags: [song], text: {hu: "💜🌧️|Purple Rain", en: "💜🌧️|Purple Rain"}}
-- {id: emo-0043, spice: 0, intimacy: 0, tags: [song], text: {hu: "👋👋👶|Bye Bye Bye", en: "👋👋👶|Bye Bye Bye"}}
-- {id: emo-0044, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐺🐷🐷🐷|A három kismalac", en: "🐺🐷🐷🐷|The Three Little Pigs"}}
-- {id: emo-0045, spice: 0, intimacy: 0, tags: [film], text: {hu: "👸🍎💤|Hófehérke", en: "👸🍎💤|Snow White"}}
-- {id: emo-0046, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧞‍♂️🪔🐒|Aladdin", en: "🧞‍♂️🪔🐒|Aladdin"}}
-- {id: emo-0047, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐒🌴🦍|Tarzan", en: "🐒🌴🦍|Tarzan"}}
-- {id: emo-0048, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧜‍♀️🐚🌊|A kis hableány", en: "🧜‍♀️🐚🌊|The Little Mermaid"}}
-- {id: emo-0049, spice: 0, intimacy: 0, tags: [film], text: {hu: "🕰️🌹👹|A Szépség és a Szörnyeteg", en: "🕰️🌹👹|Beauty and the Beast"}}
-- {id: emo-0050, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐘🎪👂|Dumbo", en: "🐘🎪👂|Dumbo"}}
-- {id: emo-0051, spice: 0, intimacy: 0, tags: [film], text: {hu: "🤡🎈🕳️|Az", en: "🤡🎈🕳️|It"}}
-- {id: emo-0052, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚀🌽🕳️|Csillagok között", en: "🚀🌽🕳️|Interstellar"}}
-- {id: emo-0053, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦸‍♂️🕶️👨‍👩‍👧‍👦|A Hihetetlen család", en: "🦸‍♂️🕶️👨‍👩‍👧‍👦|The Incredibles"}}
-- {id: emo-0054, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐦🤲>🐦🐦🌳|Jobb ma egy veréb, mint holnap egy túzok", en: "🐦🤲>🐦🐦🌳|A bird in the hand is worth two in the bush"}}
-- {id: emo-0055, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🔨🔥⚙️|Addig üsd a vasat, amíg meleg", en: "🔨🔥⚙️|Strike while the iron is hot"}}
-- {id: emo-0056, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🎁🐴🦷🚫|Ajándék lónak ne nézd a fogát", en: "🎁🐴🦷🚫|Don't look a gift horse in the mouth"}}
-- {id: emo-0057, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🤫🥇|Hallgatni arany", en: "🤫🥇|Silence is golden"}}
-- {id: emo-0058, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🚫🔥🚫💨|Nem zörög a haraszt, ha a szél nem fújja", en: "🚫🔥🚫💨|There is no smoke without fire"}}
-- {id: emo-0059, spice: 0, intimacy: 0, tags: [saying], text: {hu: "⏳🚶🚫|Az idő nem vár senkire", en: "⏳🚶🚫|Time waits for no one"}}
+- {id: emo-0001, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚢🧊💔|Titanic", en: "🚢🧊💔|Titanic"}}
+- {id: emo-0002, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦁👑🌅|Az oroszlánkirály", en: "🦁👑🌅|The Lion King"}}
+- {id: emo-0003, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦖🏝️🚙|Jurassic Park", en: "🦖🏝️🚙|Jurassic Park"}}
+- {id: emo-0004, spice: 0, intimacy: 0, tags: [film], text: {hu: "👻🚫🚒|Szellemirtók", en: "👻🚫🚒|Ghostbusters"}}
+- {id: emo-0005, spice: 0, intimacy: 0, tags: [film], text: {hu: "🏠👦🎄🦹|Reszkessetek, betörők!", en: "🏠👦🎄🦹|Home Alone"}}
+- {id: emo-0006, spice: 0, intimacy: 0, tags: [film], text: {hu: "💍👑↩️|A Gyűrűk Ura: A király visszatér", en: "💍👑↩️|The Lord of the Rings: The Return of the King"}}
+- {id: emo-0007, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧙‍♂️⚡🪨|Harry Potter és a bölcsek köve", en: "🧙‍♂️⚡🪨|Harry Potter and the Philosopher's Stone"}}
+- {id: emo-0008, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐠🔍🌊|Némó nyomában", en: "🐠🔍🌊|Finding Nemo"}}
+- {id: emo-0009, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐀👨‍🍳🍲|L’ecsó", en: "🐀👨‍🍳🍲|Ratatouille"}}
+- {id: emo-0010, spice: 0, intimacy: 0, tags: [film], text: {hu: "🤖🌱🌍|WALL·E", en: "🤖🌱🌍|WALL·E"}}
+- {id: emo-0011, spice: 0, intimacy: 0, tags: [film], text: {hu: "🎈🏠👴|Fel!", en: "🎈🏠👴|Up"}}
+- {id: emo-0012, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧊👸❄️|Jégvarázs", en: "🧊👸❄️|Frozen"}}
+- {id: emo-0013, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧜‍♀️🌊🦀|A kis hableány", en: "🧜‍♀️🌊🦀|The Little Mermaid"}}
+- {id: emo-0014, spice: 0, intimacy: 0, tags: [film], text: {hu: "👸🍎🪞|Hófehérke és a hét törpe", en: "👸🍎🪞|Snow White and the Seven Dwarfs"}}
+- {id: emo-0015, spice: 0, intimacy: 0, tags: [film], text: {hu: "👠🎃🕛|Hamupipőke", en: "👠🎃🕛|Cinderella"}}
+- {id: emo-0016, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧞‍♂️🪔🐒|Aladdin", en: "🧞‍♂️🪔🐒|Aladdin"}}
+- {id: emo-0017, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐉👦🦿|Így neveld a sárkányodat", en: "🐉👦🦿|How to Train Your Dragon"}}
+- {id: emo-0018, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐼🥋🐉|Kung Fu Panda", en: "🐼🥋🐉|Kung Fu Panda"}}
+- {id: emo-0019, spice: 0, intimacy: 0, tags: [film], text: {hu: "🟢👹👸|Shrek", en: "🟢👹👸|Shrek"}}
+- {id: emo-0020, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐝⚖️🍯|Mézengúz", en: "🐝⚖️🍯|Bee Movie"}}
+- {id: emo-0021, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧸🤠🚀|Toy Story – Játékháború", en: "🧸🤠🚀|Toy Story"}}
+- {id: emo-0022, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚗🏁⚡|Verdák", en: "🚗🏁⚡|Cars"}}
+- {id: emo-0023, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦸‍♂️🕸️🏙️|Pókember", en: "🦸‍♂️🕸️🏙️|Spider-Man"}}
+- {id: emo-0024, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦇🃏🌃|A sötét lovag", en: "🦇🃏🌃|The Dark Knight"}}
+- {id: emo-0025, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦸‍♂️🔨⚡|Thor", en: "🦸‍♂️🔨⚡|Thor"}}
+- {id: emo-0026, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦸‍♂️🛡️🇺🇸|Amerika Kapitány: Az első bosszúálló", en: "🦸‍♂️🛡️🇺🇸|Captain America: The First Avenger"}}
+- {id: emo-0027, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦸‍♂️🤖❤️|Vasember", en: "🦸‍♂️🤖❤️|Iron Man"}}
+- {id: emo-0028, spice: 0, intimacy: 0, tags: [film], text: {hu: "🟢💪😡|A hihetetlen Hulk", en: "🟢💪😡|The Incredible Hulk"}}
+- {id: emo-0029, spice: 0, intimacy: 0, tags: [film], text: {hu: "👨‍👩‍👧‍👦🦸‍♀️🦸‍♂️|A hihetetlen család", en: "👨‍👩‍👧‍👦🦸‍♀️🦸‍♂️|The Incredibles"}}
+- {id: emo-0030, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐜🦸‍♂️🔬|A Hangya", en: "🐜🦸‍♂️🔬|Ant-Man"}}
+- {id: emo-0031, spice: 0, intimacy: 0, tags: [film], text: {hu: "🕶️💊💻|Mátrix", en: "🕶️💊💻|The Matrix"}}
+- {id: emo-0032, spice: 0, intimacy: 0, tags: [film], text: {hu: "⏰🚗⚡|Vissza a jövőbe", en: "⏰🚗⚡|Back to the Future"}}
+- {id: emo-0033, spice: 0, intimacy: 0, tags: [film], text: {hu: "👽📞🚲🌕|E.T. – A földönkívüli", en: "👽📞🚲🌕|E.T. the Extra-Terrestrial"}}
+- {id: emo-0034, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦈🏖️🚤|A cápa", en: "🦈🏖️🚤|Jaws"}}
+- {id: emo-0035, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚀💥1️⃣3️⃣|Apollo 13", en: "🚀💥1️⃣3️⃣|Apollo 13"}}
+- {id: emo-0036, spice: 0, intimacy: 0, tags: [film], text: {hu: "🌌🤠🔫|Csillagok háborúja", en: "🌌🤠🔫|Star Wars"}}
+- {id: emo-0037, spice: 0, intimacy: 0, tags: [film], text: {hu: "🏺🤠🐍|Az elveszett frigyláda fosztogatói", en: "🏺🤠🐍|Raiders of the Lost Ark"}}
+- {id: emo-0038, spice: 0, intimacy: 0, tags: [film], text: {hu: "🏴‍☠️🚢🦜|A Karib-tenger kalózai: A Fekete Gyöngy átka", en: "🏴‍☠️🚢🦜|Pirates of the Caribbean: The Curse of the Black Pearl"}}
+- {id: emo-0039, spice: 0, intimacy: 0, tags: [film], text: {hu: "🏐🏝️📦|Számkivetett", en: "🏐🏝️📦|Cast Away"}}
+- {id: emo-0040, spice: 0, intimacy: 0, tags: [film], text: {hu: "🏃‍♂️🪑🍫|Forrest Gump", en: "🏃‍♂️🪑🍫|Forrest Gump"}}
+- {id: emo-0041, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚢👶🎹|Az óceánjáró zongorista legendája", en: "🚢👶🎹|The Legend of 1900"}}
+- {id: emo-0042, spice: 0, intimacy: 0, tags: [film], text: {hu: "🥊🥩🏃‍♂️|Rocky", en: "🥊🥩🏃‍♂️|Rocky"}}
+- {id: emo-0043, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦁🧙‍♀️🚪❄️|Narnia krónikái: Az oroszlán, a boszorkány és a ruhásszekrény", en: "🦁🧙‍♀️🚪❄️|The Chronicles of Narnia: The Lion, the Witch and the Wardrobe"}}
+- {id: emo-0044, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦍🏙️✈️|King Kong", en: "🦍🏙️✈️|King Kong"}}
+- {id: emo-0045, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐒🚀🗽|A majmok bolygója", en: "🐒🚀🗽|Planet of the Apes"}}
+- {id: emo-0046, spice: 0, intimacy: 0, tags: [film], text: {hu: "🕶️👽🕴️|Men in Black – Sötét zsaruk", en: "🕶️👽🕴️|Men in Black"}}
+- {id: emo-0047, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐊🤠🇦🇺|Krokodil Dundee", en: "🐊🤠🇦🇺|Crocodile Dundee"}}
+- {id: emo-0048, spice: 0, intimacy: 0, tags: [film], text: {hu: "👮‍♂️🔫🏢🎄|Drágán add az életed!", en: "👮‍♂️🔫🏢🎄|Die Hard"}}
+- {id: emo-0049, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚍💣⏱️|Féktelenül", en: "🚍💣⏱️|Speed"}}
+- {id: emo-0050, spice: 0, intimacy: 0, tags: [film], text: {hu: "✈️🐍😱|Kígyók a fedélzeten", en: "✈️🐍😱|Snakes on a Plane"}}
+- {id: emo-0051, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚂❄️🎅|Polar Expressz", en: "🚂❄️🎅|The Polar Express"}}
+- {id: emo-0052, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚂🔍🕵️|Gyilkosság az Orient expresszen", en: "🚂🔍🕵️|Murder on the Orient Express"}}
+- {id: emo-0053, spice: 0, intimacy: 0, tags: [film], text: {hu: "🕵️🎻🔎|Sherlock Holmes", en: "🕵️🎻🔎|Sherlock Holmes"}}
+- {id: emo-0054, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚢🐊🕵️|Halál a Níluson", en: "🚢🐊🕵️|Death on the Nile"}}
+- {id: emo-0055, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦕🥚👨‍👩‍👦|Dínó tesó", en: "🦕🥚👨‍👩‍👦|The Good Dinosaur"}}
+- {id: emo-0056, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐘👂🎪|Dumbó", en: "🐘👂🎪|Dumbo"}}
+- {id: emo-0057, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦌🌲👑|Bambi", en: "🦌🌲👑|Bambi"}}
+- {id: emo-0058, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐶🍝🐶|Susi és Tekergő", en: "🐶🍝🐶|Lady and the Tramp"}}
+- {id: emo-0059, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐶⚫⚪🚗|101 kiskutya", en: "🐶⚫⚪🚗|101 Dalmatians"}}
+- {id: emo-0060, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐻🍯🌳|Micimackó", en: "🐻🍯🌳|Winnie the Pooh"}}
+- {id: emo-0061, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐈👢⚔️|Csizmás, a kandúr", en: "🐈👢⚔️|Puss in Boots"}}
+- {id: emo-0062, spice: 0, intimacy: 0, tags: [film], text: {hu: "👦🐻🌴|A dzsungel könyve", en: "👦🐻🌴|The Jungle Book"}}
+- {id: emo-0063, spice: 0, intimacy: 0, tags: [film], text: {hu: "🌹👸🐺|A szépség és a szörnyeteg", en: "🌹👸🐺|Beauty and the Beast"}}
+- {id: emo-0064, spice: 0, intimacy: 0, tags: [film], text: {hu: "👸🐸👑|A hercegnő és a béka", en: "👸🐸👑|The Princess and the Frog"}}
+- {id: emo-0065, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐟🔵🔍|Szenilla nyomában", en: "🐟🔵🔍|Finding Dory"}}
+- {id: emo-0066, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐙👦🚲|Luca", en: "🐙👦🚲|Luca"}}
+- {id: emo-0067, spice: 0, intimacy: 0, tags: [film], text: {hu: "💀🎸🌼|Coco", en: "💀🎸🌼|Coco"}}
+- {id: emo-0068, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧠😊😢|Agymanók", en: "🧠😊😢|Inside Out"}}
+- {id: emo-0069, spice: 0, intimacy: 0, tags: [film], text: {hu: "👹🚪🏭|Szörny Rt.", en: "👹🚪🏭|Monsters, Inc."}}
+- {id: emo-0070, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐰👮‍♀️🦊|Zootropolis – Állati nagy balhé", en: "🐰👮‍♀️🦊|Zootopia"}}
+- {id: emo-0071, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐭🐘🎤|Énekelj!", en: "🐭🐘🎤|Sing"}}
+- {id: emo-0072, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐧🎵💃|Táncoló talpak", en: "🐧🎵💃|Happy Feet"}}
+- {id: emo-0073, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐧🐧🕵️|Madagaszkár pingvinjei", en: "🐧🐧🕵️|Penguins of Madagascar"}}
+- {id: emo-0074, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦁🦓🦒🏝️|Madagaszkár", en: "🦁🦓🦒🏝️|Madagascar"}}
+- {id: emo-0075, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐘🦣🧊|Jégkorszak", en: "🐘🦣🧊|Ice Age"}}
+- {id: emo-0076, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐘🦣💧2️⃣|Jégkorszak 2. – Az olvadás", en: "🐘🦣💧2️⃣|Ice Age: The Meltdown"}}
+- {id: emo-0077, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐔🏃‍♀️🏭|Csibefutam", en: "🐔🏃‍♀️🏭|Chicken Run"}}
+- {id: emo-0078, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐑🚜🌾|Bárány Shaun, a film", en: "🐑🚜🌾|Shaun the Sheep Movie"}}
+- {id: emo-0079, spice: 0, intimacy: 0, tags: [film], text: {hu: "👦🍫🏭|Charlie és a csokigyár", en: "👦🍫🏭|Charlie and the Chocolate Factory"}}
+- {id: emo-0080, spice: 0, intimacy: 0, tags: [film], text: {hu: "👧📚🔮|Matilda, a kiskorú boszorkány", en: "👧📚🔮|Matilda"}}
+- {id: emo-0081, spice: 0, intimacy: 0, tags: [film], text: {hu: "👧🐇🕳️|Alice Csodaországban", en: "👧🐇🕳️|Alice in Wonderland"}}
+- {id: emo-0082, spice: 0, intimacy: 0, tags: [film], text: {hu: "👧🌪️👠|Óz, a csodák csodája", en: "👧🌪️👠|The Wizard of Oz"}}
+- {id: emo-0083, spice: 0, intimacy: 0, tags: [film], text: {hu: "👦🤥👃|Pinokkió", en: "👦🤥👃|Pinocchio"}}
+- {id: emo-0084, spice: 0, intimacy: 0, tags: [film], text: {hu: "👦🧚‍♀️🏴‍☠️|Pán Péter", en: "👦🧚‍♀️🏴‍☠️|Peter Pan"}}
+- {id: emo-0085, spice: 0, intimacy: 0, tags: [film], text: {hu: "👸🗼💇‍♀️|Aranyhaj és a nagy gubanc", en: "👸🗼💇‍♀️|Tangled"}}
+- {id: emo-0086, spice: 0, intimacy: 0, tags: [film], text: {hu: "🏹👩🐻|Merida, a bátor", en: "🏹👩🐻|Brave"}}
+- {id: emo-0087, spice: 0, intimacy: 0, tags: [film], text: {hu: "🌊⛵👧|Vaiana", en: "🌊⛵👧|Moana"}}
+- {id: emo-0088, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐼🥋3️⃣|Kung Fu Panda 3.", en: "🐼🥋3️⃣|Kung Fu Panda 3"}}
+- {id: emo-0089, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚗🏁2️⃣|Verdák 2.", en: "🚗🏁2️⃣|Cars 2"}}
+- {id: emo-0090, spice: 0, intimacy: 0, tags: [film], text: {hu: "🟢👹2️⃣|Shrek 2.", en: "🟢👹2️⃣|Shrek 2"}}
+- {id: emo-0091, spice: 0, intimacy: 0, tags: [film], text: {hu: "🧸🤠2️⃣|Toy Story 2. – Játékháború", en: "🧸🤠2️⃣|Toy Story 2"}}
+- {id: emo-0092, spice: 0, intimacy: 0, tags: [film], text: {hu: "🤖👦🧊|A vasóriás", en: "🤖👦🧊|The Iron Giant"}}
+- {id: emo-0093, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐜🌾🦗|Egy bogár élete", en: "🐜🌾🦗|A Bug's Life"}}
+- {id: emo-0094, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐌🏎️🏁|Turbo", en: "🐌🏎️🏁|Turbo"}}
+- {id: emo-0095, spice: 0, intimacy: 0, tags: [film], text: {hu: "🎃🎄💀|Karácsonyi lidércnyomás", en: "🎃🎄💀|The Nightmare Before Christmas"}}
+- {id: emo-0096, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦊🏹👑|Robin Hood", en: "🦊🏹👑|Robin Hood"}}
+- {id: emo-0097, spice: 0, intimacy: 0, tags: [film], text: {hu: "⚔️🏟️👨‍🦱|Gladiátor", en: "⚔️🏟️👨‍🦱|Gladiator"}}
+- {id: emo-0098, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐴🏰⚔️|Trója", en: "🐴🏰⚔️|Troy"}}
+- {id: emo-0099, spice: 0, intimacy: 0, tags: [film], text: {hu: "👑🗣️🎙️|A király beszéde", en: "👑🗣️🎙️|The King's Speech"}}
+- {id: emo-0100, spice: 0, intimacy: 0, tags: [film], text: {hu: "🎹🪖🏙️|A zongorista", en: "🎹🪖🏙️|The Pianist"}}
+- {id: emo-0101, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐒🎲🌴|Jumanji", en: "🐒🎲🌴|Jumanji"}}
+- {id: emo-0102, spice: 0, intimacy: 0, tags: [film], text: {hu: "👨‍🚀🥔🔴|Mentőexpedíció", en: "👨‍🚀🥔🔴|The Martian"}}
+- {id: emo-0103, spice: 0, intimacy: 0, tags: [film], text: {hu: "🚀🕳️🌽|Csillagok között", en: "🚀🕳️🌽|Interstellar"}}
+- {id: emo-0104, spice: 0, intimacy: 0, tags: [film], text: {hu: "💤🌀🏙️|Eredet", en: "💤🌀🏙️|Inception"}}
+- {id: emo-0105, spice: 0, intimacy: 0, tags: [film], text: {hu: "🏨❄️🪓|Ragyogás", en: "🏨❄️🪓|The Shining"}}
+- {id: emo-0106, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐑🔇🕵️‍♀️|A bárányok hallgatnak", en: "🐑🔇🕵️‍♀️|The Silence of the Lambs"}}
+- {id: emo-0107, spice: 0, intimacy: 0, tags: [film], text: {hu: "👻👦👀|Hatodik érzék", en: "👻👦👀|The Sixth Sense"}}
+- {id: emo-0108, spice: 0, intimacy: 0, tags: [film], text: {hu: "🦖🦍🏙️|Godzilla Kong ellen", en: "🦖🦍🏙️|Godzilla vs. Kong"}}
+- {id: emo-0109, spice: 0, intimacy: 0, tags: [film], text: {hu: "🐻🎩🍊|Paddington", en: "🐻🎩🍊|Paddington"}}
+- {id: emo-0110, spice: 0, intimacy: 0, tags: [film], text: {hu: "👵☂️👜|Mary Poppins", en: "👵☂️👜|Mary Poppins"}}
+- {id: emo-0111, spice: 0, intimacy: 0, tags: [film], text: {hu: "🎶👨‍👩‍👧‍👦🏔️|A muzsika hangja", en: "🎶👨‍👩‍👧‍👦🏔️|The Sound of Music"}}
+- {id: emo-0112, spice: 0, intimacy: 0, tags: [film], text: {hu: "👠👗📰|Az ördög Pradát visel", en: "👠👗📰|The Devil Wears Prada"}}
+- {id: emo-0113, spice: 0, intimacy: 0, tags: [film], text: {hu: "👰💒🇬🇷|Bazi nagy görög lagzi", en: "👰💒🇬🇷|My Big Fat Greek Wedding"}}
+- {id: emo-0114, spice: 0, intimacy: 0, tags: [film], text: {hu: "💍👰🤵|Négy esküvő és egy temetés", en: "💍👰🤵|Four Weddings and a Funeral"}}
+- {id: emo-0115, spice: 0, intimacy: 0, tags: [film], text: {hu: "🏨🛎️🩷|A Grand Budapest Hotel", en: "🏨🛎️🩷|The Grand Budapest Hotel"}}
+- {id: emo-0116, spice: 0, intimacy: 0, tags: [film], text: {hu: "👨‍👧🤖🌍|A Mitchellék a gépek ellen", en: "👨‍👧🤖🌍|The Mitchells vs. the Machines"}}
+- {id: emo-0117, spice: 0, intimacy: 0, tags: [film], text: {hu: "🕷️👦🌆|Pókember: Irány a Pókverzum!", en: "🕷️👦🌆|Spider-Man: Into the Spider-Verse"}}
+- {id: emo-0118, spice: 0, intimacy: 0, tags: [film], text: {hu: "🎈🤡🎈|Az", en: "🎈🤡🎈|It"}}
+- {id: emo-0119, spice: 0, intimacy: 0, tags: [film], text: {hu: "👽🛸🌽|Jelek", en: "👽🛸🌽|Signs"}}
+- {id: emo-0120, spice: 0, intimacy: 0, tags: [film], text: {hu: "🤖🚗🦾|Transformers", en: "🤖🚗🦾|Transformers"}}
+- {id: emo-0121, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐦🌅🪱|Ki korán kel, aranyat lel", en: "🐦🌅🪱|The early bird catches the worm"}}
+- {id: emo-0122, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐕🐈🤝|Úgy élnek, mint kutya és macska", en: "🐕🐈🤝|They fight like cats and dogs"}}
+- {id: emo-0123, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐴🎁🦷|Ajándék lónak ne nézd a fogát", en: "🐴🎁🦷|Never look a gift horse in the mouth"}}
+- {id: emo-0124, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐦🖐️🌳|Jobb ma egy veréb, mint holnap egy túzok", en: "🐦🖐️🌳|A bird in the hand is worth two in the bush"}}
+- {id: emo-0125, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐺🐑👕|Báránybőrbe bújt farkas", en: "🐺🐑👕|A wolf in sheep's clothing"}}
+- {id: emo-0126, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🍎🌳⬇️|Nem esik messze az alma a fájától", en: "🍎🌳⬇️|The apple doesn't fall far from the tree"}}
+- {id: emo-0127, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🍂🔊🌬️|Nem zörög a haraszt, ha nem fújja a szél", en: "🔥💨👀|There is no smoke without fire"}}
+- {id: emo-0128, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🛏️🧵😴|Ki mint veti ágyát, úgy alussza álmát", en: "🛏️🧵😴|As you make your bed, so you must lie in it"}}
+- {id: emo-0129, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🏃🐢🏁|Lassan járj, tovább érsz", en: "🏃🐢🏁|Slow and steady wins the race"}}
+- {id: emo-0130, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🗣️🥈🤫🥇|Beszélni ezüst, hallgatni arany", en: "🗣️🥈🤫🥇|Speech is silver, silence is golden"}}
+- {id: emo-0131, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🧹🚪🏠|Mindenki a maga háza előtt söpörjön", en: "🧹🚪🏠|Sweep before your own door"}}
+- {id: emo-0132, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🕳️🪏🤕|Aki másnak vermet ás, maga esik bele", en: "🕳️🪏🤕|He who digs a pit for others falls in himself"}}
+- {id: emo-0133, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👕🧍✨|Nem a ruha teszi az embert", en: "👕🧍✨|Clothes don't make the man"}}
+- {id: emo-0134, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🌧️☀️🌈|Minden rosszban van valami jó", en: "🌧️☀️🌈|Every cloud has a silver lining"}}
+- {id: emo-0135, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🤏🤏🤏⛰️|Sok kicsi sokra megy", en: "🧱🏠👷|Many a little makes a mickle"}}
+- {id: emo-0136, spice: 0, intimacy: 0, tags: [saying], text: {hu: "⏳💰🪙|Az idő pénz", en: "⏳💰🪙|Time is money"}}
+- {id: emo-0137, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👀🚫💔|Amit a szem nem lát, azért a szív nem fáj", en: "👀❤️↔️|Out of sight, out of mind"}}
+- {id: emo-0138, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🥣🔥🥛|Akit a kása megégetett, a tejet is megfújja", en: "🥣🔥🥛|Once burned, twice shy"}}
+- {id: emo-0139, spice: 0, intimacy: 0, tags: [saying], text: {hu: "✨3️⃣📅|Minden csoda három napig tart", en: "✨9️⃣📅|A nine days' wonder"}}
+- {id: emo-0140, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐢💧🏞️|Lassú víz partot mos", en: "🌊🤫🕳️|Still waters run deep"}}
+- {id: emo-0141, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🌾🌬️⛈️|Aki szelet vet, vihart arat", en: "🌾🌬️⛈️|Sow the wind, reap the whirlwind"}}
+- {id: emo-0142, spice: 0, intimacy: 0, tags: [saying], text: {hu: "💇🔍✂️|Szőrszálat hasogat", en: "💇🔍✂️|Split hairs"}}
+- {id: emo-0143, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👐✋🤏|Ki sokat markol, keveset fog", en: "🤲💨❌|Grasp all, lose all"}}
+- {id: emo-0144, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🐦🪶🤝|Madarat tolláról, embert barátjáról", en: "🐦🪶🤝|Birds of a feather flock together"}}
+- {id: emo-0145, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🧠💡🌅|Reggel okosabb az ember, mint este", en: "🧠💡🌅|Sleep on it"}}
+- {id: emo-0146, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🏠👑😊|Mindenütt jó, de legjobb otthon", en: "🏠👑😊|There is no place like home"}}
+- {id: emo-0147, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👂👂🗣️|Egyik fülén be, a másikon ki", en: "👂👂🗣️|In one ear and out the other"}}
+- {id: emo-0148, spice: 0, intimacy: 0, tags: [saying], text: {hu: "✋✋🧼|Egyik kéz mossa a másikat", en: "✋✋🧼|One hand washes the other"}}
+- {id: emo-0149, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👀👀🦷🦷|Szemet szemért, fogat fogért", en: "👀👀🦷🦷|An eye for an eye, a tooth for a tooth"}}
+- {id: emo-0150, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🍽️😋📈|Evés közben jön meg az étvágy", en: "🍽️😋📈|Appetite comes with eating"}}
+- {id: emo-0151, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🌳🪓💪|Nagy fába vágta a fejszéjét", en: "🌳🪓💪|Bite off more than you can chew"}}
+- {id: emo-0152, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👣👞📏|Addig nyújtózkodj, ameddig a takaród ér", en: "👣👞📏|Cut your coat according to your cloth"}}
+- {id: emo-0153, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🧊🔥🤝|Tűz és víz", en: "🧊🔥🤝|Like fire and water"}}
+- {id: emo-0154, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🌞🌧️🧥|Eső után köpönyeg", en: "🌞🌧️🧥|It is too late to lock the stable after the horse has bolted"}}
+- {id: emo-0155, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🔥🖐️😣|Tűzbe teszi érte a kezét", en: "🔥🖐️😣|Put your hand in the fire for someone"}}
+- {id: emo-0156, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🗣️🌬️🚫|Szó elszáll, írás megmarad", en: "🗣️🌬️🚫|Spoken words fly away, written words remain"}}
+- {id: emo-0157, spice: 0, intimacy: 0, tags: [saying], text: {hu: "✅📅🚫➡️|Amit ma megtehetsz, ne halaszd holnapra", en: "📝✋🤝|Don't put off till tomorrow what you can do today"}}
+- {id: emo-0158, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🪙🦷🔨|Fogához veri a garast", en: "🪙🪙👀|Count every penny"}}
+- {id: emo-0159, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🍇🍷⏳|Jó bornak nem kell cégér", en: "🍇🍷⏳|Good wine needs no bush"}}
+- {id: emo-0160, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🌳🌲🙈|Nem látja a fától az erdőt", en: "🌳🌲🙈|Can't see the wood for the trees"}}
+- {id: emo-0161, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🧱🧱🏰|Nem egy nap alatt épült Róma", en: "🧱🧱🏰|Rome wasn't built in a day"}}
+- {id: emo-0162, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👩‍⚕️👩‍⚕️👶❓|Sok bába közt elvész a gyerek", en: "🥄🥣👨‍🍳|Too many cooks spoil the broth"}}
+- {id: emo-0163, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🦉🗣️🐦|Bagoly mondja verébnek, hogy nagyfejű", en: "🍲🫖⚫|The pot calling the kettle black"}}
+- {id: emo-0164, spice: 0, intimacy: 0, tags: [saying], text: {hu: "⛰️🕳️🐭|Hegyek vajúdtak, egér született", en: "⛰️🕳️🐭|The mountain has brought forth a mouse"}}
+- {id: emo-0165, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🦁🎲🏆|Aki mer, az nyer", en: "💪🪨➡️|Fortune favours the bold"}}
+- {id: emo-0166, spice: 0, intimacy: 0, tags: [saying], text: {hu: "❓👴⏩|Aki kíváncsi, hamar megöregszik", en: "❓🐈💀|Curiosity killed the cat"}}
+- {id: emo-0167, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👀👀👀|Több szem többet lát", en: "👥👥💪|Two heads are better than one"}}
+- {id: emo-0168, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🧠📚💪|A tudás hatalom", en: "🧠📚💪|Knowledge is power"}}
+- {id: emo-0169, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🔨🔩🎯|Fején találta a szöget", en: "🔨🔩🎯|Hit the nail on the head"}}
+- {id: emo-0170, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🕰️🩹❤️|Az idő minden sebet begyógyít", en: "🕰️🩹❤️|Time heals all wounds"}}
+- {id: emo-0171, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🤝🆘💛|Bajban ismerszik meg a barát", en: "🤝🆘💛|A friend in need is a friend indeed"}}
+- {id: emo-0172, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🍯🧵👀|Elhúzza az orra előtt a mézesmadzagot", en: "🥕🪢🐴|Dangle a carrot"}}
+- {id: emo-0173, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🪨🫀😐|Kőből van a szíve", en: "🪨🫀😐|A heart of stone"}}
+- {id: emo-0174, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🌱🌾🚜|Ki mint vet, úgy arat", en: "🌱🌾🚜|You reap what you sow"}}
+- {id: emo-0175, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🧊🦶😨|Inába szállt a bátorsága", en: "🧊🦶😨|Get cold feet"}}
+- {id: emo-0176, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👅🦷🤫|Fogd a nyelved", en: "👅🦷🤫|Hold your tongue"}}
+- {id: emo-0177, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👀🖐️😮|Nem hisz a szemének", en: "👀🖐️😮|Can't believe your eyes"}}
+- {id: emo-0178, spice: 0, intimacy: 0, tags: [saying], text: {hu: "❤️👄🗣️|Ami a szívén, az a száján", en: "❤️👕👀|Wear your heart on your sleeve"}}
+- {id: emo-0179, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🧱👂🤫|A falnak is füle van", en: "🧱👂🤫|Walls have ears"}}
+- {id: emo-0180, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🪡🧵🔍|Tűt keres a szénakazalban", en: "🪡🧵🔍|A needle in a haystack"}}
+- {id: emo-0181, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🌧️🪣💦|Cseberből vederbe", en: "🌧️🪣💦|Out of the frying pan into the fire"}}
+- {id: emo-0182, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🚪🏠👋|Ajtóstul ront a házba", en: "🚪🏠👋|Barge in like a bull in a china shop"}}
+- {id: emo-0183, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🪨🪨💥|Kő kövön nem marad", en: "🪨🪨🪨|Leave no stone unturned"}}
+- {id: emo-0184, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🪙🚫💯|Fabatkát sem ér", en: "🪙🚫💯|Not worth a brass farthing"}}
+- {id: emo-0185, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🍲👅😋|Összefut a nyál a szájában", en: "🍲👅😋|Make your mouth water"}}
+- {id: emo-0186, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🃏☝️⚠️|Ne tegyél fel mindent egy lapra", en: "🥚🧺⚠️|Don't put all your eggs in one basket"}}
+- {id: emo-0187, spice: 0, intimacy: 0, tags: [saying], text: {hu: "😁🦷⚪|Kimutatja a foga fehérjét", en: "🎨🏳️😠|Show your true colours"}}
+- {id: emo-0188, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👑🧍😌|Fejébe szállt a dicsőség", en: "👑🧍😌|Success went to their head"}}
+- {id: emo-0189, spice: 0, intimacy: 0, tags: [saying], text: {hu: "💧🫗🥛|Tiszta vizet önt a pohárba", en: "🧊🫗💬|Come clean"}}
+- {id: emo-0190, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🌰🔥✋|Mással kapartatja ki a gesztenyét", en: "🌰🔥✋|Pull someone's chestnuts out of the fire"}}
+- {id: emo-0191, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🥣🥄↩️|Megissza a levét", en: "🎵😬🎺|Face the music"}}
+- {id: emo-0192, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🌊👂🔇|Füle botját sem mozdítja", en: "🌊👂🔇|Turn a deaf ear"}}
+- {id: emo-0193, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🪵⚙️⭕|Fából vaskarika", en: "⬛⭕❓|A square circle"}}
+- {id: emo-0194, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🥛🫗😢|Kár a kiömlött tejért sírni", en: "🥛🫗😢|Don't cry over spilt milk"}}
+- {id: emo-0195, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🏠🔥🚒|Ég a ház a feje fölött", en: "🏠🔥🚒|The house is on fire over their head"}}
+- {id: emo-0196, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🧵✂️🔚|Elszakadt a cérna", en: "🧵✂️🔚|At the end of your tether"}}
+- {id: emo-0197, spice: 0, intimacy: 0, tags: [saying], text: {hu: "👛🕸️🚫|Nincs egy fia vasa sem", en: "👛❌📛|Not have a penny to your name"}}
+- {id: emo-0198, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🧂🩹😖|Sót hint a sebére", en: "🧂🩹😖|Rub salt into the wound"}}
+- {id: emo-0199, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🏰☁️💭|Légvárakat épít", en: "🏰☁️💭|Build castles in the air"}}
+- {id: emo-0200, spice: 0, intimacy: 0, tags: [saying], text: {hu: "🏔️➡️🤏|Bolhából elefántot csinál", en: "🏔️➡️🤏|Make a mountain out of a molehill"}}
+- {id: emo-0201, spice: 0, intimacy: 0, tags: [song], text: {hu: "🌨️❄️🤍|Hull a pelyhes fehér hó", en: "⭐❓💎|Twinkle, Twinkle, Little Star"}}
+- {id: emo-0202, spice: 0, intimacy: 0, tags: [song], text: {hu: "🐞✈️|Katalinka, szállj el", en: "👴🚜🐄|Old MacDonald Had a Farm"}}
+- {id: emo-0203, spice: 0, intimacy: 0, tags: [song], text: {hu: "🌧️🌧️💧|Ess, eső, ess", en: "🎂🕯️🎁|Happy Birthday to You"}}
+- {id: emo-0204, spice: 0, intimacy: 0, tags: [song], text: {hu: "🌞☁️👋|Süss fel nap", en: "🌙🤫⭐|Silent Night"}}
+- {id: emo-0205, spice: 0, intimacy: 0, tags: [song], text: {hu: "⛓️🔗💃|Lánc, lánc, eszterlánc", en: "🎄🙏🎉|We Wish You a Merry Christmas"}}
+- {id: emo-0206, spice: 0, intimacy: 0, tags: [song], text: {hu: "🌱🌬️💧|Tavaszi szél vizet áraszt", en: "🌨️🙏❄️|Let It Snow"}}
+- {id: emo-0207, spice: 0, intimacy: 0, tags: [song], text: {hu: "🦆🛁💦|Kis kacsa fürdik", en: "⚪🎄☃️|White Christmas"}}
+- {id: emo-0208, spice: 0, intimacy: 0, tags: [song], text: {hu: "🐌🏠🔥|Csiga-biga gyere ki", en: "🔴🦌🛷|Rudolph the Red-Nosed Reindeer"}}
+- {id: emo-0209, spice: 0, intimacy: 0, tags: [song], text: {hu: "🐰🪑🌱|Nyuszi ül a fűben", en: "⛄🎩🚬|Frosty the Snowman"}}
+- {id: emo-0210, spice: 0, intimacy: 0, tags: [song], text: {hu: "🐿️🌰🌳|Mókuska, mókuska", en: "🌲🎄✨|O Christmas Tree"}}
+- {id: emo-0211, spice: 0, intimacy: 0, tags: [song], text: {hu: "🫣🌿🚪|Bújj, bújj, zöld ág", en: "🚣🚣🌊|Row, Row, Row Your Boat"}}
+- {id: emo-0212, spice: 0, intimacy: 0, tags: [song], text: {hu: "🌙⭐😴|Csillagok, csillagok", en: "🐑⚫🧶|Baa, Baa, Black Sheep"}}
+- {id: emo-0213, spice: 0, intimacy: 0, tags: [song], text: {hu: "🚂🚂💨|Megy a gőzös", en: "🌉⬇️🇬🇧|London Bridge Is Falling Down"}}
+- {id: emo-0214, spice: 0, intimacy: 0, tags: [song], text: {hu: "🐮⚫⚪|Boci, boci tarka", en: "🚌🛞🔄|The Wheels on the Bus"}}
+- {id: emo-0215, spice: 0, intimacy: 0, tags: [song], text: {hu: "🟣🌳⬇️|Hull a szilva a fáról", en: "🕷️🌧️⬆️|Itsy Bitsy Spider"}}
+- {id: emo-0216, spice: 0, intimacy: 0, tags: [song], text: {hu: "🏰🟩✨|Cifra palota", en: "👧🐑🏫|Mary Had a Little Lamb"}}
+- {id: emo-0217, spice: 0, intimacy: 0, tags: [song], text: {hu: "🕯️🔥🎶|Ég a gyertya, ég", en: "🥚🧱💥|Humpty Dumpty"}}
+- {id: emo-0218, spice: 0, intimacy: 0, tags: [song], text: {hu: "🏜️🐸💀|Száraz tónak nedves partján", en: "😊👏👏|If You're Happy and You Know It"}}
+- {id: emo-0219, spice: 0, intimacy: 0, tags: [song], text: {hu: "🏞️🌊🐦|A part alatt", en: "🗣️🦵🦶|Head, Shoulders, Knees and Toes"}}
+- {id: emo-0220, spice: 0, intimacy: 0, tags: [song], text: {hu: "👧🤍👗|Kis kece lányom", en: "🦁😌🌴|Hakuna Matata"}}
+- {id: emo-0221, spice: 0, intimacy: 0, tags: [song], text: {hu: "🤧🧣❓|Elvesztettem zsebkendőmet", en: "🦀🌊🎶|Under the Sea"}}
+- {id: emo-0222, spice: 0, intimacy: 0, tags: [song], text: {hu: "🎄👶🍰|Kiskarácsony, nagykarácsony", en: "👨‍🚀🛰️🎸|Space Oddity"}}
+- {id: emo-0223, spice: 0, intimacy: 0, tags: [song], text: {hu: "🤝👫🎉|Azért vannak a jó barátok", en: "🐦🆓🎸|Free Bird"}}
+- {id: emo-0224, spice: 0, intimacy: 0, tags: [song], text: {hu: "🦩🎻🥁|Gólya, gólya, gilice", en: "⚫⚪🕺|Black or White"}}
+- {id: emo-0225, spice: 0, intimacy: 0, tags: [song], text: {hu: "👑💕👧|Egyszer egy királyfi", en: "🚶☀️😄|Walking on Sunshine"}}
+- {id: emo-0226, spice: 0, intimacy: 0, tags: [song], text: {hu: "🐦👋🪽|Szállj el, kismadár", en: "🌧️👨👨|It's Raining Men"}}
+- {id: emo-0227, spice: 0, intimacy: 0, tags: [song], text: {hu: "🍇🌿🌞|Érik a szőlő", en: "🛣️🏡⛰️|Take Me Home, Country Roads"}}
+- {id: emo-0228, spice: 0, intimacy: 0, tags: [song], text: {hu: "🎋🏠🔝|Nád a házam teteje", en: "✈️🧳👋|Leaving on a Jet Plane"}}
+- {id: emo-0229, spice: 0, intimacy: 0, tags: [song], text: {hu: "⛰️❄️💧|A csitári hegyek alatt", en: "🛫🌙🎶|Fly Me to the Moon"}}
+- {id: emo-0230, spice: 0, intimacy: 0, tags: [song], text: {hu: "🏡🥒🌱|Kis kertemben uborka", en: "🚀👨‍🚀⭐|Rocket Man"}}
+- {id: emo-0231, spice: 0, intimacy: 0, tags: [song], text: {hu: "🤏🦟🐎|Megfogtam egy szúnyogot", en: "🌈🐦💭|Somewhere Over the Rainbow"}}
+- {id: emo-0232, spice: 0, intimacy: 0, tags: [song], text: {hu: "🚶🏙️🦃|Debrecenbe kéne menni", en: "☂️🌧️🎶|Singin’ in the Rain"}}
+- {id: emo-0233, spice: 0, intimacy: 0, tags: [song], text: {hu: "😴💭🌍|Álmodtam egy világot", en: "🍭👶🎸|Sweet Child o' Mine"}}
+- {id: emo-0234, spice: 0, intimacy: 0, tags: [song], text: {hu: "🚫👣🥮|Aki nem lép egyszerre", en: "🍬🍬🎶|Sugar, Sugar"}}
+- {id: emo-0235, spice: 0, intimacy: 0, tags: [song], text: {hu: "👼⬇️☁️|Mennyből az angyal", en: "💐💔💪|Flowers"}}
+- {id: emo-0236, spice: 0, intimacy: 0, tags: [song], text: {hu: "🐑👨‍🌾⭐|Pásztorok, pásztorok", en: "🏙️⬆️🕺|Uptown Funk"}}
+- {id: emo-0237, spice: 0, intimacy: 0, tags: [song], text: {hu: "🐦🤏🖐️|Csip-csip csóka", en: "🫨👋💃|Shake It Off"}}
+- {id: emo-0238, spice: 0, intimacy: 0, tags: [song], text: {hu: "❄️☃️🎄|Fehér karácsony", en: "📞🤙❓|Call Me Maybe"}}
+- {id: emo-0239, spice: 0, intimacy: 0, tags: [song], text: {hu: "🌲🎄✨|Ó, szép fenyő", en: "👋📱🕰️|Hello"}}
+- {id: emo-0240, spice: 0, intimacy: 0, tags: [song], text: {hu: "🥬⭕💚|Kerek a káposzta", en: "😄🎩👏|Happy"}}
+- {id: emo-0241, spice: 0, intimacy: 0, tags: [song], text: {hu: "🚶🚶🌳|Sétálunk, sétálunk", en: "📐🫵❤️|Shape of You"}}
+- {id: emo-0242, spice: 0, intimacy: 0, tags: [song], text: {hu: "👁️🔵😍|Az a szép, akinek a szeme kék", en: "😎💡🌃|Blinding Lights"}}
+- {id: emo-0243, spice: 0, intimacy: 0, tags: [song], text: {hu: "🐑👨‍🌾😌|A juhásznak jól megy dolga", en: "😈🧑🎤|Bad Guy"}}
+- {id: emo-0244, spice: 0, intimacy: 0, tags: [song], text: {hu: "🛶🌊➡️|Által mennék én a Tiszán", en: "🦁🗣️🎤|Roar"}}
+- {id: emo-0245, spice: 0, intimacy: 0, tags: [song], text: {hu: "🌸🏠💡|Virágéknál ég a világ", en: "🌬️🔁🎸|Wind of Change"}}
+- {id: emo-0246, spice: 0, intimacy: 0, tags: [song], text: {hu: "👧🦪💤|Gyöngyhajú lány", en: "🧱🎒🎸|Another Brick in the Wall"}}
+- {id: emo-0247, spice: 0, intimacy: 0, tags: [song], text: {hu: "🤔🌹🥀|Ha én rózsa volnék", en: "🕺❤️🏥|Stayin' Alive"}}
+- {id: emo-0248, spice: 0, intimacy: 0, tags: [song], text: {hu: "8️⃣⏰👷|8 óra munka", en: "🍬😴💭|Sweet Dreams"}}
+- {id: emo-0249, spice: 0, intimacy: 0, tags: [song], text: {hu: "🛢️💡🌃|Petróleumlámpa", en: "🙏🎸🔥|Livin' on a Prayer"}}
+- {id: emo-0250, spice: 0, intimacy: 0, tags: [song], text: {hu: "6️⃣7️⃣🛣️|A 67-es út", en: "💭🕊️🎹|Imagine"}}
+- {id: emo-0251, spice: 0, intimacy: 0, tags: [song], text: {hu: "👑🎤🎭|Bohemian Rhapsody", en: "👑🎤🎭|Bohemian Rhapsody"}}
+- {id: emo-0252, spice: 0, intimacy: 0, tags: [song], text: {hu: "🪨👏🎸|We Will Rock You", en: "🪨👏🎸|We Will Rock You"}}
+- {id: emo-0253, spice: 0, intimacy: 0, tags: [song], text: {hu: "🏆👑🥇|We Are the Champions", en: "🏆👑🥇|We Are the Champions"}}
+- {id: emo-0254, spice: 0, intimacy: 0, tags: [song], text: {hu: "💃👑🪩|Dancing Queen", en: "💃👑🪩|Dancing Queen"}}
+- {id: emo-0255, spice: 0, intimacy: 0, tags: [song], text: {hu: "👩‍👦😮🇮🇹|Mamma Mia", en: "👩‍👦😮🇮🇹|Mamma Mia"}}
+- {id: emo-0256, spice: 0, intimacy: 0, tags: [song], text: {hu: "⚔️🇧🇪🎤|Waterloo", en: "⚔️🇧🇪🎤|Waterloo"}}
+- {id: emo-0257, spice: 0, intimacy: 0, tags: [song], text: {hu: "🟡🚢🌊|Yellow Submarine", en: "🟡🚢🌊|Yellow Submarine"}}
+- {id: emo-0258, spice: 0, intimacy: 0, tags: [song], text: {hu: "🙏🤷🕊️|Let It Be", en: "🙏🤷🕊️|Let It Be"}}
+- {id: emo-0259, spice: 0, intimacy: 0, tags: [song], text: {hu: "🌅😊🎸|Here Comes the Sun", en: "🌅😊🎸|Here Comes the Sun"}}
+- {id: emo-0260, spice: 0, intimacy: 0, tags: [song], text: {hu: "📅⏪😔|Yesterday", en: "📅⏪😔|Yesterday"}}
+- {id: emo-0261, spice: 0, intimacy: 0, tags: [song], text: {hu: "🧟🌕🕺|Thriller", en: "🧟🌕🕺|Thriller"}}
+- {id: emo-0262, spice: 0, intimacy: 0, tags: [song], text: {hu: "🧤🌙🚶|Billie Jean", en: "🧤🌙🚶|Billie Jean"}}
+- {id: emo-0263, spice: 0, intimacy: 0, tags: [song], text: {hu: "🎄💔🎁|Last Christmas", en: "🎄💔🎁|Last Christmas"}}
+- {id: emo-0264, spice: 0, intimacy: 0, tags: [song], text: {hu: "🔔🛷🐎|Jingle Bells", en: "🔔🛷🐎|Jingle Bells"}}
+- {id: emo-0265, spice: 0, intimacy: 0, tags: [song], text: {hu: "🎄🙋🫵|All I Want for Christmas Is You", en: "🎄🙋🫵|All I Want for Christmas Is You"}}
+- {id: emo-0266, spice: 0, intimacy: 0, tags: [song], text: {hu: "👁️🐅🥊|Eye of the Tiger", en: "👁️🐅🥊|Eye of the Tiger"}}
+- {id: emo-0267, spice: 0, intimacy: 0, tags: [song], text: {hu: "⏳🔟🚀|The Final Countdown", en: "⏳🔟🚀|The Final Countdown"}}
+- {id: emo-0268, spice: 0, intimacy: 0, tags: [song], text: {hu: "🛣️🔥😈|Highway to Hell", en: "🛣️🔥😈|Highway to Hell"}}
+- {id: emo-0269, spice: 0, intimacy: 0, tags: [song], text: {hu: "🟣🌧️🎸|Purple Rain", en: "🟣🌧️🎸|Purple Rain"}}
+- {id: emo-0270, spice: 0, intimacy: 0, tags: [song], text: {hu: "🏨🌴🚗|Hotel California", en: "🏨🌴🚗|Hotel California"}}
+- {id: emo-0271, spice: 0, intimacy: 0, tags: [song], text: {hu: "🪜☁️🎸|Stairway to Heaven", en: "🪜☁️🎸|Stairway to Heaven"}}
+- {id: emo-0272, spice: 0, intimacy: 0, tags: [song], text: {hu: "❄️👐🎶|Let It Go", en: "❄️👐🎶|Let It Go"}}
+- {id: emo-0273, spice: 0, intimacy: 0, tags: [song], text: {hu: "❤️♾️🚢|My Heart Will Go On", en: "❤️♾️🚢|My Heart Will Go On"}}
+- {id: emo-0274, spice: 0, intimacy: 0, tags: [song], text: {hu: "☂️👸🌧️|Umbrella", en: "☂️👸🌧️|Umbrella"}}
+- {id: emo-0275, spice: 0, intimacy: 0, tags: [song], text: {hu: "💍👩‍🦰💃|Single Ladies", en: "💍👩‍🦰💃|Single Ladies"}}
+- {id: emo-0276, spice: 0, intimacy: 0, tags: [song], text: {hu: "🦈👶🎶|Baby Shark", en: "🦈👶🎶|Baby Shark"}}
+- {id: emo-0277, spice: 0, intimacy: 0, tags: [song], text: {hu: "🐢🇵🇷🎶|Despacito", en: "🐢🇵🇷🎶|Despacito"}}
+- {id: emo-0278, spice: 0, intimacy: 0, tags: [song], text: {hu: "🐎🕶️🕺|Gangnam Style", en: "🐎🕶️🕺|Gangnam Style"}}
+- {id: emo-0279, spice: 0, intimacy: 0, tags: [song], text: {hu: "💃🙆🎉|Macarena", en: "💃🙆🎉|Macarena"}}
+- {id: emo-0280, spice: 0, intimacy: 0, tags: [song], text: {hu: "👱‍♀️🎀🚗|Barbie Girl", en: "👱‍♀️🎀🚗|Barbie Girl"}}

@@ -1,41 +1,121 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: bingo-0001, spice: 0, intimacy: 0, text: {hu: "Aki járt már Ázsiában", en: "Who has been to Asia"}}
-- {id: bingo-0002, spice: 0, intimacy: 0, text: {hu: "Akinek van testvére", en: "Who has a sibling"}}
-- {id: bingo-0003, spice: 0, intimacy: 0, text: {hu: "Aki játszik hangszeren", en: "Who plays an instrument"}}
-- {id: bingo-0004, spice: 0, intimacy: 0, text: {hu: "Aki három nyelven tud köszönni", en: "Who can say hello in three languages"}}
-- {id: bingo-0005, spice: 0, intimacy: 0, text: {hu: "Aki ma reggel kávézott", en: "Who had coffee this morning"}}
-- {id: bingo-0006, spice: 0, intimacy: 0, text: {hu: "Akinek van háziállata", en: "Who has a pet"}}
-- {id: bingo-0007, spice: 0, intimacy: 0, text: {hu: "Aki futott már maratont vagy félmaratont", en: "Who has run a marathon or half"}}
-- {id: bingo-0008, spice: 0, intimacy: 0, text: {hu: "Aki szereti az ananászos pizzát", en: "Who likes pineapple on pizza"}}
-- {id: bingo-0009, spice: 0, intimacy: 0, text: {hu: "Aki ugyanabban a hónapban született, mint te", en: "Who was born in your birth month"}}
-- {id: bingo-0010, spice: 0, intimacy: 0, text: {hu: "Aki szerepelt már a tévében", en: "Who has been on TV"}}
-- {id: bingo-0011, spice: 0, intimacy: 0, text: {hu: "Aki tud zsonglőrködni", en: "Who can juggle"}}
-- {id: bingo-0012, spice: 0, intimacy: 0, text: {hu: "Akinek volt már eltört csontja", en: "Who has broken a bone"}}
-- {id: bingo-0013, spice: 0, intimacy: 0, text: {hu: "Aki balkezes", en: "Who is left-handed"}}
-- {id: bingo-0014, spice: 0, intimacy: 0, text: {hu: "Aki olvasott könyvet ebben a hónapban", en: "Who read a book this month"}}
-- {id: bingo-0015, spice: 0, intimacy: 0, text: {hu: "Aki ugrott már ejtőernyővel vagy bungee-t", en: "Who has skydived or bungee jumped"}}
-- {id: bingo-0016, spice: 0, intimacy: 0, text: {hu: "Aki főzött már tíz embernek", en: "Who has cooked for ten people"}}
-- {id: bingo-0017, spice: 0, intimacy: 0, text: {hu: "Aki alszik zokniban", en: "Who sleeps in socks"}}
-- {id: bingo-0018, spice: 0, intimacy: 0, text: {hu: "Aki találkozott már hírességgel", en: "Who has met a celebrity"}}
-- {id: bingo-0019, spice: 0, intimacy: 0, text: {hu: "Aki lakott már külföldön", en: "Who has lived abroad"}}
-- {id: bingo-0020, spice: 0, intimacy: 0, text: {hu: "Aki tud fütyülni két ujjal", en: "Who can whistle with two fingers"}}
-- {id: bingo-0021, spice: 0, intimacy: 0, text: {hu: "Aki elaludt már moziban", en: "Who has fallen asleep at the cinema"}}
-- {id: bingo-0022, spice: 0, intimacy: 0, text: {hu: "Aki gyűjt valamit", en: "Who collects something"}}
-- {id: bingo-0023, spice: 0, intimacy: 0, text: {hu: "Aki fél a magasban", en: "Who is afraid of heights"}}
-- {id: bingo-0024, spice: 0, intimacy: 0, text: {hu: "Aki táncolt ezen a héten", en: "Who danced this week"}}
-- {id: bingo-0025, spice: 0, intimacy: 0, text: {hu: "Aki tud egy bűvésztrükköt", en: "Who knows a magic trick"}}
-- {id: bingo-0026, spice: 0, intimacy: 0, text: {hu: "Akinek a neve ugyanazzal a betűvel kezdődik, mint a tiéd", en: "Who shares your first initial"}}
-- {id: bingo-0027, spice: 0, intimacy: 0, text: {hu: "Aki volt már koncerten idén", en: "Who has been to a concert this year"}}
-- {id: bingo-0028, spice: 0, intimacy: 0, text: {hu: "Aki tud úszni pillangóban", en: "Who can swim butterfly"}}
-- {id: bingo-0029, spice: 0, intimacy: 0, text: {hu: "Aki látta a tengert az elmúlt évben", en: "Who saw the sea in the past year"}}
-- {id: bingo-0030, spice: 0, intimacy: 0, text: {hu: "Aki reggel futni jár", en: "Who goes running in the morning"}}
-- {id: bingo-0031, spice: 0, intimacy: 0, text: {hu: "Aki tud kötni vagy horgolni", en: "Who can knit or crochet"}}
-- {id: bingo-0032, spice: 0, intimacy: 0, text: {hu: "Aki evett már rovart", en: "Who has eaten an insect"}}
-- {id: bingo-0033, spice: 0, intimacy: 0, text: {hu: "Aki egyke", en: "Who is an only child"}}
-- {id: bingo-0034, spice: 0, intimacy: 0, text: {hu: "Aki beszél egy szót japánul", en: "Who knows a word of Japanese"}}
-- {id: bingo-0035, spice: 0, intimacy: 0, text: {hu: "Aki ült már lovon", en: "Who has ridden a horse"}}
-- {id: bingo-0036, spice: 0, intimacy: 0, text: {hu: "Aki reggel elnyomta az ébresztőt", en: "Who snoozed the alarm this morning"}}
-- {id: bingo-0037, spice: 0, intimacy: 0, text: {hu: "Aki tud sakkozni", en: "Who can play chess"}}
-- {id: bingo-0038, spice: 0, intimacy: 0, text: {hu: "Akinek van tetoválása", en: "Who has a tattoo"}}
-- {id: bingo-0039, spice: 0, intimacy: 0, text: {hu: "Aki nyert már valamit sorsoláson", en: "Who has won a raffle"}}
-- {id: bingo-0040, spice: 0, intimacy: 0, text: {hu: "Aki sütött kenyeret", en: "Who has baked bread"}}
+- {id: bingo-0001, spice: 0, intimacy: 0, text: {hu: "Aki sütött már kenyeret", en: "Who has baked bread"}}
+- {id: bingo-0002, spice: 0, intimacy: 0, text: {hu: "Aki utazott már éjszakai vonaton", en: "Who has travelled on a night train"}}
+- {id: bingo-0003, spice: 0, intimacy: 0, text: {hu: "Aki tud kerékpározni", en: "Who can ride a bike"}}
+- {id: bingo-0004, spice: 0, intimacy: 0, text: {hu: "Aki nevelt már szobanövényt", en: "Who has grown a houseplant"}}
+- {id: bingo-0005, spice: 0, intimacy: 0, text: {hu: "Aki szeret társasjátékozni", en: "Who likes playing board games"}}
+- {id: bingo-0006, spice: 0, intimacy: 0, text: {hu: "Aki tanult már idegen nyelvet", en: "Who has studied a foreign language"}}
+- {id: bingo-0007, spice: 0, intimacy: 0, text: {hu: "Aki látott már sünit a természetben", en: "Who has seen a hedgehog in the wild"}}
+- {id: bingo-0008, spice: 0, intimacy: 0, text: {hu: "Aki készített már fényképalbumot", en: "Who has made a photo album"}}
+- {id: bingo-0009, spice: 0, intimacy: 0, text: {hu: "Aki járt már szabadtéri koncerten", en: "Who has been to an open-air concert"}}
+- {id: bingo-0010, spice: 0, intimacy: 0, text: {hu: "Aki gyerekként gyűjtött matricákat", en: "Who collected stickers as a child"}}
+- {id: bingo-0011, spice: 0, intimacy: 0, text: {hu: "Aki főzött már több emberre", en: "Who has cooked for several people"}}
+- {id: bingo-0012, spice: 0, intimacy: 0, text: {hu: "Aki kirándult már hegyekben", en: "Who has hiked in the mountains"}}
+- {id: bingo-0013, spice: 0, intimacy: 0, text: {hu: "Aki próbált már jógázni", en: "Who has tried yoga"}}
+- {id: bingo-0014, spice: 0, intimacy: 0, text: {hu: "Aki tartott már háziállatot", en: "Who has kept a pet"}}
+- {id: bingo-0015, spice: 0, intimacy: 0, text: {hu: "Aki szeret rejtvényt fejteni", en: "Who likes solving puzzles"}}
+- {id: bingo-0016, spice: 0, intimacy: 0, text: {hu: "Aki szerepelt már iskolai előadáson", en: "Who has performed in a school show"}}
+- {id: bingo-0017, spice: 0, intimacy: 0, text: {hu: "Aki használt már térképet kiránduláshoz", en: "Who has used a map for a hike"}}
+- {id: bingo-0018, spice: 0, intimacy: 0, text: {hu: "Aki készített már saját kezűleg ajándékot", en: "Who has made a gift by hand"}}
+- {id: bingo-0019, spice: 0, intimacy: 0, text: {hu: "Aki dolgozott már csapatban egy közös feladaton", en: "Who has worked in a team on a shared task"}}
+- {id: bingo-0020, spice: 0, intimacy: 0, text: {hu: "Aki szívesen néz természetfilmeket", en: "Who enjoys watching nature films"}}
+- {id: bingo-0021, spice: 0, intimacy: 0, text: {hu: "Aki kóstolt már tengeri ételt", en: "Who has tried seafood"}}
+- {id: bingo-0022, spice: 0, intimacy: 0, text: {hu: "Aki aludt már sátorban", en: "Who has slept in a tent"}}
+- {id: bingo-0023, spice: 0, intimacy: 0, text: {hu: "Aki úszott már tóban", en: "Who has swum in a lake"}}
+- {id: bingo-0024, spice: 0, intimacy: 0, text: {hu: "Aki ültetett már fűszernövényt", en: "Who has planted a herb"}}
+- {id: bingo-0025, spice: 0, intimacy: 0, text: {hu: "Aki játszik valamilyen hangszeren", en: "Who plays an instrument"}}
+- {id: bingo-0026, spice: 0, intimacy: 0, text: {hu: "Aki járt már könyvtárban tanulni", en: "Who has studied in a library"}}
+- {id: bingo-0027, spice: 0, intimacy: 0, text: {hu: "Aki simogatott már lovat", en: "Who has petted a horse"}}
+- {id: bingo-0028, spice: 0, intimacy: 0, text: {hu: "Aki állított már össze közös lejátszási listát", en: "Who has put together a shared playlist"}}
+- {id: bingo-0029, spice: 0, intimacy: 0, text: {hu: "Aki szervezett már meglepetést valakinek", en: "Who has organised a surprise for someone"}}
+- {id: bingo-0030, spice: 0, intimacy: 0, text: {hu: "Aki gyerekként épített bunkert takarókból", en: "Who built a blanket fort as a child"}}
+- {id: bingo-0031, spice: 0, intimacy: 0, text: {hu: "Aki evett már csípős ételt", en: "Who has eaten spicy food"}}
+- {id: bingo-0032, spice: 0, intimacy: 0, text: {hu: "Aki hajózott már tavon", en: "Who has sailed on a lake"}}
+- {id: bingo-0033, spice: 0, intimacy: 0, text: {hu: "Aki részt vett már váltóversenyen", en: "Who has taken part in a relay race"}}
+- {id: bingo-0034, spice: 0, intimacy: 0, text: {hu: "Aki kapott már virágot ajándékba", en: "Who has been given flowers"}}
+- {id: bingo-0035, spice: 0, intimacy: 0, text: {hu: "Aki kipróbálta már a festést", en: "Who has tried painting"}}
+- {id: bingo-0036, spice: 0, intimacy: 0, text: {hu: "Aki tartott már kiselőadást", en: "Who has given a short talk"}}
+- {id: bingo-0037, spice: 0, intimacy: 0, text: {hu: "Aki látott már delfint", en: "Who has seen a dolphin"}}
+- {id: bingo-0038, spice: 0, intimacy: 0, text: {hu: "Aki tanított már meg valakit egy alkalmazás használatára", en: "Who has taught someone to use an app"}}
+- {id: bingo-0039, spice: 0, intimacy: 0, text: {hu: "Aki vitt már süteményt közös ünneplésre", en: "Who has brought a cake to a shared celebration"}}
+- {id: bingo-0040, spice: 0, intimacy: 0, text: {hu: "Aki szokott kézzel írt listát készíteni", en: "Who usually makes handwritten lists"}}
+- {id: bingo-0041, spice: 0, intimacy: 0, text: {hu: "Aki készített már házi fagylaltot", en: "Who has made homemade ice cream"}}
+- {id: bingo-0042, spice: 0, intimacy: 0, text: {hu: "Aki meglátogatott már egy várat", en: "Who has visited a castle"}}
+- {id: bingo-0043, spice: 0, intimacy: 0, text: {hu: "Aki játszott már tollaslabdát", en: "Who has played badminton"}}
+- {id: bingo-0044, spice: 0, intimacy: 0, text: {hu: "Aki gondozott már kertet", en: "Who has looked after a garden"}}
+- {id: bingo-0045, spice: 0, intimacy: 0, text: {hu: "Aki szívesen olvas krimit", en: "Who likes reading crime novels"}}
+- {id: bingo-0046, spice: 0, intimacy: 0, text: {hu: "Aki részt vett már iskolai kiránduláson", en: "Who has been on a school trip"}}
+- {id: bingo-0047, spice: 0, intimacy: 0, text: {hu: "Aki figyelt már madarakat", en: "Who has watched birds"}}
+- {id: bingo-0048, spice: 0, intimacy: 0, text: {hu: "Aki beszélgetett már videóhívásban külföldön élő ismerőssel", en: "Who has had a video call with a friend living abroad"}}
+- {id: bingo-0049, spice: 0, intimacy: 0, text: {hu: "Aki volt már vendéglátó egy ünnepen", en: "Who has hosted a celebration"}}
+- {id: bingo-0050, spice: 0, intimacy: 0, text: {hu: "Aki gyerekként tanult biciklizni", en: "Who learned to ride a bike as a child"}}
+- {id: bingo-0051, spice: 0, intimacy: 0, text: {hu: "Aki készített már palacsintát másoknak", en: "Who has made pancakes for others"}}
+- {id: bingo-0052, spice: 0, intimacy: 0, text: {hu: "Aki utazott már komppal", en: "Who has travelled on a ferry"}}
+- {id: bingo-0053, spice: 0, intimacy: 0, text: {hu: "Aki kipróbálta már a korcsolyázást", en: "Who has tried ice skating"}}
+- {id: bingo-0054, spice: 0, intimacy: 0, text: {hu: "Aki ismer egy csillagképet", en: "Who knows a constellation"}}
+- {id: bingo-0055, spice: 0, intimacy: 0, text: {hu: "Aki szokott zenét hallgatni főzés közben", en: "Who usually listens to music while cooking"}}
+- {id: bingo-0056, spice: 0, intimacy: 0, text: {hu: "Aki tanult már valamit egy munkatársától", en: "Who has learned something from a colleague"}}
+- {id: bingo-0057, spice: 0, intimacy: 0, text: {hu: "Aki részt vett már közös szemétszedésen", en: "Who has taken part in a group litter pick"}}
+- {id: bingo-0058, spice: 0, intimacy: 0, text: {hu: "Aki megünnepelte már egy barátja sikerét", en: "Who has celebrated a friend's success"}}
+- {id: bingo-0059, spice: 0, intimacy: 0, text: {hu: "Aki játszott már építőkockákkal", en: "Who has played with building blocks"}}
+- {id: bingo-0060, spice: 0, intimacy: 0, text: {hu: "Aki látogatott már múzeumot társasággal", en: "Who has visited a museum with a group"}}
+- {id: bingo-0061, spice: 1, intimacy: 1, text: {hu: "Aki tapsolt már rosszkor egy előadáson", en: "Who has clapped at the wrong moment during a performance"}}
+- {id: bingo-0062, spice: 1, intimacy: 1, text: {hu: "Aki odaégetett már ételt vendégség előtt", en: "Who has burned the food before guests arrived"}}
+- {id: bingo-0063, spice: 1, intimacy: 1, text: {hu: "Aki énekelt már hamisan mások előtt", en: "Who has sung off-key in front of others"}}
+- {id: bingo-0064, spice: 1, intimacy: 1, text: {hu: "Aki rossz irányba indult már egy közös kiránduláson", en: "Who has set off in the wrong direction on a group hike"}}
+- {id: bingo-0065, spice: 1, intimacy: 1, text: {hu: "Aki túl korán érkezett már meg egy buliba", en: "Who has arrived at a party too early"}}
+- {id: bingo-0066, spice: 1, intimacy: 1, text: {hu: "Aki elrontotta már egy ismerőse nevét bemutatkozáskor", en: "Who has got an acquaintance's name wrong while introducing them"}}
+- {id: bingo-0067, spice: 1, intimacy: 1, text: {hu: "Aki küldött már véletlenül rossz matricát egy beszélgetésbe", en: "Who has accidentally sent the wrong sticker in a chat"}}
+- {id: bingo-0068, spice: 1, intimacy: 1, text: {hu: "Aki kinevetett már egy viccet anélkül hogy értette volna", en: "Who has laughed at a joke without getting it"}}
+- {id: bingo-0069, spice: 1, intimacy: 1, text: {hu: "Aki megbotlott már tánc közben", en: "Who has stumbled while dancing"}}
+- {id: bingo-0070, spice: 1, intimacy: 1, text: {hu: "Aki vásárolt már ajándékot az utolsó pillanatban", en: "Who has bought a gift at the last minute"}}
+- {id: bingo-0071, spice: 1, intimacy: 1, text: {hu: "Aki viselt már ruhát fordítva egy közös programon", en: "Who has worn clothes inside out at a group event"}}
+- {id: bingo-0072, spice: 1, intimacy: 1, text: {hu: "Aki próbált már lenyűgözni valakit a főztjével", en: "Who has tried to impress someone with their cooking"}}
+- {id: bingo-0073, spice: 1, intimacy: 1, text: {hu: "Aki belekavarodott már egy ünnepi köszöntőbe", en: "Who has got tangled up in a festive toast"}}
+- {id: bingo-0074, spice: 1, intimacy: 1, text: {hu: "Aki túl hangosan beszélt már egy csendes helyen", en: "Who has talked too loudly in a quiet place"}}
+- {id: bingo-0075, spice: 1, intimacy: 1, text: {hu: "Aki rossz ajtón lépett már be egy találkozóra", en: "Who has walked through the wrong door to a meeting"}}
+- {id: bingo-0076, spice: 1, intimacy: 1, text: {hu: "Aki eltévesztette már egy társasjáték szabályát", en: "Who has got the rules of a board game wrong"}}
+- {id: bingo-0077, spice: 1, intimacy: 1, text: {hu: "Aki kapott már zavarba ejtő bókot", en: "Who has received an embarrassing compliment"}}
+- {id: bingo-0078, spice: 1, intimacy: 1, text: {hu: "Aki félreértett már egy idegen nyelvű étlapot", en: "Who has misread a menu in a foreign language"}}
+- {id: bingo-0079, spice: 1, intimacy: 1, text: {hu: "Aki leejtett már egy tortát ünneplés közben", en: "Who has dropped a cake while celebrating"}}
+- {id: bingo-0080, spice: 1, intimacy: 1, text: {hu: "Aki szólított már tanárt más néven", en: "Who has called a teacher by another name"}}
+- {id: bingo-0081, spice: 1, intimacy: 1, text: {hu: "Aki felismert már valakit túl későn az utcán", en: "Who has recognised someone too late in the street"}}
+- {id: bingo-0082, spice: 1, intimacy: 1, text: {hu: "Aki vállalt már szereplést némi lámpaláz ellenére", en: "Who has agreed to perform despite stage fright"}}
+- {id: bingo-0083, spice: 1, intimacy: 1, text: {hu: "Aki rossz csomagot vett már le a futószalagról", en: "Who has picked up the wrong bag from the baggage belt"}}
+- {id: bingo-0084, spice: 1, intimacy: 1, text: {hu: "Aki vitatkozott már egy film befejezésén", en: "Who has argued about the ending of a film"}}
+- {id: bingo-0085, spice: 1, intimacy: 1, text: {hu: "Aki túl sok sót tett már a közös vacsorába", en: "Who has put too much salt in a shared dinner"}}
+- {id: bingo-0086, spice: 1, intimacy: 1, text: {hu: "Aki leégett már a napon egy kiránduláson", en: "Who has got sunburnt on a hike"}}
+- {id: bingo-0087, spice: 1, intimacy: 1, text: {hu: "Aki összekevert már két vendéget egy összejövetelen", en: "Who has mixed up two guests at a gathering"}}
+- {id: bingo-0088, spice: 1, intimacy: 1, text: {hu: "Aki elrontott már egy közös fotót pislogással", en: "Who has spoiled a group photo by blinking"}}
+- {id: bingo-0089, spice: 1, intimacy: 1, text: {hu: "Aki csatlakozott már tévedésből mások csoportjához", en: "Who has joined someone else's group by mistake"}}
+- {id: bingo-0090, spice: 1, intimacy: 1, text: {hu: "Aki táncolt már olyan dalra amit nem szeretett", en: "Who has danced to a song they didn't like"}}
+- {id: bingo-0091, spice: 2, intimacy: 1, text: {hu: "Aki dolgozott már másnaposan", en: "Who has worked with a hangover"}}
+- {id: bingo-0092, spice: 2, intimacy: 1, text: {hu: "Aki írt már éjszaka egy volt párjának", en: "Who has texted an ex late at night"}}
+- {id: bingo-0093, spice: 2, intimacy: 1, text: {hu: "Aki titkolta már egy vásárlás árát", en: "Who has hidden the price of a purchase"}}
+- {id: bingo-0094, spice: 2, intimacy: 1, text: {hu: "Aki költözött már el lakótárssal való konfliktus miatt", en: "Who has moved out because of a conflict with a flatmate"}}
+- {id: bingo-0095, spice: 2, intimacy: 1, text: {hu: "Aki beszélt már egy barátjáról a háta mögött", en: "Who has talked about a friend behind their back"}}
+- {id: bingo-0096, spice: 2, intimacy: 1, text: {hu: "Aki halogatott már fogorvosi időpontot", en: "Who has put off a dentist appointment"}}
+- {id: bingo-0097, spice: 2, intimacy: 1, text: {hu: "Aki kételkedett már a pályaválasztásában", en: "Who has doubted their career choice"}}
+- {id: bingo-0098, spice: 2, intimacy: 1, text: {hu: "Aki mondott már le programot kitalált indokkal", en: "Who has cancelled plans with a made-up excuse"}}
+- {id: bingo-0099, spice: 2, intimacy: 1, text: {hu: "Aki bánta már meg egy közösségi oldalon tett bejegyzését", en: "Who has regretted a post on social media"}}
+- {id: bingo-0100, spice: 2, intimacy: 1, text: {hu: "Aki kért már kölcsön pénzt a hónap végén", en: "Who has borrowed money at the end of the month"}}
+- {id: bingo-0101, spice: 2, intimacy: 1, text: {hu: "Aki vitatkozott már a családjával az életmódjáról", en: "Who has argued with their family about their lifestyle"}}
+- {id: bingo-0102, spice: 2, intimacy: 1, text: {hu: "Aki aludt már át egy fontos találkozót", en: "Who has overslept an important meeting"}}
+- {id: bingo-0103, spice: 2, intimacy: 1, text: {hu: "Aki olvasott már bele más naplójába engedély nélkül", en: "Who has read someone's diary without permission"}}
+- {id: bingo-0104, spice: 2, intimacy: 1, text: {hu: "Aki szakított már valakivel telefonon", en: "Who has broken up with someone over the phone"}}
+- {id: bingo-0105, spice: 2, intimacy: 1, text: {hu: "Aki halasztott már el egy számlabefizetést pénzhiány miatt", en: "Who has postponed paying a bill because of lack of money"}}
+- {id: bingo-0106, spice: 2, intimacy: 1, text: {hu: "Aki elhallgatta már egy munkahelyi hibáját", en: "Who has kept quiet about a mistake at work"}}
+- {id: bingo-0107, spice: 2, intimacy: 1, text: {hu: "Aki megbánta már hogy továbbadott egy baráti titkot", en: "Who has regretted passing on a friend's secret"}}
+- {id: bingo-0108, spice: 2, intimacy: 1, text: {hu: "Aki osztozott már hálószobán egy számára nehéz természetű útitárssal", en: "Who has shared a bedroom with a difficult travel companion"}}
+- {id: bingo-0109, spice: 2, intimacy: 1, text: {hu: "Aki maradt már fenn egész éjjel egy beadandó miatt", en: "Who has stayed up all night for a deadline"}}
+- {id: bingo-0110, spice: 2, intimacy: 1, text: {hu: "Aki tartott már attól hogy rossz benyomást tett egy randin", en: "Who has worried about making a bad impression on a date"}}
+- {id: bingo-0111, spice: 3, intimacy: 1, text: {hu: "Aki céges bulin becézte már véletlenül a főnökét", en: "Who has accidentally used a pet name for the boss at an office party"}}
+- {id: bingo-0112, spice: 3, intimacy: 1, text: {hu: "Aki esküvőn mondott már kínos pohárköszöntőt egy korábbi kalandjáról", en: "Who has given an embarrassing wedding toast about a past fling"}}
+- {id: bingo-0113, spice: 3, intimacy: 1, text: {hu: "Aki családi ünnepen hallotta már vissza a legkínosabb felnőttkori történetét", en: "Who has heard their most embarrassing adult story repeated at a family celebration"}}
+- {id: bingo-0114, spice: 3, intimacy: 1, text: {hu: "Aki nyitva maradt mikrofon mellett beszélt már sértően egy jelenlévőről", en: "Who has insulted someone present while the microphone was left on"}}
+- {id: bingo-0115, spice: 3, intimacy: 1, text: {hu: "Aki vendégségben tapasztalta már hogy kihallgatták egy bizalmas vallomását", en: "Who has found out as a guest that a private confession was overheard"}}
+- {id: bingo-0116, spice: 3, intimacy: 1, text: {hu: "Aki szólított már valakit véletlenül egy korábbi alkalmi partnere nevén", en: "Who has accidentally called someone by a former casual partner's name"}}
+- {id: bingo-0117, spice: 3, intimacy: 1, text: {hu: "Aki szállodában futott már össze ismerőssel egy titkolt alkalmi kapcsolat után", en: "Who has run into an acquaintance in a hotel after a secret fling"}}
+- {id: bingo-0118, spice: 3, intimacy: 1, text: {hu: "Aki boltban ejtett már ki intim játékszert a táskájából mások előtt", en: "Who has dropped an intimate toy from their bag in a shop in front of others"}}
+- {id: bingo-0119, spice: 3, intimacy: 1, text: {hu: "Aki iskolai találkozón került már szembe valakivel akiről kínos pletykát terjesztett", en: "Who has faced someone at a school reunion about whom they spread an embarrassing rumour"}}
+- {id: bingo-0120, spice: 3, intimacy: 1, text: {hu: "Aki házibulin döbbent már rá hogy valaki meghallotta amint őt utánozza", en: "Who has realised at a house party that someone overheard them imitating them"}}

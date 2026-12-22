@@ -53,7 +53,7 @@
 | Vadász, Szabadkőművesek, Látó és orgyilkos: kipróbálás társasággal | 8a (ellenőrizendő) | Kész, a lobbiban kapcsolható, alapból ki. Automata teszt játssza végig; böngészőben mind a négy látszott (8a, 10, 13). Társasággal még nem játszottuk |
 | Egy éjszaka és Árulók: még további szerepek (például Doppelgänger, Percival és Morgana) | 8+ | A kért négy bent van; ezek csak bővítési ötletek |
 | Az új lapok nyelvi és tartalmi átolvasása | 7c (rád vár) | 655 új lap került be (összesen 1900 körül), az ismétlődéseket kiszűrtük. Magyarul és angolul is érdemes végigolvasni, mert házibuliban az hat jól, ami a társaságnak ismerős. Bővíteni a YAML-fájlokban lehet |
-| Paklik bővítése gyűjtött ötletekkel | tartalom (rád vár) | Privát tartalom-repó nem kell (döntés: 2026-12-14). Mit és mennyit érdemes gyűjteni: [PAKLIK.md](PAKLIK.md); „Én még soha” (400 lap), „Felelsz vagy mersz” (400 lap), „Ki a legvalószínűbb?” (300 lap), „Pörgő” (300 lap), „Paranoia” (240 lap) és a Bulitábla (448 lap) kész (2026-12-14); a többi pakliból főleg a pikáns lapok hiányoznak |
+| Paklik bővítése gyűjtött ötletekkel | tartalom (rád vár) | Privát tartalom-repó nem kell (döntés: 2026-12-14). Mit és mennyit érdemes gyűjteni: [PAKLIK.md](PAKLIK.md); „Én még soha” (400 lap), „Felelsz vagy mersz” (400 lap), „Ki a legvalószínűbb?” (300 lap), „Pörgő” (300 lap), „Paranoia” (240 lap) és a Bulitábla (200 lap) kész (2026-12-14); a többi pakliból főleg a pikáns lapok hiányoznak |
 | Felhős szerver kipróbálása több telefonnal, mobilneten is | 2d (ellenőrizendő) | Különösen: ébredés alvásból, újracsatlakozás frissítés után |
 | 3c játékok és újdonságok kipróbálása valódi telefonokkal és TV-n | 3c (ellenőrizendő) | Különösen: a narrálás magyar hangja Androidon, az emojirejtvény emojijai a TV böngészőjében, a lánc-GIF elküldése |
 | Képernyőfotók összehasonlítása korábbi állapottal, világos téma, nagy betű | 3+ | A Roborazzi most csak elkészíti a képeket (CI-melléklet); referencia-képeket Linuxon kellene rögzíteni |
@@ -64,7 +64,7 @@
 | QR-kódos csatlakozás kipróbálása valódi telefonnal és TV-vel | 2b (ellenőrizendő) | Android + iPhone böngésző, okos-TV böngésző (régi TV-n a WebAssembly hiányozhat) |
 | Egytelefonos játékok böngészőben: kipróbálás iPhone-on | 5 (ellenőrizendő) | Kész: a böngésző a teljes appot futtatja, a paklik a szerverről jönnek. Asztali böngészőben, telefonméretben kipróbálva; iPhone Safari, hang, felolvasás, ébren tartás és a vissza gesztus még nem |
 | Böngészőben: Homlokra! döntéssel, kipróbálás valódi telefonon | 7a (ellenőrizendő) | Kész: a döntés böngészőben is „talált / passz”, iPhone-on előbb engedélyt kér. Asztali böngészőben szimulált mozdulatokkal ment (iPhone-ág is). A képernyőt a böngésző nem tudja elforgatni: forgatási zárral a szó állva marad |
-| Emoji-betűkészlet a webappban: kipróbálás iPhone-on és TV-n | 9c (ellenőrizendő) | Kész: a webapp a saját, 794 KB-os Noto Color Emoji kivonatát tölti be az első képernyő előtt (asztali böngészőben kipróbálva). Új emoji a paklikban a kivonat újragenerálását igényli (apps/web/.../emoji-licence.txt), addig a Google szerveréről jön, ahogy a saját paklik egyéb emojijai és néhány jel is |
+| Emoji-betűkészlet a webappban: kipróbálás iPhone-on és TV-n | 9c (ellenőrizendő) | Kész: a webapp a saját, 2 MB-os Noto Color Emoji kivonatát tölti be az első képernyő előtt (asztali böngészőben kipróbálva). Új emoji a paklikban a kivonat újragenerálását igényli (apps/web/.../emoji-licence.txt), addig a Google szerveréről jön, ahogy a saját paklik egyéb emojijai és néhány jel is |
 | Telepíthető webapp: kipróbálás iPhone-on és Androidon | 5 (ellenőrizendő) | Kész: kezdőképernyőre tehető, és az első betöltés után szerver nélkül is indul (asztali Chrome-ban kipróbálva). Csak https címen működik, a telefon saját (LAN) szerverén nem; az iPhone-os telepítés és offline indulás még nincs kipróbálva |
 | Több telefonos mód kipróbálása valódi telefonokkal, wifin | 2a (ellenőrizendő) | Windows tűzfal: a Java engedélyezése magánhálózaton |
 | 2c játékok végigjátszása valódi társasággal | 2c (ellenőrizendő) | Robotjátékosokkal mind a 27 végigfut; élőben csak Árnyalat, Gyorsabb kéz, bingó, kvíz, Ki ismer jobban? volt kipróbálva, azok is csak egy-egy körig |
@@ -99,8 +99,35 @@
 
 ---
 
+### Plusz szabályok a játékokhoz (és egy skill hozzá, később)
+
+Terv: egy skill, ami **minden játék** szabályát átnézi, és javasol valamit, amitől különlegesebb lesz, a játék lényegének megváltoztatása nélkül. Minden plusz szabály kikapcsolható, és alapból ki van kapcsolva. A skillnek előbb meg kell néznie, mi van már meg a kódban.
+
+Kezdőötletek a saját pakli nélküli játékokhoz (a kóddal még nincsenek összevetve):
+
+| Játék | Plusz szabály ötlet |
+|---|---|
+| Királykupa | A negyedik király előtt, aki királyt húzott, egy vicces szabályt tehet hozzá a végső feladathoz. |
+| Busz | „Jegyellenőr”: aki eltalálja a pontos értéket, egy büntetést átadhat másnak. |
+| Lóverseny | Félúton egyszer át lehet tenni a tétet, fele nyereményért. |
+| Gyorsabb kéz | Ritkán jön egy csapdajel, amire nem szabad koppintani. |
+| Sörpong / flip cup kupa | Vigaszág: a kiesett csapatok visszajöhetnek. Vízzel is játszható. |
+| Gyilkosos | Utolsó szó: a kiesett játékos egyetlen szót mondhat nyomnak. |
+| Egy éjszaka | Reggeli pletyka: a telefon egy igaz, de homályos információt mond. |
+| Árulók: küldetés | Egyszer a játékban a csapat nyílt szavazást kérhet. |
+| Árulók: törvény | Sajtótájékoztató: a kormány egy mondatban indokol, mielőtt a törvény kiderül. |
+| Árnyalat | Dupla vagy semmi: egyszer meg lehet duplázni a saját tippet. |
+| Összhang | Néma kör: előtte nincs megbeszélés, dupla pontért. |
+| Rajztelefon | Titkos stíluskör: egyetlen vonallal vagy csak formákkal kell rajzolni. |
+| Kié ez a kép? | A kép gazdája blöffölhet: ha a legtöbben másra szavaznak, pontot kap. |
+| Harmincegy | Játékonként egyszer csertilalom a következő játékosnak. |
+| Makaó | A kör győztese egy lapértékhez új hatást rendelhet a következő körre. |
+| Elnök | Az elnök a kör elején egy rövid, vicces törvényt hozhat. |
+| Párbaj (és kísérő) | Meccs elején választott, egyszer használható képesség. |
+| Römi, Kanaszta | Körönkénti bónuszcél a pontozóban, plusz pontért. |
+
 ## 💡 4. Új ötletek (még nem döntöttünk róluk)
 
 *(Ide kerül minden új ötlet, ami beszélgetés közben felmerül, amíg nem kerül be a tervbe.)*
 
-- –
+- **Skill később: „játék-extra”.** Részletek és kezdőötletek a 3. szakasz végén.

@@ -1,25 +1,121 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: cup-01, spice: 0, intimacy: 0, text: {hu: "A legjobb pizzafeltét", en: "The best pizza topping"}}
-- {id: cup-02, spice: 0, intimacy: 0, text: {hu: "A legrosszabb szupererő", en: "The worst superpower"}}
-- {id: cup-03, spice: 0, intimacy: 0, text: {hu: "A legidegesítőbb hang a világon", en: "The most annoying sound in the world"}}
-- {id: cup-04, spice: 0, intimacy: 0, text: {hu: "A legjobb dolog, amit ingyen kaphatsz", en: "The best thing you can get for free"}}
-- {id: cup-05, spice: 0, intimacy: 0, text: {hu: "Egy kutya legjobb neve", en: "The best name for a dog"}}
-- {id: cup-06, spice: 0, intimacy: 0, text: {hu: "A legrosszabb munka", en: "The worst job"}}
-- {id: cup-07, spice: 0, intimacy: 0, text: {hu: "Az éjszakai nassolás csúcsa", en: "The ultimate midnight snack"}}
-- {id: cup-08, spice: 0, intimacy: 0, text: {hu: "A legjobb kifogás, ha elkésel", en: "The best excuse for being late"}}
-- {id: cup-09, spice: 0, intimacy: 0, text: {hu: "Ami minden bulit elront", en: "What ruins every party"}}
-- {id: cup-10, spice: 0, intimacy: 0, text: {hu: "A legmenőbb közlekedési eszköz", en: "The coolest way to travel"}}
-- {id: cup-11, spice: 0, intimacy: 0, text: {hu: "Az új nemzeti ünnep", en: "A new public holiday"}}
-- {id: cup-12, spice: 0, intimacy: 0, text: {hu: "A legrosszabb fagyiíz", en: "The worst ice cream flavour"}}
-- {id: cup-13, spice: 0, intimacy: 0, text: {hu: "A legjobb gyerekkori rágcsa", en: "The best childhood snack"}}
-- {id: cup-14, spice: 0, intimacy: 0, text: {hu: "A legrosszabb háztartási feladat", en: "The worst household chore"}}
-- {id: cup-15, spice: 0, intimacy: 0, text: {hu: "A legjobb ürügy egy bulira", en: "The best excuse for a party"}}
-- {id: cup-16, spice: 0, intimacy: 0, text: {hu: "A legidegesítőbb szokás a moziban", en: "The most annoying habit at the cinema"}}
-- {id: cup-17, spice: 0, intimacy: 0, text: {hu: "A legjobb szupererő egy hétfő reggelre", en: "The best superpower for a Monday morning"}}
-- {id: cup-18, spice: 0, intimacy: 0, text: {hu: "Egy hajó legjobb neve", en: "The best name for a boat"}}
-- {id: cup-19, spice: 0, intimacy: 0, text: {hu: "A legrosszabb pizzafeltét", en: "The worst pizza topping"}}
-- {id: cup-20, spice: 0, intimacy: 0, text: {hu: "A legjobb dolog a télben", en: "The best thing about winter"}}
-- {id: cup-21, spice: 0, intimacy: 0, text: {hu: "A legviccesebb állat", en: "The funniest animal"}}
-- {id: cup-22, spice: 0, intimacy: 0, text: {hu: "A legjobb hely egy első randira", en: "The best place for a first date"}}
-- {id: cup-23, spice: 0, intimacy: 0, text: {hu: "A legfeleslegesebb konyhai eszköz", en: "The most useless kitchen gadget"}}
-- {id: cup-24, spice: 0, intimacy: 0, text: {hu: "A legjobb karaokedal-műfaj", en: "The best kind of karaoke song"}}
+- {id: cup-0001, spice: 0, intimacy: 0, text: {hu: "A legfurcsább szabály egy felhővárosban", en: "The strangest rule in a city in the clouds"}}
+- {id: cup-0002, spice: 0, intimacy: 0, text: {hu: "A legvidámabb név egy beszélő növénynek", en: "The cheeriest name for a talking plant"}}
+- {id: cup-0003, spice: 0, intimacy: 0, text: {hu: "A leghasznosabb tárgy egy óriás zsebében", en: "The most useful thing in a giant's pocket"}}
+- {id: cup-0004, spice: 0, intimacy: 0, text: {hu: "A legmeglepőbb vendég egy holdbéli pikniken", en: "The most surprising guest at a picnic on the moon"}}
+- {id: cup-0005, spice: 0, intimacy: 0, text: {hu: "A legmulatságosabb zászló egy saját országnak", en: "The funniest flag for your own country"}}
+- {id: cup-0006, spice: 0, intimacy: 0, text: {hu: "A leghaszontalanabb szuperképesség", en: "The most useless superpower"}}
+- {id: cup-0007, spice: 0, intimacy: 0, text: {hu: "A legkülönösebb fizetőeszköz egy mesebeli piacon", en: "The oddest currency at a fairytale market"}}
+- {id: cup-0008, spice: 0, intimacy: 0, text: {hu: "A legötletesebb bejárat egy titkos könyvtárhoz", en: "The cleverest entrance to a secret library"}}
+- {id: cup-0009, spice: 0, intimacy: 0, text: {hu: "A legrosszabb háziállat egy garzonlakásba", en: "The worst pet for a tiny studio flat"}}
+- {id: cup-0010, spice: 0, intimacy: 0, text: {hu: "A legkedvesebb üzenet egy időutazótól", en: "The sweetest message from a time traveller"}}
+- {id: cup-0011, spice: 0, intimacy: 0, text: {hu: "A legbolondosabb közlekedési eszköz a Marson", en: "The daftest vehicle on Mars"}}
+- {id: cup-0012, spice: 0, intimacy: 0, text: {hu: "A legizgalmasabb felfedezés egy beszélő erdőben", en: "The most exciting discovery in a talking forest"}}
+- {id: cup-0013, spice: 0, intimacy: 0, text: {hu: "A legviccesebb cím egy sárkány önéletrajzának", en: "The funniest title for a dragon's autobiography"}}
+- {id: cup-0014, spice: 0, intimacy: 0, text: {hu: "A legötletesebb feladat egy robotkutyának", en: "The cleverest job for a robot dog"}}
+- {id: cup-0015, spice: 0, intimacy: 0, text: {hu: "A legszokatlanabb díj egy álombajnokságon", en: "The most unusual prize at a dream championship"}}
+- {id: cup-0016, spice: 0, intimacy: 0, text: {hu: "A legcsábítóbb gomb egy varázslatos távirányítón", en: "The most tempting button on a magic remote"}}
+- {id: cup-0017, spice: 0, intimacy: 0, text: {hu: "A legmókásabb szokás egy tengeralatti faluban", en: "The silliest custom in an underwater village"}}
+- {id: cup-0018, spice: 0, intimacy: 0, text: {hu: "A legemlékezetesebb mottó egy űrhajós csapatnak", en: "The most memorable motto for a space crew"}}
+- {id: cup-0019, spice: 0, intimacy: 0, text: {hu: "A legjobb meglepetés egy rejtélyes dobozban", en: "The best surprise in a mysterious box"}}
+- {id: cup-0020, spice: 0, intimacy: 0, text: {hu: "A legkülöncebb tanácsadó egy mesebeli királynak", en: "The quirkiest adviser to a fairytale king"}}
+- {id: cup-0021, spice: 0, intimacy: 0, text: {hu: "A legrosszabb név egy hajónak", en: "The worst name for a boat"}}
+- {id: cup-0022, spice: 0, intimacy: 0, text: {hu: "A legötletesebb búvóhely egy apró manónak", en: "The cleverest hiding place for a tiny gnome"}}
+- {id: cup-0023, spice: 0, intimacy: 0, text: {hu: "A legkedvesebb ajándék egy földönkívüli szomszédnak", en: "The kindest present for an alien neighbour"}}
+- {id: cup-0024, spice: 0, intimacy: 0, text: {hu: "A legabszurdabb új olimpiai sportág", en: "The most absurd new Olympic sport"}}
+- {id: cup-0025, spice: 0, intimacy: 0, text: {hu: "A legszórakoztatóbb törvény egy napra", en: "The most entertaining law for one day"}}
+- {id: cup-0026, spice: 0, intimacy: 0, text: {hu: "A legbénább felirat egy sírkőre", en: "The lamest line to put on a gravestone"}}
+- {id: cup-0027, spice: 0, intimacy: 0, text: {hu: "A legjobb név egy repülő szigetnek", en: "The best name for a flying island"}}
+- {id: cup-0028, spice: 0, intimacy: 0, text: {hu: "A legravaszabb rejtvény egy kincses térképen", en: "The craftiest riddle on a treasure map"}}
+- {id: cup-0029, spice: 0, intimacy: 0, text: {hu: "A legfeleslegesebb találmány, amit mégis megvennél", en: "The most pointless invention you would still buy"}}
+- {id: cup-0030, spice: 0, intimacy: 0, text: {hu: "A legmulatságosabb új ünnepi hagyomány", en: "The most amusing new holiday tradition"}}
+- {id: cup-0031, spice: 0, intimacy: 0, text: {hu: "A legötletesebb jelmez egy időjárásnak", en: "The cleverest costume for a kind of weather"}}
+- {id: cup-0032, spice: 0, intimacy: 0, text: {hu: "A legvonzóbb varázslat egy hétköznapra", en: "The most tempting spell for an ordinary day"}}
+- {id: cup-0033, spice: 0, intimacy: 0, text: {hu: "A legfurcsább könyvcím egy varázsló polcán", en: "The strangest book title on a wizard's shelf"}}
+- {id: cup-0034, spice: 0, intimacy: 0, text: {hu: "A leghangulatosabb név egy titkos klubnak", en: "The most atmospheric name for a secret club"}}
+- {id: cup-0035, spice: 0, intimacy: 0, text: {hu: "A legváratlanabb dísz egy hercegnő koronáján", en: "The most unexpected ornament on a princess's crown"}}
+- {id: cup-0036, spice: 0, intimacy: 0, text: {hu: "A legjobb indok egy képzeletbeli szabadnapra", en: "The best reason for an imaginary day off"}}
+- {id: cup-0037, spice: 0, intimacy: 0, text: {hu: "A legidegesítőbb hang a világon", en: "The most annoying sound in the world"}}
+- {id: cup-0038, spice: 0, intimacy: 0, text: {hu: "A legötletesebb csapatnév egy vetélkedőre", en: "The cleverest team name for a quiz"}}
+- {id: cup-0039, spice: 0, intimacy: 0, text: {hu: "A legjobb apróság egy hosszú várakozásban", en: "The best little thing during a long wait"}}
+- {id: cup-0040, spice: 0, intimacy: 0, text: {hu: "A legalkalmatlanabb zene egy temetésre", en: "The least suitable music for a funeral"}}
+- {id: cup-0041, spice: 0, intimacy: 0, text: {hu: "A legmulatságosabb név egy robotporszívónak", en: "The funniest name for a robot vacuum cleaner"}}
+- {id: cup-0042, spice: 0, intimacy: 0, text: {hu: "A legrémesebb ötlet egy új parfüm illatára", en: "The most dreadful idea for a new perfume scent"}}
+- {id: cup-0043, spice: 0, intimacy: 0, text: {hu: "A legötletesebb hely egy meglepetés elrejtésére", en: "The cleverest place to hide a surprise"}}
+- {id: cup-0044, spice: 0, intimacy: 0, text: {hu: "A legjobb közös feladat egy születésnapi bulin", en: "The best group activity at a birthday party"}}
+- {id: cup-0045, spice: 0, intimacy: 0, text: {hu: "A legijesztőbb szlogen egy fogorvosi rendelőnek", en: "The scariest slogan for a dental surgery"}}
+- {id: cup-0046, spice: 0, intimacy: 0, text: {hu: "A legkülönösebb dolog egy kabátzsebben", en: "The strangest thing in a coat pocket"}}
+- {id: cup-0047, spice: 0, intimacy: 0, text: {hu: "A legjobb téma egy asztali beszélgetéshez", en: "The best topic for a dinner table chat"}}
+- {id: cup-0048, spice: 0, intimacy: 0, text: {hu: "A legszórakoztatóbb név egy csapat kabalájának", en: "The most entertaining name for a team mascot"}}
+- {id: cup-0049, spice: 0, intimacy: 0, text: {hu: "A legjobb dolog, amit egy lakatlan szigeten találhatsz", en: "The best thing you could find on a desert island"}}
+- {id: cup-0050, spice: 0, intimacy: 0, text: {hu: "A legjobb felirat egy közös emlékkönyvbe", en: "The best line to write in a shared memory book"}}
+- {id: cup-0051, spice: 0, intimacy: 0, text: {hu: "A legváratlanabb felfedezés egy padláson", en: "The most unexpected find in an attic"}}
+- {id: cup-0052, spice: 0, intimacy: 0, text: {hu: "A legötletesebb meghívó egy jelmezes bulira", en: "The cleverest invitation to a costume party"}}
+- {id: cup-0053, spice: 0, intimacy: 0, text: {hu: "A leggiccsesebb szuvenír egy nyaralásról", en: "The tackiest souvenir from a holiday"}}
+- {id: cup-0054, spice: 0, intimacy: 0, text: {hu: "A legfurcsább dolog, amit egy boltban nem adnak el", en: "The strangest thing no shop will ever sell"}}
+- {id: cup-0055, spice: 0, intimacy: 0, text: {hu: "A legérdekesebb gyűjtemény egy vitrinben", en: "The most interesting collection in a display case"}}
+- {id: cup-0056, spice: 0, intimacy: 0, text: {hu: "A legkellemesebb meglepetés egy csomag átvételekor", en: "The nicest surprise when a parcel arrives"}}
+- {id: cup-0057, spice: 0, intimacy: 0, text: {hu: "A legjobb név egy közös lejátszási listának", en: "The best name for a shared playlist"}}
+- {id: cup-0058, spice: 0, intimacy: 0, text: {hu: "A legötletesebb dekoráció egy kerti ünnepre", en: "The cleverest decoration for a garden party"}}
+- {id: cup-0059, spice: 0, intimacy: 0, text: {hu: "A legmulatságosabb felirat egy közös hűtőn", en: "The funniest note on a shared fridge"}}
+- {id: cup-0060, spice: 0, intimacy: 0, text: {hu: "A legjobb döntetlenbontó egy baráti vetélkedőn", en: "The best tiebreaker at a quiz among friends"}}
+- {id: cup-0061, spice: 1, intimacy: 1, text: {hu: "A legkínosabb rosszul kiejtett név egy bemutatkozáskor", en: "The most embarrassing mispronounced name during introductions"}}
+- {id: cup-0062, spice: 1, intimacy: 1, text: {hu: "A legfurcsább dolog egy túlpakolt bőröndben", en: "The strangest thing in an overpacked suitcase"}}
+- {id: cup-0063, spice: 1, intimacy: 1, text: {hu: "A legrosszabb pillanat egy hangos nevetéshez", en: "The worst moment to burst out laughing"}}
+- {id: cup-0064, spice: 1, intimacy: 1, text: {hu: "A legesetlenebb táncmozdulat egy esküvőn", en: "The clumsiest dance move at a wedding"}}
+- {id: cup-0065, spice: 1, intimacy: 1, text: {hu: "A legzavarbaejtőbb bók egy új ismerőstől", en: "The most cringeworthy compliment from a new acquaintance"}}
+- {id: cup-0066, spice: 1, intimacy: 1, text: {hu: "A legviccesebb ürügy egy közös mosogatás elkerülésére", en: "The funniest excuse to dodge the washing up"}}
+- {id: cup-0067, spice: 1, intimacy: 1, text: {hu: "A legkülönösebb név egy otthoni vezeték nélküli hálózatnak", en: "The strangest name for a home Wi-Fi network"}}
+- {id: cup-0068, spice: 1, intimacy: 1, text: {hu: "A legkínosabb téves köszönés egy szomszédnak", en: "The most awkward mistaken greeting to a neighbour"}}
+- {id: cup-0069, spice: 1, intimacy: 1, text: {hu: "A legrosszabb választás egy jelmezversenyre", en: "The worst choice for a costume contest"}}
+- {id: cup-0070, spice: 1, intimacy: 1, text: {hu: "A legfurcsább indok egy haszontalan vásárlásra", en: "The strangest reason for a useless purchase"}}
+- {id: cup-0071, spice: 1, intimacy: 1, text: {hu: "A legzavaróbb szokás egy közös autóút során", en: "The most annoying habit on a road trip"}}
+- {id: cup-0072, spice: 1, intimacy: 1, text: {hu: "A legnevetségesebb félreértés egy éttermi rendelésnél", en: "The most ridiculous mix-up over a restaurant order"}}
+- {id: cup-0073, spice: 1, intimacy: 1, text: {hu: "A legkellemetlenebb dal egy néma liftben", en: "The most awkward song in a silent lift"}}
+- {id: cup-0074, spice: 1, intimacy: 1, text: {hu: "A legfurább tárgy a talált tárgyak dobozában", en: "The oddest item in the lost property box"}}
+- {id: cup-0075, spice: 1, intimacy: 1, text: {hu: "A legcikibb becenév egy baráti társaságban", en: "The cringiest nickname among friends"}}
+- {id: cup-0076, spice: 1, intimacy: 1, text: {hu: "A legkevésbé meggyőző indok egy elkésett válaszra", en: "The least convincing reason for a late reply"}}
+- {id: cup-0077, spice: 1, intimacy: 1, text: {hu: "A legkellemetlenebb helyzet egy lemerült telefonnal", en: "The worst situation to have a dead phone"}}
+- {id: cup-0078, spice: 1, intimacy: 1, text: {hu: "A legviccesebb tévedés egy születésnapi tortán", en: "The funniest mistake on a birthday cake"}}
+- {id: cup-0079, spice: 1, intimacy: 1, text: {hu: "A legkínosabb ok egy mentő kihívására", en: "The most embarrassing reason to call an ambulance"}}
+- {id: cup-0080, spice: 1, intimacy: 1, text: {hu: "A legfurcsább kép egy online profilhoz", en: "The strangest picture for an online profile"}}
+- {id: cup-0081, spice: 1, intimacy: 1, text: {hu: "A legváratlanabb zaj egy csendes előadáson", en: "The most unexpected noise at a quiet lecture"}}
+- {id: cup-0082, spice: 1, intimacy: 1, text: {hu: "A legkétségbeejtőbb házi készítésű ajándék", en: "The most alarming homemade present"}}
+- {id: cup-0083, spice: 1, intimacy: 1, text: {hu: "A legmulatságosabb név egy amatőr zenekarnak", en: "The funniest name for an amateur band"}}
+- {id: cup-0084, spice: 1, intimacy: 1, text: {hu: "A legkínosabb félrehallás egy telefonbeszélgetésben", en: "The most embarrassing mishearing on the phone"}}
+- {id: cup-0085, spice: 1, intimacy: 1, text: {hu: "A leggyanúsabb mondat egy túlbuzgó eladótól", en: "The most suspicious line from an overeager shop assistant"}}
+- {id: cup-0086, spice: 1, intimacy: 1, text: {hu: "A legrosszabb pillanat egy meglepetés elszólására", en: "The worst moment to let a surprise slip"}}
+- {id: cup-0087, spice: 1, intimacy: 1, text: {hu: "A legfurcsább dolog egy közös hűtőben", en: "The strangest thing in a shared fridge"}}
+- {id: cup-0088, spice: 1, intimacy: 1, text: {hu: "A legnevetségesebb érv egy párnacsatában", en: "The most ridiculous argument in a pillow fight"}}
+- {id: cup-0089, spice: 1, intimacy: 1, text: {hu: "A legkínosabb baki egy csapatfotó készítésekor", en: "The most embarrassing blunder during a group photo"}}
+- {id: cup-0090, spice: 1, intimacy: 1, text: {hu: "A legkínosabb nyitómondat egy randin", en: "The most awkward opening line on a date"}}
+- {id: cup-0091, spice: 2, intimacy: 1, text: {hu: "A legkellemetlenebb találkozás egy exszel", en: "The most awkward run-in with an ex"}}
+- {id: cup-0092, spice: 2, intimacy: 1, text: {hu: "A legrosszabb munkahelyi feladat egy másnapos reggelen", en: "The worst work task on a hungover morning"}}
+- {id: cup-0093, spice: 2, intimacy: 1, text: {hu: "A legfeszültebb beszélgetés egy elmaradt kölcsönről", en: "The tensest talk about an unpaid loan"}}
+- {id: cup-0094, spice: 2, intimacy: 1, text: {hu: "A legidegesítőbb lakótársi szokás egy közös fürdőszobában", en: "The most irritating flatmate habit in a shared bathroom"}}
+- {id: cup-0095, spice: 2, intimacy: 1, text: {hu: "A legnehezebb vallomás egy megbántott barátnak", en: "The hardest confession to a hurt friend"}}
+- {id: cup-0096, spice: 2, intimacy: 1, text: {hu: "A legkellemetlenebb kérdés egy családi összejövetelen", en: "The most awkward question at a family gathering"}}
+- {id: cup-0097, spice: 2, intimacy: 1, text: {hu: "A legrosszabb meglepetés egy fizetési felszólításban", en: "The worst surprise in a payment reminder"}}
+- {id: cup-0098, spice: 2, intimacy: 1, text: {hu: "A legkínosabb régi bejegyzés egy közösségi oldalon", en: "The most embarrassing old social media post"}}
+- {id: cup-0099, spice: 2, intimacy: 1, text: {hu: "A legfárasztóbb vita egy közös utazás költségeiről", en: "The most tiring argument over holiday costs"}}
+- {id: cup-0100, spice: 2, intimacy: 1, text: {hu: "A legkellemetlenebb téma egy első randin", en: "The most awkward topic on a first date"}}
+- {id: cup-0101, spice: 2, intimacy: 1, text: {hu: "A legrosszabb mondat, amit a főnöködtől hallhatsz pénteken", en: "The worst thing to hear from your boss on a Friday"}}
+- {id: cup-0102, spice: 2, intimacy: 1, text: {hu: "A legnehezebb beismerés egy elrontott vacsora után", en: "The hardest thing to admit after a ruined dinner"}}
+- {id: cup-0103, spice: 2, intimacy: 1, text: {hu: "A legrosszabb kifogás egy lemondott baráti programra", en: "The worst excuse for cancelling on friends"}}
+- {id: cup-0104, spice: 2, intimacy: 1, text: {hu: "A legpofátlanabb házimunka-beosztás egy albérletben", en: "The cheekiest chore rota in a shared flat"}}
+- {id: cup-0105, spice: 2, intimacy: 1, text: {hu: "A legkellemetlenebb kérdés egy állásinterjún", en: "The most uncomfortable job interview question"}}
+- {id: cup-0106, spice: 2, intimacy: 1, text: {hu: "A legdrágább hülyeség, amire felnőttként költöttél", en: "The most expensive nonsense you have bought as an adult"}}
+- {id: cup-0107, spice: 2, intimacy: 1, text: {hu: "A legaggasztóbb dolog, amit egy lakótárs hazahozhat", en: "The most worrying thing a flatmate could bring home"}}
+- {id: cup-0108, spice: 2, intimacy: 1, text: {hu: "A legkínosabb dolog, amit évek óta halogatsz", en: "The most embarrassing thing you have put off for years"}}
+- {id: cup-0109, spice: 2, intimacy: 1, text: {hu: "A legrosszabb meglepetés egy közös nyaralás végén", en: "The worst surprise at the end of a group holiday"}}
+- {id: cup-0110, spice: 2, intimacy: 1, text: {hu: "A legijesztőbb üzenet a banktól hétfő reggel", en: "The scariest message from your bank on a Monday morning"}}
+- {id: cup-0111, spice: 3, intimacy: 1, text: {hu: "A legkínosabb vallomás egy esküvői pohárköszöntőben", en: "The most embarrassing confession in a wedding toast"}}
+- {id: cup-0112, spice: 3, intimacy: 1, text: {hu: "A legvadabb elszólás egy céges buli színpadán", en: "The wildest slip on stage at an office party"}}
+- {id: cup-0113, spice: 3, intimacy: 1, text: {hu: "A legzavarbaejtőbb titok egy családi ünnepen", en: "The most uncomfortable secret at a family gathering"}}
+- {id: cup-0114, spice: 3, intimacy: 1, text: {hu: "A legkínosabb mondat egy nyitva maradt mikrofonba", en: "The most embarrassing line into a live microphone"}}
+- {id: cup-0115, spice: 3, intimacy: 1, text: {hu: "A legpikánsabb meglepetés egy szállodai szobában", en: "The spiciest surprise in a hotel room"}}
+- {id: cup-0116, spice: 3, intimacy: 1, text: {hu: "A legkínosabb felfedezés egy vendég táskájában", en: "The most embarrassing find in a guest's bag"}}
+- {id: cup-0117, spice: 3, intimacy: 1, text: {hu: "A legvadabb pletyka egy osztálytalálkozón", en: "The wildest gossip at a class reunion"}}
+- {id: cup-0118, spice: 3, intimacy: 1, text: {hu: "A legzavarbaejtőbb kérdés egy alkalmi kapcsolat után", en: "The most awkward question after a casual fling"}}
+- {id: cup-0119, spice: 3, intimacy: 1, text: {hu: "A legkínosabb felolvasott üzenet egy leánybúcsún", en: "The most embarrassing message read out at a hen party"}}
+- {id: cup-0120, spice: 3, intimacy: 1, text: {hu: "A legváratlanabb tanú egy titkos csóknál", en: "The most unexpected witness to a secret kiss"}}

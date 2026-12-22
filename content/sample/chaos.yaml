@@ -1,29 +1,101 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: chaos-0001, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „nem”.", en: "Nobody may say “no”."}}
-- {id: chaos-0002, spice: 0, intimacy: 0, text: {hu: "Tilos mutogatni ujjal.", en: "No pointing with fingers."}}
-- {id: chaos-0003, spice: 0, intimacy: 0, text: {hu: "Mindenki a beceneved helyett „Főnök”-nek szólít mindenkit.", en: "Call everyone “Boss” instead of their name."}}
-- {id: chaos-0004, spice: 0, intimacy: 0, text: {hu: "Csak bal kézzel lehet inni.", en: "Drink only with your left hand."}}
-- {id: chaos-0005, spice: 0, intimacy: 0, text: {hu: "Minden mondat végén: „...a bulin”.", en: "End every sentence with “...at the party”."}}
-- {id: chaos-0006, spice: 0, intimacy: 0, text: {hu: "Tilos a telefonod nézni (kivéve a játékot).", en: "No checking your own phone."}}
-- {id: chaos-0007, spice: 0, intimacy: 0, text: {hu: "Aki nevet, tapsol egyet.", en: "Whoever laughs has to clap once."}}
-- {id: chaos-0008, spice: 0, intimacy: 0, text: {hu: "Tilos angol szavakat használni.", en: "No words borrowed from another language."}}
-- {id: chaos-0009, spice: 0, intimacy: 0, text: {hu: "Beszéd előtt emeld fel a kezed.", en: "Raise your hand before speaking."}}
-- {id: chaos-0010, spice: 0, intimacy: 0, text: {hu: "Mindenki suttog.", en: "Everyone whispers."}}
-- {id: chaos-0011, spice: 0, intimacy: 0, text: {hu: "Mindenki egy kézzel játszik, a másik a háta mögött.", en: "Play one-handed, the other behind your back."}}
-- {id: chaos-0012, spice: 0, intimacy: 0, text: {hu: "Tilos keresztbe tenni a lábad.", en: "No crossing your legs."}}
-- {id: chaos-0013, spice: 0, intimacy: 0, text: {hu: "Aki kérdez, előbb koccint.", en: "Clink glasses before asking anything."}}
-- {id: chaos-0014, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani bárki nevét.", en: "Nobody may say anyone's name."}}
-- {id: chaos-0015, spice: 0, intimacy: 0, text: {hu: "Minden válasz előtt: „Őszintén szólva…”.", en: "Start every answer with “Honestly…”."}}
-- {id: chaos-0016, spice: 0, intimacy: 0, text: {hu: "Aki feláll, meghajol.", en: "Whoever stands up takes a bow."}}
-- {id: chaos-0017, spice: 0, intimacy: 0, text: {hu: "Tilos az asztalra könyökölni.", en: "No elbows on the table."}}
-- {id: chaos-0018, spice: 0, intimacy: 0, text: {hu: "Mindenki magázódik.", en: "Everyone talks very formally."}}
-- {id: chaos-0019, spice: 0, intimacy: 0, text: {hu: "Aki iszik, előtte kacsint valakire.", en: "Wink at someone before you drink."}}
-- {id: chaos-0020, spice: 0, intimacy: 0, text: {hu: "Tilos mondani, hogy „igen”.", en: "Nobody may say “yes”."}}
-- {id: chaos-0021, spice: 0, intimacy: 0, text: {hu: "Tilos a „de” szót használni.", en: "Nobody may say \"but\"."}}
-- {id: chaos-0022, spice: 0, intimacy: 0, text: {hu: "Aki poharat emel, mond egy bókot.", en: "Raise your glass only with a compliment."}}
-- {id: chaos-0023, spice: 0, intimacy: 0, text: {hu: "Mindenki harmadik személyben beszél magáról.", en: "Everyone speaks of themselves in the third person."}}
-- {id: chaos-0024, spice: 0, intimacy: 0, text: {hu: "Tilos valakire a nevével hivatkozni, csak leírással.", en: "Refer to people only by description, never by name."}}
-- {id: chaos-0025, spice: 0, intimacy: 0, text: {hu: "Aki ásít, mindenkit megtapsoltat.", en: "Whoever yawns makes everyone clap."}}
-- {id: chaos-0026, spice: 0, intimacy: 0, text: {hu: "Kérdésre csak kérdéssel lehet felelni.", en: "Answer questions only with questions."}}
-- {id: chaos-0027, spice: 0, intimacy: 0, text: {hu: "Mielőtt iszol, koppints kettőt az asztalon.", en: "Knock twice on the table before you drink."}}
-- {id: chaos-0028, spice: 0, intimacy: 0, text: {hu: "Mindenki robothangon mondja a számokat.", en: "Say all numbers in a robot voice."}}
+- {id: chaos-0001, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „igen”.", en: "It is forbidden to say “yes”."}}
+- {id: chaos-0002, spice: 0, intimacy: 0, text: {hu: "Minden köszönést két apró meghajlás kísérjen.", en: "Every greeting must be accompanied by two small bows."}}
+- {id: chaos-0003, spice: 0, intimacy: 0, text: {hu: "Kérdés előtt mindenki emelje fel a mutatóujját.", en: "Before asking a question, everyone raises their index finger."}}
+- {id: chaos-0004, spice: 0, intimacy: 0, text: {hu: "Aki leül, előbb érintse meg a vállát.", en: "Whoever sits down must first touch their own shoulder."}}
+- {id: chaos-0005, spice: 0, intimacy: 0, text: {hu: "Egymást kizárólag keresztnéven szólítsátok.", en: "Address each other by first name only."}}
+- {id: chaos-0006, spice: 0, intimacy: 0, text: {hu: "Ne mutassatok másokra ujjal.", en: "Do not point at others with a finger."}}
+- {id: chaos-0007, spice: 0, intimacy: 0, text: {hu: "Pohár felemelése előtt mondjátok, hogy „egészség”.", en: "Before raising a glass, say “cheers”."}}
+- {id: chaos-0008, spice: 0, intimacy: 0, text: {hu: "Minden ásítást kövessen egy taps.", en: "Every yawn must be followed by a clap."}}
+- {id: chaos-0009, spice: 0, intimacy: 0, text: {hu: "Beszéd közben tilos keresztbe tenni a karotokat.", en: "It is forbidden to cross your arms while talking."}}
+- {id: chaos-0010, spice: 0, intimacy: 0, text: {hu: "A nevetés végén mindenki mondja ki, hogy „bravó”.", en: "At the end of laughter, everyone says “bravo”."}}
+- {id: chaos-0011, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „persze”.", en: "It is forbidden to say “sure”."}}
+- {id: chaos-0012, spice: 0, intimacy: 0, text: {hu: "Felállás előtt mindenki nézzen a plafonra.", en: "Before standing up, everyone looks at the ceiling."}}
+- {id: chaos-0013, spice: 0, intimacy: 0, text: {hu: "Aki köhint, utána érintse meg az állát.", en: "Whoever coughs must afterwards touch their chin."}}
+- {id: chaos-0014, spice: 0, intimacy: 0, text: {hu: "Mondat végén ne használjátok az „ugye” szót.", en: "Do not end a sentence with the word “right”."}}
+- {id: chaos-0015, spice: 0, intimacy: 0, text: {hu: "Minden búcsúzást kísérjen egy integetés.", en: "Every farewell must be accompanied by a wave."}}
+- {id: chaos-0016, spice: 0, intimacy: 0, text: {hu: "Amikor valakit megszólítotok, előbb mondjátok, hogy „tisztelt”.", en: "When addressing someone, first say “esteemed”."}}
+- {id: chaos-0017, spice: 0, intimacy: 0, text: {hu: "Ivás után mindenki tegye le a poharát két kézzel.", en: "After drinking, everyone puts their glass down with both hands."}}
+- {id: chaos-0018, spice: 0, intimacy: 0, text: {hu: "Beszéd közben tartsátok mindkét lábatokat a földön.", en: "While talking, keep both feet on the floor."}}
+- {id: chaos-0019, spice: 0, intimacy: 0, text: {hu: "Tilos a hüvelykujjatokat felfelé tartani.", en: "It is forbidden to hold your thumbs up."}}
+- {id: chaos-0020, spice: 0, intimacy: 0, text: {hu: "Aki tüsszent, utána mondja, hogy „folytatom”.", en: "Whoever sneezes must afterwards say “carrying on”."}}
+- {id: chaos-0021, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „talán”.", en: "It is forbidden to say “maybe”."}}
+- {id: chaos-0022, spice: 0, intimacy: 0, text: {hu: "Minden új történet a „Képzeljétek” szóval kezdődjön.", en: "Every new story must begin with the word “Imagine”."}}
+- {id: chaos-0023, spice: 0, intimacy: 0, text: {hu: "Mielőtt helyet változtattok, forduljatok egyet a saját tengelyetek körül.", en: "Before changing seats, turn once around your own axis."}}
+- {id: chaos-0024, spice: 0, intimacy: 0, text: {hu: "Ne szólítsatok senkit becenéven.", en: "Do not call anyone by a nickname."}}
+- {id: chaos-0025, spice: 0, intimacy: 0, text: {hu: "Aki kortyol, utána nézzen balra.", en: "Whoever takes a sip must look to the left afterwards."}}
+- {id: chaos-0026, spice: 0, intimacy: 0, text: {hu: "Minden vállvonást kövessen egy fejbiccentés.", en: "Every shrug must be followed by a nod."}}
+- {id: chaos-0027, spice: 0, intimacy: 0, text: {hu: "Ha valaki megköszöni valamit, tegye a kezét a szívére.", en: "When someone thanks you for something, put your hand on your heart."}}
+- {id: chaos-0028, spice: 0, intimacy: 0, text: {hu: "Tilos fütyülni.", en: "It is forbidden to whistle."}}
+- {id: chaos-0029, spice: 0, intimacy: 0, text: {hu: "Válaszadás előtt mindig nézzetek a kérdezőre.", en: "Before answering, always look at the person who asked."}}
+- {id: chaos-0030, spice: 0, intimacy: 0, text: {hu: "Minden sóhaj után mondjátok, hogy „remek”.", en: "After every sigh, say “great”."}}
+- {id: chaos-0031, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „mindegy”.", en: "It is forbidden to say “whatever”."}}
+- {id: chaos-0032, spice: 0, intimacy: 0, text: {hu: "Aki helyet kínál valakinek, nyitott tenyérrel mutassa az irányt.", en: "Whoever offers someone a seat shows the way with an open palm."}}
+- {id: chaos-0033, spice: 0, intimacy: 0, text: {hu: "Beszélgetés közben ne támaszkodjatok semmire.", en: "Do not lean on anything while talking."}}
+- {id: chaos-0034, spice: 0, intimacy: 0, text: {hu: "Minden szám kimondása előtt mondjátok, hogy „pontosan”.", en: "Before saying any number, say “exactly”."}}
+- {id: chaos-0035, spice: 0, intimacy: 0, text: {hu: "Aki dicsér valakit, biccentsen is hozzá.", en: "Whoever praises someone must also give a nod."}}
+- {id: chaos-0036, spice: 0, intimacy: 0, text: {hu: "Ital kitöltése közben mindenki maradjon csendben.", en: "While a drink is being poured, everyone stays silent."}}
+- {id: chaos-0037, spice: 0, intimacy: 0, text: {hu: "Ha felálltok, mindkét karotokat engedjétek magatok mellé.", en: "When you stand up, let both arms hang by your sides."}}
+- {id: chaos-0038, spice: 0, intimacy: 0, text: {hu: "Tilos a lábatokkal dobolni.", en: "It is forbidden to drum with your feet."}}
+- {id: chaos-0039, spice: 0, intimacy: 0, text: {hu: "Minden bocsánatkérést kövessen egy apró meghajlás.", en: "Every apology must be followed by a small bow."}}
+- {id: chaos-0040, spice: 0, intimacy: 0, text: {hu: "Aki egyetért valakivel, egyszer csettintsen.", en: "Whoever agrees with someone snaps their fingers once."}}
+- {id: chaos-0041, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „szuper”.", en: "It is forbidden to say “super”."}}
+- {id: chaos-0042, spice: 0, intimacy: 0, text: {hu: "Mielőtt valaki leül máshová, jelentse be, hogy „helycsere”.", en: "Before moving to another seat, announce “seat swap”."}}
+- {id: chaos-0043, spice: 0, intimacy: 0, text: {hu: "Ne szólaljatok meg csukott szemmel.", en: "Do not speak with your eyes closed."}}
+- {id: chaos-0044, spice: 0, intimacy: 0, text: {hu: "Pohár emelésekor a másik kezetek legyen nyitva.", en: "When raising a glass, keep your other hand open."}}
+- {id: chaos-0045, spice: 0, intimacy: 0, text: {hu: "Minden történetmesélést egy fejbiccentés zárjon.", en: "Every story must end with a nod."}}
+- {id: chaos-0046, spice: 0, intimacy: 0, text: {hu: "Aki nevetve beszél, előbb érjen hozzá a füléhez.", en: "Whoever speaks while laughing must first touch their ear."}}
+- {id: chaos-0047, spice: 0, intimacy: 0, text: {hu: "Egymásnak mindig egész mondatban válaszoljatok.", en: "Always answer each other in full sentences."}}
+- {id: chaos-0048, spice: 0, intimacy: 0, text: {hu: "Tilos a tenyeretekbe támasztani az arcotokat.", en: "It is forbidden to rest your face in your palms."}}
+- {id: chaos-0049, spice: 0, intimacy: 0, text: {hu: "Kérjetek elnézést, mielőtt félbeszakítotok valakit.", en: "Apologise before interrupting someone."}}
+- {id: chaos-0050, spice: 0, intimacy: 0, text: {hu: "Minden ajtón való áthaladás előtt mondjátok, hogy „érkezem”.", en: "Before walking through any door, say “arriving”."}}
+- {id: chaos-0051, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „szerintem”.", en: "It is forbidden to say “I think”."}}
+- {id: chaos-0052, spice: 0, intimacy: 0, text: {hu: "Aki inni kér, tegye hozzá, hogy „légy szíves”.", en: "Whoever asks for a drink adds “please”."}}
+- {id: chaos-0053, spice: 0, intimacy: 0, text: {hu: "Beszéd közben ne tegyétek csípőre a kezeteket.", en: "Do not put your hands on your hips while talking."}}
+- {id: chaos-0054, spice: 0, intimacy: 0, text: {hu: "Minden bemutatkozás végén hajtsátok meg a fejeteket.", en: "At the end of every introduction, bow your head."}}
+- {id: chaos-0055, spice: 0, intimacy: 0, text: {hu: "Ne szólítsatok meg senkit úgy, hogy „hé”.", en: "Do not address anyone with “hey”."}}
+- {id: chaos-0056, spice: 0, intimacy: 0, text: {hu: "Ha valaki feláll, mondja ki, hogy „indulás”.", en: "When someone stands up, they say “off we go”."}}
+- {id: chaos-0057, spice: 0, intimacy: 0, text: {hu: "Minden egyet nem értést kezdjetek azzal, hogy „másként látom”.", en: "Begin every disagreement with “I see it differently”."}}
+- {id: chaos-0058, spice: 0, intimacy: 0, text: {hu: "Tilos az orrotokat megérintve beszélni.", en: "It is forbidden to speak while touching your nose."}}
+- {id: chaos-0059, spice: 0, intimacy: 0, text: {hu: "Aki ásítást lát, egyszer biccentsen az ásító felé.", en: "Whoever sees a yawn nods once towards the yawner."}}
+- {id: chaos-0060, spice: 0, intimacy: 0, text: {hu: "Minden korty előtt nézzetek a poharatokra.", en: "Before every sip, look at your glass."}}
+- {id: chaos-0061, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „természetesen”.", en: "It is forbidden to say “naturally”."}}
+- {id: chaos-0062, spice: 0, intimacy: 0, text: {hu: "Ha valaki megérkezik, minden jelenlévő integessen neki.", en: "When someone arrives, everyone present waves at them."}}
+- {id: chaos-0063, spice: 0, intimacy: 0, text: {hu: "Ne üljetek törökülésben.", en: "Do not sit cross-legged."}}
+- {id: chaos-0064, spice: 0, intimacy: 0, text: {hu: "Minden kérés végén hangozzon el a „köszönöm”.", en: "End every request with “thank you”."}}
+- {id: chaos-0065, spice: 0, intimacy: 0, text: {hu: "Aki befejezett egy mondatot, engedje le mindkét kezét.", en: "Whoever has finished a sentence lowers both hands."}}
+- {id: chaos-0066, spice: 0, intimacy: 0, text: {hu: "Ital kínálásakor előbb nevezzétek meg az italt.", en: "When offering a drink, first name the drink."}}
+- {id: chaos-0067, spice: 0, intimacy: 0, text: {hu: "Tilos halkan dúdolni.", en: "It is forbidden to hum quietly."}}
+- {id: chaos-0068, spice: 0, intimacy: 0, text: {hu: "Minden meglepetést fejezzetek ki egyetlen tapssal.", en: "Express every surprise with a single clap."}}
+- {id: chaos-0069, spice: 0, intimacy: 0, text: {hu: "Aki helyesel, közben nézzen a beszélőre.", en: "Whoever agrees looks at the speaker while doing so."}}
+- {id: chaos-0070, spice: 0, intimacy: 0, text: {hu: "Ne használjátok a „na” szót mondatkezdésként.", en: "Do not use the word “well” to start a sentence."}}
+- {id: chaos-0071, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „bocsi”.", en: "It is forbidden to say “sorry” in its short form."}}
+- {id: chaos-0072, spice: 0, intimacy: 0, text: {hu: "Valahányszor felnéztek a plafonra, utána nézzetek a földre is.", en: "Whenever you look up at the ceiling, look at the floor afterwards too."}}
+- {id: chaos-0073, spice: 0, intimacy: 0, text: {hu: "Minden kézfogást egy mosoly előzzön meg.", en: "Every handshake must be preceded by a smile."}}
+- {id: chaos-0074, spice: 0, intimacy: 0, text: {hu: "Aki a nevét mondja, érintse meg a mellkasát.", en: "Whoever says their name touches their chest."}}
+- {id: chaos-0075, spice: 0, intimacy: 0, text: {hu: "Beszéd közben ne kulcsoljátok össze a kezeteket.", en: "Do not clasp your hands while talking."}}
+- {id: chaos-0076, spice: 0, intimacy: 0, text: {hu: "Ha valaki poharat kér, előbb emelje fel az egyik kezét.", en: "Whoever asks for a glass must first raise one hand."}}
+- {id: chaos-0077, spice: 0, intimacy: 0, text: {hu: "Minden elköszönés előtt nevezzétek meg, kitől búcsúztok.", en: "Before every goodbye, name who you are saying goodbye to."}}
+- {id: chaos-0078, spice: 0, intimacy: 0, text: {hu: "Tilos két egymást követő mondatot ugyanazzal a szóval kezdeni.", en: "It is forbidden to start two consecutive sentences with the same word."}}
+- {id: chaos-0079, spice: 0, intimacy: 0, text: {hu: "Aki tapsol, utána simítsa végig az egyik karját.", en: "Whoever claps then strokes along one arm."}}
+- {id: chaos-0080, spice: 0, intimacy: 0, text: {hu: "Ne üljetek a kezeteken.", en: "Do not sit on your hands."}}
+- {id: chaos-0081, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „amúgy”.", en: "It is forbidden to say “by the way”."}}
+- {id: chaos-0082, spice: 0, intimacy: 0, text: {hu: "Ha valaki elindul a szobából, előbb intsen a többieknek.", en: "Whoever is leaving the room first waves to the others."}}
+- {id: chaos-0083, spice: 0, intimacy: 0, text: {hu: "Köszöntés közben mindenki nézzen arra, akit köszönt.", en: "While greeting, everyone looks at the person they greet."}}
+- {id: chaos-0084, spice: 0, intimacy: 0, text: {hu: "Minden javaslatot a „Javaslom” szóval kezdjetek.", en: "Begin every suggestion with the word “I propose”."}}
+- {id: chaos-0085, spice: 0, intimacy: 0, text: {hu: "Aki leteszi az italát, utána érintse össze a tenyereit.", en: "Whoever puts down their drink then touches their palms together."}}
+- {id: chaos-0086, spice: 0, intimacy: 0, text: {hu: "Ne beszéljetek a tenyeretek mögé rejtett szájjal.", en: "Do not speak with your mouth hidden behind your palm."}}
+- {id: chaos-0087, spice: 0, intimacy: 0, text: {hu: "Minden bemutatás előtt mondjátok, hogy „bemutatom”.", en: "Before every introduction, say “allow me to introduce”."}}
+- {id: chaos-0088, spice: 0, intimacy: 0, text: {hu: "Ha valaki helyet kér magának, a kérés alatt mutasson a szabad helyre.", en: "Whoever asks for a seat points to the free place while asking."}}
+- {id: chaos-0089, spice: 0, intimacy: 0, text: {hu: "Tilos kétszer egymás után ugyanazzal a kézzel integetni.", en: "It is forbidden to wave twice in a row with the same hand."}}
+- {id: chaos-0090, spice: 0, intimacy: 0, text: {hu: "Koccintáskor mindenki nézzen a másik szemébe.", en: "When clinking glasses, everyone looks the other person in the eye."}}
+- {id: chaos-0091, spice: 0, intimacy: 0, text: {hu: "Tilos kimondani, hogy „izé”.", en: "It is forbidden to say “um”."}}
+- {id: chaos-0092, spice: 0, intimacy: 0, text: {hu: "Aki elneveti magát, utána nézzen körbe.", en: "Whoever bursts out laughing then looks around."}}
+- {id: chaos-0093, spice: 0, intimacy: 0, text: {hu: "Ülés közben ne fonjátok össze a bokátokat.", en: "Do not cross your ankles while sitting."}}
+- {id: chaos-0094, spice: 0, intimacy: 0, text: {hu: "Minden választ a kérdező keresztnevével kezdjetek.", en: "Begin every answer with the first name of the asker."}}
+- {id: chaos-0095, spice: 0, intimacy: 0, text: {hu: "Ha valaki megkínál valamivel, előbb mondja ki, hogy „parancsolj”.", en: "Whoever offers something first says “help yourself”."}}
+- {id: chaos-0096, spice: 0, intimacy: 0, text: {hu: "Ne kezdjetek mondatot sóhajtással.", en: "Do not start a sentence with a sigh."}}
+- {id: chaos-0097, spice: 0, intimacy: 0, text: {hu: "Aki másnak helyet ad, utána biccentsen felé.", en: "Whoever gives someone a seat nods towards them afterwards."}}
+- {id: chaos-0098, spice: 0, intimacy: 0, text: {hu: "Pohár átadásakor mindkét fél mondja ki a másik nevét.", en: "When handing over a glass, both people say each other’s name."}}
+- {id: chaos-0099, spice: 0, intimacy: 0, text: {hu: "Minden elköszönőnek kívánjatok kellemes estét.", en: "Wish every person who leaves a pleasant evening."}}
+- {id: chaos-0100, spice: 0, intimacy: 0, text: {hu: "Aki új témát hoz fel, kezdje azzal, hogy „témaváltás”.", en: "Whoever brings up a new topic starts with “topic change”."}}
