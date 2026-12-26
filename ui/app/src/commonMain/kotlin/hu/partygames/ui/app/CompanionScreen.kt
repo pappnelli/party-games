@@ -57,7 +57,12 @@ private fun ScorePage(book: Rulebook, play: Play<ScoreAction, ScoreState>) {
     Entry(book, play)
     if (state.rounds.isNotEmpty()) {
         History(state)
-        TextButton(onClick = { play.send(ScoreAction.Undo) }) {
+        val undo = LocalUndo.current
+        val round = play.t("${state.rounds.size}. kör", "round ${state.rounds.size}")
+        TextButton(onClick = {
+            play.send(ScoreAction.Undo)
+            undo.offer(round) { play.send(ScoreAction.Redo) }
+        }) {
             Text(play.t("Utolsó kör törlése", "Delete the last round"))
         }
     }

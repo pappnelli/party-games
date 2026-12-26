@@ -34,6 +34,8 @@ data class ScoreState(
     val own: String? = null,
     /** Points of each side, round by round. */
     val rounds: List<List<Int>> = emptyList(),
+    /** The round deleted last, until it is put back or another one is entered. */
+    val removed: List<Int>? = null,
     val sips: Map<PlayerId, Int> = emptyMap(),
     override val finished: Boolean = false,
 ) : GameView {
@@ -67,6 +69,9 @@ sealed interface ScoreAction {
     /** The points of one round, one number per side. */
     data class Enter(val points: List<Int>) : ScoreAction
     data object Undo : ScoreAction
+
+    /** Puts the deleted round back. */
+    data object Redo : ScoreAction
     data class Sip(val player: PlayerId) : ScoreAction
     data object End : ScoreAction
 }
@@ -108,9 +113,15 @@ class ScoreKeeper(val book: Rulebook) : GameDefinition<ScoreState, ScoreAction, 
         return when (action) {
             ScoreAction.End -> Transition(state.copy(finished = true))
 
-            ScoreAction.Undo -> Transition(state.copy(rounds = state.rounds.dropLast(1)))
+            ScoreAction.Undo -> Transition(
+                state.copy(rounds = state.rounds.dropLast(1), removed = state.rounds.lastOrNull()),
+            )
 
-            is ScoreAction.Enter -> Transition(enter(state, action.points))
+            ScoreAction.Redo -> Transition(
+                state.removed?.let { state.copy(rounds = state.rounds + listOf(it), removed = null) } ?: state,
+            )
+
+            is ScoreAction.Enter -> Transition(enter(state, action.points).copy(removed = null))
 
             is ScoreAction.Sip -> Transition(
                 state.copy(sips = state.sips + (action.player to (state.sips[action.player] ?: 0) + 1)),

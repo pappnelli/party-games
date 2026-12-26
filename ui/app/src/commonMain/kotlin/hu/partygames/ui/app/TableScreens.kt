@@ -192,6 +192,7 @@ internal fun TwentyOneScreen(play: Play<TwentyOneAction, TwentyOneState>) {
                     Text("💡 ${idea.text[inventor.language]}")
                 }
                 SecondaryButton(inventor.t("Másik ötlet", "Another idea")) { play.send(TwentyOneAction.OtherIdea) }
+                BadCardButton(idea.text, inventor.language)
             }
             OutlinedTextField(
                 value = rule,

@@ -32,7 +32,7 @@ internal fun SketchScreen(play: Play<SketchAction, SketchState>) {
 
             SketchPhase.SECRET -> {
                 Headline(view.technique.title(play))
-                BilingualCard(listOf(performer), performer.language) { card.text[it] }
+                BilingualCard(listOf(performer), performer.language, card.text) { card.text[it] }
                 view.linesLeft?.let {
                     if (view.technique == Technique.DRAW) Note(performer.t("Vonalak: $it", "Lines: $it"))
                 }
@@ -46,7 +46,7 @@ internal fun SketchScreen(play: Play<SketchAction, SketchState>) {
                     Countdown(view.seconds, view.turn) { play.send(SketchAction.TimeUp) }
                 } else {
                     Headline(play.t("Lejárt az idő!", "Time is up!"))
-                    BilingualCard(view.players, play.language) { card.text[it] }
+                    BilingualCard(view.players, play.language, card.text) { card.text[it] }
                 }
                 if (view.technique == Technique.AIR) {
                     val draw: ((Stroke, Boolean) -> Unit)? = if (view.phase == SketchPhase.PERFORM) {
@@ -93,6 +93,7 @@ internal fun FakeArtistScreen(play: Play<FakeArtistAction, FakeArtistState>) {
                 Note(text.substringBefore(':'))
                 if (view.wordVisible) {
                     Headline(text.substringAfter(':').trim())
+                    BadCardButton(card.text, peeker.language)
                 } else {
                     Headline(peeker.t("🎭 Te vagy a hamis művész!", "🎭 You are the fake artist!"))
                 }
@@ -130,6 +131,7 @@ internal fun FakeArtistScreen(play: Play<FakeArtistAction, FakeArtistState>) {
                 DrawingBoard(view.strokes)
                 Headline("🎭 ${view.players.firstOrNull { it.id == view.fake }?.name}")
                 Note(shared(view.players, play.language) { card.text[it] })
+                BadCardButton(card.text, play.language)
                 Note(
                     if (view.fakeWon) {
                         play.t("A hamis művész nyert!", "The fake wins!")

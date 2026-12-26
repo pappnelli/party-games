@@ -98,7 +98,7 @@ internal fun Groups(controller: AppController) {
             }
         }
         controller.groups.firstOrNull { it.name == picked }?.let { group ->
-            TextButton(onClick = { controller.groups.remove(group) }) {
+            TextButton(onClick = { controller.undo.remove(controller.groups, group, group.name) }) {
                 Text("${t("Törlés", "Delete")}: ${group.name}")
             }
         }

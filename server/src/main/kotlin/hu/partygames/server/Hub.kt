@@ -70,14 +70,16 @@ internal class Room(val code: String) {
             ?: devices.firstOrNull { it.connection != null }
 }
 
+private const val MAX_BAD_CARDS = 1_000
+
 /** All rooms, in memory. Every entry point is synchronised; each message is tiny work. */
 // One small function per message kind; they share the room map and its lock.
 @Suppress("TooManyFunctions")
 class Hub(
     private val games: List<NetGame<*, *, *>>,
     private val now: () -> Long = System::currentTimeMillis,
-    /** A game built with the host's own cards; null if this server cannot do that. */
-    private val withPacks: (String, List<OwnPack>) -> NetGame<*, *, *>? = { _, _ -> null },
+    /** A game built with the host's own cards and without the marked ones; null if this server cannot. */
+    private val withCards: (String, List<OwnPack>, Set<String>) -> NetGame<*, *, *>? = { _, _, _ -> null },
 ) {
     private val rooms = mutableMapOf<String, Room>()
     private val random = SecureRandom()
@@ -228,7 +230,8 @@ class Hub(
 
     private fun start(room: Room, message: ClientMessage.Start): NetError? {
         val packs = message.packs.forSending()
-        val own = if (packs.isEmpty()) null else withPacks(message.game, packs)
+        val bad = message.badCards.take(MAX_BAD_CARDS).toSet()
+        val own = if (packs.isEmpty() && bad.isEmpty()) null else withCards(message.game, packs, bad)
         val game = own ?: games.firstOrNull { it.id == message.game }
         val players = room.devices.flatMap { it.players }
         val limits = game?.definition?.meta

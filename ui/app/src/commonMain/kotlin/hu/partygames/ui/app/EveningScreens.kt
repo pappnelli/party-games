@@ -28,6 +28,7 @@ internal fun ChaosScreen(controller: AppController) {
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val chaos = controller.chaos
+    val undo = controller.undo
     var typed by remember { mutableStateOf("") }
 
     PartyScreen(
@@ -64,7 +65,7 @@ internal fun ChaosScreen(controller: AppController) {
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
                     Text(rule, Modifier.weight(1f))
-                    TextButton(onClick = { chaos.own.remove(rule) }) { Text("✕") }
+                    TextButton(onClick = { undo.remove(chaos.own, rule, rule) }) { Text("✕") }
                 }
             }
         }

@@ -164,6 +164,7 @@ private fun ReturnButton(online: Online, state: ClientState, language: Language)
 
 @Composable
 private fun SeatEditor(online: Online, language: Language) {
+    val undo = LocalUndo.current
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     Text(t("Ki játszik ezen a telefonon?", "Who plays on this phone?"))
     online.seats.forEachIndexed { index, draft ->
@@ -184,7 +185,12 @@ private fun SeatEditor(online: Online, language: Language) {
                 },
                 label = { Text(draft.language.name) },
             )
-            if (online.seats.size > 1) TextButton(onClick = { online.seats.removeAt(index) }) { Text("✕") }
+            if (online.seats.size > 1) {
+                TextButton(onClick = {
+                    val seat = online.seats[index]
+                    undo.remove(online.seats, seat, seat.name.ifBlank { "${index + 1}." })
+                }) { Text("✕") }
+            }
         }
         ProfileCard(draft, language) { online.seats[index] = it }
     }

@@ -47,6 +47,7 @@ internal fun ChameleonScreen(play: Play<ChameleonAction, ChameleonState>) {
             (listOf(language) + others).map { pick(topic.text[it]) }.distinct().joinToString(" / ")
         SectionCard {
             Text(joined { it.topicName() }, style = MaterialTheme.typography.titleLarge)
+            BadCardButton(topic.text, language)
             topic.text[language].topicWords().indices.forEach { index ->
                 val word = joined { it.topicWords()[index] }
                 Text(
@@ -127,7 +128,7 @@ internal fun LifeboatScreen(play: Play<LifeboatAction, LifeboatState>) {
     val scenario = view.scenario ?: return
 
     GameFrame(play = play, title = "${view.round}/${view.totalRounds}", end = LifeboatAction.End) {
-        BilingualCard(view.players, play.language) { scenario.text[it] }
+        BilingualCard(view.players, play.language, scenario.text) { scenario.text[it] }
         when (view.phase) {
             LifeboatPhase.SCENARIO -> {
                 Note(
@@ -142,7 +143,8 @@ internal fun LifeboatScreen(play: Play<LifeboatAction, LifeboatState>) {
             LifeboatPhase.SPEECH -> {
                 val speaker = view.speakingPlayer
                 Headline(speaker.name)
-                BilingualCard(view.players, speaker.language) { view.roleOf(view.speaker).text[it] }
+                val role = view.roleOf(view.speaker).text
+                BilingualCard(view.players, speaker.language, role) { role[it] }
                 if (play.profile.intimacy >= 2) {
                     Note(play.t("Mondj egy valódi képességedet is!", "Mention one real skill of yours too!"))
                 }
@@ -179,6 +181,7 @@ internal fun FrequencyScreen(play: Play<FrequencyAction, FrequencyState>) {
     @Composable
     fun Ends(language: Language) {
         val ends = spectrum.text[language].split('|')
+        BadCardButton(spectrum.text, language)
         val others = if (language == play.language) otherLanguages(view.players, language) else emptyList()
         val (left, right) = ends.indices.map { side ->
             (listOf(ends[side]) + others.map { spectrum.text[it].split('|')[side] }).joinToString(" / ")

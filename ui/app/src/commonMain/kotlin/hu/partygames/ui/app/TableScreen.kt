@@ -69,6 +69,7 @@ private fun Choices(seats: Seats) {
     val view = seats.shared
     view.title?.let { title -> BilingualCard(view.players, seats.language) { title[it] } }
     view.info?.let { info -> Note(shared(view.players, seats.language) { info[it] }) }
+    view.info?.let { BadCardButton(it, seats.language) }
     view.status?.let { status -> Note(shared(view.players, seats.language) { status[it] }) }
     // With nobody to wait for, anybody at the screen may tap.
     seats.mine.firstOrNull { view.resting || it.id in view.expected }?.let { player ->
@@ -107,6 +108,7 @@ private fun Own(seats: Seats, player: Player) {
     val players = listOf(player)
     view.title?.let { title -> BilingualCard(players, language) { title[it] } }
     view.info?.let { Note(it[language]) }
+    view.info?.let { BadCardButton(it, language) }
     view.status?.let { Note(it[language]) }
     Secret(view.secret, language)
     view.grid?.let { ColourBoard(it) }
@@ -160,6 +162,7 @@ private fun Common(seats: Seats) {
     val players = view.players
     view.title?.let { title -> BilingualCard(players, seats.language) { title[it] } }
     view.info?.let { info -> Note(shared(players, seats.language) { info[it] }) }
+    view.info?.let { BadCardButton(it, seats.language) }
     view.status?.let { status -> Note(shared(players, seats.language) { status[it] }) }
     view.grid?.let { ColourBoard(it) }
     CardRow(view.cards, seats.language, thrown = true)
@@ -187,7 +190,10 @@ private fun Common(seats: Seats) {
 private fun Secret(lines: List<LocalizedText>, language: Language) {
     if (lines.isEmpty()) return
     SectionCard(accent = MaterialTheme.colorScheme.tertiary) {
-        lines.forEach { Text(it[language], style = MaterialTheme.typography.titleMedium) }
+        lines.forEach {
+            Text(it[language], style = MaterialTheme.typography.titleMedium)
+            BadCardButton(it, language)
+        }
     }
 }
 
@@ -201,6 +207,7 @@ private fun Progress(view: TableView, language: Language) {
 @Composable
 private fun BoardLines(view: TableView, players: List<Player>, language: Language) {
     view.board.forEach { BoardLine(it, players, language) }
+    BadCardChooser(view.board.map { it.text }, language)
 }
 
 @Composable

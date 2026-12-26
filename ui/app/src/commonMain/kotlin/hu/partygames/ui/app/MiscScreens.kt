@@ -56,7 +56,7 @@ internal fun SongScreen(play: Play<FiveAction, FiveState>) {
             BigButton(play.t("Mutasd a szót", "Show the word"), onClick = { play.send(FiveAction.Start) })
             return@GameFrame
         }
-        BilingualCard(view.players, view.current.language) { word.text[it] }
+        BilingualCard(view.players, view.current.language, word.text) { word.text[it] }
         if (view.phase == FivePhase.RUNNING) {
             Countdown(view.seconds, view.turn) { play.send(FiveAction.TimeUp) }
         } else {
@@ -80,25 +80,29 @@ internal fun RiddleScreen(play: Play<RiddleAction, RiddleState>) {
 
             RiddlePhase.SHOW -> if (view.hasPerformer) {
                 Note(performer.t("Dúdold el, szöveg nélkül!", "Hum it, no words!"))
-                BilingualCard(listOf(performer), performer.language) { card.text[it] }
+                BilingualCard(listOf(performer), performer.language, card.text) { card.text[it] }
                 BigButton(performer.t("Kész, ki találta ki?", "Done, who got it?"), onClick = {
                     play.send(RiddleAction.Solve)
                 })
             } else {
                 Headline(card.text[play.language].substringBefore('|'))
+                BadCardButton(card.text, play.language)
                 BigButton(play.t("Mutasd a megoldást", "Show the answer"), onClick = {
                     play.send(RiddleAction.Solve)
                 })
             }
 
             RiddlePhase.SOLVE -> {
-                if (!view.hasPerformer) Headline(card.text[play.language].substringBefore('|'))
+                if (!view.hasPerformer) {
+                    Headline(card.text[play.language].substringBefore('|'))
+                    BadCardButton(card.text, play.language)
+                }
                 // Some sayings have a different puzzle per language; their answers do not translate.
                 val puzzle = card.text[play.language].substringBefore('|')
                 val same = view.players.filter {
                     view.hasPerformer || card.text[it.language].substringBefore('|') == puzzle
                 }
-                BilingualCard(same, play.language) { card.text[it].substringAfter('|') }
+                BilingualCard(same, play.language, card.text) { card.text[it].substringAfter('|') }
                 Note(play.t("Ki találta ki először?", "Who got it first?"))
                 val guessers = if (view.hasPerformer) view.players - performer else view.players
                 PlayerChips(guessers, emptySet()) { play.send(RiddleAction.Solved(it)) }
@@ -185,7 +189,7 @@ internal fun SpeedFriendingScreen(play: Play<FriendingAction, FriendingState>) {
                 Text(group.joinToString(" 🤝 ") { it.name }, style = MaterialTheme.typography.titleLarge)
             }
         }
-        BilingualCard(view.players, play.language) { question.text[it] }
+        BilingualCard(view.players, play.language, question.text) { question.text[it] }
         if (view.talking) {
             Countdown(view.seconds, view.round) {}
             BigButton(play.t("Új párok", "New pairs"), onClick = { play.send(FriendingAction.Next) })

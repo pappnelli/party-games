@@ -61,6 +61,7 @@ internal fun <A : Any, V : GameView> GameFrame(
                     }}",
                     color = MaterialTheme.colorScheme.tertiary,
                 )
+                BadCardButton(chaos.text, play.language)
             }
         }
         content()
@@ -88,7 +89,12 @@ internal fun shared(players: List<Player>, main: Language, text: (Language) -> S
 
 /** Big text in the main language, with the group's other languages below. */
 @Composable
-internal fun BilingualCard(players: List<Player>, main: Language, text: (Language) -> String) {
+internal fun BilingualCard(
+    players: List<Player>,
+    main: Language,
+    card: LocalizedText? = null,
+    text: (Language) -> String,
+) {
     val others = otherLanguages(players, main)
     SectionCard {
         WholeWords(text(main), MaterialTheme.typography.headlineMedium, Modifier.fillMaxWidth())
@@ -102,6 +108,7 @@ internal fun BilingualCard(players: List<Player>, main: Language, text: (Languag
                 modifier = Modifier.fillMaxWidth(),
             )
         }
+        BadCardButton(card ?: LocalizedText(text(Language.HU), text(Language.EN)), main)
     }
 }
 

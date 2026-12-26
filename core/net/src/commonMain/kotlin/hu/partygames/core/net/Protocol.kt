@@ -66,6 +66,8 @@ sealed interface ClientMessage {
         val texts: Map<String, String> = emptyMap(),
         /** The host's own cards, to be mixed into the server's decks. */
         val packs: List<OwnPack> = emptyList(),
+        /** Cards the host marked as bad, by their Hungarian text; the server leaves them out. */
+        val badCards: List<String> = emptyList(),
     ) : ClientMessage
 
     @Serializable

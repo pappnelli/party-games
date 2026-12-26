@@ -63,7 +63,7 @@ internal fun BombScreen(play: Play<BombAction, BombState>) {
             }
 
             BombPhase.TICKING -> {
-                BilingualCard(view.players, view.holder.language) { prompt.text[it] }
+                BilingualCard(view.players, view.holder.language, prompt.text) { prompt.text[it] }
                 Headline(view.holder.name)
                 BigButton(play.t("Mondtam, passzolom! ➡", "Done, pass it on! ➡"), onClick = {
                     play.send(BombAction.Pass)
@@ -92,7 +92,7 @@ internal fun FiveSecondsScreen(play: Play<FiveAction, FiveState>) {
             BigButton(play.t("Mutasd és indítsd", "Show and start"), onClick = { play.send(FiveAction.Start) })
             return@GameFrame
         }
-        BilingualCard(view.players, language) { prompt.text[it] }
+        BilingualCard(view.players, language, prompt.text) { prompt.text[it] }
         if (view.phase == FivePhase.RUNNING) {
             Countdown(view.seconds, view.turn) { play.send(FiveAction.TimeUp) }
         } else {
@@ -110,7 +110,7 @@ internal fun CategoriesScreen(play: Play<CategoriesAction, CategoriesState>) {
     val topic = view.topic ?: return
 
     GameFrame(play = play, title = "${view.round}/${view.totalRounds}", end = CategoriesAction.End) {
-        BilingualCard(view.players, play.language) { topic.text[it] }
+        BilingualCard(view.players, play.language, topic.text) { topic.text[it] }
         when (view.phase) {
             CategoriesPhase.READY -> {
                 Text("${play.t("Kezd", "Starts")}: ${view.current.name}", style = MaterialTheme.typography.titleLarge)

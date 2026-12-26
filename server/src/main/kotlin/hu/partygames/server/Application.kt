@@ -2,6 +2,7 @@ package hu.partygames.server
 
 import hu.partygames.core.content.Card
 import hu.partygames.core.content.withOwn
+import hu.partygames.core.content.without
 import hu.partygames.core.net.ClientMessage
 import hu.partygames.core.net.NetJson
 import hu.partygames.core.net.ServerMessage
@@ -42,9 +43,9 @@ private const val MAX_FRAME = 512L * 1024
 private const val BACKLOG = 64
 private const val YEAR_SECONDS = 365 * 24 * 60 * 60
 
-/** The hub with every game, able to mix a host's own cards into the decks. */
-fun partyHub(deck: (String) -> List<Card>) = Hub(onlineGames(deck)) { id, packs ->
-    OnlineCatalog.firstOrNull { it.id == id }?.create { name -> deck(name).withOwn(name, packs) }
+/** The hub with every game, able to mix a host's own cards into the decks and to leave marked ones out. */
+fun partyHub(deck: (String) -> List<Card>) = Hub(onlineGames(deck)) { id, packs, bad ->
+    OnlineCatalog.firstOrNull { it.id == id }?.create { name -> deck(name).withOwn(name, packs).without(bad) }
 }
 
 /**

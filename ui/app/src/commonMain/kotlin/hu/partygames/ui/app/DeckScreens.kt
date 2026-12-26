@@ -40,7 +40,7 @@ internal fun PickDeckScreen(play: Play<NhieAction, NhieView>, question: Localize
         },
     ) {
         Text("${play.t("Felolvassa", "Reading")}: ${view.reader.name}", color = MaterialTheme.colorScheme.secondary)
-        BilingualCard(view.players, view.reader.language) { statement[it] }
+        BilingualCard(view.players, view.reader.language, statement) { statement[it] }
         Text(shared(view.players, play.language) { question[it] }, style = MaterialTheme.typography.titleLarge)
         PlayerChips(view.players, view.confessed) { play.send(NhieAction.ToggleConfessed(it)) }
         if (view.storyMode && view.confessed.isNotEmpty()) {
@@ -69,7 +69,7 @@ internal fun SpinnerScreen(play: Play<SpinnerAction, SpinnerState>) {
         if ("rule" in card.tags) {
             Text(play.t("📌 Új szabály", "📌 New rule"), color = MaterialTheme.colorScheme.tertiary)
         }
-        BilingualCard(view.players, play.language) { render(card.text, it) }
+        BilingualCard(view.players, play.language, card.text) { render(card.text, it) }
         if (play.profile.drinking == 0) {
             Note(play.t("Alkoholmentes mód: „igyál” helyett mínusz pont.", "Alcohol-free: lose points, don't drink."))
         }
@@ -113,7 +113,7 @@ internal fun TruthOrDareScreen(play: Play<TruthOrDareAction, TruthOrDareState>) 
             BigButton(t("Felelek", "Truth"), onClick = { play.send(TruthOrDareAction.Choose(true)) })
             BigButton(t("Merek", "Dare"), onClick = { play.send(TruthOrDareAction.Choose(false)) })
         } else {
-            BilingualCard(view.players, language) { card.text[it] }
+            BilingualCard(view.players, language, card.text) { card.text[it] }
         }
     }
 }
@@ -133,6 +133,7 @@ internal fun ParanoiaScreen(play: Play<ParanoiaAction, ParanoiaState>) {
                 Note(t("Magadban olvasd el:", "Read it silently:"))
                 question?.let {
                     SectionCard { Text(it.text[asker.language], style = MaterialTheme.typography.titleLarge) }
+                    BadCardButton(it.text, asker.language)
                 }
                 Note(t("Mondd ki hangosan a nevet, és koppints rá:", "Say the name out loud, then tap it:"))
                 PlayerChips(view.players.filter { it.id != asker.id }, emptySet()) {
@@ -151,7 +152,7 @@ internal fun ParanoiaScreen(play: Play<ParanoiaAction, ParanoiaState>) {
             ParanoiaPhase.RESULT -> {
                 if (view.revealed && question != null) {
                     Headline(play.t("Kiderült!", "Revealed!"))
-                    BilingualCard(view.players, play.language) { question.text[it] }
+                    BilingualCard(view.players, play.language, question.text) { question.text[it] }
                 } else {
                     Headline(play.t("Titok marad 🤫", "It stays secret 🤫"))
                     SecondaryButton(
@@ -174,7 +175,7 @@ internal fun ProvocateurScreen(play: Play<ProvocateurAction, ProvocateurState>) 
             "😈 ${play.t("Provokátor", "Provocateur")}: ${view.provocateur.name}",
             style = MaterialTheme.typography.titleLarge,
         )
-        BilingualCard(view.players, view.provocateur.language) { statement.text[it] }
+        BilingualCard(view.players, view.provocateur.language, statement.text) { statement.text[it] }
         when (view.phase) {
             ProvocateurPhase.INTRO -> {
                 Note(

@@ -50,6 +50,12 @@ internal fun HomeScreen(controller: AppController) {
             controller.library.editing = null
             controller.goTo(Screen.DECKS)
         }
+        val bad = controller.badCards.texts.size
+        if (bad > 0) {
+            var listed by remember { mutableStateOf(false) }
+            SecondaryButton("${LocalizedText("Jelzett lapok", "Marked cards")[language]} ($bad)") { listed = true }
+            if (listed) BadCardList(language) { listed = false }
+        }
         Text(s.whatShallWePlay, style = MaterialTheme.typography.titleLarge)
         GameFamily.entries.forEach { family ->
             Text(family.title[language], style = MaterialTheme.typography.titleMedium, color = family.color)
@@ -81,6 +87,10 @@ internal fun PartySetupScreen(controller: AppController) {
             TextButton(onClick = { controller.back() }) { Text(s.back) }
         },
     ) {
+        var fingers by remember { mutableStateOf(false) }
+        val draw = LocalizedText("Ujjas sorsoló: ki kezd, ki kivel?", "Finger draw: who starts, who teams up?")
+        SecondaryButton(draw[controller.language]) { fingers = true }
+        if (fingers) FingerPicker(controller.language) { fingers = false }
         controller.drafts.forEachIndexed { index, draft ->
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedTextField(
@@ -100,7 +110,9 @@ internal fun PartySetupScreen(controller: AppController) {
                     label = { Text(draft.language.name) },
                 )
                 if (controller.drafts.size > 2) {
-                    TextButton(onClick = { controller.drafts.removeAt(index) }) { Text("✕") }
+                    TextButton(onClick = {
+                        controller.undo.remove(controller.drafts, draft, draft.name.ifBlank { "${index + 1}." })
+                    }) { Text("✕") }
                 }
             }
         }

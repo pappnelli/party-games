@@ -31,7 +31,7 @@ internal fun WritingScreen(play: Play<WritingAction, WritingState>, fields: List
                     HandOver(writer) { play.send(WritingAction.Start) }
                 } else {
                     view.prompt?.let {
-                        BilingualCard(listOf(writer), writer.language) { language -> it.text[language] }
+                        BilingualCard(listOf(writer), writer.language, it.text) { language -> it.text[language] }
                     }
                     val typed = remember(view.writer) { mutableStateListOf(*Array(fields.size) { "" }) }
                     fields.forEachIndexed { index, label ->
@@ -99,12 +99,14 @@ internal fun WouldYouRatherScreen(play: Play<RatherAction, RatherState>) {
                 Headline(voter.t("Ezt vagy azt?", "Would you rather?"))
                 BigButton(options[0], onClick = { play.send(RatherAction.Choose(true)) })
                 BigButton(options[1], onClick = { play.send(RatherAction.Choose(false)) })
+                BadCardButton(card.text, voter.language)
             }
 
             RatherPhase.RESULT -> {
                 val options = (0..1).map { side ->
                     shared(view.players, play.language) { card.text[it].split('|')[side] }
                 }
+                BadCardButton(card.text, play.language)
                 listOf(true to view.first, false to view.second).forEach { (first, count) ->
                     SectionCard {
                         Text(options[if (first) 0 else 1], style = MaterialTheme.typography.titleLarge)

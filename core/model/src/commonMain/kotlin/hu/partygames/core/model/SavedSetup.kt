@@ -41,6 +41,8 @@ data class SavedSetup(
     val ruleSets: List<RuleBundle> = emptyList(),
     val room: SavedRoom? = null,
     val groups: List<SavedGroup> = emptyList(),
+    /** The Hungarian texts of the cards the group marked as bad. */
+    val badCards: List<String> = emptyList(),
 ) {
     fun encode(): String = json.encodeToString(serializer(), this)
 

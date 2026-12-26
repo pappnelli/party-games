@@ -46,7 +46,7 @@ internal fun InsiderScreen(play: Play<InsiderAction, InsiderState>) {
                         },
                     )
                     if (view.wordVisible) {
-                        BilingualCard(listOf(peeker), peeker.language) { word.text[it] }
+                        BilingualCard(listOf(peeker), peeker.language, word.text) { word.text[it] }
                     }
                     if (peeker.id == view.insider) {
                         Note(
@@ -80,7 +80,7 @@ internal fun InsiderScreen(play: Play<InsiderAction, InsiderState>) {
             }
 
             InsiderPhase.RESULT -> {
-                BilingualCard(view.players, play.language) { word.text[it] }
+                BilingualCard(view.players, play.language, word.text) { word.text[it] }
                 val insider = view.players.firstOrNull { it.id == view.insider }
                 Headline("🕵️ ${insider?.name}")
                 Note(
@@ -124,6 +124,7 @@ internal fun SpyScreen(play: Play<SpyAction, SpyState>) {
                         val roles = place.text[peeker.language].topicWords()
                         Headline("📍 ${place.text[peeker.language].topicName()}")
                         Note("${peeker.t("A szereped", "Your role")}: ${roles[view.dealing.index % roles.size]}")
+                        BadCardButton(place.text, peeker.language)
                     }
                     BigButton(peeker.t("Láttam, elrejtem", "Got it, hide"), onClick = { play.send(SpyAction.Hide) })
                 }
@@ -158,7 +159,7 @@ internal fun SpyScreen(play: Play<SpyAction, SpyState>) {
 
             SpyPhase.RESULT -> {
                 Headline("🕵️ ${view.players.firstOrNull { it.id == view.spy }?.name}")
-                BilingualCard(view.players, play.language) { place.text[it].topicName() }
+                BilingualCard(view.players, play.language, place.text) { place.text[it].topicName() }
                 Note(
                     if (view.spyWon) {
                         play.t("A kém nyert!", "The spy wins!")
@@ -271,7 +272,7 @@ internal fun AlibiScreen(play: Play<AlibiAction, AlibiState>) {
     GameFrame(play = play, title = "⚖️ $names", end = AlibiAction.End) {
         when (view.phase) {
             AlibiPhase.CASE -> {
-                BilingualCard(view.players, play.language) { case.text[it] }
+                BilingualCard(view.players, play.language, case.text) { case.text[it] }
                 Note(play.t("A gyanúsítottak: $names", "The suspects: $names"))
                 BigButton(play.t("Egyeztethettek", "Start preparing"), onClick = { play.send(AlibiAction.Continue) })
             }
@@ -294,7 +295,8 @@ internal fun AlibiScreen(play: Play<AlibiAction, AlibiState>) {
                 val other = view.suspects[1 - view.suspect]
                 Headline(suspect.name)
                 Note(play.t("${other.name} várjon kint!", "${other.name} waits outside!"))
-                BilingualCard(view.players, suspect.language) { view.questions[view.question].text[it] }
+                val asked = view.questions[view.question].text
+                BilingualCard(view.players, suspect.language, asked) { asked[it] }
                 BigButton(
                     "${play.t("Válaszolt", "Answered")} (${view.question + 1}/${view.questions.size})",
                     onClick = { play.send(AlibiAction.Answered) },

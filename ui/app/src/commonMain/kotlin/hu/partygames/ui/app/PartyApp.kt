@@ -1,10 +1,13 @@
 package hu.partygames.ui.app
 
+import androidx.compose.foundation.layout.Box
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.key
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
 import hu.partygames.ui.designsystem.PartyTheme
 import kotlinx.coroutines.delay
 
@@ -27,22 +30,27 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
             LocalBilingual provides controller.bilingual,
             LocalChaos provides card,
             LocalSideGame provides controller::startSide,
+            LocalBadCards provides controller.badCards,
+            LocalUndo provides controller.undo,
         ) {
             // Remembers each screen's scroll position, so "back" returns to where you were in the list.
             val screens = rememberSaveableStateHolder()
-            screens.SaveableStateProvider(controller.screen.name) {
-                when (controller.screen) {
-                    Screen.HOME -> HomeScreen(controller)
-                    Screen.PARTY -> PartySetupScreen(controller)
-                    Screen.GAME_SETUP -> GameSetupScreen(controller)
-                    Screen.PLAYING -> Playing(controller)
-                    Screen.RESULTS -> ResultsScreen(controller)
-                    Screen.AWARDS -> AwardsScreen(controller)
-                    Screen.CHAOS -> ChaosScreen(controller)
-                    Screen.MIX -> MixScreen(controller)
-                    Screen.ONLINE -> OnlineScreen(controller)
-                    Screen.DECKS -> OwnDecksScreen(controller)
+            Box {
+                screens.SaveableStateProvider(controller.screen.name) {
+                    when (controller.screen) {
+                        Screen.HOME -> HomeScreen(controller)
+                        Screen.PARTY -> PartySetupScreen(controller)
+                        Screen.GAME_SETUP -> GameSetupScreen(controller)
+                        Screen.PLAYING -> Playing(controller)
+                        Screen.RESULTS -> ResultsScreen(controller)
+                        Screen.AWARDS -> AwardsScreen(controller)
+                        Screen.CHAOS -> ChaosScreen(controller)
+                        Screen.MIX -> MixScreen(controller)
+                        Screen.ONLINE -> OnlineScreen(controller)
+                        Screen.DECKS -> OwnDecksScreen(controller)
+                    }
                 }
+                UndoBar(controller.undo, controller.language, Modifier.align(Alignment.TopCenter))
             }
         }
     }

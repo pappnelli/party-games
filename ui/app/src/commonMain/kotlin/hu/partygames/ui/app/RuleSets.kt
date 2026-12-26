@@ -64,7 +64,9 @@ internal fun RuleSets(controller: AppController, game: String, key: String) {
         picked?.takeIf { it in saved }?.let { bundle ->
             Row {
                 TextButton(onClick = { sharing = bundle }) { Text(t("Megosztás", "Share")) }
-                TextButton(onClick = { controller.library.ruleSets.remove(bundle) }) { Text(t("Törlés", "Delete")) }
+                TextButton(onClick = {
+                    controller.undo.remove(controller.library.ruleSets, bundle, bundle.name)
+                }) { Text(t("Törlés", "Delete")) }
             }
         }
     }

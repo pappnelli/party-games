@@ -34,13 +34,17 @@ internal fun PackEditor(controller: AppController, pack: OwnPack) {
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val library = controller.library
+    val undo = LocalUndo.current
     val deck = editableDeck(pack.deck) ?: EditableDeck(pack.deck, LocalizedText(pack.deck, pack.deck))
 
     PartyScreen(
         title = deck.title[language],
         bottomBar = {
             BigButton(t("Kész", "Done"), onClick = { library.editing = null })
-            TextButton(onClick = { library.delete(pack.id) }) { Text(t("Pakli törlése", "Delete this deck")) }
+            TextButton(onClick = {
+                library.editing = null
+                undo.remove(library.packs, pack, pack.name.ifBlank { deck.title[language] })
+            }) { Text(t("Pakli törlése", "Delete this deck")) }
         },
     ) {
         OutlinedTextField(
@@ -71,6 +75,14 @@ internal fun PackEditor(controller: AppController, pack: OwnPack) {
                     Text(if (tag == null) words else "$tag: $words", Modifier.weight(1f))
                     TextButton(onClick = {
                         library.update(pack.copy(cards = pack.cards.filterIndexed { i, _ -> i != at }))
+                        undo.offer(card.text.substringBefore('|')) {
+                            // Into the pack as it is now: it may have been renamed since.
+                            library.pack(pack.id)?.let { now ->
+                                val cards = now.cards.toMutableList()
+                                cards.add(at.coerceAtMost(cards.size), card)
+                                library.update(now.copy(cards = cards))
+                            }
+                        }
                     }) { Text("✕") }
                 }
             }

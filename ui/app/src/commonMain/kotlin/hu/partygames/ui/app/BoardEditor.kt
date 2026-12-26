@@ -37,6 +37,7 @@ internal fun BoardEditor(code: String, language: Language, onChange: (String) ->
     val fields = BoardCode.decode(code)
     var open by remember { mutableStateOf(false) }
     fun save(next: List<Field>) = onChange(BoardCode.encode(next))
+    val undo = LocalUndo.current
 
     SectionCard(onClick = if (open) null else ({ open = true })) {
         val size = if (fields.isEmpty()) t("kész tábla", "ready-made") else "${fields.size} " + t("mező", "squares")
@@ -44,6 +45,7 @@ internal fun BoardEditor(code: String, language: Language, onChange: (String) ->
         if (!open) return@SectionCard
         fields.forEachIndexed { index, field ->
             FieldRow(index, field, language) { changed ->
+                if (changed == null) undo.offer("${index + 1}. ${field.kind.title[language]}") { onChange(code) }
                 save(fields.mapIndexedNotNull { at, old -> if (at == index) changed else old })
             }
         }
@@ -55,7 +57,10 @@ internal fun BoardEditor(code: String, language: Language, onChange: (String) ->
                 Text(t("Induljunk egy kész táblából", "Start from a ready-made board"))
             }
         } else {
-            TextButton(onClick = { save(emptyList()) }) { Text(t("Saját tábla törlése", "Clear the board")) }
+            TextButton(onClick = {
+                undo.offer(t("saját tábla", "your own board")) { onChange(code) }
+                save(emptyList())
+            }) { Text(t("Saját tábla törlése", "Clear the board")) }
         }
     }
 }
