@@ -47,7 +47,7 @@
 - {id: board-0046, spice: 1, intimacy: 1, text: {hu: "Mutasd meg a társaságnak a legmesterkéltebb mosolyodat!", en: "Show the group your fakest smile!"}}
 - {id: board-0047, spice: 1, intimacy: 1, text: {hu: "Köszöntsd a veled szemben ülőt egy játékosan eltúlzott bókkal!", en: "Greet the person across from you with a playfully over-the-top compliment!"}}
 - {id: board-0048, spice: 2, intimacy: 1, text: {hu: "Játszd el, hogyan válaszolsz másnaposan a főnöködnek egy reggeli megbeszélésen!", en: "Act out how you answer your boss in a morning meeting while hungover!"}}
-- {id: board-0049, spice: 2, intimacy: 1, text: {hu: "Mondj egy tanácsot a melletted ülőnek egy kellemetlen lakótársi vitához!", en: "Give the person next to you some advice for an awkward roommate argument!"}}
+- {id: board-0049, spice: 2, intimacy: 1, text: {hu: "Játszd el a melletted ülővel, hogy a mosogatáson összeveszett lakótársak vagytok!", en: "Act out with the person next to you that you're flatmates fighting over the washing-up!"}}
 - {id: board-0050, spice: 2, intimacy: 1, text: {hu: "Diktáld a körnek azt az üzenetet, amit sosem szabadna hajnali kettőkor elküldeni egy exnek!", en: "Dictate to the circle the message that should never be sent to an ex at 2 a.m.!"}}
 - {id: board-0051, spice: 2, intimacy: 1, text: {hu: "Mindenki mondjon egy szokást, amit nehéz lenne bevallania egy útitársnak!", en: "Everyone name a habit that would be hard to admit to a travel buddy!"}}
 - {id: board-0052, spice: 2, intimacy: 1, text: {hu: "Találjatok ki közösen egy udvarias mondatot egy kínos vendég elküldésére!", en: "Come up with a polite line together for sending an awkward guest home!"}}
@@ -129,7 +129,7 @@
 - {id: board-0128, spice: 1, intimacy: 1, text: {hu: "Mutasd meg a többieknek, hogyan rejtenél el egy ásítást vendégségben!", en: "Show the others how you'd hide a yawn at someone's house!"}}
 - {id: board-0129, spice: 1, intimacy: 1, text: {hu: "Mindenki nevezzen meg egy ürügyet arra, hogy miért nem táncolna nyilvánosan!", en: "Everyone name an excuse for not dancing in public!"}}
 - {id: board-0130, spice: 1, intimacy: 1, text: {hu: "Találj ki a társaságnak egy mottót egy kínosan rosszul sikerült kiránduláshoz!", en: "Make up a motto for the group for a hike that went embarrassingly wrong!"}}
-- {id: board-0131, spice: 2, intimacy: 1, text: {hu: "Mindenki nevezzen meg egy munkahelyi helyzetet, amelyben nehéz nemet mondani!", en: "Everyone name a situation at work where it's hard to say no!"}}
+- {id: board-0131, spice: 2, intimacy: 1, text: {hu: "Mondj nemet háromféle kifogással a bal oldali szomszédodnak, aki hétvégi munkát kér tőled!", en: "Turn down the person on your left three different ways as they ask you to work the weekend!"}}
 - {id: board-0132, spice: 2, intimacy: 1, text: {hu: "Mesélj a körnek egy alkalomról, amikor többet költöttél a tervezettnél!", en: "Tell the circle about a time you spent more than you planned!"}}
 - {id: board-0133, spice: 2, intimacy: 1, text: {hu: "Mondj a többieknek egy mondatot, amellyel lezárnál egy kellemetlen állásinterjút!", en: "Give the others one sentence you'd use to end an excruciating job interview!"}}
 - {id: board-0134, spice: 2, intimacy: 1, text: {hu: "Győzd meg a melletted ülőt fél perc alatt, hogy ne írjon vissza az exének!", en: "Convince the person next to you in thirty seconds not to text their ex back!"}}
@@ -137,8 +137,8 @@
 - {id: board-0136, spice: 2, intimacy: 1, text: {hu: "Árulj el a társaságnak egy szokást, amelyet egy hosszú utazáson nehéz lenne elviselni!", en: "Confess to the group a habit that would be hard to put up with on a long trip!"}}
 - {id: board-0137, spice: 2, intimacy: 1, text: {hu: "Találjatok ki közösen egy békülékeny mondatot két összeveszett barátnak!", en: "Come up with a peacemaking sentence together for two friends who fell out!"}}
 - {id: board-0138, spice: 2, intimacy: 1, text: {hu: "Mesélj a többieknek egy alkalomról, amikor kellemetlenül érintett egy internetes bejegyzés!", en: "Tell the others about a time an online post got to you!"}}
-- {id: board-0139, spice: 2, intimacy: 1, text: {hu: "Mondj egy tanácsot a jobb oldali szomszédodnak egy túl hangos vendég kezelésére!", en: "Give the person on your right some advice for handling an overly loud guest!"}}
-- {id: board-0140, spice: 2, intimacy: 1, text: {hu: "Nevezz meg a körnek egy munkával kapcsolatos elvárást, amit igazságtalannak tartasz!", en: "Name a work expectation you think is unfair!"}}
+- {id: board-0139, spice: 2, intimacy: 1, text: {hu: "Küldd el a jobb oldali szomszédodat egy buliból úgy, hogy még meg is köszönje!", en: "Throw the person on your right out of a party so nicely that they thank you!"}}
+- {id: board-0140, spice: 2, intimacy: 1, text: {hu: "Olvass fel a körnek egy álláshirdetést úgy, ahogyan őszintén kellene hangoznia!", en: "Read the circle a job advert the way it would sound if it were honest!"}}
 - {id: board-0141, spice: 2, intimacy: 1, text: {hu: "Magyarázd el a melletted ülőnek, mintha a lakótársad lenne, hová tűnt az összes kajája!", en: "Explain to the person next to you, as if they were your roommate, where all their food went!"}}
 - {id: board-0142, spice: 2, intimacy: 1, text: {hu: "Kérj fizetésemelést a bal oldali szomszédodtól, mintha a főnököd lenne!", en: "Ask the person on your left for a raise as if they were your boss!"}}
 - {id: board-0143, spice: 2, intimacy: 1, text: {hu: "Fogalmazz meg a többieknek egy bocsánatkérést egy vissza nem adott kölcsön miatt!", en: "Apologize to the others as if you still hadn't paid back a loan!"}}
@@ -192,7 +192,7 @@
 - {id: board-0191, spice: 2, intimacy: 1, text: {hu: "Számoljátok meg, hányan néztetek már rá egy volt párotok nyilvános profiljára!", en: "Count how many of you have ever looked at an ex's public profile!"}}
 - {id: board-0192, spice: 2, intimacy: 1, text: {hu: "Találj ki címet egy történetnek egy balsikerű felnőtt nyaralásról!", en: "Make up a title for the story of a grown-up holiday gone wrong!"}}
 - {id: board-0193, spice: 2, intimacy: 1, text: {hu: "Mondj egy udvarias mondatot, amivel visszakérnél egy kölcsönt!", en: "Say a polite sentence you'd use to ask for your loan back!"}}
-- {id: board-0194, spice: 2, intimacy: 1, text: {hu: "Sorolj fel három jelet, hogy egy munkahelyi vita elfajult!", en: "List three signs that an argument at work has gotten out of hand!"}}
+- {id: board-0194, spice: 2, intimacy: 1, text: {hu: "Játsszátok el a melletted ülővel egy irodai vitát, amely csak suttogva folyhat!", en: "Act out an office argument with the person next to you, in whispers only!"}}
 - {id: board-0195, spice: 2, intimacy: 1, text: {hu: "Mutasd meg, milyen arcot vágnál, ha kiderülne egy régóta őrzött füllentésed!", en: "Show the face you'd make if a long-kept fib of yours came out!"}}
 - {id: board-0196, spice: 2, intimacy: 1, text: {hu: "Találj ki nevet egy csoportnak, amely mindig az utolsó pillanatban fizet!", en: "Make up a name for a group that always pays at the last minute!"}}
 - {id: board-0197, spice: 3, intimacy: 1, text: {hu: "Számoljátok meg, hányan pirulnátok el, ha a keresési előzményeiteket felolvasnák!", en: "Count how many of you would blush if your search history were read out loud!"}}

@@ -20,11 +20,11 @@
 - {id: cc-0019, spice: 0, intimacy: 0, text: {hu: "Sziget", en: "Island"}}
 - {id: cc-0020, spice: 0, intimacy: 0, text: {hu: "Virág", en: "Flower"}}
 - {id: cc-0021, spice: 0, intimacy: 0, text: {hu: "Jármű", en: "Vehicle"}}
-- {id: cc-0022, spice: 0, intimacy: 0, text: {hu: "Kenyérféle", en: "Type of bread"}}
+- {id: cc-0022, spice: 0, intimacy: 0, text: {hu: "Tulajdonság", en: "Personality trait"}}
 - {id: cc-0023, spice: 0, intimacy: 0, text: {hu: "Épület", en: "Building"}}
 - {id: cc-0024, spice: 0, intimacy: 0, text: {hu: "Játék", en: "Toy"}}
 - {id: cc-0025, spice: 0, intimacy: 0, text: {hu: "Halfajta", en: "Type of fish"}}
-- {id: cc-0026, spice: 0, intimacy: 0, text: {hu: "Hegység", en: "Mountain range"}}
+- {id: cc-0026, spice: 0, intimacy: 0, text: {hu: "Érzelem", en: "Emotion"}}
 - {id: cc-0027, spice: 0, intimacy: 0, text: {hu: "Sütemény", en: "Cake"}}
 - {id: cc-0028, spice: 0, intimacy: 0, text: {hu: "Háztartási eszköz", en: "Household appliance"}}
 - {id: cc-0029, spice: 0, intimacy: 0, text: {hu: "Film", en: "Film"}}
@@ -33,46 +33,46 @@
 - {id: cc-0032, spice: 0, intimacy: 0, text: {hu: "Tó", en: "Lake"}}
 - {id: cc-0033, spice: 0, intimacy: 0, text: {hu: "Fűszernövény", en: "Herb"}}
 - {id: cc-0034, spice: 0, intimacy: 0, text: {hu: "Színész", en: "Actor"}}
-- {id: cc-0035, spice: 0, intimacy: 0, text: {hu: "Mártás", en: "Sauce"}}
+- {id: cc-0035, spice: 0, intimacy: 0, text: {hu: "Testrész", en: "Body part"}}
 - {id: cc-0036, spice: 0, intimacy: 0, text: {hu: "Társasjáték", en: "Board game"}}
-- {id: cc-0037, spice: 0, intimacy: 0, text: {hu: "Haszonállat", en: "Farm animal"}}
+- {id: cc-0037, spice: 0, intimacy: 0, text: {hu: "Cselekvés", en: "Verb"}}
 - {id: cc-0038, spice: 0, intimacy: 0, text: {hu: "Mese", en: "Fairy tale"}}
 - {id: cc-0039, spice: 0, intimacy: 0, text: {hu: "Közterület", en: "Public place"}}
 - {id: cc-0040, spice: 0, intimacy: 0, text: {hu: "Sajtfajta", en: "Type of cheese"}}
 - {id: cc-0041, spice: 0, intimacy: 0, text: {hu: "Konyhai eszköz", en: "Kitchen utensil"}}
 - {id: cc-0042, spice: 0, intimacy: 0, text: {hu: "Sportoló", en: "Athlete"}}
-- {id: cc-0043, spice: 0, intimacy: 0, text: {hu: "Szoba", en: "Room"}}
+- {id: cc-0043, spice: 0, intimacy: 0, text: {hu: "Ajándékötlet", en: "Gift idea"}}
 - {id: cc-0044, spice: 0, intimacy: 0, text: {hu: "Édesség", en: "Sweet"}}
-- {id: cc-0045, spice: 0, intimacy: 0, text: {hu: "Tenger", en: "Sea"}}
+- {id: cc-0045, spice: 0, intimacy: 0, text: {hu: "Énekes", en: "Singer"}}
 - {id: cc-0046, spice: 0, intimacy: 0, text: {hu: "Íróeszköz", en: "Writing tool"}}
-- {id: cc-0047, spice: 0, intimacy: 0, text: {hu: "Hüllő", en: "Reptile"}}
+- {id: cc-0047, spice: 0, intimacy: 0, text: {hu: "Tévésorozat", en: "TV series"}}
 - {id: cc-0048, spice: 0, intimacy: 0, text: {hu: "Ünnep", en: "Holiday"}}
 - {id: cc-0049, spice: 0, intimacy: 0, text: {hu: "Tésztaétel", en: "Pasta dish"}}
 - {id: cc-0050, spice: 0, intimacy: 0, text: {hu: "Művész", en: "Artist"}}
 - {id: cc-0051, spice: 0, intimacy: 0, text: {hu: "Szobanövény", en: "Houseplant"}}
 - {id: cc-0052, spice: 0, intimacy: 0, text: {hu: "Zenekar", en: "Band"}}
-- {id: cc-0053, spice: 0, intimacy: 0, text: {hu: "Falu", en: "Village"}}
-- {id: cc-0054, spice: 0, intimacy: 0, text: {hu: "Mértékegység", en: "Unit of measurement"}}
+- {id: cc-0053, spice: 0, intimacy: 0, text: {hu: "Hobbi", en: "Hobby"}}
+- {id: cc-0054, spice: 0, intimacy: 0, text: {hu: "Strandkellék", en: "Beach item"}}
 - {id: cc-0055, spice: 0, intimacy: 0, text: {hu: "Gomba", en: "Mushroom"}}
 - {id: cc-0056, spice: 0, intimacy: 0, text: {hu: "Reggeli étel", en: "Breakfast food"}}
 - {id: cc-0057, spice: 0, intimacy: 0, text: {hu: "Márka", en: "Brand"}}
-- {id: cc-0058, spice: 0, intimacy: 0, text: {hu: "Ékszer", en: "Jewellery"}}
+- {id: cc-0058, spice: 0, intimacy: 0, text: {hu: "Anyag", en: "Material"}}
 - {id: cc-0059, spice: 0, intimacy: 0, text: {hu: "Tantárgy", en: "School subject"}}
-- {id: cc-0060, spice: 0, intimacy: 0, text: {hu: "Gyorsétterem", en: "Fast-food chain"}}
+- {id: cc-0060, spice: 0, intimacy: 0, text: {hu: "Kifogás", en: "Excuse"}}
 - {id: cc-0061, spice: 0, intimacy: 0, text: {hu: "Gyógynövény", en: "Medicinal plant"}}
-- {id: cc-0062, spice: 0, intimacy: 0, text: {hu: "Rajzeszköz", en: "Drawing tool"}}
+- {id: cc-0062, spice: 0, intimacy: 0, text: {hu: "Táskatartalom", en: "Thing in a bag"}}
 - {id: cc-0063, spice: 0, intimacy: 0, text: {hu: "Mesehős", en: "Fairy-tale hero"}}
 - {id: cc-0064, spice: 0, intimacy: 0, text: {hu: "Nevezetesség", en: "Landmark"}}
 - {id: cc-0065, spice: 0, intimacy: 0, text: {hu: "Autómárka", en: "Car brand"}}
 - {id: cc-0066, spice: 0, intimacy: 0, text: {hu: "Tengeri állat", en: "Sea creature"}}
-- {id: cc-0067, spice: 0, intimacy: 0, text: {hu: "Köret", en: "Side dish"}}
+- {id: cc-0067, spice: 0, intimacy: 0, text: {hu: "Találmány", en: "Invention"}}
 - {id: cc-0068, spice: 0, intimacy: 0, text: {hu: "Lakberendezési tárgy", en: "Home decor item"}}
 - {id: cc-0069, spice: 0, intimacy: 0, text: {hu: "Szín", en: "Colour"}}
 - {id: cc-0070, spice: 0, intimacy: 0, text: {hu: "Étel", en: "Dish"}}
-- {id: cc-0071, spice: 0, intimacy: 0, text: {hu: "Emlékmű", en: "Monument"}}
-- {id: cc-0072, spice: 0, intimacy: 0, text: {hu: "Ünnepi étel", en: "Festive dish"}}
-- {id: cc-0073, spice: 0, intimacy: 0, text: {hu: "Cipőfajta", en: "Type of shoe"}}
-- {id: cc-0074, spice: 0, intimacy: 0, text: {hu: "Saláta", en: "Salad"}}
+- {id: cc-0071, spice: 0, intimacy: 0, text: {hu: "Videójáték", en: "Video game"}}
+- {id: cc-0072, spice: 0, intimacy: 0, text: {hu: "Illat", en: "Smell"}}
+- {id: cc-0073, spice: 0, intimacy: 0, text: {hu: "Hűtőtartalom", en: "Thing in a fridge"}}
+- {id: cc-0074, spice: 0, intimacy: 0, text: {hu: "Alkalmazás", en: "App"}}
 - {id: cc-0075, spice: 0, intimacy: 0, text: {hu: "Nyaralóhely", en: "Holiday spot"}}
 - {id: cc-0076, spice: 0, intimacy: 0, text: {hu: "Háziállat", en: "Pet"}}
 - {id: cc-0077, spice: 0, intimacy: 0, text: {hu: "Házimunka", en: "Housework"}}

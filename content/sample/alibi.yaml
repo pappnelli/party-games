@@ -5,8 +5,8 @@
 - {id: alibi-0004, spice: 0, intimacy: 0, tags: [case], text: {hu: "Pénteken este 7 és 8 között eltűnt a sütemény fele a konyhapultról.", en: "On Friday evening between 7 and 8, half of the cake disappeared from the kitchen counter."}}
 - {id: alibi-0005, spice: 0, intimacy: 0, tags: [case], text: {hu: "Ma délelőtt 9 és 10 között megjelent egy masnis kavics az autó hátsó ülésén.", en: "This morning between 9 and 10, a pebble with a bow appeared on the back seat of the car."}}
 - {id: alibi-0006, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szerdán délben 12 és 1 között megváltozott a pontszám a játszószoba tábláján.", en: "On Wednesday at noon between 12 and 1, the score changed on the board in the playroom."}}
-- {id: alibi-0007, spice: 0, intimacy: 0, tags: [case], text: {hu: "Csütörtökön reggel 7 és 8 között beragadt a lift egyik gombja.", en: "On Thursday morning between 7 and 8, one of the lift buttons got stuck."}}
-- {id: alibi-0008, spice: 0, intimacy: 0, tags: [case], text: {hu: "Múlt vasárnap délután 2 és 3 között késve indult a családi kirándulás a kapuból.", en: "Last Sunday afternoon between 2 and 3, the family trip left the gate late."}}
+- {id: alibi-0007, spice: 0, intimacy: 0, tags: [case], text: {hu: "Csütörtökön reggel 7 és 8 között valaki az összes gombot megnyomta a liftben.", en: "On Thursday morning between 7 and 8, someone pressed every button in the lift."}}
+- {id: alibi-0008, spice: 0, intimacy: 0, tags: [case], text: {hu: "Múlt vasárnap délután 2 és 3 között valaki elrejtette a slusszkulcsot indulás előtt.", en: "Last Sunday afternoon between 2 and 3, someone hid the car keys just before the trip."}}
 - {id: alibi-0009, spice: 0, intimacy: 0, tags: [case], text: {hu: "Hétfő este 6 és 7 között egy találós kérdést tartalmazó üzenet jelent meg az előszobában.", en: "On Monday evening between 6 and 7, a message with a riddle appeared in the hallway."}}
 - {id: alibi-0010, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szombat délelőtt 10 és 11 között eltűnt a strandlabda a medence mellől.", en: "On Saturday morning between 10 and 11, the beach ball went missing from beside the pool."}}
 - {id: alibi-0011, spice: 0, intimacy: 0, tags: [case], text: {hu: "Kedden este 8 és 9 között furcsa csörgés hallatszott a pince lépcsőjénél.", en: "On Tuesday evening between 8 and 9, a strange rattling was heard at the cellar stairs."}}
@@ -17,62 +17,62 @@
 - {id: alibi-0016, spice: 0, intimacy: 0, tags: [case], text: {hu: "Csütörtök este 7 és 8 között eltűnt a kártyapakli egyik lapja a vonaton.", en: "On Thursday evening between 7 and 8, one card from the deck went missing on the train."}}
 - {id: alibi-0017, spice: 0, intimacy: 0, tags: [case], text: {hu: "Ma reggel 6 és 7 között más dallamra váltott a csengő az előszobában.", en: "This morning between 6 and 7, the doorbell switched to a different tune in the hallway."}}
 - {id: alibi-0018, spice: 0, intimacy: 0, tags: [case], text: {hu: "Múlt hétfőn délután 4 és 5 között összegubancolódott az ünnepi füzér a tetőteraszon.", en: "Last Monday afternoon between 4 and 5, the festive garland got tangled on the roof terrace."}}
-- {id: alibi-0019, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szombaton reggel 9 és 10 között késett a közös reggeli kezdése a nyaralóban.", en: "On Saturday morning between 9 and 10, the shared breakfast started late at the holiday house."}}
+- {id: alibi-0019, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szombaton reggel 9 és 10 között valaki sót töltött a cukortartóba a nyaralóban.", en: "On Saturday morning between 9 and 10, someone filled the sugar bowl with salt at the holiday house."}}
 - {id: alibi-0020, spice: 0, intimacy: 0, tags: [case], text: {hu: "Kedden délben 12 és 1 között egy üres ajándékdoboz jelent meg a bolt előterében.", en: "On Tuesday at noon between 12 and 1, an empty gift box appeared in the shop entrance."}}
 - {id: alibi-0021, spice: 0, intimacy: 0, tags: [case], text: {hu: "Péntek délután 3 és 4 között eltűnt a túraútvonal térképe az autóból.", en: "On Friday afternoon between 3 and 4, the hiking route map went missing from the car."}}
 - {id: alibi-0022, spice: 0, intimacy: 0, tags: [case], text: {hu: "Vasárnap reggel 8 és 9 között megszólalt egy játékduda a garázsban.", en: "On Sunday morning between 8 and 9, a toy horn sounded in the garage."}}
-- {id: alibi-0023, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szerdán este 6 és 7 között összecserélődtek a csapatok jelvényei az udvaron.", en: "On Wednesday evening between 6 and 7, the teams badges got swapped in the yard."}}
+- {id: alibi-0023, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szerdán este 6 és 7 között összecserélődtek a csapatok jelvényei az udvaron.", en: "On Wednesday evening between 6 and 7, the team badges got swapped in the yard."}}
 - {id: alibi-0024, spice: 0, intimacy: 0, tags: [case], text: {hu: "Ma délelőtt 10 és 11 között eltört egy fakanál a konyhában.", en: "This morning between 10 and 11, a wooden spoon broke in the kitchen."}}
-- {id: alibi-0025, spice: 0, intimacy: 0, tags: [case], text: {hu: "Csütörtök délután 4 és 5 között elfogyott a pattogatott kukorica a nappaliban.", en: "On Thursday afternoon between 4 and 5, the popcorn ran out in the living room."}}
+- {id: alibi-0025, spice: 0, intimacy: 0, tags: [case], text: {hu: "Csütörtök délután 4 és 5 között valaki eldugta a tévé távirányítóját a nappaliban.", en: "On Thursday afternoon between 4 and 5, someone hid the TV remote in the living room."}}
 - {id: alibi-0026, spice: 0, intimacy: 0, tags: [case], text: {hu: "Hétfőn délben 12 és 1 között egy névtelen versike került a postaládába.", en: "On Monday at noon between 12 and 1, an anonymous little poem landed in the mailbox."}}
 - {id: alibi-0027, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szombat este 8 és 9 között eltűnt a sakktábla egyik futója a verandáról.", en: "On Saturday evening between 8 and 9, one bishop from the chessboard went missing from the veranda."}}
-- {id: alibi-0028, spice: 0, intimacy: 0, tags: [case], text: {hu: "Kedden reggel 7 és 8 között megváltozott az ülésrend a kocsiban.", en: "On Tuesday morning between 7 and 8, the seating order changed in the car."}}
+- {id: alibi-0028, spice: 0, intimacy: 0, tags: [case], text: {hu: "Kedden reggel 7 és 8 között valaki teljesen átállította a kocsiban az üléseket és a tükröket.", en: "On Tuesday morning between 7 and 8, someone rearranged all the seats and mirrors in the car."}}
 - {id: alibi-0029, spice: 0, intimacy: 0, tags: [case], text: {hu: "Pénteken délután 2 és 3 között szétszóródtak a szalvéták a kertben.", en: "On Friday afternoon between 2 and 3, the napkins got scattered in the garden."}}
 - {id: alibi-0030, spice: 0, intimacy: 0, tags: [case], text: {hu: "Múlt csütörtökön este 7 és 8 között váratlan fütty hallatszott a folyosón.", en: "Last Thursday evening between 7 and 8, an unexpected whistle was heard in the corridor."}}
 - {id: alibi-0031, spice: 0, intimacy: 0, tags: [case], text: {hu: "Vasárnap délután 3 és 4 között megjelent egy becsomagolt toboz a lépcsőfordulóban.", en: "On Sunday afternoon between 3 and 4, a wrapped pine cone appeared on the stair landing."}}
-- {id: alibi-0032, spice: 0, intimacy: 0, tags: [case], text: {hu: "Ma este 6 és 7 között késve kezdődött a kvíz a nappaliban.", en: "This evening between 6 and 7, the quiz started late in the living room."}}
+- {id: alibi-0032, spice: 0, intimacy: 0, tags: [case], text: {hu: "Ma este 6 és 7 között valaki előre kitöltötte a kvíz válaszlapját a nappaliban.", en: "This evening between 6 and 7, someone filled in the quiz answer sheet in advance in the living room."}}
 - {id: alibi-0033, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szerdán reggel 8 és 9 között eltűnt a kréta az iskola udvaráról.", en: "On Wednesday morning between 8 and 9, the chalk went missing from the school yard."}}
-- {id: alibi-0034, spice: 0, intimacy: 0, tags: [case], text: {hu: "Hétfőn délután 5 és 6 között meglazult a kosár füle a biciklitárolóban.", en: "On Monday afternoon between 5 and 6, the handle of the basket came loose in the bike shed."}}
+- {id: alibi-0034, spice: 0, intimacy: 0, tags: [case], text: {hu: "Hétfőn délután 5 és 6 között valaki bajuszt rajzolt a falon lógó csoportképre.", en: "On Monday afternoon between 5 and 6, someone drew moustaches on the group photo on the wall."}}
 - {id: alibi-0035, spice: 0, intimacy: 0, tags: [case], text: {hu: "Szombaton délben 12 és 1 között egy rejtélyes nyíl jelent meg a homokban a strandon.", en: "On Saturday at noon between 12 and 1, a mysterious arrow appeared in the sand at the beach."}}
-- {id: alibi-0036, spice: 0, intimacy: 0, tags: [case], text: {hu: "Kedden délután 3 és 4 között elfogyott a szőlő a vonat fülkéjében.", en: "On Tuesday afternoon between 3 and 4, the grapes ran out in the train compartment."}}
+- {id: alibi-0036, spice: 0, intimacy: 0, tags: [case], text: {hu: "Kedden délután 3 és 4 között valaki minden cipőfűzőt összekötött a vonat fülkéjében.", en: "On Tuesday afternoon between 3 and 4, someone tied all the shoelaces together in the train compartment."}}
 - {id: alibi-0037, spice: 0, intimacy: 0, tags: [case], text: {hu: "Péntek este 9 és 10 között átkerült a lábtörlő a szomszéd ajtaja elé.", en: "On Friday evening between 9 and 10, the doormat ended up in front of the neighbour's door."}}
 - {id: alibi-0038, spice: 0, intimacy: 0, tags: [case], text: {hu: "Csütörtök reggel 9 és 10 között felborult egy doboz építőkocka a gyerekszobában.", en: "On Thursday morning between 9 and 10, a box of building blocks tipped over in the children's room."}}
 - {id: alibi-0039, spice: 0, intimacy: 0, tags: [case], text: {hu: "Múlt vasárnap este 7 és 8 között megszólalt egy zenélő képeslap a hálóban.", en: "Last Sunday evening between 7 and 8, a musical postcard started playing in the bedroom."}}
 - {id: alibi-0040, spice: 0, intimacy: 0, tags: [case], text: {hu: "Ma délután 2 és 3 között ajándékba csomagolt kanál jelent meg a kerti padon.", en: "This afternoon between 2 and 3, a gift-wrapped spoon appeared on the garden bench."}}
 - {id: alibi-0041, spice: 1, intimacy: 1, tags: [case], text: {hu: "Hétfőn este 7 és 8 között eltűnt a verseny díja a nappaliból.", en: "On Monday evening between 7 and 8, the prize for the contest went missing from the living room."}}
-- {id: alibi-0042, spice: 1, intimacy: 1, tags: [case], text: {hu: "Csütörtökön délután 4 és 5 között elállítódott a karaoke hangereje a pincében.", en: "On Thursday afternoon between 4 and 5, the karaoke volume was turned up in the cellar."}}
-- {id: alibi-0043, spice: 1, intimacy: 1, tags: [case], text: {hu: "Szombat este 9 és 10 között egy túl lelkes bók került a vendégeknek kitett üzenőfüzetbe.", en: "On Saturday evening between 9 and 10, an over-enthusiastic compliment was written in the guests notebook."}}
+- {id: alibi-0042, spice: 1, intimacy: 1, tags: [case], text: {hu: "Csütörtökön délután 4 és 5 között valaki romantikus dalokra cserélte a teljes bulilistát.", en: "On Thursday afternoon between 4 and 5, someone swapped the whole party playlist for love songs."}}
+- {id: alibi-0043, spice: 1, intimacy: 1, tags: [case], text: {hu: "Szombat este 9 és 10 között egy túl lelkes bók került a vendégkönyvbe aláírás nélkül.", en: "On Saturday evening between 9 and 10, an over-enthusiastic unsigned compliment appeared in the guest book."}}
 - {id: alibi-0044, spice: 1, intimacy: 1, tags: [case], text: {hu: "Kedden reggel 8 és 9 között összekeveredtek a névkártyák a reggelizőasztalon.", en: "On Tuesday morning between 8 and 9, the name cards got mixed up on the breakfast table."}}
 - {id: alibi-0045, spice: 1, intimacy: 1, tags: [case], text: {hu: "Péntek délután 3 és 4 között megjelent egy nevetséges kalap a főzőverseny díjai között.", en: "On Friday afternoon between 3 and 4, a ridiculous hat appeared among the prizes of the cooking contest."}}
 - {id: alibi-0046, spice: 1, intimacy: 1, tags: [case], text: {hu: "Vasárnap este 6 és 7 között elfogyott a díszítésnek szánt csokoládé a konyhában.", en: "On Sunday evening between 6 and 7, the chocolate meant for decoration ran out in the kitchen."}}
-- {id: alibi-0047, spice: 1, intimacy: 1, tags: [case], text: {hu: "Ma reggel 9 és 10 között késve indult a csapatpróba az udvarról.", en: "This morning between 9 and 10, the team rehearsal started late in the yard."}}
+- {id: alibi-0047, spice: 1, intimacy: 1, tags: [case], text: {hu: "Ma reggel 9 és 10 között valaki kiposztolta a csapat legelőnytelenebb közös fotóját.", en: "This morning between 9 and 10, someone posted the team's most unflattering group photo."}}
 - {id: alibi-0048, spice: 1, intimacy: 1, tags: [case], text: {hu: "Szerdán este 8 és 9 között hangos nevetés hallatszott az üres vendégszobából.", en: "On Wednesday evening between 8 and 9, loud laughter was heard from the empty guest room."}}
 - {id: alibi-0049, spice: 1, intimacy: 1, tags: [case], text: {hu: "Múlt hétfőn délben 12 és 1 között eltűnt egy vicces feliratú kötény a teraszról.", en: "Last Monday at noon between 12 and 1, an apron with a funny slogan went missing from the terrace."}}
 - {id: alibi-0050, spice: 1, intimacy: 1, tags: [case], text: {hu: "Szombaton délután 2 és 3 között felcserélődtek a nyeremények a kerti asztalon.", en: "On Saturday afternoon between 2 and 3, the prizes got swapped on the garden table."}}
 - {id: alibi-0051, spice: 1, intimacy: 1, tags: [case], text: {hu: "Kedden este 6 és 7 között elromlott a buborékfújó a strandon.", en: "On Tuesday evening between 6 and 7, the bubble blower broke at the beach."}}
 - {id: alibi-0052, spice: 1, intimacy: 1, tags: [case], text: {hu: "Pénteken reggel 7 és 8 között egy tréfás koronát találtak a liftben.", en: "On Friday morning between 7 and 8, a joke crown was found in the lift."}}
-- {id: alibi-0053, spice: 1, intimacy: 1, tags: [case], text: {hu: "Vasárnap délután 4 és 5 között összegyűrődött a meglepetés plakátja az autóban.", en: "On Sunday afternoon between 4 and 5, the surprise poster got crumpled in the car."}}
-- {id: alibi-0054, spice: 1, intimacy: 1, tags: [case], text: {hu: "Csütörtök este 8 és 9 között megszólalt egy mulatságos tapsfelvétel a hálóban.", en: "On Thursday evening between 8 and 9, an amusing applause recording started playing in the bedroom."}}
+- {id: alibi-0053, spice: 1, intimacy: 1, tags: [case], text: {hu: "Vasárnap délután 4 és 5 között valaki óriási piros szívet rajzolt a szomszéd autójának poros ablakára.", en: "On Sunday afternoon between 4 and 5, someone drew a huge heart on the dusty window of the neighbour's car."}}
+- {id: alibi-0054, spice: 1, intimacy: 1, tags: [case], text: {hu: "Csütörtök este 8 és 9 között valaki az egész ház előtt lejátszott egy hamis karaokefelvételt.", en: "On Thursday evening between 8 and 9, someone played an off-key karaoke recording to the whole house."}}
 - {id: alibi-0055, spice: 1, intimacy: 1, tags: [case], text: {hu: "Ma délben 12 és 1 között valaki átírta a sütiverseny eredményét az étkezőben.", en: "Today at noon between 12 and 1, someone changed the result of the cake contest in the dining room."}}
-- {id: alibi-0056, spice: 1, intimacy: 1, tags: [case], text: {hu: "Szerdán délután 5 és 6 között eltűnt az első helyezettnek szánt szalag a vonatról.", en: "On Wednesday afternoon between 5 and 6, the ribbon meant for the winner went missing from the train."}}
-- {id: alibi-0057, spice: 1, intimacy: 1, tags: [case], text: {hu: "Múlt szombaton reggel 10 és 11 között késve érkezett meg a meglepetéscsapat a kertbe.", en: "Last Saturday morning between 10 and 11, the surprise team arrived late in the garden."}}
+- {id: alibi-0056, spice: 1, intimacy: 1, tags: [case], text: {hu: "Szerdán délután 5 és 6 között valaki a saját nevét írta az első helyezettnek szánt oklevélre.", en: "On Wednesday afternoon between 5 and 6, someone wrote their own name on the winner's certificate."}}
+- {id: alibi-0057, spice: 1, intimacy: 1, tags: [case], text: {hu: "Múlt szombaton reggel 10 és 11 között valaki elárulta az ünnepeltnek a meglepetésbulit.", en: "Last Saturday morning between 10 and 11, someone gave away the surprise party to the guest of honour."}}
 - {id: alibi-0058, spice: 1, intimacy: 1, tags: [case], text: {hu: "Hétfő délután 2 és 3 között egy túlzó önarckép jelent meg a hűtő ajtaján.", en: "On Monday afternoon between 2 and 3, an exaggerated self-portrait appeared on the fridge door."}}
 - {id: alibi-0059, spice: 1, intimacy: 1, tags: [case], text: {hu: "Pénteken este 7 és 8 között leesett a jelmezes felvonulás dísze az előszobában.", en: "On Friday evening between 7 and 8, a decoration from the costume parade fell off in the hallway."}}
-- {id: alibi-0060, spice: 1, intimacy: 1, tags: [case], text: {hu: "Kedden délután 4 és 5 között megfogyatkozott a vendégeknek szánt bonbon a szobában.", en: "On Tuesday afternoon between 4 and 5, the sweets meant for the guests dwindled in the room."}}
+- {id: alibi-0060, spice: 1, intimacy: 1, tags: [case], text: {hu: "Kedden délután 4 és 5 között valaki visszacsomagolta az üres papírokat a bonbonos dobozba.", en: "On Tuesday afternoon between 4 and 5, someone put the empty wrappers back into the box of chocolates."}}
 - {id: alibi-0061, spice: 2, intimacy: 1, tags: [case], text: {hu: "Szerda reggel 8 és 9 között eltűnt a másnapos előadónak kikészített jegyzet a munkahelyen.", en: "On Wednesday morning between 8 and 9, the notes prepared for the hungover presenter went missing at the workplace."}}
-- {id: alibi-0062, spice: 2, intimacy: 1, tags: [case], text: {hu: "Péntek este 9 és 10 között egy exnek szánt üzenet került a baráti csoportba a nappaliból.", en: "On Friday evening between 9 and 10, a message meant for an ex ended up in the friends group chat from the living room."}}
-- {id: alibi-0063, spice: 2, intimacy: 1, tags: [case], text: {hu: "Vasárnap délután 3 és 4 között megváltozott a lakótársakkal vezetett költséglista a konyhában.", en: "On Sunday afternoon between 3 and 4, the expense list shared with the flatmates changed in the kitchen."}}
+- {id: alibi-0062, spice: 2, intimacy: 1, tags: [case], text: {hu: "Péntek este 9 és 10 között egy exnek szánt üzenet a baráti csoportba került a nappaliból.", en: "On Friday evening between 9 and 10, a message meant for an ex was sent to the friends' group chat from the living room."}}
+- {id: alibi-0063, spice: 2, intimacy: 1, tags: [case], text: {hu: "Vasárnap délután 3 és 4 között valaki a saját tartozását kihúzta a lakótársak közös listájáról.", en: "On Sunday afternoon between 3 and 4, someone crossed their own debt off the flatmates' shared list."}}
 - {id: alibi-0064, spice: 2, intimacy: 1, tags: [case], text: {hu: "Kedden reggel 7 és 8 között eltört a kölcsönkért bögre az autóban.", en: "On Tuesday morning between 7 and 8, a borrowed mug broke in the car."}}
-- {id: alibi-0065, spice: 2, intimacy: 1, tags: [case], text: {hu: "Csütörtök este 6 és 7 között eltűnt a lemondott találkozóra szánt ajándék az előszobából.", en: "On Thursday evening between 6 and 7, the gift meant for a cancelled meeting went missing from the hallway."}}
-- {id: alibi-0066, spice: 2, intimacy: 1, tags: [case], text: {hu: "Ma délután 2 és 3 között egy kínos álprofil jelent meg a közösségi oldalon a hálószobából.", en: "This afternoon between 2 and 3, an embarrassing fake profile appeared on social media from the bedroom."}}
-- {id: alibi-0067, spice: 2, intimacy: 1, tags: [case], text: {hu: "Szombaton este 8 és 9 között hangosan megszólalt egy kibeszélést tartalmazó felvétel a teraszon.", en: "On Saturday evening between 8 and 9, a recording of gossip started playing loudly on the terrace."}}
-- {id: alibi-0068, spice: 2, intimacy: 1, tags: [case], text: {hu: "Hétfőn délben 12 és 1 között összekeveredtek a rendezetlen számlák a dolgozószobában.", en: "On Monday at noon between 12 and 1, the unsorted bills got mixed up in the study."}}
-- {id: alibi-0069, spice: 2, intimacy: 1, tags: [case], text: {hu: "Múlt pénteken reggel 9 és 10 között késve indult a munkába tartó autó a másnapos sofőr miatt.", en: "Last Friday morning between 9 and 10, the car taking someone to work left late because of the hungover driver."}}
+- {id: alibi-0065, spice: 2, intimacy: 1, tags: [case], text: {hu: "Csütörtök este 6 és 7 között valaki továbbajándékozta azt, amit a házigazdától kapott, és lebukott.", en: "On Thursday evening between 6 and 7, someone regifted a present from the host and got caught."}}
+- {id: alibi-0066, spice: 2, intimacy: 1, tags: [case], text: {hu: "Ma délután 2 és 3 között valaki lájkolt egy ötéves fotót a főnök exének oldalán a közös tabletről.", en: "This afternoon between 2 and 3, someone liked a five-year-old photo on the boss's ex's page from the shared tablet."}}
+- {id: alibi-0067, spice: 2, intimacy: 1, tags: [case], text: {hu: "Szombaton este 8 és 9 között egy kibeszélős hangüzenet hangosan megszólalt a teraszon, a kibeszélt ember előtt.", en: "On Saturday evening between 8 and 9, a gossipy voice message played aloud on the terrace, right in front of its subject."}}
+- {id: alibi-0068, spice: 2, intimacy: 1, tags: [case], text: {hu: "Hétfőn délben 12 és 1 között valaki megette a kolléga névvel ellátott ebédjét a munkahelyen.", en: "On Monday at noon between 12 and 1, someone ate a colleague's lunch at work, name label and all."}}
+- {id: alibi-0069, spice: 2, intimacy: 1, tags: [case], text: {hu: "Múlt pénteken reggel 9 és 10 között valaki pizsamában jelent meg a videóértekezleten az irodai kivetítőn.", en: "Last Friday morning between 9 and 10, someone showed up in pyjamas on the office video call screen."}}
 - {id: alibi-0070, spice: 2, intimacy: 1, tags: [case], text: {hu: "Vasárnap este 7 és 8 között eltűnt egy titokban vásárolt holmi a szállás gardróbjából.", en: "On Sunday evening between 7 and 8, something secretly bought went missing from the wardrobe at the lodging."}}
 - {id: alibi-0071, spice: 2, intimacy: 1, tags: [case], text: {hu: "Kedden délután 4 és 5 között egy kellemetlen bocsánatkérő levél jelent meg a vendégágyon.", en: "On Tuesday afternoon between 4 and 5, an awkward apology letter appeared on the guest bed."}}
-- {id: alibi-0072, spice: 2, intimacy: 1, tags: [case], text: {hu: "Csütörtökön reggel 8 és 9 között kiszakadt a lakótárs kölcsönvett kabátja az előszobában.", en: "On Thursday morning between 8 and 9, the flatmate's borrowed coat got torn in the hallway."}}
-- {id: alibi-0073, spice: 2, intimacy: 1, tags: [case], text: {hu: "Szombat délután 2 és 3 között átíródott a randialkalmazás bemutatkozása a vonaton.", en: "On Saturday afternoon between 2 and 3, the dating app bio got rewritten on the train."}}
-- {id: alibi-0074, spice: 2, intimacy: 1, tags: [case], text: {hu: "Ma este 6 és 7 között rendetlenség támadt a halogatott fogorvosi papírok között a hálóban.", en: "This evening between 6 and 7, a mess broke out among the put-off dentist papers in the bedroom."}}
+- {id: alibi-0072, spice: 2, intimacy: 1, tags: [case], text: {hu: "Csütörtökön reggel 8 és 9 között valaki kiszakította a lakótárs engedély nélkül kölcsönvett kabátját.", en: "On Thursday morning between 8 and 9, someone tore the flatmate's coat, which had been borrowed without asking."}}
+- {id: alibi-0073, spice: 2, intimacy: 1, tags: [case], text: {hu: "Szombat délután 2 és 3 között valaki átírta egy barát randiprofilját a vonaton.", en: "On Saturday afternoon between 2 and 3, someone rewrote a friend's dating profile on the train."}}
+- {id: alibi-0074, spice: 2, intimacy: 1, tags: [case], text: {hu: "Ma este 6 és 7 között valaki a közös hangszóróra küldte a titkos szerelmes dalait.", en: "This evening between 6 and 7, someone sent their secret love song playlist to the shared speaker."}}
 - {id: alibi-0075, spice: 3, intimacy: 1, tags: [case], text: {hu: "Péntek este 9 és 10 között eltűnt egy intim játékszer a szállodai szobából.", en: "On Friday evening between 9 and 10, an adult toy went missing from the hotel room."}}
 - {id: alibi-0076, spice: 3, intimacy: 1, tags: [case], text: {hu: "Vasárnap délután 3 és 4 között egy szenvedélyes üzenet került a családi csoportba a konyhából.", en: "On Sunday afternoon between 3 and 4, a passionate message ended up in the family group chat from the kitchen."}}
 - {id: alibi-0077, spice: 3, intimacy: 1, tags: [case], text: {hu: "Szombaton este 8 és 9 között félreérthetetlen hangfelvétel szólalt meg az esküvői asztalnál.", en: "On Saturday evening between 8 and 9, an unmistakable audio recording started playing at the wedding table."}}
@@ -93,35 +93,35 @@
 - {id: alibi-0092, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki javasolta, hogy ott legyetek?", en: "Who suggested that you should be there?"}}
 - {id: alibi-0093, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt a látogatásotok célja?", en: "What was the purpose of your visit?"}}
 - {id: alibi-0094, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen közlekedési eszközzel érkeztetek?", en: "What means of transport did you arrive by?"}}
-- {id: alibi-0095, spice: 0, intimacy: 0, tags: [question], text: {hu: "Honnan tudtátok, hogy jó helyen jártok?", en: "How did you know you were in the right place?"}}
+- {id: alibi-0095, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit ettetek ott?", en: "What did you eat there?"}}
 - {id: alibi-0096, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyikőtök ismerte jobban a helyet?", en: "Which of you knew the place better?"}}
 - {id: alibi-0097, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki volt már ott, amikor odaértetek?", en: "Who was already there when you arrived?"}}
 - {id: alibi-0098, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit vettetek észre először a környezetben?", en: "What did you notice first in the surroundings?"}}
-- {id: alibi-0099, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen napszaknak tűnt akkor?", en: "What time of day did it seem to be?"}}
+- {id: alibi-0099, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit ittatok?", en: "What did you drink?"}}
 - {id: alibi-0100, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik bejáratot használtátok?", en: "Which entrance did you use?"}}
 - {id: alibi-0101, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hogyan osztottátok meg a feladatokat?", en: "How did you divide up the tasks?"}}
 - {id: alibi-0102, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mivel foglalkoztatok a legtovább?", en: "What did you spend the longest time on?"}}
-- {id: alibi-0103, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki változtatta meg először a tervet?", en: "Who was the first to change the plan?"}}
-- {id: alibi-0104, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miért döntöttetek a változtatás mellett?", en: "Why did you decide to make the change?"}}
+- {id: alibi-0103, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki akart előbb hazamenni?", en: "Who wanted to go home first?"}}
+- {id: alibi-0104, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki fizetett, és mennyit?", en: "Who paid, and how much?"}}
 - {id: alibi-0105, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen sorrendben végeztétek a teendőiteket?", en: "In what order did you carry out your tasks?"}}
 - {id: alibi-0106, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hol töltöttétek a legtöbb időt?", en: "Where did you spend the most time?"}}
 - {id: alibi-0107, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki tartotta számon az időt?", en: "Who kept track of the time?"}}
-- {id: alibi-0108, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miből következtettetek arra, hogy mennyi az idő?", en: "How did you work out what time it was?"}}
+- {id: alibi-0108, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen zene szólt?", en: "What music was playing?"}}
 - {id: alibi-0109, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyikőtök volt hangosabb?", en: "Which of you was louder?"}}
 - {id: alibi-0110, spice: 0, intimacy: 0, tags: [question], text: {hu: "Min nevettetek együtt?", en: "What did you laugh about together?"}}
 - {id: alibi-0111, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi okozott köztetek nézeteltérést?", en: "What caused a disagreement between you?"}}
-- {id: alibi-0112, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hogyan rendeztétek a nézeteltérést?", en: "How did you settle the disagreement?"}}
-- {id: alibi-0113, spice: 0, intimacy: 0, tags: [question], text: {hu: "Kinek kértétek ki a véleményét?", en: "Whose opinion did you ask for?"}}
+- {id: alibi-0112, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen ruhát viselt a másik?", en: "What was the other one wearing?"}}
+- {id: alibi-0113, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit rendelt a másik?", en: "What did the other one order?"}}
 - {id: alibi-0114, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miben segítettetek egymásnak?", en: "How did you help each other?"}}
 - {id: alibi-0115, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt a legnehezebb feladatotok?", en: "What was your hardest task?"}}
 - {id: alibi-0116, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen váratlan dolog vonta el a figyelmeteket?", en: "What unexpected thing distracted you?"}}
 - {id: alibi-0117, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mennyi ideig voltatok külön?", en: "How long were you apart?"}}
-- {id: alibi-0118, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hová ment a másik, amikor különváltatok?", en: "Where did the other one go when you split up?"}}
-- {id: alibi-0119, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mivel foglalkoztál, amíg külön voltatok?", en: "What were you doing while you were apart?"}}
-- {id: alibi-0120, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miért váltatok külön?", en: "Why did you split up?"}}
-- {id: alibi-0121, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hogyan találtatok újra egymásra?", en: "How did you find each other again?"}}
-- {id: alibi-0122, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki keresett meg kit a különválás után?", en: "Who looked for whom after you split up?"}}
-- {id: alibi-0123, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit mondott a másik, amikor újra találkoztatok?", en: "What did the other one say when you met again?"}}
+- {id: alibi-0118, spice: 0, intimacy: 0, tags: [question], text: {hu: "Volt-e a másiknál táska, és milyen?", en: "Did the other one have a bag, and what kind?"}}
+- {id: alibi-0119, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki nézte meg többször a telefonját?", en: "Who checked their phone more?"}}
+- {id: alibi-0120, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hogyan mentetek haza?", en: "How did you get home?"}}
+- {id: alibi-0121, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hívott valakit bármelyikőtök közben?", en: "Did either of you phone anyone meanwhile?"}}
+- {id: alibi-0122, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki nevetett többet, és min?", en: "Who laughed more, and at what?"}}
+- {id: alibi-0123, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt a másik kezében?", en: "What was the other one holding?"}}
 - {id: alibi-0124, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki láthatott titeket együtt?", en: "Who might have seen you together?"}}
 - {id: alibi-0125, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hol volt a legközelebbi másik ember?", en: "Where was the nearest other person?"}}
 - {id: alibi-0126, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit csinált az a személy?", en: "What was that person doing?"}}
@@ -132,51 +132,51 @@
 - {id: alibi-0131, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen messze voltatok egymástól a legtávolabbi ponton?", en: "How far apart were you at the furthest point?"}}
 - {id: alibi-0132, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyikőtök figyelte jobban a környezetet?", en: "Which of you watched the surroundings more closely?"}}
 - {id: alibi-0133, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen szagot éreztetek ott?", en: "What smell did you notice there?"}}
-- {id: alibi-0134, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi takarta el leginkább a kilátásotokat?", en: "What blocked your view the most?"}}
-- {id: alibi-0135, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen irányba néztél, amikor először megálltatok?", en: "Which direction were you facing when you first stopped?"}}
-- {id: alibi-0136, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki mozdult el utoljára a közös helyetekről?", en: "Who was the last to leave your shared spot?"}}
+- {id: alibi-0134, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen volt a másik frizurája?", en: "What did the other one's hair look like?"}}
+- {id: alibi-0135, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt a falon veletek szemben?", en: "What was on the wall facing you?"}}
+- {id: alibi-0136, spice: 0, intimacy: 0, tags: [question], text: {hu: "Kinek merült le a telefonja?", en: "Whose phone battery died?"}}
 - {id: alibi-0137, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hányszor változtattatok helyet?", en: "How many times did you change places?"}}
 - {id: alibi-0138, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik helyen időztetek a legrövidebb ideig?", en: "Where did you stay for the shortest time?"}}
 - {id: alibi-0139, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miért éppen ott álltatok meg?", en: "Why did you stop exactly there?"}}
 - {id: alibi-0140, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen messze voltatok a bejárattól?", en: "How far were you from the entrance?"}}
 - {id: alibi-0141, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen tárgy volt hozzátok a legközelebb?", en: "What object was closest to you?"}}
-- {id: alibi-0142, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki nyúlt hozzá utoljára valamihez a közeletekben?", en: "Who was the last to touch anything near you?"}}
+- {id: alibi-0142, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyikőtök ejtett le valamit, és mit?", en: "Which of you dropped something, and what?"}}
 - {id: alibi-0143, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen színre emlékeztek legélénkebben?", en: "Which colour do you remember most vividly?"}}
 - {id: alibi-0144, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt a legfeltűnőbb dolog a másik közelében?", en: "What was the most striking thing near the other one?"}}
 - {id: alibi-0145, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit mutattál meg a másiknak?", en: "What did you show the other one?"}}
 - {id: alibi-0146, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mire kérted meg a társadat?", en: "What did you ask your partner to do?"}}
-- {id: alibi-0147, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hogyan reagált erre?", en: "How did they react to that?"}}
-- {id: alibi-0148, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen döntést hoztatok közösen?", en: "What decision did you make together?"}}
+- {id: alibi-0147, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen színű volt a másik cipője?", en: "What colour were the other one's shoes?"}}
+- {id: alibi-0148, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik sorozatról vagy filmről beszéltetek?", en: "Which series or film did you talk about?"}}
 - {id: alibi-0149, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki hozta meg a végső döntést?", en: "Who made the final decision?"}}
-- {id: alibi-0150, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen más lehetőséget mérlegeltetek?", en: "What other option did you consider?"}}
-- {id: alibi-0151, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miről gondoltátok először, hogy fontos lesz?", en: "What did you first think would be important?"}}
-- {id: alibi-0152, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi bizonyult végül feleslegesnek?", en: "What turned out to be unnecessary in the end?"}}
-- {id: alibi-0153, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit terveztetek másképp az elején?", en: "What did you plan differently at the beginning?"}}
+- {id: alibi-0150, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mennyi pénz volt nálatok?", en: "How much money did you have on you?"}}
+- {id: alibi-0151, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki ült, és ki állt?", en: "Who was sitting and who was standing?"}}
+- {id: alibi-0152, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen állat került a szemetek elé?", en: "What animal did you see?"}}
+- {id: alibi-0153, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit fotóztatok le?", en: "What did you take a photo of?"}}
 - {id: alibi-0154, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi szakította meg a tevékenységeteket?", en: "What interrupted your activity?"}}
-- {id: alibi-0155, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hogyan folytattátok utána?", en: "How did you carry on afterwards?"}}
-- {id: alibi-0156, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki vette észre először, hogy változott valami?", en: "Who was the first to notice that something had changed?"}}
-- {id: alibi-0157, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miből látszott a változás?", en: "How could you tell it had changed?"}}
-- {id: alibi-0158, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit tettetek rögtön ezután?", en: "What did you do right after that?"}}
-- {id: alibi-0159, spice: 0, intimacy: 0, tags: [question], text: {hu: "Kinek szóltatok a történtekről?", en: "Who did you tell about what had happened?"}}
-- {id: alibi-0160, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen szavakkal írtátok le neki a helyzetet?", en: "In what words did you describe the situation to them?"}}
-- {id: alibi-0161, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit javasolt az, akinek szóltatok?", en: "What did the person you told suggest?"}}
-- {id: alibi-0162, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki értett egyet ezzel a javaslattal?", en: "Who agreed with that suggestion?"}}
+- {id: alibi-0155, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki evett többet?", en: "Who ate more?"}}
+- {id: alibi-0156, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit mondott a másik a saját munkájáról?", en: "What did the other one say about their work?"}}
+- {id: alibi-0157, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mire panaszkodott a másik?", en: "What did the other one complain about?"}}
+- {id: alibi-0158, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik ismerősötöket beszéltétek ki?", en: "Which friend did you gossip about?"}}
+- {id: alibi-0159, spice: 0, intimacy: 0, tags: [question], text: {hu: "Kitől jött üzenet, amíg együtt voltatok?", en: "Who sent a message while you were together?"}}
+- {id: alibi-0160, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hány órakor néztétek meg utoljára az időt?", en: "What time was it when you last checked?"}}
+- {id: alibi-0161, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki ásított először?", en: "Who yawned first?"}}
+- {id: alibi-0162, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit felejtett el valamelyikőtök?", en: "What did one of you forget?"}}
 - {id: alibi-0163, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyikőtök volt nyugodtabb?", en: "Which of you was calmer?"}}
 - {id: alibi-0164, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miből láttad, hogy milyen hangulatban van a másik?", en: "How could you tell what mood the other one was in?"}}
 - {id: alibi-0165, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi lepett meg leginkább a társad viselkedésében?", en: "What surprised you most about your partner's behaviour?"}}
 - {id: alibi-0166, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen kérdést tettél fel neki?", en: "What question did you ask them?"}}
-- {id: alibi-0167, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit válaszolt rá?", en: "What did they answer?"}}
-- {id: alibi-0168, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi maradt tisztázatlan köztetek?", en: "What remained unclear between you?"}}
-- {id: alibi-0169, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit ellenőriztetek közösen?", en: "What did you check together?"}}
-- {id: alibi-0170, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hol kerestetek először magyarázatot?", en: "Where did you first look for an explanation?"}}
-- {id: alibi-0171, spice: 0, intimacy: 0, tags: [question], text: {hu: "Kinek a segítségére számítottatok?", en: "Whose help did you count on?"}}
+- {id: alibi-0167, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki késett, és mennyit?", en: "Who was late, and by how much?"}}
+- {id: alibi-0168, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen illatot lehetett érezni a másikon?", en: "What did the other one smell of?"}}
+- {id: alibi-0169, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit kerestetek, és hol találtátok meg?", en: "What were you looking for, and where did you find it?"}}
+- {id: alibi-0170, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyikőtök fázott, vagy kinek volt melege?", en: "Which of you was cold, or too warm?"}}
+- {id: alibi-0171, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen játékot játszottatok, és ki nyert?", en: "What game did you play, and who won?"}}
 - {id: alibi-0172, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen részletre hívtad fel a másik figyelmét?", en: "What detail did you point out to the other one?"}}
 - {id: alibi-0173, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit néztetek meg közelebbről?", en: "What did you look at more closely?"}}
-- {id: alibi-0174, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen következtetésre jutottatok akkor?", en: "What conclusion did you reach then?"}}
-- {id: alibi-0175, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miben bizonytalanodtatok el?", en: "What were you unsure about?"}}
+- {id: alibi-0174, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki evett vagy ivott valamit a másikéból?", en: "Did anyone nibble or sip from the other one's share?"}}
+- {id: alibi-0175, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen idős lehetett a hozzátok legközelebb álló idegen?", en: "How old was the stranger nearest to you, roughly?"}}
 - {id: alibi-0176, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki javasolta, hogy fejezzétek be?", en: "Who suggested that you should finish?"}}
-- {id: alibi-0177, spice: 0, intimacy: 0, tags: [question], text: {hu: "Honnan indultatok tovább?", en: "Where did you head off to from there?"}}
-- {id: alibi-0178, spice: 0, intimacy: 0, tags: [question], text: {hu: "Merre mentetek utána?", en: "Which way did you go afterwards?"}}
+- {id: alibi-0177, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hány lépcsőn mentetek fel vagy le?", en: "How many flights of stairs did you go up or down?"}}
+- {id: alibi-0178, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyikőtök nyitotta ki az ajtót?", en: "Which of you opened the door?"}}
 - {id: alibi-0179, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki ment elöl távozáskor?", en: "Who walked in front when leaving?"}}
 - {id: alibi-0180, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mikor hagytátok el a helyszínt?", en: "When did you leave the scene?"}}
 - {id: alibi-0181, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki maradt ott utánatok?", en: "Who stayed behind after you?"}}
@@ -184,18 +184,18 @@
 - {id: alibi-0183, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mennyire siettetek a végén?", en: "How much of a hurry were you in at the end?"}}
 - {id: alibi-0184, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miért akkor indultatok el?", en: "Why did you leave exactly then?"}}
 - {id: alibi-0185, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hová terveztetek menni ezután?", en: "Where were you planning to go next?"}}
-- {id: alibi-0186, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hol vártátok meg a következő lépést?", en: "Where did you wait for the next step?"}}
-- {id: alibi-0187, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mennyi idő telt el a következő megállóig?", en: "How much time passed until the next stop?"}}
+- {id: alibi-0186, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit vitt magával a másik, amikor elindultatok?", en: "What did the other one take along when you left?"}}
+- {id: alibi-0187, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mivel kínált meg valaki titeket?", en: "What did someone offer you?"}}
 - {id: alibi-0188, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen történetet meséltetek el később valakinek?", en: "What story did you tell someone later?"}}
-- {id: alibi-0189, spice: 0, intimacy: 0, tags: [question], text: {hu: "Kinek számoltatok be először az egészről?", en: "Who did you report the whole thing to first?"}}
-- {id: alibi-0190, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik részletet tartottátok a legfontosabbnak?", en: "Which detail did you consider the most important?"}}
-- {id: alibi-0191, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miben tért el a társad emléke a tiédtől?", en: "How did your partner's memory differ from yours?"}}
+- {id: alibi-0189, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt a másik ruháján a minta vagy felirat?", en: "What pattern or slogan was on the other one's clothes?"}}
+- {id: alibi-0190, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hányan voltak még a helyiségben?", en: "How many other people were in the room?"}}
+- {id: alibi-0191, spice: 0, intimacy: 0, tags: [question], text: {hu: "Miben nem értettetek egyet?", en: "What did you disagree about?"}}
 - {id: alibi-0192, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik pillanatra emlékszel a legélesebben?", en: "Which moment do you remember most sharply?"}}
-- {id: alibi-0193, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik részre emlékszel a legkevésbé?", en: "Which part do you remember least?"}}
-- {id: alibi-0194, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi segítene pontosabban felidézni a történteket?", en: "What would help you recall events more precisely?"}}
+- {id: alibi-0193, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen becenéven szólítottátok egymást?", en: "What did you call each other?"}}
+- {id: alibi-0194, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki énekelt vagy dúdolt, és mit?", en: "Who sang or hummed, and what?"}}
 - {id: alibi-0195, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen sorrendben találkoztatok a többi emberrel?", en: "In what order did you meet the other people?"}}
 - {id: alibi-0196, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik pillanatban voltatok a legközelebb egymáshoz?", en: "At which moment were you closest to each other?"}}
 - {id: alibi-0197, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt az első dolog, amiben egyetértettetek aznap?", en: "What was the first thing you agreed on that day?"}}
 - {id: alibi-0198, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi volt az utolsó mondat, amit ott egymásnak mondtatok?", en: "What was the last sentence you said to each other there?"}}
-- {id: alibi-0199, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hogyan változott a tervetek az idő múlásával?", en: "How did your plan change as time passed?"}}
-- {id: alibi-0200, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik részletet ellenőriznéd újra, ha visszamehetnél?", en: "Which detail would you check again if you could go back?"}}
+- {id: alibi-0199, spice: 0, intimacy: 0, tags: [question], text: {hu: "Ki tette fel a lábát, és mire?", en: "Who put their feet up, and on what?"}}
+- {id: alibi-0200, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit ígértetek meg egymásnak?", en: "What did you promise each other?"}}
