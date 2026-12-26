@@ -1,68 +1,321 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: hum-0001, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Boldog születésnapot", en: "Happy Birthday"}}
-- {id: hum-0002, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Jingle Bells", en: "Jingle Bells"}}
-- {id: hum-0003, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Csendes éj", en: "Silent Night"}}
-- {id: hum-0004, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Örömóda", en: "Ode to Joy"}}
-- {id: hum-0005, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Für Elise", en: "Für Elise"}}
-- {id: hum-0006, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Star Wars főcímzene", en: "Star Wars main theme"}}
-- {id: hum-0007, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Harry Potter főcímzene", en: "Harry Potter theme"}}
-- {id: hum-0008, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Rózsaszín párduc", en: "The Pink Panther"}}
-- {id: hum-0009, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Mission: Impossible", en: "Mission: Impossible theme"}}
-- {id: hum-0010, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Super Mario", en: "Super Mario theme"}}
-- {id: hum-0011, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Tavaszi szél vizet áraszt", en: "Tavaszi szél vizet áraszt"}}
-- {id: hum-0012, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Boci, boci tarka", en: "Boci, boci tarka"}}
-- {id: hum-0013, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Radetzky-induló", en: "Radetzky March"}}
-- {id: hum-0014, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Kék Duna keringő", en: "The Blue Danube"}}
-- {id: hum-0015, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Indiana Jones", en: "Indiana Jones theme"}}
-- {id: hum-0016, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Simpson család", en: "The Simpsons theme"}}
-- {id: hum-0017, spice: 0, intimacy: 0, tags: [screen], text: {hu: "James Bond főcímzene", en: "James Bond theme"}}
-- {id: hum-0018, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Trónok harca", en: "Game of Thrones theme"}}
-- {id: hum-0019, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Jóbarátok főcímdal", en: "Friends theme"}}
-- {id: hum-0020, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Titanic betétdal", en: "Titanic theme song"}}
-- {id: hum-0021, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Karib-tenger kalózai", en: "Pirates of the Caribbean theme"}}
-- {id: hum-0022, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Kis éji zene", en: "Eine kleine Nachtmusik"}}
-- {id: hum-0023, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Az V. szimfónia (Beethoven)", en: "Beethoven's Fifth"}}
-- {id: hum-0024, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Magyar tánc (Brahms)", en: "Hungarian Dance (Brahms)"}}
-- {id: hum-0025, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Wilhelm Tell nyitány", en: "William Tell Overture"}}
-- {id: hum-0026, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Süss fel nap", en: "Itsy Bitsy Spider"}}
-- {id: hum-0027, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Kiskarácsony, nagykarácsony", en: "We Wish You a Merry Christmas"}}
-- {id: hum-0028, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Hull a pelyhes fehér hó", en: "Let It Snow"}}
-- {id: hum-0029, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Egy megérett a meggy", en: "Old MacDonald"}}
-- {id: hum-0030, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Debrecenbe kéne menni", en: "Baa Baa Black Sheep"}}
-- {id: hum-0031, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "A csitári hegyek alatt", en: "A csitári hegyek alatt"}}
-- {id: hum-0032, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Hull a szilva a fáról", en: "Hull a szilva a fáról"}}
-- {id: hum-0033, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Az a szép, az a szép", en: "Az a szép, az a szép"}}
-- {id: hum-0034, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Érik a szőlő", en: "Érik a szőlő"}}
-- {id: hum-0035, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Himnusz", en: "Hungarian national anthem"}}
-- {id: hum-0036, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Take On Me", en: "Take On Me"}}
-- {id: hum-0037, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Billie Jean", en: "Billie Jean"}}
-- {id: hum-0038, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "The Final Countdown", en: "The Final Countdown"}}
-- {id: hum-0039, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Girls Just Want to Have Fun", en: "Girls Just Want to Have Fun"}}
-- {id: hum-0040, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Eye of the Tiger", en: "Eye of the Tiger"}}
-- {id: hum-0041, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Don't Worry, Be Happy", en: "Don't Worry, Be Happy"}}
-- {id: hum-0042, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Livin' on a Prayer", en: "Livin' on a Prayer"}}
-- {id: hum-0043, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Wake Me Up Before You Go-Go", en: "Wake Me Up Before You Go-Go"}}
-- {id: hum-0044, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Wannabe", en: "Wannabe"}}
-- {id: hum-0045, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Macarena", en: "Macarena"}}
-- {id: hum-0046, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "...Baby One More Time", en: "...Baby One More Time"}}
-- {id: hum-0047, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Smells Like Teen Spirit", en: "Smells Like Teen Spirit"}}
-- {id: hum-0048, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Barbie Girl", en: "Barbie Girl"}}
-- {id: hum-0049, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Wonderwall", en: "Wonderwall"}}
-- {id: hum-0050, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "What Is Love", en: "What Is Love"}}
-- {id: hum-0051, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Blue (Da Ba Dee)", en: "Blue (Da Ba Dee)"}}
-- {id: hum-0052, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Toxic", en: "Toxic"}}
-- {id: hum-0053, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Seven Nation Army", en: "Seven Nation Army"}}
-- {id: hum-0054, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Umbrella", en: "Umbrella"}}
-- {id: hum-0055, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Hey Ya!", en: "Hey Ya!"}}
-- {id: hum-0056, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "I Gotta Feeling", en: "I Gotta Feeling"}}
-- {id: hum-0057, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Poker Face", en: "Poker Face"}}
-- {id: hum-0058, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Dragostea Din Tei", en: "Dragostea Din Tei"}}
-- {id: hum-0059, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Viva la Vida", en: "Viva la Vida"}}
-- {id: hum-0060, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Shape of You", en: "Shape of You"}}
-- {id: hum-0061, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Despacito", en: "Despacito"}}
-- {id: hum-0062, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Uptown Funk", en: "Uptown Funk"}}
-- {id: hum-0063, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Gangnam Style", en: "Gangnam Style"}}
-- {id: hum-0064, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Let It Go", en: "Let It Go"}}
-- {id: hum-0065, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Happy", en: "Happy"}}
-- {id: hum-0066, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Call Me Maybe", en: "Call Me Maybe"}}
-- {id: hum-0067, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Shake It Off", en: "Shake It Off"}}
+- {id: hum-0001, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Csillagok háborúja főcíme", en: "Star Wars main theme"}}
+- {id: hum-0002, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Cápa témája", en: "Jaws theme"}}
+- {id: hum-0003, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Keresztapa témája", en: "The Godfather theme"}}
+- {id: hum-0004, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Szellemirtók főcímdala", en: "Ghostbusters theme song"}}
+- {id: hum-0005, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Harry Potter témája", en: "Harry Potter theme"}}
+- {id: hum-0006, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Gyűrűk Ura témája", en: "The Lord of the Rings theme"}}
+- {id: hum-0007, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Karib-tenger kalózai témája", en: "Pirates of the Caribbean theme"}}
+- {id: hum-0008, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Vissza a jövőbe főcíme", en: "Back to the Future theme"}}
+- {id: hum-0009, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Az Indiana Jones témája", en: "Indiana Jones theme"}}
+- {id: hum-0010, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A James Bond témája", en: "James Bond theme"}}
+- {id: hum-0011, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Rózsaszín párduc témája", en: "The Pink Panther theme"}}
+- {id: hum-0012, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Rocky témája", en: "Rocky theme"}}
+- {id: hum-0013, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Forrest Gump témája", en: "Forrest Gump theme"}}
+- {id: hum-0014, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Jurassic Park témája", en: "Jurassic Park theme"}}
+- {id: hum-0015, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Schindler listája témája", en: "Schindler's List theme"}}
+- {id: hum-0016, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Jó, a Rossz és a Csúf témája", en: "The Good, the Bad and the Ugly theme"}}
+- {id: hum-0017, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Ponyvaregény főcíme", en: "Pulp Fiction theme"}}
+- {id: hum-0018, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Knight Rider főcíme", en: "Knight Rider theme"}}
+- {id: hum-0019, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Volt egyszer egy Vadnyugat témája", en: "Once Upon a Time in the West theme"}}
+- {id: hum-0020, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Superman főcíme", en: "Superman theme"}}
+- {id: hum-0021, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Batman főcíme", en: "Batman theme"}}
+- {id: hum-0022, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Mission: Impossible főcíme", en: "Mission: Impossible theme"}}
+- {id: hum-0023, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Jóbarátok főcíme", en: "Friends theme song"}}
+- {id: hum-0024, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Trónok harca főcíme", en: "Game of Thrones theme"}}
+- {id: hum-0025, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Simpson család főcíme", en: "The Simpsons theme"}}
+- {id: hum-0026, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Dallas főcíme", en: "Dallas theme"}}
+- {id: hum-0027, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Doctor Who főcíme", en: "Doctor Who theme"}}
+- {id: hum-0028, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Twin Peaks főcíme", en: "Twin Peaks theme"}}
+- {id: hum-0029, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Az X-akták főcíme", en: "The X-Files theme"}}
+- {id: hum-0030, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A MacGyver főcíme", en: "MacGyver theme"}}
+- {id: hum-0031, spice: 0, intimacy: 0, tags: [screen], text: {hu: "Az Angyal főcíme", en: "The Saint theme"}}
+- {id: hum-0032, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Derrick főcíme", en: "Derrick theme"}}
+- {id: hum-0033, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Star Trek főcíme", en: "Star Trek theme"}}
+- {id: hum-0034, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Kacsamesék főcíme", en: "DuckTales theme"}}
+- {id: hum-0035, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Hupikék törpikék főcíme", en: "The Smurfs theme"}}
+- {id: hum-0036, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Frédi és Béni főcíme", en: "The Flintstones theme"}}
+- {id: hum-0037, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Muppet Show főcíme", en: "The Muppet Show theme"}}
+- {id: hum-0038, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Miami Vice főcíme", en: "Miami Vice theme"}}
+- {id: hum-0039, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Kockásfülű nyúl főcíme", en: "The Rabbit with Chequered Ears theme"}}
+- {id: hum-0040, spice: 0, intimacy: 0, tags: [screen], text: {hu: "A Mézga család főcíme", en: "The Mézga Family theme"}}
+- {id: hum-0041, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Örömóda", en: "Ode to Joy"}}
+- {id: hum-0042, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A négy évszak: Tavasz", en: "The Four Seasons: Spring"}}
+- {id: hum-0043, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Egy kis éji zene", en: "Eine kleine Nachtmusik"}}
+- {id: hum-0044, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Für Elise", en: "Für Elise"}}
+- {id: hum-0045, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Török induló", en: "Turkish March"}}
+- {id: hum-0046, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Diótörő: Cukortündér tánca", en: "Dance of the Sugar Plum Fairy"}}
+- {id: hum-0047, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Hattyúk tava", en: "Swan Lake"}}
+- {id: hum-0048, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A kék Duna keringő", en: "The Blue Danube"}}
+- {id: hum-0049, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Radetzky-induló", en: "Radetzky March"}}
+- {id: hum-0050, spice: 0, intimacy: 0, tags: [classic], text: {hu: "5. magyar tánc", en: "Hungarian Dance No. 5"}}
+- {id: hum-0051, spice: 0, intimacy: 0, tags: [classic], text: {hu: "2. magyar rapszódia", en: "Hungarian Rhapsody No. 2"}}
+- {id: hum-0052, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A szablyatánc", en: "Sabre Dance"}}
+- {id: hum-0053, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A poszméh repülése", en: "Flight of the Bumblebee"}}
+- {id: hum-0054, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A varázsfuvola: Az Éj királynőjének áriája", en: "Queen of the Night aria"}}
+- {id: hum-0055, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Carmen: Habanera", en: "Carmen: Habanera"}}
+- {id: hum-0056, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A sevillai borbély nyitánya", en: "Barber of Seville overture"}}
+- {id: hum-0057, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Tell Vilmos nyitánya", en: "William Tell overture"}}
+- {id: hum-0058, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A walkürök lovaglása", en: "Ride of the Valkyries"}}
+- {id: hum-0059, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A bolygók: Jupiter", en: "The Planets: Jupiter"}}
+- {id: hum-0060, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Reggeli hangulat", en: "Morning Mood"}}
+- {id: hum-0061, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A hegyi király barlangjában", en: "In the Hall of the Mountain King"}}
+- {id: hum-0062, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A hattyú", en: "The Swan"}}
+- {id: hum-0063, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Az állatok farsangja: Akvárium", en: "The Carnival of the Animals: Aquarium"}}
+- {id: hum-0064, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Boléro", en: "Boléro"}}
+- {id: hum-0065, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Holdfényszonáta", en: "Moonlight Sonata"}}
+- {id: hum-0066, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Sorsszimfónia", en: "Beethoven's Fifth Symphony"}}
+- {id: hum-0067, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Kánkán", en: "Can-can"}}
+- {id: hum-0068, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Nászinduló", en: "Wedding March"}}
+- {id: hum-0069, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Rigoletto: Az asszony ingatag", en: "La donna è mobile"}}
+- {id: hum-0070, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Carmina Burana: O Fortuna", en: "Carmina Burana: O Fortuna"}}
+- {id: hum-0071, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Haláltánc", en: "Danse Macabre"}}
+- {id: hum-0072, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Traviata: Pezsgőária", en: "Brindisi from La Traviata"}}
+- {id: hum-0073, spice: 0, intimacy: 0, tags: [classic], text: {hu: "D-moll toccata és fúga", en: "Toccata and Fugue in D minor"}}
+- {id: hum-0074, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Kánon D-dúrban", en: "Canon in D"}}
+- {id: hum-0075, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A pisztrángötös", en: "Trout Quintet"}}
+- {id: hum-0076, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A császárkeringő", en: "Emperor Waltz"}}
+- {id: hum-0077, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Az új világ szimfónia", en: "New World Symphony"}}
+- {id: hum-0078, spice: 0, intimacy: 0, tags: [classic], text: {hu: "Moldva", en: "The Moldau"}}
+- {id: hum-0079, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A diótörő: Virágkeringő", en: "Waltz of the Flowers"}}
+- {id: hum-0080, spice: 0, intimacy: 0, tags: [classic], text: {hu: "A bűvészinas", en: "The Sorcerer's Apprentice"}}
+- {id: hum-0081, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Boci, boci tarka", en: "Boci, boci tarka"}}
+- {id: hum-0082, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Süss fel, nap", en: "Süss fel, nap"}}
+- {id: hum-0083, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Tavaszi szél vizet áraszt", en: "Tavaszi szél vizet áraszt"}}
+- {id: hum-0084, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Bújj, bújj, zöld ág", en: "Bújj, bújj, zöld ág"}}
+- {id: hum-0085, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Cifra palota", en: "Cifra palota"}}
+- {id: hum-0086, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Csiga-biga, gyere ki", en: "Csiga-biga, gyere ki"}}
+- {id: hum-0087, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Egy kismalac röf-röf-röf", en: "Egy kismalac röf-röf-röf"}}
+- {id: hum-0088, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Hinta, palinta", en: "Hinta, palinta"}}
+- {id: hum-0089, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Érik a szőlő", en: "Érik a szőlő"}}
+- {id: hum-0090, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Ég a gyertya, ég", en: "Ég a gyertya, ég"}}
+- {id: hum-0091, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Elvesztettem zsebkendőmet", en: "Elvesztettem zsebkendőmet"}}
+- {id: hum-0092, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Gólya, gólya, gilice", en: "Gólya, gólya, gilice"}}
+- {id: hum-0093, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Katalinka, szállj el", en: "Katalinka, szállj el"}}
+- {id: hum-0094, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Kiskacsa fürdik", en: "Kiskacsa fürdik"}}
+- {id: hum-0095, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Süssünk, süssünk valamit", en: "Süssünk, süssünk valamit"}}
+- {id: hum-0096, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Lánc, lánc, eszterlánc", en: "Lánc, lánc, eszterlánc"}}
+- {id: hum-0097, spice: 0, intimacy: 0, tags: [kids], text: {hu: "A part alatt", en: "A part alatt"}}
+- {id: hum-0098, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Megy a gőzös Kanizsára", en: "Megy a gőzös Kanizsára"}}
+- {id: hum-0099, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Nyuszi ül a fűben", en: "Nyuszi ül a fűben"}}
+- {id: hum-0100, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Csip-csip csóka", en: "Csip-csip csóka"}}
+- {id: hum-0101, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Én elmentem a vásárba", en: "Én elmentem a vásárba"}}
+- {id: hum-0102, spice: 0, intimacy: 0, tags: [kids], text: {hu: "A juhásznak jól van dolga", en: "A juhásznak jól van dolga"}}
+- {id: hum-0103, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Borsót főztem", en: "Borsót főztem"}}
+- {id: hum-0104, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Hová mégy, te kis nyulacska?", en: "Hová mégy, te kis nyulacska?"}}
+- {id: hum-0105, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Kis kece lányom", en: "Kis kece lányom"}}
+- {id: hum-0106, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Lipem-lopom a szőlőt", en: "Lipem-lopom a szőlőt"}}
+- {id: hum-0107, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Tente baba, tente", en: "Tente baba, tente"}}
+- {id: hum-0108, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Zsipp-zsupp, kenderzsupp", en: "Zsipp-zsupp, kenderzsupp"}}
+- {id: hum-0109, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Bújj, bújj, medve", en: "Bújj, bújj, medve"}}
+- {id: hum-0110, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Fecskét látok", en: "Fecskét látok"}}
+- {id: hum-0111, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Két kis kakas összeveszett", en: "Két kis kakas összeveszett"}}
+- {id: hum-0112, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Sétálunk, sétálunk", en: "Sétálunk, sétálunk"}}
+- {id: hum-0113, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Szita, szita, péntek", en: "Szita, szita, péntek"}}
+- {id: hum-0114, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Egy boszorka van", en: "Egy boszorka van"}}
+- {id: hum-0115, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Kicsi vagyok én", en: "Kicsi vagyok én"}}
+- {id: hum-0116, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Aki nem lép egyszerre", en: "Aki nem lép egyszerre"}}
+- {id: hum-0117, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Gyertek haza, ludaim", en: "Gyertek haza, ludaim"}}
+- {id: hum-0118, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Debrecenbe kéne menni", en: "Debrecenbe kéne menni"}}
+- {id: hum-0119, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Kerek a káposzta", en: "Kerek a káposzta"}}
+- {id: hum-0120, spice: 0, intimacy: 0, tags: [kids], text: {hu: "Ess, eső, ess", en: "Ess, eső, ess"}}
+- {id: hum-0121, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Gyöngyhajú lány", en: "Gyöngyhajú lány"}}
+- {id: hum-0122, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Ha én rózsa volnék", en: "Ha én rózsa volnék"}}
+- {id: hum-0123, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Szállj el, kismadár", en: "Szállj el, kismadár"}}
+- {id: hum-0124, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Most múlik pontosan", en: "Most múlik pontosan"}}
+- {id: hum-0125, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Kell ott fenn egy ország", en: "Kell ott fenn egy ország"}}
+- {id: hum-0126, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Autó egy szerpentinen", en: "Autó egy szerpentinen"}}
+- {id: hum-0127, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Petróleumlámpa", en: "Petróleumlámpa"}}
+- {id: hum-0128, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Elmegyek", en: "Elmegyek"}}
+- {id: hum-0129, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Jég dupla whiskyvel", en: "Jég dupla whiskyvel"}}
+- {id: hum-0130, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Nélküled", en: "Nélküled"}}
+- {id: hum-0131, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Kézen fogsz és hazavezetsz", en: "Kézen fogsz és hazavezetsz"}}
+- {id: hum-0132, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Santa Maria", en: "Santa Maria"}}
+- {id: hum-0133, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Álmodtam egy világot magamnak", en: "Álmodtam egy világot magamnak"}}
+- {id: hum-0134, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Mi vagyunk a grund", en: "Mi vagyunk a grund"}}
+- {id: hum-0135, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Azért vannak a jó barátok", en: "Azért vannak a jó barátok"}}
+- {id: hum-0136, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Darabokra törted a szívem", en: "Darabokra törted a szívem"}}
+- {id: hum-0137, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Nekem a Balaton", en: "Nekem a Balaton"}}
+- {id: hum-0138, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Nem csak a húszéveseké a világ", en: "Nem csak a húszéveseké a világ"}}
+- {id: hum-0139, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Add már, uram, az esőt", en: "Add már, uram, az esőt"}}
+- {id: hum-0140, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Ringasd el magad", en: "Ringasd el magad"}}
+- {id: hum-0141, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Neked írom a dalt", en: "Neked írom a dalt"}}
+- {id: hum-0142, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Szerelemvonat", en: "Szerelemvonat"}}
+- {id: hum-0143, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Amikor én még kissrác voltam", en: "Amikor én még kissrác voltam"}}
+- {id: hum-0144, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Tízezer lépés", en: "Tízezer lépés"}}
+- {id: hum-0145, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "8 óra munka", en: "8 óra munka"}}
+- {id: hum-0146, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Ha itt lennél velem", en: "Ha itt lennél velem"}}
+- {id: hum-0147, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Valahol egy lány", en: "Valahol egy lány"}}
+- {id: hum-0148, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Minden sarkon álltam már", en: "Minden sarkon álltam már"}}
+- {id: hum-0149, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Közeli helyeken", en: "Közeli helyeken"}}
+- {id: hum-0150, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Mennyország Tourist", en: "Mennyország Tourist"}}
+- {id: hum-0151, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Zene nélkül mit érek én", en: "Zene nélkül mit érek én"}}
+- {id: hum-0152, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Bombázó", en: "Bombázó"}}
+- {id: hum-0153, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Adj helyet magad mellett", en: "Adj helyet magad mellett"}}
+- {id: hum-0154, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "67-es út", en: "67-es út"}}
+- {id: hum-0155, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Csavard fel a szőnyeget", en: "Csavard fel a szőnyeget"}}
+- {id: hum-0156, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Apám hitte", en: "Apám hitte"}}
+- {id: hum-0157, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "A csitári hegyek alatt", en: "A csitári hegyek alatt"}}
+- {id: hum-0158, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "A jó lovas katonának", en: "A jó lovas katonának"}}
+- {id: hum-0159, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Erdő, erdő, erdő", en: "Erdő, erdő, erdő"}}
+- {id: hum-0160, spice: 0, intimacy: 0, tags: [hungarian], text: {hu: "Megkötöm lovamat", en: "Megkötöm lovamat"}}
+- {id: hum-0161, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Billie Jean", en: "Billie Jean"}}
+- {id: hum-0162, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Like a Virgin", en: "Like a Virgin"}}
+- {id: hum-0163, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Take On Me", en: "Take On Me"}}
+- {id: hum-0164, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Sweet Dreams (Are Made of This)", en: "Sweet Dreams (Are Made of This)"}}
+- {id: hum-0165, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Every Breath You Take", en: "Every Breath You Take"}}
+- {id: hum-0166, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Girls Just Want to Have Fun", en: "Girls Just Want to Have Fun"}}
+- {id: hum-0167, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Never Gonna Give You Up", en: "Never Gonna Give You Up"}}
+- {id: hum-0168, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Livin' on a Prayer", en: "Livin' on a Prayer"}}
+- {id: hum-0169, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Sweet Child o' Mine", en: "Sweet Child o' Mine"}}
+- {id: hum-0170, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "The Final Countdown", en: "The Final Countdown"}}
+- {id: hum-0171, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Wake Me Up Before You Go-Go", en: "Wake Me Up Before You Go-Go"}}
+- {id: hum-0172, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Africa", en: "Africa"}}
+- {id: hum-0173, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Eye of the Tiger", en: "Eye of the Tiger"}}
+- {id: hum-0174, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "I Wanna Dance with Somebody", en: "I Wanna Dance with Somebody"}}
+- {id: hum-0175, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Total Eclipse of the Heart", en: "Total Eclipse of the Heart"}}
+- {id: hum-0176, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Time After Time", en: "Time After Time"}}
+- {id: hum-0177, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Karma Chameleon", en: "Karma Chameleon"}}
+- {id: hum-0178, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Don't You Want Me", en: "Don't You Want Me"}}
+- {id: hum-0179, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Tainted Love", en: "Tainted Love"}}
+- {id: hum-0180, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Blue Monday", en: "Blue Monday"}}
+- {id: hum-0181, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Relax", en: "Relax"}}
+- {id: hum-0182, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Take My Breath Away", en: "Take My Breath Away"}}
+- {id: hum-0183, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Don't You (Forget About Me)", en: "Don't You (Forget About Me)"}}
+- {id: hum-0184, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Everybody Wants to Rule the World", en: "Everybody Wants to Rule the World"}}
+- {id: hum-0185, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "I Just Called to Say I Love You", en: "I Just Called to Say I Love You"}}
+- {id: hum-0186, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Hello", en: "Hello"}}
+- {id: hum-0187, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "I'm Still Standing", en: "I'm Still Standing"}}
+- {id: hum-0188, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Dancing in the Dark", en: "Dancing in the Dark"}}
+- {id: hum-0189, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Summer of '69", en: "Summer of '69"}}
+- {id: hum-0190, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Heaven Is a Place on Earth", en: "Heaven Is a Place on Earth"}}
+- {id: hum-0191, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Walking on Sunshine", en: "Walking on Sunshine"}}
+- {id: hum-0192, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "What a Feeling", en: "What a Feeling"}}
+- {id: hum-0193, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Holding Out for a Hero", en: "Holding Out for a Hero"}}
+- {id: hum-0194, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "You Spin Me Round (Like a Record)", en: "You Spin Me Round (Like a Record)"}}
+- {id: hum-0195, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Love Is a Battlefield", en: "Love Is a Battlefield"}}
+- {id: hum-0196, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Fast Car", en: "Fast Car"}}
+- {id: hum-0197, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Nothing's Gonna Stop Us Now", en: "Nothing's Gonna Stop Us Now"}}
+- {id: hum-0198, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Celebration", en: "Celebration"}}
+- {id: hum-0199, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "The Power of Love", en: "The Power of Love"}}
+- {id: hum-0200, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Smells Like Teen Spirit", en: "Smells Like Teen Spirit"}}
+- {id: hum-0201, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Wannabe", en: "Wannabe"}}
+- {id: hum-0202, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "…Baby One More Time", en: "…Baby One More Time"}}
+- {id: hum-0203, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "I Want It That Way", en: "I Want It That Way"}}
+- {id: hum-0204, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Everybody (Backstreet's Back)", en: "Everybody (Backstreet's Back)"}}
+- {id: hum-0205, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "My Heart Will Go On", en: "My Heart Will Go On"}}
+- {id: hum-0206, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Macarena", en: "Macarena"}}
+- {id: hum-0207, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Barbie Girl", en: "Barbie Girl"}}
+- {id: hum-0208, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Believe", en: "Believe"}}
+- {id: hum-0209, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Vogue", en: "Vogue"}}
+- {id: hum-0210, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Nothing Compares 2 U", en: "Nothing Compares 2 U"}}
+- {id: hum-0211, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Losing My Religion", en: "Losing My Religion"}}
+- {id: hum-0212, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Wonderwall", en: "Wonderwall"}}
+- {id: hum-0213, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Zombie", en: "Zombie"}}
+- {id: hum-0214, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Bitter Sweet Symphony", en: "Bitter Sweet Symphony"}}
+- {id: hum-0215, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "No Scrubs", en: "No Scrubs"}}
+- {id: hum-0216, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Waterfalls", en: "Waterfalls"}}
+- {id: hum-0217, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Torn", en: "Torn"}}
+- {id: hum-0218, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Angels", en: "Angels"}}
+- {id: hum-0219, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Kiss Me", en: "Kiss Me"}}
+- {id: hum-0220, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Gangsta's Paradise", en: "Gangsta's Paradise"}}
+- {id: hum-0221, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "U Can't Touch This", en: "U Can't Touch This"}}
+- {id: hum-0222, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Ice Ice Baby", en: "Ice Ice Baby"}}
+- {id: hum-0223, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Rhythm Is a Dancer", en: "Rhythm Is a Dancer"}}
+- {id: hum-0224, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "What Is Love", en: "What Is Love"}}
+- {id: hum-0225, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Mr. Vain", en: "Mr. Vain"}}
+- {id: hum-0226, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Coco Jamboo", en: "Coco Jamboo"}}
+- {id: hum-0227, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "The Sign", en: "The Sign"}}
+- {id: hum-0228, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "All That She Wants", en: "All That She Wants"}}
+- {id: hum-0229, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Mambo No. 5", en: "Mambo No. 5"}}
+- {id: hum-0230, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Blue (Da Ba Dee)", en: "Blue (Da Ba Dee)"}}
+- {id: hum-0231, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Cotton Eye Joe", en: "Cotton Eye Joe"}}
+- {id: hum-0232, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Freed from Desire", en: "Freed from Desire"}}
+- {id: hum-0233, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Finally", en: "Finally"}}
+- {id: hum-0234, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "(Everything I Do) I Do It for You", en: "(Everything I Do) I Do It for You"}}
+- {id: hum-0235, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "November Rain", en: "November Rain"}}
+- {id: hum-0236, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Enter Sandman", en: "Enter Sandman"}}
+- {id: hum-0237, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Black or White", en: "Black or White"}}
+- {id: hum-0238, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "Livin' la Vida Loca", en: "Livin' la Vida Loca"}}
+- {id: hum-0239, spice: 0, intimacy: 0, tags: ["90s"], text: {hu: "I Will Always Love You", en: "I Will Always Love You"}}
+- {id: hum-0240, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Crazy in Love", en: "Crazy in Love"}}
+- {id: hum-0241, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Toxic", en: "Toxic"}}
+- {id: hum-0242, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Umbrella", en: "Umbrella"}}
+- {id: hum-0243, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Hey Ya!", en: "Hey Ya!"}}
+- {id: hum-0244, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "In the End", en: "In the End"}}
+- {id: hum-0245, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Complicated", en: "Complicated"}}
+- {id: hum-0246, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Whenever, Wherever", en: "Whenever, Wherever"}}
+- {id: hum-0247, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Hips Don't Lie", en: "Hips Don't Lie"}}
+- {id: hum-0248, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Hollaback Girl", en: "Hollaback Girl"}}
+- {id: hum-0249, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Crazy", en: "Crazy"}}
+- {id: hum-0250, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Seven Nation Army", en: "Seven Nation Army"}}
+- {id: hum-0251, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Mr. Brightside", en: "Mr. Brightside"}}
+- {id: hum-0252, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Chasing Cars", en: "Chasing Cars"}}
+- {id: hum-0253, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Viva la Vida", en: "Viva la Vida"}}
+- {id: hum-0254, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Beautiful", en: "Beautiful"}}
+- {id: hum-0255, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Poker Face", en: "Poker Face"}}
+- {id: hum-0256, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Bad Romance", en: "Bad Romance"}}
+- {id: hum-0257, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "I Gotta Feeling", en: "I Gotta Feeling"}}
+- {id: hum-0258, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Where Is the Love?", en: "Where Is the Love?"}}
+- {id: hum-0259, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Yeah!", en: "Yeah!"}}
+- {id: hum-0260, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Gold Digger", en: "Gold Digger"}}
+- {id: hum-0261, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Lose Yourself", en: "Lose Yourself"}}
+- {id: hum-0262, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "In da Club", en: "In da Club"}}
+- {id: hum-0263, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Hey, Soul Sister", en: "Hey, Soul Sister"}}
+- {id: hum-0264, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "No One", en: "No One"}}
+- {id: hum-0265, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Rehab", en: "Rehab"}}
+- {id: hum-0266, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Back to Black", en: "Back to Black"}}
+- {id: hum-0267, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Since U Been Gone", en: "Since U Been Gone"}}
+- {id: hum-0268, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Can't Get You Out of My Head", en: "Can't Get You Out of My Head"}}
+- {id: hum-0269, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Murder on the Dancefloor", en: "Murder on the Dancefloor"}}
+- {id: hum-0270, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Hung Up", en: "Hung Up"}}
+- {id: hum-0271, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Get the Party Started", en: "Get the Party Started"}}
+- {id: hum-0272, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "It's My Life", en: "It's My Life"}}
+- {id: hum-0273, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "How You Remind Me", en: "How You Remind Me"}}
+- {id: hum-0274, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Feel Good Inc.", en: "Feel Good Inc."}}
+- {id: hum-0275, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Take Me Out", en: "Take Me Out"}}
+- {id: hum-0276, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Use Somebody", en: "Use Somebody"}}
+- {id: hum-0277, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Rolling in the Deep", en: "Rolling in the Deep"}}
+- {id: hum-0278, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Shape of You", en: "Shape of You"}}
+- {id: hum-0279, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Uptown Funk", en: "Uptown Funk"}}
+- {id: hum-0280, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Happy", en: "Happy"}}
+- {id: hum-0281, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Call Me Maybe", en: "Call Me Maybe"}}
+- {id: hum-0282, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Gangnam Style", en: "Gangnam Style"}}
+- {id: hum-0283, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Despacito", en: "Despacito"}}
+- {id: hum-0284, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Somebody That I Used to Know", en: "Somebody That I Used to Know"}}
+- {id: hum-0285, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Shake It Off", en: "Shake It Off"}}
+- {id: hum-0286, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Bad Guy", en: "Bad Guy"}}
+- {id: hum-0287, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Roar", en: "Roar"}}
+- {id: hum-0288, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Firework", en: "Firework"}}
+- {id: hum-0289, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Wrecking Ball", en: "Wrecking Ball"}}
+- {id: hum-0290, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Royals", en: "Royals"}}
+- {id: hum-0291, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "All About That Bass", en: "All About That Bass"}}
+- {id: hum-0292, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Cheap Thrills", en: "Cheap Thrills"}}
+- {id: hum-0293, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Chandelier", en: "Chandelier"}}
+- {id: hum-0294, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Can't Feel My Face", en: "Can't Feel My Face"}}
+- {id: hum-0295, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Blinding Lights", en: "Blinding Lights"}}
+- {id: hum-0296, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Thinking Out Loud", en: "Thinking Out Loud"}}
+- {id: hum-0297, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Wake Me Up", en: "Wake Me Up"}}
+- {id: hum-0298, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Titanium", en: "Titanium"}}
+- {id: hum-0299, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Lean On", en: "Lean On"}}
+- {id: hum-0300, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Get Lucky", en: "Get Lucky"}}
+- {id: hum-0301, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "One Kiss", en: "One Kiss"}}
+- {id: hum-0302, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "New Rules", en: "New Rules"}}
+- {id: hum-0303, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Shallow", en: "Shallow"}}
+- {id: hum-0304, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Havana", en: "Havana"}}
+- {id: hum-0305, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Señorita", en: "Señorita"}}
+- {id: hum-0306, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Counting Stars", en: "Counting Stars"}}
+- {id: hum-0307, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Radioactive", en: "Radioactive"}}
+- {id: hum-0308, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Take Me to Church", en: "Take Me to Church"}}
+- {id: hum-0309, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Budapest", en: "Budapest"}}
+- {id: hum-0310, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Riptide", en: "Riptide"}}
+- {id: hum-0311, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Dance Monkey", en: "Dance Monkey"}}
+- {id: hum-0312, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Old Town Road", en: "Old Town Road"}}
+- {id: hum-0313, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Rather Be", en: "Rather Be"}}
+- {id: hum-0314, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Thunder", en: "Thunder"}}
+- {id: hum-0315, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Someone You Loved", en: "Someone You Loved"}}
+- {id: hum-0316, spice: 0, intimacy: 0, tags: ["80s"], text: {hu: "Jump", en: "Jump"}}
+- {id: hum-0317, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Dragostea din tei", en: "Dragostea din tei"}}
+- {id: hum-0318, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Numb", en: "Numb"}}
+- {id: hum-0319, spice: 0, intimacy: 0, tags: ["2000s"], text: {hu: "Yellow", en: "Yellow"}}
+- {id: hum-0320, spice: 0, intimacy: 0, tags: ["2010s"], text: {hu: "Let Her Go", en: "Let Her Go"}}

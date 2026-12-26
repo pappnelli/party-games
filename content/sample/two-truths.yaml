@@ -1,25 +1,81 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: two-0001, spice: 0, intimacy: 0, text: {hu: "Gyerekkori sztorik", en: "Childhood stories"}}
-- {id: two-0002, spice: 0, intimacy: 0, text: {hu: "Utazás és nyaralás", en: "Travel and holidays"}}
-- {id: two-0003, spice: 0, intimacy: 0, text: {hu: "Munka és iskola", en: "Work and school"}}
-- {id: two-0004, spice: 0, intimacy: 0, text: {hu: "Titkos tehetségek", en: "Hidden talents"}}
-- {id: two-0005, spice: 0, intimacy: 0, text: {hu: "Kínos pillanatok", en: "Awkward moments"}}
-- {id: two-0006, spice: 0, intimacy: 0, text: {hu: "Bármi, amit még nem tudnak rólad", en: "Anything they don't know about you"}}
-- {id: two-0007, spice: 0, intimacy: 0, text: {hu: "Állatos történetek", en: "Animal stories"}}
-- {id: two-0008, spice: 0, intimacy: 0, text: {hu: "Ételek, amiket kipróbáltál", en: "Things you have eaten"}}
-- {id: two-0009, spice: 0, intimacy: 0, text: {hu: "Találkozások híres emberekkel", en: "Meeting famous people"}}
-- {id: two-0010, spice: 0, intimacy: 0, text: {hu: "Balesetek és sérülések", en: "Accidents and injuries"}}
-- {id: two-0011, spice: 0, intimacy: 0, text: {hu: "Hobbik, amiket feladtál", en: "Hobbies you gave up"}}
-- {id: two-0012, spice: 0, intimacy: 0, text: {hu: "A családod", en: "Your family"}}
-- {id: two-0013, spice: 0, intimacy: 0, text: {hu: "Amit gyűjtöttél", en: "Things you collected"}}
-- {id: two-0014, spice: 0, intimacy: 0, text: {hu: "Éjszakai kalandok", en: "Night-time adventures"}}
-- {id: two-0015, spice: 0, intimacy: 0, text: {hu: "Közlekedés és járművek", en: "Transport and vehicles"}}
-- {id: two-0016, spice: 0, intimacy: 0, text: {hu: "Sport és verseny", en: "Sport and contests"}}
-- {id: two-0017, spice: 0, intimacy: 0, text: {hu: "Gyerekkori hobbik", en: "Childhood hobbies"}}
-- {id: two-0018, spice: 0, intimacy: 0, text: {hu: "Főzés és konyhai balesetek", en: "Cooking and kitchen disasters"}}
-- {id: two-0019, spice: 0, intimacy: 0, text: {hu: "Ünnepek és családi szokások", en: "Holidays and family habits"}}
-- {id: two-0020, spice: 0, intimacy: 0, text: {hu: "Első alkalmak", en: "First times"}}
-- {id: two-0021, spice: 0, intimacy: 0, text: {hu: "Amiben egyszer díjat nyertél", en: "Something you once won"}}
-- {id: two-0022, spice: 0, intimacy: 0, text: {hu: "Furcsa szokások", en: "Odd habits"}}
-- {id: two-0023, spice: 0, intimacy: 0, text: {hu: "Költözések és lakótársak", en: "Moves and flatmates"}}
-- {id: two-0024, spice: 0, intimacy: 0, text: {hu: "Koncertek és fesztiválok", en: "Concerts and festivals"}}
+- {id: two-0001, spice: 0, intimacy: 0, text: {hu: "Gyerekkori búvóhelyek", en: "Childhood hiding places"}}
+- {id: two-0002, spice: 0, intimacy: 0, text: {hu: "Közös főzések", en: "Cooking together"}}
+- {id: two-0003, spice: 0, intimacy: 0, text: {hu: "Vonatos utazások", en: "Train journeys"}}
+- {id: two-0004, spice: 0, intimacy: 0, text: {hu: "Családi ünnepek", en: "Family celebrations"}}
+- {id: two-0005, spice: 0, intimacy: 0, text: {hu: "Gyerekkori csínyek", en: "Childhood pranks"}}
+- {id: two-0006, spice: 0, intimacy: 0, text: {hu: "Társasjátékos versengések", en: "Board game rivalries"}}
+- {id: two-0007, spice: 0, intimacy: 0, text: {hu: "Háziállatok szokásai", en: "Pet habits"}}
+- {id: two-0008, spice: 0, intimacy: 0, text: {hu: "Kézzel készített ajándékok", en: "Handmade gifts"}}
+- {id: two-0009, spice: 0, intimacy: 0, text: {hu: "Első munkahelyek", en: "First jobs"}}
+- {id: two-0010, spice: 0, intimacy: 0, text: {hu: "Kedvelt kirándulóhelyek", en: "Favourite hiking spots"}}
+- {id: two-0011, spice: 0, intimacy: 0, text: {hu: "Vendégváró készülődések", en: "Preparing for guests"}}
+- {id: two-0012, spice: 0, intimacy: 0, text: {hu: "Gyerekkori becenevek", en: "Childhood nicknames"}}
+- {id: two-0013, spice: 0, intimacy: 0, text: {hu: "Házimunkás bakik", en: "Housework blunders"}}
+- {id: two-0014, spice: 0, intimacy: 0, text: {hu: "Félresikerült receptek", en: "Recipes gone wrong"}}
+- {id: two-0015, spice: 0, intimacy: 0, text: {hu: "Szomszédokkal közös programok", en: "Activities with the neighbours"}}
+- {id: two-0016, spice: 0, intimacy: 0, text: {hu: "Kempingezős kalandok", en: "Camping adventures"}}
+- {id: two-0017, spice: 0, intimacy: 0, text: {hu: "Iskolai előadások", en: "School presentations"}}
+- {id: two-0018, spice: 0, intimacy: 0, text: {hu: "Családi hagyományok", en: "Family traditions"}}
+- {id: two-0019, spice: 0, intimacy: 0, text: {hu: "Kreatív hobbik", en: "Creative hobbies"}}
+- {id: two-0020, spice: 0, intimacy: 0, text: {hu: "Közös utazástervek", en: "Travel plans made together"}}
+- {id: two-0021, spice: 0, intimacy: 0, text: {hu: "Első telefonok", en: "First phones"}}
+- {id: two-0022, spice: 0, intimacy: 0, text: {hu: "Ünnepi jelmezek", en: "Festive costumes"}}
+- {id: two-0023, spice: 0, intimacy: 0, text: {hu: "Munkahelyi csapatprogramok", en: "Team-building activities at work"}}
+- {id: two-0024, spice: 0, intimacy: 0, text: {hu: "Kedvenc mesefigurák", en: "Favourite cartoon characters"}}
+- {id: two-0025, spice: 0, intimacy: 0, text: {hu: "Kerti munkák", en: "Garden chores"}}
+- {id: two-0026, spice: 0, intimacy: 0, text: {hu: "Közös éneklések", en: "Singing together"}}
+- {id: two-0027, spice: 0, intimacy: 0, text: {hu: "Gyerekkori gyűjtemények", en: "Childhood collections"}}
+- {id: two-0028, spice: 0, intimacy: 0, text: {hu: "Piknikes történetek", en: "Picnic stories"}}
+- {id: two-0029, spice: 0, intimacy: 0, text: {hu: "Iskolai tantárgyak", en: "School subjects"}}
+- {id: two-0030, spice: 0, intimacy: 0, text: {hu: "Születésnapi játékok", en: "Birthday party games"}}
+- {id: two-0031, spice: 0, intimacy: 0, text: {hu: "Első számítógépes játékok", en: "First computer games"}}
+- {id: two-0032, spice: 0, intimacy: 0, text: {hu: "Kiránduláson látott állatok", en: "Animals seen on trips"}}
+- {id: two-0033, spice: 0, intimacy: 0, text: {hu: "Nyaralási emlékek", en: "Holiday memories"}}
+- {id: two-0034, spice: 0, intimacy: 0, text: {hu: "Különleges ízek", en: "Special flavours"}}
+- {id: two-0035, spice: 0, intimacy: 0, text: {hu: "Furcsa szomszédok", en: "Strange neighbours"}}
+- {id: two-0036, spice: 0, intimacy: 0, text: {hu: "Vízparti kalandok", en: "Waterside adventures"}}
+- {id: two-0037, spice: 0, intimacy: 0, text: {hu: "Koncertes emlékek", en: "Concert memories"}}
+- {id: two-0038, spice: 0, intimacy: 0, text: {hu: "Gyerekkori félelmek", en: "Childhood fears"}}
+- {id: two-0039, spice: 0, intimacy: 0, text: {hu: "Városnéző séták", en: "Sightseeing walks"}}
+- {id: two-0040, spice: 0, intimacy: 0, text: {hu: "Gyerekkori álomfoglalkozások", en: "Childhood dream jobs"}}
+- {id: two-0041, spice: 1, intimacy: 1, text: {hu: "Félresikerült frizurák", en: "Hairstyles gone wrong"}}
+- {id: two-0042, spice: 1, intimacy: 1, text: {hu: "Bulis táncmozdulatok", en: "Party dance moves"}}
+- {id: two-0043, spice: 1, intimacy: 1, text: {hu: "Rosszul sikerült ajándékválasztások", en: "Gift choices gone wrong"}}
+- {id: two-0044, spice: 1, intimacy: 1, text: {hu: "Kínos bemutatkozások", en: "Awkward introductions"}}
+- {id: two-0045, spice: 1, intimacy: 1, text: {hu: "Elhibázott ruhaválasztások", en: "Misjudged outfit choices"}}
+- {id: two-0046, spice: 1, intimacy: 1, text: {hu: "Ügyetlen bókok", en: "Clumsy compliments"}}
+- {id: two-0047, spice: 1, intimacy: 1, text: {hu: "Közös lakásdekorálások", en: "Decorating the flat together"}}
+- {id: two-0048, spice: 1, intimacy: 1, text: {hu: "Elkapkodott utazási tervek", en: "Hasty travel plans"}}
+- {id: two-0049, spice: 1, intimacy: 1, text: {hu: "Munkahelyi névtévesztések", en: "Name mix-ups at work"}}
+- {id: two-0050, spice: 1, intimacy: 1, text: {hu: "Félreértett játékszabályok", en: "Misunderstood game rules"}}
+- {id: two-0051, spice: 1, intimacy: 1, text: {hu: "Szokatlan ételkombinációk", en: "Unusual food combinations"}}
+- {id: two-0052, spice: 1, intimacy: 1, text: {hu: "Első randevús benyomások", en: "First impressions on a first date"}}
+- {id: two-0053, spice: 1, intimacy: 1, text: {hu: "Túlzásba vitt rajongások", en: "Over-the-top fandoms"}}
+- {id: two-0054, spice: 1, intimacy: 1, text: {hu: "Barkácsolási kudarcok", en: "DIY disasters"}}
+- {id: two-0055, spice: 1, intimacy: 1, text: {hu: "Lekésett járatok", en: "Missed trains and flights"}}
+- {id: two-0056, spice: 1, intimacy: 1, text: {hu: "Kínos telefonbeszélgetések", en: "Awkward phone calls"}}
+- {id: two-0057, spice: 1, intimacy: 1, text: {hu: "Eltévedéses történetek", en: "Getting lost stories"}}
+- {id: two-0058, spice: 1, intimacy: 1, text: {hu: "Félbehagyott új hobbik", en: "New hobbies given up halfway"}}
+- {id: two-0059, spice: 1, intimacy: 1, text: {hu: "Rosszul sikerült csapatfotók", en: "Team photos gone wrong"}}
+- {id: two-0060, spice: 1, intimacy: 1, text: {hu: "Iskolai felelések", en: "Answering questions in class"}}
+- {id: two-0061, spice: 2, intimacy: 1, text: {hu: "Másnapos munkanapok", en: "Hungover workdays"}}
+- {id: two-0062, spice: 2, intimacy: 1, text: {hu: "Éjszakai üzenetek exeknek", en: "Late-night messages to exes"}}
+- {id: two-0063, spice: 2, intimacy: 1, text: {hu: "Elhallgatott tartozások", en: "Debts kept quiet"}}
+- {id: two-0064, spice: 2, intimacy: 1, text: {hu: "Lakótársi konfliktusok", en: "Flatmate conflicts"}}
+- {id: two-0065, spice: 2, intimacy: 1, text: {hu: "Kitalált lemondási indokok", en: "Invented excuses for cancelling"}}
+- {id: two-0066, spice: 2, intimacy: 1, text: {hu: "Félresikerült állásinterjúk", en: "Failed job interviews"}}
+- {id: two-0067, spice: 2, intimacy: 1, text: {hu: "Barátságokat próbáló viták", en: "Arguments that tested friendships"}}
+- {id: two-0068, spice: 2, intimacy: 1, text: {hu: "Utazási katasztrófák", en: "Travel disasters"}}
+- {id: two-0069, spice: 2, intimacy: 1, text: {hu: "Kényes családi beszélgetések", en: "Delicate family conversations"}}
+- {id: two-0070, spice: 2, intimacy: 1, text: {hu: "Kölcsönkért holmik körüli viták", en: "Arguments over borrowed things"}}
+- {id: two-0071, spice: 2, intimacy: 1, text: {hu: "Megbánt közösségi bejegyzések", en: "Regretted social media posts"}}
+- {id: two-0072, spice: 2, intimacy: 1, text: {hu: "Halogatott orvosi vizsgálatok", en: "Medical check-ups put off"}}
+- {id: two-0073, spice: 2, intimacy: 1, text: {hu: "Eltitkolt vásárlások", en: "Hidden purchases"}}
+- {id: two-0074, spice: 2, intimacy: 1, text: {hu: "Nehéz bocsánatkérések", en: "Difficult apologies"}}
+- {id: two-0075, spice: 3, intimacy: 1, text: {hu: "Rosszul elsült flörtök", en: "Flirting gone wrong"}}
+- {id: two-0076, spice: 3, intimacy: 1, text: {hu: "Céges bulis elszólások", en: "Slips of the tongue at company parties"}}
+- {id: two-0077, spice: 3, intimacy: 1, text: {hu: "Alkalmi kalandok utóélete", en: "What happened after a fling"}}
+- {id: two-0078, spice: 3, intimacy: 1, text: {hu: "Vendégségben előkerült intim tárgyak", en: "Intimate items found while visiting"}}
+- {id: two-0079, spice: 3, intimacy: 1, text: {hu: "Menekülős randik", en: "Dates you had to escape"}}
+- {id: two-0080, spice: 3, intimacy: 1, text: {hu: "Intim üzenetek rossz címzettjei", en: "Intimate messages sent to the wrong recipient"}}

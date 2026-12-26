@@ -1,39 +1,221 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: boat-0001, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Süllyed a hajó, és a mentőcsónakban egyetlen hely maradt.", en: "The ship is sinking and there is one seat left in the lifeboat."}}
-- {id: boat-0002, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Zuhan a hőlégballon, valaki maradhat a kosárban.", en: "The balloon is falling and only one can stay in the basket."}}
-- {id: boat-0003, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Zombik jönnek, a bunkerbe már csak egy ember fér be.", en: "Zombies are coming and the bunker has room for one more."}}
-- {id: boat-0004, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Az utolsó mentőrakéta indul a Marsra, egy hely szabad.", en: "The last rocket to Mars is leaving with one free seat."}}
-- {id: boat-0005, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Lakatlan szigeten vagytok, a mentőhelikopter csak egy főt visz.", en: "You are on a desert island and the rescue helicopter takes one."}}
-- {id: boat-0006, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Hóvihar a hegyen: a hütte tulaja egyvalakit enged be.", en: "Blizzard on the mountain: the hut owner lets one person in."}}
-- {id: boat-0007, spice: 0, intimacy: 0, tags: [role], text: {hu: "nyugdíjas bűvész", en: "a retired magician"}}
-- {id: boat-0008, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy doboz zsírkrétával érkezett óvónő", en: "a nursery teacher with a box of crayons"}}
-- {id: boat-0009, spice: 0, intimacy: 0, tags: [role], text: {hu: "profi hot dog-evő bajnok", en: "a hot dog eating champion"}}
-- {id: boat-0010, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy túlzottan optimista biztosítási ügynök", en: "an overly optimistic insurance agent"}}
-- {id: boat-0011, spice: 0, intimacy: 0, tags: [role], text: {hu: "harmonikás, aki sosem hagyja abba", en: "an accordion player who never stops"}}
-- {id: boat-0012, spice: 0, intimacy: 0, tags: [role], text: {hu: "influenszer 12 követővel", en: "an influencer with 12 followers"}}
-- {id: boat-0013, spice: 0, intimacy: 0, tags: [role], text: {hu: "amatőr gombaszakértő", en: "an amateur mushroom expert"}}
-- {id: boat-0014, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy guriga ragasztószalag büszke tulajdonosa", en: "the proud owner of a roll of duct tape"}}
-- {id: boat-0015, spice: 0, intimacy: 0, tags: [role], text: {hu: "aki folyékonyan beszél delfinül", en: "someone fluent in dolphin"}}
-- {id: boat-0016, spice: 0, intimacy: 0, tags: [role], text: {hu: "középkori lovagjelmezes könyvelő", en: "an accountant dressed as a medieval knight"}}
-- {id: boat-0017, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kecske gondozója, a kecskével együtt", en: "a goat keeper, goat included"}}
-- {id: boat-0018, spice: 0, intimacy: 0, tags: [role], text: {hu: "aki mindig tudja, merre van észak", en: "someone who always knows where north is"}}
-- {id: boat-0019, spice: 0, intimacy: 0, tags: [role], text: {hu: "világrekorder horkoló", en: "a world record snorer"}}
-- {id: boat-0020, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy szakács só nélkül", en: "a chef without any salt"}}
-- {id: boat-0021, spice: 0, intimacy: 0, tags: [role], text: {hu: "hivatásos sorban álló", en: "a professional queue stander"}}
-- {id: boat-0022, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy törött ukulele művésze", en: "a virtuoso of the broken ukulele"}}
-- {id: boat-0023, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Áradás jön, a csónakban egyetlen ülés szabad.", en: "The flood is rising and the boat has one seat."}}
-- {id: boat-0024, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A lavina elől induló utolsó felvonóban egy hely maradt.", en: "The last lift away from the avalanche has room for one."}}
-- {id: boat-0025, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Az időgép csak egy utast visz haza.", en: "The time machine can take only one passenger home."}}
-- {id: boat-0026, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Kifogyott a levegő a búvárharangban, egy ember mehet fel elsőként.", en: "The diving bell is out of air and one person goes up first."}}
-- {id: boat-0027, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy nyugdíjas postás, aki mindenkit ismer", en: "a retired postman who knows everyone"}}
-- {id: boat-0028, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy bűbájos, de teljesen haszontalan herceg", en: "a charming but utterly useless prince"}}
-- {id: boat-0029, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kaktuszgyűjtő a kedvenc kaktuszával", en: "a cactus collector with a favourite cactus"}}
-- {id: boat-0030, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy zárkózott atomfizikus", en: "a reserved nuclear physicist"}}
-- {id: boat-0031, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy túlbuzgó aerobikoktató", en: "an overexcited aerobics teacher"}}
-- {id: boat-0032, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy séf, aki csak desszertet tud", en: "a chef who can only make dessert"}}
-- {id: boat-0033, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy magabiztos, de rosszul tájékozódó túravezető", en: "a confident guide with no sense of direction"}}
-- {id: boat-0034, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy profi alvó", en: "a professional sleeper"}}
-- {id: boat-0035, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy szinkronszínész száz hanggal", en: "a voice actor with a hundred voices"}}
-- {id: boat-0036, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kertész egy zsák vetőmaggal", en: "a gardener with a sack of seeds"}}
-- {id: boat-0037, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy bűnbánó zsebtolvaj", en: "a repentant pickpocket"}}
-- {id: boat-0038, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy fogorvos fúró nélkül", en: "a dentist without a drill"}}
+- {id: boat-0001, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A süllyedő hajó utasai közül már csak egy fér be a mentőcsónakba.", en: "Only one more passenger of the sinking ship fits into the lifeboat."}}
+- {id: boat-0002, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Elakadt a lift, és egyetlen összecsukható szék van nálatok.", en: "The lift is stuck, and there is just one folding chair among you."}}
+- {id: boat-0003, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A lakatlan szigeten rekedt csapatnak egyetlen korty ivóvize maradt.", en: "The team stranded on a desert island has just one sip of drinking water left."}}
+- {id: boat-0004, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A vihar elől menekülő kirándulók közül csak egy fér be a hegyi kunyhóba.", en: "Of the hikers fleeing the storm, only one fits into the mountain hut."}}
+- {id: boat-0005, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Ég a vészjelző az űrállomáson, és a hazatérő kapszulában csak egy ülés van.", en: "The alarm is flashing on the space station, and the return capsule has only one seat."}}
+- {id: boat-0006, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A barlangban rekedt felfedezőknek egyetlen működő lámpájuk maradt.", en: "The explorers trapped in the cave have only one working torch left."}}
+- {id: boat-0007, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Az árvíz elől menekülő szomszédok közül csak egy fér fel a tutajra.", en: "Of the neighbours fleeing the flood, only one fits on the raft."}}
+- {id: boat-0008, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A sötétben megállt óriáskeréken ülők közül egyvalaki kap takarót.", en: "Of the people on the Ferris wheel that stopped in the dark, only one gets a blanket."}}
+- {id: boat-0009, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Órák óta áll a vonat a hóban, és egyetlen meleg szendvics maradt.", en: "The train has been stuck in the snow for hours, and there is just one warm sandwich left."}}
+- {id: boat-0010, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Az elszigetelt világítótorony lakóinak csak egy feltöltött rádiójuk van.", en: "The residents of the isolated lighthouse have only one charged radio."}}
+- {id: boat-0011, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A hóval elzárt faluban várakozók közül egy ember fér fel a mentőszánra.", en: "Of the people waiting in the snowed-in village, only one fits on the rescue sledge."}}
+- {id: boat-0012, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Lyukas a léghajó, és a leereszkedő kötéllétra egyetlen embert bír el.", en: "The airship has sprung a leak, and the rope ladder coming down can hold only one person."}}
+- {id: boat-0013, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Az elsötétült múzeumban ragadt látogatóknak egyetlen elemlámpa maradt.", en: "The visitors stuck in the darkened museum have only one torch left."}}
+- {id: boat-0014, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Lerobbant a busz a sivatagban, és árnyék csak egy embernek jut.", en: "The bus has broken down in the desert, and there is shade for only one."}}
+- {id: boat-0015, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A vihar miatt bezárt állatkert látogatói közül egyvalaki bújhat a fedett őrbódéba.", en: "Of the visitors to the zoo closed by the storm, only one can shelter in the covered guard hut."}}
+- {id: boat-0016, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Leszakadt mögöttetek a híd, és a keskeny palló csak egy átkelést bír ki.", en: "The bridge has collapsed behind you, and the narrow plank will survive only one more crossing."}}
+- {id: boat-0017, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A meghibásodott tengeralattjáró utasainak egyetlen mentőmellénye maradt.", en: "The passengers of the broken-down submarine have just one life jacket left."}}
+- {id: boat-0018, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Az elárasztott könyvtárban rekedtek közül egy ember fér fel a száraz galériára.", en: "Of the people trapped in the flooded library, only one fits onto the dry gallery."}}
+- {id: boat-0019, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A ködben eltévedt vitorlázók közül csak egy használhatja az iránytűt.", en: "Of the sailors lost in the fog, only one can use the compass."}}
+- {id: boat-0020, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A befagyott állomáson várakozók közül egy embernek jut hely a fűtőtest mellett.", en: "Of the people waiting at the frozen station, only one gets a spot next to the heater."}}
+- {id: boat-0021, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A havas erdőben rekedt táborozóknak egyetlen hálózsákjuk maradt.", en: "The campers stranded in the snowy forest have just one sleeping bag left."}}
+- {id: boat-0022, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Bezárt a vidámpark, és az utolsó kisvonaton egyetlen szabad hely van a kijárat felé.", en: "The funfair has closed, and the last little train to the exit has one free seat."}}
+- {id: boat-0023, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A szél által elsodort léggömb kosarában már csak egy utasnak van hely.", en: "Only one more passenger fits in the basket of the balloon blown away by the wind."}}
+- {id: boat-0024, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A vulkán körüli túrán részt vevőknek egyetlen porvédő szemüvegük maradt.", en: "The people on the volcano tour have just one pair of dust goggles left."}}
+- {id: boat-0025, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Kidőlt fa zárja el az utat, és a segítő biciklis csak egy embert tud elvinni a csomagtartón.", en: "A fallen tree blocks the road, and a helpful cyclist can carry only one of you."}}
+- {id: boat-0026, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A víz alá került kastélyban rekedt vendégek közül csak egy fér el a lebegő hordón.", en: "Of the guests stranded in the flooded castle, only one fits on the floating barrel."}}
+- {id: boat-0027, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A sűrű ködben várakozó csónakosoknak egyetlen jelzőrakétájuk maradt.", en: "The boaters waiting in the thick fog have just one flare left."}}
+- {id: boat-0028, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A viharban bezárt üvegház látogatói közül egy fér be a száraz fülkébe.", en: "Of the visitors to the greenhouse closed by the storm, only one fits into the dry booth."}}
+- {id: boat-0029, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "Megállt a felvonó a hegytető alatt, és a mentőkosárba egyetlen ember fér.", en: "The cable car has stopped below the summit, and the rescue basket holds only one."}}
+- {id: boat-0030, spice: 0, intimacy: 0, tags: [scenario], text: {hu: "A homokvihart kiváró utazóknak egyetlen védőmaszkjuk maradt.", en: "The travellers waiting out the sandstorm have just one dust mask left."}}
+- {id: boat-0031, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "A lakodalom eső elől menekülő vendégei közül egy fér be a vőlegény kocsijába.", en: "Of the wedding guests fleeing the rain, only one fits into the groom's car."}}
+- {id: boat-0032, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "A csapatépítőn eltévedt kollégák közül csak egynek jut hely a visszainduló terepjáróban.", en: "Of the colleagues lost on the team-building trip, only one gets a seat in the 4x4 heading back."}}
+- {id: boat-0033, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "A kerti partin kitört viharban egyetlen vendég bújhat a házigazda száraz kabátjába.", en: "During the storm at the garden party, only one guest can shelter in the host's dry coat."}}
+- {id: boat-0034, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "Az elromlott túrabuszon rekedt barátoknak egyetlen térerős pont jutott.", en: "The friends stranded on the broken-down tour bus have just one spot with a phone signal."}}
+- {id: boat-0035, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "Vége a jelmezbálnak, és a ruhatáros ma már csak egyetlen kabátot hajlandó kiadni.", en: "The costume ball is over, and the cloakroom attendant will hand out only one more coat."}}
+- {id: boat-0036, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "A sáros fesztiválról induló kompra már csak egy látogató fér fel.", en: "Only one more visitor fits onto the ferry leaving the muddy festival."}}
+- {id: boat-0037, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "A főzőverseny kellős közepén elment az áram, és egyetlen versenyző kaphatja a gázrezsót.", en: "The power has failed mid cook-off, and only one contestant gets the gas burner."}}
+- {id: boat-0038, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "Szakad az eső a szabadtéri esküvőn, és egyetlen ép esernyő maradt.", en: "It is pouring at the outdoor wedding, and there is one unbroken umbrella left."}}
+- {id: boat-0039, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "A túlfoglalt éjszakai vonaton a baráti társaságból csak egynek jut fekhely.", en: "Of the group of friends on the overbooked night train, only one gets a berth."}}
+- {id: boat-0040, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "A nyaraló elromlott kazánjánál várakozó vendégeknek egyetlen melegvizes palackjuk van.", en: "The guests waiting by the holiday home's broken boiler have just one hot-water bottle."}}
+- {id: boat-0041, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "A kempingben összedőlt sátor lakói közül egyvalaki fér be a szomszéd fedett előterébe.", en: "Of the people whose tent collapsed at the campsite, only one fits into the neighbour's covered porch."}}
+- {id: boat-0042, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "A színházi próbán rekedt társulatból csak egy embert visz haza az utolsó taxi.", en: "Of the troupe stuck at the theatre rehearsal, only one gets a ride home in the last taxi."}}
+- {id: boat-0043, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "Bezárt veletek az áruház éjszakára, és a bemutató hálószobában egyetlen ágy van.", en: "You are locked in a department store overnight, and the showroom has just one bed."}}
+- {id: boat-0044, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "Az elárasztott apartmanban nyaralók közül egy ember alhat a száraz kanapén.", en: "Of the holidaymakers in the flooded apartment, only one can sleep on the dry sofa."}}
+- {id: boat-0045, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "Elakadt a taxi a hóviharban, és a töltő csak egy telefonra elég.", en: "The taxi is stuck in a blizzard, and there is charge for only one phone."}}
+- {id: boat-0046, spice: 1, intimacy: 1, tags: [scenario], text: {hu: "A csónaktúra átázott résztvevői közül egyvalakinek maradt száraz cipője.", en: "Of the soaked participants of the boat trip, only one has dry shoes left."}}
+- {id: boat-0047, spice: 2, intimacy: 1, tags: [scenario], text: {hu: "A másnapos kollégák közül egyvalaki kapja meg az egyetlen szabad pihenőszobát.", en: "Of the hungover colleagues, only one gets the single free rest room."}}
+- {id: boat-0048, spice: 2, intimacy: 1, tags: [scenario], text: {hu: "Az esti zárcsere után az utcán álltok, és a pénz egyetlen szállásra elég.", en: "The locks were changed this evening, and you can afford a bed for only one of you."}}
+- {id: boat-0049, spice: 2, intimacy: 1, tags: [scenario], text: {hu: "A nyaralás végén elfogyott a pénz, és egyetlen hazafelé szóló jegyre futja.", en: "The holiday money has run out, with just enough for one ticket home."}}
+- {id: boat-0050, spice: 2, intimacy: 1, tags: [scenario], text: {hu: "Zátonyra futott a hajótok, és a mentőtutajt az exed vezeti, egyetlen szabad hellyel.", en: "Your boat has run aground, and your ex is steering the only raft, with one free place."}}
+- {id: boat-0051, spice: 2, intimacy: 1, tags: [scenario], text: {hu: "A túlzsúfolt éjszakai járaton a kimerült bulizók közül csak egy ülhet le.", en: "Of the exhausted partygoers on the overcrowded night bus, only one can sit down."}}
+- {id: boat-0052, spice: 2, intimacy: 1, tags: [scenario], text: {hu: "Az állásbörzén rekedt pályázók közül egy használhatja a visszainduló céges autót.", en: "Of the candidates stranded at the job fair, only one can use the company car heading back."}}
+- {id: boat-0053, spice: 2, intimacy: 1, tags: [scenario], text: {hu: "A házibuli után mindenki maradni akar, de csak egy embernek jut a vendégágy.", en: "After the house party everyone wants to stay, but only one gets the guest bed."}}
+- {id: boat-0054, spice: 2, intimacy: 1, tags: [scenario], text: {hu: "A szomszédok közül csak egy töltheti az éjszakát a vízcsőtöréstől megkímélt lakásban.", en: "Of the neighbours, only one can spend the night in the flat spared by the burst pipe."}}
+- {id: boat-0055, spice: 2, intimacy: 1, tags: [scenario], text: {hu: "A bezárt szálloda vendégei közül egyvalakinek jut pénz a közeli panzióra.", en: "Of the guests of the closed hotel, only one has enough money for the nearby guesthouse."}}
+- {id: boat-0056, spice: 2, intimacy: 1, tags: [scenario], text: {hu: "A vihar miatt elzárt rendelő várótermében csak egy betegnek maradt kényelmes fekhely.", en: "In the waiting room of the surgery cut off by the storm, only one patient gets a comfortable place to lie down."}}
+- {id: boat-0057, spice: 3, intimacy: 1, tags: [scenario], text: {hu: "Az esküvőn bekapcsolva maradt a mikrofon a titkos csók alatt, és egyetlen ember úszhatja meg a magyarázkodást.", en: "The microphone stayed on during a secret kiss at the wedding, and only one can escape explaining."}}
+- {id: boat-0058, spice: 3, intimacy: 1, tags: [scenario], text: {hu: "A céges bulin a kivetítőre került a pikáns csevegés, és egy ember kap alibit a többiektől.", en: "A spicy chat is up on the big screen at the office party, and the others will vouch for only one."}}
+- {id: boat-0059, spice: 3, intimacy: 1, tags: [scenario], text: {hu: "A hálókocsiban nyílik az ajtó, két titkos szerető közé, és a ruhásszekrénybe csak egy fér be.", en: "The sleeper compartment door is opening on two secret lovers, and the wardrobe fits only one."}}
+- {id: boat-0060, spice: 3, intimacy: 1, tags: [scenario], text: {hu: "Csengetnek a szülők, az intim játékszer az asztalon maradt, és csak egyikőtök tagadhatja le.", en: "The parents are at the door, an adult toy is on the table, and only one of you gets to deny it."}}
+- {id: boat-0061, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy vízimentő, aki nem tud úszni", en: "a lifeguard who cannot swim"}}
+- {id: boat-0062, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy szakács, aki csak rántottát tud csinálni", en: "a chef who can only make scrambled eggs"}}
+- {id: boat-0063, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy órás, aki öt perccel előrébb járatja az óráit", en: "a watchmaker who keeps their clocks five minutes fast"}}
+- {id: boat-0064, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy túravezető, aki térkép nélkül is magabiztosan téved el", en: "a tour leader who gets lost with total confidence"}}
+- {id: boat-0065, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy sebész, aki elájul a vér látványától", en: "a surgeon who faints at the sight of blood"}}
+- {id: boat-0066, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy jós, aki csak a tegnapot látja előre", en: "a fortune teller who can only predict yesterday"}}
+- {id: boat-0067, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy motivációs tréner, akinek ma nincs kedve semmihez", en: "a motivational coach who cannot be bothered today"}}
+- {id: boat-0068, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy pilóta, aki fél a magasban", en: "a pilot who is afraid of heights"}}
+- {id: boat-0069, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy fogorvos fúró nélkül", en: "a dentist without a drill"}}
+- {id: boat-0070, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy meteorológus, aki még sosem találta el az időjárást", en: "a weather forecaster who has never once been right"}}
+- {id: boat-0071, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy bűvész, akinek csak eltüntetni sikerül, visszahozni nem", en: "a magician who can make things vanish but never bring them back"}}
+- {id: boat-0072, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy halász, aki csomókat tanít a barátainak", en: "a fisherman who teaches their friends knots"}}
+- {id: boat-0073, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy jogász, aki mindenre apró betűs részt talál", en: "a lawyer who finds small print in everything"}}
+- {id: boat-0074, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kertész, akinek még a kaktusza is kiszáradt", en: "a gardener whose cactus died of thirst"}}
+- {id: boat-0075, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy karmester, akire senki nem figyel", en: "a conductor nobody watches"}}
+- {id: boat-0076, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy influenszer térerő nélkül", en: "an influencer with no signal"}}
+- {id: boat-0077, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy tűzoltó, aki a gyertyát is poroltóval oltja el", en: "a firefighter who uses an extinguisher on birthday candles"}}
+- {id: boat-0078, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy rendszergazda, aki mindenre azt mondja: indítsd újra", en: "an IT admin whose answer to everything is restart it"}}
+- {id: boat-0079, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy idegenvezető, aki kitalálja a történelmet", en: "a tour guide who makes up the history"}}
+- {id: boat-0080, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy postás egy tíz éve kézbesítetlen levéllel", en: "a postie with a letter ten years overdue"}}
+- {id: boat-0081, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy esküvőszervező, akinek minden helyzetre van B terve", en: "a wedding planner with a plan B for everything"}}
+- {id: boat-0082, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy nyugdíjas matektanár, aki még most is feleltet", en: "a retired maths teacher who still gives pop quizzes"}}
+- {id: boat-0083, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy szerelő, aki minden javítás után talál egy kimaradt csavart", en: "a mechanic who always has one screw left over"}}
+- {id: boat-0084, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy tolmács, aki inkább azt fordítja, amit hallani szeretnél", en: "an interpreter who translates what you would rather hear"}}
+- {id: boat-0085, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kalandor, aki a saját kertjében is iránytűvel jár", en: "an explorer who needs a compass in their own garden"}}
+- {id: boat-0086, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy pék, aki hajnali háromkor a legbeszédesebb", en: "a baker who is at their chattiest at three in the morning"}}
+- {id: boat-0087, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy ügyfélszolgálatos, aki mindenkit várakoztat egy percet", en: "a call centre agent who puts everyone on hold"}}
+- {id: boat-0088, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy horgász, akinek minden hala hatalmas volt, de elúszott", en: "an angler whose huge catches always got away"}}
+- {id: boat-0089, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy színész, aki eddig csak fát játszott", en: "an actor who has only ever played a tree"}}
+- {id: boat-0090, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy állatorvos, aki az emberekhez is úgy beszél, mint a kutyákhoz", en: "a vet who talks to people as if they were puppies"}}
+- {id: boat-0091, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy régész, aki a tegnapi pizzásdobozt is leletnek tekinti", en: "an archaeologist who treats yesterday's pizza box as a find"}}
+- {id: boat-0092, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy edző, aki minden vészhelyzetben bemelegítést vezényel", en: "a coach who starts a warm-up in every emergency"}}
+- {id: boat-0093, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kvízbajnok, aki semmi gyakorlatihoz nem ért", en: "a quiz champion with no practical skills"}}
+- {id: boat-0094, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy barkácsoló, akinek mindenre a szigetelőszalag a válasz", en: "a handyman who fixes everything with duct tape"}}
+- {id: boat-0095, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy hipochonder ápoló, aki magát ápolja először", en: "a hypochondriac nurse who treats themself first"}}
+- {id: boat-0096, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy csillagász, aki csak derült időben hasznos", en: "an astronomer who is only useful on clear nights"}}
+- {id: boat-0097, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy méhész, aki a méheit is magával hozta", en: "a beekeeper who has brought the bees along"}}
+- {id: boat-0098, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy erdész, aki felismeri a fákat a kérgükről", en: "a forester who recognises trees by their bark"}}
+- {id: boat-0099, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy titkosügynök, aki mindenkinek elmondja, hogy titkosügynök", en: "a secret agent who tells everyone they are a secret agent"}}
+- {id: boat-0100, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy mentőorvos, aki vidám zokniban dolgozik", en: "a paramedic who works in cheerful socks"}}
+- {id: boat-0101, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy könyvelő, aki az utolsó falat kekszet is elszámolja", en: "an accountant who keeps books on the last biscuit"}}
+- {id: boat-0102, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy operaénekes, aki csak teljes hangerőn tud beszélni", en: "an opera singer who can only speak at full volume"}}
+- {id: boat-0103, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy pantomimművész, aki munkaidőben nem beszél", en: "a mime artist who refuses to talk on duty"}}
+- {id: boat-0104, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy nagymama egy feneketlen táskával", en: "a granny with a bottomless handbag"}}
+- {id: boat-0105, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy diétás tanácsadó zsebében három tábla csokival", en: "a diet adviser with three chocolate bars in their pocket"}}
+- {id: boat-0106, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy hajóskapitány, aki eddig csak vízibiciklit vezetett", en: "a captain who has only ever steered a pedalo"}}
+- {id: boat-0107, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy feltaláló, akinek a találmányai mindig majdnem működnek", en: "an inventor whose gadgets almost work"}}
+- {id: boat-0108, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy pincér, aki sosem veszi észre, ha integetnek neki", en: "a waiter who never notices anyone waving"}}
+- {id: boat-0109, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy ingatlanos, aki a lyukat is panorámaablaknak hívja", en: "an estate agent who calls a hole in the wall a panoramic window"}}
+- {id: boat-0110, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy hegymászó, aki csak beltéri falon mászott", en: "a climber who has only ever climbed indoor walls"}}
+- {id: boat-0111, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy rádiós, aki a csendet sem bírja ki kommentár nélkül", en: "a radio host who cannot leave a silence alone"}}
+- {id: boat-0112, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy gombaszakértő, aki az esetek felében biztos a dolgában", en: "a mushroom expert who is sure about half the time"}}
+- {id: boat-0113, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy portás, aki igazolvány nélkül senkit nem enged be a mentőcsónakba sem", en: "a doorman who asks for ID even at the lifeboat"}}
+- {id: boat-0114, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy zumbaoktató, aki sosem fárad el", en: "a zumba instructor who never gets tired"}}
+- {id: boat-0115, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy költő, aki a segélyhívást is rímbe szedi", en: "a poet who insists the distress call must rhyme"}}
+- {id: boat-0116, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy ápoló, aki mosolygós tapaszokat hord magánál", en: "a nurse who carries smiley plasters"}}
+- {id: boat-0117, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy cukrász tizenkét emeletes tortával a kezében", en: "a pastry chef carrying a twelve-tier cake"}}
+- {id: boat-0118, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy sakkozó, aki minden lépése előtt negyven percet gondolkodik", en: "a chess player who thinks for forty minutes before every move"}}
+- {id: boat-0119, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy animátor, aki most is csapatjátékot akar szervezni", en: "a holiday rep who wants to organise a team game right now"}}
+- {id: boat-0120, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kalauz, aki ilyenkor is kéri a jegyeket", en: "a conductor who still wants to see your ticket"}}
+- {id: boat-0121, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy lakatos, aki a saját lakásából is rendszeresen kizárja magát", en: "a locksmith who keeps locking themself out"}}
+- {id: boat-0122, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy épületgépész, aki csövekből furulyát készít", en: "a building services engineer who makes a flute out of pipes"}}
+- {id: boat-0123, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy biológus, aki minden bogarat meg akar menteni maga előtt", en: "a biologist who wants every beetle saved first"}}
+- {id: boat-0124, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy marketinges, aki a süllyedést is akciónak hirdeti", en: "a marketer who sells sinking as a limited offer"}}
+- {id: boat-0125, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy könyvtáros, aki pisszeg a segélykiáltásra", en: "a librarian who shushes cries for help"}}
+- {id: boat-0126, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy révész, aki csillagképekről mesél", en: "a ferryman who tells stories about constellations"}}
+- {id: boat-0127, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy sofőr, aki sosem kérdez útbaigazítást", en: "a driver who will never ask for directions"}}
+- {id: boat-0128, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kaszkadőr, aki a lépcsőn is csak bukfencezve megy le", en: "a stunt double who only goes downstairs by somersault"}}
+- {id: boat-0129, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy pszichológus, aki mindenkit arról kérdez, mit érez most", en: "a therapist who keeps asking how that makes you feel"}}
+- {id: boat-0130, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy piaci árus, aki bármire lealkudja az árat", en: "a market trader who haggles over everything"}}
+- {id: boat-0131, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy csősz, akinek a sípja hangosabb minden szirénánál", en: "a park keeper with a whistle louder than any siren"}}
+- {id: boat-0132, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy dadus, aki felnőtteket is délutáni alvásra küld", en: "a nanny who sends grown-ups for a nap"}}
+- {id: boat-0133, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy programozó, akinek a megoldása az ő gépén működik", en: "a programmer whose fix works on their machine"}}
+- {id: boat-0134, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy sommelier, aki a tengervíz évjáratát is megmondja", en: "a wine expert who can name the vintage of seawater"}}
+- {id: boat-0135, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy díszlettervező, aki kartonból bármit felépít", en: "a set designer who can build anything from cardboard"}}
+- {id: boat-0136, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy vőfély, aki minden helyzetben rigmust mond", en: "a best man with a speech for every occasion"}}
+- {id: boat-0137, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy úszóedző, aki csak a partról kiabál", en: "a swimming coach who only shouts from the side"}}
+- {id: boat-0138, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy idegenvezető, aki minden lépcsőt megszámol", en: "a tour guide who counts every step"}}
+- {id: boat-0139, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy gyógyszerész, aki az orvosi kézírást is el tudja olvasni", en: "a pharmacist who can read a doctor's handwriting"}}
+- {id: boat-0140, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kísértetvadász, aki még egy szellemet sem látott", en: "a ghost hunter who has never seen a ghost"}}
+- {id: boat-0141, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy autóversenyző, aki most először ül buszon", en: "a racing driver on a bus for the first time"}}
+- {id: boat-0142, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy vadőr, aki a mókusokat is névről ismeri", en: "a gamekeeper who knows every squirrel by name"}}
+- {id: boat-0143, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy időutazó, aki rossz évbe érkezett", en: "a time traveller who landed in the wrong year"}}
+- {id: boat-0144, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy földönkívüli, aki turistaként érkezett és semmit nem ért", en: "a baffled alien here as a tourist"}}
+- {id: boat-0145, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy lovag teljes páncélban", en: "a knight in full armour"}}
+- {id: boat-0146, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kalóz, aki tengeribeteg", en: "a seasick pirate"}}
+- {id: boat-0147, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy vámpír, akinek csak éjszakára van ideje", en: "a vampire who is only free at night"}}
+- {id: boat-0148, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy varázsló, akinek lemerült a varázspálcája", en: "a wizard with a flat wand battery"}}
+- {id: boat-0149, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy szuperhős, akinek csak a parkoláshoz van ereje", en: "a superhero whose only power is finding parking spaces"}}
+- {id: boat-0150, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy robotporszívó öntudattal", en: "a robot vacuum that has become self-aware"}}
+- {id: boat-0151, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy beszélő papagáj, aki tudja mindenki titkát", en: "a talking parrot who knows everyone's secrets"}}
+- {id: boat-0152, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kerti törpe, aki életre kelt", en: "a garden gnome come to life"}}
+- {id: boat-0153, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy nyugdíjas cirkuszi erőművész", en: "a retired circus strongman"}}
+- {id: boat-0154, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy udvari bolond, akinek elfogytak a viccei", en: "a jester who has run out of jokes"}}
+- {id: boat-0155, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy királynő, aki még sosem kötött cipőt", en: "a queen who has never tied her own shoes"}}
+- {id: boat-0156, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy örökké lelkes gyakornok száz ötlettel", en: "an endlessly eager intern bursting with ideas"}}
+- {id: boat-0157, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy főnök, aki most is értekezletet hív össze", en: "a boss who calls a meeting right now"}}
+- {id: boat-0158, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy HR-es, aki előbb névtáblákat oszt", en: "an HR officer who hands out name badges first"}}
+- {id: boat-0159, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy társasházi közös képviselő a házirenddel a hóna alatt", en: "a building manager clutching the house rules"}}
+- {id: boat-0160, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy nyugdíjas, aki mindenhová előbb ér oda a sorban", en: "a pensioner who always gets to the front of the queue"}}
+- {id: boat-0161, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy vőlegény, akit otthon várnak a saját esküvőjére", en: "a groom due at his own wedding"}}
+- {id: boat-0162, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy menyasszony uszályos ruhában", en: "a bride with a very long train"}}
+- {id: boat-0163, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy Mikulás-jelmezes pénztáros nyár közepén", en: "a cashier in a Santa suit in midsummer"}}
+- {id: boat-0164, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kabalaállat-jelmezbe szorult egyetemista", en: "a student stuck inside a mascot costume"}}
+- {id: boat-0165, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy futár egy kihűlő pizzával, amit még ki kell vinnie", en: "a courier with a cooling pizza still to deliver"}}
+- {id: boat-0166, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kempingező, aki az egész konyháját magával hozta", en: "a camper who brought the whole kitchen"}}
+- {id: boat-0167, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy túlélőshow-rajongó, aki mindent a tévéből tud", en: "a survival-show fan who learnt it all from TV"}}
+- {id: boat-0168, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy önkéntes, aki mindig jelentkezik, mielőtt tudná, mire", en: "a volunteer who raises their hand before hearing the task"}}
+- {id: boat-0169, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy pletykafészek, aki nélkül senki nem tudna semmit", en: "a gossip without whom nobody would know anything"}}
+- {id: boat-0170, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy békebíró, aki minden vitát kő-papír-ollóval dönt el", en: "a peacemaker who settles everything with rock paper scissors"}}
+- {id: boat-0171, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy alvajáró biztonsági őr", en: "a sleepwalking security guard"}}
+- {id: boat-0172, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy horkoló jógaoktató", en: "a snoring yoga teacher"}}
+- {id: boat-0173, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy két lábon járó katasztrófa, aki eddig mindent túlélt", en: "a walking disaster who has somehow survived everything"}}
+- {id: boat-0174, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy örök késő, aki még erről a bajról is lemaradt volna", en: "someone so late they nearly missed the disaster"}}
+- {id: boat-0175, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy rendmániás, aki szín szerint rendezi a mentőmellényeket", en: "a neat freak who sorts the life jackets by colour"}}
+- {id: boat-0176, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy telefontöltővel felszerelt, de telefon nélküli utas", en: "a passenger with a charger but no phone"}}
+- {id: boat-0177, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy szájharmonikás, aki csak egy dalt tud", en: "a harmonica player who knows one tune"}}
+- {id: boat-0178, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kutyakozmetikus hét kölcsönkutyával", en: "a dog groomer with seven borrowed dogs"}}
+- {id: boat-0179, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy horoszkópíró, aki szerint ma mindenki maradjon otthon", en: "a horoscope writer who advised everyone to stay in"}}
+- {id: boat-0180, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy balettművész, aki mindent lábujjhegyen csinál", en: "a ballet dancer who does everything on tiptoe"}}
+- {id: boat-0181, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy sumér nyelvet beszélő professzor, más nyelven nem hajlandó", en: "a professor who will only speak Sumerian"}}
+- {id: boat-0182, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy lovasoktató ló nélkül", en: "a riding instructor without a horse"}}
+- {id: boat-0183, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy villanyszerelő, aki fél a sötétben", en: "an electrician who is scared of the dark"}}
+- {id: boat-0184, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy asztalos, aki bármiből tutajt ácsol, csak kell hozzá egy hét", en: "a joiner who can build a raft in just one week"}}
+- {id: boat-0185, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy statisztikus, aki pontosan kiszámolta, ki fog megmaradni", en: "a statistician who has worked out who will make it"}}
+- {id: boat-0186, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy anyakönyvvezető, aki a helyszínen összead bárkit", en: "a registrar who will marry anyone on the spot"}}
+- {id: boat-0187, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy árverésvezető, aki az utolsó helyet is licitre bocsátja", en: "an auctioneer who puts the last seat up for bidding"}}
+- {id: boat-0188, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy szinkronszínész, aki sirályhangon hívja a segítséget", en: "a voice actor who calls for help as a seagull"}}
+- {id: boat-0189, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kötőklub elnöke két gombolyag fonallal", en: "the head of a knitting club with two balls of yarn"}}
+- {id: boat-0190, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy éjjeliőr, aki életében először van ébren nappal", en: "a night watchman awake in daylight for the first time"}}
+- {id: boat-0191, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy nyelvtannáci, aki a segélyüzenet helyesírását javítja", en: "a grammar stickler correcting the SOS message"}}
+- {id: boat-0192, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy csapatkapitány, aki még egy meccset sem nyert", en: "a team captain who has never won a match"}}
+- {id: boat-0193, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy gyümölcsárus egyetlen, túlérett banánnal", en: "a fruit seller with one very ripe banana"}}
+- {id: boat-0194, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy óvatos biztosítási ügynök, aki most köt szerződést", en: "an insurance agent selling policies right now"}}
+- {id: boat-0195, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy magánnyomozó, aki a saját kulcsát keresi", en: "a private detective looking for their own keys"}}
+- {id: boat-0196, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy lemezlovas, akinek csak gyászindulója maradt", en: "a DJ with nothing left but funeral marches"}}
+- {id: boat-0197, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kéményseprő, akiről mindenki azt hiszi, hogy szerencsét hoz", en: "a chimney sweep everyone believes is lucky"}}
+- {id: boat-0198, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy bolti eladó, aki mindenre azt mondja: megnézem a raktárban", en: "a shop assistant who will check in the back"}}
+- {id: boat-0199, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy nyugdíjas postagalamb-tenyésztő egyetlen galambbal", en: "a pigeon fancier with one last pigeon"}}
+- {id: boat-0200, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy iskolaigazgató, aki sorba állítja a túlélőket", en: "a head teacher who lines the survivors up"}}
+- {id: boat-0201, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy reptéri bemondó, akit soha senki nem ért", en: "an airport announcer nobody can understand"}}
+- {id: boat-0202, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy autodidakta orvos, aki minden sorozatot látott", en: "a self-taught medic who has seen every hospital drama"}}
+- {id: boat-0203, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy kertész, aki bárhol paradicsomot termeszt, két hónap alatt", en: "a grower who can raise tomatoes anywhere in two months"}}
+- {id: boat-0204, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy jelmezes városi futó, aki senkit nem hagy lemaradni", en: "a fun runner in a chicken suit who leaves nobody behind"}}
+- {id: boat-0205, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy lovagias úriember, aki mindenkinek átadja a helyét, csak sokáig mondja", en: "a gentleman who gives up his seat after a very long speech"}}
+- {id: boat-0206, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy wellnessguru, aki szerint elég mélyeket lélegezni", en: "a wellness guru who thinks deep breathing will fix it"}}
+- {id: boat-0207, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy múzeumi teremőr, aki semmit nem enged megérinteni", en: "a museum attendant who lets nobody touch anything"}}
+- {id: boat-0208, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy rokon, aki mindig kölcsönkér, és sosem adja vissza", en: "a relative who borrows and never gives back"}}
+- {id: boat-0209, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy adóellenőr, aki most kéri a nyugtákat", en: "a tax inspector asking for receipts right now"}}
+- {id: boat-0210, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy tengerész, aki minden csomót ismer, de oldani egyet sem tud", en: "a sailor who can tie any knot but untie none"}}
+- {id: boat-0211, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy műkedvelő bűnügyi szakértő, aki már gyanúsítottat keres", en: "an amateur detective already looking for a suspect"}}
+- {id: boat-0212, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy vasalómester, aki gyűrött ruhában nem hajlandó megmenekülni", en: "a presser who refuses to be rescued in a creased shirt"}}
+- {id: boat-0213, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy boltvezető, aki most hirdet végkiárusítást", en: "a shop manager launching a closing-down sale"}}
+- {id: boat-0214, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy falusi polgármester, aki előbb ünnepi beszédet mondana", en: "a village mayor who wants to make a speech first"}}
+- {id: boat-0215, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy logisztikus, aki mindenkit súly szerint ültetne le", en: "a logistics planner who wants a seating chart first"}}
+- {id: boat-0216, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy borravalóra váró hordár öt üres bőrönddel", en: "a porter with five empty suitcases expecting a tip"}}
+- {id: boat-0217, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy krimiíró, aki jegyzetel, ahelyett hogy segítene", en: "a crime writer taking notes instead of helping"}}
+- {id: boat-0218, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy fűszerkereskedő, akinél csak egy zsák bors van", en: "a spice trader carrying nothing but a sack of pepper"}}
+- {id: boat-0219, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy harangozó, akinek a hangja három faluval arrébb is hallatszik", en: "a bell ringer you can hear three villages away"}}
+- {id: boat-0220, spice: 0, intimacy: 0, tags: [role], text: {hu: "egy díszpolgár, aki szerint neki alanyi jogon jár az első hely", en: "an honorary citizen who says the first place is theirs by right"}}

@@ -1,39 +1,241 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: bluff-0001, spice: 0, intimacy: 0, text: {hu: "Hány szíve van a polipnak?|három", en: "How many hearts does an octopus have?|three"}}
-- {id: bluff-0002, spice: 0, intimacy: 0, text: {hu: "Melyik gyümölcs magjai vannak kívül?|eper", en: "Which fruit wears its seeds on the outside?|strawberry"}}
-- {id: bluff-0003, spice: 0, intimacy: 0, text: {hu: "Mi Ausztrália fővárosa?|Canberra", en: "What is the capital of Australia?|Canberra"}}
-- {id: bluff-0004, spice: 0, intimacy: 0, text: {hu: "Melyik állat ürüléke kocka alakú?|vombat", en: "Which animal has cube-shaped droppings?|wombat"}}
-- {id: bluff-0005, spice: 0, intimacy: 0, text: {hu: "Hány csontja van egy felnőtt embernek?|206", en: "How many bones does an adult human have?|206"}}
-- {id: bluff-0006, spice: 0, intimacy: 0, text: {hu: "Melyik bolygón hosszabb egy nap, mint egy év?|Vénusz", en: "On which planet is a day longer than a year?|Venus"}}
-- {id: bluff-0007, spice: 0, intimacy: 0, text: {hu: "Milyen színű a jegesmedve bőre?|fekete", en: "What colour is a polar bear's skin?|black"}}
-- {id: bluff-0008, spice: 0, intimacy: 0, text: {hu: "Ki festette a Mona Lisát?|Leonardo da Vinci", en: "Who painted the Mona Lisa?|Leonardo da Vinci"}}
-- {id: bluff-0009, spice: 0, intimacy: 0, text: {hu: "Ki találta fel a modern golyóstollat?|Bíró László", en: "Who invented the modern ballpoint pen?|László Bíró"}}
-- {id: bluff-0010, spice: 0, intimacy: 0, text: {hu: "Melyik országban van a legtöbb piramis?|Szudán", en: "Which country has the most pyramids?|Sudan"}}
-- {id: bluff-0011, spice: 0, intimacy: 0, text: {hu: "Mi a Föld legnagyobb sivataga?|Antarktisz", en: "What is the largest desert on Earth?|Antarctica"}}
-- {id: bluff-0012, spice: 0, intimacy: 0, text: {hu: "Hány évig tartott a százéves háború?|116", en: "How many years did the Hundred Years' War last?|116"}}
-- {id: bluff-0013, spice: 0, intimacy: 0, text: {hu: "Melyik emlős tud valóban repülni?|denevér", en: "Which mammal can truly fly?|bat"}}
-- {id: bluff-0014, spice: 0, intimacy: 0, text: {hu: "Mi a leghosszabb csont az emberi testben?|combcsont", en: "What is the longest bone in the human body?|femur"}}
-- {id: bluff-0015, spice: 0, intimacy: 0, text: {hu: "Hány billentyűje van egy zongorának?|88", en: "How many keys does a piano have?|88"}}
-- {id: bluff-0016, spice: 0, intimacy: 0, text: {hu: "Melyik évben járt először ember a Holdon?|1969", en: "In which year did people first walk on the Moon?|1969"}}
-- {id: bluff-0017, spice: 0, intimacy: 0, text: {hu: "Hány gyomorrekesze van a tehénnek?|4", en: "How many stomach compartments does a cow have?|4"}}
-- {id: bluff-0018, spice: 0, intimacy: 0, text: {hu: "Milyen színű a flamingó tojása?|fehér", en: "What colour is a flamingo's egg?|white"}}
-- {id: bluff-0019, spice: 0, intimacy: 0, text: {hu: "Mi a neve az i betű fölötti pontnak angolul?|tittle", en: "What is the dot over the letter i called?|tittle"}}
-- {id: bluff-0020, spice: 0, intimacy: 0, text: {hu: "Melyik állat alszik fél aggyal, fél szemmel nyitva?|delfin", en: "Which animal sleeps with half its brain and one eye open?|dolphin"}}
-- {id: bluff-0021, spice: 0, intimacy: 0, text: {hu: "Hány lába van egy rovarnak?|6", en: "How many legs does an insect have?|6"}}
-- {id: bluff-0022, spice: 0, intimacy: 0, text: {hu: "Mi a neve a flamingók csoportjának angolul?|flamboyance", en: "What is a group of flamingos called?|a flamboyance"}}
-- {id: bluff-0023, spice: 0, intimacy: 0, text: {hu: "Melyik zöldségből készült az első halloweeni töklámpás?|fehérrépa", en: "Which vegetable was used for the first Halloween lanterns?|turnip"}}
-- {id: bluff-0024, spice: 0, intimacy: 0, text: {hu: "Melyik országban találták fel a papírt?|Kína", en: "In which country was paper invented?|China"}}
-- {id: bluff-0025, spice: 0, intimacy: 0, text: {hu: "Mennyi ideig tart, amíg a Nap fénye a Földre ér, percben?|8", en: "How many minutes does sunlight take to reach the Earth?|8"}}
-- {id: bluff-0026, spice: 0, intimacy: 0, text: {hu: "Melyik nyolckarú állatnak kék a vére?|polip", en: "Which animal has blue blood and eight arms?|octopus"}}
-- {id: bluff-0027, spice: 0, intimacy: 0, text: {hu: "Hány lyuk van egy hagyományos golfpályán?|18", en: "How many holes does a full golf course have?|18"}}
-- {id: bluff-0028, spice: 0, intimacy: 0, text: {hu: "Melyik bolygó forog szinte az oldalára dőlve?|Uránusz", en: "Which planet spins almost on its side?|Uranus"}}
-- {id: bluff-0029, spice: 0, intimacy: 0, text: {hu: "Mi a neve a félelemnek a pókoktól?|arachnofóbia", en: "What is the fear of spiders called?|arachnophobia"}}
-- {id: bluff-0030, spice: 0, intimacy: 0, text: {hu: "Ki alkotta meg a Rubik-kockát?|Rubik Ernő", en: "Who invented the Rubik's Cube?|Ernő Rubik"}}
-- {id: bluff-0031, spice: 0, intimacy: 0, text: {hu: "Melyik magyar fedezte fel, hogy a paprika C-vitaminban gazdag?|Szent-Györgyi Albert", en: "Which Hungarian found that paprika is rich in vitamin C?|Albert Szent-Györgyi"}}
-- {id: bluff-0032, spice: 0, intimacy: 0, text: {hu: "Hány nyakcsigolyája van a zsiráfnak?|7", en: "How many neck vertebrae does a giraffe have?|7"}}
-- {id: bluff-0033, spice: 0, intimacy: 0, text: {hu: "Melyik tojásrakó emlős hímjének mérges sarkantyúja van?|kacsacsőrű emlős", en: "Which egg-laying mammal has venomous spurs on the male?|platypus"}}
-- {id: bluff-0034, spice: 0, intimacy: 0, text: {hu: "Hány gyűrű van az olimpiai zászlón?|5", en: "How many rings are on the Olympic flag?|5"}}
-- {id: bluff-0035, spice: 0, intimacy: 0, text: {hu: "Melyik városban áll a ferde torony?|Pisa", en: "In which city is the Leaning Tower?|Pisa"}}
-- {id: bluff-0036, spice: 0, intimacy: 0, text: {hu: "Hány éves kora körül hullik ki az első tejfoga egy gyereknek?|6", en: "At about what age does a child lose the first milk tooth?|6"}}
-- {id: bluff-0037, spice: 0, intimacy: 0, text: {hu: "Melyik fűszer a világ egyik legdrágábbja, virág bibéjéből nyerik?|sáfrány", en: "Which costly spice comes from the threads of a flower?|saffron"}}
-- {id: bluff-0038, spice: 0, intimacy: 0, text: {hu: "Mi a neve a fiatal kenguru angolul becézve?|joey", en: "What is a baby kangaroo called?|a joey"}}
+- {id: bluff-0001, spice: 0, intimacy: 0, text: {hu: "Hogy hívják angolul a flamingók csapatát?|Flamboyance", en: "What is a group of flamingos called in English?|A flamboyance"}}
+- {id: bluff-0002, spice: 0, intimacy: 0, text: {hu: "Milyen szóval jelölik angolul a baglyok csapatát?|Parliament", en: "What is the English word for a group of owls?|A parliament"}}
+- {id: bluff-0003, spice: 0, intimacy: 0, text: {hu: "Mivel kedveskedik udvarláskor a hím szamárpingvin a párjának?|Egy kaviccsal", en: "What does a male gentoo penguin offer a mate when courting?|A pebble"}}
+- {id: bluff-0004, spice: 0, intimacy: 0, text: {hu: "Mivel fókuszálja a fényt a fésűkagyló szeme lencse helyett?|Apró tükrökkel", en: "What does a scallop's eye use to focus light instead of a lens?|Tiny mirrors"}}
+- {id: bluff-0005, spice: 0, intimacy: 0, text: {hu: "Milyen színű a zsiráf nyelve?|Kékesfekete", en: "What colour is a giraffe's tongue?|Bluish black"}}
+- {id: bluff-0006, spice: 0, intimacy: 0, text: {hu: "Melyik állatnak a legnagyobb ismert szeme?|Kolosszális kalmár", en: "Which animal has the largest known eyes?|Colossal squid"}}
+- {id: bluff-0007, spice: 0, intimacy: 0, text: {hu: "Milyen színben dereng a kacsacsőrű emlős bundája UV-fényben?|Kékeszöld", en: "What colour does platypus fur glow under UV light?|Blue-green"}}
+- {id: bluff-0008, spice: 0, intimacy: 0, text: {hu: "Melyik erszényes ujjlenyomata hasonlít megtévesztően az emberére?|Koala", en: "Which marsupial has fingerprints strikingly like ours?|Koala"}}
+- {id: bluff-0009, spice: 0, intimacy: 0, text: {hu: "Melyik madár tojása hatalmas a testméretéhez képest?|Kivi", en: "Which bird lays an enormous egg for its body size?|Kiwi"}}
+- {id: bluff-0010, spice: 0, intimacy: 0, text: {hu: "Ki fejezte be Magellán halála után az első Föld körüli hajóutat?|Elcano", en: "Who completed the first voyage round the world after Magellan died?|Elcano"}}
+- {id: bluff-0011, spice: 0, intimacy: 0, text: {hu: "Melyik tojásrakó emlős hímjének van mérges sarkantyúja?|Kacsacsőrű emlős", en: "Which egg-laying mammal has venomous spurs on the males?|Platypus"}}
+- {id: bluff-0012, spice: 0, intimacy: 0, text: {hu: "Milyen alakú a kecske pupillája?|Téglalap", en: "What shape is a goat's pupil?|Rectangle"}}
+- {id: bluff-0013, spice: 0, intimacy: 0, text: {hu: "Hol van a tücsök hallószerve?|A mellső lábán", en: "Where are a cricket's ears?|On its front legs"}}
+- {id: bluff-0014, spice: 0, intimacy: 0, text: {hu: "Melyik cápa élhet a becslések szerint több száz évig is?|Grönlandi cápa", en: "Which shark is estimated to live for several hundred years?|Greenland shark"}}
+- {id: bluff-0015, spice: 0, intimacy: 0, text: {hu: "Mibe csavarják magukat a tengeri vidrák alvás közben?|Hínárba", en: "What do sea otters wrap themselves in to sleep?|Kelp"}}
+- {id: bluff-0016, spice: 0, intimacy: 0, text: {hu: "Melyik tengeri madárról igazolták, hogy repülés közben alszik?|Fregattmadár", en: "Which seabird has been shown to sleep in flight?|Frigatebird"}}
+- {id: bluff-0017, spice: 0, intimacy: 0, text: {hu: "Hány gyomra van a kacsacsőrű emlősnek?|Egy sem", en: "How many stomachs does a platypus have?|None"}}
+- {id: bluff-0018, spice: 0, intimacy: 0, text: {hu: "Melyik új-zélandi hüllőnek van harmadik szeme?|Hidasgyík", en: "Which New Zealand reptile has a third eye?|Tuatara"}}
+- {id: bluff-0019, spice: 0, intimacy: 0, text: {hu: "Milyen állat az axolotl?|Szalamandra", en: "What kind of animal is an axolotl?|Salamander"}}
+- {id: bluff-0020, spice: 0, intimacy: 0, text: {hu: "Melyik hal lövi le vízsugárral a rovarokat?|Lövőhal", en: "Which fish shoots insects down with a jet of water?|Archerfish"}}
+- {id: bluff-0021, spice: 0, intimacy: 0, text: {hu: "Melyik emlőst borítják átfedő szarupikkelyek?|Tobzoska", en: "Which mammal is covered in overlapping scales?|Pangolin"}}
+- {id: bluff-0022, spice: 0, intimacy: 0, text: {hu: "Hány lábujja van a strucc egyik lábának?|2", en: "How many toes does an ostrich have on each foot?|2"}}
+- {id: bluff-0023, spice: 0, intimacy: 0, text: {hu: "Melyik bolygón emelkedik a Maxwell Montes hegység?|Vénusz", en: "On which planet do the Maxwell Montes rise?|Venus"}}
+- {id: bluff-0024, spice: 0, intimacy: 0, text: {hu: "Melyik rágcsáló bírja akár egész életében ivás nélkül?|Kengurupatkány", en: "Which rodent can live its whole life without drinking?|Kangaroo rat"}}
+- {id: bluff-0025, spice: 0, intimacy: 0, text: {hu: "Melyik testrészében vannak a homár rágófogai?|A gyomrában", en: "Where are a lobster's grinding teeth?|In its stomach"}}
+- {id: bluff-0026, spice: 0, intimacy: 0, text: {hu: "Melyik madarak ellen indított katonai akciót Ausztrália 1932-ben?|Emuk", en: "Which birds did Australia send the army against in 1932?|Emus"}}
+- {id: bluff-0027, spice: 0, intimacy: 0, text: {hu: "Melyik ország ellen vívták a történelem legrövidebbnek tartott háborúját?|Zanzibár", en: "Which state fought in what is considered the shortest war in history?|Zanzibar"}}
+- {id: bluff-0028, spice: 0, intimacy: 0, text: {hu: "Melyik évben bénította meg Londont a „nagy bűz”?|1858", en: "In which year did the Great Stink hit London?|1858"}}
+- {id: bluff-0029, spice: 0, intimacy: 0, text: {hu: "Hány évig tartott valójában a százéves háború?|116", en: "How many years did the Hundred Years' War actually last?|116"}}
+- {id: bluff-0030, spice: 0, intimacy: 0, text: {hu: "Melyik évben nyílt meg a londoni metró?|1863", en: "In which year did the London Underground open?|1863"}}
+- {id: bluff-0031, spice: 0, intimacy: 0, text: {hu: "Hány hónapig vemhes az afrikai elefánt, körülbelül?|22", en: "Roughly how many months is an African elephant pregnant?|22"}}
+- {id: bluff-0032, spice: 0, intimacy: 0, text: {hu: "Hány millió dollárt fizetett az USA Alaszkáért?|7,2", en: "How many million dollars did the USA pay for Alaska?|7.2"}}
+- {id: bluff-0033, spice: 0, intimacy: 0, text: {hu: "Melyik madár nyelve nyúlhat körbe egészen a koponyája köré?|A harkályé", en: "Which bird's tongue can wrap around the back of its skull?|The woodpecker"}}
+- {id: bluff-0034, spice: 0, intimacy: 0, text: {hu: "Melyik mai romániai város utcáin gyúlt ki 1884-ben Európa egyik első villamos közvilágítása?|Temesvár", en: "Which city in today's Romania had one of Europe's first electric street lighting systems in 1884?|Timisoara"}}
+- {id: bluff-0035, spice: 0, intimacy: 0, text: {hu: "Melyik Európa legrégebbi ma is fennálló köztársasága?|San Marino", en: "What is Europe's oldest surviving republic?|San Marino"}}
+- {id: bluff-0036, spice: 0, intimacy: 0, text: {hu: "Melyik mélytengeri hal fejteteje átlátszó?|Hordószemű hal", en: "Which deep-sea fish has a see-through top to its head?|Barreleye"}}
+- {id: bluff-0037, spice: 0, intimacy: 0, text: {hu: "Melyik évben küldték el az első e-mailt?|1971", en: "In which year was the first email sent?|1971"}}
+- {id: bluff-0038, spice: 0, intimacy: 0, text: {hu: "Melyik ország zászlaja a legrégebben folyamatosan használt?|Dánia", en: "Which country has the oldest flag in continuous use?|Denmark"}}
+- {id: bluff-0039, spice: 0, intimacy: 0, text: {hu: "Milyen néven ismerik a két szemöldök közötti sima területet?|Glabella", en: "What is the smooth spot between the eyebrows called?|Glabella"}}
+- {id: bluff-0040, spice: 0, intimacy: 0, text: {hu: "Minek nevezik a két orrlyuk közötti bőrhidat?|Columella", en: "What is the strip of skin between the nostrils called?|Columella"}}
+- {id: bluff-0041, spice: 0, intimacy: 0, text: {hu: "Melyik városban nyílt meg az első McDonald's?|San Bernardino", en: "In which city did the first McDonald's open?|San Bernardino"}}
+- {id: bluff-0042, spice: 0, intimacy: 0, text: {hu: "Hány év telt el a kölni dóm építésének kezdete és befejezése között?|632", en: "How many years passed between the start and completion of Cologne Cathedral?|632"}}
+- {id: bluff-0043, spice: 0, intimacy: 0, text: {hu: "Hogy hívják angolul, különc szóval a kettőskereszt jelét?|Octothorpe", en: "What is the fancy English name for the hash sign?|Octothorpe"}}
+- {id: bluff-0044, spice: 0, intimacy: 0, text: {hu: "Melyik évben süllyedt el első útján a Vasa hadihajó?|1628", en: "In which year did the warship Vasa sink on her maiden voyage?|1628"}}
+- {id: bluff-0045, spice: 0, intimacy: 0, text: {hu: "Hogy hívják angolul az i betű pöttyét?|Tittle", en: "What is the dot over the letter i called?|A tittle"}}
+- {id: bluff-0046, spice: 0, intimacy: 0, text: {hu: "Hogy hívják a pezsgő dugóját leszorító drótkosarat?|Muselet", en: "What is the wire cage holding a champagne cork called?|A muselet"}}
+- {id: bluff-0047, spice: 0, intimacy: 0, text: {hu: "Mire szánták eredetileg a Listerine szájvizet?|Sebfertőtlenítésre", en: "What was Listerine originally meant for?|Surgical antiseptic"}}
+- {id: bluff-0048, spice: 0, intimacy: 0, text: {hu: "Milyen élelmiszerrel kereskedett a Samsung az első években?|Szárított hallal", en: "Which food did Samsung trade in its early years?|Dried fish"}}
+- {id: bluff-0049, spice: 0, intimacy: 0, text: {hu: "Melyik tengeri állat kék vérét használják gyógyszerek tesztelésére?|Patkórák", en: "Whose blue blood is used to test medicines?|Horseshoe crab"}}
+- {id: bluff-0050, spice: 0, intimacy: 0, text: {hu: "Milyen konyhai eszközt gyártott a Peugeot jóval az autók előtt?|Kávédarálót", en: "Which kitchen tool did Peugeot make long before cars?|Coffee mills"}}
+- {id: bluff-0051, spice: 0, intimacy: 0, text: {hu: "Mit árult házalva az Avon alapítója, mielőtt kozmetikára váltott?|Könyveket", en: "What did the founder of Avon sell door to door before cosmetics?|Books"}}
+- {id: bluff-0052, spice: 0, intimacy: 0, text: {hu: "Mit árult a Tiffany, mielőtt ékszerekről lett híres?|Írószert", en: "What did Tiffany sell before it became famous for jewellery?|Stationery"}}
+- {id: bluff-0053, spice: 0, intimacy: 0, text: {hu: "Melyik madárcsalád hímjei építenek színes tárgyakkal díszített kunyhót a párzási időszakban?|Lugasépítők", en: "Which bird family's males build a hut decorated with colourful objects to attract a mate?|Bowerbirds"}}
+- {id: bluff-0054, spice: 0, intimacy: 0, text: {hu: "Melyik elem neve jelent görögül napot?|Hélium", en: "Which element's name comes from the Greek word for sun?|Helium"}}
+- {id: bluff-0055, spice: 0, intimacy: 0, text: {hu: "Hány foknál mutat ugyanannyit a Celsius és a Fahrenheit?|-40", en: "At what temperature do Celsius and Fahrenheit read the same?|-40"}}
+- {id: bluff-0056, spice: 0, intimacy: 0, text: {hu: "Minek az ajándékaként adta eleinte a rágógumit Wrigley?|Sütőporhoz", en: "Wrigley first gave away chewing gum free with what?|Baking powder"}}
+- {id: bluff-0057, spice: 0, intimacy: 0, text: {hu: "Mire szánták eredetileg a Kleenex papírkendőt?|Sminklemosásra", en: "What were Kleenex tissues first sold for?|Removing make-up"}}
+- {id: bluff-0058, spice: 0, intimacy: 0, text: {hu: "Melyik fém olvad meg az ember tenyerében?|Gallium", en: "Which metal melts in the palm of your hand?|Gallium"}}
+- {id: bluff-0059, spice: 0, intimacy: 0, text: {hu: "Melyik elemet nevezték el egy skandináv viharistenről?|Tórium", en: "Which element is named after a Norse thunder god?|Thorium"}}
+- {id: bluff-0060, spice: 0, intimacy: 0, text: {hu: "Min dolgozott a mérnök, amikor rátalált a Slinky rugóra?|Hajóműszer-tartón", en: "What was the engineer working on when he found the Slinky?|Ship instrument springs"}}
+- {id: bluff-0061, spice: 0, intimacy: 0, text: {hu: "Hány éves volt a fiú, aki feltalálta a jégnyalókát?|11", en: "How old was the boy who invented the ice lolly?|11"}}
+- {id: bluff-0062, spice: 0, intimacy: 0, text: {hu: "Mi volt a Google keresőjének eredeti neve?|BackRub", en: "What was the original name of the Google search engine?|BackRub"}}
+- {id: bluff-0063, spice: 0, intimacy: 0, text: {hu: "Melyik tengeri emlős alszik úgy, hogy agyának egyszerre csak az egyik fele pihen?|Delfin", en: "Which marine mammal sleeps with only one half of its brain resting at a time?|Dolphin"}}
+- {id: bluff-0064, spice: 0, intimacy: 0, text: {hu: "Melyik erszényes ürüléke kocka alakú?|Vombat", en: "Which marsupial produces cube-shaped droppings?|Wombat"}}
+- {id: bluff-0065, spice: 0, intimacy: 0, text: {hu: "Milyen tárgyat adtak el az eBay legelső aukcióján?|Törött lézermutatót", en: "What was sold in eBay's very first auction?|A broken laser pointer"}}
+- {id: bluff-0066, spice: 0, intimacy: 0, text: {hu: "Melyik hal hímje rajzol a tengerfenéken homokba kör alakú mintázatot a párválasztáshoz?|Gömbhal", en: "Which fish's male draws a circular pattern in the seabed sand to attract a mate?|Pufferfish"}}
+- {id: bluff-0067, spice: 0, intimacy: 0, text: {hu: "Melyik rovar érzékeli a közeledő légmozgást a potroha végén lévő szőrökkel?|Csótány", en: "Which insect senses approaching air movement with hairs at the tip of its abdomen?|Cockroach"}}
+- {id: bluff-0068, spice: 0, intimacy: 0, text: {hu: "Hogy hívják a focilabda alakú, 60 szénatomos molekulát?|Fullerén", en: "What is the football-shaped molecule of 60 carbon atoms called?|Fullerene"}}
+- {id: bluff-0069, spice: 0, intimacy: 0, text: {hu: "Mit mutatott a világ első webkamerája?|Egy kávéfőzőt", en: "What did the world's first webcam show?|A coffee pot"}}
+- {id: bluff-0070, spice: 0, intimacy: 0, text: {hu: "Hol vették fel a legelső YouTube-videót?|Egy állatkertben", en: "Where was the very first YouTube video filmed?|At a zoo"}}
+- {id: bluff-0071, spice: 0, intimacy: 0, text: {hu: "Mi a neve a szerecsendió magköpenyéből készült fűszernek?|Mácisz", en: "What is the spice made from the covering of the nutmeg seed?|Mace"}}
+- {id: bluff-0072, spice: 0, intimacy: 0, text: {hu: "Hány bitcoint fizettek az első híres pizzarendelésért?|10000", en: "How many bitcoins paid for the first famous pizza order?|10,000"}}
+- {id: bluff-0073, spice: 0, intimacy: 0, text: {hu: "Mire vetett ki adót Nagy Péter orosz cár?|A szakállra", en: "What did Peter the Great of Russia put a tax on?|Beards"}}
+- {id: bluff-0074, spice: 0, intimacy: 0, text: {hu: "Milyen gyümölcsből készül a klasszikus angol marmalade?|Keserűnarancs", en: "Which fruit goes into classic English marmalade?|Seville orange"}}
+- {id: bluff-0075, spice: 0, intimacy: 0, text: {hu: "Mik után kellett adózni Angliában 1696-tól, ami miatt befalazták őket?|Ablakok", en: "What was taxed in England from 1696, so people bricked them up?|Windows"}}
+- {id: bluff-0076, spice: 0, intimacy: 0, text: {hu: "Melyik ókori város romjai között találták meg Assur-bán-apli agyagtábla-könyvtárát?|Ninive", en: "In the ruins of which ancient city was Ashurbanipal's clay-tablet library found?|Nineveh"}}
+- {id: bluff-0077, spice: 0, intimacy: 0, text: {hu: "Mit hagyott a Holdon Charles Duke űrhajós?|Egy családi fotót", en: "What did astronaut Charles Duke leave on the Moon?|A family photo"}}
+- {id: bluff-0078, spice: 0, intimacy: 0, text: {hu: "Mire emlékeztette a holdpor szaga az Apollo űrhajósait?|Puskaporra", en: "What did moon dust smell like to the Apollo astronauts?|Gunpowder"}}
+- {id: bluff-0079, spice: 0, intimacy: 0, text: {hu: "Melyik gyümölcs ízét adja egy vegyület, amit a Tejút közepén találtak?|Málna", en: "A compound found at the Milky Way's centre gives which fruit its flavour?|Raspberry"}}
+- {id: bluff-0080, spice: 0, intimacy: 0, text: {hu: "Milyen színű a naplemente a Marson?|Kék", en: "What colour is a sunset on Mars?|Blue"}}
+- {id: bluff-0081, spice: 0, intimacy: 0, text: {hu: "Melyik a legnagyobb ország, amelynek nincs egyetlen állandó folyója sem?|Szaúd-Arábia", en: "Which is the largest country without a single permanent river?|Saudi Arabia"}}
+- {id: bluff-0082, spice: 0, intimacy: 0, text: {hu: "Melyik ország zászlaján látható egy AK–47-es gépkarabély?|Mozambik", en: "Which country's flag shows an AK-47 rifle?|Mozambique"}}
+- {id: bluff-0083, spice: 0, intimacy: 0, text: {hu: "Mivel törölték a ceruzavonást, mielőtt a radír elterjedt?|Kenyérbéllel", en: "What erased pencil marks before rubbers caught on?|Bread"}}
+- {id: bluff-0084, spice: 0, intimacy: 0, text: {hu: "Melyik országnak van a legtöbb szigete?|Svédország", en: "Which country has the most islands?|Sweden"}}
+- {id: bluff-0085, spice: 0, intimacy: 0, text: {hu: "Melyik országban tilos egyetlen tengerimalacot magában tartani?|Svájc", en: "In which country is it illegal to keep a single guinea pig?|Switzerland"}}
+- {id: bluff-0086, spice: 0, intimacy: 0, text: {hu: "Az emuk közül melyik szülő ül hetekig a tojásokon?|A hím", en: "Which emu parent sits on the eggs for weeks?|The male"}}
+- {id: bluff-0087, spice: 0, intimacy: 0, text: {hu: "Melyik ország nemzeti állata az egyszarvú?|Skócia", en: "Which country's national animal is the unicorn?|Scotland"}}
+- {id: bluff-0088, spice: 0, intimacy: 0, text: {hu: "Mi volt a foglalkozása a vattacukorgép egyik feltalálójának?|Fogorvos", en: "What was the job of one inventor of the candyfloss machine?|Dentist"}}
+- {id: bluff-0089, spice: 0, intimacy: 0, text: {hu: "Melyik űrszonda készítette a Földről a Halványkék pont nevű felvételt?|Voyager–1", en: "Which space probe took the Pale Blue Dot photograph of Earth?|Voyager 1"}}
+- {id: bluff-0090, spice: 0, intimacy: 0, text: {hu: "Melyik országban született a Cézár-saláta?|Mexikó", en: "In which country was Caesar salad born?|Mexico"}}
+- {id: bluff-0091, spice: 0, intimacy: 0, text: {hu: "Milyen hal adja a Worcestershire szósz alapízét?|Szardella", en: "Which fish is in Worcestershire sauce?|Anchovy"}}
+- {id: bluff-0092, spice: 0, intimacy: 0, text: {hu: "Melyik háztartási gép feltalálását indította el Josephine Cochrane, mert a cselédek összetörték a porcelánjait?|Mosogatógép", en: "Which household machine did Josephine Cochrane invent after servants kept chipping her china?|Dishwasher"}}
+- {id: bluff-0093, spice: 0, intimacy: 0, text: {hu: "Melyik zöldséget termesztették elsőként az űrben?|Burgonya", en: "Which was the first vegetable grown in space?|Potato"}}
+- {id: bluff-0094, spice: 0, intimacy: 0, text: {hu: "Melyik folyó keresztezi kétszer az Egyenlítőt?|Kongó", en: "Which river crosses the Equator twice?|Congo"}}
+- {id: bluff-0095, spice: 0, intimacy: 0, text: {hu: "Milyen színben világít az érett banán UV-fényben?|Kék", en: "What colour does a ripe banana glow under UV light?|Blue"}}
+- {id: bluff-0096, spice: 0, intimacy: 0, text: {hu: "Hány százaléka levegő egy almának, körülbelül?|25", en: "Roughly what percentage of an apple is air?|25"}}
+- {id: bluff-0097, spice: 0, intimacy: 0, text: {hu: "Melyik országban áll a legtöbb piramis?|Szudán", en: "Which country has the most pyramids?|Sudan"}}
+- {id: bluff-0098, spice: 0, intimacy: 0, text: {hu: "Melyik rovarcsoport lárvái víz alatt hordozható tokot építenek maguknak?|Tegzesek", en: "The larvae of which insect group build portable cases for themselves underwater?|Caddisflies"}}
+- {id: bluff-0099, spice: 0, intimacy: 0, text: {hu: "Melyik festőt hallgatták ki a Mona Lisa ellopása miatt?|Picasso", en: "Which painter was questioned over the theft of the Mona Lisa?|Picasso"}}
+- {id: bluff-0100, spice: 0, intimacy: 0, text: {hu: "Melyik tengeri madár köpi ellenségére büdös gyomorolaját védekezésül?|Északi sirályhojsza", en: "Which seabird spits foul-smelling stomach oil at attackers to defend itself?|Northern fulmar"}}
+- {id: bluff-0101, spice: 0, intimacy: 0, text: {hu: "Melyik tengernek nincsenek szárazföldi partjai?|Sargasso-tenger", en: "Which sea has no land coastline?|Sargasso Sea"}}
+- {id: bluff-0102, spice: 0, intimacy: 0, text: {hu: "Melyik növény gyöktörzséből készül az igazi wasabi?|Japán tormából", en: "From the rhizome of which plant is genuine wasabi made?|Japanese horseradish"}}
+- {id: bluff-0103, spice: 0, intimacy: 0, text: {hu: "Minek hívják a Neptunuszon 1989-ben megfigyelt, a Jupiter Nagy Vörös Foltjához hasonló vihart?|Nagy Sötét Folt", en: "What is the storm seen on Neptune in 1989, similar to Jupiter's Great Red Spot, called?|The Great Dark Spot"}}
+- {id: bluff-0104, spice: 0, intimacy: 0, text: {hu: "Melyik európai ország kétszeresen elzárt a tengertől?|Liechtenstein", en: "Which European country is doubly landlocked?|Liechtenstein"}}
+- {id: bluff-0105, spice: 0, intimacy: 0, text: {hu: "Melyik játék volt a Monopoly elődje?|The Landlord's Game", en: "Which game was the forerunner of Monopoly?|The Landlord's Game"}}
+- {id: bluff-0106, spice: 0, intimacy: 0, text: {hu: "Melyik csillagképben található a Rák-köd?|Bikában", en: "In which constellation is the Crab Nebula?|Taurus"}}
+- {id: bluff-0107, spice: 0, intimacy: 0, text: {hu: "Milyen állat hangfelvételeiből keverték Chewbacca hangját főként?|Medve", en: "Which animal's recordings mainly made up Chewbacca's voice?|Bear"}}
+- {id: bluff-0108, spice: 0, intimacy: 0, text: {hu: "Melyik vízimadár épít a vízszinttel együtt emelkedő-süllyedő úszó fészket?|Búbos vöcsök", en: "Which waterbird builds a floating nest that rises and falls with the water level?|Great crested grebe"}}
+- {id: bluff-0109, spice: 0, intimacy: 0, text: {hu: "Melyik emlős orrán van 22 érzékeny, húsos tapogató?|Csillagorrú vakond", en: "Which mammal has 22 sensitive fleshy tentacles on its nose?|Star-nosed mole"}}
+- {id: bluff-0110, spice: 0, intimacy: 0, text: {hu: "Botanikailag melyik számít bogyónak: az eper vagy a banán?|Banán", en: "Botanically, which is a berry: the strawberry or the banana?|Banana"}}
+- {id: bluff-0111, spice: 0, intimacy: 0, text: {hu: "Mit használtak vérnek a Psycho híres zuhanyjelenetében?|Csokiszirupot", en: "What stood in for blood in the shower scene of Psycho?|Chocolate syrup"}}
+- {id: bluff-0112, spice: 0, intimacy: 0, text: {hu: "Melyik országból származik eredetileg a kivi?|Kína", en: "Which country did the kiwi fruit originally come from?|China"}}
+- {id: bluff-0113, spice: 0, intimacy: 0, text: {hu: "Milyen színű volt sok korai termesztett sárgarépa?|Lila", en: "What colour were many early cultivated carrots?|Purple"}}
+- {id: bluff-0114, spice: 0, intimacy: 0, text: {hu: "Melyik ország fogyasztja fejenként a legtöbb kávét?|Finnország", en: "Which country drinks the most coffee per person?|Finland"}}
+- {id: bluff-0115, spice: 0, intimacy: 0, text: {hu: "Mi a valójában a kapribogyó?|Virágbimbó", en: "What is a caper, really?|A flower bud"}}
+- {id: bluff-0116, spice: 0, intimacy: 0, text: {hu: "Hány százalékban víz egy uborka, körülbelül?|95", en: "Roughly what percentage of a cucumber is water?|95"}}
+- {id: bluff-0117, spice: 0, intimacy: 0, text: {hu: "Melyik tóban van a világ legnagyobb tavi szigete, a Manitoulin?|Huron-tóban", en: "In which lake is Manitoulin, the world's largest lake island?|Lake Huron"}}
+- {id: bluff-0118, spice: 0, intimacy: 0, text: {hu: "Melyik országban találták ki a hawaii pizzát?|Kanada", en: "In which country was Hawaiian pizza invented?|Canada"}}
+- {id: bluff-0119, spice: 0, intimacy: 0, text: {hu: "Melyik országból ered a croissant őse, a kifli alakú péksütemény?|Ausztria", en: "Which country gave us the crescent roll behind the croissant?|Austria"}}
+- {id: bluff-0120, spice: 0, intimacy: 0, text: {hu: "Melyik római császár uralkodása idején temette be a Vezúv Pompejit?|Titus", en: "Under which Roman emperor did Vesuvius bury Pompeii?|Titus"}}
+- {id: bluff-0121, spice: 0, intimacy: 0, text: {hu: "Melyik ország területén van a Danakil-mélyföld legnagyobb része?|Etiópiában", en: "In which country is most of the Danakil Depression?|Ethiopia"}}
+- {id: bluff-0122, spice: 0, intimacy: 0, text: {hu: "Mit szórtak hó gyanánt az Óz, a csodák csodája forgatásán?|Azbesztet", en: "What was used as snow on the set of The Wizard of Oz?|Asbestos"}}
+- {id: bluff-0123, spice: 0, intimacy: 0, text: {hu: "Kinek az arcmásából lett Michael Myers maszkja a Halloween filmben?|Kirk kapitány", en: "Whose face became the Michael Myers mask in Halloween?|Captain Kirk"}}
+- {id: bluff-0124, spice: 0, intimacy: 0, text: {hu: "Milyen rovarból készül a kármin nevű piros ételfesték?|Pajzstetű", en: "Which insect gives us the red food colouring carmine?|Scale insect"}}
+- {id: bluff-0125, spice: 0, intimacy: 0, text: {hu: "Melyik italt hívták eredetileg „Brad's Drink”-nek?|Pepsi", en: "Which drink was first called Brad's Drink?|Pepsi"}}
+- {id: bluff-0126, spice: 0, intimacy: 0, text: {hu: "Mi volt a ketchup ázsiai elődjének fő alapanyaga?|Hal", en: "What was the main ingredient of ketchup's Asian ancestor?|Fish"}}
+- {id: bluff-0127, spice: 0, intimacy: 0, text: {hu: "Melyik olasz régióban született a Nutella?|Piemont", en: "In which Italian region was Nutella born?|Piedmont"}}
+- {id: bluff-0128, spice: 0, intimacy: 0, text: {hu: "Melyik növény csészelevelei adják a hibiszkuszteát?|Rozella", en: "Whose calyces does hibiscus tea come from?|Roselle"}}
+- {id: bluff-0129, spice: 0, intimacy: 0, text: {hu: "Milyen penészgombával erjesztik a misót?|Koji", en: "Which mould is used to ferment miso?|Koji"}}
+- {id: bluff-0130, spice: 0, intimacy: 0, text: {hu: "Melyik sportról kapta a Tetris a nevének második felét?|Tenisz", en: "Which sport gave Tetris the second half of its name?|Tennis"}}
+- {id: bluff-0131, spice: 0, intimacy: 0, text: {hu: "Melyik a zsiráf legközelebbi ma élő rokona?|Okapi", en: "What is the giraffe's closest living relative?|Okapi"}}
+- {id: bluff-0132, spice: 0, intimacy: 0, text: {hu: "Hol pecsételte meg János király 1215-ben a Magna Cartát?|Runnymede", en: "Where did King John seal Magna Carta in 1215?|Runnymede"}}
+- {id: bluff-0133, spice: 0, intimacy: 0, text: {hu: "Melyik csontunk nem ízesül egyetlen másik csonttal sem?|Nyelvcsont", en: "Which of our bones joins no other bone?|Hyoid"}}
+- {id: bluff-0134, spice: 0, intimacy: 0, text: {hu: "Melyik izom állítja be a szemlencse alakját a közel-távol látáshoz?|Sugárizom", en: "Which muscle adjusts the shape of the eye's lens for near and far vision?|The ciliary muscle"}}
+- {id: bluff-0135, spice: 0, intimacy: 0, text: {hu: "Melyik a leghosszabb izmunk?|Szabóizom", en: "What is our longest muscle called?|Sartorius"}}
+- {id: bluff-0136, spice: 0, intimacy: 0, text: {hu: "Melyik tudós nevéből ered az algoritmus szó?|Al-Hvárizmi", en: "From the name of which scholar does the word algorithm derive?|Al-Khwarizmi"}}
+- {id: bluff-0137, spice: 0, intimacy: 0, text: {hu: "Melyik leszállóegység szállt le elsőként üstökösmagra 2014-ben?|Philae", en: "Which lander was the first to touch down on a comet nucleus, in 2014?|Philae"}}
+- {id: bluff-0138, spice: 0, intimacy: 0, text: {hu: "Hogy hívják az orr és a felső ajak közötti barázdát?|Philtrum", en: "What is the groove between nose and upper lip called?|Philtrum"}}
+- {id: bluff-0139, spice: 0, intimacy: 0, text: {hu: "Hogy hívják a köröm tövén látható fehér félholdat?|Lunula", en: "What is the white half-moon at the base of a nail called?|Lunula"}}
+- {id: bluff-0140, spice: 0, intimacy: 0, text: {hu: "Körülbelül hány napig él egy vörösvérsejt?|120", en: "Roughly how many days does a red blood cell live?|120"}}
+- {id: bluff-0141, spice: 0, intimacy: 0, text: {hu: "Melyik szoros köti össze a Vörös-tengert az Ádeni-öböllel?|Báb el-Mandeb", en: "Which strait links the Red Sea with the Gulf of Aden?|Bab-el-Mandeb"}}
+- {id: bluff-0142, spice: 0, intimacy: 0, text: {hu: "Mi a libabőr szakszerű neve?|Piloerekció", en: "What is the technical name for goose bumps?|Piloerection"}}
+- {id: bluff-0143, spice: 0, intimacy: 0, text: {hu: "Melyik szervünk képes a leglátványosabban visszanőni?|Máj", en: "Which of our organs regrows most impressively?|Liver"}}
+- {id: bluff-0144, spice: 0, intimacy: 0, text: {hu: "Melyik citrusféle vastag héjából készül a citronát?|Cédrát", en: "Which citrus fruit's thick peel is candied into citron peel?|Citron"}}
+- {id: bluff-0145, spice: 0, intimacy: 0, text: {hu: "Minek nevezik a szegycsont alsó nyúlványát?|Kardnyúlvány", en: "What is the lower tip of the breastbone called?|Xiphoid process"}}
+- {id: bluff-0146, spice: 0, intimacy: 0, text: {hu: "Melyik rovar lárvája ás tölcsér alakú csapdát a homokba?|Hangyaleső", en: "Which insect's larva digs a funnel-shaped trap in sand?|Antlion"}}
+- {id: bluff-0147, spice: 0, intimacy: 0, text: {hu: "Melyik égitesten van a Szputnyik-síkság?|Plútó", en: "On which world is Sputnik Planitia?|Pluto"}}
+- {id: bluff-0148, spice: 0, intimacy: 0, text: {hu: "Hogy hívják a csuklást az orvosok?|Singultus", en: "What do doctors call a hiccup?|Singultus"}}
+- {id: bluff-0149, spice: 0, intimacy: 0, text: {hu: "Hogy hívják a cipőfűző végén lévő kis hüvelyt?|Aglet", en: "What is the little tip at the end of a shoelace called?|Aglet"}}
+- {id: bluff-0150, spice: 0, intimacy: 0, text: {hu: "Minek szánták eredetileg a buborékfóliát?|Tapétának", en: "What was bubble wrap first meant to be?|Wallpaper"}}
+- {id: bluff-0151, spice: 0, intimacy: 0, text: {hu: "Mi Donald kacsa középső neve angolul?|Fauntleroy", en: "What is Donald Duck's middle name?|Fauntleroy"}}
+- {id: bluff-0152, spice: 0, intimacy: 0, text: {hu: "Melyik gyerekjátékot árulták eredetileg tapétatisztítóként?|Gyurma", en: "Which toy was first sold as wallpaper cleaner?|Play dough"}}
+- {id: bluff-0153, spice: 0, intimacy: 0, text: {hu: "Mit akart feltalálni a vegyész, akinek a gyenge ragasztójából a Post-it lett?|Szupererős ragasztót", en: "What was the chemist behind the weak Post-it glue trying to invent?|A super-strong glue"}}
+- {id: bluff-0154, spice: 0, intimacy: 0, text: {hu: "Mit jelent a Lego név dán eredetije?|Játssz jól", en: "What does the Danish origin of the name Lego mean?|Play well"}}
+- {id: bluff-0155, spice: 0, intimacy: 0, text: {hu: "Mit gyártott eredetileg a Nintendo?|Játékkártyát", en: "What did Nintendo originally make?|Playing cards"}}
+- {id: bluff-0156, spice: 0, intimacy: 0, text: {hu: "Mit gyártott a Nokia a legelején?|Papírt", en: "What did Nokia make at the very start?|Paper"}}
+- {id: bluff-0157, spice: 0, intimacy: 0, text: {hu: "Melyik évben alapították a Nintendót?|1889", en: "In which year was Nintendo founded?|1889"}}
+- {id: bluff-0158, spice: 0, intimacy: 0, text: {hu: "Mi volt az első bolti termék, amelynek vonalkódját beolvasták?|Rágógumi", en: "What was the first shop item scanned by barcode?|Chewing gum"}}
+- {id: bluff-0159, spice: 0, intimacy: 0, text: {hu: "Mi Bozont (Shaggy) igazi keresztneve a Scooby-Dooban?|Norville", en: "What is Shaggy's real first name in Scooby-Doo?|Norville"}}
+- {id: bluff-0160, spice: 0, intimacy: 0, text: {hu: "Mi a Michelin gumiemberkéjének neve?|Bibendum", en: "What is the name of the Michelin tyre man?|Bibendum"}}
+- {id: bluff-0161, spice: 0, intimacy: 0, text: {hu: "Melyik országban metszi az Egyenlítő a kezdő hosszúsági kört?|Egyikben sem", en: "In which country does the Equator cross the Prime Meridian?|None"}}
+- {id: bluff-0162, spice: 0, intimacy: 0, text: {hu: "Milyen növény gyökeréből nyerik a tápióka alapanyagát?|Manióka", en: "From the root of which plant is tapioca made?|Cassava"}}
+- {id: bluff-0163, spice: 0, intimacy: 0, text: {hu: "Melyik japán étel nyúlós, szálakat húzó erjesztett szójabab?|Nattó", en: "Which Japanese dish consists of sticky, stringy fermented soybeans?|Natto"}}
+- {id: bluff-0164, spice: 0, intimacy: 0, text: {hu: "Melyik ásvány vörös változata a rubin?|Korund", en: "Ruby is the red variety of which mineral?|Corundum"}}
+- {id: bluff-0165, spice: 0, intimacy: 0, text: {hu: "Hány húrja van a koncerthárfának?|47", en: "How many strings does a concert harp have?|47"}}
+- {id: bluff-0166, spice: 0, intimacy: 0, text: {hu: "Hogy hívják a napóra árnyékot vető pálcáját?|Gnómon", en: "What is the shadow-casting rod of a sundial called?|Gnomon"}}
+- {id: bluff-0167, spice: 0, intimacy: 0, text: {hu: "Hány kővel játszik egy csapat egy curlingjátszmában?|8", en: "How many stones does one team throw in a curling game?|8"}}
+- {id: bluff-0168, spice: 0, intimacy: 0, text: {hu: "Hány oldala van a brit 50 pennys érmének?|7", en: "How many sides does the British 50p coin have?|7"}}
+- {id: bluff-0169, spice: 0, intimacy: 0, text: {hu: "Mi a neve a Tejútrendszer közepén lévő szupernagy tömegű fekete lyuknak?|Sagittarius A*", en: "What is the supermassive black hole at the centre of the Milky Way called?|Sagittarius A*"}}
+- {id: bluff-0170, spice: 0, intimacy: 0, text: {hu: "Hány betűből áll a hawaii ábécé?|13", en: "How many letters are in the Hawaiian alphabet?|13"}}
+- {id: bluff-0171, spice: 0, intimacy: 0, text: {hu: "Milyen néven alapították a Nike céget?|Blue Ribbon Sports", en: "Under what name was Nike founded?|Blue Ribbon Sports"}}
+- {id: bluff-0172, spice: 0, intimacy: 0, text: {hu: "Melyik országban ered az Amazonas legfontosabb forrásága, a Marañón?|Peruban", en: "In which country does the Marañón, the Amazon's main headstream, rise?|Peru"}}
+- {id: bluff-0173, spice: 0, intimacy: 0, text: {hu: "Mit jelent szó szerint a japán „cunami” szó?|Kikötői hullám", en: "What does the Japanese word tsunami literally mean?|Harbour wave"}}
+- {id: bluff-0174, spice: 0, intimacy: 0, text: {hu: "Mit jelent szó szerint a „karaoke”?|Üres zenekar", en: "What does karaoke literally mean?|Empty orchestra"}}
+- {id: bluff-0175, spice: 0, intimacy: 0, text: {hu: "Mit jelent a „szafari” szó szuahéli nyelven?|Utazás", en: "What does the word safari mean in Swahili?|Journey"}}
+- {id: bluff-0176, spice: 0, intimacy: 0, text: {hu: "Melyik játékot reklámozták elsőként a televízióban?|Krumplifej úr", en: "Which toy was the first to be advertised on television?|Mr Potato Head"}}
+- {id: bluff-0177, spice: 0, intimacy: 0, text: {hu: "Mi a neve az Alien című film űrhajójának?|Nostromo", en: "What is the name of the ship in the film Alien?|Nostromo"}}
+- {id: bluff-0178, spice: 0, intimacy: 0, text: {hu: "Melyik állatcsoportba tartoznak a tengeri liliomok?|Tüskésbőrűek", en: "To which animal group do sea lilies belong?|Echinoderms"}}
+- {id: bluff-0179, spice: 0, intimacy: 0, text: {hu: "Mit jelent a whisky gael eredetije?|Élet vize", en: "What does the Gaelic original of whisky mean?|Water of life"}}
+- {id: bluff-0180, spice: 0, intimacy: 0, text: {hu: "Miben osztottak még olimpiai érmet 1912 és 1948 között a sporton kívül?|Művészetben", en: "Besides sport, what earned Olympic medals from 1912 to 1948?|Art"}}
+- {id: bluff-0181, spice: 0, intimacy: 0, text: {hu: "Mire lőttek éles versenyszámban az 1900-as párizsi olimpián?|Élő galambokra", en: "What did shooters aim at in one event at the 1900 Paris Olympics?|Live pigeons"}}
+- {id: bluff-0182, spice: 0, intimacy: 0, text: {hu: "Melyik testrészünkben van a Corti-szerv?|A belső fülben", en: "In which part of the body is the organ of Corti?|The inner ear"}}
+- {id: bluff-0183, spice: 0, intimacy: 0, text: {hu: "Mivel tömték meg a legrégibb bőr golflabdákat?|Tollal", en: "What were early leather golf balls stuffed with?|Feathers"}}
+- {id: bluff-0184, spice: 0, intimacy: 0, text: {hu: "Mi árasztotta el Boston utcáit 1919-ben egy tartály felrobbanása után?|Melasz", en: "What flooded the streets of Boston in 1919 when a tank burst?|Molasses"}}
+- {id: bluff-0185, spice: 0, intimacy: 0, text: {hu: "Melyik küzdősportban jeleskedett Abraham Lincoln fiatalon?|Birkózás", en: "In which combat sport did young Abraham Lincoln excel?|Wrestling"}}
+- {id: bluff-0186, spice: 0, intimacy: 0, text: {hu: "Melyik halból készítik a japán katsuobushit?|Bonitóból", en: "From which fish is Japanese katsuobushi made?|Skipjack tuna"}}
+- {id: bluff-0187, spice: 0, intimacy: 0, text: {hu: "Melyik olimpián alakult ki a 42,195 km-es maratoni táv?|London, 1908", en: "At which Olympics did the 42.195 km marathon originate?|London 1908"}}
+- {id: bluff-0188, spice: 0, intimacy: 0, text: {hu: "Hány toll van egy szabályos tollaslabdában?|16", en: "How many feathers are on a regulation shuttlecock?|16"}}
+- {id: bluff-0189, spice: 0, intimacy: 0, text: {hu: "Hány centiméter magas a teniszháló középen?|91", en: "How many centimetres high is a tennis net at the centre?|91"}}
+- {id: bluff-0190, spice: 0, intimacy: 0, text: {hu: "Mi köti össze a középfület a garattal?|Fülkürt", en: "What connects the middle ear to the throat?|The Eustachian tube"}}
+- {id: bluff-0191, spice: 0, intimacy: 0, text: {hu: "Melyik csontban van a töröknyereg nevű mélyedés?|Az ékcsontban", en: "In which bone is the sella turcica found?|The sphenoid bone"}}
+- {id: bluff-0192, spice: 0, intimacy: 0, text: {hu: "Hogy hívják Morpheus hajóját a Mátrixban?|Nebukadnezár", en: "What is the name of Morpheus's ship in The Matrix?|Nebuchadnezzar"}}
+- {id: bluff-0193, spice: 0, intimacy: 0, text: {hu: "Melyik évben volt utoljára olimpiai szám a kötélhúzás?|1920", en: "In which year was tug of war last an Olympic event?|1920"}}
+- {id: bluff-0194, spice: 0, intimacy: 0, text: {hu: "Melyik számban nyerte James Connolly az első újkori olimpiai aranyat?|Hármasugrás", en: "In which event did James Connolly win the first modern Olympic title?|Triple jump"}}
+- {id: bluff-0195, spice: 0, intimacy: 0, text: {hu: "Mi volt a röplabda eredeti neve?|Mintonette", en: "What was volleyball originally called?|Mintonette"}}
+- {id: bluff-0196, spice: 0, intimacy: 0, text: {hu: "Mit használtak kosárnak az első kosárlabdameccsen?|Barackos kosarat", en: "What served as baskets in the first basketball game?|Peach baskets"}}
+- {id: bluff-0197, spice: 0, intimacy: 0, text: {hu: "Milyen vadállatot tartott háziállatként Coolidge amerikai elnök?|Mosómedvét", en: "Which wild animal did US President Coolidge keep as a pet?|A raccoon"}}
+- {id: bluff-0198, spice: 0, intimacy: 0, text: {hu: "Mi a neve a hajó sebességének mérésére használt, kötélre kötött régi eszköznek?|Log", en: "What was the old device on a knotted rope used to measure a ship's speed called?|The log"}}
+- {id: bluff-0199, spice: 0, intimacy: 0, text: {hu: "Melyik tengeri moszatféléből nyerik az agar nevű zselésítőanyagot?|Vörösmoszatból", en: "From which type of seaweed is the gelling agent agar obtained?|Red algae"}}
+- {id: bluff-0200, spice: 0, intimacy: 0, text: {hu: "Melyik nyelvből került a magyarba a paprika szó?|Szerbből", en: "From which language did Hungarian borrow the word paprika?|Serbian"}}
+- {id: bluff-0201, spice: 0, intimacy: 0, text: {hu: "Mivel ébresztették a fizetett ébresztők a brit munkásokat az ablakon át?|Hosszú bottal", en: "What did paid knocker-uppers tap on British workers' windows with?|A long stick"}}
+- {id: bluff-0202, spice: 0, intimacy: 0, text: {hu: "Mi a világ legmagasabbra növő fafaja?|Parti mamutfenyő", en: "What is the tallest tree species in the world?|Coast redwood"}}
+- {id: bluff-0203, spice: 0, intimacy: 0, text: {hu: "Melyik növénynek van a legnagyobb egyedülálló virága?|Rafflesia", en: "Which plant has the largest single flower?|Rafflesia"}}
+- {id: bluff-0204, spice: 0, intimacy: 0, text: {hu: "Hogy hívják az eső utáni földillatot?|Petrikor", en: "What is the earthy smell after rain called?|Petrichor"}}
+- {id: bluff-0205, spice: 0, intimacy: 0, text: {hu: "Hány napra utal eredetileg a karantén szó?|40", en: "How many days does the word quarantine originally refer to?|40"}}
+- {id: bluff-0206, spice: 0, intimacy: 0, text: {hu: "Hányszor forróbb a villám a Nap felszínénél, körülbelül?|5", en: "Roughly how many times hotter is lightning than the Sun's surface?|5"}}
+- {id: bluff-0207, spice: 0, intimacy: 0, text: {hu: "Melyik nyelv áll a legközelebb a hantihoz?|Manysi", en: "Which language is the closest relative of Khanty?|Mansi"}}
+- {id: bluff-0208, spice: 0, intimacy: 0, text: {hu: "Melyik gombafaj alkotja Oregonban a Föld egyik legnagyobb élőlényét?|Tuskógomba", en: "Which fungus forms one of the largest living things on Earth, in Oregon?|Honey fungus"}}
+- {id: bluff-0209, spice: 0, intimacy: 0, text: {hu: "Minek nevezik az évgyűrűkön alapuló kormeghatározást?|Dendrokronológia", en: "What is dating by tree rings called?|Dendrochronology"}}
+- {id: bluff-0210, spice: 0, intimacy: 0, text: {hu: "Mit jelent szó szerint a maláj orangután szó?|Erdei ember", en: "What does the Malay word orangutan literally mean?|Person of the forest"}}
+- {id: bluff-0211, spice: 0, intimacy: 0, text: {hu: "Milyen kis állat latin nevéből ered az izom latin neve, a musculus?|Egér", en: "The Latin word for muscle comes from which small animal?|Mouse"}}
+- {id: bluff-0212, spice: 0, intimacy: 0, text: {hu: "Melyik állatról kapta a nevét a Kanári-szigetek?|Kutya", en: "Which animal are the Canary Islands named after?|Dog"}}
+- {id: bluff-0213, spice: 0, intimacy: 0, text: {hu: "Mit jelent dánul a Häagen-Dazs márkanév?|Semmit", en: "What does the brand name Häagen-Dazs mean in Danish?|Nothing"}}
+- {id: bluff-0214, spice: 0, intimacy: 0, text: {hu: "Melyik ország királyáról kapta nevét a Bluetooth?|Dánia", en: "Bluetooth is named after a king of which country?|Denmark"}}
+- {id: bluff-0215, spice: 0, intimacy: 0, text: {hu: "Melyik élőlény volt az első állat, amelyet az űrbe lőttek?|Gyümölcslégy", en: "What was the first animal sent into space?|Fruit fly"}}
+- {id: bluff-0216, spice: 0, intimacy: 0, text: {hu: "Melyik évben lopták el a Mona Lisát a Louvre-ból?|1911", en: "In which year was the Mona Lisa stolen from the Louvre?|1911"}}
+- {id: bluff-0217, spice: 0, intimacy: 0, text: {hu: "Melyik téli sportban nevezik háznak a célterületet?|Curling", en: "In which winter sport is the target area called the house?|Curling"}}
+- {id: bluff-0218, spice: 0, intimacy: 0, text: {hu: "Melyik hangszert szólaltatták meg elsőként az űrben?|Szájharmonikát", en: "Which musical instrument was the first played in space?|Harmonica"}}
+- {id: bluff-0219, spice: 0, intimacy: 0, text: {hu: "Hogy hívják a 13-as számtól való félelmet?|Triszkaidekafóbia", en: "What is the fear of the number 13 called?|Triskaidekaphobia"}}
+- {id: bluff-0220, spice: 0, intimacy: 0, text: {hu: "Mi lett volna Mickey egér eredeti neve?|Mortimer", en: "What was Mickey Mouse nearly called?|Mortimer"}}
+- {id: bluff-0221, spice: 0, intimacy: 0, text: {hu: "Milyen színű volt Hulk a legelső képregényben?|Szürke", en: "What colour was the Hulk in his very first comic?|Grey"}}
+- {id: bluff-0222, spice: 0, intimacy: 0, text: {hu: "Mi Barbie baba családneve?|Roberts", en: "What is Barbie's surname?|Roberts"}}
+- {id: bluff-0223, spice: 0, intimacy: 0, text: {hu: "Mi volt a Pac-Man eredeti japán neve?|Puck Man", en: "What was Pac-Man's original Japanese name?|Puck Man"}}
+- {id: bluff-0224, spice: 0, intimacy: 0, text: {hu: "Hogy hívták Mariót a Donkey Kong játékban?|Jumpman", en: "What was Mario called in Donkey Kong?|Jumpman"}}
+- {id: bluff-0225, spice: 0, intimacy: 0, text: {hu: "Mi a londoni Big Bent rejtő torony neve?|Elizabeth Tower", en: "What is the tower that houses Big Ben called?|Elizabeth Tower"}}
+- {id: bluff-0226, spice: 0, intimacy: 0, text: {hu: "Mit gyűjt a filumenista?|Gyufacímkét", en: "What does a phillumenist collect?|Matchbox labels"}}
+- {id: bluff-0227, spice: 0, intimacy: 0, text: {hu: "Hány gyertyatartó ága van a hanukai menórának?|9", en: "How many branches does a Hanukkah menorah have?|9"}}
+- {id: bluff-0228, spice: 0, intimacy: 0, text: {hu: "Mit gyűjt a deltiológus?|Képeslapot", en: "What does a deltiologist collect?|Postcards"}}
+- {id: bluff-0229, spice: 0, intimacy: 0, text: {hu: "Melyik országban találták ki a Fantát?|Németország", en: "In which country was Fanta invented?|Germany"}}
+- {id: bluff-0230, spice: 0, intimacy: 0, text: {hu: "Mi a Pringles bajuszos figurájának keresztneve?|Julius", en: "What is the first name of the moustached Pringles mascot?|Julius"}}
+- {id: bluff-0231, spice: 0, intimacy: 0, text: {hu: "Miben temették el Fredric Baur hamvainak egy részét?|Pringles-dobozban", en: "In what was part of Fredric Baur's ashes buried?|A Pringles can"}}
+- {id: bluff-0232, spice: 0, intimacy: 0, text: {hu: "Hányféle írással vésték tele a rosette-i követ?|3", en: "How many scripts are carved on the Rosetta Stone?|3"}}
+- {id: bluff-0233, spice: 0, intimacy: 0, text: {hu: "Mivel törölték meg az ujjukat az ókori görögök étkezés közben?|Kenyértésztával", en: "What did the ancient Greeks wipe their fingers on at meals?|Bread dough"}}
+- {id: bluff-0234, spice: 0, intimacy: 0, text: {hu: "Mi a Simpson család kutyájának eredeti, angol neve?|Santa's Little Helper", en: "What is the name of the Simpson family's dog?|Santa's Little Helper"}}
+- {id: bluff-0235, spice: 0, intimacy: 0, text: {hu: "Milyen állatokkal kísérletezett az amerikai hadsereg a Vadnyugaton?|Tevékkel", en: "Which animals did the US Army experiment with in the Wild West?|Camels"}}
+- {id: bluff-0236, spice: 0, intimacy: 0, text: {hu: "Milyen néven nyílt meg az első Subway szendvicsező?|Pete’s Super Submarines", en: "Under what name did the first Subway sandwich shop open?|Pete’s Super Submarines"}}
+- {id: bluff-0237, spice: 0, intimacy: 0, text: {hu: "Melyik szervét dobhatja ki védekezésül a tengeri uborka?|A beleit", en: "What can a sea cucumber shoot out to defend itself?|Its guts"}}
+- {id: bluff-0238, spice: 0, intimacy: 0, text: {hu: "Hány szeme lehet egy fésűkagylónak, akár?|200", en: "Up to how many eyes can a scallop have?|200"}}
+- {id: bluff-0239, spice: 0, intimacy: 0, text: {hu: "Melyik betű nem szerepel egyetlen amerikai tagállam nevében sem?|Q", en: "Which letter appears in no US state name?|Q"}}
+- {id: bluff-0240, spice: 0, intimacy: 0, text: {hu: "Hány recézet van az amerikai negyeddolláros peremén?|119", en: "How many ridges are on the edge of a US quarter?|119"}}
