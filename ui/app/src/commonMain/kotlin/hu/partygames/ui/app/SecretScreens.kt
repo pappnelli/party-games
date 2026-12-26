@@ -222,6 +222,7 @@ private fun SpyRole(play: Play<SpyAction, SpyState>, peeker: Player) {
         RoleReveal("map-pin", peeker.t("a helyszín", "the place"), place.text[peeker.language].topicName())
         val role = roles[view.dealing.index % roles.size]
         RoleLine("user", "${peeker.t("A szereped", "Your role")}: $role", IconGrad.TEAL)
+        BadCardButton(place.text, peeker.language)
     }
     Sticker("top secret")
 }
@@ -232,7 +233,13 @@ private fun SpyResult(play: Play<SpyAction, SpyState>) {
     val place = view.place ?: return
     val spy = view.players.firstOrNull { it.id == view.spy }
     RoleReveal("detective", play.t("a kém", "the spy"), spy?.name.orEmpty())
-    DeckCard(view.players, play.language, play.t("A helyszín", "The place"), accent = Accents.violet) {
+    DeckCard(
+        view.players,
+        play.language,
+        play.t("A helyszín", "The place"),
+        accent = Accents.violet,
+        card = place.text,
+    ) {
         place.text[it].topicName()
     }
     Centered(if (view.spyWon) play.t("A kém nyert!", "The spy wins!") else play.t("A társaság nyert!", "You win!"))

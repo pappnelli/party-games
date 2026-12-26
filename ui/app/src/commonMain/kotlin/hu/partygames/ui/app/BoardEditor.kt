@@ -35,11 +35,10 @@ internal fun BoardEditor(code: String, language: Language, onChange: (String) ->
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val fields = BoardCode.decode(code)
     var open by remember { mutableStateOf(false) }
-    // The board as it was before the last thing taken away, to put it back.
-    var before by remember { mutableStateOf<String?>(null) }
+    val undo = LocalUndo.current
     fun save(next: List<Field>) = onChange(BoardCode.encode(next))
-    fun remove(next: List<Field>) {
-        before = code
+    fun remove(next: List<Field>, what: String) {
+        undo.offer(what) { onChange(code) }
         save(next)
     }
 
@@ -53,14 +52,9 @@ internal fun BoardEditor(code: String, language: Language, onChange: (String) ->
         fields.forEachIndexed { index, field ->
             FieldRow(index, field, language) { changed ->
                 val next = fields.mapIndexedNotNull { at, old -> if (at == index) changed else old }
-                if (changed == null) remove(next) else save(next)
+                val what = "${index + 1}. ${field.kind.title[language]}"
+                if (changed == null) remove(next, what) else save(next)
             }
-        }
-        before?.let { board ->
-            TextLink(t("Törlés visszavonása", "Undo delete"), {
-                onChange(board)
-                before = null
-            }, icon = "arrow-counter-clockwise")
         }
         if (fields.size < BoardCode.MAX_FIELDS) {
             TextLink(t("Új mező", "Add a square"), { save(fields + Field(FieldKind.TASK)) }, icon = "plus")
@@ -70,7 +64,9 @@ internal fun BoardEditor(code: String, language: Language, onChange: (String) ->
                 save(presetBoard(SAMPLE, Random))
             }, icon = "path")
         } else {
-            TextLink(t("Saját tábla törlése", "Clear the board"), { remove(emptyList()) }, icon = "trash")
+            TextLink(t("Saját tábla törlése", "Clear the board"), {
+                remove(emptyList(), t("saját tábla", "your own board"))
+            }, icon = "trash")
         }
     }
 }

@@ -11,6 +11,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.Player
 import hu.partygames.ui.designsystem.Accent
@@ -40,6 +41,8 @@ internal fun DeckCard(
     kicker: String,
     corner: String? = null,
     accent: Accent = Accents.pink,
+    /** Where [text] is only a part of the card. */
+    card: LocalizedText? = null,
     text: (Language) -> String,
 ) {
     val others = otherLanguages(players, main)
@@ -53,6 +56,7 @@ internal fun DeckCard(
         kicker = kicker,
         corner = corner ?: languages.takeIf { more.isNotEmpty() },
     )
+    BadCardButton(card ?: LocalizedText(text(Language.HU), text(Language.EN)), main)
 }
 
 /** Who has a part in this round, on a centred line with its sign. */

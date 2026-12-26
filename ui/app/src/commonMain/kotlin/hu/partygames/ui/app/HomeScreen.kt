@@ -67,6 +67,12 @@ internal fun HomeScreen(controller: AppController) {
             },
             icon = "pencil-simple",
         )
+        val bad = controller.badCards.texts.size
+        if (bad > 0) {
+            var listed by remember { mutableStateOf(false) }
+            SecondaryButton("${t("Jelzett lapok", "Marked cards")} ($bad)") { listed = true }
+            if (listed) BadCardList(language) { listed = false }
+        }
         if (!wide) SectionTitle(s.whatShallWePlay)
         GameFamily.entries.filter { shelf.family == null || it == shelf.family }.forEach { family ->
             val games = controller.games.filter { it.family == family }

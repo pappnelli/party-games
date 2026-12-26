@@ -59,6 +59,7 @@ internal fun TwentyOneScreen(play: Play<TwentyOneAction, TwentyOneState>) {
                     Caption(inventor.t("Ötlet · koppints, ha tetszik", "Idea · tap to take it"), Palette.green)
                     BodyText(idea.text[inventor.language])
                 }
+                BadCardButton(idea.text, inventor.language)
             }
             Field(rule, { rule = it.take(LONGEST_RULE) }, label = inventor.t("Az új szabály", "The new rule"))
         } else {

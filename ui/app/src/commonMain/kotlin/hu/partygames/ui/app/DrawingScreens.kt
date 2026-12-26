@@ -74,6 +74,7 @@ private fun Secret(play: Play<SketchAction, SketchState>) {
     val performer = view.performer
     Shout(view.technique.icon, view.technique.title(play), Accents.yellow, IconGrad.YELLOW)
     SecretWord(performer.t("csak te látod", "only you see this"), card.text[performer.language], view.technique.icon)
+    BadCardButton(card.text, performer.language)
     if (view.teams) {
         val ways = listOf(Technique.DRAW, Technique.MIME, Technique.DESCRIBE)
         WayTiles(
@@ -109,6 +110,7 @@ private fun Performing(play: Play<SketchAction, SketchState>, ink: Int, choose: 
     } else {
         Shout("hourglass", play.t("Lejárt az idő!", "Time is up!"), Accents.yellow, IconGrad.YELLOW)
         SecretWord(play.t("ez volt", "it was"), shared(view.players, play.language) { card.text[it] }, "eye")
+        BadCardButton(card.text, play.language)
     }
     val draw: ((Stroke, Boolean) -> Unit)? = if (running && view.linesLeft != 0) {
         { stroke, _ -> play.send(SketchAction.Draw(stroke)) }

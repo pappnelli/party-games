@@ -73,6 +73,7 @@ private fun Secret(play: Play<ParanoiaAction, ParanoiaState>) {
             val style = LocalPartyType.current.titleL.copy(fontSize = 24.sp, lineHeight = 29.sp)
             Text(it.text[language], style = style, color = Palette.tx)
         }
+        BadCardButton(it.text, language)
     }
     BodyText(
         t("Mondd ki hangosan a nevet, aztán koppints rá:", "Say the name out loud, then tap it:"),

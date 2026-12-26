@@ -78,6 +78,11 @@ internal fun PartySetupScreen(controller: AppController) {
             TextLink(s.back, onClick = { controller.back() }, icon = "caret-left")
         },
     ) {
+        var fingers by remember { mutableStateOf(false) }
+        SecondaryButton(t("Ujjas sorsoló: ki kezd, ki kivel?", "Finger draw: who starts, who teams up?")) {
+            fingers = true
+        }
+        if (fingers) FingerPicker(controller.language) { fingers = false }
         PlayerRows(controller)
         Groups(controller)
         if (mixed) {
@@ -118,7 +123,9 @@ private fun PlayerRows(controller: AppController) {
             RoundIconButton(
                 "x",
                 LocalizedText("Törlés", "Remove")[controller.language],
-                onClick = { controller.drafts.removeAt(index) },
+                onClick = {
+                    controller.undo.remove(controller.drafts, draft, draft.name.ifBlank { "${index + 1}." })
+                },
                 enabled = controller.drafts.size > 2,
                 grad = IconGrad.VIOLET,
             )

@@ -73,7 +73,14 @@ internal fun RoomMix(controller: AppController, players: List<Player>) {
         evening.plan.getOrNull(evening.step)?.let { next ->
             BigButton("${t("Indítás", "Start")}: ${name(next.id)}", onClick = {
                 evening.advance()
-                online.client.send(ClientMessage.Start(next.id, controller.profile, shortRules(controller, next.id)))
+                online.client.send(
+                    ClientMessage.Start(
+                        next.id,
+                        controller.profile,
+                        shortRules(controller, next.id),
+                        badCards = controller.badCards.texts.toList(),
+                    ),
+                )
             })
         }
         if (evening.step == 0) {

@@ -34,6 +34,7 @@ internal fun ChaosScreen(controller: AppController) {
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val chaos = controller.chaos
+    val undo = controller.undo
     var typed by remember { mutableStateOf("") }
 
     PartyScreen(
@@ -96,7 +97,7 @@ internal fun ChaosScreen(controller: AppController) {
                     RoundIconButton(
                         "x",
                         t("Törlés", "Delete"),
-                        onClick = { chaos.own.remove(rule) },
+                        onClick = { undo.remove(chaos.own, rule, rule) },
                         grad = IconGrad.VIOLET,
                     )
                 }

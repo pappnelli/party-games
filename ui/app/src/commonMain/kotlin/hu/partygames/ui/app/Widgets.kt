@@ -100,6 +100,7 @@ internal fun <A : Any, V : GameView> GameFrame(
                 shared(play.view.players, play.language) { chaos.text[it] },
                 chaos.another,
             )
+            BadCardButton(chaos.text, play.language)
         }
         TwistBar(LocalTwists.current, moment) { play.t(it.hu, it.en) }
         content()

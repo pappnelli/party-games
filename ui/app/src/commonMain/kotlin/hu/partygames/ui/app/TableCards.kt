@@ -34,6 +34,9 @@ internal fun Secret(lines: List<LocalizedText>, language: Language) {
     val accent = familyAccent()
     SectionCard(accent = accent.glow) {
         Caption(LocalizedText("Csak te látod", "Only you see this")[language], accent.glow)
-        lines.forEach { BodyText(it[language]) }
+        lines.forEach {
+            BodyText(it[language])
+            BadCardButton(it, language)
+        }
     }
 }

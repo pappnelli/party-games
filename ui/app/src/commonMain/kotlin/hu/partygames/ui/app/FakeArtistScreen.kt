@@ -78,6 +78,7 @@ internal fun FakeArtistScreen(play: Play<FakeArtistAction, FakeArtistState>) {
                     },
                 )
                 SecretWord(play.t("ezt rajzoltuk", "we drew"), shared(view.players, play.language) { card.text[it] })
+                BadCardButton(card.text, play.language)
                 DrawingBoard(view.strokes, night = true)
             }
         }
@@ -95,6 +96,7 @@ private fun FakeSecret(play: Play<FakeArtistAction, FakeArtistState>) {
     if (view.wordVisible) {
         RoleReveal("paint-brush", peeker.t("művész vagy", "you are an artist"), category, Accents.yellow)
         SecretWord(peeker.t("ezt rajzoljuk", "we are drawing"), text.substringAfter(':').trim())
+        BadCardButton(card.text, peeker.language)
     } else {
         RoleReveal(
             "detective",

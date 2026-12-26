@@ -134,7 +134,8 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
                     val rules = controller.houseRules.numbersOf(key(id))
                     val texts = controller.houseRules.textsOf(key(id))
                     val packs = controller.library.playing
-                    online.client.send(ClientMessage.Start(id, controller.profile, rules, texts, packs))
+                    val bad = controller.badCards.texts.toList()
+                    online.client.send(ClientMessage.Start(id, controller.profile, rules, texts, packs, bad))
                 })
             }
             TextLink(t("Kilépés a szobából", "Leave the room"), { online.leave() }, icon = "sign-out")

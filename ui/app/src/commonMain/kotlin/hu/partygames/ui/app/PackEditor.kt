@@ -40,6 +40,7 @@ internal fun PackEditor(controller: AppController, pack: OwnPack) {
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val library = controller.library
+    val undo = controller.undo
     val deck = editableDeck(pack.deck) ?: EditableDeck(pack.deck, LocalizedText(pack.deck, pack.deck))
 
     PartyScreen(
@@ -59,7 +60,10 @@ internal fun PackEditor(controller: AppController, pack: OwnPack) {
             BigButton(t("Kész", "Done"), icon = "check-circle", onClick = { library.editing = null })
             TextLink(
                 t("Pakli törlése", "Delete this deck"),
-                { library.delete(pack.id) },
+                {
+                    library.editing = null
+                    undo.remove(library.packs, pack, pack.name.ifBlank { deck.title[language] })
+                },
                 color = Palette.err,
                 icon = "trash",
             )
@@ -111,12 +115,24 @@ private fun CardList(controller: AppController, pack: OwnPack, deck: EditableDec
                 RoundIconButton(
                     "x",
                     t("Törlés", "Delete"),
-                    onClick = {
-                        controller.library.update(pack.copy(cards = pack.cards.filterIndexed { i, _ -> i != at }))
-                    },
+                    onClick = { removeCard(controller, pack, at) },
                     grad = IconGrad.VIOLET,
                 )
             }
+        }
+    }
+}
+
+/** Takes one card out, and offers to put it back into the pack as it is by then. */
+private fun removeCard(controller: AppController, pack: OwnPack, at: Int) {
+    val library = controller.library
+    val card = pack.cards[at]
+    library.update(pack.copy(cards = pack.cards.filterIndexed { i, _ -> i != at }))
+    controller.undo.offer(card.text.substringBefore('|')) {
+        library.pack(pack.id)?.let { now ->
+            val cards = now.cards.toMutableList()
+            cards.add(at.coerceAtMost(cards.size), card)
+            library.update(now.copy(cards = cards))
         }
     }
 }

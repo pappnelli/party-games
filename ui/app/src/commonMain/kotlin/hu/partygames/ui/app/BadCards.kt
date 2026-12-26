@@ -1,0 +1,106 @@
+package hu.partygames.ui.app
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.Modifier
+import hu.partygames.core.content.CardIndex
+import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.model.Language
+import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.PartyDialog
+import hu.partygames.ui.designsystem.TextLink
+
+/** Cards the group did not like. A card is known by its Hungarian text, which survives deck updates. */
+@Stable
+class BadCards(
+    private val index: () -> CardIndex = { CardIndex(emptyList()) },
+    /** A screen nobody taps, such as a TV, shows no buttons. */
+    private val hidden: () -> Boolean = { false },
+) {
+    val texts = mutableStateListOf<String>()
+
+    /** The card [shown] came from, or null where there is nothing to mark. */
+    fun find(shown: String): String? = if (hidden()) null else index().find(shown)
+
+    fun toggle(text: String) {
+        if (!texts.remove(text)) texts.add(text)
+    }
+
+    fun load(saved: List<String>) {
+        texts.clear()
+        texts.addAll(saved)
+    }
+}
+
+val LocalBadCards = staticCompositionLocalOf { BadCards() }
+
+/** The small button under a card: marks it, or takes the mark back. Nothing for a text that is no card. */
+@Composable
+internal fun BadCardButton(shown: LocalizedText, language: Language) {
+    val bad = LocalBadCards.current
+    val card = remember(bad, shown.hu) { bad.find(shown.hu) } ?: return
+    val label = if (card in bad.texts) {
+        LocalizedText("Megjelölve, nem jön többet · Mégsem", "Marked, will not come again · Undo")
+    } else {
+        LocalizedText("Rossz lap?", "Bad card?")
+    }
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
+        TextLink(label[language], { bad.toggle(card) }, color = Palette.tx3)
+    }
+}
+
+/**
+ * For cards that are themselves the choices, such as a hand: one button under them all, which lists them
+ * so that any can be marked. A button on every one would crowd the screen.
+ */
+@Composable
+internal fun BadCardChooser(options: List<LocalizedText>, language: Language) {
+    val bad = LocalBadCards.current
+    val cards = options.distinct().filter { bad.find(it.hu) != null }
+    if (cards.isEmpty()) return
+    var open by remember(cards) { mutableStateOf(false) }
+    val label = LocalizedText("Rossz lap van köztük?", "A bad card among them?")
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
+        TextLink(label[language], { open = !open }, color = Palette.tx3)
+    }
+    if (open) {
+        cards.forEach { card ->
+            BodyText(card[language])
+            BadCardButton(card, language)
+        }
+    }
+}
+
+/** The marked cards, to take one back or to send the list to whoever looks after the decks. */
+@Composable
+internal fun BadCardList(language: Language, onClose: () -> Unit) {
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    val bad = LocalBadCards.current
+    val platform = LocalPlatform.current
+    PartyDialog(onDismiss = onClose, title = t("Jelzett lapok", "Marked cards")) {
+        if (bad.texts.isEmpty()) BodyText(t("Nincs jelzett lap.", "No marked cards."))
+        bad.texts.toList().forEach { text ->
+            BodyText(text)
+            TextLink(t("Visszaveszem", "Bring it back"), { bad.toggle(text) }, icon = "arrow-counter-clockwise")
+        }
+        BigButton(t("Kész", "Done"), icon = "check-circle", onClick = onClose)
+        if (bad.texts.isNotEmpty()) {
+            SecondaryButton(t("Lista küldése", "Send the list")) { platform.shareText(badCardReport(bad.texts)) }
+        }
+    }
+}
+
+/** Plain text that can be pasted to whoever reviews the decks. */
+internal fun badCardReport(texts: List<String>): String =
+    "Party Games: rossz lapok (nézd át, javítsd vagy cseréld)\n" + texts.joinToString("\n") { "- $it" }

@@ -34,6 +34,8 @@ class ScoreKeeperTest {
         session.send(ScoreAction.Enter(listOf(1, 2)))
         assertEquals(1, session.view.value.rounds.size, "a row of the wrong length is ignored")
         session.send(ScoreAction.Undo)
+        session.send(ScoreAction.Redo)
+        session.send(ScoreAction.Undo)
         assertTrue(session.view.value.rounds.isEmpty())
         assertFalse(session.view.value.over)
     }

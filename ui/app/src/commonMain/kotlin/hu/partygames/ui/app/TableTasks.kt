@@ -49,6 +49,7 @@ internal fun TaskInput(task: Task, view: TableView, player: Player, seats: Seats
             } else {
                 PickSeveral(task, key, player.language, send)
             }
+            BadCardChooser(task.options, player.language)
         }
 
         is Task.Rate -> Rate(task, key, player.language, send)
@@ -57,7 +58,10 @@ internal fun TaskInput(task: Task, view: TableView, player: Player, seats: Seats
 
         is Task.Buzz -> Buzzer(task.goAt, key, player.language, seats.now) { send(listOf("buzz")) }
 
-        is Task.Bingo -> BingoCard(task, key, player.language, send)
+        is Task.Bingo -> {
+            BingoCard(task, key, player.language, send)
+            BadCardChooser(task.cells.map { it.text }, player.language)
+        }
 
         is Task.Photo -> PhotoInput(task, key, player.language, send)
 

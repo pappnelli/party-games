@@ -46,6 +46,7 @@ internal fun WouldYouRatherScreen(play: Play<RatherAction, RatherState>) {
                 Shout("shuffle", voter.t("Ezt vagy azt?", "Would you rather?"), Accents.teal, IconGrad.TEAL)
                 Centered(voter.t("Titkosan szavazz, aztán add tovább.", "Vote in secret, then pass it on."))
                 VersusPicker(options[0], options[1], { play.send(RatherAction.Choose(it == 0)) })
+                BadCardButton(card.text, voter.language)
             }
 
             RatherPhase.RESULT -> {
@@ -62,6 +63,7 @@ internal fun WouldYouRatherScreen(play: Play<RatherAction, RatherState>) {
                         }
                     }
                 }
+                BadCardButton(card.text, play.language)
                 WarnRow(
                     play.t("A kisebbség fizet, vagy megvédi a döntését.", "The minority pays, or defends it."),
                     "beer-stein",

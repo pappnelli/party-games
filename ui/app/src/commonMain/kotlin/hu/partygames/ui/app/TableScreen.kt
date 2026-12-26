@@ -69,6 +69,7 @@ private fun Choices(seats: Seats) {
     val view = seats.shared
     view.title?.let { title -> TitleCard(view.players, seats.language) { title[it] } }
     view.info?.let { info -> Centered(shared(view.players, seats.language) { info[it] }) }
+    view.info?.let { BadCardButton(it, seats.language) }
     view.status?.let { status -> Centered(shared(view.players, seats.language) { status[it] }) }
     // With nobody to wait for, anybody at the screen may tap.
     seats.mine.firstOrNull { view.resting || it.id in view.expected }?.let { player ->
@@ -107,6 +108,7 @@ private fun Own(seats: Seats, player: Player) {
     val players = listOf(player)
     view.title?.let { title -> TitleCard(players, language) { title[it] } }
     view.info?.let { Centered(it[language]) }
+    view.info?.let { BadCardButton(it, language) }
     view.status?.let { Centered(it[language]) }
     Secret(view.secret, language)
     view.grid?.let { ColourBoard(it) }
@@ -160,6 +162,7 @@ private fun Common(seats: Seats) {
     val players = view.players
     view.title?.let { title -> TitleCard(players, seats.language) { title[it] } }
     view.info?.let { info -> Centered(shared(players, seats.language) { info[it] }) }
+    view.info?.let { BadCardButton(it, seats.language) }
     view.status?.let { status -> Centered(shared(players, seats.language) { status[it] }) }
     view.grid?.let { ColourBoard(it) }
     CardRow(view.cards, seats.language, thrown = true)
@@ -193,6 +196,7 @@ private fun Progress(view: TableView, language: Language) {
 @Composable
 private fun BoardLines(view: TableView, players: List<Player>, language: Language) {
     view.board.forEach { BoardLine(it, players, language) }
+    BadCardChooser(view.board.map { it.text }, language)
 }
 
 @Composable

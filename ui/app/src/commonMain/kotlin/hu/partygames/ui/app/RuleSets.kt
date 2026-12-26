@@ -62,7 +62,7 @@ internal fun RuleSets(controller: AppController, game: String, key: String) {
                 TextLink(t("Megosztás", "Share"), { sharing = bundle }, icon = "share-network")
                 TextLink(
                     t("Törlés", "Delete"),
-                    { controller.library.ruleSets.remove(bundle) },
+                    { controller.undo.remove(controller.library.ruleSets, bundle, bundle.name) },
                     color = Palette.err,
                     icon = "trash",
                 )

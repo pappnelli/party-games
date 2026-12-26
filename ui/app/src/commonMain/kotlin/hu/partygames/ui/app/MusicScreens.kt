@@ -131,6 +131,7 @@ private fun Shown(play: Play<RiddleAction, RiddleState>) {
         Wave()
     } else {
         Puzzle(card.text[play.language].substringBefore('|'), play, small = false)
+        BadCardButton(card.text, play.language)
         BodyText(
             play.t("Aki elsőként kiáltja a címet, nyer.", "First to shout the title wins."),
             Modifier.fillMaxWidth(),
@@ -147,7 +148,7 @@ private fun Solved(play: Play<RiddleAction, RiddleState>) {
     val puzzle = card.text[play.language].substringBefore('|')
     if (!view.hasPerformer) Puzzle(puzzle, play, small = true)
     val same = view.players.filter { view.hasPerformer || card.text[it.language].substringBefore('|') == puzzle }
-    DeckCard(same, play.language, play.t("Megoldás", "Answer"), accent = Accents.orange) {
+    DeckCard(same, play.language, play.t("Megoldás", "Answer"), accent = Accents.orange, card = card.text) {
         card.text[it].substringAfter('|')
     }
     SectionTitle(play.t("Ki találta ki először?", "Who got it first?"))

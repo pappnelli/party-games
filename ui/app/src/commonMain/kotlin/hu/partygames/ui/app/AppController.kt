@@ -7,7 +7,10 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.CardIndex
+import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.content.withOwn
+import hu.partygames.core.content.without
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.PartyProfile
@@ -16,6 +19,7 @@ import hu.partygames.core.model.PlayerId
 import hu.partygames.core.model.SavedGroup
 import hu.partygames.core.model.SavedPlayer
 import hu.partygames.core.model.SavedSetup
+import hu.partygames.games.online.onlineGames
 import kotlin.random.Random
 
 enum class Screen {
@@ -48,12 +52,15 @@ data class PlayerDraft(
 @Suppress("TooManyFunctions")
 class AppController(deviceLanguage: Language, private val deck: (String) -> List<Card>) {
     val library = Library()
+    val badCards = BadCards(::cardIndex) { online.screenOnly }
+    val undo = UndoState()
 
     // The built-in decks are read once; the games are rebuilt when the group's own cards change.
     private val builtIn = mutableMapOf<String, List<Card>>()
     private val catalog = derivedStateOf {
         val packs = library.packs.toList()
-        gameCatalog { name -> builtIn.getOrPut(name) { deck(name) }.withOwn(name, packs) }
+        val bad = badCards.texts.toSet()
+        gameCatalog { name -> builtIn.getOrPut(name) { deck(name) }.withOwn(name, packs).without(bad) }
     }
     val games: List<GameEntry<*, *, *>> get() = catalog.value
 
@@ -74,7 +81,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     val groups = mutableStateListOf<SavedGroup>()
 
     val houseRules = HouseRules()
-    val chaos = Chaos { deck("chaos").withOwn("chaos", library.packs) }
+    val chaos = Chaos { deck("chaos").withOwn("chaos", library.packs).without(badCards.texts.toSet()) }
     val evening = Evening()
 
     var bilingual by mutableStateOf(true)
@@ -101,6 +108,22 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     var running by mutableStateOf<Running<*, *>?>(null)
         private set
 
+    private val builtInCards by lazy {
+        // Room games may use decks that no game on one phone does.
+        onlineGames { name -> builtIn.getOrPut(name) { deck(name) } }
+        games
+        CardIndex(builtIn.values.flatten() + deck("chaos"))
+    }
+
+    /** The built-in cards and the group's own ones. */
+    private fun cardIndex(): CardIndex {
+        val own = library.packs.flatMap { pack -> pack.cards }
+        if (own.isEmpty()) return builtInCards
+        return CardIndex(builtIn.values.flatten() + deck("chaos") + own.map { ownCard(it.text) })
+    }
+
+    private fun ownCard(text: String) = Card(text, LocalizedText(text, text))
+
     val players: List<Player>
         get() = drafts.filter { it.name.isNotBlank() }
             .mapIndexed { index, draft -> Player(PlayerId("p$index"), draft.name.trim(), draft.language) }
@@ -123,6 +146,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         ruleSets = library.ruleSets.toList(),
         room = online.lastRoom,
         groups = groups.toList(),
+        badCards = badCards.texts.toList(),
         reducedMotion = reducedMotion,
         lowPower = lowPower,
         bigText = bigText,
@@ -156,6 +180,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         chaos.own.clear()
         chaos.own.addAll(saved.ownChaos)
         library.load(saved.packs, saved.ruleSets)
+        badCards.load(saved.badCards)
         if (saved.players.size >= 2) {
             drafts.clear()
             drafts.addAll(saved.players.map { PlayerDraft(it.name, it.language) })

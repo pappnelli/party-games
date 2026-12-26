@@ -47,6 +47,8 @@ data class SavedSetup(
     val sound: Boolean = true,
     val waterReminder: Boolean = true,
     val onboarded: Boolean = true,
+    /** The Hungarian texts of the cards the group marked as bad. */
+    val badCards: List<String> = emptyList(),
 ) {
     fun encode(): String = json.encodeToString(serializer(), this)
 

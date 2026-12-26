@@ -241,8 +241,7 @@ private fun ReturnButton(online: Online, state: ClientState, language: Language)
 @Composable
 private fun SeatEditor(online: Online, language: Language) {
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    // The last seat taken away, to put it back where it was.
-    var removed by remember { mutableStateOf<Pair<Int, PlayerDraft>?>(null) }
+    val undo = LocalUndo.current
     Caption(t("Ki játszik ezen a telefonon?", "Who plays on this phone?"))
     online.seats.forEachIndexed { index, draft ->
         Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
@@ -259,17 +258,11 @@ private fun SeatEditor(online: Online, language: Language) {
             })
             if (online.seats.size > 1) {
                 RoundIconButton("x", t("Játékos törlése", "Remove the player"), {
-                    removed = index to online.seats.removeAt(index)
+                    undo.remove(online.seats, draft, draft.name.ifBlank { "${index + 1}." })
                 })
             }
         }
         ProfileCard(draft, language) { online.seats[index] = it }
-    }
-    removed?.let { (index, draft) ->
-        TextLink(t("Törlés visszavonása", "Undo delete"), {
-            online.seats.add(index.coerceAtMost(online.seats.size), draft)
-            removed = null
-        }, icon = "arrow-counter-clockwise")
     }
     TextLink(strings(language).addPlayer, { online.seats.add(PlayerDraft(language = language)) }, icon = "user-plus")
 }

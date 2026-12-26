@@ -97,7 +97,7 @@ internal fun Groups(controller: AppController) {
         controller.groups.firstOrNull { it.name == picked }?.let { group ->
             TextLink(
                 "${t("Törlés", "Delete")}: ${group.name}",
-                { controller.groups.remove(group) },
+                { controller.undo.remove(controller.groups, group, group.name) },
                 color = Palette.err,
                 icon = "trash",
             )

@@ -156,6 +156,7 @@ private fun Words(play: Play<ChameleonAction, ChameleonState>, language: Languag
         Caption(joined { it.topicName() })
         WordGrid(topic.text[language].topicWords().indices.map { index -> joined { it.topicWords()[index] } }, picked)
     }
+    BadCardButton(topic.text, language)
 }
 
 @Composable

@@ -93,6 +93,7 @@ private fun Ends(play: Play<FrequencyAction, FrequencyState>, language: Language
     val view = play.view
     val spectrum = view.spectrum ?: return
     val ends = spectrum.text[language].split('|')
+    BadCardButton(spectrum.text, language)
     val others = if (language == play.language) otherLanguages(view.players, language) else emptyList()
     val (left, right) = ends.indices.map { side ->
         (listOf(ends[side]) + others.map { spectrum.text[it].split('|')[side] }).joinToString(" / ")
