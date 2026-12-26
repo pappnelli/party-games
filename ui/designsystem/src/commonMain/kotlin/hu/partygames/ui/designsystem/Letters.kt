@@ -20,7 +20,7 @@ private const val SHRINK = 0.9f
 
 /** Text that gets smaller rather than breaking a long word in the middle, as large system letters would. */
 @Composable
-fun WholeWords(text: String, style: TextStyle, modifier: Modifier = Modifier) {
+fun WholeWords(text: String, style: TextStyle, modifier: Modifier = Modifier, align: TextAlign = TextAlign.Center) {
     var scale by remember(text, style) { mutableStateOf(1f) }
     Text(
         text,
@@ -29,7 +29,7 @@ fun WholeWords(text: String, style: TextStyle, modifier: Modifier = Modifier) {
             fontSize = if (style.fontSize.isSpecified) style.fontSize * scale else style.fontSize,
             lineHeight = if (style.lineHeight.isSpecified) style.lineHeight * scale else style.lineHeight,
         ),
-        textAlign = TextAlign.Center,
+        textAlign = align,
         onTextLayout = { if (scale > SMALLEST && it.breaksWord(text)) scale *= SHRINK },
     )
 }

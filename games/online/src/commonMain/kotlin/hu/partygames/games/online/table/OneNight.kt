@@ -146,7 +146,7 @@ private class Night(val state: TableState<NightData>) {
         val first = held.getValue(a)
         held[a] = held.getValue(b)
         held[b] = first
-        val names = "${state.name(a)} ↔ ${state.name(b)}"
+        val names = "${state.name(a)} + ${state.name(b)}"
         notes[troublemaker] = text("Megcserélted: $names", "You swapped: $names")
     }
 
@@ -441,8 +441,8 @@ class OneNight : TableGame<NightData>() {
             val dealt = data.dealt.getValue(player).title
             val held = data.held.getValue(player).title
             val name = state.name(player)
-            val vote = data.votes[player]?.let { " · → ${state.name(it)}" }.orEmpty()
-            val path = { from: String, to: String -> if (from == to) from else "$from → $to" }
+            val vote = data.votes[player]?.let { " · szavazata: ${state.name(it)}" }.orEmpty()
+            val path = { from: String, to: String -> if (from == to) from else "$from – $to" }
             Line(
                 text("$name: ${path(dealt.hu, held.hu)}$vote", "$name: ${path(dealt.en, held.en)}$vote"),
                 strong = player in data.winners,

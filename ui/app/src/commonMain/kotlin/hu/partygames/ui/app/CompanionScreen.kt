@@ -1,17 +1,8 @@
 package hu.partygames.ui.app
 
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.text.KeyboardOptions
-import androidx.compose.material3.AssistChip
-import androidx.compose.material3.FilterChip
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -20,12 +11,25 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.unit.dp
+import hu.partygames.core.content.LocalizedText
 import hu.partygames.games.cards.Rulebook
 import hu.partygames.games.cards.ScoreAction
 import hu.partygames.games.cards.ScoreState
+import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.Chip
+import hu.partygames.ui.designsystem.ChipRow
+import hu.partygames.ui.designsystem.Field
+import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.ScoreRow
 import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.Segmented
+import hu.partygames.ui.designsystem.Shout
+import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.TextLink
 
 private const val DIGITS = 6
 private val Timers = listOf(30, 60, 120)
@@ -34,10 +38,18 @@ private val Timers = listOf(30, 60, 120)
 @Composable
 internal fun CompanionScreen(book: Rulebook, play: Play<ScoreAction, ScoreState>) {
     var rules by remember { mutableStateOf(false) }
-    GameFrame(play = play, title = book.name[play.language], end = ScoreAction.End) {
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            FilterChip(!rules, { rules = false }, { Text(play.t("Pontok", "Scores")) })
-            FilterChip(rules, { rules = true }, { Text(play.t("Szabályok", "Rules")) })
+    val subtitle = play.t("kísérő", "companion")
+    val target = play.view.target
+    val count = if (target > 0) "${play.t("cél", "target")}: $target" else "${play.view.players.size}"
+    GameFrame(
+        play = play,
+        title = book.name[play.language],
+        end = ScoreAction.End,
+        heading = deckHeading(subtitle, "score", count),
+        moment = "companion",
+    ) {
+        Segmented(listOf(play.t("Pontok", "Scores"), play.t("Szabályok", "Rules")), if (rules) 1 else 0) {
+            rules = it == 1
         }
         if (rules) RulesPage(book, play) else ScorePage(book, play)
     }
@@ -47,41 +59,43 @@ internal fun CompanionScreen(book: Rulebook, play: Play<ScoreAction, ScoreState>
 private fun ScorePage(book: Rulebook, play: Play<ScoreAction, ScoreState>) {
     val state = play.view
     if (state.over) {
-        Headline("🏆 " + state.leaders.joinToString { state.sideName(it) })
-        Note(play.t("Elérte valaki a határt. A „Játék vége” lezárja.", "The target is reached. “End game” closes it."))
+        val winners = state.leaders.joinToString { state.sideName(it) }
+        Shout("trophy", winners, Accents.yellow, IconGrad.YELLOW)
+        Centered(play.t("Elérte valaki a határt. A „Játék vége” lezárja.", "Target reached. “End game” closes it."))
     } else {
-        Headline("${state.rounds.size + 1}. ${play.t("kör", "round")}")
-        Note("${play.t("Oszt", "Dealer")}: ${state.dealer.name}")
+        Centered(
+            "${state.rounds.size + 1}. ${play.t("kör", "round")} · ${play.t("oszt", "dealer")}: ${state.dealer.name}",
+        )
     }
-    Standings(state, play)
+    Standings(state)
     Entry(book, play)
     if (state.rounds.isNotEmpty()) {
         History(state)
-        TextButton(onClick = { play.send(ScoreAction.Undo) }) {
-            Text(play.t("Utolsó kör törlése", "Delete the last round"))
-        }
+        TextLink(
+            play.t("Utolsó kör törlése", "Delete the last round"),
+            { play.send(ScoreAction.Undo) },
+            icon = "arrow-counter-clockwise",
+        )
     }
     Sips(play)
     TurnTimer(play)
 }
 
 @Composable
-private fun Standings(state: ScoreState, play: Play<ScoreAction, ScoreState>) {
+private fun Standings(state: ScoreState) {
     val order = state.sides.indices.sortedBy { if (state.lowestWins) state.totals[it] else -state.totals[it] }
-    SectionCard {
-        order.forEach { side ->
-            Row(Modifier.fillMaxWidth()) {
-                val crown = if (side in state.leaders) "👑 " else ""
-                Text(crown + state.sideName(side), Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
-                Text("${state.totals[side]}", style = MaterialTheme.typography.titleLarge)
-            }
-        }
-        if (state.target > 0) Note("${play.t("Eddig megy", "Plays to")}: ${state.target}")
+    order.forEachIndexed { place, side ->
+        ScoreRow(
+            place + 1,
+            state.sideName(side),
+            "${state.totals[side]}",
+            leader =
+                state.rounds.isNotEmpty() && side in state.leaders,
+        )
     }
 }
 
 /** A number per side for the round just played. */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun Entry(book: Rulebook, play: Play<ScoreAction, ScoreState>) {
     val state = play.view
@@ -91,25 +105,26 @@ private fun Entry(book: Rulebook, play: Play<ScoreAction, ScoreState>) {
     }
     state.sides.indices.forEach { side ->
         val value = typed.value[side]
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            OutlinedTextField(
-                value = value,
-                onValueChange = { set(side, it.filter { c -> c.isDigit() || c == '-' }.take(DIGITS)) },
-                label = { Text(state.sideName(side)) },
-                singleLine = true,
-                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-                modifier = Modifier.weight(1f),
+        Row(
+            verticalAlignment = Alignment.Bottom,
+            horizontalArrangement = Arrangement.spacedBy(Spacing.small),
+        ) {
+            Field(
+                value,
+                { set(side, it.filter { c -> c.isDigit() || c == '-' }.take(DIGITS)) },
+                Modifier.weight(1f),
+                label = state.sideName(side),
+                keyboard = KeyboardOptions(keyboardType = KeyboardType.Number),
             )
             // Number keyboards often lack the minus sign.
-            TextButton(onClick = { set(side, if (value.startsWith("-")) value.drop(1) else "-$value") }) { Text("±") }
+            Chip("±", onClick = { set(side, if (value.startsWith("-")) value.drop(1) else "-$value") })
         }
         if (book.bonuses.isNotEmpty()) {
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            ChipRow {
                 book.bonuses.forEach { bonus ->
-                    AssistChip(
-                        onClick = { set(side, "${(typed.value[side].toIntOrNull() ?: 0) + bonus.points}") },
-                        label = { Text(bonus.label[play.language]) },
-                    )
+                    Chip(bonus.label[play.language], onClick = {
+                        set(side, "${(typed.value[side].toIntOrNull() ?: 0) + bonus.points}")
+                    })
                 }
             }
         }
@@ -118,6 +133,7 @@ private fun Entry(book: Rulebook, play: Play<ScoreAction, ScoreState>) {
         play.t("Kör rögzítése", "Write down the round"),
         enabled = typed.value.any { it.toIntOrNull() != null },
         onClick = { play.send(ScoreAction.Enter(typed.value.map { it.toIntOrNull() ?: 0 })) },
+        accent = Accents.green,
     )
 }
 
@@ -125,60 +141,65 @@ private fun Entry(book: Rulebook, play: Play<ScoreAction, ScoreState>) {
 private fun History(state: ScoreState) {
     SectionCard {
         state.rounds.forEachIndexed { round, points ->
-            Note("${round + 1}.  " + points.indices.joinToString("   ") { "${state.sideName(it)}: ${points[it]}" })
+            val line = points.indices.joinToString("   ") { "${state.sideName(it)}: ${points[it]}" }
+            BodyText("${round + 1}.  $line")
         }
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun Sips(play: Play<ScoreAction, ScoreState>) {
     if (play.profile.drinking == 0) return
-    Note(play.t("Kortynapló (koppints, ha valaki ivott)", "Sip log (tap when somebody drank)"))
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+    Caption(play.t("Kortynapló (koppints, ha valaki ivott)", "Sip log (tap when somebody drank)"))
+    ChipRow {
         play.view.players.forEach { player ->
-            AssistChip(
+            Chip(
+                "${player.name} · ${play.view.sips[player.id] ?: 0}",
                 onClick = { play.send(ScoreAction.Sip(player.id)) },
-                label = { Text("${player.name} 🍺 ${play.view.sips[player.id] ?: 0}") },
+                icon = "beer-stein",
             )
         }
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun TurnTimer(play: Play<ScoreAction, ScoreState>) {
     // The number of starts makes the same length run again.
     var running by remember { mutableStateOf<Pair<Int, Int>?>(null) }
-    Note(play.t("Gondolkodási idő", "Thinking time"))
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+    Caption(play.t("Gondolkodási idő (mp)", "Thinking time (s)"))
+    ChipRow {
         Timers.forEach { seconds ->
-            AssistChip(
-                onClick = { running = seconds to (running?.second ?: 0) + 1 },
-                label = { Text("⏱ $seconds") },
-            )
+            Chip("$seconds", onClick = { running = seconds to (running?.second ?: 0) + 1 }, icon = "timer")
         }
     }
     running?.let { (seconds, start) -> Countdown(seconds, start) {} }
 }
 
+/** The rules, searchable; a section opens when tapped. */
 @Composable
 private fun RulesPage(book: Rulebook, play: Play<ScoreAction, ScoreState>) {
     val state = play.view
     val language = play.language
-    state.own?.let { own ->
-        SectionCard(accent = MaterialTheme.colorScheme.tertiary) {
-            Text(play.t("Saját szabályotok", "Your own rule"), style = MaterialTheme.typography.titleMedium)
-            Text(own)
+    var search by remember { mutableStateOf("") }
+    var open by remember { mutableStateOf(setOf<Int>()) }
+    val house = listOfNotNull(state.own) +
+        book.houseRules.filter { it.key in state.active }.map { it.text[language] }
+    house.forEach { rule ->
+        SectionCard(accent = Palette.green) {
+            Caption(play.t("Házi szabály", "House rule"), Palette.green)
+            BodyText(rule)
         }
     }
-    book.houseRules.filter { it.key in state.active }.forEach { rule ->
-        SectionCard(accent = MaterialTheme.colorScheme.tertiary) { Text(rule.text[language]) }
-    }
-    book.sections.forEach { section ->
-        SectionCard {
-            Text(section.title[language], style = MaterialTheme.typography.titleMedium)
-            Text(section.body[language])
+    Field(search, { search = it }, placeholder = LocalizedText("Keress a szabályokban", "Search the rules")[language])
+    book.sections.forEachIndexed { index, section ->
+        val title = section.title[language]
+        val body = section.body[language]
+        if (search.isNotBlank() && !"$title $body".contains(search.trim(), ignoreCase = true)) return@forEachIndexed
+        // What was searched for is shown at once.
+        val shown = index in open || search.isNotBlank()
+        SectionCard(onClick = { open = if (index in open) open - index else open + index }) {
+            Caption(title, if (shown) Palette.green else Palette.tx2)
+            if (shown) BodyText(body)
         }
     }
 }

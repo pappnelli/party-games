@@ -5,17 +5,17 @@ import kotlin.random.Random
 
 /** What can happen on a square of the party board. [amount] tells whether the number matters. */
 enum class FieldKind(val code: String, val icon: String, val title: LocalizedText, val amount: Boolean = false) {
-    REST("rest", "😌", text("Pihenő", "Rest")),
-    DRINK("drink", "🍺", text("Igyál", "Drink"), amount = true),
-    GIVE("give", "👉", text("Ossz ki kortyot", "Hand out sips"), amount = true),
-    ALL("all", "🍻", text("Mindenki iszik", "Everybody drinks")),
-    FORWARD("forward", "⏩", text("Lépj előre", "Go forward"), amount = true),
-    BACK("back", "⏪", text("Lépj vissza", "Go back"), amount = true),
-    SKIP("skip", "💤", text("Egyszer kimaradsz", "Miss a turn")),
-    AGAIN("again", "🎲", text("Dobj újra", "Roll again")),
-    TASK("task", "⭐", text("Saját feladat", "Your own dare")),
-    CARD("card", "🃏", text("Feladatkártya", "Dare card")),
-    GAME("game", "🎮", text("Mini-játék", "Mini game")),
+    REST("rest", "coffee", text("Pihenő", "Rest")),
+    DRINK("drink", "beer-stein", text("Igyál", "Drink"), amount = true),
+    GIVE("give", "hand-pointing", text("Ossz ki kortyot", "Hand out sips"), amount = true),
+    ALL("all", "cheers", text("Mindenki iszik", "Everybody drinks")),
+    FORWARD("forward", "fast-forward", text("Lépj előre", "Go forward"), amount = true),
+    BACK("back", "rewind", text("Lépj vissza", "Go back"), amount = true),
+    SKIP("skip", "bed", text("Egyszer kimaradsz", "Miss a turn")),
+    AGAIN("again", "dice-five", text("Dobj újra", "Roll again")),
+    TASK("task", "star", text("Saját feladat", "Your own dare")),
+    CARD("card", "cards", text("Feladatkártya", "Dare card")),
+    GAME("game", "game-controller", text("Mini-játék", "Mini game")),
 }
 
 /** A square between start and finish. [words] is the dare of a task square. */

@@ -8,7 +8,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
@@ -24,6 +23,9 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.games.online.table.Task
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
+import hu.partygames.ui.designsystem.TextLink
 import kotlin.io.encoding.Base64
 import org.jetbrains.compose.resources.decodeToImageBitmap
 
@@ -75,19 +77,20 @@ internal fun PhotoInput(task: Task.Photo, key: Any, language: Language, send: (L
     val add = { photo: String -> if (chosen.size < task.count) chosen.add(photo) }
     chosen.forEachIndexed { index, photo ->
         Photo(photo, Modifier.fillMaxWidth(), PHONE_EACH)
-        TextButton(onClick = { chosen.removeAt(index) }) { Text(t("Ezt inkább ne", "Not this one")) }
+        TextLink(t("Ezt inkább ne", "Not this one"), { chosen.removeAt(index) }, Palette.err, icon = "trash")
     }
     if (chosen.size < task.count) {
         if (task.camera) {
-            SecondaryButton(t("📷 Fotózás", "📷 Take a photo")) {
+            PartySecondaryButton(t("Fotózás", "Take a photo"), icon = "camera", onClick = {
                 busy = true
                 source.take { add(it) }
-            }
+            })
         }
-        SecondaryButton("${t("🖼 Kép a galériából", "🖼 From the gallery")} (${chosen.size}/${task.count})") {
+        val gallery = "${t("Kép a galériából", "From the gallery")} (${chosen.size}/${task.count})"
+        PartySecondaryButton(gallery, icon = "image", onClick = {
             busy = true
             source.pick { add(it) }
-        }
+        })
     }
     BigButton(t("Beküldöm", "Send"), onClick = { send(chosen.toList()) }, enabled = chosen.isNotEmpty())
     Note(t("A kép csak a játék idejére kerül a szobába.", "The picture stays in the room only for the game."))

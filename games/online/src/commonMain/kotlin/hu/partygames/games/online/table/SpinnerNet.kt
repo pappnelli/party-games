@@ -69,7 +69,7 @@ class SpinnerNet(cards: List<Card>) : TableGame<SpinnerNetData>() {
         return table(state, title = filled(card, spin.cast.map { it.name })).copy(
             info = text("Aki iszik, arra koppintsatok.", "Tap whoever drinks."),
             status = same("${spin.round}/${spin.totalRounds}"),
-            choices = state.players.map { same(if (it.id in spin.selected) "✓ ${it.name}" else it.name) },
+            choices = state.players.map { same(if (it.id in spin.selected) "${it.name} +" else it.name) },
             board = rules,
         )
     }

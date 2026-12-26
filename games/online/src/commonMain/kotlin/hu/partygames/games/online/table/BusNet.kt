@@ -10,6 +10,7 @@ import hu.partygames.games.cards.BusAction
 import hu.partygames.games.cards.BusGuess
 import hu.partygames.games.cards.BusPhase
 import hu.partygames.games.cards.BusState
+import hu.partygames.games.cards.PlayingCard
 
 data class BusNetData(val bus: BusState, val moves: Int = 0)
 
@@ -27,10 +28,10 @@ private fun label(guess: BusGuess): LocalizedText = when (guess) {
     BusGuess.LOWER -> text("Alacsonyabb", "Lower")
     BusGuess.INSIDE -> text("Közte", "Between")
     BusGuess.OUTSIDE -> text("Kívül", "Outside")
-    BusGuess.SPADES -> same("♠")
-    BusGuess.HEARTS -> same("♥")
-    BusGuess.DIAMONDS -> same("♦")
-    BusGuess.CLUBS -> same("♣")
+    BusGuess.SPADES -> text("Pikk", "Spades")
+    BusGuess.HEARTS -> text("Kőr", "Hearts")
+    BusGuess.DIAMONDS -> text("Káró", "Diamonds")
+    BusGuess.CLUBS -> text("Treff", "Clubs")
 }
 
 /**
@@ -120,15 +121,15 @@ class BusNet : TableGame<BusNetData>() {
     }
 
     private fun hands(state: TableState<BusNetData>): LocalizedText {
-        val lines = state.players.joinToString("\n") { player ->
-            "${player.name}: ${state.data.bus.hands[player.id].orEmpty().joinToString(" ") { it.label }}"
+        fun lines(word: (PlayingCard) -> String) = state.players.joinToString("\n") { player ->
+            "${player.name}: ${state.data.bus.hands[player.id].orEmpty().joinToString(transform = word)}"
         }
-        return same(lines)
+        return text(lines { CardStyle.FRENCH.name(it).hu }, lines { CardStyle.FRENCH.name(it).en })
     }
 
     override fun render(state: TableState<BusNetData>, viewer: PlayerId?): TableView {
         val game = state.data.bus
-        val card = game.card?.label.orEmpty()
+        val card = game.card?.let(CardStyle.FRENCH::name) ?: same("")
         val view = table(state).copy(status = hands(state))
         val asked = viewer != null && viewer in expected(state)
         return when (game.phase) {
@@ -138,13 +139,13 @@ class BusNet : TableGame<BusNetData>() {
             )
 
             BusPhase.ANSWER -> view.copy(
-                title = same(card),
+                title = card,
                 info = answered(state),
                 task = if (asked) Task.Pick(others(state, viewer).map { same(it.name) }) else null,
             )
 
             BusPhase.PYRAMID -> view.copy(
-                title = same(card),
+                title = card,
                 info = pyramid(state),
                 task = if (asked) Task.Pick(others(state, viewer).map { same(it.name) }) else null,
             )
@@ -176,12 +177,12 @@ class BusNet : TableGame<BusNetData>() {
         )
     }
 
-    private fun riding(state: TableState<BusNetData>, view: TableView, asked: Boolean, card: String): TableView {
+    private fun riding(state: TableState<BusNetData>, view: TableView, asked: Boolean, card: LocalizedText): TableView {
         val game = state.data.bus
         val rider = game.rider?.name.orEmpty()
         val progress = "${game.streak}/${game.busLength}"
         return view.copy(
-            title = same(card),
+            title = card,
             info = if (game.phase == BusPhase.ARRIVED) {
                 text("$rider leszállt a buszról!", "$rider got off the bus!")
             } else {

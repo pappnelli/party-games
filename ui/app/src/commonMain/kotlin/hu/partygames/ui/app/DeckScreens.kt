@@ -1,18 +1,17 @@
 package hu.partygames.ui.app
 
-import androidx.compose.material3.MaterialTheme
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.sp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.text.NameTemplate
-import hu.partygames.games.deck.ParanoiaAction
-import hu.partygames.games.deck.ParanoiaPhase
-import hu.partygames.games.deck.ParanoiaState
-import hu.partygames.games.deck.ProvocateurAction
-import hu.partygames.games.deck.ProvocateurPhase
-import hu.partygames.games.deck.ProvocateurState
 import hu.partygames.games.deck.SpinnerAction
 import hu.partygames.games.deck.SpinnerRules
 import hu.partygames.games.deck.SpinnerState
@@ -20,31 +19,65 @@ import hu.partygames.games.deck.TruthOrDareAction
 import hu.partygames.games.deck.TruthOrDareState
 import hu.partygames.games.neverhaveiever.NhieAction
 import hu.partygames.games.neverhaveiever.NhieView
+import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
-import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Gradients
+import hu.partygames.ui.designsystem.HudPart
+import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.LocalPartyType
+import hu.partygames.ui.designsystem.NoteRow
+import hu.partygames.ui.designsystem.Notice
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
+import hu.partygames.ui.designsystem.SectionTitle
+import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.Sticker
+import hu.partygames.ui.designsystem.TextLink
+import hu.partygames.ui.designsystem.WholeWords
 
 /** Used by "Never have I ever" and "Who is most likely to". */
 @Composable
 internal fun PickDeckScreen(play: Play<NhieAction, NhieView>, question: LocalizedText) {
     val view = play.view
     val statement = view.statement ?: return
+    val round = "${play.t("Kör", "Round")} ${view.round}/${view.totalRounds}"
+    val most = LocalGame.current?.id == "most-likely"
+    val name = gameName(play.language, round)
     GameFrame(
         play = play,
-        title = "${play.t("Kör", "Round")} ${view.round}/${view.totalRounds}",
+        title = name,
         end = NhieAction.EndGame,
+        heading = deckHeading(
+            play.t("kérdés-pakli", "question deck"),
+            if (most) "who?" else "never!",
+            "${view.round}/${view.totalRounds}",
+        ),
+        moment = round,
         actions = {
             BigButton(play.t("Következő", "Next"), onClick = { play.send(NhieAction.FinishRound) })
-            TextButton(onClick = { play.send(NhieAction.SkipCard) }) {
-                Text(play.t("Passz, másik kártyát", "Pass, another card"))
-            }
+        },
+        aside = {
+            TextLink(
+                play.t("Passz", "Pass"),
+                { play.send(NhieAction.SkipCard) },
+                color = Palette.pink,
+                icon = "caret-right",
+            )
         },
     ) {
-        Text("${play.t("Felolvassa", "Reading")}: ${view.reader.name}", color = MaterialTheme.colorScheme.secondary)
-        BilingualCard(view.players, view.reader.language) { statement[it] }
-        Text(shared(view.players, play.language) { question[it] }, style = MaterialTheme.typography.titleLarge)
+        RoleLine("megaphone", "${play.t("Felolvassa", "Reading")}: ${view.reader.name}", IconGrad.TEAL)
+        DeckCard(view.players, view.reader.language, name) { statement[it] }
+        Text(
+            shared(view.players, play.language) { question[it] },
+            Modifier.fillMaxWidth(),
+            style = LocalPartyType.current.titleM,
+            color = Palette.tx,
+            textAlign = TextAlign.Center,
+        )
         PlayerChips(view.players, view.confessed) { play.send(NhieAction.ToggleConfessed(it)) }
         if (view.storyMode && view.confessed.isNotEmpty()) {
-            Text(play.t("Meséljétek el! (30 mp)", "Tell the story! (30 s)"), color = MaterialTheme.colorScheme.tertiary)
+            Notice(play.t("Meséljétek el! (30 mp)", "Tell the story! (30 s)"))
         }
     }
 }
@@ -54,37 +87,66 @@ internal fun SpinnerScreen(play: Play<SpinnerAction, SpinnerState>) {
     val view = play.view
     val card = view.card ?: return
     val names = view.cast.map { it.name }
-    fun render(text: LocalizedText, language: Language, cast: List<String> = names) =
-        NameTemplate.render(text[language], cast, language == Language.HU)
+    fun render(text: LocalizedText, language: Language) =
+        NameTemplate.render(text[language], names, language == Language.HU)
 
+    val count = "${view.round}/${view.totalRounds}"
+    val name = gameName(play.language, count)
     GameFrame(
         play = play,
-        title = "${view.round}/${view.totalRounds}",
+        title = name,
         end = SpinnerAction.End,
+        heading = deckHeading(play.t("kérdés-pakli", "question deck"), "spin!", count).copy(
+            hud = listOf(
+                HudPart(play.t("kérdés-pakli", "question deck"), Palette.pink),
+                HudPart("${view.players.size} ${play.t("játékos", "players")}"),
+            ),
+        ),
+        moment = count,
         actions = {
             BigButton(play.t("Következő", "Next"), onClick = { play.send(SpinnerAction.Next) })
-            TextButton(onClick = { play.send(SpinnerAction.Skip) }) { Text(play.t("Passz", "Pass")) }
+        },
+        aside = {
+            TextLink(
+                play.t("Passz", "Pass"),
+                { play.send(SpinnerAction.Skip) },
+                color = Palette.pink,
+                icon = "caret-right",
+            )
         },
     ) {
-        if ("rule" in card.tags) {
-            Text(play.t("📌 Új szabály", "📌 New rule"), color = MaterialTheme.colorScheme.tertiary)
+        if ("rule" in card.tags) NoteRow(play.t("Új szabály!", "New rule!"))
+        DeckCard(view.players, play.language, "$name · ${play.t("kártya", "card")} ${view.round}") {
+            render(card.text, it)
         }
-        BilingualCard(view.players, play.language) { render(card.text, it) }
         if (play.profile.drinking == 0) {
             Note(play.t("Alkoholmentes mód: „igyál” helyett mínusz pont.", "Alcohol-free: lose points, don't drink."))
         }
-        Note(play.t("Koppints arra, aki iszik:", "Tap whoever drinks:"))
+        Text(
+            play.t("Koppints arra, aki iszik:", "Tap whoever drinks:"),
+            style = LocalPartyType.current.titleM,
+            color = Palette.tx,
+        )
         PlayerChips(view.players, view.selected) { play.send(SpinnerAction.Toggle(it)) }
-        view.activeRules.forEach { rule ->
-            SectionCard {
-                Text("📌 ${render(rule.card.text, play.language, rule.names)}")
-                if (rule.roundsLeft == SpinnerRules.UNTIL_NEXT) {
-                    Note(play.t("A következő szabályig", "Until the next rule"))
-                } else {
-                    Note("${play.t("Még", "Rounds left")}: ${rule.roundsLeft}")
-                }
-            }
+        ActiveRules(play)
+    }
+}
+
+/** The rules drawn earlier that still hold. */
+@Composable
+private fun ActiveRules(play: Play<SpinnerAction, SpinnerState>) {
+    val view = play.view
+    if (view.activeRules.isEmpty()) return
+    SectionTitle(play.t("Érvényes szabályok", "Rules in force"))
+    view.activeRules.forEach { rule ->
+        val left = if (rule.roundsLeft == SpinnerRules.UNTIL_NEXT) {
+            play.t("A köv. szabályig", "Until the next rule")
+        } else {
+            "${play.t("Még", "Left")}: ${rule.roundsLeft}"
         }
+        val language = play.language
+        val text = NameTemplate.render(rule.card.text[language], rule.names, language == Language.HU)
+        NoteRow(text, trailing = left)
     }
 }
 
@@ -95,115 +157,80 @@ internal fun TruthOrDareScreen(play: Play<TruthOrDareAction, TruthOrDareState>) 
     val language = view.current.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
 
+    val kind = when (view.chosenTruth) {
+        true -> t("felelsz", "truth")
+        false -> t("mersz", "dare")
+        null -> null
+    }
     GameFrame(
         play = play,
         title = view.current.name,
         end = TruthOrDareAction.End,
+        heading = deckHeading(
+            kind ?: t("felelsz vagy mersz", "truth or dare"),
+            "dare!",
+            "${t("Kör", "Turn")} ${view.turn + 1}",
+        ),
         actions = {
             if (card != null) {
-                BigButton(t("Megcsináltam", "Done"), onClick = { play.send(TruthOrDareAction.Done) })
-                SecondaryButton(t("Nem vállalom", "I refuse")) { play.send(TruthOrDareAction.Refuse) }
-                TextButton(onClick = { play.send(TruthOrDareAction.Skip) }) {
-                    Text(t("Másik kártya", "Another card"))
-                }
+                BigButton(t("Megcsináltam", "Done"), icon = "check-circle", onClick = {
+                    play.send(TruthOrDareAction.Done)
+                })
+                PartySecondaryButton(
+                    t("Nem vállalom", "I refuse"),
+                    { play.send(TruthOrDareAction.Refuse) },
+                    accent = Accents.pink,
+                    icon = "x-circle",
+                )
+            }
+        },
+        aside = {
+            if (card != null) {
+                TextLink(
+                    t("Másik kártya", "Another card"),
+                    { play.send(TruthOrDareAction.Skip) },
+                    color = Palette.pink,
+                    icon = "shuffle",
+                )
             }
         },
     ) {
         if (card == null) {
-            BigButton(t("Felelek", "Truth"), onClick = { play.send(TruthOrDareAction.Choose(true)) })
-            BigButton(t("Merek", "Dare"), onClick = { play.send(TruthOrDareAction.Choose(false)) })
+            Choice(play, view.current.name, ::t)
         } else {
-            BilingualCard(view.players, language) { card.text[it] }
+            val wild = strings(language).spiceLevels.getOrNull(card.spice)
+            val title = (kind ?: "").replaceFirstChar { it.uppercase() }
+            DeckCard(view.players, language, title, wild?.let { "${strings(language).spice}: $it" }) { card.text[it] }
         }
     }
 }
 
+/** Truth or dare, before the player has picked. */
 @Composable
-internal fun ParanoiaScreen(play: Play<ParanoiaAction, ParanoiaState>) {
-    val view = play.view
-    val asker = view.asker
-    val question = view.question
-    fun t(hu: String, en: String) = LocalizedText(hu, en)[asker.language]
-
-    GameFrame(play = play, title = "${view.round}/${view.totalRounds}", end = ParanoiaAction.End) {
-        when (view.phase) {
-            ParanoiaPhase.PASS -> HandOver(asker) { play.send(ParanoiaAction.ShowQuestion) }
-
-            ParanoiaPhase.SECRET -> {
-                Note(t("Magadban olvasd el:", "Read it silently:"))
-                question?.let {
-                    SectionCard { Text(it.text[asker.language], style = MaterialTheme.typography.titleLarge) }
-                }
-                Note(t("Mondd ki hangosan a nevet, és koppints rá:", "Say the name out loud, then tap it:"))
-                PlayerChips(view.players.filter { it.id != asker.id }, emptySet()) {
-                    play.send(ParanoiaAction.Name(it))
-                }
-            }
-
-            ParanoiaPhase.COIN -> {
-                Headline(view.named?.name.orEmpty())
-                Note(play.t("Vajon mi volt a kérdés? Döntsön az érme!", "What was the question? Let the coin decide!"))
-                BigButton(play.t("🪙 Pénzfeldobás", "🪙 Flip the coin"), onClick = {
-                    play.send(ParanoiaAction.FlipCoin)
-                })
-            }
-
-            ParanoiaPhase.RESULT -> {
-                if (view.revealed && question != null) {
-                    Headline(play.t("Kiderült!", "Revealed!"))
-                    BilingualCard(view.players, play.language) { question.text[it] }
-                } else {
-                    Headline(play.t("Titok marad 🤫", "It stays secret 🤫"))
-                    SecondaryButton(
-                        play.t("${view.named?.name} iszik, és megtudja", "${view.named?.name} drinks to find out"),
-                    ) { play.send(ParanoiaAction.PayToKnow) }
-                }
-                BigButton(play.t("Következő", "Next"), onClick = { play.send(ParanoiaAction.Next) })
-            }
-        }
-    }
-}
-
-@Composable
-internal fun ProvocateurScreen(play: Play<ProvocateurAction, ProvocateurState>) {
-    val view = play.view
-    val statement = view.statement ?: return
-
-    GameFrame(play = play, title = "${view.round}/${view.totalRounds}", end = ProvocateurAction.End) {
-        Text(
-            "😈 ${play.t("Provokátor", "Provocateur")}: ${view.provocateur.name}",
-            style = MaterialTheme.typography.titleLarge,
+private fun Choice(play: Play<TruthOrDareAction, TruthOrDareState>, name: String, t: (String, String) -> String) {
+    val type = LocalPartyType.current
+    Column(
+        Modifier.fillMaxWidth().padding(top = Spacing.section),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Text(t("most te jössz", "your turn"), style = type.subtitle.copy(fontSize = 26.sp), color = Palette.blush)
+        WholeWords(name, type.displayL.copy(brush = Gradients.title))
+        BodyText(
+            t("Válassz, mielőtt a többiek döntenek helyetted.", "Choose before the others choose for you."),
+            align = TextAlign.Center,
         )
-        BilingualCard(view.players, view.provocateur.language) { statement.text[it] }
-        when (view.phase) {
-            ProvocateurPhase.INTRO -> {
-                Note(
-                    play.t(
-                        "Védd meg ezt az állítást, akár hiszel benne, akár nem. A cél: felhúzni a többieket.",
-                        "Defend this statement whether you believe it or not. Goal: wind the others up.",
-                    ),
-                )
-                BigButton(play.t("Indulhat a vita", "Start the debate"), onClick = {
-                    play.send(ProvocateurAction.StartDebate)
-                })
-            }
-
-            ProvocateurPhase.DEBATE -> {
-                Countdown(view.seconds, view.round) { play.send(ProvocateurAction.EndDebate) }
-                SecondaryButton(play.t("Elég, szavazzunk", "Enough, let's vote")) {
-                    play.send(ProvocateurAction.EndDebate)
-                }
-            }
-
-            ProvocateurPhase.VOTE -> {
-                Note(play.t("Ki kapta fel legjobban a vizet?", "Who got the most worked up?"))
-                PlayerChips(view.players.filter { it.id != view.provocateur.id }, emptySet()) {
-                    play.send(ProvocateurAction.Vote(it))
-                }
-                SecondaryButton(play.t("Senki, mindenki higgadt maradt", "Nobody, all stayed cool")) {
-                    play.send(ProvocateurAction.Vote(null))
-                }
-            }
-        }
+    }
+    BigButton(t("Felelek", "Truth"), icon = "question", onClick = { play.send(TruthOrDareAction.Choose(true)) })
+    PartySecondaryButton(
+        t("Merek", "Dare"),
+        { play.send(TruthOrDareAction.Choose(false)) },
+        accent = Accents.pink,
+        icon = "fire",
+    )
+    Column(
+        Modifier.fillMaxWidth().padding(top = Spacing.section),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Sticker("no chicken", Accents.pink.brush)
     }
 }

@@ -194,7 +194,7 @@ val EditableDecks: List<EditableDeck> = listOf(
     EditableDeck(
         "emoji",
         t("Emojirejtvény", "Emoji Puzzle"),
-        fields = listOf(t("Emojik", "Emojis"), t("A megfejtés", "The answer")),
+        fields = listOf(t("A rejtvény", "The puzzle"), t("A megfejtés", "The answer")),
         tags = listOf(
             CardTag("film", t("Film", "Film")),
             CardTag("saying", t("Közmondás", "Saying")),

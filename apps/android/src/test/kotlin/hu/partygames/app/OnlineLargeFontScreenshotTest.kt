@@ -69,7 +69,7 @@ class OnlineLargeFontScreenshotTest {
         val controller = AppController(Language.HU, ::deck)
         try {
             compose.mainClock.autoAdvance = false
-            compose.setContent { PartyApp(controller) }
+            compose.setContent { PartyApp(controller, StillPlatform) }
             val online = controller.online
             compose.runOnUiThread {
                 controller.goTo(Screen.ONLINE)
@@ -78,7 +78,9 @@ class OnlineLargeFontScreenshotTest {
                 online.seats.addAll(NAMES.map { PlayerDraft(it, Language.HU) })
                 online.create()
             }
-            check(waitFor { online.client.state.value.room != null }) { "no room" }
+            check(waitFor(FIRST) { online.client.state.value.room != null }) { "no room" }
+            settle()
+            compose.onRoot().captureRoboImage("build/screenshots/net/lobby.png")
             val stuck = OnlineCatalog.map { it.id }.filterNot { play(controller, it) }
             assertEquals("did not start", emptyList<String>(), stuck)
         } finally {
@@ -108,6 +110,7 @@ class OnlineLargeFontScreenshotTest {
             settle()
         }
         compose.onRoot().captureRoboImage("build/screenshots/net/$id-$step.png")
+        compose.audit("online-$id-$step", compose.density.density)
         if (before == null) return false
         moveOn(controller, before)
         return waitFor { controller.online.client.state.value.room?.game?.shared != before.shared }
@@ -193,6 +196,9 @@ class OnlineLargeFontScreenshotTest {
         const val PAUSE = 70L
         const val SHORT = 250L
         const val LONG = 5_000L
+
+        /** The first connection also starts the server, slow when the whole suite loads the machine. */
+        const val FIRST = 30_000L
         const val HANDOVER = "Én vagyok, mutasd"
         const val ANSWER = "egy meglehetősen hosszú válasz a próbához"
         val NAMES = listOf("Annamária", "Béla", "Cecília", "Dániel", "Gabriella")

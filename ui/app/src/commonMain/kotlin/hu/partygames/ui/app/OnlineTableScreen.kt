@@ -1,7 +1,5 @@
 package hu.partygames.ui.app
 
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import hu.partygames.core.content.LocalizedText
@@ -18,8 +16,11 @@ import hu.partygames.games.online.OnlineCatalog
 import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.TableView
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.Heading
 import hu.partygames.ui.designsystem.PartyScreen
-import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.ScoreRow
+import hu.partygames.ui.designsystem.Shout
+import hu.partygames.ui.designsystem.TextLink
 
 internal fun onlineGameName(id: String): LocalizedText = OnlineCatalog.first { it.id == id }.name
 
@@ -40,27 +41,45 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
         now = { state.serverNow() },
         bigScreen = online.screenOnly,
     )
-    val count = if (view.finished || view.totalRounds == 1) "" else " · ${view.round}/${view.totalRounds}"
+    val count = if (view.finished || view.totalRounds == 1) "" else "${view.round}/${view.totalRounds}"
 
+    val twists = rememberTwists(controller, snapshot.game)
     RecordResult(controller, snapshot.game, view.finished, view.players, snapshot.board, view.scores)
     PartyScreen(
-        title = onlineGameName(snapshot.game)[language] + count,
+        title = onlineGameName(snapshot.game)[language],
+        heading = Heading(
+            subtitle = if (view.finished) t("online · eredmény", "online · results") else "online",
+            tag = "online",
+            code = count.ifEmpty { null },
+            hud = listOfNotNull(roomPart(state, language).takeIf { online.screenOnly }),
+        ),
         bottomBar = {
             GameButtons {
                 if (room.host) {
                     TableButtons(view, ::t, online::act) { online.client.send(ClientMessage.EndGame) }
                     if (!view.finished) {
-                        TextButton(onClick = { online.act(TableAction.End) }) { Text(t("Játék vége", "End game")) }
+                        TextLink(t("Játék vége", "End game"), { online.act(TableAction.End) }, icon = "x-circle")
                     }
                 }
-                TextButton(onClick = { online.leave() }) { Text(t("Kilépés", "Leave")) }
+                TextLink(t("Kilépés", "Leave"), { online.leave() }, icon = "sign-out")
             }
         },
     ) {
-        if (!state.online) Note(t("Újracsatlakozás…", "Reconnecting…"))
+        if (!state.online) Offline(language)
+        if (room.host && !view.finished) TwistBar(twists, count) { it[language] }
         val standings = view.finished || (view.resting && (view.scores.isNotEmpty() || view.teamScore != null))
-        // Nobody can scroll a TV, so there the standings come first, on one line.
-        if (standings && online.screenOnly) Ranking(view.players, view.scores, view.teamScore, language)
+        // Nobody can scroll a TV, so there the standings come first: a podium at the end, one line between rounds.
+        if (standings && online.screenOnly) {
+            if (view.finished && view.scores.isNotEmpty()) {
+                Podium(view.players, view.scores, language)
+            } else {
+                Ranking(view.players, view.scores, view.teamScore, language)
+            }
+        }
+        // A game without points would otherwise leave the TV empty.
+        if (view.finished && online.screenOnly && view.scores.isEmpty()) {
+            Shout("flag-checkered", t("Vége a játéknak", "Game over"))
+        }
         if (!view.finished) TableBody(seats)
         if (standings && !online.screenOnly) {
             Standings(view.players, view.scores, view.teamScore, snapshot.board, language)
@@ -84,9 +103,7 @@ internal fun TableButtons(
         // A tap on the screen is what moves these on.
         view.choices.isNotEmpty() -> Unit
 
-        else -> TextButton(onClick = { send(TableAction.Close) }) {
-            Text(t("Nem várunk", "Skip waiting"))
-        }
+        else -> TextLink(t("Nem várunk", "Skip waiting"), { send(TableAction.Close) }, icon = "clock")
     }
 }
 
@@ -126,14 +143,13 @@ internal fun Standings(
     language: Language,
 ) {
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    SectionCard {
-        if (teamScore != null) Text("${t("Közös pont", "Team score")}: $teamScore")
-        players.sortedByDescending { scores[it.id] ?: 0 }.forEach { player ->
-            val lost = board.lostPoints[player.id] ?: 0
-            val sips = board.sips[player.id] ?: 0
-            val penalty = if (lost > 0) "−$lost" else t("$sips korty", plural(sips, "sip"))
-            val score = scores[player.id] ?: 0
-            Text("${player.name} · ${t("$score pont", plural(score, "point"))} · $penalty")
-        }
+    if (teamScore != null) Headline("${t("Közös pont", "Team score")}: $teamScore")
+    val ranking = players.sortedByDescending { scores[it.id] ?: 0 }
+    ranking.forEachIndexed { place, player ->
+        val lost = board.lostPoints[player.id] ?: 0
+        val sips = board.sips[player.id] ?: 0
+        val penalty = if (lost > 0) "−$lost" else t("$sips korty", plural(sips, "sip"))
+        val score = scores[player.id] ?: 0
+        ScoreRow(place + 1, player.name, "$score", leader = place == 0 && score > 0, note = penalty)
     }
 }

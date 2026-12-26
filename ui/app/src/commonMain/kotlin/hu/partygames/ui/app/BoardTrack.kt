@@ -3,8 +3,9 @@ package hu.partygames.ui.app
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.tween
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -13,8 +14,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -26,7 +25,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
@@ -37,6 +35,13 @@ import androidx.compose.ui.unit.min
 import hu.partygames.games.online.table.Die
 import hu.partygames.games.online.table.Square
 import hu.partygames.games.online.table.TableView
+import hu.partygames.ui.designsystem.FixedLetters
+import hu.partygames.ui.designsystem.Glow
+import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.LocalPartyType
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.PartyIcon
+import hu.partygames.ui.designsystem.glow
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.sin
@@ -54,11 +59,11 @@ private const val FACES = 6
 private const val TURN_PER_FRAME = 40f
 private const val HOP = 0.3f
 private const val PAWN = 0.38f
+private const val ICON = 0.42f
 
 private val PawnColours = listOf(
-    Color(0xFFFF4FA3), Color(0xFF38E8D0), Color(0xFFFFD23F), Color(0xFF7C9CFF), Color(0xFF8BD650),
-    Color(0xFFFF8A3D), Color(0xFFC08BFF), Color(0xFFFF6B6B), Color(0xFFFFFFFF), Color(0xFF4FC3F7),
-    Color(0xFFD7B899), Color(0xFFB0BEC5),
+    Palette.pink, Palette.teal, Palette.yellow, Palette.blue, Palette.green, Palette.orange,
+    Palette.violet, Palette.coral, Palette.tx, Palette.magenta, Palette.amber, Palette.blush,
 )
 
 /** The die and the winding way from start to finish, with the pawns walking on it; a TV gets more columns. */
@@ -96,7 +101,7 @@ private class Way(val columns: Int, val cell: Dp) {
 
 @Composable
 private fun Road(way: Way, count: Int) {
-    val colour = MaterialTheme.colorScheme.primary.copy(alpha = 0.45f)
+    val colour = Palette.orange.copy(alpha = 0.45f)
     Canvas(Modifier.size(way.cell * way.columns, way.cell * ((count + way.columns - 1) / way.columns))) {
         fun centre(index: Int) = way.corner(index).let {
             Offset((it.x + way.cell / 2).toPx(), (it.y + way.cell / 2).toPx())
@@ -110,13 +115,16 @@ private fun Road(way: Way, count: Int) {
 @Composable
 private fun Field(way: Way, index: Int, square: Square) {
     val corner = way.corner(index)
-    Surface(
-        modifier = Modifier.offset(corner.x, corner.y).size(way.cell).padding(5.dp),
-        shape = RoundedCornerShape(12.dp),
-        color = with(MaterialTheme.colorScheme) { if (square.current) primaryContainer else surfaceVariant },
-        border = if (square.current) BorderStroke(2.dp, MaterialTheme.colorScheme.primary) else null,
+    val shape = RoundedCornerShape(12.dp)
+    val here = if (square.current) Modifier.glow(Palette.orange, shape, Glow.HINT) else Modifier
+    Box(
+        Modifier.offset(corner.x, corner.y).size(way.cell).padding(5.dp).then(here)
+            .background(Palette.surf2, shape)
+            .border(if (square.current) 2.dp else 1.dp, if (square.current) Palette.orange else Palette.line2, shape),
+        contentAlignment = Alignment.Center,
     ) {
-        Box(contentAlignment = Alignment.Center) { Text(square.icon) }
+        val grad = if (square.current) IconGrad.ORANGE else IconGrad.LIGHT
+        PartyIcon(square.icon, grad = grad, size = way.cell * ICON)
     }
 }
 
@@ -140,18 +148,16 @@ private fun Pawn(way: Way, place: Int, player: Int, players: Int, name: String) 
     val aside = gap * (player % PAWNS_IN_ROW)
     val below = way.cell - size - size * 0.55f * (player / PAWNS_IN_ROW)
     val hop = way.cell * HOP * sin(part * PI).toFloat()
-    Surface(
-        modifier = Modifier
+    Box(
+        Modifier
             .offset(start.x + (end.x - start.x) * part + aside, start.y + (end.y - start.y) * part + below - hop)
-            .size(size),
-        shape = CircleShape,
-        color = PawnColours[player % PawnColours.size],
-        contentColor = Color.Black,
-        border = BorderStroke(1.dp, Color.Black),
-        shadowElevation = 4.dp,
+            .size(size)
+            .background(PawnColours[player % PawnColours.size], CircleShape)
+            .border(1.dp, Palette.ink, CircleShape),
+        contentAlignment = Alignment.Center,
     ) {
-        Box(contentAlignment = Alignment.Center) {
-            Text(name.take(1), style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
+        FixedLetters {
+            Text(name.take(1), style = LocalPartyType.current.label, color = Palette.ink, fontWeight = FontWeight.Bold)
         }
     }
 }
@@ -171,16 +177,12 @@ private fun RolledDie(die: Die, throwIt: Boolean) {
         face = die.value
         turn = 0f
     }
-    Surface(
-        modifier = Modifier.padding(4.dp).size(52.dp).graphicsLayer { rotationZ = turn },
-        shape = RoundedCornerShape(10.dp),
-        color = Color.White,
-        shadowElevation = 4.dp,
+    Canvas(
+        Modifier.padding(4.dp).size(52.dp).graphicsLayer { rotationZ = turn }
+            .background(Palette.tx, RoundedCornerShape(10.dp)),
     ) {
-        Canvas(Modifier.size(52.dp)) {
-            pips(face).forEach { (x, y) ->
-                drawCircle(Color.Black, size.width * 0.085f, Offset(size.width * x, size.height * y))
-            }
+        pips(face).forEach { (x, y) ->
+            drawCircle(Palette.ink, size.width * 0.085f, Offset(size.width * x, size.height * y))
         }
     }
 }

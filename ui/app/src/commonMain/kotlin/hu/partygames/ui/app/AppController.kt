@@ -18,7 +18,22 @@ import hu.partygames.core.model.SavedPlayer
 import hu.partygames.core.model.SavedSetup
 import kotlin.random.Random
 
-enum class Screen { HOME, PARTY, GAME_SETUP, PLAYING, RESULTS, AWARDS, CHAOS, MIX, ONLINE, DECKS }
+enum class Screen {
+    HOME,
+    PARTY,
+    GAME_SETUP,
+    PLAYING,
+    RESULTS,
+    AWARDS,
+    CHAOS,
+    MIX,
+    ONLINE,
+    DECKS,
+    SETTINGS,
+    HELP,
+    LANGUAGE,
+    WELCOME,
+}
 
 data class PlayerDraft(
     val name: String = "",
@@ -46,6 +61,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         private set
     var screen by mutableStateOf(Screen.HOME)
         private set
+    val leave = LeaveRequest()
     var language by mutableStateOf(deviceLanguage)
         private set
     var profile by mutableStateOf(PartyProfile())
@@ -62,9 +78,22 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     val evening = Evening()
 
     var bilingual by mutableStateOf(true)
+
+    // What the settings screen keeps: how the app looks and sounds, never how a game goes.
+    var reducedMotion by mutableStateOf(false)
+    var lowPower by mutableStateOf(false)
+    var bigText by mutableStateOf(false)
+    var sound by mutableStateOf(true)
+    var waterReminder by mutableStateOf(true)
+
+    /** False while the first-launch steps are shown. */
+    var onboarded by mutableStateOf(true)
+        private set
+
     val online = Online(deviceLanguage)
 
-    private var sideId = ""
+    var sideId = ""
+        private set
 
     /** A short game played on top of the current one. */
     var side by mutableStateOf<Running<*, *>?>(null)
@@ -94,6 +123,12 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         ruleSets = library.ruleSets.toList(),
         room = online.lastRoom,
         groups = groups.toList(),
+        reducedMotion = reducedMotion,
+        lowPower = lowPower,
+        bigText = bigText,
+        sound = sound,
+        waterReminder = waterReminder,
+        onboarded = onboarded,
     )
 
     fun restore(saved: SavedSetup) {
@@ -103,6 +138,13 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         evening.night = saved.night
         chaos.on = saved.chaosOn
         bilingual = saved.bilingual
+        reducedMotion = saved.reducedMotion
+        lowPower = saved.lowPower
+        bigText = saved.bigText
+        sound = saved.sound
+        waterReminder = saved.waterReminder
+        onboarded = saved.onboarded
+        if (!onboarded) screen = Screen.LANGUAGE
         online.address = saved.serverAddress.ifBlank { CLOUD_SERVER }
         if (saved.onlineSeats.isNotEmpty()) {
             online.seats.clear()
@@ -154,18 +196,35 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         goTo(Screen.PARTY)
     }
 
+    /** The first launch of a fresh install, or the introduction asked for again. */
+    fun firstRun() {
+        onboarded = false
+        goTo(Screen.LANGUAGE)
+    }
+
+    fun finishWelcome() {
+        onboarded = true
+        goTo(Screen.HOME)
+    }
+
     fun goTo(target: Screen) {
         noCards = false
         screen = target
     }
 
     /** Returns false when there is nowhere to go back to, so the platform can close the app. */
-    fun back(): Boolean {
+    fun back(): Boolean = (side == null && leave.toggle()) || previous()
+
+    private fun previous(): Boolean {
         val target = when {
             // Leaving a side game returns to the game underneath.
             side != null -> Screen.PLAYING
 
-            screen == Screen.HOME -> return false
+            screen == Screen.HOME || (screen == Screen.LANGUAGE && !onboarded) -> return false
+
+            screen == Screen.WELCOME -> Screen.LANGUAGE
+
+            screen == Screen.HELP || screen == Screen.LANGUAGE -> Screen.SETTINGS
 
             // The pack editor is a page on top of the own decks.
             screen == Screen.DECKS && library.closeEditor() -> Screen.DECKS

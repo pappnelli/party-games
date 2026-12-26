@@ -7,8 +7,6 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -24,6 +22,8 @@ import hu.partygames.games.online.table.Line
 import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.Task
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.SectionCard
 
 /** What the table screens need, whether the game runs on a server or on this phone. */
@@ -67,9 +67,9 @@ internal fun TableBody(seats: Seats) {
 @Composable
 private fun Choices(seats: Seats) {
     val view = seats.shared
-    view.title?.let { title -> BilingualCard(view.players, seats.language) { title[it] } }
-    view.info?.let { info -> Note(shared(view.players, seats.language) { info[it] }) }
-    view.status?.let { status -> Note(shared(view.players, seats.language) { status[it] }) }
+    view.title?.let { title -> TitleCard(view.players, seats.language) { title[it] } }
+    view.info?.let { info -> Centered(shared(view.players, seats.language) { info[it] }) }
+    view.status?.let { status -> Centered(shared(view.players, seats.language) { status[it] }) }
     // With nobody to wait for, anybody at the screen may tap.
     seats.mine.firstOrNull { view.resting || it.id in view.expected }?.let { player ->
         view.choices.forEachIndexed { index, choice ->
@@ -96,7 +96,7 @@ private fun Passed(seats: Seats, waiting: List<Player>) {
         }
         Own(seats, player)
     } else {
-        HandOver(player) { shown = true }
+        HandOver(player, familyAccent()) { shown = true }
     }
 }
 
@@ -105,14 +105,14 @@ private fun Own(seats: Seats, player: Player) {
     val view = seats.viewFor(player.id)
     val language = player.language
     val players = listOf(player)
-    view.title?.let { title -> BilingualCard(players, language) { title[it] } }
-    view.info?.let { Note(it[language]) }
-    view.status?.let { Note(it[language]) }
+    view.title?.let { title -> TitleCard(players, language) { title[it] } }
+    view.info?.let { Centered(it[language]) }
+    view.status?.let { Centered(it[language]) }
     Secret(view.secret, language)
     view.grid?.let { ColourBoard(it) }
     CardRow(view.cards, language, thrown = true)
     CardRow(view.hand, language) { seats.send(TableAction.Send(player.id, listOf(it), seats.now())) }
-    view.help.forEach { Note(it[language]) }
+    view.help.forEach { Centered(it[language]) }
     view.seconds?.takeIf { view.task == null }?.let { Countdown(it, view.step) {} }
     view.drawing?.let { ShownDrawing(it, view.step, language, seats.bigScreen) }
     if (view.chain.isNotEmpty() && !seats.bigScreen) SaveChain(view.chain, language)
@@ -158,9 +158,9 @@ private fun Shown(seats: Seats) {
 private fun Common(seats: Seats) {
     val view = seats.shared
     val players = view.players
-    view.title?.let { title -> BilingualCard(players, seats.language) { title[it] } }
-    view.info?.let { info -> Note(shared(players, seats.language) { info[it] }) }
-    view.status?.let { status -> Note(shared(players, seats.language) { status[it] }) }
+    view.title?.let { title -> TitleCard(players, seats.language) { title[it] } }
+    view.info?.let { info -> Centered(shared(players, seats.language) { info[it] }) }
+    view.status?.let { status -> Centered(shared(players, seats.language) { status[it] }) }
     view.grid?.let { ColourBoard(it) }
     CardRow(view.cards, seats.language, thrown = true)
     view.seconds?.let { Countdown(it, view.step) {} }
@@ -177,17 +177,9 @@ private fun Common(seats: Seats) {
             if (open) {
                 Secret(own.secret, player.language)
                 CardRow(own.hand, player.language)
-                own.help.forEach { Note(it[player.language]) }
+                own.help.forEach { Centered(it[player.language]) }
             }
         }
-    }
-}
-
-@Composable
-private fun Secret(lines: List<LocalizedText>, language: Language) {
-    if (lines.isEmpty()) return
-    SectionCard(accent = MaterialTheme.colorScheme.tertiary) {
-        lines.forEach { Text(it[language], style = MaterialTheme.typography.titleMedium) }
     }
 }
 
@@ -195,7 +187,7 @@ private fun Secret(lines: List<LocalizedText>, language: Language) {
 private fun Progress(view: TableView, language: Language) {
     Headline("${view.done.intersect(view.expected).size}/${view.expected.size}")
     val waiting = LocalizedText("Várunk még…", "Still waiting…")
-    Note(shared(view.players, language) { waiting[it] })
+    Centered(shared(view.players, language) { waiting[it] })
 }
 
 @Composable
@@ -214,8 +206,8 @@ private fun TwoColumns(view: TableView, players: List<Player>, language: Languag
 
 @Composable
 private fun BoardLine(line: Line, players: List<Player>, language: Language) {
-    SectionCard(accent = if (line.strong) MaterialTheme.colorScheme.primary else null) {
-        Text(shared(players, language) { line.text[it] }, style = MaterialTheme.typography.titleMedium)
-        line.notes.forEach { note -> Note(shared(players, language) { note[it] }) }
+    SectionCard(accent = if (line.strong) familyAccent().glow else null) {
+        BodyText(shared(players, language) { line.text[it] })
+        line.notes.forEach { note -> Caption(shared(players, language) { note[it] }) }
     }
 }

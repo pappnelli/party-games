@@ -1,20 +1,11 @@
 package hu.partygames.ui.app
 
-import androidx.compose.foundation.Image
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.width
-import androidx.compose.material3.FilterChip
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -23,8 +14,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.RuleSetting
@@ -42,10 +31,21 @@ import hu.partygames.games.online.table.BoardRules
 import hu.partygames.games.online.table.PhotoRules
 import hu.partygames.games.online.table.QuizRules
 import hu.partygames.games.online.table.ShadeRules
+import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.Chip
+import hu.partygames.ui.designsystem.ChipRow
+import hu.partygames.ui.designsystem.Heading
+import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.PartyScreen
+import hu.partygames.ui.designsystem.RoleReveal
 import hu.partygames.ui.designsystem.SectionCard
-import io.github.alexzhirkevich.qrose.rememberQrCodePainter
+import hu.partygames.ui.designsystem.SectionTitle
+import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.TextLink
 
 /** Labels of the house rules the online games have, by rule key. */
 private val NetRuleLabels = mapOf(
@@ -115,8 +115,18 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
     val players = room.members.map { it.player }
     LaunchedEffect(Unit) { online.recorded = false }
 
+    val code = state.welcome?.code.orEmpty()
     PartyScreen(
-        title = "${t("Szoba", "Room")}: ${state.welcome?.code}",
+        title = "${t("Szoba", "Room")}: $code",
+        heading = Heading(
+            subtitle = when {
+                online.screenOnly -> t("közös képernyő", "shared screen")
+                room.host -> t("házigazda", "host")
+                else -> t("vendég", "guest")
+            },
+            tag = "lobby",
+            code = "${players.size}",
+        ),
         bottomBar = {
             chosen?.let { id ->
                 val game = OnlineCatalog.first { it.id == id }
@@ -127,31 +137,36 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
                     online.client.send(ClientMessage.Start(id, controller.profile, rules, texts, packs))
                 })
             }
-            TextButton(onClick = { online.leave() }) { Text(t("Kilépés a szobából", "Leave the room")) }
+            TextLink(t("Kilépés a szobából", "Leave the room"), { online.leave() }, icon = "sign-out")
         },
     ) {
-        state.error?.let { Text(it.text()[language], color = MaterialTheme.colorScheme.error) }
-        if (!state.online) Note(t("Megszakadt a kapcsolat, újracsatlakozás…", "Connection lost, reconnecting…"))
-        val link = joinLink(online.address, state.welcome?.code.orEmpty())
+        state.error?.let { ErrorCard(it.text()[language]) }
+        if (!state.online) {
+            OfflineCard(
+                t("Megszakadt a kapcsolat", "Connection lost"),
+                t("Újracsatlakozás… A szoba megmarad.", "Reconnecting… The room is kept."),
+            )
+        }
+        val link = joinLink(online.address, code)
         val waiting = LocalizedText("A házigazda választ játékot…", "The host is choosing a game…")
         if (online.screenOnly) {
-            BigScreenLobby(link, players, shared(players, language) { waiting[it] }, language)
+            BigScreenLobby(link, code, players, shared(players, language) { waiting[it] })
             return@PartyScreen
         }
-        Invitation(link, players, language)
+        if (!room.host) RoleReveal("check-circle", t("Bent vagy", "You are in"), code, Accents.teal)
+        if (!room.host) Headline(shared(players, language) { waiting[it] })
+        Invitation(link, code, players, language)
         Members(controller, state, room)
-        if (!room.host) {
-            Headline(shared(players, language) { waiting[it] })
-            return@PartyScreen
-        }
+        if (!room.host) return@PartyScreen
         Presets(controller)
         RoomMix(controller, players)
         OnlineGroups.forEach { (group, games) ->
-            Text(group[language], style = MaterialTheme.typography.titleLarge)
+            SectionTitle(group[language])
             games.forEach { game ->
                 GameRow(controller, game, players, game.id == chosen) {
                     chosen = if (chosen == game.id) null else game.id
                 }
+                if (game.id == chosen) TwistPicker(controller, game.id)
             }
         }
     }
@@ -159,12 +174,20 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
 
 /** Nobody can scroll a TV, so the code and the names stand side by side. */
 @Composable
-private fun BigScreenLobby(link: String, players: List<Player>, waiting: String, language: Language) {
-    Row(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-        Column(Modifier.width(220.dp)) { Invitation(link, players, language, 160.dp) }
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(16.dp)) {
-            Text(players.joinToString("  ·  ") { it.name }, style = MaterialTheme.typography.headlineSmall)
-            Note(waiting)
+private fun BigScreenLobby(link: String, code: String, players: List<Player>, waiting: String) {
+    Row(horizontalArrangement = Arrangement.spacedBy(Spacing.section)) {
+        Column(Modifier.width(240.dp)) { RoomCode(link, code, waiting, 180.dp) }
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Spacing.small)) {
+            players.chunked(2).forEachIndexed { row, pair ->
+                Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
+                    pair.forEachIndexed { index, player ->
+                        Box(Modifier.weight(1f)) {
+                            MemberRow(row * 2 + index, player.name, player.language.name, false, null)
+                        }
+                    }
+                    if (pair.size < 2) Spacer(Modifier.weight(1f))
+                }
+            }
         }
     }
 }
@@ -173,28 +196,27 @@ private fun BigScreenLobby(link: String, players: List<Player>, waiting: String,
 private fun Members(controller: AppController, state: ClientState, room: ServerMessage.Room) {
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    SectionCard {
-        room.members.forEach { member ->
-            val here = member.player.id in state.welcome?.seats.orEmpty()
-            val mine = if (here) " · ${t("ez a készülék", "this device")}" else ""
-            val away = if (member.connected) "" else " (${t("nincs itt", "away")})"
-            Text("${member.player.name} · ${member.player.language.name}$mine$away")
-        }
+    SectionTitle(t("Játékosok", "Players"))
+    room.members.forEachIndexed { seat, member ->
+        val here = member.player.id in state.welcome?.seats.orEmpty()
+        val mine = if (here) " · ${t("ez a készülék", "this device")}" else ""
+        val away = if (member.connected) "" else " · ${t("nincs itt", "away")}"
+        val note = member.player.language.name + mine + away
+        MemberRow(seat, member.player.name, note, here, if (member.connected) "check-circle" else null)
     }
 }
 
 /** The mood of the evening decides which cards may come up. */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun Presets(controller: AppController) {
     val s = strings(controller.language)
-    Text(s.tonight, style = MaterialTheme.typography.titleLarge)
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+    SectionTitle(s.tonight)
+    ChipRow {
         ProfilePreset.entries.forEach { preset ->
-            FilterChip(
-                selected = controller.profile == preset.profile,
+            Chip(
+                s.presets.getValue(preset),
                 onClick = { controller.profile = preset.profile },
-                label = { Text(s.presets.getValue(preset)) },
+                selected = controller.profile == preset.profile,
             )
         }
     }
@@ -215,10 +237,16 @@ private fun GameRow(
     val meta = definition.meta
     val fits = players.size in meta.minPlayers..meta.maxPlayers
     SectionCard(
-        accent = if (open) MaterialTheme.colorScheme.primary else null,
+        accent = if (open) Palette.pink else null,
         onClick = if (fits) onClick else null,
     ) {
-        Text(game.name[language], style = MaterialTheme.typography.titleMedium)
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
+        ) {
+            PartyIcon(onlineIcon(game.id), grad = IconGrad.PINK, size = 28.dp)
+            SectionTitle(game.name[language])
+        }
         if (!fits) {
             val range = "${meta.minPlayers}–${meta.maxPlayers}"
             Note(LocalizedText("$range játékos kell", "Needs $range players")[language])
@@ -237,7 +265,6 @@ private fun GameRow(
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun RuleChips(controller: AppController, game: String, setting: RuleSetting, language: Language) {
     val rules = controller.houseRules
@@ -248,47 +275,24 @@ private fun RuleChips(controller: AppController, game: String, setting: RuleSett
         return
     }
     when (setting) {
-        is RuleSetting.Toggle -> FilterChip(
-            selected = value != 0,
+        is RuleSetting.Toggle -> Chip(
+            label,
             onClick = { rules.set(key(game), setting.key, if (value != 0) 0 else 1) },
-            label = { Text(label) },
+            selected = value != 0,
+            icon = if (value != 0) "check" else null,
         )
 
-        is RuleSetting.Choice -> Column {
-            Text(label)
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        is RuleSetting.Choice -> {
+            Caption(label)
+            ChipRow {
                 setting.options.forEach { option ->
-                    FilterChip(
-                        selected = value == option,
+                    Chip(
+                        NetOptionLabels[setting.key]?.get(option)?.get(language) ?: "$option",
                         onClick = { rules.set(key(game), setting.key, option) },
-                        label = { Text(NetOptionLabels[setting.key]?.get(option)?.get(language) ?: "$option") },
+                        selected = value == option,
                     )
                 }
             }
-        }
-    }
-}
-
-/** Scanning this with any phone camera opens the room in the browser. */
-@Composable
-private fun Invitation(link: String, players: List<Player>, language: Language, code: Dp = 200.dp) {
-    val scan = LocalizedText("Olvasd be a kamerával:", "Scan with the camera:")
-    Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-        Image(
-            painter = rememberQrCodePainter(link),
-            contentDescription = link,
-            modifier = Modifier.background(Color.White).padding(12.dp).size(code),
-        )
-        Note(shared(players, language) { scan[it] })
-        Note(link)
-        if ("//localhost" in link || "//127." in link) {
-            Text(
-                LocalizedText(
-                    "Telefonok így nem érik el: a gépen is a hálózati (192.168…) címmel nyisd meg az oldalt.",
-                    "Phones cannot reach this: open the page with the network (192.168…) address instead.",
-                )[language],
-                color = MaterialTheme.colorScheme.error,
-            )
         }
     }
 }

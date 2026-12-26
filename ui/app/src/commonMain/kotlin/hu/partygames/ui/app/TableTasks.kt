@@ -1,14 +1,5 @@
 package hu.partygames.ui.app
 
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.material3.FilterChip
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Slider
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -16,8 +7,6 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.Player
@@ -26,6 +15,10 @@ import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.Task
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.Chip
+import hu.partygames.ui.designsystem.ChipRow
+import hu.partygames.ui.designsystem.Field
+import hu.partygames.ui.designsystem.VoteButton
 import kotlin.math.roundToInt
 import kotlinx.coroutines.delay
 
@@ -51,7 +44,7 @@ internal fun TaskInput(task: Task, view: TableView, player: Player, seats: Seats
             view.fuseAt?.let { Fuse(it, key, seats.now) { send(listOf(BOOM)) } }
             if (task.count == 1) {
                 task.options.forEachIndexed { index, option ->
-                    SecondaryButton(option[player.language]) { send(listOf("$index")) }
+                    VoteButton(option[player.language], onClick = { send(listOf("$index")) })
                 }
             } else {
                 PickSeveral(task, key, player.language, send)
@@ -106,17 +99,13 @@ private fun Write(task: Task.Write, view: TableView, key: Any, language: Languag
     // When the time is up whatever has been typed goes in.
     view.seconds?.let { Countdown(it, key) { send(typed.toList()) } }
     task.fields.forEachIndexed { index, label ->
-        OutlinedTextField(
-            value = typed.getOrElse(index) { "" },
-            onValueChange = { typed[index] = it.take(task.maxLength) },
-            label = { Text(label[language]) },
-            modifier = Modifier.fillMaxWidth(),
-        )
+        Field(typed.getOrElse(index) { "" }, { typed[index] = it.take(task.maxLength) }, label = label[language])
     }
     BigButton(
         LocalizedText("Beküldöm", "Send")[language],
         onClick = { send(typed.toList()) },
         enabled = task.optional || typed.all { it.isNotBlank() },
+        accent = familyAccent(),
     )
 }
 
@@ -125,40 +114,38 @@ private fun Write(task: Task.Write, view: TableView, key: Any, language: Languag
 private fun PickSeveral(task: Task.Pick, key: Any, language: Language, send: (List<String>) -> Unit) {
     val chosen = remember(key) { mutableStateListOf<Int>() }
     task.options.forEachIndexed { index, option ->
-        FilterChip(
-            selected = index in chosen,
+        VoteButton(
+            option[language],
             onClick = { if (index in chosen) chosen.remove(index) else chosen.add(index) },
-            label = { Text(option[language], style = MaterialTheme.typography.titleMedium) },
-            modifier = Modifier.fillMaxWidth(),
+            selected = index in chosen,
         )
     }
     BigButton(
         LocalizedText("Beküldöm", "Send")[language],
         onClick = { send(chosen.map { "$it" }) },
         enabled = task.count == 0 || chosen.size == task.count,
+        accent = familyAccent(),
     )
 }
 
-/** Short scales are buttons, long ones a slider. */
-@OptIn(ExperimentalLayoutApi::class)
+/** Short scales are chips, long ones a slider. */
 @Composable
 private fun Rate(task: Task.Rate, key: Any, language: Language, send: (List<String>) -> Unit) {
+    val accent = familyAccent()
     if (task.max - task.min < SLIDER_FROM) {
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        ChipRow {
             for (value in task.min..task.max) {
-                FilterChip(
-                    selected = false,
-                    onClick = { send(listOf("$value")) },
-                    label = { Text("$value", style = MaterialTheme.typography.titleLarge) },
-                )
+                Chip("$value", onClick = { send(listOf("$value")) }, accent = accent)
             }
         }
     } else {
         var value by remember(key) { mutableStateOf((task.min + task.max) / 2f) }
         Headline("${value.roundToInt()}")
-        Slider(value = value, onValueChange = { value = it }, valueRange = task.min.toFloat()..task.max.toFloat())
-        BigButton(LocalizedText("Ez a tippem", "Lock it in")[language], onClick = {
-            send(listOf("${value.roundToInt()}"))
-        })
+        GuessSlider(value, task.min.toFloat()..task.max.toFloat(), accent.glow) { value = it }
+        BigButton(
+            LocalizedText("Ez a tippem", "Lock it in")[language],
+            onClick = { send(listOf("${value.roundToInt()}")) },
+            accent = accent,
+        )
     }
 }

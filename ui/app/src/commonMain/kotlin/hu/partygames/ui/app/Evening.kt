@@ -83,7 +83,7 @@ class Evening {
 }
 
 /** Usual length of a short game in minutes. Twenty-one never ends by itself, so it has none. */
-private val Minutes = mapOf(
+internal val Minutes = mapOf(
     "spinner" to 8, "never-have-i-ever" to 6, "most-likely" to 6, "truth-or-dare" to 8, "paranoia" to 6,
     "provocateur" to 8, "bomb" to 6, "five-seconds" to 5, "categories" to 8, "heads-up" to 8, "fastest-hand" to 3,
     "insider" to 12, "spy" to 20, "murderer" to 15, "alibi" to 10, "chameleon" to 12, "lifeboat" to 10,

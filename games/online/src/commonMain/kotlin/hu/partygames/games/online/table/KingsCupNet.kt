@@ -106,7 +106,7 @@ class KingsCupNet : TableGame<KingsNetData>() {
             "Kings: ${game.kings}/$KINGS · Cards: ${game.cardsLeft}",
         )
         val card = game.card
-        val title = if (card == null) text("$name húz", "$name draws") else same("${card.label}  $name")
+        val title = card?.let { cardTitle(it, name) } ?: text("$name húz", "$name draws")
         val view = table(state, title = title, info = card?.let { wording(game, it.rank) })
             .copy(status = status, board = inForce(game))
         val mine = viewer == game.drawer.id
@@ -119,4 +119,9 @@ class KingsCupNet : TableGame<KingsNetData>() {
         }
         return view.copy(task = task)
     }
+}
+
+private fun cardTitle(card: PlayingCard, name: String): LocalizedText {
+    val words = CardStyle.FRENCH.name(card)
+    return text("${words.hu}: $name", "${words.en}: $name")
 }

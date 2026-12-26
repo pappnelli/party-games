@@ -1,23 +1,30 @@
 package hu.partygames.ui.app
 
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Modifier
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.games.cards.CardRuleType
 import hu.partygames.games.cards.KingsCupAction
 import hu.partygames.games.cards.KingsCupState
 import hu.partygames.games.cards.KingsCupTexts
 import hu.partygames.games.cards.PlayingCard
+import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.CrownMeter
+import hu.partygames.ui.designsystem.Field
+import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.PlayCard
 import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.Shout
+
+private const val KINGS = 4
+private const val LONGEST_RULE = 80
 
 internal val CardRuleNames: Map<CardRuleType, LocalizedText> = mapOf(
     CardRuleType.TEXT_ONLY to LocalizedText("csak szöveg", "text only"),
@@ -30,70 +37,89 @@ internal val CardRuleNames: Map<CardRuleType, LocalizedText> = mapOf(
     CardRuleType.MINI_GAME to LocalizedText("mini-játék", "mini game"),
 )
 
+/** The group's own wording of a rank, or the built-in one in every language at the table. */
+@Composable
+private fun Play<KingsCupAction, KingsCupState>.wording(rank: Int): String = view.texts[rank]
+    ?: (listOf(language) + otherLanguages(view.players, language)).joinToString("\n") { KingsCupTexts[rank - 1][it] }
+
 @Composable
 internal fun KingsCupScreen(play: Play<KingsCupAction, KingsCupState>) {
     val view = play.view
     val card = view.card
     var newRule by remember(view.turn) { mutableStateOf("") }
-    val others = otherLanguages(view.players, play.language)
-    fun wording(rank: Int) = view.texts[rank]
-        ?: (listOf(play.language) + others).joinToString("\n") { KingsCupTexts[rank - 1][it] }
+    val left = "${view.cardsLeft} ${play.t("lap", "cards")}"
 
     GameFrame(
         play = play,
-        title = "👑 ${view.kings}/4 · ${view.cardsLeft}",
+        title = gameName(play.language, left),
         end = KingsCupAction.End,
+        heading = deckHeading(play.t("húzás", "draw"), "king!", left),
+        moment = "${view.turn}",
         actions = {
             if (card == null) {
-                BigButton(play.t("Húzz lapot", "Draw a card"), onClick = { play.send(KingsCupAction.Draw) })
+                BigButton(
+                    play.t("Húzz lapot", "Draw a card"),
+                    onClick = { play.send(KingsCupAction.Draw) },
+                    accent = Accents.green,
+                    icon = "cards",
+                )
             } else {
-                BigButton(play.t("Következő játékos", "Next player"), onClick = {
+                BigButton(play.t("Következő játékos", "Next player"), accent = Accents.green, onClick = {
                     play.send(KingsCupAction.AddRule(newRule))
                     play.send(KingsCupAction.Next)
                 })
             }
         },
     ) {
-        Headline(view.drawer.name)
+        CrownMeter(view.kings, KINGS, play.t("királyok", "kings"))
+        BigName(play.t("most húz", "drawing now"), view.drawer.name, Accents.green)
         if (card != null) {
-            Headline(card.label)
-            SectionCard {
-                Text(wording(card.rank), style = MaterialTheme.typography.titleLarge)
+            CardSpot { PlayCard(PlayingCard.RANKS[card.rank - 1], card.suit, big = true) }
+            SectionCard(accent = Palette.green) {
+                view.type?.let { Caption(CardRuleNames.getValue(it)[play.language], Palette.green) }
+                BodyText(play.wording(card.rank))
             }
-            when (view.type) {
-                CardRuleType.CHOSEN_DRINK -> {
-                    Note(play.t("Koppints arra, aki iszik:", "Tap whoever drinks:"))
-                    PlayerChips(view.players, view.selected) { play.send(KingsCupAction.Toggle(it)) }
-                }
-
-                CardRuleType.NEW_RULE -> OutlinedTextField(
-                    value = newRule,
-                    onValueChange = { newRule = it.take(80) },
-                    label = { Text(play.t("Az új szabály", "The new rule")) },
-                    modifier = Modifier.fillMaxWidth(),
-                )
-
-                CardRuleType.KINGS_CUP -> if (view.kings >= 4) {
-                    Headline(play.t("🍷 A kupa a tiéd!", "🍷 The cup is yours!"))
-                }
-
-                CardRuleType.MINI_GAME -> {
-                    val side = LocalSideGame.current
-                    SecondaryButton(play.t("💣 Bomba most", "💣 Play Bomb now")) { side("bomb") }
-                    SecondaryButton(play.t("🗂 Kategóriák most", "🗂 Play Categories now")) { side("categories") }
-                }
-
-                else -> Unit
-            }
+            Drawn(play, newRule) { newRule = it.take(LONGEST_RULE) }
         }
-        if (view.roles.isNotEmpty() || view.houseRules.isNotEmpty()) {
-            SectionCard {
-                Text(play.t("Érvényben", "In force"), style = MaterialTheme.typography.titleMedium)
-                view.roles.forEach { (rank, player) ->
-                    Text("${PlayingCard.RANKS[rank - 1]} · ${player.name}: ${wording(rank)}")
-                }
-                view.houseRules.forEach { Text("📌 $it") }
-            }
+        InForce(play)
+    }
+}
+
+/** What the drawn card asks for, beyond reading it. */
+@Composable
+private fun Drawn(play: Play<KingsCupAction, KingsCupState>, newRule: String, write: (String) -> Unit) {
+    val view = play.view
+    when (view.type) {
+        CardRuleType.CHOSEN_DRINK -> {
+            Centered(play.t("Koppints arra, aki iszik:", "Tap whoever drinks:"))
+            PlayerChips(view.players, view.selected) { play.send(KingsCupAction.Toggle(it)) }
         }
+
+        CardRuleType.NEW_RULE -> Field(newRule, write, label = play.t("Az új szabály", "The new rule"))
+
+        CardRuleType.KINGS_CUP -> if (view.kings >= KINGS) {
+            Shout("wine", play.t("A kupa a tiéd!", "The cup is yours!"), Accents.yellow, IconGrad.YELLOW)
+        }
+
+        CardRuleType.MINI_GAME -> {
+            val side = LocalSideGame.current
+            SecondaryButton(play.t("Bomba most", "Play Bomb now")) { side("bomb") }
+            SecondaryButton(play.t("Kategóriák most", "Play Categories now")) { side("categories") }
+        }
+
+        else -> Unit
+    }
+}
+
+@Composable
+private fun InForce(play: Play<KingsCupAction, KingsCupState>) {
+    val view = play.view
+    if (view.roles.isEmpty() && view.houseRules.isEmpty()) return
+    SectionCard {
+        Caption(play.t("Érvényben", "In force"))
+        view.roles.forEach { (rank, player) ->
+            BodyText("${PlayingCard.RANKS[rank - 1]} · ${player.name}: ${play.wording(rank)}")
+        }
+        view.houseRules.forEach { RoleLine("push-pin", it, IconGrad.GREEN) }
     }
 }

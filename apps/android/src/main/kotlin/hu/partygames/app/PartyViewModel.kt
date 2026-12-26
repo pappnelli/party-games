@@ -37,7 +37,8 @@ class PartyViewModel(application: Application) : AndroidViewModel(application) {
         viewModelScope.launch(Dispatchers.IO) { decks.refresh() }
         val store = application.setupStore
         viewModelScope.launch {
-            store.data.first()[SETUP]?.let(SavedSetup::decode)?.let(controller::restore)
+            val saved = store.data.first()[SETUP]
+            if (saved == null) controller.firstRun() else SavedSetup.decode(saved)?.let(controller::restore)
             // From now on every change is written back.
             snapshotFlow { controller.snapshot() }
                 .distinctUntilChanged()

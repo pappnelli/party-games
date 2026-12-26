@@ -1,112 +1,216 @@
 package hu.partygames.ui.designsystem
 
-import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
-import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.safeDrawingPadding
-import androidx.compose.foundation.layout.widthIn
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.TransformOrigin
-import androidx.compose.ui.layout.layout
-import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 
-/** Set on a screen everybody watches and nobody touches: what does not fit there shrinks, as none can scroll. */
-val LocalBigScreen = staticCompositionLocalOf { false }
+private const val SHEEN_MILLIS = 3600
 
-/** A television is wider than a phone, so more fits in a line. */
-private val BIG_SCREEN_WIDTH = 720.dp
+/** The jelly highlight on the upper half of a neon fill. */
+internal fun Modifier.jelly(corner: Int): Modifier = drawWithContent {
+    val inset = 3.dp.toPx()
+    drawRoundRect(
+        Brush.verticalGradient(
+            listOf(Palette.shine.copy(alpha = 0.45f), Palette.shine.copy(alpha = 0f)),
+            endY = size.height * HIGHLIGHT,
+        ),
+        topLeft = Offset(inset, inset),
+        size = Size(size.width - 2 * inset, size.height * HIGHLIGHT),
+        cornerRadius = CornerRadius((corner - 3).dp.toPx()),
+    )
+    drawContent()
+}
 
-/** Measures the content as tall as it likes, then scales it down until the whole of it shows. */
-private fun Modifier.shrinkToFit() = layout { measurable, constraints ->
-    val content = measurable.measure(constraints.copy(minHeight = 0, maxHeight = Constraints.Infinity))
-    val scale = minOf(1f, constraints.maxHeight.toFloat() / content.height.coerceAtLeast(1))
-    layout(constraints.maxWidth, constraints.maxHeight) {
-        content.placeWithLayer(0, 0) {
-            scaleX = scale
-            scaleY = scale
-            transformOrigin = TransformOrigin(0.5f, 0f)
+private const val HIGHLIGHT = 0.45f
+
+/** A band of light that crosses the main button now and then. */
+@Composable
+private fun Modifier.sheen(): Modifier {
+    if (LocalReducedMotion.current) return this
+    val run = rememberLoop(SHEEN_MILLIS)
+    return drawWithContent {
+        drawContent()
+        val band = size.width / 4
+        val x = run.value * (size.width + band) * 2 - band
+        if (x < size.width + band) {
+            val clear = Palette.shine.copy(alpha = 0f)
+            drawRect(
+                Brush.linearGradient(
+                    listOf(clear, Palette.shine.copy(alpha = 0.35f), clear),
+                    start = Offset(x - band, 0f),
+                    end = Offset(x, size.height / 2),
+                ),
+            )
         }
     }
 }
 
-/** Scrollable page with a title and actions pinned to the bottom (one-handed use). */
+/**
+ * The main action: a neon jelly button with a coin holding its icon.
+ *
+ * @param error the action failed or cannot be done for a reason that has to be said.
+ */
 @Composable
-fun PartyScreen(
-    title: String,
-    bottomBar: @Composable ColumnScope.() -> Unit = {},
-    content: @Composable ColumnScope.() -> Unit,
+fun BigButton(
+    text: String,
+    onClick: () -> Unit,
+    enabled: Boolean = true,
+    accent: Accent = Accents.pink,
+    icon: String = "arrow-right",
+    error: Boolean = false,
 ) {
-    Surface(Modifier.fillMaxSize()) {
-        Box(Modifier.fillMaxSize().safeDrawingPadding(), contentAlignment = Alignment.TopCenter) {
-            val big = LocalBigScreen.current
-            val width = if (big) BIG_SCREEN_WIDTH else 600.dp
-            Column(Modifier.widthIn(max = width).fillMaxSize().padding(horizontal = Spacing.screen)) {
-                Text(
-                    title,
-                    style = MaterialTheme.typography.headlineMedium,
-                    color = MaterialTheme.colorScheme.primary,
-                    modifier = Modifier.padding(vertical = Spacing.large),
-                )
-                Column(
-                    Modifier.weight(1f).fillMaxWidth().then(
-                        if (big) {
-                            Modifier.clipToBounds().shrinkToFit()
-                        } else {
-                            Modifier.verticalScroll(rememberScrollState())
-                        },
-                    ),
-                    verticalArrangement = Arrangement.spacedBy(12.dp),
-                    content = content,
-                )
-                Column(
-                    Modifier.fillMaxWidth().padding(vertical = 12.dp),
-                    verticalArrangement = Arrangement.spacedBy(4.dp),
-                    content = bottomBar,
-                )
-            }
+    val shape = Radii.medium
+    val source = remember { MutableInteractionSource() }
+    val ink = when {
+        error -> Palette.err
+        !enabled -> Palette.tx3
+        else -> Palette.ink
+    }
+    val fill = when {
+        error -> Modifier.glow(Palette.err, shape, Glow.HINT).background(Palette.surf, shape)
+            .border(2.dp, Palette.err, shape)
+
+        !enabled -> Modifier.background(Palette.surf3, shape)
+
+        else -> Modifier.glow(accent.glow, shape).background(accent.brush, shape).jelly(CORNER)
+    }
+    Box(
+        Modifier.fillMaxWidth().pressable(source).then(fill).clip(shape)
+            .then(if (enabled && !error) Modifier.sheen() else Modifier)
+            .clickable(source, indication = null, enabled = enabled, role = Role.Button, onClick = onClick)
+            .heightIn(min = Heights.button),
+        contentAlignment = Alignment.Center,
+    ) {
+        Box(
+            Modifier.align(Alignment.CenterStart).padding(start = 9.dp).size(40.dp)
+                .background(if (enabled && !error) Palette.ink else Palette.surf2, RoundedCornerShape(13.dp)),
+            contentAlignment = Alignment.Center,
+        ) {
+            PartyIcon(if (error) "warning" else icon, grad = if (enabled) gradOf(accent) else IconGrad.LIGHT)
+        }
+        Box(Modifier.padding(start = 56.dp, end = 56.dp, top = 10.dp, bottom = 10.dp)) {
+            WholeWords(text, LocalPartyType.current.button.copy(color = ink))
         }
     }
 }
 
+/** A quieter action: dark, with a gradient frame. */
 @Composable
-fun BigButton(text: String, onClick: () -> Unit, enabled: Boolean = true) {
-    Button(onClick = onClick, enabled = enabled, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) {
-        WholeWords(text, MaterialTheme.typography.titleMedium)
+fun SecondaryButton(
+    text: String,
+    onClick: () -> Unit,
+    enabled: Boolean = true,
+    accent: Accent = Accents.teal,
+    icon: String? = null,
+) {
+    val shape = Radii.medium
+    val source = remember { MutableInteractionSource() }
+    val frame = if (enabled) {
+        Modifier.glow(accent.glow, shape, Glow.HINT).background(Palette.surf, shape).border(2.dp, accent.brush, shape)
+    } else {
+        Modifier.background(Palette.surf3, shape)
+    }
+    Box(
+        Modifier.fillMaxWidth().pressable(source).then(frame).clip(shape)
+            .clickable(source, indication = null, enabled = enabled, role = Role.Button, onClick = onClick)
+            .heightIn(min = Heights.secondary),
+        contentAlignment = Alignment.Center,
+    ) {
+        if (icon != null) {
+            PartyIcon(icon, Modifier.align(Alignment.CenterStart).padding(start = Spacing.large), gradOf(accent))
+        }
+        val side = if (icon == null) Spacing.large else 48.dp
+        Box(Modifier.padding(horizontal = side, vertical = Spacing.small)) {
+            val color = if (enabled) Palette.tx else Palette.tx3
+            WholeWords(text, LocalPartyType.current.button.copy(color = color))
+        }
     }
 }
 
+/** Underlined capitals for the least important actions; still 48 dp to the finger. */
+@Composable
+fun TextLink(
+    text: String,
+    onClick: () -> Unit,
+    color: Color = Palette.teal,
+    icon: String? = null,
+    enabled: Boolean = true,
+) {
+    val source = remember { MutableInteractionSource() }
+    val shown = if (enabled) color else Palette.tx3
+    Box(
+        Modifier.pressable(source)
+            .clickable(source, indication = null, enabled = enabled, role = Role.Button, onClick = onClick)
+            .heightIn(min = Heights.touch).padding(horizontal = Spacing.tiny),
+        contentAlignment = Alignment.Center,
+    ) {
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(Spacing.small),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            if (icon != null) {
+                PartyIcon(icon, grad = if (enabled) gradOf(accentOf(color)) else IconGrad.LIGHT, size = 16.dp)
+            }
+            Text(
+                text.uppercase(),
+                style = LocalPartyType.current.label,
+                color = shown,
+                textDecoration = TextDecoration.Underline,
+            )
+        }
+    }
+}
+
+/**
+ * A panel of the list or the screen.
+ *
+ * @param accent frames it in a family colour.
+ */
 @Composable
 fun SectionCard(accent: Color? = null, onClick: (() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
-    val border = accent?.let { BorderStroke(2.dp, it) }
-    val body: @Composable ColumnScope.() -> Unit = {
-        Column(
-            Modifier.padding(Spacing.large),
-            verticalArrangement = Arrangement.spacedBy(Spacing.small),
-            content = content,
-        )
-    }
-    if (onClick == null) {
-        Card(Modifier.fillMaxWidth(), border = border, content = body)
+    val shape = Radii.medium
+    val source = remember { MutableInteractionSource() }
+    val press = if (onClick == null) Modifier else Modifier.pressable(source)
+    val light = if (accent == null) Modifier else Modifier.glow(accent, shape, Glow.HINT)
+    val click = if (onClick == null) {
+        Modifier
     } else {
-        Card(onClick = onClick, modifier = Modifier.fillMaxWidth(), border = border, content = body)
+        Modifier.clickable(source, indication = null, role = Role.Button, onClick = onClick)
     }
+    Column(
+        Modifier.fillMaxWidth().then(press).lifted(shape).then(light)
+            .background(Gradients.panel, shape)
+            .border(if (accent == null) 1.dp else 2.dp, accent ?: Palette.line, shape)
+            .clip(shape).then(click).heightIn(min = Heights.touch).padding(Spacing.large),
+        verticalArrangement = Arrangement.spacedBy(Spacing.small),
+        content = content,
+    )
 }
+
+private const val CORNER = 20

@@ -95,7 +95,7 @@ class DarkHumour(private val prompts: List<Card>, private val answers: List<Card
                     val fans = data.votes.filterValues { it == index }.keys
                     Line(
                         card.text,
-                        listOf(same(state.name(author) + if (fans.isEmpty()) "" else " ← ${state.names(fans)}")),
+                        listOf(same(state.name(author) + if (fans.isEmpty()) "" else " · + ${state.names(fans)}")),
                         strong = fans.isNotEmpty(),
                     )
                 },

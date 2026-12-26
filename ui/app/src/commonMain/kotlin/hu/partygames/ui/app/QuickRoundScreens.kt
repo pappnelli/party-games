@@ -1,0 +1,269 @@
+package hu.partygames.ui.app
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.model.Language
+import hu.partygames.games.quick.CategoriesAction
+import hu.partygames.games.quick.CategoriesPhase
+import hu.partygames.games.quick.CategoriesState
+import hu.partygames.games.quick.HeadsUpAction
+import hu.partygames.games.quick.HeadsUpPhase
+import hu.partygames.games.quick.HeadsUpState
+import hu.partygames.ui.designsystem.Accents
+import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.Chip
+import hu.partygames.ui.designsystem.ChipRow
+import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.LocalPartyType
+import hu.partygames.ui.designsystem.LocalSmallRing
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.PartyIcon
+import hu.partygames.ui.designsystem.Radii
+import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
+import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.WholeWords
+import kotlin.math.abs
+
+@Composable
+internal fun CategoriesScreen(play: Play<CategoriesAction, CategoriesState>) {
+    val view = play.view
+    val topic = view.topic ?: return
+    val round = "${view.round}/${view.totalRounds}"
+
+    GameFrame(
+        play = play,
+        title = gameName(play.language, round),
+        end = CategoriesAction.End,
+        heading = play.quickHeading("go!", round),
+        moment = round,
+        actions = { CategoriesButtons(play) },
+    ) {
+        DeckCard(view.players, play.language, play.t("Téma", "Topic"), accent = Accents.orange) { topic.text[it] }
+        when (view.phase) {
+            CategoriesPhase.READY -> BigName(play.t("kezd", "starts"), view.current.name)
+
+            CategoriesPhase.PLAYING -> {
+                BigName(play.t("most", "now"), view.current.name)
+                if (view.seconds > 0) {
+                    Countdown(view.seconds, view.round to view.turn, ring = Accents.yellow) {
+                        play.send(CategoriesAction.Out)
+                    }
+                }
+                Caption(play.t("Még játékban", "Still in"))
+                ChipRow {
+                    view.players.forEach { player ->
+                        Chip(
+                            player.name,
+                            onClick = null,
+                            selected = player.id == view.current.id,
+                            enabled = view.alive.any { it.id == player.id },
+                            accent = Accents.orange,
+                        )
+                    }
+                }
+            }
+
+            CategoriesPhase.ROUND_OVER -> {
+                Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+                    PartyIcon("trophy", grad = IconGrad.GOLD, size = 80.dp, glow = true)
+                }
+                BigName(play.t("a kört nyerte", "round winner"), view.current.name)
+            }
+        }
+    }
+}
+
+@Composable
+private fun CategoriesButtons(play: Play<CategoriesAction, CategoriesState>) {
+    when (play.view.phase) {
+        CategoriesPhase.READY -> BigButton(
+            play.t("Indulhat", "Go"),
+            onClick = { play.send(CategoriesAction.Start) },
+            accent = Accents.orange,
+        )
+
+        CategoriesPhase.PLAYING -> {
+            BigButton(
+                play.t("Mondta", "Said one"),
+                onClick = { play.send(CategoriesAction.Said) },
+                accent = Accents.green,
+                icon = "check-circle",
+            )
+            PartySecondaryButton(
+                play.t("Elakadt vagy ismételt", "Stuck or repeated"),
+                { play.send(CategoriesAction.Out) },
+                accent = Accents.orange,
+                icon = "x-circle",
+            )
+        }
+
+        CategoriesPhase.ROUND_OVER -> BigButton(
+            play.t("Következő téma", "Next topic"),
+            onClick = { play.send(CategoriesAction.Next) },
+            accent = Accents.orange,
+        )
+    }
+}
+
+@Composable
+internal fun HeadsUpScreen(play: Play<HeadsUpAction, HeadsUpState>) {
+    val view = play.view
+    val word = view.word ?: return
+    val platform = LocalPlatform.current
+    val send = rememberUpdatedState(play.send)
+    DisposableEffect(Unit) {
+        platform.forceLandscape(true)
+        onDispose { platform.forceLandscape(false) }
+    }
+    if (view.phase == HeadsUpPhase.PLAYING) {
+        LaunchedEffect(view.turn) {
+            // Tilt down = got it, tilt up = pass; the phone must come back upright in between.
+            var armed = false
+            platform.tilt.collect { z ->
+                if (abs(z) < UPRIGHT) {
+                    armed = true
+                } else if (armed && abs(z) > TILTED) {
+                    armed = false
+                    platform.tick()
+                    send.value(if (z < 0) HeadsUpAction.Correct else HeadsUpAction.Pass)
+                }
+            }
+        }
+    }
+    val language = view.guesser.language
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    val playing = view.phase == HeadsUpPhase.PLAYING
+
+    // While playing, the word needs the whole of a phone held sideways, so the header goes.
+    GameFrame(
+        play = play,
+        title = if (playing) "" else gameName(play.language, view.guesser.name),
+        end = HeadsUpAction.End,
+        heading = play.quickHeading("guess!", view.guesser.name),
+        moment = view.guesser.name,
+        actions = {
+            when (view.phase) {
+                HeadsUpPhase.READY -> BigButton(
+                    t("Indulhat", "Go"),
+                    onClick = { play.send(HeadsUpAction.Start) },
+                    accent = Accents.orange,
+                )
+
+                HeadsUpPhase.SUMMARY -> BigButton(
+                    t("Következő játékos", "Next player"),
+                    onClick = { play.send(HeadsUpAction.Next) },
+                    accent = Accents.orange,
+                )
+
+                HeadsUpPhase.PLAYING -> Unit
+            }
+        },
+    ) {
+        when (view.phase) {
+            HeadsUpPhase.READY -> {
+                BigName(t("most te jössz", "your turn"), view.guesser.name)
+                BodyText(
+                    t(
+                        "Tedd a telefont a homlokodra, kijelzővel kifelé. Dönts előre, ha talált, hátra a passzhoz.",
+                        "Hold the phone on your forehead, screen out. Tilt down when you got it, up to pass.",
+                    ),
+                    Modifier.fillMaxWidth(),
+                    TextAlign.Center,
+                )
+            }
+
+            HeadsUpPhase.PLAYING -> Sideways(
+                { Word(play, language) { word.text[it] } },
+                {
+                    Countdown(view.seconds, view.turn, ring = Accents.orange) { play.send(HeadsUpAction.TimeUp) }
+                    BigButton(
+                        t("Talált (${view.guessed})", "Got it (${view.guessed})"),
+                        onClick = { play.send(HeadsUpAction.Correct) },
+                        accent = Accents.green,
+                        icon = "check-circle",
+                    )
+                    PartySecondaryButton(t("Passz", "Pass"), { play.send(HeadsUpAction.Pass) }, accent = Accents.orange)
+                },
+            )
+
+            HeadsUpPhase.SUMMARY -> BigName(t("kitalált szavak", "words guessed"), "${view.guessed}")
+        }
+    }
+}
+
+/** Two columns on a wide screen, one below the other on a tall one. */
+@Composable
+private fun Sideways(word: @Composable () -> Unit, controls: @Composable ColumnScope.() -> Unit) {
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        if (maxWidth < WIDE) {
+            Column(verticalArrangement = Arrangement.spacedBy(Spacing.medium)) {
+                word()
+                controls()
+            }
+        } else {
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(Spacing.section),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Column(Modifier.weight(1f)) { word() }
+                CompositionLocalProvider(LocalSmallRing provides true) {
+                    Column(
+                        Modifier.width(230.dp),
+                        verticalArrangement = Arrangement.spacedBy(Spacing.medium),
+                        content = controls,
+                    )
+                }
+            }
+        }
+    }
+}
+
+/** The word on the forehead, in every language at the table. */
+@Composable
+private fun Word(play: Play<HeadsUpAction, HeadsUpState>, language: Language, text: (Language) -> String) {
+    val type = LocalPartyType.current
+    Column(
+        Modifier.fillMaxWidth().background(Palette.orange.copy(alpha = 0.08f), Radii.large)
+            .border(2.dp, Palette.orange.copy(alpha = 0.6f), Radii.large).padding(Spacing.section),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Caption(play.t("billentsd előre: talált · hátra: passz", "tilt down: got it · up: pass"), Palette.orange)
+        val shown = text(language).uppercase()
+        // A long word starts smaller: shrinking alone stops at half size.
+        val size = if (shown.split(' ').any { it.length > LONG_WORD }) LONG_SIZE else WORD_SIZE
+        val big = type.displayL.copy(fontSize = size.sp, lineHeight = (size + 6).sp, brush = Accents.orange.brush)
+        WholeWords(shown, big)
+        otherLanguages(play.view.players, language).map(text).distinct().forEach {
+            Text(it, style = type.subtitle.copy(fontSize = 28.sp), color = Palette.blush)
+        }
+    }
+}
+
+private val WIDE = 500.dp
+private const val WORD_SIZE = 64
+private const val LONG_SIZE = 40
+private const val LONG_WORD = 9
+private const val UPRIGHT = 4f
+private const val TILTED = 7f

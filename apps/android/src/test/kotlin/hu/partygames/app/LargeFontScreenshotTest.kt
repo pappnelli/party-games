@@ -43,7 +43,7 @@ class LargeFontScreenshotTest {
 
     private fun capture(name: String, prepare: AppController.() -> Unit = {}) {
         val controller = controller().apply(prepare)
-        captureRoboImage("build/screenshots/large/$name.png") { PartyApp(controller) }
+        captureRoboImage("build/screenshots/large/$name.png") { PartyApp(controller, StillPlatform) }
     }
 
     @Test
@@ -58,7 +58,7 @@ class LargeFontScreenshotTest {
     fun everyGameStarts() {
         var shown by mutableStateOf(controller())
         compose.mainClock.autoAdvance = false
-        compose.setContent { key(shown) { PartyApp(shown) } }
+        compose.setContent { key(shown) { PartyApp(shown, StillPlatform) } }
         shown.games.forEach { entry ->
             val count = listOf(2, 3, 4, 5, 6, 8).firstOrNull { it >= entry.minPlayers } ?: return@forEach
             val next = controller().apply {

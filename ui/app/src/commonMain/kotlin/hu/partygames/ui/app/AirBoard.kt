@@ -28,6 +28,8 @@ import hu.partygames.games.drawing.AirPen
 import hu.partygames.games.drawing.Point
 import hu.partygames.games.drawing.SHEET
 import hu.partygames.games.drawing.Stroke
+import hu.partygames.ui.designsystem.NightInks
+import hu.partygames.ui.designsystem.Palette
 
 /** The sheet, with the finger instead of the camera for whoever prefers it or has no camera. */
 @Composable
@@ -37,11 +39,12 @@ internal fun AirSheet(
     ink: Int = 0,
     chunk: Int = Int.MAX_VALUE,
     onStroke: ((Stroke, Boolean) -> Unit)?,
+    night: Boolean = false,
 ) {
     val camera = LocalPlatform.current.air
     var byFinger by remember { mutableStateOf(false) }
     if (camera != null && !byFinger && onStroke != null) {
-        AirBoard(camera, strokes, ink, chunk, onStroke)
+        AirBoard(camera, strokes, ink, chunk, if (night) NightInks else Inks, onStroke)
         Note(
             LocalizedText(
                 "Csípd össze a hüvelyk- és mutatóujjad: rajzolsz. Engedd el: a toll felemelkedik.",
@@ -49,13 +52,13 @@ internal fun AirSheet(
             )[language],
         )
     } else {
-        DrawingBoard(strokes, ink = ink, chunk = chunk, onStroke = onStroke)
+        DrawingBoard(strokes, ink = ink, chunk = chunk, night = night, onStroke = onStroke)
     }
     if (camera != null && onStroke != null) {
         val label = if (byFinger) {
-            LocalizedText("📷 Rajzolás a levegőben", "📷 Draw in the air")
+            LocalizedText("Rajzolás a levegőben", "Draw in the air")
         } else {
-            LocalizedText("👆 Inkább ujjal a képernyőn", "👆 Draw on the screen instead")
+            LocalizedText("Inkább ujjal a képernyőn", "Draw on the screen instead")
         }
         SecondaryButton(label[language]) { byFinger = !byFinger }
     }
@@ -68,6 +71,7 @@ private fun AirBoard(
     strokes: List<Stroke>,
     ink: Int,
     chunk: Int,
+    pens: List<Color>,
     onStroke: (Stroke, Boolean) -> Unit,
 ) {
     val pen = remember { AirPen() }
@@ -79,7 +83,7 @@ private fun AirBoard(
 
     Box(
         Modifier.fillMaxWidth().widthIn(max = 520.dp).aspectRatio(1f).clip(RoundedCornerShape(16.dp))
-            .background(Color.Black),
+            .background(Palette.deep),
         contentAlignment = Alignment.Center,
     ) {
         camera.Preview(Modifier.fillMaxSize()) { hand ->
@@ -90,9 +94,9 @@ private fun AirBoard(
         }
         Canvas(Modifier.fillMaxSize()) {
             if (frames < 0) return@Canvas
-            val ownColour = Inks[ink % Inks.size]
+            val ownColour = pens[ink % pens.size]
             // A white edge keeps dark ink visible over the camera's picture.
-            strokes.forEach { airLine(it.points, Inks[it.color % Inks.size]) }
+            strokes.forEach { airLine(it.points, pens[it.color % pens.size]) }
             airLine(pen.current, ownColour)
             pen.cursor?.let { (at, down) ->
                 val centre = Offset(at.x * size.width / SHEET, at.y * size.height / SHEET)
@@ -100,7 +104,7 @@ private fun AirBoard(
                 if (down) {
                     drawCircle(ownColour, radius / 2, centre)
                 }
-                drawCircle(Color.White, radius, centre, style = Outline(radius / 4))
+                drawCircle(Palette.tx, radius, centre, style = Outline(radius / 4))
             }
         }
     }

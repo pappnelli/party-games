@@ -326,7 +326,10 @@ class Makao : TableGame<MakaoData>() {
                 ?: text("$name jön", "$name's turn"),
             info = info(data),
         ).copy(
-            status = same(state.ids.joinToString("   ") { "${state.name(it)}: ${data.table.hand(it).size} 🃏" }),
+            status = text(
+                state.ids.joinToString("   ") { "${state.name(it)}: ${data.table.hand(it).size} lap" },
+                state.ids.joinToString("   ") { "${state.name(it)}: ${data.table.hand(it).size} cards" },
+            ),
             cards = listOf(style.face(data.table.pile.last())),
         )
         val playing = !over && state.kind() != "suit" && viewer == data.current

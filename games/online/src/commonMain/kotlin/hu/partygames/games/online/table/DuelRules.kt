@@ -44,7 +44,7 @@ enum class DuelKind(
     val gear: Boolean = false,
 ) {
     STRIKE(
-        text("⚔️ Csapás", "⚔️ Strike"),
+        text("Csapás", "Strike"),
         text(
             "Elérhető játékosra: hárít, vagy elveszít egy életet. Körönként egy.",
             "At a player in reach: they parry or lose a life. One a turn.",
@@ -52,17 +52,17 @@ enum class DuelKind(
         22,
     ),
     PARRY(
-        text("🛡️ Hárítás", "🛡️ Parry"),
+        text("Hárítás", "Parry"),
         text("Kivéd egy csapást vagy a tömegverekedést.", "Stops a strike or a brawl."),
         14,
     ),
     DRINK(
-        text("🍷 Fröccs", "🍷 Drink"),
+        text("Fröccs", "Drink"),
         text("Visszaad egy életet.", "Gives one life back."),
         7,
     ),
     CHALLENGE(
-        text("🤺 Kihívás", "🤺 Challenge"),
+        text("Kihívás", "Challenge"),
         text(
             "Bárkire: felváltva csaptok; akinek elfogy, sebet kap.",
             "At anyone: you strike in turns; who runs out is hurt.",
@@ -70,65 +70,65 @@ enum class DuelKind(
         3,
     ),
     BRAWL(
-        text("💥 Tömegverekedés", "💥 Brawl"),
+        text("Tömegverekedés", "Brawl"),
         text("Mindenki más hárít, vagy elveszít egy életet.", "Everyone else parries or loses a life."),
         2,
     ),
     PICKPOCKET(
-        text("🫳 Zsebmetszés", "🫳 Pickpocket"),
+        text("Zsebmetszés", "Pickpocket"),
         text("A szomszédodtól elveszel egy lapot.", "Take a card from a neighbour."),
         4,
     ),
     DISARM(
-        text("🪓 Lefegyverzés", "🪓 Disarm"),
+        text("Lefegyverzés", "Disarm"),
         text("Bárkitől eldobatsz egy lapot.", "Make anyone throw a card away."),
         4,
     ),
     SUPPLIES(
-        text("📦 Utánpótlás", "📦 Supplies"),
+        text("Utánpótlás", "Supplies"),
         text("Húzol két lapot.", "Draw two cards."),
         3,
     ),
     TOAST(
-        text("🥂 Koccintás", "🥂 Toast"),
+        text("Koccintás", "Toast"),
         text("Mindenki visszakap egy életet.", "Everyone gets one life back."),
         1,
     ),
     STICK(
-        text("🏑 Hosszú bot (2)", "🏑 Long stick (2)"),
+        text("Hosszú bot (2)", "Long stick (2)"),
         text("Fegyver: két székre elér.", "Weapon: reaches two seats."),
         3,
         reach = 2,
         gear = true,
     ),
     SLING(
-        text("🪃 Parittya (3)", "🪃 Sling (3)"),
+        text("Parittya (3)", "Sling (3)"),
         text("Fegyver: három székre elér.", "Weapon: reaches three seats."),
         2,
         reach = 3,
         gear = true,
     ),
     BOW(
-        text("🏹 Íj (4)", "🏹 Bow (4)"),
+        text("Íj (4)", "Bow (4)"),
         text("Fegyver: négy székre elér.", "Weapon: reaches four seats."),
         1,
         reach = 4,
         gear = true,
     ),
     SHIELD(
-        text("🪵 Pajzs", "🪵 Shield"),
+        text("Pajzs", "Shield"),
         text("Előtted marad: a csapást néha magától kivédi.", "Stays with you: sometimes stops a strike by itself."),
         2,
         gear = true,
     ),
     BOOTS(
-        text("🥾 Futócipő", "🥾 Running shoes"),
+        text("Futócipő", "Running shoes"),
         text("Előtted marad: eggyel nehezebb elérni.", "Stays with you: one seat harder to reach."),
         2,
         gear = true,
     ),
     SPYGLASS(
-        text("🔭 Messzelátó", "🔭 Spyglass"),
+        text("Messzelátó", "Spyglass"),
         text("Előtted marad: eggyel messzebbre érsz.", "Stays with you: you reach one seat farther."),
         1,
         gear = true,

@@ -15,18 +15,22 @@ import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
 import hu.partygames.ui.designsystem.FamilyColors
 
-enum class GameFamily(val title: LocalizedText, val color: Color) {
-    QUESTIONS(LocalizedText("Kérdés-pakli", "Question decks"), FamilyColors.questionDeck),
-    QUICK(LocalizedText("Gyors és passzold", "Quick and pass"), FamilyColors.quick),
-    ROLES(LocalizedText("Szerep és előadás", "Roles and speeches"), FamilyColors.hiddenRole),
-    SCALE(LocalizedText("Skála", "Scale"), FamilyColors.writeAndVote),
-    WRITING(LocalizedText("Írj és szavazz", "Write and vote"), FamilyColors.writeAndVote),
-    DRAWING(LocalizedText("Rajzos", "Drawing"), FamilyColors.drawing),
-    MUSIC(LocalizedText("Zenés", "Music"), FamilyColors.quick),
-    SOCIAL(LocalizedText("Ismerkedős", "Getting to know"), FamilyColors.hiddenRole),
-    CARDS(LocalizedText("Kártyás", "Card games"), FamilyColors.cards),
-    BOARD(LocalizedText("Tábla", "Board"), FamilyColors.quick),
-    COMPANION(LocalizedText("Kísérő fizikai lapokhoz", "Companion for real cards"), FamilyColors.cards),
+enum class GameFamily(val title: LocalizedText, val color: Color, val icon: String) {
+    QUESTIONS(LocalizedText("Kérdés-pakli", "Question decks"), FamilyColors.questionDeck, "question"),
+    QUICK(LocalizedText("Gyors és passzold", "Quick and pass"), FamilyColors.quick, "lightning"),
+    ROLES(LocalizedText("Szerep és előadás", "Roles and speeches"), FamilyColors.hiddenRole, "mask-happy"),
+    SCALE(LocalizedText("Skála", "Scale"), FamilyColors.writeAndVote, "gauge"),
+    WRITING(LocalizedText("Írj és szavazz", "Write and vote"), FamilyColors.writeAndVote, "note-pencil"),
+    DRAWING(LocalizedText("Rajzos", "Drawing"), FamilyColors.drawing, "paint-brush"),
+    MUSIC(LocalizedText("Zenés", "Music"), FamilyColors.quick, "music-notes"),
+    SOCIAL(LocalizedText("Ismerkedős", "Getting to know"), FamilyColors.hiddenRole, "handshake"),
+    CARDS(LocalizedText("Kártyás", "Card games"), FamilyColors.cards, "cards-three"),
+    BOARD(LocalizedText("Tábla", "Board"), FamilyColors.quick, "path"),
+    COMPANION(
+        LocalizedText("Kísérő fizikai lapokhoz", "Companion for real cards"),
+        FamilyColors.cards,
+        "clipboard-text",
+    ),
 }
 
 /** How a house rule is shown in the editor. */

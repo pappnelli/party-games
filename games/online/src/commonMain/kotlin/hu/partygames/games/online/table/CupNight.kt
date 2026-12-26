@@ -88,7 +88,7 @@ class CupNight : TableGame<CupData>() {
         val played = data.results.map { (winner, loser) ->
             val won = team(state, winner).hu
             val lost = team(state, loser).hu
-            Line(same("$won ✓ – $lost"))
+            Line(text("győztes: $won · $lost", "winner: $won · $lost"))
         }
         val match = data.bracket.match
         if (match == null) {
@@ -104,7 +104,7 @@ class CupNight : TableGame<CupData>() {
         }
         val a = team(state, first).hu
         val b = team(state, second).hu
-        return table(state, title = same("$a\n⚔\n$b")).copy(
+        return table(state, title = same("$a\nvs\n$b")).copy(
             info = text("Játsszátok le, aztán koppintsatok a győztesre!", "Play it, then tap the winners!"),
             choices = listOf(team(state, first), team(state, second)),
             board = if (played.isEmpty()) teams else played,

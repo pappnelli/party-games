@@ -1,328 +1,288 @@
 package hu.partygames.ui.app
 
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Player
-import hu.partygames.games.roles.AlibiAction
-import hu.partygames.games.roles.AlibiPhase
-import hu.partygames.games.roles.AlibiState
 import hu.partygames.games.roles.InsiderAction
 import hu.partygames.games.roles.InsiderPhase
 import hu.partygames.games.roles.InsiderState
-import hu.partygames.games.roles.MurderPhase
-import hu.partygames.games.roles.MurdererAction
-import hu.partygames.games.roles.MurdererState
-import hu.partygames.games.roles.SecretRole
 import hu.partygames.games.roles.SpyAction
 import hu.partygames.games.roles.SpyPhase
 import hu.partygames.games.roles.SpyState
 import hu.partygames.games.roles.topicName
 import hu.partygames.games.roles.topicWords
+import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.RoleReveal
+import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
 import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.Shout
+import hu.partygames.ui.designsystem.Sticker
+import hu.partygames.ui.designsystem.WordGrid
 
 /** Text in one player's own language. */
 internal fun Player.t(hu: String, en: String): String = LocalizedText(hu, en)[language]
 
+/** The button that hides a secret again, in its reader's language. */
+@Composable
+internal fun HideButton(reader: Player, onClick: () -> Unit) {
+    BigButton(
+        reader.t("Láttam, elrejtem", "Got it, hide"),
+        onClick = onClick,
+        accent = Accents.violet,
+        icon = "eye-slash",
+    )
+}
+
 @Composable
 internal fun InsiderScreen(play: Play<InsiderAction, InsiderState>) {
     val view = play.view
-    val word = view.word ?: return
+    view.word ?: return
+    val round = "${view.round}/${view.totalRounds}"
+    val subtitle = when (view.phase) {
+        InsiderPhase.DEAL -> play.t("szereposztás", "roles")
+        InsiderPhase.QUESTIONS -> play.t("kérdések", "questions")
+        InsiderPhase.VOTE -> play.t("szavazás", "vote")
+        InsiderPhase.RESULT -> play.t("eredmény", "result")
+    }
 
-    GameFrame(play = play, title = "${view.round}/${view.totalRounds}", end = InsiderAction.End) {
+    GameFrame(
+        play = play,
+        title = gameName(play.language, round),
+        end = InsiderAction.End,
+        heading = deckHeading(subtitle, "mole", round),
+        moment = round,
+        actions = { InsiderButtons(play) },
+    ) {
         when (view.phase) {
             InsiderPhase.DEAL -> {
                 val peeker = view.dealing.peeker(view.players)
-                if (!view.dealing.showing) {
-                    HandOver(peeker) { play.send(InsiderAction.Peek) }
+                if (view.dealing.showing) {
+                    InsiderRole(play, peeker)
                 } else {
-                    Headline(
-                        when (peeker.id) {
-                            view.master.id -> peeker.t("🎓 Te vagy a mester", "🎓 You are the master")
-                            view.insider -> peeker.t("🕵️ Te vagy a beépített ember", "🕵️ You are the insider")
-                            else -> peeker.t("🙂 Egyszerű játékos vagy", "🙂 You are a regular player")
-                        },
-                    )
-                    if (view.wordVisible) {
-                        BilingualCard(listOf(peeker), peeker.language) { word.text[it] }
-                    }
-                    if (peeker.id == view.insider) {
-                        Note(
-                            peeker.t(
-                                "Tereld észrevétlenül a többieket a szó felé.",
-                                "Steer the others to it without being noticed.",
-                            ),
-                        )
-                    }
-                    BigButton(peeker.t("Láttam, elrejtem", "Got it, hide"), onClick = {
-                        play.send(InsiderAction.Hide)
-                    })
+                    HandOver(peeker, Accents.violet) { play.send(InsiderAction.Peek) }
                 }
             }
 
             InsiderPhase.QUESTIONS -> {
-                Headline("🎓 ${view.master.name}")
-                Note(
+                Shout("graduation-cap", play.t("A mester: ${view.master.name}", "Master: ${view.master.name}"))
+                Centered(
                     play.t(
                         "Kérdezzetek igen/nem kérdéseket, a mester válaszol. Találjátok ki a szót!",
                         "Ask yes/no questions, the master answers. Find the word!",
                     ),
                 )
-                Countdown(view.seconds, view.round) { play.send(InsiderAction.TimeUp) }
-                BigButton(play.t("Kitaláltuk!", "We got it!"), onClick = { play.send(InsiderAction.Found) })
+                Countdown(view.seconds, view.round, ring = Accents.violet) { play.send(InsiderAction.TimeUp) }
             }
 
             InsiderPhase.VOTE -> {
-                Headline(play.t("Ki volt a beépített?", "Who was the insider?"))
+                Shout("detective", play.t("Ki volt a beépített?", "Who was the insider?"))
                 PlayerChips(view.players - view.master, emptySet()) { play.send(InsiderAction.Accuse(it)) }
             }
 
-            InsiderPhase.RESULT -> {
-                BilingualCard(view.players, play.language) { word.text[it] }
-                val insider = view.players.firstOrNull { it.id == view.insider }
-                Headline("🕵️ ${insider?.name}")
-                Note(
-                    when {
-                        !view.wordFound -> play.t("Nem lett meg a szó: mindenki veszít.", "No word: everyone loses.")
-                        view.accused?.id == view.insider -> play.t("Lebukott!", "Caught!")
-                        else -> play.t("Megúszta!", "Got away with it!")
-                    },
-                )
-                BigButton(play.t("Következő", "Next"), onClick = { play.send(InsiderAction.Next) })
-            }
+            InsiderPhase.RESULT -> InsiderResult(play)
         }
+    }
+}
+
+@Composable
+private fun InsiderRole(play: Play<InsiderAction, InsiderState>, peeker: Player) {
+    val view = play.view
+    val word = view.word ?: return
+    val insider = peeker.id == view.insider
+    val (icon, title) = when {
+        peeker.id == view.master.id -> "graduation-cap" to peeker.t("Te vagy a mester", "You are the master")
+        insider -> "detective" to peeker.t("Te vagy a beépített ember!", "You are the insider!")
+        else -> "smiley" to peeker.t("Egyszerű játékos vagy", "You are a regular player")
+    }
+    RoleReveal(icon, peeker.t("titkos szereped", "your secret role"), title)
+    if (insider) {
+        Centered(
+            peeker.t("Tereld észrevétlenül a többieket a szó felé.", "Steer the others to it without being noticed."),
+        )
+    }
+    if (view.wordVisible) {
+        DeckCard(listOf(peeker), peeker.language, peeker.t("A szó", "The word"), accent = Accents.violet) {
+            word.text[it]
+        }
+    }
+}
+
+@Composable
+private fun InsiderResult(play: Play<InsiderAction, InsiderState>) {
+    val view = play.view
+    val word = view.word ?: return
+    DeckCard(view.players, play.language, play.t("A szó", "The word"), accent = Accents.violet) { word.text[it] }
+    val insider = view.players.firstOrNull { it.id == view.insider }
+    RoleReveal("detective", play.t("a beépített ember", "the insider"), insider?.name.orEmpty())
+    val verdict = when {
+        !view.wordFound -> play.t("Nem lett meg a szó: mindenki veszít.", "No word: everyone loses.")
+        view.accused?.id == view.insider -> play.t("Lebukott!", "Caught!")
+        else -> play.t("Megúszta!", "Got away with it!")
+    }
+    Centered(verdict)
+}
+
+@Composable
+private fun InsiderButtons(play: Play<InsiderAction, InsiderState>) {
+    val view = play.view
+    when (view.phase) {
+        InsiderPhase.DEAL -> if (view.dealing.showing) {
+            HideButton(view.dealing.peeker(view.players)) { play.send(InsiderAction.Hide) }
+        }
+
+        InsiderPhase.QUESTIONS -> BigButton(
+            play.t("Kitaláltuk!", "We got it!"),
+            onClick = { play.send(InsiderAction.Found) },
+            accent = Accents.green,
+            icon = "check-circle",
+        )
+
+        InsiderPhase.RESULT -> BigButton(
+            play.t("Következő", "Next"),
+            onClick = { play.send(InsiderAction.Next) },
+            accent = Accents.violet,
+        )
+
+        InsiderPhase.VOTE -> Unit
     }
 }
 
 @Composable
 internal fun SpyScreen(play: Play<SpyAction, SpyState>) {
     val view = play.view
-    val place = view.place ?: return
-
-    @Composable
-    fun Places() {
-        SectionCard {
-            Text(play.t("Lehetséges helyszínek", "Possible places"), style = MaterialTheme.typography.titleMedium)
-            val places = view.places.map { place -> shared(view.players, play.language) { place.text[it].topicName() } }
-            Text(places.joinToString(" · "))
-        }
+    view.place ?: return
+    val round = "${view.round}/${view.totalRounds}"
+    val subtitle = when (view.phase) {
+        SpyPhase.DEAL -> play.t("szereposztás", "roles")
+        SpyPhase.TALK -> play.t("beszélgetés", "talk")
+        SpyPhase.VOTE -> play.t("szavazás", "vote")
+        SpyPhase.GUESS -> play.t("a kém tippel", "the spy guesses")
+        SpyPhase.RESULT -> play.t("eredmény", "result")
     }
 
-    GameFrame(play = play, title = "${view.round}/${view.totalRounds}", end = SpyAction.End) {
+    GameFrame(
+        play = play,
+        title = gameName(play.language, round),
+        end = SpyAction.End,
+        heading = deckHeading(subtitle, "spy", round),
+        moment = round,
+        actions = { SpyButtons(play) },
+    ) {
         when (view.phase) {
             SpyPhase.DEAL -> {
                 val peeker = view.dealing.peeker(view.players)
-                if (!view.dealing.showing) {
-                    HandOver(peeker) { play.send(SpyAction.Peek) }
+                if (view.dealing.showing) {
+                    SpyRole(play, peeker)
                 } else {
-                    if (view.spy == peeker.id) {
-                        Headline(peeker.t("🕵️ Te vagy a kém!", "🕵️ You are the spy!"))
-                        Note(peeker.t("Találd ki, hol vagytok.", "Work out where you all are."))
-                    } else {
-                        val roles = place.text[peeker.language].topicWords()
-                        Headline("📍 ${place.text[peeker.language].topicName()}")
-                        Note("${peeker.t("A szereped", "Your role")}: ${roles[view.dealing.index % roles.size]}")
-                    }
-                    BigButton(peeker.t("Láttam, elrejtem", "Got it, hide"), onClick = { play.send(SpyAction.Hide) })
+                    HandOver(peeker, Accents.violet) { play.send(SpyAction.Peek) }
                 }
             }
 
             SpyPhase.TALK -> {
-                Note(
+                Countdown(view.seconds, view.round, Accents.violet, play.t("kérdezzetek", "ask away")) {
+                    play.send(SpyAction.GoVote)
+                }
+                Centered(
                     play.t(
                         "Kérdezzétek egymást! Kezd: ${view.starter.name}.",
                         "Question each other! ${view.starter.name} starts.",
                     ),
                 )
-                Countdown(view.seconds, view.round) { play.send(SpyAction.GoVote) }
-                BigButton(play.t("Szavazzunk", "Let's vote"), onClick = { play.send(SpyAction.GoVote) })
-                SecondaryButton(play.t("A kém felfedi magát és tippel", "The spy reveals and guesses")) {
-                    play.send(SpyAction.SpyGuesses)
-                }
-                Places()
+                Places(play)
             }
 
             SpyPhase.VOTE -> {
-                Headline(play.t("Ki a kém?", "Who is the spy?"))
+                Shout("detective", play.t("Ki a kém?", "Who is the spy?"))
                 PlayerChips(view.players, emptySet()) { play.send(SpyAction.Accuse(it)) }
             }
 
             SpyPhase.GUESS -> {
-                Note(play.t("A kém mondja ki a helyszínt!", "Spy, name the place!"))
-                BigButton(play.t("Eltalálta", "Guessed it"), onClick = { play.send(SpyAction.Guess(true)) })
-                SecondaryButton(play.t("Nem találta el", "Missed")) { play.send(SpyAction.Guess(false)) }
-                Places()
+                Shout("map-pin", play.t("A kém mondja ki a helyszínt!", "Spy, name the place!"))
+                Places(play)
             }
 
-            SpyPhase.RESULT -> {
-                Headline("🕵️ ${view.players.firstOrNull { it.id == view.spy }?.name}")
-                BilingualCard(view.players, play.language) { place.text[it].topicName() }
-                Note(
-                    if (view.spyWon) {
-                        play.t("A kém nyert!", "The spy wins!")
-                    } else {
-                        play.t("A társaság nyert!", "The group wins!")
-                    },
-                )
-                BigButton(play.t("Következő", "Next"), onClick = { play.send(SpyAction.Next) })
-            }
-        }
-    }
-}
-
-private fun SecretRole.title(player: Player): String = when (this) {
-    SecretRole.MURDERER -> player.t("🔪 Gyilkos", "🔪 Murderer")
-    SecretRole.DOCTOR -> player.t("🩺 Orvos", "🩺 Doctor")
-    SecretRole.DETECTIVE -> player.t("🔍 Nyomozó", "🔍 Detective")
-    SecretRole.VILLAGER -> player.t("🙂 Falusi", "🙂 Villager")
-}
-
-@Composable
-internal fun MurdererScreen(play: Play<MurdererAction, MurdererState>) {
-    val view = play.view
-
-    @Composable
-    fun Choose() {
-        PlayerChips(view.alive, emptySet()) { play.send(MurdererAction.Choose(it)) }
-    }
-
-    GameFrame(
-        play = play,
-        title = if (view.phase == MurderPhase.DEAL) "🔪" else "🌙 ${view.night}",
-        end = MurdererAction.End,
-    ) {
-        when (view.phase) {
-            MurderPhase.DEAL -> {
-                val peeker = view.dealing.peeker(view.players)
-                if (!view.dealing.showing) {
-                    HandOver(peeker) { play.send(MurdererAction.Peek) }
-                } else {
-                    Headline(view.roles[peeker.id]?.title(peeker).orEmpty())
-                    val partners = view.players.filter {
-                        it.id != peeker.id && view.roles[it.id] == SecretRole.MURDERER
-                    }
-                    if (partners.isNotEmpty()) {
-                        Note("${peeker.t("Társaid", "Your partners")}: ${partners.joinToString { it.name }}")
-                    }
-                    BigButton(peeker.t("Láttam, elrejtem", "Got it, hide"), onClick = {
-                        play.send(MurdererAction.Hide)
-                    })
-                }
-            }
-
-            MurderPhase.KILL -> {
-                Headline(play.t("Mindenki csukja be a szemét!", "Everyone close your eyes!"))
-                Note(play.t("Gyilkos, nyisd ki, és válassz áldozatot.", "Murderer, open yours and pick a victim."))
-                Choose()
-            }
-
-            MurderPhase.SAVE -> {
-                Headline(play.t("Orvos, kit mentesz meg?", "Doctor, whom do you save?"))
-                Choose()
-            }
-
-            MurderPhase.CHECK -> {
-                Headline(play.t("Nyomozó, kit vizsgálsz?", "Detective, whom do you check?"))
-                Choose()
-            }
-
-            MurderPhase.CHECKED -> {
-                Headline(if (view.checkedMurderer) "👍 🔪" else "👎")
-                BigButton(play.t("Láttam, csukom a szemem", "Seen it, eyes shut"), onClick = {
-                    play.send(MurdererAction.Sleep)
-                })
-            }
-
-            MurderPhase.DAWN -> {
-                Headline(play.t("☀️ Ébredjetek!", "☀️ Wake up!"))
-                Headline(
-                    view.victim?.let { "💀 ${it.name}" }
-                        ?: play.t("Mindenki túlélte az éjszakát.", "Everyone survived the night."),
-                )
-                Note(play.t("Beszéljétek meg, kit küldtök ki:", "Discuss, then vote someone out:"))
-                PlayerChips(view.alive, emptySet()) { play.send(MurdererAction.Vote(it)) }
-                SecondaryButton(play.t("Senkit", "Nobody")) { play.send(MurdererAction.Vote(null)) }
-            }
-
-            MurderPhase.RESULT -> {
-                Headline(
-                    if (view.murderersWon) {
-                        play.t("A gyilkosok nyertek!", "The murderers win!")
-                    } else {
-                        play.t("A falu nyert!", "The village wins!")
-                    },
-                )
-                SectionCard {
-                    view.players.forEach { Text("${it.name}: ${view.roles[it.id]?.title(it).orEmpty()}") }
-                }
-            }
+            SpyPhase.RESULT -> SpyResult(play)
         }
     }
 }
 
 @Composable
-internal fun AlibiScreen(play: Play<AlibiAction, AlibiState>) {
+private fun SpyRole(play: Play<SpyAction, SpyState>, peeker: Player) {
     val view = play.view
-    val case = view.case ?: return
-    val names = view.suspects.joinToString(" + ") { it.name }
+    val place = view.place ?: return
+    if (view.spy == peeker.id) {
+        val kicker = peeker.t("titkos szereped", "your secret role")
+        RoleReveal("detective", kicker, peeker.t("Te vagy a kém!", "You are the spy!"))
+        Centered(peeker.t("Találd ki, hol vagytok, mielőtt lebuksz.", "Work out where you are before they get you."))
+    } else {
+        val roles = place.text[peeker.language].topicWords()
+        RoleReveal("map-pin", peeker.t("a helyszín", "the place"), place.text[peeker.language].topicName())
+        val role = roles[view.dealing.index % roles.size]
+        RoleLine("user", "${peeker.t("A szereped", "Your role")}: $role", IconGrad.TEAL)
+    }
+    Sticker("top secret")
+}
 
-    GameFrame(play = play, title = "⚖️ $names", end = AlibiAction.End) {
-        when (view.phase) {
-            AlibiPhase.CASE -> {
-                BilingualCard(view.players, play.language) { case.text[it] }
-                Note(play.t("A gyanúsítottak: $names", "The suspects: $names"))
-                BigButton(play.t("Egyeztethettek", "Start preparing"), onClick = { play.send(AlibiAction.Continue) })
-            }
+@Composable
+private fun SpyResult(play: Play<SpyAction, SpyState>) {
+    val view = play.view
+    val place = view.place ?: return
+    val spy = view.players.firstOrNull { it.id == view.spy }
+    RoleReveal("detective", play.t("a kém", "the spy"), spy?.name.orEmpty())
+    DeckCard(view.players, play.language, play.t("A helyszín", "The place"), accent = Accents.violet) {
+        place.text[it].topicName()
+    }
+    Centered(if (view.spyWon) play.t("A kém nyert!", "The spy wins!") else play.t("A társaság nyert!", "You win!"))
+}
 
-            AlibiPhase.PREPARE -> {
-                Note(
-                    play.t(
-                        "$names, vonuljatok félre, és egyeztessétek, mit csináltatok!",
-                        "$names, step aside and agree on your story!",
-                    ),
-                )
-                Countdown(view.prepareSeconds, view.phase) {}
-                BigButton(play.t("Kezdődjön a kihallgatás", "Start the questioning"), onClick = {
-                    play.send(AlibiAction.Continue)
-                })
-            }
+@Composable
+private fun Places(play: Play<SpyAction, SpyState>) {
+    val view = play.view
+    val places = view.places.map { place -> shared(view.players, play.language) { place.text[it].topicName() } }
+    SectionCard {
+        Caption(play.t("Lehetséges helyszínek", "Possible places"))
+        WordGrid(places)
+    }
+}
 
-            AlibiPhase.QUESTION -> {
-                val suspect = view.suspects[view.suspect]
-                val other = view.suspects[1 - view.suspect]
-                Headline(suspect.name)
-                Note(play.t("${other.name} várjon kint!", "${other.name} waits outside!"))
-                BilingualCard(view.players, suspect.language) { view.questions[view.question].text[it] }
-                BigButton(
-                    "${play.t("Válaszolt", "Answered")} (${view.question + 1}/${view.questions.size})",
-                    onClick = { play.send(AlibiAction.Answered) },
-                )
-            }
-
-            AlibiPhase.JUDGE -> {
-                Note(play.t("Koppintsatok, ahol eltért a két válasz:", "Tap where the answers differed:"))
-                view.questions.forEachIndexed { index, question ->
-                    val mark = if (index in view.mismatches) "❌" else "✔"
-                    SecondaryButton("$mark ${shared(view.players, play.language) { question.text[it] }}") {
-                        play.send(AlibiAction.Mismatch(index))
-                    }
-                }
-                BigButton(play.t("Ítélet", "Verdict"), onClick = { play.send(AlibiAction.Verdict) })
-            }
-
-            AlibiPhase.RESULT -> {
-                Headline(
-                    if (view.caught) {
-                        play.t("🚔 Lebuktak!", "🚔 Busted!")
-                    } else {
-                        play.t("😇 Megúszták!", "😇 They got away!")
-                    },
-                )
-                Note("${play.t("Eltérések", "Mismatches")}: ${view.mismatches.size}")
-                BigButton(play.t("Vége", "Finish"), onClick = { play.send(AlibiAction.Continue) })
-            }
+@Composable
+private fun SpyButtons(play: Play<SpyAction, SpyState>) {
+    val view = play.view
+    when (view.phase) {
+        SpyPhase.DEAL -> if (view.dealing.showing) {
+            HideButton(view.dealing.peeker(view.players)) { play.send(SpyAction.Hide) }
         }
+
+        SpyPhase.TALK -> {
+            BigButton(play.t("Szavazzunk", "Let's vote"), { play.send(SpyAction.GoVote) }, accent = Accents.violet)
+            PartySecondaryButton(
+                play.t("A kém felfedi magát és tippel", "The spy reveals and guesses"),
+                { play.send(SpyAction.SpyGuesses) },
+                accent = Accents.violet,
+            )
+        }
+
+        SpyPhase.GUESS -> {
+            BigButton(
+                play.t("Eltalálta", "Guessed it"),
+                onClick = { play.send(SpyAction.Guess(true)) },
+                accent = Accents.green,
+                icon = "check-circle",
+            )
+            PartySecondaryButton(
+                play.t("Nem találta el", "Missed"),
+                { play.send(SpyAction.Guess(false)) },
+                accent = Accents.violet,
+                icon = "x-circle",
+            )
+        }
+
+        SpyPhase.RESULT ->
+            BigButton(play.t("Következő", "Next"), { play.send(SpyAction.Next) }, accent = Accents.violet)
+
+        SpyPhase.VOTE -> Unit
     }
 }

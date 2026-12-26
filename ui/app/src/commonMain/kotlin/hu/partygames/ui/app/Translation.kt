@@ -1,7 +1,5 @@
 package hu.partygames.ui.app
 
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -11,7 +9,10 @@ import androidx.compose.runtime.setValue
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.games.online.table.TypedText
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.TextLink
 
 /**
  * A button under a screen that shows what somebody typed in another language, and the translations once
@@ -29,7 +30,7 @@ internal fun Translations(typed: List<TypedText>, reader: Language) {
             Note("Google ML Kit")
         }
     } else {
-        SecondaryButton(LocalizedText("🌐 Fordítás", "🌐 Translate")[reader]) { open = true }
+        TextLink(LocalizedText("Fordítás", "Translate")[reader], { open = true }, icon = "translate")
     }
 }
 
@@ -43,14 +44,13 @@ private fun Translated(translator: Translator, typed: TypedText, reader: Languag
                 "That did not work. The first time needs the internet.",
             )[reader]
     }
-    Note(typed.text)
-    Text(
+    Caption(typed.text)
+    BodyText(
         translation.ifEmpty {
             LocalizedText(
                 "Fordítás… (először letölti a nyelvet, kb. 30 MB)",
                 "Translating… (the language is downloaded first, about 30 MB)",
             )[reader]
         },
-        style = MaterialTheme.typography.titleMedium,
     )
 }

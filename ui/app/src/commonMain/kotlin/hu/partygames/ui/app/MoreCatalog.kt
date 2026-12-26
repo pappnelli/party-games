@@ -74,7 +74,7 @@ internal fun musicGames(deck: (String) -> List<Card>) = listOf(
         Riddle("emoji", deck("emoji"), false, listOf("film", "saying", "song")),
         GameFamily.MUSIC,
         text("Emojirejtvény", "Emoji Puzzle"),
-        text("Film vagy közmondás emojikból.", "A film or a saying in emojis."),
+        text("Film vagy közmondás képjelekből.", "A film or a saying in picture signs."),
         mapOf(RiddleRules.ROUNDS to Rounds, RiddleRules.PACK to EmojiPacks),
     ) { RiddleScreen(it) },
 )

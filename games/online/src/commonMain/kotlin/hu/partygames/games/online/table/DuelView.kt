@@ -62,12 +62,14 @@ private fun winnerTitle(data: DuelData): LocalizedText = when (data.fighters.win
 private fun line(data: DuelData, player: PlayerId, step: String): Line {
     val fighter = data.of(player)
     val known = step == "over" || !fighter.alive || fighter.role == DuelRole.CAPTAIN
-    val hearts = if (fighter.alive) "❤".repeat(fighter.life) + " · 🃏${fighter.hand.size}" else "☠"
-    val head = "${data.name(player)}  $hearts"
+    fun head(life: String, cards: String, out: String): String {
+        val state = if (fighter.alive) "${fighter.life} $life · ${fighter.hand.size} $cards" else out
+        return "${data.name(player)}  $state"
+    }
     fun details(hero: String, role: String, gear: String) =
         listOfNotNull(hero, role.takeIf { known }, gear.ifEmpty { null }).joinToString(" · ")
     return Line(
-        same(head),
+        text(head("élet", "lap", "kiesett"), head("life", "cards", "out")),
         listOf(
             text(
                 details(fighter.hero.label.hu, fighter.role.label.hu, fighter.gear.joinToString { it.kind.label.hu }),

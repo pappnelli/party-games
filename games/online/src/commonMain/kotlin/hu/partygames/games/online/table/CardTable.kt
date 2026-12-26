@@ -91,11 +91,29 @@ private fun CardStyle.rank(rank: Int): LocalizedText = when (this) {
 /** @param move what to send to play this card; null if it cannot be played now. */
 private const val TEN = 10
 
+/** The suit and the action cards in words, for the sentences about a card. */
+private val SuitNames = mapOf(
+    CardStyle.FRENCH to listOf("Pikk" to "Spades", "Kőr" to "Hearts", "Káró" to "Diamonds", "Treff" to "Clubs"),
+    CardStyle.HUNGARIAN to listOf("Piros" to "Hearts", "Makk" to "Acorns", "Tök" to "Bells", "Zöld" to "Leaves"),
+    CardStyle.COLOURS to listOf("Piros" to "Red", "Sárga" to "Yellow", "Zöld" to "Green", "Kék" to "Blue"),
+)
+private val ActionNames = mapOf(
+    "⇄" to ("fordító" to "reverse"),
+    "⊘" to ("kimaradás" to "skip"),
+    "★" to ("joker" to "wild"),
+)
+
+internal fun CardStyle.name(card: PlayingCard): LocalizedText {
+    val (hu, en) = SuitNames.getValue(this)[card.suit]
+    val rank = rank(card.rank)
+    val action = ActionNames[rank.hu]
+    return text("$hu ${action?.first ?: rank.hu}", "$en ${action?.second ?: rank.en}")
+}
+
 internal fun CardStyle.face(card: PlayingCard, move: String? = null): Face {
     val rank = rank(card.rank)
     val suit = suit(card.suit)
-    val between = if (this == CardStyle.FRENCH) "" else " "
-    val label = text("$suit$between${rank.hu}", "$suit$between${rank.en}")
+    val label = name(card)
     // The colour deck has no pictured cards.
     val court = (card.rank - TEN).takeIf { it > 0 && this != CardStyle.COLOURS }
     return Face(label, tint(card.suit), move, rank, suit, court)

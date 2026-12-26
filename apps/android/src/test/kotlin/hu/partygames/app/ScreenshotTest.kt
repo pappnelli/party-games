@@ -27,7 +27,7 @@ class ScreenshotTest {
 
     private fun capture(name: String, prepare: AppController.() -> Unit = {}) {
         val controller = controller().apply(prepare)
-        captureRoboImage("build/screenshots/$name.png") { PartyApp(controller) }
+        captureRoboImage("build/screenshots/$name.png") { PartyApp(controller, StillPlatform) }
     }
 
     @Test

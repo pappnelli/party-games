@@ -3,12 +3,24 @@ package hu.partygames.ui.app
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.key
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.Density
 import hu.partygames.ui.designsystem.PartyTheme
+import hu.partygames.ui.designsystem.Performance
 import kotlinx.coroutines.delay
 
 private const val CHAOS_MINUTES = 10
+private const val BIG_TEXT = 1.15f
+
+/** The same device with its ticking and alarm switched off. */
+private class Silent(device: PartyPlatform) : PartyPlatform by device {
+    override fun tick() = Unit
+    override fun alarm() = Unit
+}
 
 @Composable
 fun PartyApp(controller: AppController, platform: PartyPlatform = object : PartyPlatform {}) {
@@ -21,9 +33,17 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
         }
     }
 
-    PartyTheme {
+    val still = platform.systemReducedMotion || controller.reducedMotion
+    SideEffect { Performance.lowPower = controller.lowPower }
+    val density = LocalDensity.current
+    val letters = if (controller.bigText) Density(density.density, density.fontScale * BIG_TEXT) else density
+    val device = remember(platform, controller.sound) { if (controller.sound) platform else Silent(platform) }
+
+    PartyTheme(reducedMotion = still) {
         CompositionLocalProvider(
-            LocalPlatform provides platform,
+            LocalDensity provides letters,
+            LocalWaterReminder provides controller.waterReminder,
+            LocalPlatform provides device,
             LocalBilingual provides controller.bilingual,
             LocalChaos provides card,
             LocalSideGame provides controller::startSide,
@@ -42,6 +62,10 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
                     Screen.MIX -> MixScreen(controller)
                     Screen.ONLINE -> OnlineScreen(controller)
                     Screen.DECKS -> OwnDecksScreen(controller)
+                    Screen.SETTINGS -> SettingsScreen(controller)
+                    Screen.HELP -> HelpScreen(controller)
+                    Screen.LANGUAGE -> LanguageScreen(controller)
+                    Screen.WELCOME -> WelcomeScreen(controller)
                 }
             }
         }
@@ -54,8 +78,17 @@ private fun Playing(controller: AppController) {
     val running = side ?: controller.running ?: return
     // A new game must not inherit timers or typed text from the previous one.
     key(running) {
-        running.Content(controller.language) {
-            if (side != null) controller.finishSide() else controller.finishGame()
+        val id = if (side != null) controller.sideId else controller.game.id
+        val twists = rememberTwists(controller, id)
+        val game = controller.games.firstOrNull { it.id == id }
+        CompositionLocalProvider(
+            LocalTwists provides twists,
+            LocalGame provides game,
+            LocalLeave provides controller.leave,
+        ) {
+            running.Content(controller.language) {
+                if (side != null) controller.finishSide() else controller.finishGame()
+            }
         }
     }
 }

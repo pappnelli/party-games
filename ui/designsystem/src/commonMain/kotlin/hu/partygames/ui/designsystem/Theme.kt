@@ -3,35 +3,47 @@ package hu.partygames.ui.designsystem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.graphics.Color
+import androidx.compose.runtime.CompositionLocalProvider
 
-/** Dark base with neon accents: readable under party lights without blinding anyone. */
-private val PartyColors = darkColorScheme(
-    primary = Color(0xFFFF4FA3),
-    onPrimary = Color(0xFF28001A),
-    primaryContainer = Color(0xFF6A1B4D),
-    onPrimaryContainer = Color(0xFFFFD8EA),
-    secondary = Color(0xFF38E8D0),
-    onSecondary = Color(0xFF00201C),
-    secondaryContainer = Color(0xFF10544C),
-    onSecondaryContainer = Color(0xFFB9FFF2),
-    tertiary = Color(0xFFFFD23F),
-    background = Color(0xFF120E1C),
-    onBackground = Color(0xFFF2EEFA),
-    surface = Color(0xFF120E1C),
-    onSurface = Color(0xFFF2EEFA),
-    surfaceVariant = Color(0xFF272038),
-    onSurfaceVariant = Color(0xFFC9C0DC),
-    surfaceContainerHigh = Color(0xFF272038),
-    outline = Color(0xFF6F6588),
+private val Colors = darkColorScheme(
+    primary = Palette.pink,
+    onPrimary = Palette.ink,
+    primaryContainer = Palette.surf3,
+    onPrimaryContainer = Palette.tx,
+    secondary = Palette.teal,
+    onSecondary = Palette.ink,
+    secondaryContainer = Palette.teal,
+    onSecondaryContainer = Palette.ink,
+    tertiary = Palette.yellow,
+    onTertiary = Palette.ink,
+    background = Palette.bg,
+    onBackground = Palette.tx,
+    surface = Palette.bg,
+    onSurface = Palette.tx,
+    surfaceVariant = Palette.surf2,
+    onSurfaceVariant = Palette.tx2,
+    surfaceContainerLowest = Palette.deep,
+    surfaceContainerLow = Palette.surf,
+    surfaceContainer = Palette.surf,
+    surfaceContainerHigh = Palette.surf2,
+    surfaceContainerHighest = Palette.surf3,
+    outline = Palette.fieldLine,
+    outlineVariant = Palette.line2,
+    error = Palette.err,
+    onError = Palette.ink,
+    scrim = Palette.deep,
 )
 
+/** @param reducedMotion stops everything that repeats and turns transitions into plain changes. */
 @Composable
-fun PartyTheme(content: @Composable () -> Unit) {
-    MaterialTheme(
-        colorScheme = PartyColors,
-        typography = PartyTypography,
-        shapes = PartyShapes,
-        content = content,
-    )
+fun PartyTheme(reducedMotion: Boolean = false, content: @Composable () -> Unit) {
+    val type = partyType()
+    CompositionLocalProvider(LocalPartyType provides type, LocalReducedMotion provides reducedMotion) {
+        MaterialTheme(
+            colorScheme = Colors,
+            typography = type.material(),
+            shapes = PartyShapes,
+            content = content,
+        )
+    }
 }

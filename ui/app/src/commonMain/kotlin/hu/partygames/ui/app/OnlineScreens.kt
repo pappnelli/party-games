@@ -2,14 +2,7 @@ package hu.partygames.ui.app
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.text.KeyboardOptions
-import androidx.compose.material3.FilterChip
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
@@ -21,16 +14,30 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.KeyboardCapitalization
-import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.net.ClientState
 import hu.partygames.core.net.NetError
 import hu.partygames.core.net.ServerMessage
 import hu.partygames.games.online.table.ProfileQuestions
+import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.Chip
+import hu.partygames.ui.designsystem.Field
+import hu.partygames.ui.designsystem.Heading
+import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.LocalBigScreen
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.PartyScreen
+import hu.partygames.ui.designsystem.RoundIconButton
+import hu.partygames.ui.designsystem.SecondaryButton as OutlineButton
+import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.SectionTitle
+import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.TextLink
 
 internal fun NetError.text() = when (this) {
     NetError.NO_SUCH_ROOM -> LocalizedText("Nincs ilyen szoba.", "There is no such room.")
@@ -76,80 +83,149 @@ private fun RoomScreen(controller: AppController, state: ClientState, room: Serv
     }
 }
 
+/** First whether this phone opens a room or goes into one, then what that way needs. */
 @Composable
 private fun JoinScreen(controller: AppController, state: ClientState) {
     val online = controller.online
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    var picked by remember { mutableStateOf<Boolean?>(null) }
+    // An invitation or a big screen can only be going into a room.
+    val joining = online.screenOnly || online.code.isNotEmpty() || picked == false
+    val hosting = !joining && picked == true
     val ready = online.address.isNotBlank() && !state.connecting
     val coded = ready && online.code.length >= CODE_LENGTH
+    fun back() {
+        if (!joining && !hosting) {
+            controller.back()
+        } else {
+            picked = null
+            online.code = ""
+        }
+    }
+    val subtitle = when {
+        joining -> t("csatlakozás", "join")
+        hosting -> t("új szoba", "new room")
+        else -> t("több telefon", "several phones")
+    }
 
     PartyScreen(
-        title = t("Több telefon", "Several phones"),
+        title = "Online",
+        heading = Heading(subtitle = subtitle, tag = "online"),
         bottomBar = {
-            if (!online.screenOnly) TextButton(onClick = { controller.back() }) { Text(strings(language).back) }
+            when {
+                joining && !online.screenOnly -> BigButton(
+                    t("Csatlakozás", "Join"),
+                    onClick = { online.join() },
+                    enabled = coded && online.named.isNotEmpty(),
+                )
+
+                hosting -> BigButton(
+                    t("Új szoba", "New room"),
+                    onClick = { online.create() },
+                    enabled = ready && online.named.isNotEmpty(),
+                )
+
+                !joining -> {
+                    BigButton(t("Szobát nyitok", "Open a room"), onClick = { picked = true }, icon = "broadcast")
+                    OutlineButton(t("Csatlakozom", "Join a room"), { picked = false }, icon = "link")
+                }
+            }
+            if (joining) {
+                TextLink(t("Csak kijelzőnek (TV)", "Use as the big screen"), {
+                    online.watch()
+                }, icon = "television", enabled = coded)
+            }
+            if (!online.screenOnly) TextLink(strings(language).back, ::back, icon = "caret-left")
         },
     ) {
-        state.error?.let { Text(it.text()[language], color = MaterialTheme.colorScheme.error) }
-        if (state.unreachable) {
-            Text(
-                t(
-                    "Nem érem el a szervert. Fut a laptopon, és ugyanazon a wifin vagytok?",
-                    "Cannot reach the server. Is it running, and are you on the same Wi-Fi?",
-                ),
-                color = MaterialTheme.colorScheme.error,
-            )
-        }
-        if (state.connecting) Note(t("Csatlakozás…", "Connecting…"))
-        if (state.waking) {
-            Note(t("A szerver ébred, ez akár egy percig is tarthat.", "The server is waking up; give it a minute."))
-        }
-        val platform = LocalPlatform.current
-        if (!online.browser) {
-            platform.server?.let { HostHere(it, online, language) }
-            OutlinedTextField(
-                value = online.address,
-                onValueChange = { online.address = it.trim() },
-                label = { Text(t("Szerver címe (pl. 192.168.1.5)", "Server address (e.g. 192.168.1.5)")) },
-                singleLine = true,
-                modifier = Modifier.fillMaxWidth(),
-            )
-        }
-        if (!online.browser && CLOUD_SERVER.isNotEmpty() && online.address != CLOUD_SERVER) {
-            SecondaryButton(t("Internetes szerver használata", "Use the internet server")) {
-                online.address = CLOUD_SERVER
+        Trouble(state, language)
+        when {
+            joining -> {
+                if (!online.screenOnly) SeatEditor(online, language)
+                CodeBoxes(online.code, CODE_LENGTH, t("Szobakód", "Room code")) { online.code = it }
+                ServerFields(controller, state)
+                ReturnButton(online, state, language)
+            }
+
+            hosting -> {
+                GroupSeats(controller)
+                SeatEditor(online, language)
+                ServerFields(controller, state)
+            }
+
+            else -> {
+                Intro(language) { picked = false }
+                ReturnButton(online, state, language)
             }
         }
-        if (!online.browser && platform.canScan) {
-            SecondaryButton(t("QR-kód beolvasása", "Scan the QR code")) {
-                platform.scan { online.invited(it) }
-            }
-        }
-        ReturnButton(online, state, language)
-        if (!online.screenOnly) {
-            GroupSeats(controller)
-            SeatEditor(online, language)
-            if (online.code.isEmpty()) {
-                BigButton(t("Új szoba", "New room"), onClick = {
-                    online.create()
-                }, enabled = ready && online.named.isNotEmpty())
-            }
-        }
-        OutlinedTextField(
-            value = online.code,
-            onValueChange = { online.code = it.trim().uppercase().take(CODE_LENGTH) },
-            label = { Text(t("Szobakód (csatlakozáshoz)", "Room code (to join)")) },
-            singleLine = true,
-            modifier = Modifier.fillMaxWidth(),
+    }
+}
+
+@Composable
+private fun Trouble(state: ClientState, language: Language) {
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    state.error?.let { ErrorCard(it.text()[language]) }
+    if (state.unreachable) {
+        ErrorCard(
+            t(
+                "Nem érem el a szervert. Fut a laptopon, és ugyanazon a wifin vagytok?",
+                "Cannot reach the server. Is it running, and are you on the same Wi-Fi?",
+            ),
         )
-        if (!online.screenOnly) {
-            BigButton(t("Csatlakozás", "Join"), onClick = {
-                online.join()
-            }, enabled = coded && online.named.isNotEmpty())
-        }
-        TextButton(onClick = { online.watch() }, enabled = coded) {
-            Text(t("Csak kijelzőnek (TV)", "Use as the big screen"))
-        }
+    }
+    if (state.connecting) Note(t("Csatlakozás…", "Connecting…"))
+    if (state.waking) {
+        Note(t("A szerver ébred, ez akár egy percig is tarthat.", "The server is waking up; give it a minute."))
+    }
+}
+
+@Composable
+private fun Intro(language: Language, onTv: () -> Unit) {
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    BodyText(
+        t(
+            "Egy telefon nyitja a szobát, a többiek kóddal vagy QR-kóddal csatlakoznak.",
+            "One phone opens the room, the others join with its code or QR code.",
+        ),
+    )
+    SectionCard(onClick = onTv) {
+        PartyIcon("television", grad = IconGrad.TEAL)
+        SectionTitle(t("Van TV a buliban?", "Is there a TV?"))
+        BodyText(
+            t(
+                "Nyisd meg rajta a játékot, írd be a kódot, és az lesz a közös képernyő.",
+                "Open the game on it, type the code, and it becomes the shared screen.",
+            ),
+        )
+    }
+}
+
+/** Where the server is; a browser already knows. */
+@Composable
+private fun ServerFields(controller: AppController, state: ClientState) {
+    val online = controller.online
+    if (online.browser) return
+    val language = controller.language
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    val platform = LocalPlatform.current
+    platform.server?.let { HostHere(it, online, language) }
+    Field(
+        online.address,
+        { online.address = it.trim() },
+        label = t("Szerver címe", "Server address"),
+        placeholder = "192.168.1.5",
+        enabled = !state.connecting,
+    )
+    if (CLOUD_SERVER.isNotEmpty() && online.address != CLOUD_SERVER) {
+        TextLink(t("Internetes szerver használata", "Use the internet server"), {
+            online.address = CLOUD_SERVER
+        }, icon = "globe-simple")
+    }
+    if (platform.canScan) {
+        OutlineButton(t("QR-kód beolvasása", "Scan the QR code"), {
+            platform.scan { online.invited(it) }
+        }, icon = "qr-code")
     }
 }
 
@@ -159,38 +235,43 @@ private const val CODE_LENGTH = 4
 private fun ReturnButton(online: Online, state: ClientState, language: Language) {
     val room = online.returnable().takeUnless { state.connecting } ?: return
     val label = LocalizedText("Vissza a szobába", "Back to room")[language]
-    BigButton("$label ${room.code}", onClick = { online.comeBack() })
+    OutlineButton("$label ${room.code}", { online.comeBack() }, accent = Accents.pink, icon = "arrows-clockwise")
 }
 
 @Composable
 private fun SeatEditor(online: Online, language: Language) {
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    Text(t("Ki játszik ezen a telefonon?", "Who plays on this phone?"))
+    // The last seat taken away, to put it back where it was.
+    var removed by remember { mutableStateOf<Pair<Int, PlayerDraft>?>(null) }
+    Caption(t("Ki játszik ezen a telefonon?", "Who plays on this phone?"))
     online.seats.forEachIndexed { index, draft ->
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            OutlinedTextField(
-                value = draft.name,
-                onValueChange = { online.seats[index] = draft.copy(name = it.take(20)) },
-                label = { Text(strings(language).playerName) },
-                singleLine = true,
-                keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words),
-                modifier = Modifier.weight(1f),
+        Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
+            Field(
+                draft.name,
+                { online.seats[index] = draft.copy(name = it.take(20)) },
+                Modifier.weight(1f),
+                label = strings(language).playerName,
+                keyboard = KeyboardOptions(capitalization = KeyboardCapitalization.Words),
             )
-            FilterChip(
-                selected = true,
-                onClick = {
-                    val other = if (draft.language == Language.HU) Language.EN else Language.HU
-                    online.seats[index] = draft.copy(language = other)
-                },
-                label = { Text(draft.language.name) },
-            )
-            if (online.seats.size > 1) TextButton(onClick = { online.seats.removeAt(index) }) { Text("✕") }
+            Chip(draft.language.name, onClick = {
+                val other = if (draft.language == Language.HU) Language.EN else Language.HU
+                online.seats[index] = draft.copy(language = other)
+            })
+            if (online.seats.size > 1) {
+                RoundIconButton("x", t("Játékos törlése", "Remove the player"), {
+                    removed = index to online.seats.removeAt(index)
+                })
+            }
         }
         ProfileCard(draft, language) { online.seats[index] = it }
     }
-    TextButton(onClick = { online.seats.add(PlayerDraft(language = language)) }) {
-        Text("+ ${strings(language).addPlayer}")
+    removed?.let { (index, draft) ->
+        TextLink(t("Törlés visszavonása", "Undo delete"), {
+            online.seats.add(index.coerceAtMost(online.seats.size), draft)
+            removed = null
+        }, icon = "arrow-counter-clockwise")
     }
+    TextLink(strings(language).addPlayer, { online.seats.add(PlayerDraft(language = language)) }, icon = "user-plus")
 }
 
 /** A few optional answers that some games turn into questions about the player. */
@@ -199,15 +280,13 @@ private fun ProfileCard(draft: PlayerDraft, language: Language, onChange: (Playe
     var open by remember { mutableStateOf(false) }
     val filled = draft.facts.count { it.value.isNotBlank() }
     val label = LocalizedText("Profilkártya (nem kötelező)", "Profile card (optional)")[language]
-    TextButton(onClick = { open = !open }) { Text("$label · $filled/${ProfileQuestions.size}") }
+    TextLink("$label · $filled/${ProfileQuestions.size}", { open = !open }, color = Palette.tx2, icon = "user")
     if (!open) return
     ProfileQuestions.forEach { question ->
-        OutlinedTextField(
-            value = draft.facts[question.key].orEmpty(),
-            onValueChange = { onChange(draft.copy(facts = draft.facts + (question.key to it.take(40)))) },
-            label = { Text(question.ask[language]) },
-            singleLine = true,
-            modifier = Modifier.fillMaxWidth(),
+        Field(
+            draft.facts[question.key].orEmpty(),
+            { onChange(draft.copy(facts = draft.facts + (question.key to it.take(40)))) },
+            label = question.ask[language],
         )
     }
 }

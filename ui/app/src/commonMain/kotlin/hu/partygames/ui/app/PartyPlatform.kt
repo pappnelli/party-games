@@ -46,6 +46,9 @@ interface PartyPlatform {
     /** Hands a text to another app, such as a messenger. */
     fun shareText(text: String) = Unit
 
+    /** The system asks for less movement. */
+    val systemReducedMotion: Boolean get() = false
+
     /** In a browser on a phone that may have the app installed. */
     val canOpenApp: Boolean get() = false
 

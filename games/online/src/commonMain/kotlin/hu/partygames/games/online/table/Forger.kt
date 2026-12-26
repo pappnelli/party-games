@@ -108,7 +108,7 @@ class FakeArtistNet(private val cards: List<Card>) : TableGame<ForgerData>() {
         val secret = viewer?.let {
             listOf(
                 if (it == state.data.fake) {
-                    text("🎭 Te vagy a hamis művész!", "🎭 You are the fake artist!")
+                    text("Te vagy a hamis művész!", "You are the fake artist!")
                 } else {
                     part(card(state), word = true)
                 },
@@ -147,7 +147,7 @@ class FakeArtistNet(private val cards: List<Card>) : TableGame<ForgerData>() {
     }
 
     private fun shown(state: TableState<ForgerData>): TableView {
-        val name = "🎭 ${state.name(requireNotNull(state.data.fake))}"
+        val name = "${state.name(requireNotNull(state.data.fake))}"
         val outcome = if (state.data.fakeWon) {
             text("A hamis művész nyert!", "The fake artist wins!")
         } else {

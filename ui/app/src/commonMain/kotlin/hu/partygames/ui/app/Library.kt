@@ -25,6 +25,10 @@ class Library {
 
     private val collector = ShareCollector()
 
+    /** The last scanned or pasted code was not one of ours. */
+    var rejected by mutableStateOf(false)
+        private set
+
     /** What came in a link; it is taken only if the player says so. */
     var offered by mutableStateOf<Shared?>(null)
         private set
@@ -78,15 +82,19 @@ class Library {
     }
 
     /** Takes a scanned or pasted code and says what became of it. */
-    fun take(code: String, t: (String, String) -> String): String = when (val scanned = collector.add(code)) {
-        is Scanned.Done -> add(scanned.shared, t)
+    fun take(code: String, t: (String, String) -> String): String {
+        val scanned = collector.add(code)
+        rejected = scanned == Scanned.Unknown
+        return when (scanned) {
+            is Scanned.Done -> add(scanned.shared, t)
 
-        is Scanned.More -> t(
-            "${scanned.have}/${scanned.of} darab megvan, olvasd be a következőt.",
-            "Got ${scanned.have} of ${scanned.of} pieces, scan the next one.",
-        )
+            is Scanned.More -> t(
+                "${scanned.have}/${scanned.of} darab megvan, olvasd be a következőt.",
+                "Got ${scanned.have} of ${scanned.of} pieces, scan the next one.",
+            )
 
-        Scanned.Unknown -> t("Ezt a kódot nem ismerem fel.", "That code is not one of ours.")
+            Scanned.Unknown -> t("Ezt a kódot nem ismerem fel.", "That code is not one of ours.")
+        }
     }
 
     private fun add(shared: Shared, t: (String, String) -> String): String {

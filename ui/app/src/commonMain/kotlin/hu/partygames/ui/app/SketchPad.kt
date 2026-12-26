@@ -2,6 +2,7 @@ package hu.partygames.ui.app
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.layout.aspectRatio
@@ -24,6 +25,8 @@ import androidx.compose.ui.unit.dp
 import hu.partygames.games.drawing.Point
 import hu.partygames.games.drawing.Stroke
 import hu.partygames.games.online.table.INK_RGB
+import hu.partygames.ui.designsystem.NightInks
+import hu.partygames.ui.designsystem.Palette
 import kotlin.math.abs
 
 internal val Inks = INK_RGB.map { Color(0xFF000000 or it.toLong()) }
@@ -34,8 +37,9 @@ private const val OPAQUE_SIDE = 1000
 private const val MIN_STEP = 6
 
 /**
- * A white sheet. With [onStroke] set, dragging a finger adds a line; a line longer than [chunk] points is
- * handed over in pieces, the later ones flagged as continuing. [onLift] follows the last piece.
+ * A sheet, white or with [night] dark with neon pens. With [onStroke] set, dragging a finger adds a line;
+ * a line longer than [chunk] points is handed over in pieces, the later ones flagged as continuing.
+ * [onLift] follows the last piece.
  */
 @Composable
 internal fun DrawingBoard(
@@ -44,6 +48,7 @@ internal fun DrawingBoard(
     maxSize: Dp = 520.dp,
     chunk: Int = Int.MAX_VALUE,
     onLift: () -> Unit = {},
+    night: Boolean = false,
     onStroke: ((Stroke, Boolean) -> Unit)? = null,
 ) {
     val current = remember { mutableStateListOf<Point>() }
@@ -51,10 +56,16 @@ internal fun DrawingBoard(
     val lift = rememberUpdatedState(onLift)
     val colour = rememberUpdatedState(ink)
     val piece = rememberUpdatedState(chunk)
+    val pens = if (night) NightInks else Inks
+    val sheet = if (night) {
+        Modifier.background(Palette.surf).border(1.5.dp, Palette.yellow.copy(alpha = 0.45f), shape)
+    } else {
+        Modifier.background(Palette.tx)
+    }
 
     Canvas(
-        Modifier.widthIn(max = maxSize).fillMaxWidth().aspectRatio(1f).clip(RoundedCornerShape(16.dp))
-            .background(Color.White)
+        Modifier.widthIn(max = maxSize).fillMaxWidth().aspectRatio(1f).clip(shape)
+            .then(sheet)
             .pointerInput(Unit) {
                 fun point(at: Offset) = Point(
                     (at.x * OPAQUE_SIDE / size.width).toInt().coerceIn(0, OPAQUE_SIDE),
@@ -92,14 +103,29 @@ internal fun DrawingBoard(
                 }
             },
     ) {
-        strokes.forEach { line(it.points, Inks[it.color % Inks.size]) }
-        line(current, Inks[ink % Inks.size])
+        if (night) dots()
+        strokes.forEach { line(it.points, pens[it.color % pens.size]) }
+        line(current, pens[ink % pens.size])
+    }
+}
+
+private val shape = RoundedCornerShape(16.dp)
+
+private const val DOTS = 18
+
+/** The faint grid of the dark sheet. */
+private fun DrawScope.dots() {
+    val step = size.width / DOTS
+    for (column in 1 until DOTS) {
+        for (row in 1 until DOTS) {
+            drawCircle(Palette.tx.copy(alpha = 0.12f), 1.dp.toPx(), Offset(column * step, row * step))
+        }
     }
 }
 
 /** A line with a white edge, for drawing over a picture. */
 internal fun DrawScope.airLine(points: List<Point>, color: Color) {
-    line(points, Color.White, EDGE_WIDTH)
+    line(points, Palette.tx, EDGE_WIDTH)
     line(points, color)
 }
 

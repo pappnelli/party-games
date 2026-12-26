@@ -24,6 +24,7 @@ import hu.partygames.games.online.table.TenBut
 import hu.partygames.games.online.table.TenRules
 import hu.partygames.games.online.table.Tournament
 import hu.partygames.games.online.table.miniGames
+import hu.partygames.ui.designsystem.ScoreRow
 
 /** Games that also work on one phone handed around. */
 internal fun passAroundGames(deck: (String) -> List<Card>) = guessingGames(deck) + writtenGames(deck)
@@ -145,18 +146,28 @@ private fun OnePhoneTable(play: Play<TableAction, TableView>) {
         send = play.send,
         now = ::deviceNow,
     )
+    val round = if (view.totalRounds > 1) "${view.round}/${view.totalRounds}" else ""
     GameFrame(
         play = play,
-        title = if (view.totalRounds > 1) "${view.round}/${view.totalRounds}" else "🎲",
+        title = gameName(play.language, round),
         end = TableAction.End,
+        heading = deckHeading(
+            if (view.resting) play.t("eredmény", "result") else play.t("játék", "play"),
+            "go!",
+            round,
+        ),
+        moment = view.step,
         actions = { TableButtons(view, play::t, play.send) {} },
     ) {
         TableBody(seats)
-        if (view.resting && (view.scores.isNotEmpty() || view.teamScore != null)) {
-            view.teamScore?.let { Headline("${play.t("Közös pont", "Team score")}: $it") }
-            view.players.filter { it.id in view.scores }.sortedByDescending { view.scores[it.id] }.forEach {
-                Note("${it.name}: ${view.scores[it.id]}")
-            }
-        }
+        if (view.resting) Points(view, play)
     }
+}
+
+/** The team's points, or everybody's in order of merit. */
+@Composable
+private fun Points(view: TableView, play: Play<TableAction, TableView>) {
+    view.teamScore?.let { Headline("${play.t("Közös pont", "Team score")}: $it") }
+    val ranking = view.players.filter { it.id in view.scores }.sortedByDescending { view.scores[it.id] }
+    ranking.forEachIndexed { place, player -> ScoreRow(place + 1, player.name, "${view.scores[player.id]}") }
 }

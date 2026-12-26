@@ -57,7 +57,7 @@ internal fun DrawTask(task: Task.Draw, key: Any, language: Language, send: (List
     val single = task.ink != null
 
     if (!single) InkPicker(chosen) { chosen = it }
-    if (!single && task.lines <= COUNTED) Note(t("✏️ $left vonal maradt", "✏️ $left lines left"))
+    if (!single && task.lines <= COUNTED) Note(t("$left vonal maradt", "$left lines left"))
     val draw: ((Stroke, Boolean) -> Unit)? = if (left > 0) {
         { stroke, continuing ->
             if (continuing && lines.isNotEmpty()) {

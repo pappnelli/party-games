@@ -1,16 +1,8 @@
 package hu.partygames.ui.app
 
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.material3.AssistChip
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -18,10 +10,24 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.ui.designsystem.Accents
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.Field
+import hu.partygames.ui.designsystem.Heading
+import hu.partygames.ui.designsystem.HudPart
+import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.LocalPartyType
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.PartyScreen
+import hu.partygames.ui.designsystem.RoundIconButton
 import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.SectionTitle
+import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.TextLink
+import hu.partygames.ui.designsystem.ToggleCard
 
 @Composable
 internal fun ChaosScreen(controller: AppController) {
@@ -32,84 +38,69 @@ internal fun ChaosScreen(controller: AppController) {
 
     PartyScreen(
         title = t("Szabálykártyák", "Rule cards"),
-        bottomBar = { TextButton(onClick = { controller.back() }) { Text(strings(language).back) } },
+        heading = Heading(
+            subtitle = t("káosz minden játék fölött", "chaos over every game"),
+            tag = "chaos",
+            onBack = { controller.back() },
+            backLabel = strings(language).back,
+            hud = listOf(
+                HudPart(t("10 percenként", "every 10 min"), Palette.pink),
+                HudPart(t("új szabály", "a new rule")),
+                HudPart(if (chaos.on) t("be", "on") else t("ki", "off"), Palette.teal),
+            ),
+        ),
+        bottomBar = { TextLink(strings(language).back, { controller.back() }, icon = "caret-left") },
     ) {
-        Text(
+        BodyText(
             t(
-                "Bekapcsolva minden játék fölött érvényes egy extra szabály, 10 percenként új.",
-                "When on, an extra rule applies over every game, a new one every 10 minutes.",
+                "Minden játék tetején megjelenik egy extra szabály, és 10 percenként újat húzunk. " +
+                    "Koppints rá a kártyára, ha másikat kértek.",
+                "An extra rule shows on top of every game, a new one every 10 minutes. Tap the card for another.",
             ),
         )
-        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-            Text(t("Bekapcsolva", "Switched on"), Modifier.weight(1f), style = MaterialTheme.typography.titleLarge)
-            Switch(checked = chaos.on, onCheckedChange = { chaos.on = it })
+        val sample = t("Aki nevet, a jobbján ülőnek tölt.", "Whoever laughs pours for the right-hand neighbour.")
+        SectionCard(accent = Palette.yellow) {
+            Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
+                PartyIcon("spiral", grad = IconGrad.YELLOW)
+                Caption(t("Így látszik játék közben", "This is how it looks in a game"), Palette.yellow)
+            }
+            val type = LocalPartyType.current
+            Text(chaos.current?.get(language) ?: sample, style = type.titleM, color = Palette.tx)
         }
-        OutlinedTextField(
+        ToggleCard(t("Bekapcsolva", "Switched on"), chaos.on, { chaos.on = it })
+        Field(
             value = typed,
-            onValueChange = { typed = it.take(120) },
-            label = { Text(t("Saját szabálykártya", "Your own rule card")) },
-            modifier = Modifier.fillMaxWidth(),
+            onChange = { typed = it.take(120) },
+            label = t("Saját szabálykártya", "Your own rule card"),
+            hint = "${typed.length}/120",
         )
-        TextButton(
+        TextLink(
+            t("Hozzáadom", "Add"),
             onClick = {
                 chaos.own.add(typed.trim())
                 typed = ""
             },
+            color = Accents.pink.glow,
+            icon = "plus",
             enabled = typed.isNotBlank(),
-        ) { Text("+ ${t("Hozzáadom", "Add")}") }
+        )
+        if (chaos.own.isNotEmpty()) SectionTitle(t("Saját szabályok", "Your rules"))
         chaos.own.toList().forEach { rule ->
             SectionCard {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
                 ) {
-                    Text(rule, Modifier.weight(1f))
-                    TextButton(onClick = { chaos.own.remove(rule) }) { Text("✕") }
+                    PartyIcon("push-pin", grad = IconGrad.YELLOW, size = hu.partygames.ui.designsystem.Spacing.screen)
+                    Text(rule, Modifier.weight(1f), style = LocalPartyType.current.bodyM, color = Palette.tx)
+                    RoundIconButton(
+                        "x",
+                        t("Törlés", "Delete"),
+                        onClick = { chaos.own.remove(rule) },
+                        grad = IconGrad.VIOLET,
+                    )
                 }
             }
         }
-    }
-}
-
-/** The evening-wide features on the home screen. */
-@OptIn(ExperimentalLayoutApi::class)
-@Composable
-internal fun EveningButtons(controller: AppController) {
-    val language = controller.language
-    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    var needNames by remember { mutableStateOf(false) }
-
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        controller.online.returnable()?.let { room ->
-            AssistChip(
-                onClick = {
-                    controller.goTo(Screen.ONLINE)
-                    controller.online.comeBack()
-                },
-                label = { Text("${t("Vissza a szobába", "Back to room")} ${room.code}") },
-            )
-        }
-        AssistChip(
-            onClick = { controller.goTo(Screen.ONLINE) },
-            label = { Text("📡 ${t("Több telefon", "Several phones")}") },
-        )
-        AssistChip(
-            onClick = { needNames = !controller.offerMix() },
-            label = { Text("🎲 ${t("Buli-mix", "Party mix")}") },
-        )
-        AssistChip(onClick = { controller.goTo(Screen.AWARDS) }, label = { Text("🏆 ${t("Díjak", "Awards")}") })
-        AssistChip(
-            onClick = { controller.goTo(Screen.CHAOS) },
-            label = { Text("🌀 ${t("Szabálykártyák", "Rule cards")}") },
-        )
-    }
-    if (needNames) {
-        Text(
-            t(
-                "A mixhez előbb írd be a neveket: válassz egy játékot, majd lépj vissza.",
-                "Enter the names first: pick any game, then come back.",
-            ),
-            color = MaterialTheme.colorScheme.tertiary,
-        )
     }
 }

@@ -92,15 +92,15 @@ class BombNet(private val cards: List<Card>) : TableGame<BombNetData>() {
         val name = holder(state).name
         val card = state.data.deck.of(state.round).text
         return when (state.step) {
-            "boom" -> table(state, title = text("💥 BUMM! $name kezében robbant!", "💥 BOOM! $name was holding it!"))
+            "boom" -> table(state, title = text("BUMM! $name kezében robbant!", "BOOM! $name was holding it!"))
                 .copy(info = card)
 
             "ready" -> table(state, title = card, info = text("$name kezd.", "$name starts.")).copy(
-                task = viewer?.let { Task.Pick(listOf(text("💣 Meggyújtom", "💣 Light the fuse"))) },
+                task = viewer?.let { Task.Pick(listOf(text("Meggyújtom", "Light the fuse"))) },
                 direct = true,
             )
 
-            else -> table(state, title = card, info = text("💣 $name-nál a bomba!", "💣 $name has the bomb!")).copy(
+            else -> table(state, title = card, info = text("$name-nál a bomba!", "$name has the bomb!")).copy(
                 task = viewer?.let { Task.Pick(listOf(text("Mondtam, passzolom!", "Said it, pass it on!"))) },
                 direct = true,
                 fuseAt = state.data.explodeAt.takeIf { viewer == holder(state).id },

@@ -10,8 +10,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.unit.dp
+import hu.partygames.ui.designsystem.Palette
 
-private val Gold = Color(0xFFF2B705)
+private val Gold = Palette.amber
 private const val WIDTH = 34
 private const val HEIGHT = 24
 private const val JACK = 1

@@ -303,8 +303,9 @@ class President : TableGame<PresidentData>() {
 
     override fun render(state: TableState<PresidentData>, viewer: PlayerId?): TableView {
         val data = state.data
-        val status = same(
-            state.ids.joinToString("   ") { "${state.name(it)}: ${data.hands.getValue(it).size} 🃏" },
+        val status = text(
+            state.ids.joinToString("   ") { "${state.name(it)}: ${data.hands.getValue(it).size} lap" },
+            state.ids.joinToString("   ") { "${state.name(it)}: ${data.hands.getValue(it).size} cards" },
         )
         val view = when (state.kind()) {
             "over" -> table(state, title = text("Vége a körnek", "The round is over")).copy(

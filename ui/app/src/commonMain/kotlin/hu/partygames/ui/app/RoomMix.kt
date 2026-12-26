@@ -1,8 +1,5 @@
 package hu.partygames.ui.app
 
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.RuleSetting
@@ -13,7 +10,13 @@ import hu.partygames.core.net.ClientMessage
 import hu.partygames.games.online.OnlineCatalog
 import hu.partygames.games.online.OnlineGroups
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.SecondaryButton as OutlineButton
 import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.SectionTitle
+import hu.partygames.ui.designsystem.TextLink
 import kotlin.random.Random
 
 /** Usual length in minutes of the games that are not about ten minutes long. */
@@ -57,18 +60,15 @@ internal fun RoomMix(controller: AppController, players: List<Player>) {
     }
 
     if (!online.mixing) {
-        SecondaryButton("🎲 ${t("Buli-mix", "Party mix")}") { offer() }
+        OutlineButton(t("Buli-mix", "Party mix"), { offer() }, icon = "dice-five")
         return
     }
-    SectionCard(accent = MaterialTheme.colorScheme.primary) {
+    SectionCard(accent = Palette.pink) {
         val total = evening.plan.sumOf { it.minutes }
-        Text(
-            "🎲 ${t("Buli-mix", "Party mix")} · ~$total ${t("perc", "min")}",
-            style = MaterialTheme.typography.titleLarge,
-        )
+        SectionTitle("${t("Buli-mix", "Party mix")} · ~$total ${t("perc", "min")}")
         evening.plan.forEachIndexed { index, game ->
-            val done = if (index < evening.step) " ✓" else ""
-            Text("${index + 1}. ${name(game.id)}$done")
+            val line = "${index + 1}. ${name(game.id)}"
+            if (index < evening.step) Caption("$line · ${t("kész", "done")}", Palette.green) else BodyText(line)
         }
         evening.plan.getOrNull(evening.step)?.let { next ->
             BigButton("${t("Indítás", "Start")}: ${name(next.id)}", onClick = {
@@ -76,11 +76,13 @@ internal fun RoomMix(controller: AppController, players: List<Player>) {
                 online.client.send(ClientMessage.Start(next.id, controller.profile, shortRules(controller, next.id)))
             })
         }
-        if (evening.step == 0) TextButton(onClick = { offer() }) { Text(t("Másik összeállítás", "Shuffle again")) }
-        TextButton(onClick = {
+        if (evening.step == 0) {
+            TextLink(t("Másik összeállítás", "Shuffle again"), { offer() }, icon = "shuffle")
+        }
+        TextLink(t("Mix befejezése", "End the mix"), {
             evening.stopMix()
             online.mixing = false
-        }) { Text(t("Mix befejezése", "End the mix")) }
+        }, icon = "x")
     }
     MixStandings(controller)
 }

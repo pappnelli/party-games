@@ -112,4 +112,5 @@ dependencies {
     // The empty activity the screen tests draw in; debug builds only.
     debugImplementation(libs.compose.uiTestManifest)
     testImplementation(libs.compose.foundation)
+    testImplementation(project(":ui:designsystem"))
 }

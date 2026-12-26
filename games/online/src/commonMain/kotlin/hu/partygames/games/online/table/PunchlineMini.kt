@@ -88,7 +88,9 @@ class PunchlineMini(private val cards: List<Card>) : TableGame<PunchData>() {
         return votes.entries.sortedByDescending { it.value.size }.map { (joke, voters) ->
             val notes = listOfNotNull(
                 same(state.names(joke.authors)),
-                voters.takeIf { it.isNotEmpty() }?.let { same("👉 ${state.names(it)}") },
+                voters.takeIf {
+                    it.isNotEmpty()
+                }?.let { likedBy(state.names(it)) },
             )
             Line(same(joke.text), notes, strong = best > 0 && voters.size == best)
         }

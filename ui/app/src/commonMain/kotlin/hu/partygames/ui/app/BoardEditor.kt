@@ -1,16 +1,7 @@
 package hu.partygames.ui.app
 
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.material3.AssistChip
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -18,14 +9,22 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.games.online.table.BoardCode
 import hu.partygames.games.online.table.Field
 import hu.partygames.games.online.table.FieldKind
 import hu.partygames.games.online.table.presetBoard
+import hu.partygames.ui.designsystem.Accents
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.Chip
+import hu.partygames.ui.designsystem.ChipRow
+import hu.partygames.ui.designsystem.Field as TextInput
+import hu.partygames.ui.designsystem.RoundIconButton
 import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.TextLink
 import kotlin.random.Random
 
 private const val SAMPLE = 20
@@ -36,67 +35,82 @@ internal fun BoardEditor(code: String, language: Language, onChange: (String) ->
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val fields = BoardCode.decode(code)
     var open by remember { mutableStateOf(false) }
+    // The board as it was before the last thing taken away, to put it back.
+    var before by remember { mutableStateOf<String?>(null) }
     fun save(next: List<Field>) = onChange(BoardCode.encode(next))
+    fun remove(next: List<Field>) {
+        before = code
+        save(next)
+    }
 
     SectionCard(onClick = if (open) null else ({ open = true })) {
         val size = if (fields.isEmpty()) t("kész tábla", "ready-made") else "${fields.size} " + t("mező", "squares")
-        Text("✎ " + t("Saját tábla", "Your own board") + ": " + size)
-        if (!open) return@SectionCard
+        BodyText(t("Saját tábla", "Your own board") + ": " + size)
+        if (!open) {
+            Caption(t("Koppints a szerkesztéshez", "Tap to edit"))
+            return@SectionCard
+        }
         fields.forEachIndexed { index, field ->
             FieldRow(index, field, language) { changed ->
-                save(fields.mapIndexedNotNull { at, old -> if (at == index) changed else old })
+                val next = fields.mapIndexedNotNull { at, old -> if (at == index) changed else old }
+                if (changed == null) remove(next) else save(next)
             }
+        }
+        before?.let { board ->
+            TextLink(t("Törlés visszavonása", "Undo delete"), {
+                onChange(board)
+                before = null
+            }, icon = "arrow-counter-clockwise")
         }
         if (fields.size < BoardCode.MAX_FIELDS) {
-            TextButton(onClick = { save(fields + Field(FieldKind.TASK)) }) { Text(t("+ Új mező", "+ Add a square")) }
+            TextLink(t("Új mező", "Add a square"), { save(fields + Field(FieldKind.TASK)) }, icon = "plus")
         }
         if (fields.isEmpty()) {
-            TextButton(onClick = { save(presetBoard(SAMPLE, Random)) }) {
-                Text(t("Induljunk egy kész táblából", "Start from a ready-made board"))
-            }
+            TextLink(t("Induljunk egy kész táblából", "Start from a ready-made board"), {
+                save(presetBoard(SAMPLE, Random))
+            }, icon = "path")
         } else {
-            TextButton(onClick = { save(emptyList()) }) { Text(t("Saját tábla törlése", "Clear the board")) }
+            TextLink(t("Saját tábla törlése", "Clear the board"), { remove(emptyList()) }, icon = "trash")
         }
     }
 }
 
 /** One square: its kind, its number or dare, and a button that removes it ([onChange] with null). */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun FieldRow(index: Int, field: Field, language: Language, onChange: (Field?) -> Unit) {
     var menu by remember { mutableStateOf(false) }
-    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        FlowRow(Modifier.weight(1f), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            AssistChip(
-                onClick = { menu = true },
-                label = { Text("${index + 1}. ${field.kind.icon} ${field.kind.title[language]}") },
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
+        Row(Modifier.weight(1f), horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
+            Chip(
+                "${index + 1}. ${field.kind.title[language]}",
+                onClick = { menu = !menu },
+                selected = menu,
+                accent = Accents.orange,
+                icon = field.kind.icon,
             )
-            DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
-                FieldKind.entries.forEach { kind ->
-                    DropdownMenuItem(
-                        text = { Text("${kind.icon} ${kind.title[language]}") },
-                        onClick = {
-                            menu = false
-                            onChange(field.copy(kind = kind))
-                        },
-                    )
-                }
-            }
             if (field.kind.amount) {
-                AssistChip(
-                    onClick = { onChange(field.copy(amount = field.amount % BoardCode.MAX_AMOUNT + 1)) },
-                    label = { Text("× ${field.amount}") },
-                )
+                Chip("× ${field.amount}", onClick = {
+                    onChange(field.copy(amount = field.amount % BoardCode.MAX_AMOUNT + 1))
+                })
             }
         }
-        TextButton(onClick = { onChange(null) }) { Text("✕") }
+        RoundIconButton("x", LocalizedText("Mező törlése", "Delete the square")[language], { onChange(null) })
+    }
+    if (menu) {
+        ChipRow {
+            FieldKind.entries.forEach { kind ->
+                Chip(kind.title[language], onClick = {
+                    menu = false
+                    onChange(field.copy(kind = kind))
+                }, selected = kind == field.kind, accent = Accents.orange, icon = kind.icon)
+            }
+        }
     }
     if (field.kind == FieldKind.TASK) {
-        OutlinedTextField(
-            value = field.words,
-            onValueChange = { onChange(field.copy(words = it.replace(";", ",").take(BoardCode.MAX_WORDS))) },
-            label = { Text(LocalizedText("A feladat", "The dare")[language]) },
-            modifier = Modifier.fillMaxWidth(),
+        TextInput(
+            field.words,
+            { onChange(field.copy(words = it.replace(";", ",").take(BoardCode.MAX_WORDS))) },
+            label = LocalizedText("A feladat", "The dare")[language],
         )
     }
 }

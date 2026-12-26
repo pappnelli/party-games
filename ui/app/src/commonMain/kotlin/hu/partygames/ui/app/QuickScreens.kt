@@ -1,28 +1,57 @@
 package hu.partygames.ui.app
 
-import androidx.compose.material3.MaterialTheme
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.rememberUpdatedState
-import hu.partygames.core.content.LocalizedText
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import hu.partygames.games.quick.BombAction
 import hu.partygames.games.quick.BombPhase
 import hu.partygames.games.quick.BombRules
 import hu.partygames.games.quick.BombState
-import hu.partygames.games.quick.CategoriesAction
-import hu.partygames.games.quick.CategoriesPhase
-import hu.partygames.games.quick.CategoriesState
 import hu.partygames.games.quick.FiveAction
 import hu.partygames.games.quick.FivePhase
 import hu.partygames.games.quick.FiveState
-import hu.partygames.games.quick.HeadsUpAction
-import hu.partygames.games.quick.HeadsUpPhase
-import hu.partygames.games.quick.HeadsUpState
+import hu.partygames.ui.designsystem.Accent
+import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
-import kotlin.math.abs
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.CountdownRing
+import hu.partygames.ui.designsystem.Fuse
+import hu.partygames.ui.designsystem.Gradients
+import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.LocalPartyType
+import hu.partygames.ui.designsystem.NeonWord
+import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.PartyIcon
+import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
+import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.WholeWords
 import kotlinx.coroutines.delay
+
+/** The header of a quick or musical game. */
+internal fun <A : Any, V : Any> Play<A, V>.quickHeading(tag: String, count: String) =
+    deckHeading(t("gyors és passzold", "quick and pass"), tag, count)
+
+/** A name set large in the family's colour, under a small caption. */
+@Composable
+internal fun BigName(caption: String, name: String, accent: Accent = Accents.orange) {
+    Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+        Caption(caption)
+        WholeWords(name, LocalPartyType.current.displayL.copy(brush = accent.brush))
+    }
+}
+
+/** The fuse is hidden, so what is drawn of it never moves: it must not tell when the bang comes. */
+private const val FUSE_SHOWN = 0.64f
 
 @Composable
 internal fun BombScreen(play: Play<BombAction, BombState>) {
@@ -45,37 +74,78 @@ internal fun BombScreen(play: Play<BombAction, BombState>) {
         }
     }
 
-    GameFrame(play = play, title = "💣 ${view.round}/${view.totalRounds}", end = BombAction.End) {
-        if (view.phase != BombPhase.BOOM) {
-            Note(
-                if (view.mode == BombRules.SYLLABLE) {
-                    play.t("Mondj egy szót, amiben benne van:", "Say a word containing:")
-                } else {
-                    play.t("Mondj valamit ebben a témában:", "Name something in this category:")
-                },
-            )
-        }
-        when (view.phase) {
-            BombPhase.READY -> {
-                Headline("❓")
-                Text("${play.t("Kezd", "Starts")}: ${view.holder.name}", style = MaterialTheme.typography.titleLarge)
-                BigButton(play.t("Gyújtsd meg!", "Light the fuse!"), onClick = { play.send(BombAction.Light) })
-            }
+    val round = "${view.round}/${view.totalRounds}"
+    val boom = view.phase == BombPhase.BOOM
+    GameFrame(
+        play = play,
+        title = gameName(play.language, round),
+        end = BombAction.End,
+        heading = play.quickHeading(if (boom) "boom!" else "tick", round),
+        moment = round,
+        actions = {
+            when (view.phase) {
+                BombPhase.READY -> BigButton(
+                    play.t("Gyújtsd meg!", "Light the fuse!"),
+                    onClick = { play.send(BombAction.Light) },
+                    accent = Accents.orange,
+                    icon = "fire",
+                )
 
-            BombPhase.TICKING -> {
-                BilingualCard(view.players, view.holder.language) { prompt.text[it] }
-                Headline(view.holder.name)
-                BigButton(play.t("Mondtam, passzolom! ➡", "Done, pass it on! ➡"), onClick = {
-                    play.send(BombAction.Pass)
-                })
-            }
+                BombPhase.TICKING -> BigButton(
+                    play.t("Mondtam, passzolom!", "Done, pass it on!"),
+                    onClick = { play.send(BombAction.Pass) },
+                    accent = Accents.orange,
+                )
 
-            BombPhase.BOOM -> {
-                Headline("💥 BUMM!")
-                Headline(view.holder.name)
-                BigButton(play.t("Következő", "Next"), onClick = { play.send(BombAction.Next) })
+                BombPhase.BOOM -> BigButton(
+                    play.t("Következő", "Next"),
+                    onClick = { play.send(BombAction.Next) },
+                    accent = Accents.orange,
+                )
+            }
+        },
+    ) {
+        if (boom) {
+            Boom(play)
+        } else {
+            val task = if (view.mode == BombRules.SYLLABLE) {
+                play.t("Mondj egy szót, amiben benne van:", "Say a word containing:")
+            } else {
+                play.t("Mondj egyet a témában, és add tovább!", "Name one in the category and pass it on!")
+            }
+            BodyText(task, Modifier.fillMaxWidth(), TextAlign.Center)
+            if (view.phase == BombPhase.TICKING) {
+                DeckCard(view.players, view.holder.language, play.t("Téma", "Category"), accent = Accents.orange) {
+                    prompt.text[it]
+                }
+                BigName(play.t("most nála van", "holding it now"), view.holder.name)
+                Fuse(FUSE_SHOWN)
+                Caption(play.t("egyre gyorsabb…", "faster and faster…"), Palette.orange)
+            } else {
+                BigName(play.t("kezd", "starts"), view.holder.name)
+            }
+            Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+                PartyIcon("bomb", grad = IconGrad.ORANGE, size = 110.dp, glow = true)
             }
         }
+    }
+}
+
+@Composable
+private fun Boom(play: Play<BombAction, BombState>) {
+    val type = LocalPartyType.current
+    Column(
+        Modifier.fillMaxWidth().padding(top = Spacing.block),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        PartyIcon("fire", grad = IconGrad.YELLOW, size = 120.dp, glow = true)
+        Text("BUMM!", style = type.displayL.copy(fontSize = 70.sp, lineHeight = 76.sp, brush = Accents.orange.brush))
+        Text(
+            play.t("nála robbant:", "it blew up on:"),
+            style = type.subtitle.copy(fontSize = 26.sp),
+            color = Palette.blush,
+        )
+        NeonWord(play.view.holder.name, Palette.orange, 56)
     }
 }
 
@@ -84,116 +154,66 @@ internal fun FiveSecondsScreen(play: Play<FiveAction, FiveState>) {
     val view = play.view
     val prompt = view.prompt ?: return
     val language = view.current.language
+    val ready = view.phase == FivePhase.READY
+    val round = "${view.turn + 1}/${view.totalTurns}"
 
-    GameFrame(play = play, title = view.current.name, end = FiveAction.End) {
-        if (view.phase == FivePhase.READY) {
-            Headline("⏱ ${view.seconds}")
-            Note(play.t("A feladat indításkor jelenik meg.", "The task appears when you start."))
-            BigButton(play.t("Mutasd és indítsd", "Show and start"), onClick = { play.send(FiveAction.Start) })
-            return@GameFrame
-        }
-        BilingualCard(view.players, language) { prompt.text[it] }
-        if (view.phase == FivePhase.RUNNING) {
-            Countdown(view.seconds, view.turn) { play.send(FiveAction.TimeUp) }
-        } else {
-            Headline(play.t("Lejárt az idő!", "Time is up!"))
-        }
-        Note(play.t("A többiek döntenek:", "The others decide:"))
-        BigButton(play.t("Sikerült ✔", "Made it ✔"), onClick = { play.send(FiveAction.Judge(true)) })
-        SecondaryButton(play.t("Nem sikerült ✖", "Failed ✖")) { play.send(FiveAction.Judge(false)) }
-    }
-}
-
-@Composable
-internal fun CategoriesScreen(play: Play<CategoriesAction, CategoriesState>) {
-    val view = play.view
-    val topic = view.topic ?: return
-
-    GameFrame(play = play, title = "${view.round}/${view.totalRounds}", end = CategoriesAction.End) {
-        BilingualCard(view.players, play.language) { topic.text[it] }
-        when (view.phase) {
-            CategoriesPhase.READY -> {
-                Text("${play.t("Kezd", "Starts")}: ${view.current.name}", style = MaterialTheme.typography.titleLarge)
-                BigButton(play.t("Indulhat", "Go"), onClick = { play.send(CategoriesAction.Start) })
-            }
-
-            CategoriesPhase.PLAYING -> {
-                Headline(view.current.name)
-                if (view.seconds > 0) {
-                    Countdown(view.seconds, view.round to view.turn) { play.send(CategoriesAction.Out) }
-                }
-                BigButton(play.t("Mondta ✔", "Said one ✔"), onClick = { play.send(CategoriesAction.Said) })
-                SecondaryButton(play.t("Elakadt vagy ismételt ✖", "Stuck or repeated ✖")) {
-                    play.send(CategoriesAction.Out)
-                }
-                Note("${play.t("Még játékban", "Still in")}: ${view.alive.joinToString { it.name }}")
-            }
-
-            CategoriesPhase.ROUND_OVER -> {
-                Headline("🏆 ${view.current.name}")
-                BigButton(play.t("Következő téma", "Next topic"), onClick = { play.send(CategoriesAction.Next) })
-            }
-        }
-    }
-}
-
-@Composable
-internal fun HeadsUpScreen(play: Play<HeadsUpAction, HeadsUpState>) {
-    val view = play.view
-    val word = view.word ?: return
-    val platform = LocalPlatform.current
-    val send = rememberUpdatedState(play.send)
-    DisposableEffect(Unit) {
-        platform.forceLandscape(true)
-        onDispose { platform.forceLandscape(false) }
-    }
-    if (view.phase == HeadsUpPhase.PLAYING) {
-        LaunchedEffect(view.turn) {
-            // Tilt down = got it, tilt up = pass; the phone must come back upright in between.
-            var armed = false
-            platform.tilt.collect { z ->
-                if (abs(z) < UPRIGHT) {
-                    armed = true
-                } else if (armed && abs(z) > TILTED) {
-                    armed = false
-                    platform.tick()
-                    send.value(if (z < 0) HeadsUpAction.Correct else HeadsUpAction.Pass)
-                }
-            }
-        }
-    }
-    val language = view.guesser.language
-    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-
-    GameFrame(play = play, title = view.guesser.name, end = HeadsUpAction.End) {
-        when (view.phase) {
-            HeadsUpPhase.READY -> {
-                Note(
-                    t(
-                        "Tedd a telefont a homlokodra, kijelzővel kifelé. Dönts előre, ha talált, hátra a passzhoz.",
-                        "Hold the phone on your forehead, screen out. Tilt down when you got it, up to pass.",
-                    ),
+    GameFrame(
+        play = play,
+        title = gameName(play.language, view.current.name),
+        end = FiveAction.End,
+        heading = play.quickHeading("${view.seconds} sec", round),
+        moment = view.current.name,
+        actions = {
+            if (ready) {
+                BigButton(
+                    play.t("Mutasd és indítsd", "Show and start"),
+                    onClick = { play.send(FiveAction.Start) },
+                    accent = Accents.orange,
+                    icon = "timer",
                 )
-                BigButton(t("Indulhat", "Go"), onClick = { play.send(HeadsUpAction.Start) })
+            } else {
+                JudgeButtons(play, play.t("Sikerült", "Made it"), play.t("Nem sikerült", "Failed"))
             }
-
-            HeadsUpPhase.PLAYING -> {
-                Headline(word.text[language])
-                otherLanguages(view.players, language).forEach { Headline(word.text[it]) }
-                Countdown(view.seconds, view.turn) { play.send(HeadsUpAction.TimeUp) }
-                BigButton(t("Talált ✔ (${view.guessed})", "Got it ✔ (${view.guessed})"), onClick = {
-                    play.send(HeadsUpAction.Correct)
-                })
-                SecondaryButton(t("Passz", "Pass")) { play.send(HeadsUpAction.Pass) }
-            }
-
-            HeadsUpPhase.SUMMARY -> {
-                Headline("${view.guessed} ✔")
-                BigButton(t("Következő játékos", "Next player"), onClick = { play.send(HeadsUpAction.Next) })
-            }
+        },
+    ) {
+        if (ready) {
+            BigName(play.t("most te jössz", "your turn"), view.current.name)
+            CountdownRing("${view.seconds}", 1f, accent = Accents.orange)
+            BodyText(
+                play.t("A feladat indításkor jelenik meg.", "The task appears when you start."),
+                Modifier.fillMaxWidth(),
+                TextAlign.Center,
+            )
+        } else {
+            DeckCard(
+                view.players,
+                language,
+                play.t("Mondj hármat", "Name three"),
+                view.current.name,
+                Accents.orange,
+            ) { prompt.text[it] }
+            TimeOrUp(play)
+            BodyText(play.t("A többiek döntenek:", "The others decide:"), Modifier.fillMaxWidth(), TextAlign.Center)
         }
     }
 }
 
-private const val UPRIGHT = 4f
-private const val TILTED = 7f
+/** The running clock of a turn, or the word that it has run out. */
+@Composable
+internal fun TimeOrUp(play: Play<FiveAction, FiveState>) {
+    val view = play.view
+    if (view.phase == FivePhase.RUNNING) {
+        Countdown(view.seconds, view.turn, ring = Accents.orange) { play.send(FiveAction.TimeUp) }
+    } else {
+        CountdownRing("0", 1f, accent = Accents.orange)
+        val style = LocalPartyType.current.displayM.copy(brush = Gradients.title)
+        WholeWords(play.t("Lejárt az idő!", "Time is up!"), style)
+    }
+}
+
+/** The others' verdict on a turn. */
+@Composable
+internal fun JudgeButtons(play: Play<FiveAction, FiveState>, yes: String, no: String) {
+    BigButton(yes, onClick = { play.send(FiveAction.Judge(true)) }, accent = Accents.green, icon = "check-circle")
+    PartySecondaryButton(no, { play.send(FiveAction.Judge(false)) }, accent = Accents.orange, icon = "x-circle")
+}

@@ -124,7 +124,7 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
         val moved = state.copy(
             places = state.places + (player to place),
             die = Die(die, (state.die?.number ?: 0) + 1),
-            news = listOf(text("🎲 $name $die-t dobott.", "🎲 $name rolled $die.")),
+            news = listOf(text("$name $die-t dobott.", "$name rolled $die.")),
         )
         val field = moved.field(place)
         return if (field == null) {
@@ -139,15 +139,33 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
         val told = state.told(describe(field))
         return when (field.kind) {
             FieldKind.REST -> endTurn(told)
+
             FieldKind.DRINK -> endTurn(told, penalties(listOf(player), field.amount))
+
             FieldKind.ALL -> endTurn(told, penalties(state.players.map { it.id }, 1))
+
             FieldKind.FORWARD -> endTurn(told.shifted(player, field.amount))
+
             FieldKind.BACK -> endTurn(told.shifted(player, -field.amount))
+
             FieldKind.SKIP -> endTurn(told.copy(skipping = told.skipping + player))
+
             FieldKind.AGAIN -> Transition(told.turned(BoardPhase.ROLL))
+
             FieldKind.GIVE -> Transition(told.turned(BoardPhase.GIVE))
-            FieldKind.TASK -> Transition(told.turned(BoardPhase.DARE).copy(dare = same(field.words.ifBlank { "⭐" })))
+
+            FieldKind.TASK -> Transition(
+                told.turned(BoardPhase.DARE).copy(
+                    dare = same(
+                        field.words.ifBlank {
+                            field.kind.title.hu
+                        },
+                    ),
+                ),
+            )
+
             FieldKind.CARD -> card(told)
+
             FieldKind.GAME -> offerMini(told, context)
         }
     }
@@ -184,7 +202,7 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
         val news = if (winners.isEmpty()) {
             text("A mini-játék döntetlen.", "Nobody won the mini game.")
         } else {
-            text("🏅 $names $PRIZE_STEPS mezőt előrelép.", "🏅 $names move $PRIZE_STEPS squares ahead.")
+            text("$names $PRIZE_STEPS mezőt előrelép.", "$names move $PRIZE_STEPS squares ahead.")
         }
         val prized = winners.fold(state.copy(mini = null, news = listOf(news))) { board, winner ->
             board.shifted(winner, PRIZE_STEPS)
@@ -197,7 +215,7 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
         val amount = state.field(state.place(state.current))?.amount ?: 1
         val name = state.name(to)
         return endTurn(
-            state.told(text("👉 $name iszik: $amount", "👉 $name drinks $amount")),
+            state.told(text("$name iszik: $amount", "$name drinks $amount")),
             penalties(listOf(to), amount),
         )
     }
@@ -214,7 +232,7 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
         while (player in skipping) {
             skipping = skipping - player
             val name = state.name(player)
-            news = news + text("💤 $name kimarad.", "💤 $name misses a turn.")
+            news = news + text("$name kimarad.", "$name misses a turn.")
             player = ids.after(player)!!
         }
         val next = state.copy(current = player, skipping = skipping, news = news, dare = null, next = null)
@@ -232,17 +250,17 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
     private fun describe(field: Field): LocalizedText {
         val extra = if (field.kind.amount) ": ${field.amount}" else ""
         return text(
-            "${field.kind.icon} ${field.kind.title.hu}$extra",
-            "${field.kind.icon} ${field.kind.title.en}$extra",
+            "${field.kind.title.hu}$extra",
+            "${field.kind.title.en}$extra",
         )
     }
 
     private fun others(state: BoardState) = state.players.map { it.id } - state.current
 
     private fun choices(state: BoardState): List<LocalizedText> = when (state.phase) {
-        BoardPhase.ROLL -> listOf(text("🎲 Dobok", "🎲 Roll"))
+        BoardPhase.ROLL -> listOf(text("Dobok", "Roll"))
         BoardPhase.GIVE -> others(state).map { same(state.name(it)) }
-        BoardPhase.DARE -> listOf(text("Megcsináltam ✔", "Done ✔"), text("Inkább iszom 🍺", "I drink instead 🍺"))
+        BoardPhase.DARE -> listOf(text("Megcsináltam", "Done"), text("Inkább iszom", "I drink instead"))
         else -> emptyList()
     }
 
@@ -276,10 +294,10 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
             BoardPhase.DARE -> state.dare ?: same(name)
 
             BoardPhase.MINI_NEXT -> state.next!!.name.let {
-                text("🎮 Mini-játék: ${it.hu}", "🎮 Mini game: ${it.en}")
+                text("Mini-játék: ${it.hu}", "Mini game: ${it.en}")
             }
 
-            else -> text("🏆 $name beért, nyert!", "🏆 $name reached the finish and wins!")
+            else -> text("$name beért, nyert!", "$name reached the finish and wins!")
         }
         val news = state.news.takeIf { it.isNotEmpty() }?.let { lines ->
             text(lines.joinToString("\n") { it.hu }, lines.joinToString("\n") { it.en })
@@ -307,8 +325,8 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
 
     private fun track(state: BoardState): List<Square> = (0..state.finish).map { place ->
         val icon = when (place) {
-            0 -> "🏁"
-            state.finish -> "🏆"
+            0 -> "flag-checkered"
+            state.finish -> "trophy"
             else -> state.field(place)!!.kind.icon
         }
         val here = state.players.indices.filter { state.place(state.players[it].id) == place }

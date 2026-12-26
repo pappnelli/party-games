@@ -120,7 +120,7 @@ class Telephone : TableGame<TelephoneData>() {
         val (chain, link) = state.step.split(' ').drop(1).map { it.toInt() }
         val links = state.data.chains[chain].take(link + 1)
         val board = links.takeLast(SHOWN).map { entry ->
-            val said = entry.sentence?.let(::same) ?: text("🎨 rajz", "🎨 drawing")
+            val said = entry.sentence?.let(::same) ?: text("rajz", "drawing")
             Line(said, listOf(same(state.name(entry.author))), strong = entry == links.last())
         }
         val art = links.lastOrNull { it.sentence == null }?.art

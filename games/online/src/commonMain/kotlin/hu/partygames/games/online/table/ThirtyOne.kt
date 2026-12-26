@@ -222,9 +222,12 @@ class ThirtyOne : TableGame<ThirtyOneData>() {
         )
     }
 
-    private fun lives(state: TableState<ThirtyOneData>): LocalizedText = same(
-        state.ids.joinToString("   ") { "${state.name(it)} ${"♥".repeat(maxOf(0, state.data.lives.getValue(it)))}" },
-    )
+    private fun lives(state: TableState<ThirtyOneData>): LocalizedText {
+        fun line(word: String) = state.ids.joinToString("   ") {
+            "${state.name(it)}: ${maxOf(0, state.data.lives.getValue(it))} $word"
+        }
+        return text(line("élet"), line("lives"))
+    }
 
     private fun revealed(state: TableState<ThirtyOneData>): List<Line> = state.data.table.hands.map { (player, hand) ->
         val cards = hand.joinToString(" ") { CardStyle.FRENCH.face(it).label.hu }

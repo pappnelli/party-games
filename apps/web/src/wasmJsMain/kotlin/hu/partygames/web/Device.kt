@@ -133,7 +133,11 @@ private fun android(): Boolean = js("/Android/i.test(navigator.userAgent)")
 
 private fun visit(address: String): Unit = js("window.location.href = address")
 
+private val prefersReducedMotion: Boolean = js("window.matchMedia('(prefers-reduced-motion: reduce)').matches")
+
 internal object WebPlatform : PartyPlatform {
+    override val systemReducedMotion: Boolean get() = prefersReducedMotion
+
     override val photos: PhotoSource = BrowserPhotos
 
     override val tilt: Flow<Float>

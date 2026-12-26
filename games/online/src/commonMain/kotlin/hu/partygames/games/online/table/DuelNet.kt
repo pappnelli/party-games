@@ -130,8 +130,8 @@ class DuelNet : TableGame<DuelData>() {
             ?: return state.to("turn", data.copy(play = null)).becomes()
         val kind = play.card.kind
         val played = data.lose(data.current, play.card).told(
-            "${data.name(data.current)}: ${kind.label.hu} → ${data.name(chosen)}",
-            "${data.name(data.current)}: ${kind.label.en} → ${data.name(chosen)}",
+            "${data.name(data.current)}: ${kind.label.hu} – ${data.name(chosen)}",
+            "${data.name(data.current)}: ${kind.label.en} – ${data.name(chosen)}",
         ).copy(play = play.copy(targets = setOf(chosen)))
         return when (kind) {
             DuelKind.STRIKE -> strike(state, played.copy(struck = true), chosen, context)

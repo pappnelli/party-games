@@ -13,6 +13,7 @@ import android.media.AudioManager
 import android.media.ToneGenerator
 import android.os.VibrationEffect
 import android.os.Vibrator
+import android.provider.Settings
 import android.speech.tts.TextToSpeech
 import android.widget.Toast
 import androidx.activity.ComponentActivity
@@ -45,6 +46,10 @@ class AndroidPlatform(private val activity: ComponentActivity) : PartyPlatform {
     override val photos: PhotoSource = AndroidPhotos(activity)
     override val air: AirCamera = HandCamera(activity)
     override val translator: Translator = AndroidTranslator()
+
+    // Turning animations off in the system settings sets this scale to zero.
+    override val systemReducedMotion: Boolean
+        get() = Settings.Global.getFloat(activity.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f
 
     // Creating a ToneGenerator can fail when the audio system is busy.
     private val tones = runCatching { ToneGenerator(AudioManager.STREAM_MUSIC, VOLUME) }.getOrNull()

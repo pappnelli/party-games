@@ -1,8 +1,5 @@
 package hu.partygames.ui.app
 
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -12,6 +9,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
+import hu.partygames.ui.designsystem.SecondaryButton as OutlineButton
+import hu.partygames.ui.designsystem.TextLink
 import kotlinx.coroutines.flow.StateFlow
 
 /** A room server running on this very device, for playing without the internet. */
@@ -35,16 +34,16 @@ internal fun HostHere(server: LocalServer, online: Online, language: Language) {
 
     val running = address
     if (running == null) {
-        SecondaryButton(t("Ez a telefon legyen a szerver (internet nélkül)", "Host on this phone (no internet)")) {
+        OutlineButton(t("Ez a telefon legyen a szerver", "Host on this phone"), {
             failed = !server.start()
-        }
+        }, icon = "phone")
+        Note(t("Internet nélkül is megy, egy wifin vagy hotspoton.", "Works without internet, on Wi-Fi or hotspot."))
         if (failed) {
-            Text(
+            ErrorCard(
                 t(
                     "Kapcsolódj wifire, vagy kapcsold be a telefon hotspotját.",
                     "Join a Wi-Fi or switch on the phone's hotspot first.",
                 ),
-                color = MaterialTheme.colorScheme.error,
             )
         }
     } else {
@@ -53,9 +52,9 @@ internal fun HostHere(server: LocalServer, online: Online, language: Language) {
             "Your phone is the server. The others need the same Wi-Fi or your hotspot.",
         )
         Note("$same TV: http://$running/tv")
-        TextButton(onClick = {
+        TextLink(t("Saját szerver leállítása", "Stop hosting"), {
             server.stop()
             online.address = CLOUD_SERVER
-        }) { Text(t("Saját szerver leállítása", "Stop hosting")) }
+        }, icon = "x-circle")
     }
 }

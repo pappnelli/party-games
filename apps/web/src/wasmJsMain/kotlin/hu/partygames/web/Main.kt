@@ -73,7 +73,8 @@ fun main() {
 private fun start(decks: Map<String, List<Card>>?, emojis: ByteArray?) {
     val language = if (browserLanguage().startsWith("hu")) Language.HU else Language.EN
     val controller = AppController(language) { decks?.get(it).orEmpty() }
-    load(STORAGE_KEY)?.let(SavedSetup::decode)?.let(controller::restore)
+    val saved = load(STORAGE_KEY)
+    if (saved == null) controller.firstRun() else SavedSetup.decode(saved)?.let(controller::restore)
     controller.openBrowser(
         address = if (secure()) "wss://${host()}" else host(),
         room = roomParameter(),

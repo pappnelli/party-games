@@ -41,6 +41,12 @@ data class SavedSetup(
     val ruleSets: List<RuleBundle> = emptyList(),
     val room: SavedRoom? = null,
     val groups: List<SavedGroup> = emptyList(),
+    val reducedMotion: Boolean = false,
+    val lowPower: Boolean = false,
+    val bigText: Boolean = false,
+    val sound: Boolean = true,
+    val waterReminder: Boolean = true,
+    val onboarded: Boolean = true,
 ) {
     fun encode(): String = json.encodeToString(serializer(), this)
 

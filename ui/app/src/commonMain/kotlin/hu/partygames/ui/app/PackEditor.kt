@@ -1,15 +1,8 @@
 package hu.partygames.ui.app
 
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.material3.FilterChip
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -17,7 +10,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.EditableDeck
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.content.editableDeck
@@ -25,8 +17,22 @@ import hu.partygames.core.model.Language
 import hu.partygames.core.model.OwnCard
 import hu.partygames.core.model.OwnPack
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.Chip
+import hu.partygames.ui.designsystem.ChipRow
+import hu.partygames.ui.designsystem.Field
+import hu.partygames.ui.designsystem.Heading
+import hu.partygames.ui.designsystem.HudPart
+import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.LocalPartyType
+import hu.partygames.ui.designsystem.Notice
+import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PartyScreen
+import hu.partygames.ui.designsystem.RoundIconButton
 import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.SectionTitle
+import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.TextLink
+import hu.partygames.ui.designsystem.ToggleCard
 
 /** Name, cards and the "only these" switch of one pack. */
 @Composable
@@ -38,48 +44,84 @@ internal fun PackEditor(controller: AppController, pack: OwnPack) {
 
     PartyScreen(
         title = deck.title[language],
+        heading = Heading(
+            subtitle = t("pakli-szerkesztő", "deck editor"),
+            tag = "edit",
+            onBack = { library.editing = null },
+            backLabel = strings(language).back,
+            hud = listOfNotNull(
+                HudPart("${pack.cards.size} ${t("lap", "cards")}", Palette.pink),
+                HudPart("min. ${deck.enough}"),
+                HudPart(t("kétnyelvű", "bilingual"), Palette.teal).takeIf { pack.cards.any { it.en.isNotBlank() } },
+            ),
+        ),
         bottomBar = {
-            BigButton(t("Kész", "Done"), onClick = { library.editing = null })
-            TextButton(onClick = { library.delete(pack.id) }) { Text(t("Pakli törlése", "Delete this deck")) }
+            BigButton(t("Kész", "Done"), icon = "check-circle", onClick = { library.editing = null })
+            TextLink(
+                t("Pakli törlése", "Delete this deck"),
+                { library.delete(pack.id) },
+                color = Palette.err,
+                icon = "trash",
+            )
         },
     ) {
-        OutlinedTextField(
+        Field(
             value = pack.name,
-            onValueChange = { library.update(pack.copy(name = it.take(OwnPack.MAX_NAME))) },
-            label = { Text(t("A pakli neve", "Name of the deck")) },
-            singleLine = true,
-            modifier = Modifier.fillMaxWidth(),
+            onChange = { library.update(pack.copy(name = it.take(OwnPack.MAX_NAME))) },
+            label = t("A pakli neve", "Name of the deck"),
         )
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            val label = t(
+        ToggleCard(
+            t(
                 "Csak ezekkel játsszunk (legalább ${deck.enough} lap kell)",
                 "Play with these only (needs at least ${deck.enough} cards)",
-            )
-            Text(label, Modifier.weight(1f))
-            Switch(checked = pack.only, onCheckedChange = { library.update(pack.copy(only = it)) })
-        }
+            ),
+            pack.only,
+            { library.update(pack.copy(only = it)) },
+        )
         var tag by remember(pack.id) { mutableStateOf(deck.tags.firstOrNull()?.tag.orEmpty()) }
+        SectionTitle(t("Új lap", "A new card"))
         NewCard(controller, pack, deck, tag) { tag = it }
         ManyCards(controller, pack, deck, tag)
-        pack.cards.asReversed().forEachIndexed { index, card ->
-            val at = pack.cards.lastIndex - index
-            SectionCard {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    val tag = deck.tags.firstOrNull { it.tag == card.tag }?.label?.get(language)
-                    val both = listOf(card.text, card.en).filter { it.isNotBlank() }
-                    val words = both.joinToString("\nEN: ") { it.replace("|", " · ") }
-                    Text(if (tag == null) words else "$tag: $words", Modifier.weight(1f))
-                    TextButton(onClick = {
-                        library.update(pack.copy(cards = pack.cards.filterIndexed { i, _ -> i != at }))
-                    }) { Text("✕") }
-                }
+        CardList(controller, pack, deck)
+    }
+}
+
+@Composable
+private fun CardList(controller: AppController, pack: OwnPack, deck: EditableDeck) {
+    val language = controller.language
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    if (pack.cards.isEmpty()) return
+    SectionTitle(t("Lapok · legújabb elöl", "Cards · newest first"))
+    pack.cards.asReversed().forEachIndexed { index, card ->
+        val at = pack.cards.lastIndex - index
+        SectionCard {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
+            ) {
+                val kind = deck.tags.firstOrNull { it.tag == card.tag }?.label?.get(language)
+                val both = listOf(card.text, card.en).filter { it.isNotBlank() }
+                val words = both.joinToString("\nEN: ") { it.replace("|", " · ") }
+                Text(
+                    if (kind == null) words else "$kind: $words",
+                    Modifier.weight(1f),
+                    style = LocalPartyType.current.bodyM,
+                    color = Palette.tx,
+                )
+                RoundIconButton(
+                    "x",
+                    t("Törlés", "Delete"),
+                    onClick = {
+                        controller.library.update(pack.copy(cards = pack.cards.filterIndexed { i, _ -> i != at }))
+                    },
+                    grad = IconGrad.VIOLET,
+                )
             }
         }
     }
 }
 
 /** The fields of one more card. The kind stays chosen, to write several of a kind in a row. */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun NewCard(
     controller: AppController,
@@ -94,23 +136,19 @@ private fun NewCard(
     var bilingual by remember(pack.id) { mutableStateOf(pack.cards.any { it.en.isNotBlank() }) }
 
     if (deck.tags.isNotEmpty()) {
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            deck.tags.forEach { kind ->
-                FilterChip(tag == kind.tag, { onTag(kind.tag) }, { Text(kind.label[language]) })
-            }
+        ChipRow {
+            deck.tags.forEach { kind -> Chip(kind.label[language], { onTag(kind.tag) }, selected = tag == kind.tag) }
         }
     }
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        Text(LocalizedText("Külön angol szöveg is", "A separate English text too")[language], Modifier.weight(1f))
-        Switch(checked = bilingual, onCheckedChange = { bilingual = it })
-    }
+    ToggleCard(
+        LocalizedText("Külön angol szöveg is", "A separate English text too")[language],
+        bilingual,
+        { bilingual = it },
+    )
     val hungarian = if (bilingual) LocalizedText(" (magyarul)", " (in Hungarian)")[language] else ""
     Fields(deck, typed, hungarian, language) { typed = it }
     if (bilingual) {
-        Fields(deck, english, LocalizedText(" (angolul)", " (in English)")[language], language) {
-            english =
-                it
-        }
+        Fields(deck, english, LocalizedText(" (angolul)", " (in English)")[language], language) { english = it }
     }
     val words = if (bilingual) typed + english else typed
     val card = OwnCard(deck.joined(typed), tag, if (bilingual) deck.joined(english) else "")
@@ -120,13 +158,19 @@ private fun NewCard(
             "A listába legalább ${deck.listed} elem kell, mindkét nyelven ugyanannyi.",
             "The list needs ${deck.listed} or more items, the same number in both languages.",
         )
-        Text(problem[language])
+        Notice(problem[language], error = true)
     }
-    SecondaryButton(LocalizedText("+ Lap hozzáadása", "+ Add the card")[language]) {
-        if (good && pack.cards.size < OwnPack.MAX_CARDS) {
-            controller.library.update(pack.copy(cards = pack.cards + card))
-        }
-    }
+    TextLink(
+        LocalizedText("Lap hozzáadása", "Add the card")[language],
+        {
+            if (good && pack.cards.size < OwnPack.MAX_CARDS) {
+                controller.library.update(pack.copy(cards = pack.cards + card))
+            }
+        },
+        color = Palette.pink,
+        icon = "plus",
+        enabled = good,
+    )
 }
 
 /** One text field for each part of a card. */
@@ -139,15 +183,15 @@ private fun Fields(
     onChange: (List<String>) -> Unit,
 ) {
     deck.fields.forEachIndexed { field, label ->
-        OutlinedTextField(
+        Field(
             value = typed[field],
             // The bar separates the parts of a card, so it cannot be typed.
-            onValueChange = { value ->
+            onChange = { value ->
                 val clean = value.replace('|', '/').take(deck.limit(field))
                 onChange(typed.mapIndexed { i, old -> if (i == field) clean else old })
             },
-            label = { Text(label[language] + note) },
-            modifier = Modifier.fillMaxWidth(),
+            label = label[language] + note,
+            singleLine = false,
         )
     }
 }

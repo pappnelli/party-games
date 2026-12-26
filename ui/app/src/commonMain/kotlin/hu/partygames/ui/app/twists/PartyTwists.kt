@@ -1,0 +1,115 @@
+package hu.partygames.ui.app.twists
+
+internal val PartyTwists: Map<String, List<Twist>> = mapOf(
+    "party-board" to listOf(
+        flip(
+            "six",
+            "Hatos hatalma",
+            "Aki hatost dob, hozhat egy szabályt, ami a következő hatosig érvényes.",
+            "Power of six",
+            "Roll a six and make a rule that lasts until the next six.",
+        ),
+        talk(
+            "meet",
+            "Találkozás",
+            "Ha két bábu egy mezőre ér, a két játékos feltesz egymásnak egy-egy kérdést.",
+            "Meeting",
+            "Two pawns on one square trade a question each.",
+        ),
+        thrill(
+            "challenge",
+            "Kihívás",
+            "Egy mezőn állva egyszer kihívhatod a melletted járót kő-papír-ollóra; a vesztes fizet.",
+            "Challenge",
+            "Once a game challenge a nearby pawn at rock-paper-scissors; loser pays.",
+        ),
+        funny(
+            "pawn",
+            "Beszélő bábu",
+            "Lépés közben a bábud hangján kell beszélned.",
+            "Talking pawn",
+            "Speak as your pawn while moving.",
+        ),
+        party(
+            "lead",
+            "Éllovas dala",
+            "Ha valaki átveszi a vezetést, a többiek éneklik a nevét.",
+            "Leader's song",
+            "Sing the name of each new leader.",
+        ),
+    ),
+    "cup-night" to listOf(
+        party(
+            "anthem",
+            "Csapathimnusz",
+            "Minden csapat nevet és csatakiáltást választ.",
+            "Anthem",
+            "Every team picks a name and a war cry.",
+        ),
+        funny(
+            "commentary",
+            "Sportközvetítés",
+            "A váró csapatok egyike élőben kommentálja a meccset.",
+            "Commentary",
+            "A waiting team commentates the match.",
+        ),
+        thrill(
+            "off-hand",
+            "Gyenge kéz kör",
+            "A döntő utolsó poharát a nem domináns kézzel kell.",
+            "Weak hand",
+            "The last cup of the final with the other hand.",
+        ),
+        talk(
+            "interview",
+            "Mérkőzés utáni interjú",
+            "A győztes csapat egy tagja interjút ad.",
+            "Post match",
+            "A winner gives a post match interview.",
+        ),
+        flip(
+            "trade",
+            "Átigazolás",
+            "A döntő előtt a két csapat kicserélhet egy-egy játékost, ha mindketten akarják.",
+            "Transfer window",
+            "Before the final the teams may swap one player each, if both agree.",
+        ),
+    ),
+    "bingo" to listOf(
+        talk(
+            "story",
+            "Aláírás sztorival",
+            "Aláírás csak akkor jár, ha a másik el is meséli a hozzá tartozó történetet.",
+            "Signed story",
+            "No signature without the story behind it.",
+        ),
+        funny(
+            "signature",
+            "Mozdulatos aláírás",
+            "Aláírás mellé mindenki egy saját mozdulatot ad, amit meg kell ismételned.",
+            "Signature move",
+            "Copy their signature move to get the square.",
+        ),
+        flip(
+            "secret",
+            "Titkos küldetés",
+            "Indulás előtt gondolj ki egy négyzetet, amit kérdés nélkül, beszélgetésből kell megfejtened.",
+            "Undercover",
+            "Fill one square by chatting, without ever asking it outright.",
+        ),
+        thrill(
+            "rows",
+            "Lebukás veszélye",
+            "Aki egymás után kétszer ugyanazt az embert kérdezi, fizet.",
+            "Spread out",
+            "Ask the same person twice running and pay.",
+        ),
+        party(
+            "shout",
+            "Hangos bingó",
+            "A bingót felállva, kiáltva kell bejelenteni.",
+            "Loud bingo",
+            "Stand and shout your bingo.",
+        ),
+    ),
+)

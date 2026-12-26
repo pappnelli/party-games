@@ -136,7 +136,12 @@ class DoodleDuel(private val cards: List<Card>) : TableGame<DoodleData>() {
             val voters = state.data.votes.filterValues { it == title }.keys
             val by = title.author?.let { state.name(it) } ?: state.name(artist)
             val notes =
-                listOfNotNull(same(by), voters.takeIf { it.isNotEmpty() }?.let { same("👉 ${state.names(it)}") })
+                listOfNotNull(
+                    same(by),
+                    voters.takeIf {
+                        it.isNotEmpty()
+                    }?.let { likedBy(state.names(it)) },
+                )
             Line(title.text, notes, strong = title.author == null)
         }
         return table(state, title = text("${state.name(artist)} rajza", "${state.name(artist)}'s drawing"))

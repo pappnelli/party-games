@@ -4,11 +4,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -28,8 +23,16 @@ import hu.partygames.games.online.PromptMode
 import hu.partygames.games.online.PromptPhase
 import hu.partygames.games.online.PromptView
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.BodyText
+import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.Field
+import hu.partygames.ui.designsystem.Heading
+import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.SectionTitle
+import hu.partygames.ui.designsystem.TextLink
+import hu.partygames.ui.designsystem.VoteButton
 
 /** Beyond this a TV shows the answers in three columns. */
 private const val MANY_ANSWERS = 6
@@ -67,19 +70,39 @@ private class Table(val controller: AppController, val room: ServerMessage.Room,
 internal fun OnlineGameScreen(controller: AppController, state: ClientState, room: ServerMessage.Room) {
     val table = Table(controller, room, state)
     val view = table.view
-    val title = "${onlineGameName(table.snapshot.game)[table.language]} · ${view.round}/${view.totalRounds}"
+    val title = onlineGameName(table.snapshot.game)[table.language]
+    val round = "${view.round}/${view.totalRounds}"
+    val phase = if (view.finished) PromptPhase.REVEAL else view.phase
+    val subtitle = when (phase) {
+        PromptPhase.WRITE -> table.t("online · írás", "online · writing")
+        PromptPhase.VOTE -> table.t("online · szavazás", "online · voting")
+        PromptPhase.REVEAL -> table.t("online · eredmény", "online · results")
+    }
 
     RecordResult(controller, table.snapshot.game, view.finished, view.players, table.snapshot.board, view.scores)
-    PartyScreen(title = title, bottomBar = { HostButtons(table) }) {
-        if (!state.online) Note(table.t("Újracsatlakozás…", "Reconnecting…"))
+    val twists = rememberTwists(controller, table.snapshot.game)
+    PartyScreen(
+        title = title,
+        heading = Heading(
+            subtitle = subtitle,
+            tag = "online",
+            code = round,
+            hud = listOfNotNull(roomPart(state, table.language).takeIf { table.online.screenOnly }),
+        ),
+        bottomBar = { HostButtons(table) },
+    ) {
+        if (!state.online) Offline(table.language)
         val player = table.next
+        if (room.host && !view.finished) TwistBar(twists, "${view.round}") { it[table.language] }
         when {
+            view.finished && table.online.screenOnly -> Podium(view.players, view.scores, table.language)
+
             view.finished -> Results(table)
 
             player != null -> Turn(table, player)
 
             else -> {
-                BilingualCard(view.players, table.language) { view.prompt[it] }
+                Question(view.players, table.language, round) { view.prompt[it] }
                 if (view.phase == PromptPhase.REVEAL) Reveal(table) else Waiting(table)
             }
         }
@@ -96,7 +119,7 @@ private fun Turn(table: Table, player: Player) {
         HandOver(player) { shown = true }
         return
     }
-    BilingualCard(listOf(player), player.language) { view.prompt[it] }
+    Question(listOf(player), player.language, player.name) { view.prompt[it] }
     if (view.phase == PromptPhase.WRITE) {
         Note(
             when (view.mode) {
@@ -105,12 +128,7 @@ private fun Turn(table: Table, player: Player) {
                 PromptMode.HERD -> player.t("Írd azt, amit a többség fog!", "Write what most others will!")
             },
         )
-        OutlinedTextField(
-            value = typed,
-            onValueChange = { typed = it.take(80) },
-            label = { Text(player.t("A válaszod", "Your answer")) },
-            modifier = Modifier.fillMaxWidth(),
-        )
+        Field(typed, { typed = it.take(80) }, label = player.t("A válaszod", "Your answer"))
         BigButton(player.t("Beküldöm", "Send"), onClick = {
             table.online.act(PromptAction.Answer(player.id, typed))
         }, enabled = typed.isNotBlank())
@@ -124,9 +142,9 @@ private fun Turn(table: Table, player: Player) {
         )
         view.options.forEachIndexed { index, option ->
             if (!option.mine) {
-                SecondaryButton(option.text[player.language]) {
+                VoteButton(option.text[player.language], onClick = {
                     table.online.act(PromptAction.Vote(player.id, index))
-                }
+                })
             }
         }
         Translations(view.typed, player.language)
@@ -140,13 +158,15 @@ private fun Waiting(table: Table) {
         view.players.firstOrNull { it.id == view.about }?.let {
             Note(table.both("${it.name} most kimarad: róla szól a kérdés.", "${it.name} sits out: it is about them."))
         }
-        Headline("${view.answered.size}/${view.players.size - if (view.about == null) 0 else 1}")
+        val writers = view.players.filter { it.id != view.about }
+        Progress(table.both("Már beküldte", "Already sent"), writers, view.answered.toSet())
         Note(table.both("Írnak még…", "Still writing…"))
     } else {
         view.options.forEach { option ->
-            SectionCard { Text(shared(view.players, table.language) { option.text[it] }) }
+            SectionCard { BodyText(shared(view.players, table.language) { option.text[it] }) }
         }
-        Headline("${view.voted.size}/${view.voters.size}")
+        val voters = view.players.filter { it.id in view.voters }
+        Progress(table.both("Már szavazott", "Already voted"), voters, view.voted.toSet())
         Note(table.both("Szavaznak még…", "Still voting…"))
         Translations(view.typed, table.language)
     }
@@ -178,25 +198,16 @@ private fun Reveal(table: Table) {
 private fun RevealedAnswer(table: Table, option: OptionView) {
     val view = table.view
     val names = view.players.associate { it.id to it.name }
-    SectionCard {
-        val mark = if (option.truth) "${table.both("IGAZ", "TRUE")}: " else ""
-        Text(
-            mark + shared(view.players, table.language) { option.text[it] },
-            style = MaterialTheme.typography.titleLarge,
-        )
+    SectionCard(accent = if (option.truth) Palette.teal else null) {
+        if (option.truth) Caption(table.both("IGAZ", "TRUE"), Palette.teal)
+        SectionTitle(shared(view.players, table.language) { option.text[it] })
         if (option.authors.isNotEmpty()) {
-            Note(
-                "${table.both("Írta", "By")}: ${option.authors.joinToString {
-                    names.getValue(it)
-                }}",
-            )
+            val by = option.authors.joinToString { names.getValue(it) }
+            Note("${table.both("Írta", "By")}: $by")
         }
         if (option.voters.isNotEmpty()) {
-            Note(
-                "${table.both("Szavazott", "Votes")}: ${option.voters.joinToString {
-                    names.getValue(it)
-                }}",
-            )
+            val votes = option.voters.joinToString { names.getValue(it) }
+            Note("${table.both("Szavazott", "Votes")}: $votes")
         }
     }
 }
@@ -220,13 +231,13 @@ private fun HostButtons(table: Table) = GameButtons {
                 onClick = { table.online.act(PromptAction.Next) },
             )
 
-            else -> TextButton(onClick = { table.online.act(PromptAction.Close) }) {
-                Text(table.t("Nem várunk", "Skip waiting"))
-            }
+            else -> TextLink(table.t("Nem várunk", "Skip waiting"), {
+                table.online.act(PromptAction.Close)
+            }, icon = "clock")
         }
     }
     if (table.room.host && !view.finished) {
-        TextButton(onClick = { table.online.act(PromptAction.End) }) { Text(table.t("Játék vége", "End game")) }
+        TextLink(table.t("Játék vége", "End game"), { table.online.act(PromptAction.End) }, icon = "x-circle")
     }
-    TextButton(onClick = { table.online.leave() }) { Text(table.t("Kilépés", "Leave")) }
+    TextLink(table.t("Kilépés", "Leave"), { table.online.leave() }, icon = "sign-out")
 }
