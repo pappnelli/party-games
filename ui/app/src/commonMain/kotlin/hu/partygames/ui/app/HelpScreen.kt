@@ -22,7 +22,7 @@ private enum class HelpPart { NONE, RULES, QUESTIONS }
 
 private val Questions = listOf(
     LocalizedText("Hogy játszunk több telefonon?", "How do we play on several phones?") to LocalizedText(
-        "A kezdőképernyőn a „Több telefon” gombbal nyiss szobát, a többiek a kóddal vagy a QR-kóddal lépnek be.",
+        "Nyiss szobát a „Több telefon” gombbal; a többiek kóddal vagy QR-rel jönnek be.",
         "Open a room with “Several phones” on the home screen; the others join with the code or the QR code.",
     ),
     LocalizedText("Hogy lesz tévén is?", "How do we use a TV?") to LocalizedText(

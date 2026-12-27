@@ -137,6 +137,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         houseRules = houseRules.allNumbers(),
         houseTexts = houseRules.allTexts(),
         night = evening.night,
+        together = evening.together,
         chaosOn = chaos.on,
         bilingual = bilingual,
         serverAddress = online.address,
@@ -160,6 +161,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         profile = saved.profile
         houseRules.load(saved.houseRules, saved.houseTexts)
         evening.night = saved.night
+        evening.together = saved.together
         chaos.on = saved.chaosOn
         bilingual = saved.bilingual
         reducedMotion = saved.reducedMotion
@@ -304,7 +306,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     private fun record(finished: Running<*, *>, gameId: String) {
         val view = finished.session.view.value
         val board = finished.session.scoreboard.value
-        evening.record(gameId, view.players, board, view.scores)
+        evening.record(gameId, view.players, board, view.scores, view.teamScore)
     }
 
     fun startSide(id: String) {

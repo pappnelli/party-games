@@ -32,10 +32,20 @@ interface Translator {
     suspend fun translate(text: String, from: Language, to: Language): String?
 }
 
+/** A short signal made by the device itself, with no sound file. */
+enum class Cue {
+    SUCCESS,
+    FAIL,
+    WIN,
+}
+
 /** The few things only the device can do. Every method may silently do nothing. */
 interface PartyPlatform {
     /** Short tick of the bomb. */
     fun tick() = Unit
+
+    /** Something went well, badly, or somebody won. */
+    fun cue(cue: Cue) = Unit
 
     /** Hands a picture to another app, if the person chooses one. */
     fun share(picture: ImageBitmap) = Unit

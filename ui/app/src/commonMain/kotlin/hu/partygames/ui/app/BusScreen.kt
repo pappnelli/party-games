@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import hu.partygames.games.cards.BusAction
@@ -131,6 +132,8 @@ private fun Answered(play: Play<BusAction, BusState>) {
     val view = play.view
     val sips = view.question + 1
     view.card?.let { Turned(it) }
+    val platform = LocalPlatform.current
+    LaunchedEffect(view.card) { platform.cue(if (view.correct) Cue.SUCCESS else Cue.FAIL) }
     if (view.correct) {
         Shout("check-circle", play.t("Talált!", "Right!"), Accents.green, IconGrad.GREEN)
         Centered(play.t("Oszd ki a kortyokat: $sips", "Hand out the sips: $sips"))

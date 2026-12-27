@@ -54,9 +54,8 @@ internal fun ChaosScreen(controller: AppController) {
     ) {
         BodyText(
             t(
-                "Minden játék tetején megjelenik egy extra szabály, és 10 percenként újat húzunk. " +
-                    "Koppints rá a kártyára, ha másikat kértek.",
-                "An extra rule shows on top of every game, a new one every 10 minutes. Tap the card for another.",
+                "Egy extra szabály minden játék fölött. Koppints rá, ha másikat kértek.",
+                "An extra rule over every game. Tap it for another.",
             ),
         )
         val sample = t("Aki nevet, a jobbján ülőnek tölt.", "Whoever laughs pours for the right-hand neighbour.")

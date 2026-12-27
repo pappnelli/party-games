@@ -73,14 +73,24 @@ internal fun GameSetupScreen(controller: AppController) {
             TextLink(s.back, onClick = { controller.back() }, icon = "caret-left")
         },
     ) {
-        BodyText(game.summary[language])
-        TwistPicker(controller, game.id)
-        if (!hasRules) return@PartyScreen
-        SectionTitle(s.houseRules)
-        RuleSets(controller, game.id, game.id)
-        // Generated from the game's rule schema: new rules show up without new screens.
-        game.definition.rules.settings.forEach { setting -> RuleEditor(controller, setting) }
-        TextLink(s.defaults, { controller.houseRules.reset(game.id) }, icon = "arrow-counter-clockwise")
+        val about = @Composable {
+            BodyText(game.summary[language])
+            TwistPicker(controller, game.id)
+        }
+        if (!hasRules) {
+            about()
+            return@PartyScreen
+        }
+        TwoColumns(
+            first = { about() },
+            second = {
+                SectionTitle(s.houseRules)
+                RuleSets(controller, game.id, game.id)
+                // Generated from the game's rule schema: new rules show up without new screens.
+                game.definition.rules.settings.forEach { setting -> RuleEditor(controller, setting) }
+                TextLink(s.defaults, { controller.houseRules.reset(game.id) }, icon = "arrow-counter-clockwise")
+            },
+        )
     }
 
     if (askAge) {

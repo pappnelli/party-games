@@ -14,6 +14,7 @@ import hu.partygames.core.model.PartyProfile
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
 import hu.partygames.core.model.Scoreboard
+import hu.partygames.core.model.Together
 import hu.partygames.core.model.planMix
 import hu.partygames.core.model.plusGame
 import kotlin.random.Random
@@ -45,6 +46,8 @@ class Chaos(private val bundled: () -> List<Card>) {
 class Evening {
     var night by mutableStateOf(emptyMap<String, NightRecord>())
 
+    var together by mutableStateOf(Together())
+
     /** The mix being offered or played, with the estimated minutes of each game. */
     var plan by mutableStateOf(emptyList<MixCandidate>())
         private set
@@ -59,7 +62,14 @@ class Evening {
     val mixing: Boolean get() = step > 0
 
     /** Adds a finished game to the evening, and to the running mix. */
-    fun record(game: String, players: List<Player>, board: Scoreboard, points: Map<PlayerId, Int>) {
+    fun record(
+        game: String,
+        players: List<Player>,
+        board: Scoreboard,
+        points: Map<PlayerId, Int>,
+        teamScore: Int? = null,
+    ) {
+        together = together.plus(teamScore)
         night = night.plusGame(game, players, board, points)
         if (mixing) mix = mix.plusGame(game, players, board, points)
     }

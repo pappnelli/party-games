@@ -94,16 +94,27 @@ internal fun <A : Any, V : GameView> GameFrame(
             }
         },
     ) {
-        LocalChaos.current?.let { chaos ->
-            ChaosBar(
-                play.t("Szabálykártya · koppints a másikért", "Rule card · tap for another"),
-                shared(play.view.players, play.language) { chaos.text[it] },
-                chaos.another,
-            )
-            BadCardButton(chaos.text, play.language)
+        val wide = LocalShelf.current.columns > 1
+        val chaos = LocalChaos.current
+        val twists = LocalTwists.current
+        val extras = @Composable {
+            chaos?.let {
+                ChaosBar(
+                    play.t("Szabálykártya · koppints a másikért", "Rule card · tap for another"),
+                    shared(play.view.players, play.language) { language -> it.text[language] },
+                    it.another,
+                )
+                BadCardButton(it.text, play.language)
+            }
+            TwistBar(twists, moment) { play.t(it.hu, it.en) }
         }
-        TwistBar(LocalTwists.current, moment) { play.t(it.hu, it.en) }
-        content()
+        // A second column only when there is something to put in it.
+        if (wide && (chaos != null || twists?.chosen?.isNotEmpty() == true)) {
+            TwoColumns(first = content, second = { extras() }, firstWeight = 2f)
+        } else {
+            extras()
+            content()
+        }
         val water = LocalWaterReminder.current
         play.view.players.filter { water && it.id in play.thirsty }.forEach {
             val drink = LocalizedText("Jöhet egy pohár víz", "Time for a glass of water")[it.language]

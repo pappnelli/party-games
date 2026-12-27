@@ -215,6 +215,11 @@ internal fun TimeOrUp(play: Play<FiveAction, FiveState>) {
 /** The others' verdict on a turn. */
 @Composable
 internal fun JudgeButtons(play: Play<FiveAction, FiveState>, yes: String, no: String) {
-    BigButton(yes, onClick = { play.send(FiveAction.Judge(true)) }, accent = Accents.green, icon = "check-circle")
-    PartySecondaryButton(no, { play.send(FiveAction.Judge(false)) }, accent = Accents.orange, icon = "x-circle")
+    val platform = LocalPlatform.current
+    fun judge(made: Boolean) {
+        platform.cue(if (made) Cue.SUCCESS else Cue.FAIL)
+        play.send(FiveAction.Judge(made))
+    }
+    BigButton(yes, onClick = { judge(true) }, accent = Accents.green, icon = "check-circle")
+    PartySecondaryButton(no, { judge(false) }, accent = Accents.orange, icon = "x-circle")
 }

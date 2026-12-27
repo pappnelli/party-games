@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -35,6 +36,9 @@ internal fun ResultsScreen(controller: AppController) {
             .thenBy { (board.sips[it.id] ?: 0) + (board.lostPoints[it.id] ?: 0) },
     )
     val champion = ranking.firstOrNull()?.takeIf { (view.scores[it.id] ?: 0) > 0 }
+
+    val platform = LocalPlatform.current
+    LaunchedEffect(champion?.id) { if (champion != null) platform.cue(Cue.WIN) }
 
     PartyScreen(
         title = s.results,

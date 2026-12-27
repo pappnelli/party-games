@@ -78,7 +78,7 @@ internal fun TwistPicker(controller: AppController, game: String) {
     if (!open) return
 
     Chip(t("Alapszabály", "Basic rules"), selected = chosen.isEmpty(), onClick = { rules.choose(game, emptyList()) })
-    Chip(t("Meglepetés: körönként sorsol", "Surprise: draws one each round"), icon = "shuffle", onClick = {
+    Chip(t("Meglepetés körönként", "Surprise each round"), icon = "shuffle", onClick = {
         rules.choose(game, all)
         rules.set(store(game), SHUFFLE, 1)
     })
@@ -95,10 +95,10 @@ internal fun TwistPicker(controller: AppController, game: String) {
     }
     if (chosen.size > 1) {
         val shuffle = rules.shuffled(game)
-        Chip(t("Mind egyszerre érvényes", "All of them at once"), selected = !shuffle, onClick = {
+        Chip(t("Mind egyszerre", "All at once"), selected = !shuffle, onClick = {
             rules.set(store(game), SHUFFLE, 0)
         })
-        Chip(t("Körönként egyet sorsol közülük", "Draw one of them each round"), selected = shuffle, onClick = {
+        Chip(t("Körönként egy", "One per round"), selected = shuffle, onClick = {
             rules.set(store(game), SHUFFLE, 1)
         })
     }

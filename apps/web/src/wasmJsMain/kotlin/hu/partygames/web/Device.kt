@@ -5,6 +5,7 @@ package hu.partygames.web
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asSkiaBitmap
 import hu.partygames.core.model.Language
+import hu.partygames.ui.app.Cue
 import hu.partygames.ui.app.PartyPlatform
 import hu.partygames.ui.app.PhotoSource
 import kotlin.io.encoding.Base64
@@ -152,6 +153,12 @@ internal object WebPlatform : PartyPlatform {
     override fun tick() = beep(TICK_HERTZ, TICK_MILLIS)
 
     override fun alarm() = beep(ALARM_HERTZ, ALARM_MILLIS)
+
+    override fun cue(cue: Cue) = when (cue) {
+        Cue.SUCCESS -> tune("660,880")
+        Cue.FAIL -> tune("330,220")
+        Cue.WIN -> tune("523,659,784,1047")
+    }
 
     override fun speak(text: String, language: Language) = say(text, if (language == Language.HU) "hu-HU" else "en-GB")
 

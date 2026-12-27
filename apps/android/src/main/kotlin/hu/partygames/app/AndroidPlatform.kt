@@ -25,6 +25,7 @@ import com.google.mlkit.vision.codescanner.GmsBarcodeScannerOptions
 import com.google.mlkit.vision.codescanner.GmsBarcodeScanning
 import hu.partygames.core.model.Language
 import hu.partygames.ui.app.AirCamera
+import hu.partygames.ui.app.Cue
 import hu.partygames.ui.app.PartyPlatform
 import hu.partygames.ui.app.PhotoSource
 import hu.partygames.ui.app.Translator
@@ -116,6 +117,15 @@ class AndroidPlatform(private val activity: ComponentActivity) : PartyPlatform {
         vibrate(ALARM_MS)
     }
 
+    override fun cue(cue: Cue) {
+        val (tone, millis) = when (cue) {
+            Cue.SUCCESS -> ToneGenerator.TONE_PROP_ACK to CUE_MS
+            Cue.FAIL -> ToneGenerator.TONE_PROP_NACK to CUE_MS
+            Cue.WIN -> ToneGenerator.TONE_CDMA_ALERT_CALL_GUARD to WIN_MS
+        }
+        tones?.startTone(tone, millis)
+    }
+
     private fun vibrate(millis: Long) {
         vibrator?.vibrate(VibrationEffect.createOneShot(millis, VibrationEffect.DEFAULT_AMPLITUDE))
     }
@@ -167,5 +177,7 @@ class AndroidPlatform(private val activity: ComponentActivity) : PartyPlatform {
         const val VOLUME = 80
         const val TICK_MS = 40
         const val ALARM_MS = 900L
+        const val CUE_MS = 300
+        const val WIN_MS = 1_200
     }
 }

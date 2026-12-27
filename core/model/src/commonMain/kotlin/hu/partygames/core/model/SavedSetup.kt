@@ -32,6 +32,7 @@ data class SavedSetup(
     val houseRules: Map<String, Int> = emptyMap(),
     val houseTexts: Map<String, String> = emptyMap(),
     val night: Map<String, NightRecord> = emptyMap(),
+    val together: Together = Together(),
     val chaosOn: Boolean = false,
     val ownChaos: List<String> = emptyList(),
     val bilingual: Boolean = true,

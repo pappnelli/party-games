@@ -23,6 +23,7 @@ private const val BIG_TEXT = 1.15f
 private class Silent(device: PartyPlatform) : PartyPlatform by device {
     override fun tick() = Unit
     override fun alarm() = Unit
+    override fun cue(cue: Cue) = Unit
 }
 
 @Composable

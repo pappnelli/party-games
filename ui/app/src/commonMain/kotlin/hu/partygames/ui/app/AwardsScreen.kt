@@ -29,7 +29,9 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Award
 import hu.partygames.core.model.AwardKind
 import hu.partygames.core.model.Language
+import hu.partygames.core.model.Together
 import hu.partygames.core.model.awards
+import hu.partygames.core.model.standings
 import hu.partygames.games.online.table.ProfileQuestions
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.Caption
@@ -208,7 +210,10 @@ internal fun AwardsScreen(controller: AppController) {
                 })
                 PartySecondaryButton(
                     t("Új este", "New night"),
-                    { controller.evening.night = emptyMap() },
+                    {
+                        controller.evening.night = emptyMap()
+                        controller.evening.together = Together()
+                    },
                     icon = "confetti",
                 )
             }
@@ -226,6 +231,38 @@ internal fun AwardsScreen(controller: AppController) {
         } else {
             val profiles = controller.online.seats.associate { it.name.trim() to it.facts }
             AwardCard(awards, profiles, language, layer)
+            NightStats(controller)
+        }
+    }
+}
+
+/** Who played how much, and the runs of wins. */
+@Composable
+private fun NightStats(controller: AppController) {
+    val language = controller.language
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    val type = LocalPartyType.current
+    SectionTitle(t("Statisztika", "Statistics"))
+    controller.evening.night.standings().forEach { (name, record) ->
+        SectionCard {
+            Text(name, style = type.titleM, color = Palette.tx)
+            val games = t("${record.games} játék", plural(record.games, "game"))
+            val wins = t("${record.wins} győzelem", plural(record.wins, "win"))
+            val points = t("${record.points} pont", plural(record.points, "point"))
+            Text("$games · $wins · $points", style = type.bodyM, color = Palette.tx2)
+            if (record.bestStreak > 1) {
+                val best = t("Leghosszabb sorozat: ${record.bestStreak}", "Longest run: ${record.bestStreak}")
+                Text(best, style = type.bodyM, color = Palette.yellow)
+            }
+        }
+    }
+    val together = controller.evening.together
+    if (together.games > 0) {
+        SectionCard(accent = Palette.teal) {
+            Text(t("Együtt", "Together"), style = type.titleM, color = Palette.tx)
+            val games = t("${together.games} játék", plural(together.games, "game"))
+            val points = t("${together.points} pont", plural(together.points, "point"))
+            Text("$games · $points", style = type.bodyM, color = Palette.tx2)
         }
     }
 }

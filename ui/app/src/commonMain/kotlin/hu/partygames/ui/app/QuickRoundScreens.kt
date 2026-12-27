@@ -200,7 +200,10 @@ internal fun HeadsUpScreen(play: Play<HeadsUpAction, HeadsUpState>) {
                     Countdown(view.seconds, view.turn, ring = Accents.orange) { play.send(HeadsUpAction.TimeUp) }
                     BigButton(
                         t("Talált (${view.guessed})", "Got it (${view.guessed})"),
-                        onClick = { play.send(HeadsUpAction.Correct) },
+                        onClick = {
+                            platform.cue(Cue.SUCCESS)
+                            play.send(HeadsUpAction.Correct)
+                        },
                         accent = Accents.green,
                         icon = "check-circle",
                     )

@@ -12,7 +12,17 @@ data class NightRecord(
     /** Points from games of bluffing and from drawing games, which have their own awards. */
     val bluff: Int = 0,
     val art: Int = 0,
+    /** Games finished with the most points, how many of those in a row right now, and the longest such run. */
+    val wins: Int = 0,
+    val streak: Int = 0,
+    val bestStreak: Int = 0,
 )
+
+/** What the whole company scored in the games that are won or lost together. */
+@Serializable
+data class Together(val games: Int = 0, val points: Int = 0) {
+    fun plus(score: Int?) = if (score == null) this else Together(games + 1, points + score)
+}
 
 enum class AwardKind { CHAMPION, BLUFFER, ARTIST, THIRSTIEST, CLEAR_HEAD, UNLUCKY, REGULAR }
 
@@ -29,9 +39,22 @@ fun Map<String, NightRecord>.plusGame(
     board: Scoreboard,
     points: Map<PlayerId, Int>,
 ): Map<String, NightRecord> = this + players.associate { player ->
+    val top = players.maxOfOrNull { points[it.id] ?: 0 } ?: 0
     val old = this[player.name] ?: NightRecord()
     val earned = points[player.id] ?: 0
+    val won = top > 0 && earned == top
+    // A game that gives nobody a point neither extends a run nor breaks it.
+    val streak = if (top <= 0) {
+        old.streak
+    } else if (won) {
+        old.streak + 1
+    } else {
+        0
+    }
     player.name to NightRecord(
+        wins = old.wins + if (won) 1 else 0,
+        streak = streak,
+        bestStreak = maxOf(old.bestStreak, streak),
         sips = old.sips + (board.sips[player.id] ?: 0),
         lostPoints = old.lostPoints + (board.lostPoints[player.id] ?: 0),
         points = old.points + earned,
