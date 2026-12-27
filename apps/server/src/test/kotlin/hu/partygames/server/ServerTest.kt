@@ -128,6 +128,29 @@ class ServerTest {
     }
 
     @Test
+    fun theHostsTwistsReachEveryScreenUntilTheGameEnds() = party {
+        val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")))) }
+        val welcome = host.await { it.welcome != null }.welcome!!
+        assertTrue(welcome.relaysTwists)
+        val guest = device().apply {
+            connect(address, ClientMessage.Join(welcome.code, listOf(seat("Bob"), seat("Cid"))))
+        }
+        host.await { it.room?.members?.size == 3 }
+        host.send(ClientMessage.Start("punchline", PartyProfile()))
+        host.await { it.view() != null }
+
+        host.send(ClientMessage.Twists("punchline", listOf("whisper")))
+        guest.await { it.room?.twists == listOf("whisper") }
+
+        guest.send(ClientMessage.Twists("punchline", listOf("mine")))
+        assertEquals(NetError.NOT_ALLOWED, guest.await { it.error != null }.error)
+
+        host.send(ClientMessage.EndGame)
+        val lobby = guest.await { it.room?.game == null }
+        assertEquals(emptyList(), lobby.room!!.twists)
+    }
+
+    @Test
     fun nobodyCanPlayForSomebodyElse() = party {
         val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")))) }
         val code = host.await { it.welcome != null }.welcome!!.code

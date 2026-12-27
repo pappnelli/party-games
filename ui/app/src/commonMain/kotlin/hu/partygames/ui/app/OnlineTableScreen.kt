@@ -43,7 +43,6 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
     )
     val count = if (view.finished || view.totalRounds == 1) "" else "${view.round}/${view.totalRounds}"
 
-    val twists = rememberTwists(controller, snapshot.game)
     RecordResult(controller, snapshot.game, view.finished, view.players, snapshot.board, view.scores)
     PartyScreen(
         title = onlineGameName(snapshot.game)[language],
@@ -66,7 +65,7 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
         },
     ) {
         if (!state.online) Offline(language)
-        if (room.host && !view.finished) TwistBar(twists, count) { it[language] }
+        if (!view.finished) RoomTwists(controller, room, count) { it[language] }
         val standings = view.finished || (view.resting && (view.scores.isNotEmpty() || view.teamScore != null))
         // Nobody can scroll a TV, so there the standings come first: a podium at the end, one line between rounds.
         if (standings && online.screenOnly) {

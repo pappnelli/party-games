@@ -53,7 +53,7 @@ internal fun RuleSets(controller: AppController, game: String, key: String) {
                         rules.apply(key, bundle)
                     },
                     // Lit only while the rules are still the saved ones.
-                    selected = bundle.numbers == rules.numbersOf(key) && bundle.texts == rules.textsOf(key),
+                    selected = rules.matches(key, bundle),
                 )
             }
         }
@@ -79,7 +79,7 @@ internal fun RuleSets(controller: AppController, game: String, key: String) {
         Chip(
             t("Mentés", "Save"),
             onClick = {
-                val bundle = RuleBundle(name.trim(), game, rules.numbersOf(key), rules.textsOf(key))
+                val bundle = rules.bundle(name.trim(), game, key)
                 controller.library.save(bundle)
                 picked = bundle
                 name = ""

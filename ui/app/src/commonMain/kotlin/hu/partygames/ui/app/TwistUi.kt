@@ -14,6 +14,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.net.ClientMessage
+import hu.partygames.core.net.ServerMessage
 import hu.partygames.ui.app.twists.Twist
 import hu.partygames.ui.app.twists.TwistKind
 import hu.partygames.ui.app.twists.TwistTable
@@ -33,11 +35,11 @@ import hu.partygames.ui.designsystem.gradOf
 /** The twists of the game on screen; null outside a game. */
 val LocalTwists = staticCompositionLocalOf<TwistTable?> { null }
 
-private const val ON = "on"
+private const val ON = HouseRules.ON
 private const val SHUFFLE = "shuffle"
 
 /** Kept among the house rules under a key of its own, so it is saved with them but never reaches a game. */
-private fun store(game: String) = "twist:$game"
+private fun store(game: String) = HouseRules.twistKey(game)
 
 internal fun HouseRules.twists(game: String): List<Twist> {
     val keys = text(store(game), ON).split(',').toSet()
@@ -129,13 +131,47 @@ private fun Named(icon: String, grad: IconGrad, words: String, style: TextStyle 
 internal fun TwistBar(table: TwistTable?, moment: String, say: (LocalizedText) -> String) {
     if (table == null || table.chosen.isEmpty()) return
     LaunchedEffect(table, moment) { table.at(moment) }
+    val another = table::redraw.takeIf { table.shuffle && table.chosen.size > 1 }
+    InForce(table.inForce, say, another)
+}
+
+@Composable
+private fun InForce(twists: List<Twist>, say: (LocalizedText) -> String, another: (() -> Unit)? = null) {
+    if (twists.isEmpty()) return
     SectionCard(accent = Accents.violet.glow) {
-        table.inForce.forEach { twist ->
+        twists.forEach { twist ->
             Named(twist.kind.icon, gradOf(twist.kind.accent), say(twist.name))
             Text(say(twist.text))
         }
-        if (table.shuffle && table.chosen.size > 1) {
-            TextLink(say(LocalizedText("Másikat!", "Another!")), onClick = table::redraw, icon = "shuffle")
+        if (another != null) {
+            TextLink(say(LocalizedText("Másikat!", "Another!")), onClick = another, icon = "shuffle")
+        }
+    }
+}
+
+/**
+ * The twists of a room. The host's device draws them and tells the server; the others, and the TV, show what it
+ * told.
+ */
+@Composable
+internal fun RoomTwists(
+    controller: AppController,
+    room: ServerMessage.Room,
+    moment: String,
+    say: (LocalizedText) -> String,
+) {
+    val game = room.game?.game ?: return
+    val table = rememberTwists(controller, game)
+    if (!room.host) {
+        InForce(Twists.of(game).filter { it.key in room.twists }, say)
+        return
+    }
+    TwistBar(table, moment, say)
+    val keys = table.inForce.map { it.key }
+    val client = controller.online.client
+    LaunchedEffect(keys, room.twists) {
+        if (keys != room.twists && client.state.value.welcome?.relaysTwists == true) {
+            client.send(ClientMessage.Twists(game, keys))
         }
     }
 }
