@@ -56,7 +56,7 @@ internal fun BadCardButton(shown: LocalizedText, language: Language) {
         LocalizedText("Rossz lap?", "Bad card?")
     }
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
-        TextLink(label[language], { bad.toggle(card) }, color = Palette.tx3)
+        TextLink(label[language], { bad.toggle(card) }, color = Palette.tx2)
     }
 }
 

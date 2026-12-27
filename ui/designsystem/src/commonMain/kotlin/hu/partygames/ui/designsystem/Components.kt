@@ -103,7 +103,13 @@ fun BigButton(
     Box(
         Modifier.fillMaxWidth().pressable(source).then(fill).clip(shape)
             .then(if (enabled && !error) Modifier.sheen() else Modifier)
-            .clickable(source, indication = null, enabled = enabled, role = Role.Button, onClick = onClick)
+            .clickable(
+                source,
+                indication = FocusRing,
+                enabled = enabled,
+                role = Role.Button,
+                onClick = onClick,
+            )
             .heightIn(min = Heights.button),
         contentAlignment = Alignment.Center,
     ) {
@@ -138,7 +144,13 @@ fun SecondaryButton(
     }
     Box(
         Modifier.fillMaxWidth().pressable(source).then(frame).clip(shape)
-            .clickable(source, indication = null, enabled = enabled, role = Role.Button, onClick = onClick)
+            .clickable(
+                source,
+                indication = FocusRing,
+                enabled = enabled,
+                role = Role.Button,
+                onClick = onClick,
+            )
             .heightIn(min = Heights.secondary),
         contentAlignment = Alignment.Center,
     ) {
@@ -166,7 +178,13 @@ fun TextLink(
     val shown = if (enabled) color else Palette.tx3
     Box(
         Modifier.pressable(source)
-            .clickable(source, indication = null, enabled = enabled, role = Role.Button, onClick = onClick)
+            .clickable(
+                source,
+                indication = FocusRing,
+                enabled = enabled,
+                role = Role.Button,
+                onClick = onClick,
+            )
             .heightIn(min = Heights.touch).padding(horizontal = Spacing.tiny),
         contentAlignment = Alignment.Center,
     ) {
@@ -201,7 +219,7 @@ fun SectionCard(accent: Color? = null, onClick: (() -> Unit)? = null, content: @
     val click = if (onClick == null) {
         Modifier
     } else {
-        Modifier.clickable(source, indication = null, role = Role.Button, onClick = onClick)
+        Modifier.clickable(source, indication = FocusRing, role = Role.Button, onClick = onClick)
     }
     Column(
         Modifier.fillMaxWidth().then(press).lifted(shape).then(light)

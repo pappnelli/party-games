@@ -68,7 +68,14 @@ fun Chip(
         Modifier
     } else {
         Modifier.pressable(source)
-            .selectable(selected, source, indication = null, enabled = enabled, role = Role.Button, onClick = onClick)
+            .selectable(
+                selected,
+                source,
+                indication = FocusRing,
+                enabled = enabled,
+                role = Role.Button,
+                onClick = onClick,
+            )
     }
     Row(
         click.then(look).heightIn(min = Heights.touch).padding(horizontal = Spacing.large),

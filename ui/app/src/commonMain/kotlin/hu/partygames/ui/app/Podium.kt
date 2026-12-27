@@ -9,6 +9,8 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -18,6 +20,7 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
+import hu.partygames.ui.designsystem.FixedLetters
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.NeonWord
 import hu.partygames.ui.designsystem.Palette
@@ -66,13 +69,17 @@ internal fun Podium(players: List<Player>, scores: Map<PlayerId, Int>, language:
 private fun Step(place: Int, name: String, score: Int, modifier: Modifier) {
     val type = LocalPartyType.current
     val colour = listOf(Palette.gold, Palette.teal, Palette.violet)[place]
-    val height = listOf(200.dp, 160.dp, 130.dp)[place]
+    val height = listOf(240.dp, 200.dp, 170.dp)[place]
     Box(
         modifier.height(height).background(colour.copy(alpha = 0.18f), Radii.medium)
             .border(1.dp, colour, Radii.medium).padding(Spacing.medium),
         contentAlignment = Alignment.TopCenter,
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            // A fixed disc, so its letter does not grow out of it.
+            Box(Modifier.size(56.dp).background(colour, CircleShape), contentAlignment = Alignment.Center) {
+                FixedLetters { Text(name.take(1).uppercase(), style = type.titleL, color = Palette.ink) }
+            }
             Text("${place + 1}. $name", style = type.titleM, color = Palette.tx)
             Text("$score", style = type.numberL, color = colour)
         }

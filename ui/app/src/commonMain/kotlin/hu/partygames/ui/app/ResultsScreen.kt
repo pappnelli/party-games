@@ -1,6 +1,8 @@
 package hu.partygames.ui.app
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -18,6 +20,7 @@ import hu.partygames.ui.designsystem.NeonWord
 import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.ScoreRow
+import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
 
 @Composable
@@ -52,24 +55,38 @@ internal fun ResultsScreen(controller: AppController) {
                 })
             } else {
                 BigButton(s.playAgain, icon = "arrows-clockwise", onClick = { controller.startGame() })
+                val awards = t("Díjátadó", "Awards")
+                TextLink(awards, { controller.goTo(Screen.AWARDS) }, Palette.gold, icon = "trophy")
             }
             TextLink(s.mainMenu, { controller.goTo(Screen.HOME) }, icon = "house")
         },
     ) {
         view.teamScore?.let { ScoreRow(1, s.together, "$it") }
         if (controller.evening.mixing) MixStandings(controller)
-        champion?.let { Champion(it.name, t("az este bajnoka", "champion of the night")) }
-        ranking.forEachIndexed { index, player ->
-            val lost = board.lostPoints[player.id] ?: 0
-            val note = if (lost > 0) "$lost ${s.pointsLost}" else "${board.sips[player.id] ?: 0} ${s.sips}"
-            val score = view.scores[player.id]
-            ScoreRow(
-                place = index + 1,
-                name = player.name,
-                points = score?.toString().orEmpty(),
-                leader = index == 0 && champion != null,
-                note = note,
-            )
+        val standings = @Composable {
+            champion?.let { Champion(it.name, t("az este bajnoka", "champion of the night")) }
+            ranking.forEachIndexed { index, player ->
+                val lost = board.lostPoints[player.id] ?: 0
+                val note = if (lost > 0) "$lost ${s.pointsLost}" else "${board.sips[player.id] ?: 0} ${s.sips}"
+                ScoreRow(
+                    place = index + 1,
+                    name = player.name,
+                    points = view.scores[player.id]?.toString().orEmpty(),
+                    leader = index == 0 && champion != null,
+                    note = note,
+                )
+            }
+        }
+        // A wide browser has room for the awards of the evening beside the ranking.
+        if (LocalShelf.current.columns > 1) {
+            Row(horizontalArrangement = Arrangement.spacedBy(Spacing.large)) {
+                Column(Modifier.weight(3f), verticalArrangement = Arrangement.spacedBy(Spacing.medium)) { standings() }
+                Column(Modifier.weight(2f), verticalArrangement = Arrangement.spacedBy(Spacing.medium)) {
+                    AwardSummary(controller)
+                }
+            }
+        } else {
+            standings()
         }
     }
 }

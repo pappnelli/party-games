@@ -57,7 +57,12 @@ internal fun HomeScreen(controller: AppController) {
     val shelf = LocalShelf.current
     // A wide browser has the name in its sidebar, so the page can ask the question in its place.
     val wide = shelf.columns > 1
+    var typed by remember { mutableStateOf("") }
     PartyScreen(if (wide) s.whatShallWePlay else s.appName.replace(' ', '\n'), heading = heading) {
+        if (wide) {
+            SearchField(typed, { typed = it }, controller)
+            KeyHelp(controller)
+        }
         EveningButtons(controller)
         PartySecondaryButton(
             t("Saját paklik és megosztás", "Own decks and sharing"),
@@ -74,8 +79,14 @@ internal fun HomeScreen(controller: AppController) {
             if (listed) BadCardList(language) { listed = false }
         }
         if (!wide) SectionTitle(s.whatShallWePlay)
-        GameFamily.entries.filter { shelf.family == null || it == shelf.family }.forEach { family ->
-            val games = controller.games.filter { it.family == family }
+        // A search looks through every family, whichever the sidebar shows.
+        val found = controller.games.filter { matches(it, typed, language) }
+        if (found.isEmpty()) Notice(t("Nincs ilyen játék.", "No such game."))
+        GameFamily.entries.filter {
+            typed.isNotBlank() || shelf.family == null || it == shelf.family
+        }.forEach { family ->
+            val games = found.filter { it.family == family }
+            if (games.isEmpty()) return@forEach
             FamilyHeading(family, language, games.size)
             games.chunked(shelf.columns).forEach { row ->
                 Row(horizontalArrangement = Arrangement.spacedBy(Spacing.medium)) {

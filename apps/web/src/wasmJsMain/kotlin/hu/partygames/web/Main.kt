@@ -82,6 +82,7 @@ private fun start(decks: Map<String, List<Card>>?, emojis: ByteArray?) {
         onlineOnly = decks == null,
     )
     followSharedLinks(controller)
+    onKeys(controller.keys::press)
 
     prepareDevice()
     ComposeViewport(viewportContainerId = "app") {

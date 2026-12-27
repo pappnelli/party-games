@@ -43,6 +43,8 @@ import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.Radii
 import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
+import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.SectionTitle
 import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
 import kotlinx.coroutines.launch
@@ -154,6 +156,30 @@ private fun AwardEntry(award: Award, profiles: Map<String, Map<String, String>>,
         Caption(award.detail(language))
         award.names.mapNotNull { profileLine(it, profiles, language) }.firstOrNull()?.let {
             Caption(it, Palette.gold)
+        }
+    }
+}
+
+/** The awards so far in short, for the side of a wide results page. */
+@Composable
+internal fun AwardSummary(controller: AppController) {
+    val language = controller.language
+    val awards = controller.evening.night.awards()
+    if (awards.isEmpty()) return
+    SectionTitle(LocalizedText("Díjátadó", "Awards")[language])
+    val type = LocalPartyType.current
+    awards.forEach { award ->
+        SectionCard {
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                PartyIcon(award.icon, grad = IconGrad.GOLD, size = Spacing.screen)
+                Column {
+                    Caption(award.title(language))
+                    Text(award.names.joinToString(), style = type.titleM, color = Palette.tx)
+                }
+            }
         }
     }
 }

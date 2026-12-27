@@ -89,7 +89,7 @@ fun ChaosBar(label: String, text: String, onClick: () -> Unit) {
         Modifier.fillMaxWidth().pressable(source).glow(Palette.yellow, shape, Glow.HINT)
             .background(Palette.panelBottom, shape).background(Palette.yellow.copy(alpha = 0.08f), shape)
             .border(1.dp, Palette.yellow.copy(alpha = 0.55f), shape).clip(shape)
-            .clickable(source, indication = null, role = Role.Button, onClick = onClick)
+            .clickable(source, indication = FocusRing, role = Role.Button, onClick = onClick)
             .heightIn(min = Heights.touch).padding(horizontal = 14.dp, vertical = Spacing.medium),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,

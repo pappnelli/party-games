@@ -57,7 +57,14 @@ fun VoteButton(
     val source = remember { MutableInteractionSource() }
     Row(
         Modifier.fillMaxWidth().pressable(source)
-            .selectable(selected, source, indication = null, enabled = enabled, role = Role.Button, onClick = onClick)
+            .selectable(
+                selected,
+                source,
+                indication = FocusRing,
+                enabled = enabled,
+                role = Role.Button,
+                onClick = onClick,
+            )
             .then(look).heightIn(min = 60.dp).padding(horizontal = Spacing.large, vertical = Spacing.small),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,
@@ -87,7 +94,14 @@ fun VersusPicker(first: String, second: String, onPick: (Int) -> Unit, selected:
                 Box(
                     side.pressable(source).glow(accent.glow, shape, strength)
                         .background(accent.brush, shape)
-                        .selectable(selected == index, source, indication = null, role = Role.Button) { onPick(index) }
+                        .selectable(
+                            selected == index,
+                            source,
+                            indication = FocusRing,
+                            role = Role.Button,
+                        ) {
+                            onPick(index)
+                        }
                         .heightIn(min = if (stacked) 120.dp else 190.dp)
                         .padding(horizontal = CLEAR_OF_VS, vertical = CLEAR_OF_VS),
                     contentAlignment = Alignment.Center,
@@ -142,7 +156,13 @@ fun RoundIconButton(
     Box(
         Modifier.size(Heights.touch).pressable(source).background(Palette.shine.copy(alpha = 0.04f), shape)
             .border(1.dp, Palette.line2, shape)
-            .clickable(source, indication = null, enabled = enabled, role = Role.Button, onClick = onClick),
+            .clickable(
+                source,
+                indication = FocusRing,
+                enabled = enabled,
+                role = Role.Button,
+                onClick = onClick,
+            ),
         contentAlignment = Alignment.Center,
     ) {
         PartyIcon(icon, grad = if (enabled) grad else IconGrad.LIGHT, size = 22.dp, description = description)

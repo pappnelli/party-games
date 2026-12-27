@@ -47,7 +47,8 @@ fun BrowserApp(controller: AppController, platform: PartyPlatform) {
                     val columns = if (maxWidth >= FOUR_FROM) 4 else 3
                     val width = if (controller.screen == Screen.HOME) SHELVES_WIDTH else PAGE_WIDTH
                     Row(Modifier.fillMaxSize()) {
-                        Sidebar(controller, shelf)
+                        // Not during the first start: it would be a way around the questions there.
+                        if (controller.onboarded) Sidebar(controller, shelf)
                         Box(Modifier.weight(1f).fillMaxHeight()) {
                             CompositionLocalProvider(
                                 LocalContentWidth provides width,

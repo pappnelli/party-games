@@ -233,7 +233,7 @@ private fun BackButton(onBack: () -> Unit, label: String?) {
         Modifier.size(Heights.touch).pressable(source)
             .background(Palette.bg.copy(alpha = 0.75f), shape)
             .border(1.dp, Palette.line2, shape)
-            .clickable(source, indication = null, role = Role.Button, onClick = onBack),
+            .clickable(source, indication = FocusRing, role = Role.Button, onClick = onBack),
         contentAlignment = Alignment.Center,
     ) {
         PartyIcon("caret-left", grad = IconGrad.TEAL, size = 22.dp, description = label)

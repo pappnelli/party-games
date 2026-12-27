@@ -234,8 +234,17 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
 
     fun goTo(target: Screen) {
         noCards = false
+        if (target == Screen.AWARDS) beforeAwards = screen
         screen = target
     }
+
+    val keys = BrowserKeys()
+
+    /** Where the awards were opened from, so back returns there. */
+    private var beforeAwards = Screen.HOME
+
+    private val elsewhere: Screen
+        get() = if (screen == Screen.AWARDS && beforeAwards == Screen.RESULTS) Screen.RESULTS else Screen.HOME
 
     /** Returns false when there is nowhere to go back to, so the platform can close the app. */
     fun back(): Boolean = (side == null && leave.toggle()) || previous()
@@ -258,7 +267,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
 
             screen == Screen.PLAYING || screen == Screen.RESULTS -> Screen.GAME_SETUP
 
-            else -> Screen.HOME
+            else -> elsewhere
         }
         side = null
         goTo(target)

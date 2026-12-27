@@ -1,5 +1,6 @@
 package hu.partygames.ui.designsystem
 
+import androidx.compose.foundation.LocalIndication
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
@@ -43,7 +44,9 @@ fun PartyTheme(reducedMotion: Boolean = false, content: @Composable () -> Unit) 
             colorScheme = Colors,
             typography = type.material(),
             shapes = PartyShapes,
-            content = content,
-        )
+        ) {
+            // Inside the Material theme, which would otherwise put its ripple here.
+            CompositionLocalProvider(LocalIndication provides FocusRing, content = content)
+        }
     }
 }

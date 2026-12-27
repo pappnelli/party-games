@@ -45,7 +45,8 @@ internal fun <A : Any, V : Any> Play<A, V>.quickHeading(tag: String, count: Stri
 @Composable
 internal fun BigName(caption: String, name: String, accent: Accent = Accents.orange) {
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-        Caption(caption)
+        // Brighter than other captions: it lies on the coloured fog at the top of the screen.
+        Caption(caption, Palette.tx2)
         WholeWords(name, LocalPartyType.current.displayL.copy(brush = accent.brush))
     }
 }
