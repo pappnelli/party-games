@@ -80,7 +80,6 @@ internal fun OnlineGameScreen(controller: AppController, state: ClientState, roo
     }
 
     RecordResult(controller, table.snapshot.game, view.finished, view.players, table.snapshot.board, view.scores)
-    val twists = rememberTwists(controller, table.snapshot.game)
     PartyScreen(
         title = title,
         heading = Heading(
@@ -93,7 +92,7 @@ internal fun OnlineGameScreen(controller: AppController, state: ClientState, roo
     ) {
         if (!state.online) Offline(table.language)
         val player = table.next
-        if (room.host && !view.finished) TwistBar(twists, "${view.round}") { it[table.language] }
+        if (!view.finished) RoomTwists(controller, room, "${view.round}") { it[table.language] }
         when {
             view.finished && table.online.screenOnly -> Podium(view.players, view.scores, table.language)
 

@@ -24,11 +24,39 @@ class HouseRules {
         if (text.isEmpty()) texts.remove("$game/$rule") else texts["$game/$rule"] = text
     }
 
-    /** Replaces the game's rules with a saved set. */
-    fun apply(game: String, bundle: RuleBundle) {
-        reset(game)
-        bundle.numbers.forEach { (rule, value) -> set(game, rule, value) }
-        bundle.texts.forEach { (rule, words) -> setText(game, rule, words) }
+    /** What a saved set of [game] would hold now: the rules kept under [key] and the chosen twists. */
+    fun bundle(name: String, game: String, key: String = game): RuleBundle {
+        val twists = twistKey(game)
+        return RuleBundle(
+            name,
+            game,
+            numbersOf(key) + numbersOf(twists).mapKeys { TWIST + it.key },
+            // Written even when no twist is chosen: that tells it apart from a set saved before there were twists.
+            textsOf(key) + (textsOf(twists) + (TWIST_ON to text(twists, ON))).mapKeys { TWIST + it.key },
+        )
+    }
+
+    /** True while nothing has changed since [bundle] was applied. */
+    fun matches(key: String, bundle: RuleBundle): Boolean {
+        val now = bundle(bundle.name, bundle.game, key)
+        val withTwists = bundle.hasTwists
+        fun <T> Map<String, T>.compared() = if (withTwists) this else filterKeys { !it.startsWith(TWIST) }
+        val texts = now.texts.compared().filterValues { it.isNotEmpty() }
+        return bundle.numbers == now.numbers.compared() && bundle.texts.filterValues { it.isNotEmpty() } == texts
+    }
+
+    /** Replaces the game's rules with a saved set; an old set without twists leaves the chosen ones. */
+    fun apply(key: String, bundle: RuleBundle) {
+        reset(key)
+        val twists = twistKey(bundle.game)
+        if (bundle.hasTwists) reset(twists)
+        bundle.numbers.forEach { (rule, value) ->
+            if (rule.startsWith(TWIST)) set(twists, rule.removePrefix(TWIST), value) else set(key, rule, value)
+        }
+        bundle.texts.forEach { (rule, words) ->
+            val twist = rule.startsWith(TWIST)
+            if (twist) setText(twists, rule.removePrefix(TWIST), words) else setText(key, rule, words)
+        }
     }
 
     fun reset(game: String) {
@@ -53,4 +81,16 @@ class HouseRules {
 
     private fun <T> of(game: String, all: Map<String, T>): Map<String, T> =
         all.filterKeys { it.startsWith("$game/") }.mapKeys { it.key.removePrefix("$game/") }
+
+    private val RuleBundle.hasTwists get() = TWIST + TWIST_ON in texts
+
+    companion object {
+        /** Where the chosen twists of a game are kept, apart from the rules the game itself reads. */
+        fun twistKey(game: String) = "twist:$game"
+
+        /** The rule that lists the chosen twists. */
+        const val ON = "on"
+        private const val TWIST = "twist/"
+        private const val TWIST_ON = ON
+    }
 }

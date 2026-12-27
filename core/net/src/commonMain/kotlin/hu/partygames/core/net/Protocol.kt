@@ -74,6 +74,14 @@ sealed interface ClientMessage {
     @SerialName("act")
     data class Act(val action: JsonElement) : ClientMessage
 
+    /**
+     * The extra rules the host's device has in force, so that every screen can show them. Only keys travel; each
+     * device has the words. Send it only to a server that said it [ServerMessage.Welcome.relaysTwists].
+     */
+    @Serializable
+    @SerialName("twists")
+    data class Twists(val game: String, val keys: List<String>) : ClientMessage
+
     /** Back to the lobby. */
     @Serializable
     @SerialName("endGame")
@@ -117,7 +125,13 @@ enum class NetError {
 sealed interface ServerMessage {
     @Serializable
     @SerialName("welcome")
-    data class Welcome(val code: String, val token: String, val seats: List<PlayerId>) : ServerMessage
+    data class Welcome(
+        val code: String,
+        val token: String,
+        val seats: List<PlayerId>,
+        /** False from a server older than [ClientMessage.Twists]. */
+        val relaysTwists: Boolean = false,
+    ) : ServerMessage
 
     /** The whole state of the room, sent after every change, so a late or returning device needs nothing else. */
     @Serializable
@@ -128,6 +142,8 @@ sealed interface ServerMessage {
         val game: GameSnapshot? = null,
         /** Pictures this device does not have yet, by the reference the game's view uses. */
         val newPhotos: Map<String, String> = emptyMap(),
+        /** Keys of the host's extra rules for the running game. */
+        val twists: List<String> = emptyList(),
     ) : ServerMessage
 
     @Serializable

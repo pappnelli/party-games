@@ -24,6 +24,8 @@ private const val MAX_FACTS = 8
 private const val MAX_FACT = 40
 private const val MAX_TEXTS = 16
 private const val MAX_TEXT = 5000
+private const val MAX_TWISTS = 8
+private const val MAX_TWIST_KEY = 40
 
 /** No vowels and no look-alikes, so a code is easy to read out and spells nothing. */
 private const val CODE_LETTERS = "BCDFGHJKLMNPQRSTVWXZ"
@@ -61,6 +63,7 @@ internal class Room(val code: String) {
     val devices = mutableListOf<Device>()
     var match: Match<*, *, *>? = null
     var nextPlayer = 0
+    var twists = emptyList<String>()
     val facts = mutableMapOf<PlayerId, Map<String, String>>()
     var emptySince: Long? = null
 
@@ -199,7 +202,7 @@ class Hub(
         from.device = device
         device.connection = from
         room.emptySince = null
-        from.push(ServerMessage.Welcome(room.code, device.token, device.players.map { it.id }))
+        from.push(ServerMessage.Welcome(room.code, device.token, device.players.map { it.id }, relaysTwists = true))
         publish(room)
     }
 
@@ -210,10 +213,19 @@ class Hub(
         val host = room.host === device
         val error = when {
             message is ClientMessage.Leave -> null.also { leave(from) }
+
             message is ClientMessage.Act -> act(room, device, message, host)
+
             !host -> NetError.NOT_ALLOWED
+
             message is ClientMessage.Start -> start(room, message)
-            else -> null.also { room.match = null }
+
+            message is ClientMessage.Twists -> twists(room, message)
+
+            else -> null.also {
+                room.match = null
+                room.twists = emptyList()
+            }
         }
         if (error == null) publish(room)
         return error
@@ -244,10 +256,21 @@ class Hub(
                 val facts = room.facts.filterKeys { id -> players.any { it.id == id } }
                 val texts = message.texts.entries.take(MAX_TEXTS).associate { it.key to it.value.take(MAX_TEXT) }
                 val match = Match(game, players, message.profile, message.rules, facts, now, texts = texts)
-                if (match.playable) room.match = match
+                if (match.playable) {
+                    room.match = match
+                    room.twists = emptyList()
+                }
                 if (match.playable) null else NetError.NO_CARDS
             }
         }
+    }
+
+    /** Late words about a game that is over are dropped without a fuss. */
+    private fun twists(room: Room, message: ClientMessage.Twists): NetError? {
+        if (room.match?.snapshot(emptySet())?.game == message.game) {
+            room.twists = message.keys.take(MAX_TWISTS).map { it.take(MAX_TWIST_KEY) }
+        }
+        return null
     }
 
     /** Leaving on purpose gives up the seats, unless a running game still counts on them. */
@@ -277,7 +300,7 @@ class Hub(
         val host = room.host
         room.devices.forEach { device ->
             device.connection?.send(
-                ServerMessage.Room(members, device === host, room.match?.snapshot(device.seats)),
+                ServerMessage.Room(members, device === host, room.match?.snapshot(device.seats), twists = room.twists),
             )
         }
     }

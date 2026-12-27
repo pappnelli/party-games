@@ -1,11 +1,14 @@
 package hu.partygames.app
 
+import hu.partygames.core.model.RuleBundle
 import hu.partygames.games.online.OnlineCatalog
+import hu.partygames.ui.app.HouseRules
 import hu.partygames.ui.app.gameCatalog
 import hu.partygames.ui.app.twists.TwistTable
 import hu.partygames.ui.app.twists.Twists
 import kotlin.random.Random
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -41,5 +44,34 @@ class TwistsTest {
         assertEquals(first, table.inForce.single())
         table.at("2")
         assertNotEquals(first, table.inForce.single())
+    }
+
+    @Test
+    fun aSavedRuleSetRemembersTheTwists() {
+        val rules = HouseRules()
+        val twists = HouseRules.twistKey("alias")
+        rules.set("alias", "time", 90)
+        rules.setText(twists, HouseRules.ON, "first,second")
+        val saved = rules.bundle("ours", "alias")
+
+        rules.setText(twists, HouseRules.ON, "")
+        assertFalse(rules.matches("alias", saved))
+        rules.apply("alias", saved)
+        assertEquals("first,second", rules.text(twists, HouseRules.ON))
+        assertEquals(mapOf("time" to 90), rules.numbersOf("alias"))
+        assertTrue(rules.matches("alias", saved))
+    }
+
+    @Test
+    fun anOldRuleSetLeavesTheTwistsAlone() {
+        val rules = HouseRules()
+        val twists = HouseRules.twistKey("alias")
+        rules.setText(twists, HouseRules.ON, "first")
+        val old = RuleBundle("old", "alias", mapOf("time" to 60))
+
+        rules.apply("alias", old)
+
+        assertEquals("first", rules.text(twists, HouseRules.ON))
+        assertTrue(rules.matches("alias", old))
     }
 }
