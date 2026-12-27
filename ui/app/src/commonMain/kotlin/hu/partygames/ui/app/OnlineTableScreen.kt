@@ -79,6 +79,9 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
         if (view.finished && online.screenOnly && view.scores.isEmpty()) {
             Shout("flag-checkered", t("Vége a játéknak", "Game over"))
         }
+        // The TV is not told how long the fuse is, so the sign goes by the game.
+        val bombLit = snapshot.game == "bomb" && !view.finished && !view.resting
+        if (online.screenOnly && bombLit) BombSign()
         if (!view.finished) TableBody(seats)
         if (standings && !online.screenOnly) {
             Standings(view.players, view.scores, view.teamScore, snapshot.board, language)

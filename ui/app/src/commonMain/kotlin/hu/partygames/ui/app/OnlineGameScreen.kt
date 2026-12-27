@@ -161,13 +161,31 @@ private fun Waiting(table: Table) {
         Progress(table.both("Már beküldte", "Already sent"), writers, view.answered.toSet())
         Note(table.both("Írnak még…", "Still writing…"))
     } else {
-        view.options.forEach { option ->
-            SectionCard { BodyText(shared(view.players, table.language) { option.text[it] }) }
-        }
+        Options(table)
         val voters = view.players.filter { it.id in view.voters }
         Progress(table.both("Már szavazott", "Already voted"), voters, view.voted.toSet())
         Note(table.both("Szavaznak még…", "Still voting…"))
         Translations(view.typed, table.language)
+    }
+}
+
+/** The answers being voted on; on a TV they are large and stand side by side, to be read from the sofa. */
+@Composable
+private fun Options(table: Table) {
+    val view = table.view
+    val tv = table.online.screenOnly
+    view.options.chunked(if (tv) 2 else 1).forEach { row ->
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            row.forEach { option ->
+                Box(Modifier.weight(1f)) {
+                    SectionCard {
+                        val text = shared(view.players, table.language) { option.text[it] }
+                        if (tv) SectionTitle(text) else BodyText(text)
+                    }
+                }
+            }
+            if (tv && row.size < 2) Spacer(Modifier.weight(1f))
+        }
     }
 }
 

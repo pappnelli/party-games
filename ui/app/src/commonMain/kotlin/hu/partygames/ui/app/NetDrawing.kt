@@ -1,17 +1,9 @@
 package hu.partygames.ui.app
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -21,7 +13,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.toMutableStateList
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
@@ -32,6 +23,7 @@ import hu.partygames.games.online.table.Ink
 import hu.partygames.games.online.table.Task
 import hu.partygames.games.online.table.gifOf
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.SwatchRow
 import kotlinx.coroutines.delay
 
 /** Points per message: small while others watch, so the line grows in front of them. */
@@ -56,7 +48,7 @@ internal fun DrawTask(task: Task.Draw, key: Any, language: Language, send: (List
     // The fake artist adds a single line in a given colour, and lifting the finger hands it in.
     val single = task.ink != null
 
-    if (!single) InkPicker(chosen) { chosen = it }
+    if (!single) InkPicker(chosen, language) { chosen = it }
     if (!single && task.lines <= COUNTED) Note(t("$left vonal maradt", "$left lines left"))
     val draw: ((Stroke, Boolean) -> Unit)? = if (left > 0) {
         { stroke, continuing ->
@@ -100,19 +92,9 @@ internal fun DrawTask(task: Task.Draw, key: Any, language: Language, send: (List
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun InkPicker(chosen: Int, choose: (Int) -> Unit) {
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-        Inks.forEachIndexed { index, colour ->
-            val ring = if (index == chosen) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outline
-            val width = if (index == chosen) 4.dp else 1.dp
-            Box(
-                Modifier.size(32.dp).clip(CircleShape).background(colour).border(width, ring, CircleShape)
-                    .clickable { choose(index) },
-            )
-        }
-    }
+private fun InkPicker(chosen: Int, language: Language, choose: (Int) -> Unit) {
+    SwatchRow(Inks, chosen, { LocalizedText("${it + 1}. szín", "Colour ${it + 1}")[language] }, choose)
 }
 
 /** A drawing to look at; a replayed one draws itself again and can be saved as an animation. */

@@ -52,7 +52,7 @@ internal fun BigName(caption: String, name: String, accent: Accent = Accents.ora
 }
 
 /** The fuse is hidden, so what is drawn of it never moves: it must not tell when the bang comes. */
-private const val FUSE_SHOWN = 0.64f
+internal const val FUSE_SHOWN = 0.64f
 
 @Composable
 internal fun BombScreen(play: Play<BombAction, BombState>) {

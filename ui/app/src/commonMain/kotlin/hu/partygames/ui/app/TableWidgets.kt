@@ -9,8 +9,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -36,7 +34,6 @@ import hu.partygames.ui.designsystem.Glow
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.Radii
-import hu.partygames.ui.designsystem.SectionCard
 import hu.partygames.ui.designsystem.glow
 import kotlinx.coroutines.delay
 
@@ -112,61 +109,5 @@ internal fun Buzzer(goAt: Long, key: Any, language: Language, now: () -> Long, o
         contentAlignment = Alignment.Center,
     ) {
         Text(label[language], style = LocalPartyType.current.displayL, color = if (go) Palette.ink else Palette.tx)
-    }
-}
-
-/** The own 4×4 card: tap a square, then name the person; requests from others come on top. */
-@Composable
-internal fun BingoCard(task: Task.Bingo, key: Any, language: Language, send: (List<String>) -> Unit) {
-    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    var open by remember(key) { mutableStateOf<Int?>(null) }
-    task.requests.forEachIndexed { index, request ->
-        SectionCard(accent = MaterialTheme.colorScheme.tertiary) {
-            Text(request[language])
-            SecondaryButton(t("Igen, igaz", "Yes, that's me")) { send(listOf("answer", "$index", "yes")) }
-            SecondaryButton(t("Nem", "No")) { send(listOf("answer", "$index", "no")) }
-        }
-    }
-    open?.let { cell ->
-        SectionCard(accent = MaterialTheme.colorScheme.primary) {
-            Text(task.cells[cell].text[language], style = MaterialTheme.typography.titleMedium)
-            Note(t("Ki az?", "Who is it?"))
-            task.people.forEachIndexed { person, name ->
-                SecondaryButton(name) {
-                    send(listOf("cell", "$cell", "$person"))
-                    open = null
-                }
-            }
-        }
-    }
-    task.cells.chunked(4).forEachIndexed { row, cells ->
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-            cells.forEachIndexed { column, cell ->
-                val index = row * 4 + column
-                val color = when {
-                    cell.signedBy != null -> MaterialTheme.colorScheme.primaryContainer
-                    cell.asked != null -> MaterialTheme.colorScheme.tertiaryContainer
-                    else -> MaterialTheme.colorScheme.surfaceVariant
-                }
-                val free = cell.signedBy == null && cell.asked == null
-                Box(
-                    Modifier.weight(1f).height(104.dp).background(color, MaterialTheme.shapes.small)
-                        .clickable(enabled = free) { open = index }.padding(4.dp),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    val who = cell.signedBy ?: cell.asked?.let { "$it?" }
-                    // The whole text is shown large once the cell is tapped.
-                    FixedLetters {
-                        Text(
-                            who ?: cell.text[language],
-                            fontSize = 11.sp,
-                            lineHeight = 13.sp,
-                            textAlign = TextAlign.Center,
-                            overflow = TextOverflow.Ellipsis,
-                        )
-                    }
-                }
-            }
-        }
     }
 }

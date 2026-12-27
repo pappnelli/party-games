@@ -21,6 +21,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -40,7 +41,8 @@ private fun red(suit: Int) = suit == 1 || suit == 2
 @Composable
 fun PlayCard(rank: String, suit: Int, big: Boolean = false) {
     val shape = RoundedCornerShape(if (big) 16.dp else 10.dp)
-    val ink = if (red(suit)) Palette.pink else Palette.ink
+    // Pink letters on the pale card are too faint to read, so they are darkened; the suit keeps its pink.
+    val ink = if (red(suit)) lerp(Palette.pink, Palette.ink, RED_DEPTH) else Palette.ink
     val grad = if (red(suit)) IconGrad.PINK else IconGrad.INK
     val letters = LocalPartyType.current.displayM.copy(fontSize = if (big) 28.sp else 17.sp, color = ink)
     Box(
@@ -62,6 +64,8 @@ fun PlayCard(rank: String, suit: Int, big: Boolean = false) {
         )
     }
 }
+
+private const val RED_DEPTH = 0.35f
 
 /** A card not yet turned up. */
 @Composable

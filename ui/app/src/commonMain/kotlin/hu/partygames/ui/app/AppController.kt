@@ -215,6 +215,8 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         language = chosen
         drafts.indices.filter { drafts[it].name.isBlank() }
             .forEach { drafts[it] = drafts[it].copy(language = chosen) }
+        online.seats.indices.filter { online.seats[it].name.isBlank() }
+            .forEach { online.seats[it] = online.seats[it].copy(language = chosen) }
     }
 
     fun choose(chosen: GameEntry<*, *, *>) {

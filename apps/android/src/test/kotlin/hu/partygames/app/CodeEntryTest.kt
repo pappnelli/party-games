@@ -1,12 +1,12 @@
 package hu.partygames.app
 
 import androidx.compose.ui.semantics.SemanticsActions
-import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.text.TextLayoutResult
 import hu.partygames.core.model.Language
 import hu.partygames.ui.app.AppController
 import hu.partygames.ui.app.PartyApp
