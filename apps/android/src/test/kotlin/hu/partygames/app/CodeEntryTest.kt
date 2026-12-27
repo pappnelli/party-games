@@ -27,6 +27,24 @@ class CodeEntryTest {
     val compose = createComposeRule()
 
     @Test
+    fun backFromJoiningReturnsToTheChoice() {
+        val controller = AppController(Language.HU) { emptyList() }
+        controller.goTo(Screen.ONLINE)
+        compose.mainClock.autoAdvance = false
+        compose.setContent { PartyApp(controller, StillPlatform) }
+        compose.mainClock.advanceTimeBy(1_000)
+        compose.onNodeWithText("Csatlakozom").performClick()
+        compose.mainClock.advanceTimeBy(1_000)
+
+        compose.runOnUiThread { controller.back() }
+        compose.waitForIdle()
+        compose.mainClock.advanceTimeBy(1_000)
+
+        assertEquals(Screen.ONLINE, controller.screen)
+        compose.onNodeWithText("Szobát nyitok").assertExists()
+    }
+
+    @Test
     fun typedLettersReachTheCode() {
         val controller = AppController(Language.HU) { emptyList() }
         controller.goTo(Screen.ONLINE)

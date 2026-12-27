@@ -250,8 +250,11 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     private val elsewhere: Screen
         get() = if (screen == Screen.AWARDS && beforeAwards == Screen.RESULTS) Screen.RESULTS else Screen.HOME
 
+    /** A page within the screen, such as joining a room: back steps out of it first. */
+    var pageBack: (() -> Unit)? = null
+
     /** Returns false when there is nowhere to go back to, so the platform can close the app. */
-    fun back(): Boolean = (side == null && leave.toggle()) || previous()
+    fun back(): Boolean = (side == null && leave.toggle()) || pageBack?.also { it() } != null || previous()
 
     private fun previous(): Boolean {
         val target = when {

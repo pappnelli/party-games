@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -102,6 +103,12 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
             picked = null
             online.code = ""
         }
+    }
+    // The phone's own back button does what the link on the page does; a big screen has no page behind it.
+    val inside = (joining || hosting) && !online.screenOnly
+    DisposableEffect(inside) {
+        controller.pageBack = if (inside) ::back else null
+        onDispose { controller.pageBack = null }
     }
     val subtitle = when {
         joining -> t("csatlakozás", "join")
