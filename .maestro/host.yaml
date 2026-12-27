@@ -41,7 +41,10 @@ appId: hu.partygames.app
 - hideKeyboard
 - scrollUntilVisible:
     element: "New room"
-- tapOn: "New room"
+# The page is headed "new room" too; the button is the second.
+- tapOn:
+    text: "New room"
+    index: 1
 # Unpacking the browser client and starting the server takes a moment on the first run.
 - extendedWaitUntil:
     visible: "Room: [A-Z0-9]{4}"
