@@ -19,6 +19,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -103,24 +104,33 @@ internal fun CodeBoxes(value: String, length: Int, label: String, onChange: (Str
         singleLine = true,
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters),
         modifier = Modifier.fillMaxWidth().semantics { contentDescription = label },
-        decorationBox = {
-            Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
-                for (index in 0 until length) {
-                    val edge = if (index == value.length) Palette.teal else Palette.fieldLine
-                    Box(
-                        Modifier.weight(1f).height(72.dp).background(Palette.fieldFill, Radii.field)
-                            .border(2.dp, edge, Radii.field),
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        FixedLetters {
-                            val letter = value.getOrNull(index)?.toString().orEmpty()
-                            Text(letter, style = LocalPartyType.current.displayM, color = Palette.tx)
-                        }
-                    }
-                }
+        decorationBox = { field ->
+            Box {
+                // The field itself has to be laid out, or typed letters never reach it; the boxes show them.
+                Box(Modifier.matchParentSize().alpha(0f)) { field() }
+                LetterBoxes(value, length)
             }
         },
     )
+}
+
+@Composable
+private fun LetterBoxes(value: String, length: Int) {
+    Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
+        for (index in 0 until length) {
+            val edge = if (index == value.length) Palette.teal else Palette.fieldLine
+            Box(
+                Modifier.weight(1f).height(72.dp).background(Palette.fieldFill, Radii.field)
+                    .border(2.dp, edge, Radii.field),
+                contentAlignment = Alignment.Center,
+            ) {
+                FixedLetters {
+                    val letter = value.getOrNull(index)?.toString().orEmpty()
+                    Text(letter, style = LocalPartyType.current.displayM, color = Palette.tx)
+                }
+            }
+        }
+    }
 }
 
 /** Scanning this with any phone camera opens the room in the browser. */
