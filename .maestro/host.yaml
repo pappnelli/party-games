@@ -7,18 +7,25 @@ appId: hu.partygames.app
     visible: "Party Games"
     timeout: 60000
 - tapOn: "EN"
+# The first launch: the language, then light and motion.
+- tapOn: "Next"
+- tapOn: "Next"
 - scrollUntilVisible:
     element: ".*Several phones"
 - tapOn: ".*Several phones"
+- tapOn: "Open a room"
 - scrollUntilVisible:
-    element: "Host on this phone \\(no internet\\)"
-- tapOn: "Host on this phone \\(no internet\\)"
+    element: "Host on this phone"
+- tapOn: "Host on this phone"
 - extendedWaitUntil:
     visible: "Your phone is the server.*"
     timeout: 30000
 - scrollUntilVisible:
-    element: "\\+ Add player"
-- tapOn: "\\+ Add player"
+    element: "Add player"
+- tapOn: "Add player"
+# The link below the new field: with it on the screen, both fields are.
+- scrollUntilVisible:
+    element: "Add player"
 - scrollUntilVisible:
     element: "New room"
 # The second field first: a filled field may no longer be found by its label.

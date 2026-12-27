@@ -7,13 +7,16 @@ appId: hu.partygames.app
     visible: "Party Games"
     timeout: 60000
 - tapOn: "EN"
+# The first launch: the language, then light and motion.
+- tapOn: "Next"
+- tapOn: "Next"
 - scrollUntilVisible:
     element: "Never Have I Ever"
 - tapOn: "Never Have I Ever"
-- tapOn: "Name 1"
+- tapOn: "Name 1.*"
 - inputText: "Anna"
 - hideKeyboard
-- tapOn: "Name 2"
+- tapOn: "Name 2.*"
 - inputText: "Bela"
 - hideKeyboard
 - tapOn: "Next"

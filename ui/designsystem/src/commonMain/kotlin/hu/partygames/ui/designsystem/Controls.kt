@@ -165,7 +165,6 @@ fun Field(
         else -> Palette.fieldLine
     }
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Spacing.small)) {
-        label?.let { Text(it.uppercase(), style = type.label, color = Palette.tx2) }
         BasicTextField(
             value,
             onChange,
@@ -176,17 +175,21 @@ fun Field(
             keyboardActions = actions,
             textStyle = type.bodyM.copy(color = if (enabled) Palette.tx else Palette.tx3),
             cursorBrush = SolidColor(Palette.teal),
+            // The label belongs to the field: tapping it starts typing, and a screen reader reads it with it.
             decorationBox = { inner ->
-                Box(
-                    Modifier.then(if (focused) Modifier.glow(Palette.teal, shape, Glow.HINT) else Modifier)
-                        .background(Palette.fieldFill, shape)
-                        .border(if (focused || error) 2.dp else 1.5.dp, frame, shape)
-                        .heightIn(min = if (singleLine) Heights.field else 110.dp)
-                        .padding(horizontal = Spacing.large, vertical = Spacing.medium),
-                    contentAlignment = if (singleLine) Alignment.CenterStart else Alignment.TopStart,
-                ) {
-                    if (value.isEmpty()) placeholder?.let { Text(it, style = type.bodyM, color = Palette.tx3) }
-                    inner()
+                Column(verticalArrangement = Arrangement.spacedBy(Spacing.small)) {
+                    label?.let { Text(it.uppercase(), style = type.label, color = Palette.tx2) }
+                    Box(
+                        Modifier.then(if (focused) Modifier.glow(Palette.teal, shape, Glow.HINT) else Modifier)
+                            .background(Palette.fieldFill, shape)
+                            .border(if (focused || error) 2.dp else 1.5.dp, frame, shape)
+                            .heightIn(min = if (singleLine) Heights.field else 110.dp)
+                            .padding(horizontal = Spacing.large, vertical = Spacing.medium),
+                        contentAlignment = if (singleLine) Alignment.CenterStart else Alignment.TopStart,
+                    ) {
+                        if (value.isEmpty()) placeholder?.let { Text(it, style = type.bodyM, color = Palette.tx3) }
+                        inner()
+                    }
                 }
             },
         )

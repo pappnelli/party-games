@@ -9,6 +9,8 @@ adb install -r "$apk"
 # Only there: somebody's own device keeps its settings.
 if [ -n "${CI:-}" ]; then
   adb shell settings put global hide_error_dialogs 1
+  # Without a graphics card the endless lights of the app can stall it. With animations off it draws still.
+  adb shell settings put global animator_duration_scale 0
 fi
 
 # One line for GitHub, which shows it on the run's page.
