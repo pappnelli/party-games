@@ -29,6 +29,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
 
 private const val SHEEN_MILLIS = 3600
 
@@ -197,7 +198,7 @@ fun TextLink(
             }
             Text(
                 text.uppercase(),
-                style = LocalPartyType.current.label,
+                style = LocalPartyType.current.label.copy(letterSpacing = 0.06f.em),
                 color = shown,
                 textDecoration = TextDecoration.Underline,
             )

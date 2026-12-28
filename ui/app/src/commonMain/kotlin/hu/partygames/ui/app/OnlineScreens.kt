@@ -118,7 +118,12 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
 
     PartyScreen(
         title = "Online",
-        heading = Heading(subtitle = subtitle, tag = "online"),
+        heading = Heading(
+            subtitle = subtitle,
+            tag = "online",
+            onBack = if (online.screenOnly) null else ::back,
+            backLabel = strings(language).back,
+        ),
         bottomBar = {
             when {
                 joining && !online.screenOnly -> BigButton(
@@ -143,7 +148,6 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
                     online.watch()
                 }, icon = "television", enabled = coded)
             }
-            if (!online.screenOnly) TextLink(strings(language).back, ::back, icon = "caret-left")
         },
     ) {
         Trouble(state, language)

@@ -81,17 +81,17 @@ internal fun <A : Any, V : GameView> GameFrame(
     }
     PartyScreen(
         title = title,
-        heading = heading.copy(onBack = { leave.asked = true }, backLabel = play.t("Játék vége", "End game")),
+        heading = heading.copy(
+            onBack = { leave.asked = true },
+            backLabel = play.t("Játék vége", "End game"),
+            backIcon = "x-circle",
+        ),
         bottomBar = {
             actions()
-            // The second link moves under the first when both do not fit on a line.
             FlowRow(
                 Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(Spacing.block, Alignment.CenterHorizontally),
-            ) {
-                aside()
-                TextLink(play.t("Játék vége", "End game"), { leave.asked = true }, icon = "x-circle")
-            }
+            ) { aside() }
         },
     ) {
         val wide = LocalShelf.current.columns > 1

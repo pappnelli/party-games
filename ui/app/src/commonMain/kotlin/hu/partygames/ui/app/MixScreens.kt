@@ -63,7 +63,6 @@ internal fun MixScreen(controller: AppController) {
         bottomBar = {
             BigButton(strings(language).start, icon = "martini", onClick = { controller.playNextInMix() })
             PartySecondaryButton(t("Keverd újra", "Shuffle again"), { controller.offerMix() }, icon = "shuffle")
-            TextLink(strings(language).back, { controller.back() }, icon = "caret-left")
         },
     ) {
         Marquee(t("Sorsolt sorrend", "Drawn by lot"))

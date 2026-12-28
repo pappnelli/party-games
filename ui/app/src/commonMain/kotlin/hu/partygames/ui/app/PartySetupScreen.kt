@@ -75,7 +75,6 @@ internal fun PartySetupScreen(controller: AppController) {
                 }
             }
             BigButton(s.next, onClick = { controller.goTo(Screen.GAME_SETUP) }, enabled = controller.enoughPlayers)
-            TextLink(s.back, onClick = { controller.back() }, icon = "caret-left")
         },
     ) {
         var fingers by remember { mutableStateOf(false) }

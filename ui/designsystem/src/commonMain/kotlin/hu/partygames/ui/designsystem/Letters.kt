@@ -18,9 +18,19 @@ import androidx.compose.ui.unit.isSpecified
 private const val SMALLEST = 0.5f
 private const val SHRINK = 0.9f
 
-/** Text that gets smaller rather than breaking a long word in the middle, as large system letters would. */
+/**
+ * Text that gets smaller rather than breaking a long word in the middle, as large system letters would.
+ *
+ * @param lines it also gets smaller to stay within this many.
+ */
 @Composable
-fun WholeWords(text: String, style: TextStyle, modifier: Modifier = Modifier, align: TextAlign = TextAlign.Center) {
+fun WholeWords(
+    text: String,
+    style: TextStyle,
+    modifier: Modifier = Modifier,
+    align: TextAlign = TextAlign.Center,
+    lines: Int = Int.MAX_VALUE,
+) {
     var scale by remember(text, style) { mutableStateOf(1f) }
     Text(
         text,
@@ -30,7 +40,7 @@ fun WholeWords(text: String, style: TextStyle, modifier: Modifier = Modifier, al
             lineHeight = if (style.lineHeight.isSpecified) style.lineHeight * scale else style.lineHeight,
         ),
         textAlign = align,
-        onTextLayout = { if (scale > SMALLEST && it.breaksWord(text)) scale *= SHRINK },
+        onTextLayout = { if (scale > SMALLEST && (it.lineCount > lines || it.breaksWord(text))) scale *= SHRINK },
     )
 }
 

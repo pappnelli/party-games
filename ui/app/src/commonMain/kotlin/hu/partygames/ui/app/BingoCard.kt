@@ -66,7 +66,7 @@ internal fun BingoCard(task: Task.Bingo, key: Any, language: Language, send: (Li
         }
     }
     task.cells.chunked(SIDE).forEachIndexed { row, cells ->
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Spacing.tiny)) {
             cells.forEachIndexed { column, cell ->
                 val index = row * SIDE + column
                 val free = cell.signedBy == null && cell.asked == null
@@ -107,7 +107,7 @@ private fun BingoSquare(
     val tap = if (onClick == null) Modifier else Modifier.clickable(role = Role.Button, onClick = onClick)
     Box(
         modifier.height(104.dp).background(fill, Radii.field).border(1.5.dp, edge, Radii.field)
-            .then(tap).padding(4.dp),
+            .then(tap).padding(2.dp),
         contentAlignment = Alignment.Center,
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {

@@ -70,7 +70,6 @@ internal fun GameSetupScreen(controller: AppController) {
                     controller.startGame()
                 }
             })
-            TextLink(s.back, onClick = { controller.back() }, icon = "caret-left")
         },
     ) {
         val about = @Composable {
@@ -84,10 +83,9 @@ internal fun GameSetupScreen(controller: AppController) {
         TwoColumns(
             first = { about() },
             second = {
-                SectionTitle(s.houseRules)
-                RuleSets(controller, game.id, game.id)
                 // Generated from the game's rule schema: new rules show up without new screens.
                 game.definition.rules.settings.forEach { setting -> RuleEditor(controller, setting) }
+                RuleSets(controller, game.id, game.id)
                 TextLink(s.defaults, { controller.houseRules.reset(game.id) }, icon = "arrow-counter-clockwise")
             },
         )

@@ -58,20 +58,12 @@ internal fun HomeScreen(controller: AppController) {
     // A wide browser has the name in its sidebar, so the page can ask the question in its place.
     val wide = shelf.columns > 1
     var typed by remember { mutableStateOf("") }
-    PartyScreen(if (wide) s.whatShallWePlay else s.appName.replace(' ', '\n'), heading = heading) {
+    PartyScreen(if (wide) s.whatShallWePlay else s.appName, heading = heading) {
         if (wide) {
             SearchField(typed, { typed = it }, controller)
             KeyHelp(controller)
         }
         EveningButtons(controller)
-        PartySecondaryButton(
-            t("Saját paklik és megosztás", "Own decks and sharing"),
-            onClick = {
-                controller.library.editing = null
-                controller.goTo(Screen.DECKS)
-            },
-            icon = "pencil-simple",
-        )
         val bad = controller.badCards.texts.size
         if (bad > 0) {
             var listed by remember { mutableStateOf(false) }
@@ -103,13 +95,11 @@ internal fun HomeScreen(controller: AppController) {
 @Composable
 private fun HomeCorner(controller: AppController) {
     val label = LocalizedText("Beállítások", "Settings")[controller.language]
-    Column(horizontalAlignment = Alignment.End, verticalArrangement = Arrangement.spacedBy(Spacing.small)) {
-        RoundIconButton("gear", label, onClick = { controller.goTo(Screen.SETTINGS) })
-        ChipRow {
-            Language.entries.forEach { option ->
-                Chip(option.name, { controller.chooseLanguage(option) }, selected = controller.language == option)
-            }
+    Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small), verticalAlignment = Alignment.CenterVertically) {
+        Language.entries.forEach { option ->
+            Chip(option.name, { controller.chooseLanguage(option) }, selected = controller.language == option)
         }
+        RoundIconButton("gear", label, onClick = { controller.goTo(Screen.SETTINGS) })
     }
 }
 
@@ -174,6 +164,10 @@ internal fun EveningButtons(controller: AppController) {
         Chip(t("Buli-mix", "Party mix"), { needNames = !controller.offerMix() }, icon = "dice-five")
         Chip(t("Díjak", "Awards"), { controller.goTo(Screen.AWARDS) }, accent = Accents.gold, icon = "trophy")
         Chip(t("Szabálykártyák", "Rule cards"), { controller.goTo(Screen.CHAOS) }, icon = "spiral")
+        Chip(t("Saját paklik", "Own decks"), icon = "pencil-simple", onClick = {
+            controller.library.editing = null
+            controller.goTo(Screen.DECKS)
+        })
     }
     if (needNames) {
         Notice(

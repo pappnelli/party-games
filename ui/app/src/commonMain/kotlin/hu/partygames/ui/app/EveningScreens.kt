@@ -50,7 +50,6 @@ internal fun ChaosScreen(controller: AppController) {
                 HudPart(if (chaos.on) t("be", "on") else t("ki", "off"), Palette.teal),
             ),
         ),
-        bottomBar = { TextLink(strings(language).back, { controller.back() }, icon = "caret-left") },
     ) {
         BodyText(
             t(

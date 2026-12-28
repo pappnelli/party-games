@@ -72,7 +72,6 @@ internal fun OwnDecksScreen(controller: AppController) {
                     icon = "link",
                 )
             }
-            TextLink(strings(language).back, { controller.back() }, icon = "caret-left")
         },
     ) {
         if (empty) {

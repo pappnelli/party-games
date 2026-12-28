@@ -119,6 +119,7 @@ data class Heading(
     val code: String? = null,
     val onBack: (() -> Unit)? = null,
     val backLabel: String? = null,
+    val backIcon: String = "caret-left",
     /** The thin status line under the title: a few short facts about this screen. */
     val hud: List<HudPart> = emptyList(),
     /** What stands at the right of the title, in place of the chip. */
@@ -190,9 +191,10 @@ private fun Header(title: String, heading: Heading) {
     ) {
         // With large letters the chips would squeeze the title to a letter a line: they go under it.
         val below = LocalDensity.current.fontScale > CROWDED
-        heading.onBack?.let { BackButton(it, heading.backLabel) }
+        heading.onBack?.let { BackButton(it, heading.backLabel, heading.backIcon) }
         Column(Modifier.weight(1f)) {
-            WholeWords(title, type.displayM.copy(brush = Gradients.title), align = TextAlign.Start)
+            val oneLine = 1.takeUnless { below } ?: Int.MAX_VALUE
+            WholeWords(title, type.displayM.copy(brush = Gradients.title), align = TextAlign.Start, lines = oneLine)
             heading.subtitle?.let { Text(it, style = type.subtitle, color = Palette.blush) }
             if (below) {
                 heading.code?.let { CodeChip(it) }
@@ -226,7 +228,7 @@ private fun HudLine(parts: List<HudPart>) {
 }
 
 @Composable
-private fun BackButton(onBack: () -> Unit, label: String?) {
+private fun BackButton(onBack: () -> Unit, label: String?, icon: String) {
     val shape = RoundedCornerShape(16.dp)
     val source = remember { MutableInteractionSource() }
     Box(
@@ -236,7 +238,7 @@ private fun BackButton(onBack: () -> Unit, label: String?) {
             .clickable(source, indication = FocusRing, role = Role.Button, onClick = onBack),
         contentAlignment = Alignment.Center,
     ) {
-        PartyIcon("caret-left", grad = IconGrad.TEAL, size = 22.dp, description = label)
+        PartyIcon(icon, grad = IconGrad.TEAL, size = 22.dp, description = label)
     }
 }
 

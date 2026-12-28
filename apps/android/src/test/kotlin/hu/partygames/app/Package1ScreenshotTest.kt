@@ -1,6 +1,7 @@
 package hu.partygames.app
 
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ApplicationProvider
@@ -109,7 +110,7 @@ class Package1ScreenshotTest {
         compose.onNodeWithText("Igen, mind elmúltunk 18").performClick()
         compose.waitForIdle()
         captureScreenRoboImage("build/screenshots/p1/handover.png")
-        compose.onNodeWithText("JÁTÉK VÉGE").performClick()
+        compose.onNodeWithContentDescription("Játék vége").performClick()
         compose.waitForIdle()
         captureScreenRoboImage("build/screenshots/p1/dialog-exit.png")
     }

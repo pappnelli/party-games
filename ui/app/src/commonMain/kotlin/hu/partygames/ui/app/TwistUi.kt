@@ -2,6 +2,7 @@ package hu.partygames.ui.app
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -11,6 +12,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
@@ -68,10 +70,9 @@ internal fun TwistPicker(controller: AppController, game: String) {
     var open by remember(game) { mutableStateOf(false) }
 
     SectionCard(onClick = { open = !open }) {
-        Named("mask-happy", IconGrad.VIOLET, t("Csavarok", "Twists"), LocalPartyType.current.titleM)
-        if (chosen.isEmpty()) {
-            val basic = t("Alapszabály. Koppints, ha kérsz egy kis extrát!", "Basic rules. Tap to add something extra!")
-            Text(basic, color = Palette.tx2)
+        Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
+            Named("mask-happy", IconGrad.VIOLET, t("Csavarok", "Twists"), LocalPartyType.current.titleM)
+            if (chosen.isEmpty()) Text(t("Kérsz extrát?", "Add extras?"), color = Palette.tx2)
         }
         chosen.forEach { Named(it.kind.icon, gradOf(it.kind.accent), it.name[language]) }
     }
