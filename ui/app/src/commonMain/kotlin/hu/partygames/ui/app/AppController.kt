@@ -67,12 +67,12 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     private fun cards(name: String, packs: List<OwnPack>) = builtIn.getOrPut(name) { deck(name) }.withOwn(name, packs)
 
     /** The entry to start: its decks leave out what this phone has shown lately. */
-    private fun unseen(id: String): GameEntry<*, *, *> {
+    private fun unseen(id: String, party: PartyProfile): GameEntry<*, *, *> {
         // The spy guesses from the list of every place, so that deck stays whole.
         if (id == "spy") return games.first { it.id == id }
         val packs = library.packs.toList()
         val seen = badCards.seen.toList()
-        return gameCatalog { name -> cards(name, packs).fresh(seen, profile) }.first { it.id == id }
+        return gameCatalog { name -> cards(name, packs).fresh(seen, party) }.first { it.id == id }
     }
 
     /** Who opens: the winner of the last game, or else the next one round the table. */
@@ -312,7 +312,11 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         val rules = houseRules.numbersOf(game.id) + if (evening.mixing) shortest(game) else emptyMap()
         // The entry chosen earlier may hold the decks of before the last edit.
         game = games.first { it.id == game.id }
-        val started = unseen(game.id).start(seated(), profile, rules, houseRules.textsOf(game.id), Random.nextLong())
+        val party = profile.heated(rules)
+        val started = unseen(
+            game.id,
+            party,
+        ).start(seated(), party, rules, houseRules.textsOf(game.id), Random.nextLong())
         if (started.finished) {
             noCards = true
             screen = Screen.GAME_SETUP
@@ -346,7 +350,8 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         if (players.size !in entry.minPlayers..entry.maxPlayers) return
         val rules = houseRules.numbersOf(id) + shortest(entry)
         sideId = id
-        side = unseen(id).start(players, profile, rules, houseRules.textsOf(id), Random.nextLong())
+        val party = profile.heated(rules)
+        side = unseen(id, party).start(players, party, rules, houseRules.textsOf(id), Random.nextLong())
             .takeUnless { it.finished }
     }
 

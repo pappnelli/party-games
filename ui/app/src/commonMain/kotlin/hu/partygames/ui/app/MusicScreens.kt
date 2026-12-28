@@ -14,6 +14,8 @@ import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.Chip
+import hu.partygames.ui.designsystem.ChipRow
 import hu.partygames.ui.designsystem.Rebus
 import hu.partygames.ui.designsystem.SectionTitle
 import hu.partygames.ui.designsystem.TextLink
@@ -40,12 +42,14 @@ internal fun SongScreen(play: Play<FiveAction, FiveState>) {
                     accent = Accents.orange,
                     icon = "microphone-stage",
                 )
+            } else if (view.race) {
+                TextLink(play.t("Senki", "Nobody"), { play.send(FiveAction.Win(null)) }, icon = "x-circle")
             } else {
                 JudgeButtons(play, play.t("Elénekelte", "Sang it"), play.t("Nem ment", "Failed"))
             }
         },
     ) {
-        BigName(play.t("most te jössz", "your turn"), view.current.name)
+        if (!view.race) BigName(play.t("most te jössz", "your turn"), view.current.name)
         if (ready) {
             BodyText(
                 play.t(
@@ -61,6 +65,22 @@ internal fun SongScreen(play: Play<FiveAction, FiveState>) {
                 word.text[it]
             }
             TimeOrUp(play)
+            if (view.race) Winners(play)
+        }
+    }
+}
+
+/** In a race the first one singing is tapped, even before the time is up. */
+@Composable
+private fun Winners(play: Play<FiveAction, FiveState>) {
+    val platform = LocalPlatform.current
+    BodyText(play.t("Ki énekelt először?", "Who sang first?"), Modifier.fillMaxWidth(), TextAlign.Center)
+    ChipRow {
+        play.view.players.forEach { player ->
+            Chip(player.name, {
+                platform.cue(Cue.SUCCESS)
+                play.send(FiveAction.Win(player.id))
+            })
         }
     }
 }

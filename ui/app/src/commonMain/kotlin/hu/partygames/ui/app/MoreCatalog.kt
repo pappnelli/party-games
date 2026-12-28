@@ -57,11 +57,27 @@ internal fun writingGames(deck: (String) -> List<Card>) = listOf(
 
 internal fun musicGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
-        FiveSeconds(deck("song-association"), id = "song-association", defaultSeconds = 10),
+        FiveSeconds(
+            deck("song-association"),
+            id = "song-association",
+            defaultSeconds = 20,
+            times = listOf(10, 20, 30, 45),
+            canRace = true,
+        ),
         GameFamily.MUSIC,
         text("Dalra fel!", "Song Association"),
         text("Egy szó, és már énekelni is kell!", "One word, and you have to sing!"),
-        mapOf(FiveSecondsRules.SECONDS to Seconds, FiveSecondsRules.ROUNDS to TurnsEach),
+        mapOf(
+            FiveSecondsRules.MODE to RuleText(
+                text("Játékmód", "Mode"),
+                mapOf(
+                    FiveSecondsRules.TURNS to text("Sorban", "Taking turns"),
+                    FiveSecondsRules.RACE to text("Verseny", "Race"),
+                ),
+            ),
+            FiveSecondsRules.SECONDS to Seconds,
+            FiveSecondsRules.ROUNDS to TurnsEach,
+        ),
     ) { SongScreen(it) },
     GameEntry(
         Riddle("hum", deck("hum"), true, HumTags),

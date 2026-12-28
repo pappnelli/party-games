@@ -189,6 +189,15 @@ private fun performanceGames(deck: (String) -> List<Card>) = listOf(
         text("Egy kulcsszóból találjátok el a célt a skálán!", "Hit the target on the scale from one clue!"),
         mapOf(
             FrequencyRules.ROUNDS to Rounds,
+            FrequencyRules.HEAT to RuleText(
+                text("Szint", "Level"),
+                mapOf(
+                    FrequencyRules.AS_PARTY to text("A társaság szerint", "As the party is set"),
+                    FrequencyRules.LIGHT to text("Könnyed", "Light"),
+                    FrequencyRules.PERSONAL to text("Személyes", "Personal"),
+                    FrequencyRules.SPICY to text("Pikáns", "Spicy"),
+                ),
+            ),
             FrequencyRules.ZONES to RuleText(
                 text("Pontozási zónák", "Scoring zones"),
                 mapOf(0 to text("szűk", "narrow"), 1 to text("normál", "normal"), 2 to text("tág", "wide")),

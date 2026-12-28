@@ -10,10 +10,13 @@ import hu.partygames.core.model.PlayerId
 import kotlin.math.abs
 import kotlin.math.max
 
-private const val COLUMNS = 12
-private const val ROWS = 8
-private const val NEAR = 2
-private const val FAR = 5
+private const val COLUMNS = 18
+private const val ROWS = 12
+
+/** Three points on the target or beside it, one less per ring further out. */
+private const val TOP = 3
+private const val NEAR = 3
+private const val FAR = 8
 
 /** In every second round the clue has to be one of these; each reads after "say …" and "only …". */
 private val Categories = listOf(
@@ -80,7 +83,7 @@ class Shades : TableGame<ShadeData>() {
             return state.copy(data = state.data.copy(clue = clue), step = "mark").becomes()
         }
         val marks = state.inputs.mapValues { it.value.choice(COLUMNS * ROWS)!! }
-        val points = marks.mapValues { (_, cell) -> max(0, NEAR + 1 - distance(cell, state.data.target)) }
+        val points = marks.mapValues { (_, cell) -> (NEAR + 1 - distance(cell, state.data.target)).coerceIn(0, TOP) }
         val scorers = points.filterValues { it > 0 }
         val lost = marks.filterValues { distance(it, state.data.target) >= FAR }.keys
         return state.copy(data = state.data.copy(marks = marks), step = "reveal")
@@ -116,7 +119,7 @@ class Shades : TableGame<ShadeData>() {
 
             "mark" -> view.copy(
                 title = clue(state),
-                info = text("Melyik színre gondolt?", "Which colour is it?"),
+                info = text("Melyik szín? Koppints, alul nagyítva látod.", "Which one? Tap to see it enlarged below."),
                 task = Task.Colour(grid(state, null)),
             )
 

@@ -16,6 +16,12 @@ class FreshTest {
     }
 
     @Test
+    fun theRecentlySeenHalfStaysOut() {
+        val left = cards.fresh(seen(1, 2, 3, 4, 5, 6), PartyProfile(), keep = 40)
+        assertEquals(listOf("c1", "c2", "c3"), left.map { it.id })
+    }
+
+    @Test
     fun theOldestComeBackFirstWhenTheNewRunOut() {
         val left = cards.fresh(seen(5, 2, 3, 4, 1), PartyProfile(), keep = 3)
         assertEquals(listOf("c2", "c5", "c6"), left.map { it.id })

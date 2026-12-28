@@ -21,6 +21,13 @@ import kotlin.math.abs
 object FrequencyRules {
     const val ROUNDS = "rounds"
     const val ZONES = "zones"
+
+    /** How daring the scales are: as the party is set, or one level picked for this game. */
+    const val HEAT = "heat"
+    const val AS_PARTY = 0
+    const val LIGHT = 1
+    const val PERSONAL = 2
+    const val SPICY = 3
 }
 
 enum class FrequencyPhase { PASS, SECRET, GUESS, REVEAL }
@@ -69,11 +76,21 @@ class Frequency(private val cards: List<Card>) :
         listOf(
             RuleSetting.Choice(FrequencyRules.ROUNDS, listOf(5, 8, 12), default = 8),
             RuleSetting.Choice(FrequencyRules.ZONES, listOf(0, 1, 2), default = 1),
+            RuleSetting.Choice(
+                FrequencyRules.HEAT,
+                listOf(
+                    FrequencyRules.AS_PARTY,
+                    FrequencyRules.LIGHT,
+                    FrequencyRules.PERSONAL,
+                    FrequencyRules.SPICY,
+                ),
+                default = FrequencyRules.AS_PARTY,
+            ),
         ),
     )
 
     override fun setup(context: SetupContext): FrequencyState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val deck = picked(context).shuffled(context.random)
         return FrequencyState(
             players = context.players,
             deck = deck,
@@ -82,6 +99,19 @@ class Frequency(private val cards: List<Card>) :
             zones = ZONE_SIZES[context.rules.number(FrequencyRules.ZONES)],
             finished = deck.isEmpty(),
         )
+    }
+
+    private fun picked(context: SetupContext): List<Card> {
+        val fitting = cards.fitting(context.profile)
+        val heat = context.rules.number(FrequencyRules.HEAT)
+        return fitting.filter {
+            when (heat) {
+                FrequencyRules.LIGHT -> it.spice == 0
+                FrequencyRules.PERSONAL -> it.spice == 1
+                FrequencyRules.SPICY -> it.spice >= 2
+                else -> true
+            }
+        }.ifEmpty { fitting }
     }
 
     override fun reduce(

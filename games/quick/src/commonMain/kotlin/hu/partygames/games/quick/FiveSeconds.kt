@@ -20,6 +20,9 @@ import hu.partygames.core.model.PlayerId
 object FiveSecondsRules {
     const val ROUNDS = "rounds"
     const val SECONDS = "seconds"
+    const val MODE = "mode"
+    const val TURNS = 0
+    const val RACE = 1
 }
 
 enum class FivePhase { READY, RUNNING, JUDGE }
@@ -33,6 +36,8 @@ data class FiveState(
     val phase: FivePhase = FivePhase.READY,
     override val scores: Map<PlayerId, Int> = emptyMap(),
     override val finished: Boolean = false,
+    /** Everybody at once: whoever is first gets the point. */
+    val race: Boolean = false,
 ) : GameView {
     val current: Player get() = players[turn % players.size]
     val prompt: Card? get() = deck.firstOrNull()
@@ -42,6 +47,9 @@ sealed interface FiveAction {
     data object Start : FiveAction
     data object TimeUp : FiveAction
     data class Judge(val success: Boolean) : FiveAction
+
+    /** Ends a race; nobody may have made it. */
+    data class Win(val player: PlayerId?) : FiveAction
     data object End : FiveAction
 }
 
@@ -50,6 +58,8 @@ class FiveSeconds(
     private val cards: List<Card>,
     private val id: String = "five-seconds",
     private val defaultSeconds: Int = 5,
+    private val times: List<Int> = listOf(5, 7, 10, 15),
+    private val canRace: Boolean = false,
 ) : GameDefinition<FiveState, FiveAction, FiveState>,
     Redraws<FiveState> {
     override fun redraw(state: FiveState, context: ReduceContext) =
@@ -58,8 +68,13 @@ class FiveSeconds(
     override val meta = GameMeta(id = id, minPlayers = 2, maxPlayers = 20)
 
     override val rules = RuleSchema(
-        listOf(
-            RuleSetting.Choice(FiveSecondsRules.SECONDS, listOf(5, 7, 10, 15), default = defaultSeconds),
+        listOfNotNull(
+            RuleSetting.Choice(
+                FiveSecondsRules.MODE,
+                listOf(FiveSecondsRules.TURNS, FiveSecondsRules.RACE),
+                default = FiveSecondsRules.TURNS,
+            ).takeIf { canRace },
+            RuleSetting.Choice(FiveSecondsRules.SECONDS, times, default = defaultSeconds),
             RuleSetting.Choice(FiveSecondsRules.ROUNDS, listOf(1, 3, 5), default = 3),
         ),
     )
@@ -72,6 +87,7 @@ class FiveSeconds(
             totalTurns = context.players.size * context.rules.number(FiveSecondsRules.ROUNDS),
             seconds = context.rules.number(FiveSecondsRules.SECONDS),
             finished = deck.isEmpty(),
+            race = canRace && context.rules.number(FiveSecondsRules.MODE) == FiveSecondsRules.RACE,
         )
     }
 
@@ -86,22 +102,34 @@ class FiveSeconds(
             action == FiveAction.TimeUp && state.phase == FivePhase.RUNNING ->
                 Transition(state.copy(phase = FivePhase.JUDGE))
 
-            action is FiveAction.Judge && state.phase != FivePhase.READY -> judge(state, action.success)
+            state.phase == FivePhase.READY -> Transition(state)
 
-            else -> Transition(state)
+            else -> verdict(state, action)
         }
     }
 
-    private fun judge(state: FiveState, success: Boolean): Transition<FiveState> {
-        val next = state.copy(
-            // The deck goes around, so a long game never runs out.
-            deck = state.deck.drop(1) + state.deck.take(1),
-            turn = state.turn + 1,
-            phase = FivePhase.READY,
-            scores = if (success) state.scores.plusPoints(state.current.id, 1) else state.scores,
-            finished = state.turn + 1 >= state.totalTurns,
+    private fun verdict(state: FiveState, action: FiveAction): Transition<FiveState> = when {
+        action is FiveAction.Win && state.race -> Transition(
+            next(state, action.player?.let { state.scores.plusPoints(it, 1) } ?: state.scores),
         )
-        return Transition(next, if (success) emptyList() else penalties(listOf(state.current.id), 2))
+
+        action is FiveAction.Judge && !state.race -> judge(state, action.success)
+
+        else -> Transition(state)
+    }
+
+    private fun next(state: FiveState, scores: Map<PlayerId, Int>) = state.copy(
+        // The deck goes around, so a long game never runs out.
+        deck = state.deck.drop(1) + state.deck.take(1),
+        turn = state.turn + 1,
+        phase = FivePhase.READY,
+        scores = scores,
+        finished = state.turn + 1 >= state.totalTurns,
+    )
+
+    private fun judge(state: FiveState, success: Boolean): Transition<FiveState> {
+        val scores = if (success) state.scores.plusPoints(state.current.id, 1) else state.scores
+        return Transition(next(state, scores), if (success) emptyList() else penalties(listOf(state.current.id), 2))
     }
 
     override fun publicView(state: FiveState) = state

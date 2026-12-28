@@ -1,5 +1,10 @@
 package hu.partygames.games.quick
 
+import hu.partygames.core.engine.ReduceContext
+import hu.partygames.core.engine.RuleSet
+import hu.partygames.core.engine.SetupContext
+import hu.partygames.core.model.PartyProfile
+import kotlin.random.Random
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
@@ -13,6 +18,26 @@ class MoreQuickGamesTest {
         game.send(FastestAction.Tap(ids[1]))
         assertEquals(ids[1], game.view.value.falseStart?.id)
         assertEquals(null, game.view.value.winner)
+    }
+
+    @Test
+    fun inARaceTheFirstSingerScores() {
+        val game = FiveSeconds(cards(20), id = "song-association", canRace = true)
+        val rules = RuleSet(
+            mapOf(
+                FiveSecondsRules.MODE to FiveSecondsRules.RACE,
+                FiveSecondsRules.SECONDS to 20,
+                FiveSecondsRules.ROUNDS to 1,
+            ),
+        )
+        val context = ReduceContext(Random(1), 0)
+        val start = game.setup(SetupContext(players, PartyProfile(), rules, Random(1), 0))
+        val running = game.reduce(start, FiveAction.Start, context).state
+
+        val after = game.reduce(running, FiveAction.Win(players[1].id), context).state
+
+        assertEquals(mapOf(players[1].id to 1), after.scores)
+        assertEquals(1, after.turn)
     }
 
     @Test
