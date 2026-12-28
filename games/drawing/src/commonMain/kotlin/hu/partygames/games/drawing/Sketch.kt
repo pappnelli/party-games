@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.model.Player
@@ -67,7 +69,11 @@ sealed interface SketchAction {
  * word is drawn in front of the camera, without a line limit.
  */
 class Sketch(private val cards: List<Card>, private val teams: Boolean, private val air: Boolean = false) :
-    GameDefinition<SketchState, SketchAction, SketchState> {
+    GameDefinition<SketchState, SketchAction, SketchState>,
+    Redraws<SketchState> {
+    override fun redraw(state: SketchState, context: ReduceContext) =
+        state.copy(deck = state.deck.nextCard()).takeIf { !state.finished && state.phase <= SketchPhase.SECRET }
+
     override val meta = GameMeta(
         id = when {
             air -> "air-draw"

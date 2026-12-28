@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.model.Player
@@ -52,7 +54,15 @@ sealed interface FrequencyAction {
 }
 
 /** One player knows where the target is between two extremes and gives a clue; the team turns the dial. */
-class Frequency(private val cards: List<Card>) : GameDefinition<FrequencyState, FrequencyAction, FrequencyState> {
+class Frequency(private val cards: List<Card>) :
+    GameDefinition<FrequencyState, FrequencyAction, FrequencyState>,
+    Redraws<FrequencyState> {
+    override fun redraw(state: FrequencyState, context: ReduceContext) =
+        state.copy(deck = state.deck.nextCard(), target = context.random.nextInt(101)).takeIf {
+            !state.finished &&
+                state.phase <= FrequencyPhase.SECRET
+        }
+
     override val meta = GameMeta(id = "frequency", minPlayers = 2, maxPlayers = 20)
 
     override val rules = RuleSchema(

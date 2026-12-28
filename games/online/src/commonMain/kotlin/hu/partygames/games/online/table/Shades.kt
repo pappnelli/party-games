@@ -1,5 +1,6 @@
 package hu.partygames.games.online.table
 
+import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -9,10 +10,20 @@ import hu.partygames.core.model.PlayerId
 import kotlin.math.abs
 import kotlin.math.max
 
-private const val COLUMNS = 10
-private const val ROWS = 7
+private const val COLUMNS = 12
+private const val ROWS = 8
 private const val NEAR = 2
-private const val FAR = 4
+private const val FAR = 5
+
+/** In every second round the clue has to be one of these; each reads after "say …" and "only …". */
+private val Categories = listOf(
+    text("egy ételt vagy italt", "a food or a drink"),
+    text("egy állatot vagy növényt", "an animal or a plant"),
+    text("egy helyet", "a place"),
+    text("egy tárgyat", "an object"),
+    text("egy filmet vagy mesehőst", "a film or a cartoon character"),
+    text("egy érzést vagy hangulatot", "a feeling or a mood"),
+)
 
 object ShadeRules {
     const val LABELS = "labels"
@@ -22,6 +33,8 @@ data class ShadeData(
     val labels: Boolean,
     val target: Int = 0,
     val clue: String = "",
+    /** The kind of word the clue has to be, or null for any. */
+    val category: LocalizedText? = null,
     val marks: Map<PlayerId, Int> = emptyMap(),
 )
 
@@ -36,7 +49,12 @@ class Shades : TableGame<ShadeData>() {
         ShadeData(context.rules.flag(ShadeRules.LABELS)) to context.rules.number(TableRules.ROUNDS)
 
     override fun open(state: TableState<ShadeData>, context: ReduceContext) = Opening(
-        state.data.copy(target = context.random.nextInt(COLUMNS * ROWS), clue = "", marks = emptyMap()),
+        state.data.copy(
+            target = context.random.nextInt(COLUMNS * ROWS),
+            clue = "",
+            category = if (state.round % 2 == 0) Categories.random(context.random) else null,
+            marks = emptyMap(),
+        ),
         "clue",
     )
 
@@ -73,19 +91,31 @@ class Shades : TableGame<ShadeData>() {
     private fun grid(state: TableState<ShadeData>, target: Int?, marks: Map<Int, String> = emptyMap()) =
         ColourGrid(COLUMNS, ROWS, state.data.labels, target, marks)
 
+    private fun clue(state: TableState<ShadeData>) = if (state.data.clue == SPOKEN) {
+        text("${state.turn.name} szóban mondta", "${state.turn.name} said it aloud")
+    } else {
+        same(state.data.clue)
+    }
+
+    private fun hint(category: LocalizedText?): LocalizedText {
+        val ask = category?.let { text("Mondj ${it.hu}, ami ilyen színű!", "Name ${it.en} of this colour!") }
+            ?: text("Egy-két szó, színnév nélkül!", "A word or two, no colour names!")
+        return text("${ask.hu} Minden találat neked is pont.", "${ask.en} Every hit scores for you too.")
+    }
+
     override fun render(state: TableState<ShadeData>, viewer: PlayerId?): TableView {
         val giver = state.turn
         val view = table(state)
         return when (state.step) {
             "clue" -> view.copy(
                 title = text("${giver.name} egy színt ír körül", "${giver.name} describes a colour"),
-                info = text("Egy-két szó, színnév nélkül!", "A word or two, no colour names!"),
-                grid = if (viewer == giver.id) grid(state, state.data.target) else null,
-                task = Task.Write(listOf(text("Körülírás", "Clue")), maxLength = 30),
+                info = hint(state.data.category),
+                grid = if (viewer == giver.id) grid(state, state.data.target).copy(single = true) else null,
+                task = Task.Write(listOf(text("Körülírás", "Clue")), maxLength = 30, spoken = true),
             )
 
             "mark" -> view.copy(
-                title = same(state.data.clue),
+                title = clue(state),
                 info = text("Melyik színre gondolt?", "Which colour is it?"),
                 task = Task.Colour(grid(state, null)),
             )
@@ -93,7 +123,7 @@ class Shades : TableGame<ShadeData>() {
             else -> {
                 val marks = state.data.marks.entries.groupBy({ it.value }, { state.name(it.key) })
                 view.copy(
-                    title = same(state.data.clue),
+                    title = clue(state),
                     grid = grid(state, state.data.target, marks.mapValues { it.value.joinToString() }),
                 )
             }

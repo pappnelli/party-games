@@ -16,7 +16,7 @@
 - {id: freq-0015, spice: 0, intimacy: 0, text: {hu: "Türelmes|Türelmetlen", en: "Patient|Impatient"}}
 - {id: freq-0016, spice: 0, intimacy: 0, text: {hu: "Igazi sport|Nem is sport", en: "A real sport|Not even a sport"}}
 - {id: freq-0017, spice: 0, intimacy: 0, text: {hu: "Nyugodt táj|Mozgalmas táj", en: "Calm landscape|Busy landscape"}}
-- {id: freq-0018, spice: 0, intimacy: 0, text: {hu: "Praktikus ajándék|Díszes ajándék", en: "Practical gift|Fancy gift"}}
+- {id: freq-0018, spice: 0, intimacy: 0, text: {hu: "Praktikus ajándék|Érzelmes ajándék", en: "Practical gift|Sentimental gift"}}
 - {id: freq-0019, spice: 0, intimacy: 0, text: {hu: "Ritka vendég|Gyakori vendég", en: "Rare guest|Frequent guest"}}
 - {id: freq-0020, spice: 0, intimacy: 0, text: {hu: "Egyszerű recept|Bonyolult recept", en: "Simple recipe|Complicated recipe"}}
 - {id: freq-0021, spice: 0, intimacy: 0, text: {hu: "Igazi művészet|Puszta mázolmány", en: "True art|Mere scribble"}}
@@ -39,7 +39,7 @@
 - {id: freq-0038, spice: 0, intimacy: 0, text: {hu: "Reggelire való|Vacsorára való", en: "Breakfast food|Dinner food"}}
 - {id: freq-0039, spice: 0, intimacy: 0, text: {hu: "Gyakorlott szakács|Kezdő szakács", en: "Experienced cook|Beginner cook"}}
 - {id: freq-0040, spice: 0, intimacy: 0, text: {hu: "Reményteli történet|Lehangoló történet", en: "Hopeful story|Depressing story"}}
-- {id: freq-0041, spice: 0, intimacy: 0, text: {hu: "Olimpiára való|Kocsmai játék", en: "Olympic material|Pub game"}}
+- {id: freq-0041, spice: 0, intimacy: 0, text: {hu: "Olimpiai sportág|Kocsmai szórakozás", en: "Olympic sport|Pub pastime"}}
 - {id: freq-0042, spice: 0, intimacy: 0, text: {hu: "Bűnös élvezet|Büszkén vállalható", en: "Guilty pleasure|Proudly admitted"}}
 - {id: freq-0043, spice: 0, intimacy: 0, text: {hu: "Halk taps|Viharos taps", en: "Soft applause|Thunderous applause"}}
 - {id: freq-0044, spice: 0, intimacy: 0, text: {hu: "Merev szabály|Rugalmas szabály", en: "Rigid rule|Flexible rule"}}
@@ -51,7 +51,7 @@
 - {id: freq-0050, spice: 0, intimacy: 0, text: {hu: "Figyelmes házigazda|Szórakozott házigazda", en: "Attentive host|Absent-minded host"}}
 - {id: freq-0051, spice: 0, intimacy: 0, text: {hu: "Időpocsékolás|Jól töltött idő", en: "Waste of time|Time well spent"}}
 - {id: freq-0052, spice: 0, intimacy: 0, text: {hu: "Önálló munka|Csapatmunka", en: "Solo work|Teamwork"}}
-- {id: freq-0053, spice: 0, intimacy: 0, text: {hu: "Hűséges|Állhatatlan", en: "Loyal|Fickle"}}
+- {id: freq-0053, spice: 0, intimacy: 0, text: {hu: "Hűséges|Csapodár", en: "Faithful|Flighty"}}
 - {id: freq-0054, spice: 0, intimacy: 0, text: {hu: "Helyes válasz|Hibás válasz", en: "Right answer|Wrong answer"}}
 - {id: freq-0055, spice: 0, intimacy: 0, text: {hu: "Lágy zene|Kemény zene", en: "Soft music|Hard music"}}
 - {id: freq-0056, spice: 0, intimacy: 0, text: {hu: "Kellemes meglepetés|Kellemetlen meglepetés", en: "Pleasant surprise|Unpleasant surprise"}}
@@ -92,16 +92,16 @@
 - {id: freq-0091, spice: 0, intimacy: 0, text: {hu: "Hasznos tantárgy|Haszontalan tantárgy", en: "Useful school subject|Useless school subject"}}
 - {id: freq-0092, spice: 0, intimacy: 0, text: {hu: "Élethű történet|Mesés történet", en: "Realistic story|Fairy-tale story"}}
 - {id: freq-0093, spice: 0, intimacy: 0, text: {hu: "Szilárd elhatározás|Tétova elhatározás", en: "Firm resolve|Wavering resolve"}}
-- {id: freq-0094, spice: 0, intimacy: 0, text: {hu: "Hangulatos hely|Kísérteties hely", en: "Cosy place|Creepy place"}}
+- {id: freq-0094, spice: 0, intimacy: 0, text: {hu: "Otthonos hely|Kísérteties hely", en: "Homely place|Creepy place"}}
 - {id: freq-0095, spice: 0, intimacy: 0, text: {hu: "Ízléses|Giccses", en: "Tasteful|Kitschy"}}
 - {id: freq-0096, spice: 0, intimacy: 0, text: {hu: "Hivatalos hangnem|Közvetlen hangnem", en: "Formal tone|Casual tone"}}
 - {id: freq-0097, spice: 0, intimacy: 0, text: {hu: "Kényelmes viselet|Kínszenvedés viselni", en: "Comfy to wear|Torture to wear"}}
 - {id: freq-0098, spice: 0, intimacy: 0, text: {hu: "Illik a pizzára|Nem való pizzára", en: "Belongs on pizza|Never on pizza"}}
 - {id: freq-0099, spice: 0, intimacy: 0, text: {hu: "Békés vita|Heves vita", en: "Peaceful debate|Heated debate"}}
 - {id: freq-0100, spice: 0, intimacy: 0, text: {hu: "Jó kutyanév|Rossz kutyanév", en: "Good name for a dog|Bad name for a dog"}}
-- {id: freq-0101, spice: 1, intimacy: 1, text: {hu: "Ártatlan félreértés|Kínos félreértés", en: "Innocent misunderstanding|Awkward misunderstanding"}}
+- {id: freq-0101, spice: 1, intimacy: 1, text: {hu: "Apró félreértés|Súlyos félreértés", en: "Tiny misunderstanding|Serious misunderstanding"}}
 - {id: freq-0102, spice: 1, intimacy: 1, text: {hu: "Visszafogott tánc|Feltűnő tánc", en: "Subdued dance|Showy dance"}}
-- {id: freq-0103, spice: 1, intimacy: 1, text: {hu: "Biztos kóstoló|Merész kóstoló", en: "Safe tasting|Adventurous tasting"}}
+- {id: freq-0103, spice: 1, intimacy: 1, text: {hu: "Biztonságos rendelés|Merész rendelés", en: "Safe order|Daring order"}}
 - {id: freq-0104, spice: 1, intimacy: 1, text: {hu: "Diszkrét bók|Túlzó bók", en: "Discreet compliment|Over-the-top compliment"}}
 - {id: freq-0105, spice: 1, intimacy: 1, text: {hu: "Cuki szokás|Idegesítő szokás", en: "Cute habit|Annoying habit"}}
 - {id: freq-0106, spice: 1, intimacy: 1, text: {hu: "Menő hobbi|Ciki hobbi", en: "Cool hobby|Cringe hobby"}}
@@ -113,8 +113,8 @@
 - {id: freq-0112, spice: 1, intimacy: 1, text: {hu: "Szerény fellépés|Teátrális fellépés", en: "Modest performance|Theatrical performance"}}
 - {id: freq-0113, spice: 1, intimacy: 1, text: {hu: "Könnyen megjegyezhető név|Nehezen megjegyezhető név", en: "Easy-to-remember name|Hard-to-remember name"}}
 - {id: freq-0114, spice: 1, intimacy: 1, text: {hu: "Sikerült meglepetés|Elrontott meglepetés", en: "Surprise that worked|Surprise that flopped"}}
-- {id: freq-0115, spice: 1, intimacy: 1, text: {hu: "Vonzó mosoly|Erőltetett mosoly", en: "Charming smile|Forced smile"}}
-- {id: freq-0116, spice: 1, intimacy: 1, text: {hu: "Rendezett bőrönd|Túlpakolt bőrönd", en: "Neat suitcase|Overpacked suitcase"}}
+- {id: freq-0115, spice: 1, intimacy: 1, text: {hu: "Őszinte mosoly|Erőltetett mosoly", en: "Genuine smile|Forced smile"}}
+- {id: freq-0116, spice: 1, intimacy: 1, text: {hu: "Félig üres bőrönd|Túlpakolt bőrönd", en: "Half-empty suitcase|Overpacked suitcase"}}
 - {id: freq-0117, spice: 1, intimacy: 1, text: {hu: "Népszerű választás|Megosztó választás", en: "Popular choice|Divisive choice"}}
 - {id: freq-0118, spice: 1, intimacy: 1, text: {hu: "Udvarias vendég|Követelőző vendég", en: "Polite guest|Demanding guest"}}
 - {id: freq-0119, spice: 1, intimacy: 1, text: {hu: "Vidám családi történet|Kínos családi történet", en: "Cheerful family story|Awkward family story"}}
@@ -125,10 +125,10 @@
 - {id: freq-0124, spice: 1, intimacy: 1, text: {hu: "Finom célzás|Félreérthetetlen célzás", en: "Subtle hint|Unmistakable hint"}}
 - {id: freq-0125, spice: 1, intimacy: 1, text: {hu: "Visszafogott nevetés|Fékezhetetlen nevetés", en: "Restrained laughter|Uncontrollable laughter"}}
 - {id: freq-0126, spice: 1, intimacy: 1, text: {hu: "Pontos szervező|Szétszórt szervező", en: "Punctual organiser|Scatterbrained organiser"}}
-- {id: freq-0127, spice: 1, intimacy: 1, text: {hu: "Közönséges jelmez|Meghökkentő jelmez", en: "Ordinary costume|Startling costume"}}
-- {id: freq-0128, spice: 1, intimacy: 1, text: {hu: "Megnyugtató tanács|Kéretlen tanács", en: "Reassuring advice|Unsolicited advice"}}
-- {id: freq-0129, spice: 1, intimacy: 1, text: {hu: "Csapatjátékos|Önjelölt vezér", en: "Team player|Self-appointed leader"}}
-- {id: freq-0130, spice: 1, intimacy: 1, text: {hu: "Rendes szomszéd|Hangoskodó szomszéd", en: "Decent neighbour|Noisy neighbour"}}
+- {id: freq-0127, spice: 1, intimacy: 1, text: {hu: "Hétköznapi jelmez|Meghökkentő jelmez", en: "Everyday costume|Startling costume"}}
+- {id: freq-0128, spice: 1, intimacy: 1, text: {hu: "Kért tanács|Kéretlen tanács", en: "Requested advice|Unsolicited advice"}}
+- {id: freq-0129, spice: 1, intimacy: 1, text: {hu: "Csendes csapattag|Harsány vezér", en: "Quiet team member|Loud leader"}}
+- {id: freq-0130, spice: 1, intimacy: 1, text: {hu: "Csendes szomszéd|Hangos szomszéd", en: "Quiet neighbour|Noisy neighbour"}}
 - {id: freq-0131, spice: 1, intimacy: 1, text: {hu: "Kellemes dicséret|Zavarba ejtő dicséret", en: "Pleasant praise|Embarrassing praise"}}
 - {id: freq-0132, spice: 1, intimacy: 1, text: {hu: "Magabiztos előadás|Remegő előadás", en: "Confident presentation|Trembling presentation"}}
 - {id: freq-0133, spice: 1, intimacy: 1, text: {hu: "Átgondolt ajándék|Utolsó pillanatos ajándék", en: "Thoughtful gift|Last-minute gift"}}
@@ -142,14 +142,14 @@
 - {id: freq-0141, spice: 1, intimacy: 1, text: {hu: "Jó randihelyszín|Rossz randihelyszín", en: "Great date spot|Terrible date spot"}}
 - {id: freq-0142, spice: 1, intimacy: 1, text: {hu: "Személyes üdvözlés|Távolságtartó üdvözlés", en: "Personal greeting|Distant greeting"}}
 - {id: freq-0143, spice: 1, intimacy: 1, text: {hu: "Gondos öltözködés|Kapkodó öltözködés", en: "Careful dressing|Rushed dressing"}}
-- {id: freq-0144, spice: 1, intimacy: 1, text: {hu: "Kényelmes társasjáték|Feszült társasjáték", en: "Relaxed board game|Tense board game"}}
+- {id: freq-0144, spice: 1, intimacy: 1, text: {hu: "Békés társasjáték|Vérre menő társasjáték", en: "Friendly board game|Cut-throat board game"}}
 - {id: freq-0145, spice: 1, intimacy: 1, text: {hu: "Könnyen kimondható szó|Nyelvtörő szó", en: "Easy-to-say word|Tongue twister"}}
 - {id: freq-0146, spice: 1, intimacy: 1, text: {hu: "Megnyerő bemutatkozás|Zavart bemutatkozás", en: "Winning introduction|Flustered introduction"}}
 - {id: freq-0147, spice: 1, intimacy: 1, text: {hu: "Pontos tájékoztatás|Félrevezető tájékoztatás", en: "Accurate briefing|Misleading briefing"}}
 - {id: freq-0148, spice: 1, intimacy: 1, text: {hu: "Tapintatos érdeklődés|Kíváncsiskodó érdeklődés", en: "Tactful curiosity|Nosy curiosity"}}
 - {id: freq-0149, spice: 1, intimacy: 1, text: {hu: "Sikeres koccintás|Félresikerült koccintás", en: "Successful toast|Botched toast"}}
 - {id: freq-0150, spice: 1, intimacy: 1, text: {hu: "Könnyű búcsú|Elhúzódó búcsú", en: "Easy goodbye|Drawn-out goodbye"}}
-- {id: freq-0151, spice: 2, intimacy: 1, text: {hu: "Kifizetett tartozás|Régóta húzódó tartozás", en: "Paid-off debt|Long-standing debt"}}
+- {id: freq-0151, spice: 2, intimacy: 1, text: {hu: "Gyorsan rendezett tartozás|Évek óta húzódó tartozás", en: "Quickly settled debt|Years-old debt"}}
 - {id: freq-0152, spice: 2, intimacy: 1, text: {hu: "Kipihent munkanap|Másnapos munkanap", en: "Rested workday|Hungover workday"}}
 - {id: freq-0153, spice: 2, intimacy: 1, text: {hu: "Békés szakítás|Viharos szakítás", en: "Peaceful breakup|Stormy breakup"}}
 - {id: freq-0154, spice: 2, intimacy: 1, text: {hu: "Őszinte kifogás|Kitalált kifogás", en: "Honest excuse|Made-up excuse"}}
@@ -166,7 +166,7 @@
 - {id: freq-0165, spice: 2, intimacy: 1, text: {hu: "Józan döntés|Ital utáni döntés", en: "Sober decision|Post-drinks decision"}}
 - {id: freq-0166, spice: 2, intimacy: 1, text: {hu: "Átlátható költségvetés|Követhetetlen költségvetés", en: "Transparent budget|Untraceable budget"}}
 - {id: freq-0167, spice: 2, intimacy: 1, text: {hu: "Nyílt konfliktus|Elfojtott konfliktus", en: "Open conflict|Suppressed conflict"}}
-- {id: freq-0168, spice: 2, intimacy: 1, text: {hu: "Tiszteletben tartott magánélet|Megszegett magánélet", en: "Respected privacy|Violated privacy"}}
+- {id: freq-0168, spice: 2, intimacy: 1, text: {hu: "Tiszteletben tartott magánélet|Megsértett magánélet", en: "Respected privacy|Invaded privacy"}}
 - {id: freq-0169, spice: 2, intimacy: 1, text: {hu: "Segítőkész munkatárs|Akadékoskodó munkatárs", en: "Helpful colleague|Obstructive colleague"}}
 - {id: freq-0170, spice: 2, intimacy: 1, text: {hu: "Felszabadító vallomás|Nyomasztó vallomás", en: "Liberating confession|Oppressive confession"}}
 - {id: freq-0171, spice: 2, intimacy: 1, text: {hu: "Szórakoztató céges buli|Kínos céges buli", en: "Entertaining office party|Awkward office party"}}
@@ -179,7 +179,7 @@
 - {id: freq-0178, spice: 2, intimacy: 1, text: {hu: "Megosztott házimunka|Egyoldalú házimunka", en: "Shared housework|One-sided housework"}}
 - {id: freq-0179, spice: 2, intimacy: 1, text: {hu: "Ez még csak flört|Ez már megcsalás", en: "Still just flirting|Already cheating"}}
 - {id: freq-0180, spice: 2, intimacy: 1, text: {hu: "Kényelmes utazás|Kimerítő utazás", en: "Comfortable journey|Exhausting journey"}}
-- {id: freq-0181, spice: 2, intimacy: 1, text: {hu: "Baráti kölcsön|Terhes kölcsön", en: "Friendly loan|Burdensome loan"}}
+- {id: freq-0181, spice: 2, intimacy: 1, text: {hu: "Gondtalan kölcsön|Barátságrontó kölcsön", en: "Carefree loan|Friendship-ruining loan"}}
 - {id: freq-0182, spice: 2, intimacy: 1, text: {hu: "Őszinte vendéglátás|Megjátszott vendéglátás", en: "Sincere hospitality|Put-on hospitality"}}
 - {id: freq-0183, spice: 2, intimacy: 1, text: {hu: "Biztos pályaválasztás|Megkérdőjelezett pályaválasztás", en: "Sure career choice|Questioned career choice"}}
 - {id: freq-0184, spice: 2, intimacy: 1, text: {hu: "Könnyű szakmai döntés|Gyötrő szakmai döntés", en: "Easy professional decision|Agonising professional decision"}}
@@ -193,9 +193,9 @@
 - {id: freq-0192, spice: 3, intimacy: 1, text: {hu: "Tapintatos családi vallomás|Megdöbbentő családi vallomás", en: "Tactful family confession|Shocking family confession"}}
 - {id: freq-0193, spice: 3, intimacy: 1, text: {hu: "Romantikus csók|Katasztrofális csók", en: "Romantic kiss|Disastrous kiss"}}
 - {id: freq-0194, spice: 3, intimacy: 1, text: {hu: "Visszafogott éttermi jelenet|Botrányos éttermi jelenet", en: "Subdued restaurant scene|Scandalous restaurant scene"}}
-- {id: freq-0195, spice: 3, intimacy: 1, text: {hu: "Rejtve maradt vonzalom|Kihallgatott szerelmi vallomás", en: "Hidden attraction|Overheard love confession"}}
+- {id: freq-0195, spice: 3, intimacy: 1, text: {hu: "Titkolt vonzalom|Kikürtölt vonzalom", en: "Secret crush|Loudly declared crush"}}
 - {id: freq-0196, spice: 3, intimacy: 1, text: {hu: "Ártatlan hálószobai félreértés|Pikáns hálószobai félreértés", en: "Innocent bedroom misunderstanding|Racy bedroom misunderstanding"}}
-- {id: freq-0197, spice: 3, intimacy: 1, text: {hu: "Izgató ötlet|Nevetséges ötlet", en: "A turn-on idea|A ridiculous idea"}}
+- {id: freq-0197, spice: 3, intimacy: 1, text: {hu: "Izgató ötlet|Lelombozó ötlet", en: "A turn-on idea|A turn-off idea"}}
 - {id: freq-0198, spice: 3, intimacy: 1, text: {hu: "Tapintatos osztálytalálkozó|Botrányos osztálytalálkozó", en: "Tactful class reunion|Scandalous class reunion"}}
 - {id: freq-0199, spice: 3, intimacy: 1, text: {hu: "Rejtett intim játékszer|Előkerült intim játékszer", en: "Hidden intimate toy|Surfaced intimate toy"}}
 - {id: freq-0200, spice: 3, intimacy: 1, text: {hu: "Csendes veszekedés|Átszűrődő veszekedés", en: "Quiet argument|Overheard argument"}}

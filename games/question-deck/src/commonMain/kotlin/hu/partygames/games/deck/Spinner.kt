@@ -15,6 +15,7 @@ import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.engine.toggle
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
+import kotlin.random.Random
 
 object SpinnerRules {
     const val ROUNDS = "rounds"
@@ -67,7 +68,7 @@ class Spinner(private val cards: List<Card>) : GameDefinition<SpinnerState, Spin
             deck = deck,
             round = 1,
             totalRounds = minOf(context.rules.number(SpinnerRules.ROUNDS), deck.size),
-            cast = context.players.shuffled(context.random),
+            cast = cast(context.players, 0, context.random),
             ruleLength = context.rules.number(SpinnerRules.RULE_LENGTH),
             finished = deck.isEmpty(),
         )
@@ -88,6 +89,12 @@ class Spinner(private val cards: List<Card>) : GameDefinition<SpinnerState, Spin
         }
     }
 
+    /** The one who has to act goes round the table; the others on the card are drawn. */
+    private fun cast(players: List<Player>, turn: Int, random: Random): List<Player> {
+        val actor = players[turn % players.size]
+        return listOf(actor) + (players - actor).shuffled(random)
+    }
+
     private fun next(state: SpinnerState, context: ReduceContext): Transition<SpinnerState> {
         val card = state.card ?: return Transition(state.copy(finished = true))
         val isRule = "rule" in card.tags
@@ -105,7 +112,7 @@ class Spinner(private val cards: List<Card>) : GameDefinition<SpinnerState, Spin
         val next = state.copy(
             deck = rest,
             round = minOf(state.round + 1, state.totalRounds),
-            cast = state.players.shuffled(context.random),
+            cast = cast(state.players, state.round, context.random),
             selected = emptySet(),
             activeRules = older + started,
             finished = state.round >= state.totalRounds || rest.isEmpty(),

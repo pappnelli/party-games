@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.model.Player
@@ -50,7 +52,12 @@ sealed interface BombAction {
 }
 
 /** Say a word and pass the phone before the hidden timer runs out. */
-class Bomb(private val cards: List<Card>) : GameDefinition<BombState, BombAction, BombState> {
+class Bomb(private val cards: List<Card>) :
+    GameDefinition<BombState, BombAction, BombState>,
+    Redraws<BombState> {
+    override fun redraw(state: BombState, context: ReduceContext) =
+        state.copy(deck = state.deck.nextCard()).takeIf { !state.finished && state.phase == BombPhase.READY }
+
     override val meta = GameMeta(id = "bomb", minPlayers = 2, maxPlayers = 20)
 
     override val rules = RuleSchema(

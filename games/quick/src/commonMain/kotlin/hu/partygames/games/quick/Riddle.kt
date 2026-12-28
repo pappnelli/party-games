@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.model.Player
@@ -54,7 +56,11 @@ class Riddle(
     private val cards: List<Card>,
     private val hasPerformer: Boolean,
     private val packs: List<String> = emptyList(),
-) : GameDefinition<RiddleState, RiddleAction, RiddleState> {
+) : GameDefinition<RiddleState, RiddleAction, RiddleState>,
+    Redraws<RiddleState> {
+    override fun redraw(state: RiddleState, context: ReduceContext) =
+        state.copy(deck = state.deck.nextCard()).takeIf { !state.finished && state.phase != RiddlePhase.SOLVE }
+
     override val meta = GameMeta(id = id, minPlayers = if (hasPerformer) 3 else 2, maxPlayers = 20)
 
     override val rules = RuleSchema(

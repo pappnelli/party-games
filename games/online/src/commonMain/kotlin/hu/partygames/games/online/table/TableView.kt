@@ -13,7 +13,13 @@ sealed interface Task {
     /** Fill in text fields; the reply holds one entry per field. [optional] fields may stay empty. */
     @Serializable
     @SerialName("write")
-    data class Write(val fields: List<LocalizedText>, val maxLength: Int = 80, val optional: Boolean = false) : Task
+    data class Write(
+        val fields: List<LocalizedText>,
+        val maxLength: Int = 80,
+        val optional: Boolean = false,
+        /** The answer may be said aloud; the reply is then [SPOKEN]. */
+        val spoken: Boolean = false,
+    ) : Task
 
     /** Choose [count] of the options; the reply holds their indices. */
     @Serializable
@@ -85,7 +91,12 @@ data class ColourGrid(
     val target: Int? = null,
     /** Names of the players who chose each cell. */
     val marks: Map<Int, String> = emptyMap(),
+    /** The target is also shown large: for the one who has to describe it. */
+    val single: Boolean = false,
 )
+
+/** The reply of a player who said the answer instead of typing it. */
+const val SPOKEN = "(spoken)"
 
 /**
  * A playing card as it is shown.

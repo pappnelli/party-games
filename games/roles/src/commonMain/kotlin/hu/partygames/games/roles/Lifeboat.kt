@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.model.Player
@@ -51,7 +53,15 @@ sealed interface LifeboatAction {
 }
 
 /** "Save your skin": argue why you deserve the last place. */
-class Lifeboat(private val cards: List<Card>) : GameDefinition<LifeboatState, LifeboatAction, LifeboatState> {
+class Lifeboat(private val cards: List<Card>) :
+    GameDefinition<LifeboatState, LifeboatAction, LifeboatState>,
+    Redraws<LifeboatState> {
+    override fun redraw(state: LifeboatState, context: ReduceContext) =
+        state.copy(scenarios = state.scenarios.nextCard()).takeIf {
+            !state.finished &&
+                state.phase == LifeboatPhase.SCENARIO
+        }
+
     override val meta = GameMeta(id = "lifeboat", minPlayers = 3, maxPlayers = 12)
 
     override val rules = RuleSchema(

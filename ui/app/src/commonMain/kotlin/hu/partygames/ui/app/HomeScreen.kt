@@ -67,7 +67,7 @@ internal fun HomeScreen(controller: AppController) {
         val bad = controller.badCards.texts.size
         if (bad > 0) {
             var listed by remember { mutableStateOf(false) }
-            SecondaryButton("${t("Jelzett lapok", "Marked cards")} ($bad)") { listed = true }
+            SecondaryButton("${t("Átnézendő lapok", "To review")} ($bad)") { listed = true }
             if (listed) BadCardList(language) { listed = false }
         }
         if (!wide) SectionTitle(s.whatShallWePlay)
@@ -162,7 +162,7 @@ internal fun EveningButtons(controller: AppController) {
         }
         Chip(t("Több telefon", "Several phones"), { controller.goTo(Screen.ONLINE) }, icon = "broadcast")
         Chip(t("Buli-mix", "Party mix"), { needNames = !controller.offerMix() }, icon = "dice-five")
-        Chip(t("Díjak", "Awards"), { controller.goTo(Screen.AWARDS) }, accent = Accents.gold, icon = "trophy")
+        Chip(t("Zárás", "Wrap-up"), { controller.goTo(Screen.AWARDS) }, accent = Accents.gold, icon = "trophy")
         Chip(t("Szabálykártyák", "Rule cards"), { controller.goTo(Screen.CHAOS) }, icon = "spiral")
         Chip(t("Saját paklik", "Own decks"), icon = "pencil-simple", onClick = {
             controller.library.editing = null

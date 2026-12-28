@@ -93,7 +93,7 @@ internal fun ChaosScreen(controller: AppController) {
                     PartyIcon("push-pin", grad = IconGrad.YELLOW, size = hu.partygames.ui.designsystem.Spacing.screen)
                     Text(rule, Modifier.weight(1f), style = LocalPartyType.current.bodyM, color = Palette.tx)
                     RoundIconButton(
-                        "x",
+                        "x-circle",
                         t("Törlés", "Delete"),
                         onClick = { undo.remove(chaos.own, rule, rule) },
                         grad = IconGrad.VIOLET,

@@ -13,7 +13,11 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawWithContent
@@ -29,6 +33,7 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Award
 import hu.partygames.core.model.AwardKind
 import hu.partygames.core.model.Language
+import hu.partygames.core.model.NightRecord
 import hu.partygames.core.model.Together
 import hu.partygames.core.model.awards
 import hu.partygames.core.model.standings
@@ -41,6 +46,7 @@ import hu.partygames.ui.designsystem.Heading
 import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.PartyDialog
 import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.Radii
@@ -194,11 +200,30 @@ internal fun AwardsScreen(controller: AppController) {
     val platform = LocalPlatform.current
     val layer = rememberGraphicsLayer()
     val scope = rememberCoroutineScope()
+    var closing by remember { mutableStateOf(false) }
+    if (closing) {
+        PartyDialog(
+            onDismiss = { closing = false },
+            icon = "confetti",
+            title = t("Lezárjátok az estét?", "Close the night?"),
+            body = t(
+                "A díjak és a statisztika törlődik, az új este nulláról indul.",
+                "Awards and statistics are cleared and a new night starts from zero.",
+            ),
+        ) {
+            BigButton(t("Igen, új este", "Yes, a new night"), icon = "confetti", onClick = {
+                closing = false
+                controller.evening.night = emptyMap()
+                controller.evening.together = Together()
+            })
+            PartySecondaryButton(t("Még nem", "Not yet"), { closing = false }, icon = "caret-left")
+        }
+    }
 
     PartyScreen(
-        title = t("Díjátadó", "Awards"),
+        title = t("Az este zárása", "The night's wrap-up"),
         heading = Heading(
-            subtitle = t("az est krónikája", "the story of the night"),
+            subtitle = t("díjak és statisztika", "awards and statistics"),
             tag = "winner",
             onBack = { controller.back() },
             backLabel = strings(language).back,
@@ -209,11 +234,8 @@ internal fun AwardsScreen(controller: AppController) {
                     scope.launch { platform.share(layer.toImageBitmap()) }
                 })
                 PartySecondaryButton(
-                    t("Új este", "New night"),
-                    {
-                        controller.evening.night = emptyMap()
-                        controller.evening.together = Together()
-                    },
+                    t("Este lezárása, új este", "Close the night, start a new one"),
+                    { closing = true },
                     icon = "confetti",
                 )
             }
@@ -231,7 +253,21 @@ internal fun AwardsScreen(controller: AppController) {
         } else {
             val profiles = controller.online.seats.associate { it.name.trim() to it.facts }
             AwardCard(awards, profiles, language, layer)
+            NightTrivia(controller.evening.night, language)
             NightStats(controller)
+        }
+    }
+}
+
+/** The odd things the numbers say, one card each. */
+@Composable
+internal fun NightTrivia(night: Map<String, NightRecord>, language: Language) {
+    val facts = nightFacts(night)
+    if (facts.isEmpty()) return
+    SectionTitle(LocalizedText("Érdekességek", "Odd facts")[language])
+    facts.forEach { fact ->
+        SectionCard(accent = Palette.violet) {
+            Text(fact[language], style = LocalPartyType.current.bodyM, color = Palette.tx)
         }
     }
 }

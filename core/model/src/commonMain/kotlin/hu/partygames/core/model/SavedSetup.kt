@@ -50,6 +50,8 @@ data class SavedSetup(
     val onboarded: Boolean = true,
     /** The Hungarian texts of the cards the group marked as bad. */
     val badCards: List<String> = emptyList(),
+    /** Cards already shown, as hashes of their Hungarian text, the oldest first. */
+    val seenCards: List<Int> = emptyList(),
 ) {
     fun encode(): String = json.encodeToString(serializer(), this)
 

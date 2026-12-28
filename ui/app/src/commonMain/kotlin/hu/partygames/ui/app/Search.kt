@@ -56,6 +56,6 @@ internal fun KeyHelp(controller: AppController) {
         ).forEach { (key, what) ->
             Text("$key  ·  $what", style = LocalPartyType.current.bodyL, color = Palette.tx)
         }
-        TextLink(t("Bezárás", "Close"), close, icon = "x")
+        TextLink(t("Bezárás", "Close"), close, icon = "x-circle")
     }
 }

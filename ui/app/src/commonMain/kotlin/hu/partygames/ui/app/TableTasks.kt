@@ -11,6 +11,7 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.Player
 import hu.partygames.games.online.table.BOOM
+import hu.partygames.games.online.table.SPOKEN
 import hu.partygames.games.online.table.TableAction
 import hu.partygames.games.online.table.TableView
 import hu.partygames.games.online.table.Task
@@ -18,11 +19,12 @@ import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.Chip
 import hu.partygames.ui.designsystem.ChipRow
 import hu.partygames.ui.designsystem.Field
+import hu.partygames.ui.designsystem.TextLink
 import hu.partygames.ui.designsystem.VoteButton
 import kotlin.math.roundToInt
 import kotlinx.coroutines.delay
 
-private const val SLIDER_FROM = 11
+private const val SLIDER_FROM = 10
 private const val FUSE_MARGIN = 250L
 private const val FUSE_FAST = 200L
 private const val FUSE_SLOW = 1000L
@@ -54,7 +56,10 @@ internal fun TaskInput(task: Task, view: TableView, player: Player, seats: Seats
 
         is Task.Rate -> Rate(task, key, player.language, send)
 
-        is Task.Colour -> ColourBoard(task.grid) { send(listOf("$it")) }
+        is Task.Colour -> {
+            val confirm = LocalizedText("Ez az", "This one")[player.language]
+            ColourBoard(task.grid, confirm) { send(listOf("$it")) }
+        }
 
         is Task.Buzz -> Buzzer(task.goAt, key, player.language, seats.now) { send(listOf("buzz")) }
 
@@ -111,6 +116,11 @@ private fun Write(task: Task.Write, view: TableView, key: Any, language: Languag
         enabled = task.optional || typed.all { it.isNotBlank() },
         accent = familyAccent(),
     )
+    if (task.spoken) {
+        TextLink(LocalizedText("Szóban mondom", "I'll say it aloud")[language], {
+            send(listOf(SPOKEN))
+        }, icon = "megaphone")
+    }
 }
 
 /** Exactly [Task.Pick.count] of the options, or any number of them when the count is zero. */

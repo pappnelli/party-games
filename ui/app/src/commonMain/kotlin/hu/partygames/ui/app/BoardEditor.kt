@@ -90,7 +90,7 @@ private fun FieldRow(index: Int, field: Field, language: Language, onChange: (Fi
                 })
             }
         }
-        RoundIconButton("x", LocalizedText("Mező törlése", "Delete the square")[language], { onChange(null) })
+        RoundIconButton("x-circle", LocalizedText("Mező törlése", "Delete the square")[language], { onChange(null) })
     }
     if (menu) {
         ChipRow {

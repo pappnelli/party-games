@@ -1,6 +1,7 @@
 package hu.partygames.ui.app
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.graphics.Color
@@ -94,6 +95,9 @@ class Running<A : Any, V : GameView>(
             if (finished) onFinished()
         }
         val others = otherLanguages(view.players, language)
-        screen(Play(view, language, profile, thirsty, send, session::viewFor, others))
+        val redraw: (() -> Unit)? = if (session.canRedraw) session::redraw else null
+        CompositionLocalProvider(LocalRedraw provides redraw) {
+            screen(Play(view, language, profile, thirsty, send, session::viewFor, others))
+        }
     }
 }

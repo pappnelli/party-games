@@ -60,6 +60,7 @@ internal fun ChameleonScreen(play: Play<ChameleonAction, ChameleonState>) {
             ChameleonPhase.VOTE -> {
                 Shout("hand-pointing", play.t("3, 2, 1, mutass rá!", "3, 2, 1, point!"))
                 Centered(play.t("Kire mutattak a legtöbben?", "Who got the most fingers?"))
+                TogetherCount(play.language)
                 PlayerChips(view.players, emptySet()) { play.send(ChameleonAction.Accuse(it)) }
                 Words(play, play.language, null)
             }

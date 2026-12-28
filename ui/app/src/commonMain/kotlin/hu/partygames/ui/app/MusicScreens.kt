@@ -88,7 +88,7 @@ internal fun RiddleScreen(play: Play<RiddleAction, RiddleState>) {
         actions = { RiddleButtons(play) },
         aside = {
             if (solving) {
-                TextLink(play.t("Senki", "Nobody"), { play.send(RiddleAction.Solved(null)) }, icon = "x")
+                TextLink(play.t("Senki", "Nobody"), { play.send(RiddleAction.Solved(null)) }, icon = "x-circle")
             }
         },
     ) {

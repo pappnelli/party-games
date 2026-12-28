@@ -120,7 +120,7 @@ private fun PlayerRows(controller: AppController) {
                 selected = draft.language != controller.language,
             )
             RoundIconButton(
-                "x",
+                "x-circle",
                 LocalizedText("Törlés", "Remove")[controller.language],
                 onClick = {
                     controller.undo.remove(controller.drafts, draft, draft.name.ifBlank { "${index + 1}." })

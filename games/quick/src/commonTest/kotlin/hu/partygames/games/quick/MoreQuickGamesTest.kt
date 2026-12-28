@@ -16,6 +16,24 @@ class MoreQuickGamesTest {
     }
 
     @Test
+    fun onlyTheLastPictureTurnsTheLightGreen() {
+        val game = session(FastestHand())
+        repeat(40) {
+            if (game.view.value.finished) return
+            game.send(FastestAction.Arm)
+            val pictures = game.view.value.signal!!.pictures
+            repeat(maxOf(pictures.lastIndex, 1)) {
+                assertEquals(FastestPhase.WAIT, game.view.value.phase)
+                game.send(FastestAction.Go)
+            }
+            assertEquals(FastestPhase.GO, game.view.value.phase)
+            assertEquals(pictures.lastOrNull(), game.view.value.picture)
+            game.send(FastestAction.Tap(ids[0]))
+            game.send(FastestAction.Next)
+        }
+    }
+
+    @Test
     fun randomPlayAlwaysEnds() {
         playRandomly(
             FastestHand(),

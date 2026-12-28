@@ -104,7 +104,7 @@ internal fun <A : Any, V : GameView> GameFrame(
                     shared(play.view.players, play.language) { language -> it.text[language] },
                     it.another,
                 )
-                BadCardButton(it.text, play.language)
+                BadCardButton(it.text, play.language, trade = false)
             }
             TwistBar(twists, moment) { play.t(it.hu, it.en) }
         }

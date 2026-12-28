@@ -77,7 +77,7 @@ internal fun MurdererScreen(play: Play<MurdererAction, MurdererState>) {
         actions = { MurdererButtons(play) },
         aside = {
             if (view.phase == MurderPhase.DAWN) {
-                TextLink(play.t("Senkit", "Nobody"), { play.send(MurdererAction.Vote(null)) }, icon = "x")
+                TextLink(play.t("Senkit", "Nobody"), { play.send(MurdererAction.Vote(null)) }, icon = "x-circle")
             }
         },
     ) {

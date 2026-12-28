@@ -79,6 +79,7 @@ internal fun InsiderScreen(play: Play<InsiderAction, InsiderState>) {
 
             InsiderPhase.VOTE -> {
                 Shout("detective", play.t("Ki volt a beépített?", "Who was the insider?"))
+                TogetherCount(play.language)
                 PlayerChips(view.players - view.master, emptySet()) { play.send(InsiderAction.Accuse(it)) }
             }
 
@@ -196,6 +197,7 @@ internal fun SpyScreen(play: Play<SpyAction, SpyState>) {
 
             SpyPhase.VOTE -> {
                 Shout("detective", play.t("Ki a kém?", "Who is the spy?"))
+                TogetherCount(play.language)
                 PlayerChips(view.players, emptySet()) { play.send(SpyAction.Accuse(it)) }
             }
 

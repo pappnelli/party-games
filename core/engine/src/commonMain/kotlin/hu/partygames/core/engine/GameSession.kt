@@ -21,6 +21,11 @@ interface GameSession<A : Any, V : Any> {
     fun viewFor(player: PlayerId): V
 
     fun send(action: A)
+
+    /** True while the card on screen may be traded for another. */
+    val canRedraw: Boolean get() = false
+
+    fun redraw() = Unit
 }
 
 /** Runs a game on this device, offline. Must be called from a single thread. */
@@ -68,6 +73,17 @@ class LocalGameSession<S : Any, A : Any, V : Any>(
     override val thirsty: StateFlow<Set<PlayerId>> = _thirsty.asStateFlow()
 
     override fun viewFor(player: PlayerId): V = definition.playerView(state, player)
+
+    @Suppress("UNCHECKED_CAST")
+    private val redraws = definition as? Redraws<S>
+
+    // Asked with dice of its own, so that looking does not change how the game goes on.
+    override val canRedraw: Boolean get() = redraws?.redraw(state, ReduceContext(Random(0), 0)) != null
+
+    override fun redraw() {
+        state = redraws?.redraw(state, ReduceContext(random, clock())) ?: return
+        _view.value = definition.publicView(state)
+    }
 
     override fun send(action: A) {
         _actionLog += action

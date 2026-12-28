@@ -78,7 +78,6 @@ internal fun RoomMix(controller: AppController, players: List<Player>) {
                         next.id,
                         controller.profile,
                         shortRules(controller, next.id),
-                        badCards = controller.badCards.texts.toList(),
                     ),
                 )
             })
@@ -89,7 +88,7 @@ internal fun RoomMix(controller: AppController, players: List<Player>) {
         TextLink(t("Mix befejezése", "End the mix"), {
             evening.stopMix()
             online.mixing = false
-        }, icon = "x")
+        }, icon = "x-circle")
     }
     MixStandings(controller)
 }

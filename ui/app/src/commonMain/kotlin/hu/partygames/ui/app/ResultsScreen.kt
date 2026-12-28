@@ -48,7 +48,7 @@ internal fun ResultsScreen(controller: AppController) {
             hud = listOfNotNull(
                 HudPart(t("vége", "over"), Palette.pink),
                 HudPart("${view.players.size} ${t("játékos", "players")}"),
-                champion?.let { HudPart("${t("bajnok", "champion")}: ${it.name}", Palette.gold) },
+                champion?.let { HudPart("${t("győztes", "winner")}: ${it.name}", Palette.gold) },
             ),
         ),
         bottomBar = {
@@ -59,7 +59,7 @@ internal fun ResultsScreen(controller: AppController) {
                 })
             } else {
                 BigButton(s.playAgain, icon = "arrows-clockwise", onClick = { controller.startGame() })
-                val awards = t("Díjátadó", "Awards")
+                val awards = t("Az este zárása", "Wrap up the night")
                 TextLink(awards, { controller.goTo(Screen.AWARDS) }, Palette.gold, icon = "trophy")
             }
             TextLink(s.mainMenu, { controller.goTo(Screen.HOME) }, icon = "house")
@@ -68,7 +68,7 @@ internal fun ResultsScreen(controller: AppController) {
         view.teamScore?.let { ScoreRow(1, s.together, "$it") }
         if (controller.evening.mixing) MixStandings(controller)
         val standings = @Composable {
-            champion?.let { Champion(it.name, t("az este bajnoka", "champion of the night")) }
+            champion?.let { Champion(it.name, t("ennek a játéknak a győztese", "winner of this game")) }
             ranking.forEachIndexed { index, player ->
                 val lost = board.lostPoints[player.id] ?: 0
                 val note = if (lost > 0) "$lost ${s.pointsLost}" else "${board.sips[player.id] ?: 0} ${s.sips}"
@@ -81,16 +81,19 @@ internal fun ResultsScreen(controller: AppController) {
                 )
             }
         }
+        val trivia = @Composable { NightTrivia(controller.evening.night, controller.language) }
         // A wide browser has room for the awards of the evening beside the ranking.
         if (LocalShelf.current.columns > 1) {
             Row(horizontalArrangement = Arrangement.spacedBy(Spacing.large)) {
                 Column(Modifier.weight(3f), verticalArrangement = Arrangement.spacedBy(Spacing.medium)) { standings() }
                 Column(Modifier.weight(2f), verticalArrangement = Arrangement.spacedBy(Spacing.medium)) {
                     AwardSummary(controller)
+                    trivia()
                 }
             }
         } else {
             standings()
+            trivia()
         }
     }
 }

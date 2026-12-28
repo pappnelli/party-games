@@ -75,6 +75,7 @@ internal fun PickDeckScreen(play: Play<NhieAction, NhieView>, question: Localize
             color = Palette.tx,
             textAlign = TextAlign.Center,
         )
+        if (most) TogetherCount(play.language)
         PlayerChips(view.players, view.confessed) { play.send(NhieAction.ToggleConfessed(it)) }
         if (view.storyMode && view.confessed.isNotEmpty()) {
             Notice(play.t("Meséljétek el! (30 mp)", "Tell the story! (30 s)"))

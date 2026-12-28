@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.model.Player
@@ -52,7 +54,14 @@ sealed interface InsiderAction {
     data object End : InsiderAction
 }
 
-class Insider(private val cards: List<Card>) : GameDefinition<InsiderState, InsiderAction, InsiderState> {
+class Insider(private val cards: List<Card>) :
+    GameDefinition<InsiderState, InsiderAction, InsiderState>,
+    Redraws<InsiderState> {
+    override fun redraw(state: InsiderState, context: ReduceContext) = state.copy(deck = state.deck.nextCard()).takeIf {
+        !state.finished && state.phase == InsiderPhase.DEAL &&
+            state.dealing == Dealing()
+    }
+
     override val meta = GameMeta(id = "insider", minPlayers = 4, maxPlayers = 12)
 
     override val rules = RuleSchema(

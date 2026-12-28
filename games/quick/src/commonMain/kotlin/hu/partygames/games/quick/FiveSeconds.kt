@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.model.Player
@@ -48,7 +50,11 @@ class FiveSeconds(
     private val cards: List<Card>,
     private val id: String = "five-seconds",
     private val defaultSeconds: Int = 5,
-) : GameDefinition<FiveState, FiveAction, FiveState> {
+) : GameDefinition<FiveState, FiveAction, FiveState>,
+    Redraws<FiveState> {
+    override fun redraw(state: FiveState, context: ReduceContext) =
+        state.copy(deck = state.deck.nextCard()).takeIf { !state.finished && state.phase == FivePhase.READY }
+
     override val meta = GameMeta(id = id, minPlayers = 2, maxPlayers = 20)
 
     override val rules = RuleSchema(

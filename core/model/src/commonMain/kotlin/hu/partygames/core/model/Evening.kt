@@ -16,6 +16,10 @@ data class NightRecord(
     val wins: Int = 0,
     val streak: Int = 0,
     val bestStreak: Int = 0,
+    /** Games finished behind everybody, games without a point, and the most points from a single game. */
+    val lasts: Int = 0,
+    val blanks: Int = 0,
+    val best: Int = 0,
 )
 
 /** What the whole company scored in the games that are won or lost together. */
@@ -39,28 +43,33 @@ fun Map<String, NightRecord>.plusGame(
     board: Scoreboard,
     points: Map<PlayerId, Int>,
 ): Map<String, NightRecord> = this + players.associate { player ->
-    val top = players.maxOfOrNull { points[it.id] ?: 0 } ?: 0
-    val old = this[player.name] ?: NightRecord()
-    val earned = points[player.id] ?: 0
+    val scores = players.map { points[it.id] ?: 0 }
+    player.name to (this[player.name] ?: NightRecord())
+        .drank(board.sips[player.id] ?: 0, board.lostPoints[player.id] ?: 0)
+        .scored(game, points[player.id] ?: 0, top = scores.maxOrNull() ?: 0, bottom = scores.minOrNull() ?: 0)
+}
+
+private fun NightRecord.drank(more: Int, lost: Int) = copy(sips = sips + more, lostPoints = lostPoints + lost)
+
+private fun NightRecord.scored(game: String, earned: Int, top: Int, bottom: Int): NightRecord {
     val won = top > 0 && earned == top
     // A game that gives nobody a point neither extends a run nor breaks it.
-    val streak = if (top <= 0) {
-        old.streak
-    } else if (won) {
-        old.streak + 1
-    } else {
-        0
+    val run = when {
+        top <= 0 -> streak
+        won -> streak + 1
+        else -> 0
     }
-    player.name to NightRecord(
-        wins = old.wins + if (won) 1 else 0,
-        streak = streak,
-        bestStreak = maxOf(old.bestStreak, streak),
-        sips = old.sips + (board.sips[player.id] ?: 0),
-        lostPoints = old.lostPoints + (board.lostPoints[player.id] ?: 0),
-        points = old.points + earned,
-        games = old.games + 1,
-        bluff = old.bluff + if (game in BluffGames) earned else 0,
-        art = old.art + if (game in ArtGames) earned else 0,
+    return copy(
+        wins = wins + if (won) 1 else 0,
+        streak = run,
+        bestStreak = maxOf(bestStreak, run),
+        points = points + earned,
+        games = games + 1,
+        bluff = bluff + if (game in BluffGames) earned else 0,
+        art = art + if (game in ArtGames) earned else 0,
+        lasts = lasts + if (top > 0 && !won && earned == bottom) 1 else 0,
+        blanks = blanks + if (top > 0 && earned == 0) 1 else 0,
+        best = maxOf(best, earned),
     )
 }
 

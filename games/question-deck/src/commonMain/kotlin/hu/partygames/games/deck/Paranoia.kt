@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.model.Player
@@ -45,7 +47,12 @@ sealed interface ParanoiaAction {
 }
 
 /** A whispered question: everyone hears the answer, only a coin decides if they hear the question. */
-class Paranoia(private val cards: List<Card>) : GameDefinition<ParanoiaState, ParanoiaAction, ParanoiaState> {
+class Paranoia(private val cards: List<Card>) :
+    GameDefinition<ParanoiaState, ParanoiaAction, ParanoiaState>,
+    Redraws<ParanoiaState> {
+    override fun redraw(state: ParanoiaState, context: ReduceContext) =
+        state.copy(deck = state.deck.nextCard()).takeIf { !state.finished && state.phase <= ParanoiaPhase.SECRET }
+
     override val meta = GameMeta(id = "paranoia", minPlayers = 3, maxPlayers = 20)
 
     override val rules = RuleSchema(listOf(RuleSetting.Choice(ParanoiaRules.ROUNDS, listOf(6, 12, 24), default = 12)))

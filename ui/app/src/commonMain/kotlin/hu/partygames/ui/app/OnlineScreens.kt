@@ -268,7 +268,7 @@ private fun SeatEditor(online: Online, language: Language) {
                 online.seats[index] = draft.copy(language = other)
             })
             if (online.seats.size > 1) {
-                RoundIconButton("x", t("Játékos törlése", "Remove the player"), {
+                RoundIconButton("x-circle", t("Játékos törlése", "Remove the player"), {
                     undo.remove(online.seats, draft, draft.name.ifBlank { "${index + 1}." })
                 })
             }

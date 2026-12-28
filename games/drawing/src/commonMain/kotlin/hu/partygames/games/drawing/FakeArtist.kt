@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.model.Player
@@ -58,7 +60,14 @@ sealed interface FakeArtistAction {
 
 /** Everyone adds one line to the same picture; one of them has no idea what it is. */
 class FakeArtist(private val cards: List<Card>) :
-    GameDefinition<FakeArtistState, FakeArtistAction, FakeArtistState> {
+    GameDefinition<FakeArtistState, FakeArtistAction, FakeArtistState>,
+    Redraws<FakeArtistState> {
+    override fun redraw(state: FakeArtistState, context: ReduceContext) =
+        state.copy(deck = state.deck.nextCard()).takeIf {
+            !state.finished && state.phase <= FakePhase.SECRET &&
+                state.peeking == 0
+        }
+
     override val meta = GameMeta(id = "fake-artist", minPlayers = 4, maxPlayers = 10)
 
     override val rules = RuleSchema(

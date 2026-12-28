@@ -11,8 +11,9 @@ import hu.partygames.core.model.PlayerId
 import kotlin.math.abs
 import kotlin.math.roundToInt
 
-private const val LOW = 1
+private const val LOW = 0
 private const val HIGH = 10
+private const val CLOSE = 1.0
 
 object TenRules {
     const val FINAL = "final"
@@ -21,6 +22,8 @@ object TenRules {
 data class TenData(
     val ideas: List<Card>,
     val flaw: String = "",
+    /** The score the writer has to aim at, told to nobody else. */
+    val number: Int = 0,
     val ratings: Map<PlayerId, Int> = emptyMap(),
     /** Every "but…" of the game, for the final. */
     val flaws: List<Nomination> = emptyList(),
@@ -30,7 +33,8 @@ data class TenData(
 )
 
 /**
- * "A ten, but…": one player writes the catch, everyone rates; the closest to the average scores. With a final
+ * "A ten, but…": one player gets a secret number and writes or says a catch worth that much, the others rate
+ * it; the closest to the number scores, and so does the writer if the average came close. With a final
  * the catches then meet one against one. Steps "write", "rate", "reveal", "match:N", "result:N", "champion".
  */
 @Suppress("TooManyFunctions") // One function per hook of the template.
@@ -45,13 +49,14 @@ class TenBut(private val ideas: List<Card>) : TableGame<TenData>() {
     }
 
     override fun open(state: TableState<TenData>, context: ReduceContext) =
-        Opening(state.data.copy(flaw = "", ratings = emptyMap()), "write")
+        Opening(state.data.copy(flaw = "", number = context.random.nextInt(HIGH + 1), ratings = emptyMap()), "write")
 
     private fun TableState<TenData>.kind() = step.substringBefore(':')
 
     override fun expected(state: TableState<TenData>): Set<PlayerId> = when (state.kind()) {
         "write" -> setOf(state.turn.id)
-        "rate", "match" -> state.ids.toSet()
+        "rate" -> state.ids.toSet() - state.turn.id
+        "match" -> state.ids.toSet()
         else -> emptySet()
     }
 
@@ -71,19 +76,22 @@ class TenBut(private val ideas: List<Card>) : TableGame<TenData>() {
 
     private fun collect(state: TableState<TenData>): Transition<TableState<TenData>> {
         // Nobody wrote anything: the idea shown on screen is used.
-        val flaw = state.inputs[state.turn.id]?.first()?.trim() ?: state.data.ideas.of(state.round).text.hu
+        val typed = state.inputs[state.turn.id]?.first()?.trim() ?: state.data.ideas.of(state.round).text.hu
+        val flaw = if (typed == SPOKEN) "amit ${state.turn.name} mondott" else typed
         val flaws = state.data.flaws + Nomination(state.turn.id, flaw)
         return state.copy(data = state.data.copy(flaw = flaw, flaws = flaws), step = "rate").becomes()
     }
 
     private fun score(state: TableState<TenData>): Transition<TableState<TenData>> {
         val ratings = state.inputs.mapValues { it.value.first().toInt() }
-        val average = if (ratings.isEmpty()) 0.0 else ratings.values.average()
-        val distance = ratings.mapValues { abs(it.value - average) }
+        val number = state.data.number
+        val distance = ratings.mapValues { abs(it.value - number) }
         val closest = distance.filterValues { it == distance.values.minOrNull() }.keys
         val farthest = distance.filterValues { it == distance.values.maxOrNull() }.keys - closest
+        val aimed = ratings.isNotEmpty() && abs(ratings.values.average() - number) <= CLOSE
+        val points = closest.each(1) + if (aimed) mapOf(state.turn.id to 1) else emptyMap()
         return state.copy(data = state.data.copy(ratings = ratings), step = "reveal")
-            .plus(closest.each(1))
+            .plus(points)
             .becomes(penalties(farthest, 1))
     }
 
@@ -145,13 +153,17 @@ class TenBut(private val ideas: List<Card>) : TableGame<TenData>() {
         return when (state.step) {
             "write" -> view.copy(
                 title = text("Tízes, de…", "A ten, but…"),
-                info = text("$author írja a „de…” részt.", "$author writes the “but…”."),
+                info = text("$author írja vagy mondja a „de…” részt.", "$author writes or says the “but…”."),
                 secret = if (viewer == state.turn.id) {
-                    listOf(text("Ötlet: ${idea.hu}", "Idea: ${idea.en}"))
+                    val number = state.data.number
+                    listOf(
+                        text("A számod: $number / $HIGH. Ennyit érjen!", "Your number: $number / $HIGH. Aim for it!"),
+                        text("Ötlet: ${idea.hu}", "Idea: ${idea.en}"),
+                    )
                 } else {
                     emptyList()
                 },
-                task = Task.Write(listOf(text("…de", "…but"))),
+                task = Task.Write(listOf(text("…de", "…but")), spoken = true),
             )
 
             "rate" -> view.copy(
@@ -163,9 +175,14 @@ class TenBut(private val ideas: List<Card>) : TableGame<TenData>() {
                 val ratings = state.data.ratings
                 val average = if (ratings.isEmpty()) 0 else ratings.values.average().roundToInt()
                 view.copy(
-                    info = text("Átlag: $average", "Average: $average"),
+                    info = text(
+                        "Cél: ${state.data.number} · átlag: $average",
+                        "Target: ${state.data.number} · average: $average",
+                    ),
                     board = ratings.entries.sortedByDescending { it.value }
-                        .map { Line(same("${state.name(it.key)}: ${it.value}"), strong = it.value == average) },
+                        .map {
+                            Line(same("${state.name(it.key)}: ${it.value}"), strong = it.value == state.data.number)
+                        },
                 )
             }
         }

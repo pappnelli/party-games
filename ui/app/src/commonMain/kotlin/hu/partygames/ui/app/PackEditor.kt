@@ -113,7 +113,7 @@ private fun CardList(controller: AppController, pack: OwnPack, deck: EditableDec
                     color = Palette.tx,
                 )
                 RoundIconButton(
-                    "x",
+                    "x-circle",
                     t("Törlés", "Delete"),
                     onClick = { removeCard(controller, pack, at) },
                     grad = IconGrad.VIOLET,

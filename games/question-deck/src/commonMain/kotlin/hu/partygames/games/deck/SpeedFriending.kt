@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
 
@@ -47,7 +49,11 @@ sealed interface FriendingAction {
 }
 
 class SpeedFriending(private val cards: List<Card>) :
-    GameDefinition<FriendingState, FriendingAction, FriendingState> {
+    GameDefinition<FriendingState, FriendingAction, FriendingState>,
+    Redraws<FriendingState> {
+    override fun redraw(state: FriendingState, context: ReduceContext) =
+        state.copy(deck = state.deck.nextCard()).takeIf { !state.finished && !state.talking }
+
     override val meta = GameMeta(id = "speed-friending", minPlayers = 4, maxPlayers = 20)
 
     override val rules = RuleSchema(

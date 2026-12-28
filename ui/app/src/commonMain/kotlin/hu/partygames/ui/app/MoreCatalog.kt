@@ -119,8 +119,21 @@ internal fun socialGames(deck: (String) -> List<Card>) = listOf(
         FastestHand(),
         GameFamily.QUICK,
         text("Gyorsabb kéz", "Fastest Hand"),
-        text("Várj a zöldre, és csapj le elsőként!", "Wait for green, then tap first!"),
-        mapOf(FastestRules.ROUNDS to Rounds),
+        text("Figyeld a feladatot, és csapj le elsőként!", "Watch for your moment, then tap first!"),
+        mapOf(
+            FastestRules.ROUNDS to Rounds,
+            FastestRules.TASKS to RuleText(
+                text("Feladatok", "Tasks"),
+                mapOf(
+                    FastestRules.MIXED to text("Vegyes", "Mixed"),
+                    FastestRules.CLASSIC to text("Csak piros-zöld", "Red and green only"),
+                ),
+            ),
+            FastestRules.LEVEL to RuleText(
+                text("Nehézség", "Difficulty"),
+                mapOf(0 to text("Könnyű", "Easy"), 1 to text("Közepes", "Medium"), 2 to text("Nehéz", "Hard")),
+            ),
+        ),
     ) { FastestHandScreen(it) },
 )
 

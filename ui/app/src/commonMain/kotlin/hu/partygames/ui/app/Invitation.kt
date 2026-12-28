@@ -46,7 +46,7 @@ internal fun Invitation(link: String, room: String, players: List<Player>, langu
         PartyDialog(onDismiss = { large = false }, accent = Palette.teal, title = t("Hívd meg őket", "Invite them")) {
             RoomCode(link, room, shared(players, language) { scan[it] }, 220.dp)
             BigButton(t("Link küldése", "Send the link"), { platform.shareText(link) }, icon = "share-network")
-            TextLink(t("Bezárás", "Close"), { large = false }, icon = "x")
+            TextLink(t("Bezárás", "Close"), { large = false }, icon = "x-circle")
         }
     }
     if ("//localhost" in link || "//127." in link) {

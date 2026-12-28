@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.model.Player
@@ -58,7 +60,13 @@ sealed interface ChameleonAction {
     data object End : ChameleonAction
 }
 
-class Chameleon(private val cards: List<Card>) : GameDefinition<ChameleonState, ChameleonAction, ChameleonState> {
+class Chameleon(private val cards: List<Card>) :
+    GameDefinition<ChameleonState, ChameleonAction, ChameleonState>,
+    Redraws<ChameleonState> {
+    override fun redraw(state: ChameleonState, context: ReduceContext) = state.deck.nextCard().let { deck ->
+        state.copy(deck = deck, secretWord = context.random.nextInt(deck.first().text.en.topicWords().size))
+    }.takeIf { !state.finished && state.phase <= ChameleonPhase.SECRET && state.peeking == 0 }
+
     override val meta = GameMeta(id = "chameleon", minPlayers = 3, maxPlayers = 12)
 
     override val rules = RuleSchema(listOf(RuleSetting.Choice(ChameleonRules.ROUNDS, listOf(3, 5, 8), default = 5)))
