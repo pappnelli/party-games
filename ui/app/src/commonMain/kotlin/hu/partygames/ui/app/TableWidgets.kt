@@ -19,7 +19,6 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
-import hu.partygames.games.online.table.Task
 import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.Glow
 import hu.partygames.ui.designsystem.LocalPartyType

@@ -29,6 +29,11 @@ data class ForgerData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class FakeArtistNet(private val cards: List<Card>) : TableGame<ForgerData>() {
     override val meta = meta("fake-artist", 4, 10)
+    override fun swap(state: TableState<ForgerData>, context: ReduceContext): ForgerData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "draw 0" } ?: return null
+        return state.data.copy(deck = cards)
+    }
+
     override val rules =
         schema(rounds(1, 2, 3, default = 1), RuleSetting.Choice(LAPS, listOf(1, 2, 3), default = 2), Grade.setting)
 

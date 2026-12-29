@@ -1,5 +1,7 @@
 package hu.partygames.ui.app
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -7,6 +9,8 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.Player
@@ -19,6 +23,8 @@ import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.Chip
 import hu.partygames.ui.designsystem.ChipRow
 import hu.partygames.ui.designsystem.Field
+import hu.partygames.ui.designsystem.SideButton
+import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
 import hu.partygames.ui.designsystem.VoteButton
 import kotlin.math.roundToInt
@@ -111,15 +117,21 @@ private fun Write(task: Task.Write, view: TableView, key: Any, language: Languag
     val typed = remember(key) { mutableStateListOf(*Array(task.fields.size) { "" }) }
     // When the time is up whatever has been typed goes in.
     view.seconds?.let { Countdown(it, key) { send(typed.toList()) } }
-    task.fields.forEachIndexed { index, label ->
-        Field(typed.getOrElse(index) { "" }, { typed[index] = it.take(task.maxLength) }, label = label[language])
+    val ready = task.optional || typed.all { it.isNotBlank() }
+    val label = LocalizedText("Beküldöm", "Send")[language]
+    val single = task.fields.size == 1
+    task.fields.forEachIndexed { index, name ->
+        Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small), verticalAlignment = Alignment.Bottom) {
+            Field(
+                typed.getOrElse(index) { "" },
+                { typed[index] = it.take(task.maxLength) },
+                modifier = Modifier.weight(1f),
+                label = name[language],
+            )
+            if (single) SideButton(label, { send(typed.toList()) }, ready)
+        }
     }
-    BigButton(
-        LocalizedText("Beküldöm", "Send")[language],
-        onClick = { send(typed.toList()) },
-        enabled = task.optional || typed.all { it.isNotBlank() },
-        accent = familyAccent(),
-    )
+    if (!single) BigButton(label, onClick = { send(typed.toList()) }, enabled = ready)
     if (task.spoken) {
         TextLink(LocalizedText("Szóban mondom", "I'll say it aloud")[language], {
             send(listOf(SPOKEN))
@@ -142,7 +154,6 @@ private fun PickSeveral(task: Task.Pick, key: Any, language: Language, send: (Li
         LocalizedText("Beküldöm", "Send")[language],
         onClick = { send(chosen.map { "$it" }) },
         enabled = task.count == 0 || chosen.size == task.count,
-        accent = familyAccent(),
     )
 }
 
@@ -153,7 +164,7 @@ private fun Rate(task: Task.Rate, key: Any, language: Language, send: (List<Stri
     if (task.max - task.min < SLIDER_FROM) {
         ChipRow {
             for (value in task.min..task.max) {
-                Chip("$value", onClick = { send(listOf("$value")) }, accent = accent)
+                Chip("$value", onClick = { send(listOf("$value")) })
             }
         }
     } else {
@@ -163,7 +174,6 @@ private fun Rate(task: Task.Rate, key: Any, language: Language, send: (List<Stri
         BigButton(
             LocalizedText("Ez a tippem", "Lock it in")[language],
             onClick = { send(listOf("${value.roundToInt()}")) },
-            accent = accent,
         )
     }
 }

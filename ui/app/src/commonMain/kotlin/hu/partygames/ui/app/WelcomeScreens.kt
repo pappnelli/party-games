@@ -26,8 +26,6 @@ import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Caption
-import hu.partygames.ui.designsystem.Glow
-import hu.partygames.ui.designsystem.Gradients
 import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
@@ -38,7 +36,8 @@ import hu.partygames.ui.designsystem.SettingGroup
 import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
 import hu.partygames.ui.designsystem.WholeWords
-import hu.partygames.ui.designsystem.glow
+import hu.partygames.ui.designsystem.glass
+import hu.partygames.ui.designsystem.lit
 
 private const val STEPS = 2
 
@@ -63,8 +62,8 @@ internal fun LanguageScreen(controller: AppController) {
             verticalArrangement = Arrangement.spacedBy(Spacing.medium),
         ) {
             Text(
-                "Party\nGames",
-                style = type.displayL.copy(fontSize = 54.sp, lineHeight = 58.sp, brush = Gradients.prism),
+                "Party Games",
+                style = type.displayL.copy(color = Palette.tx).lit(Palette.pink),
                 textAlign = TextAlign.Center,
             )
             Text(
@@ -95,11 +94,11 @@ internal fun LanguageScreen(controller: AppController) {
 private fun LanguageCard(code: String, name: String, note: String, selected: Boolean, onClick: () -> Unit) {
     val type = LocalPartyType.current
     val look = if (selected) {
-        Modifier.glow(Palette.teal, Radii.large).background(Accents.teal.brush, Radii.large)
+        Modifier.glass(Radii.large, Palette.pink)
     } else {
-        Modifier.border(1.5.dp, Palette.line2, Radii.large)
+        Modifier.glass(Radii.large)
     }
-    val ink = if (selected) Palette.ink else Palette.tx
+    val ink = Palette.tx
     Row(
         Modifier.fillMaxWidth().selectable(selected, role = Role.RadioButton, onClick = onClick).then(look)
             .heightIn(min = 84.dp).padding(horizontal = Spacing.screen, vertical = Spacing.medium),
@@ -109,14 +108,14 @@ private fun LanguageCard(code: String, name: String, note: String, selected: Boo
         Box(
             Modifier.size(
                 48.dp,
-            ).border(1.dp, if (selected) Palette.ink.copy(alpha = 0.4f) else Palette.line2, Radii.small),
+            ).border(1.dp, Palette.line2, Radii.small),
             contentAlignment = Alignment.Center,
         ) {
             Text(code, style = type.label, color = ink)
         }
         Column {
             Text(name, style = type.titleM.copy(fontSize = 22.sp), color = ink)
-            Text(note, style = type.subtitle.copy(fontSize = 18.sp), color = if (selected) Palette.ink else Palette.tx3)
+            Text(note, style = type.subtitle.copy(fontSize = 18.sp), color = Palette.tx2)
         }
     }
 }
@@ -141,13 +140,12 @@ internal fun WelcomeScreen(controller: AppController) {
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
             Box(
-                Modifier.padding(bottom = Spacing.small).size(132.dp).glow(Palette.teal, CircleShape, Glow.HINT)
-                    .background(Palette.bg.copy(alpha = 0.9f), CircleShape).border(2.dp, Palette.teal, CircleShape),
+                Modifier.padding(bottom = Spacing.small).size(110.dp).glass(CircleShape),
                 contentAlignment = Alignment.Center,
             ) {
                 PartyIcon("sparkle", grad = IconGrad.TEAL, size = 62.dp)
             }
-            Caption(t("2 / $STEPS · neked hogy kényelmes?", "2 / $STEPS · what suits you?"), Palette.teal)
+            Caption(t("2 / $STEPS · neked hogy kényelmes?", "2 / $STEPS · what suits you?"))
             WholeWords(
                 t("Fény és mozgás", "Light and motion"),
                 type.displayM.copy(fontSize = 32.sp, color = Palette.tx),

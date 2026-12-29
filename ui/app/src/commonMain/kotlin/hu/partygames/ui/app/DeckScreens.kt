@@ -1,16 +1,16 @@
 package hu.partygames.ui.app
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.unit.sp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
+import hu.partygames.core.model.Player
 import hu.partygames.core.text.NameTemplate
 import hu.partygames.games.deck.SpinnerAction
 import hu.partygames.games.deck.SpinnerRules
@@ -19,11 +19,9 @@ import hu.partygames.games.deck.TruthOrDareAction
 import hu.partygames.games.deck.TruthOrDareState
 import hu.partygames.games.neverhaveiever.NhieAction
 import hu.partygames.games.neverhaveiever.NhieView
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.BigTitle
 import hu.partygames.ui.designsystem.BodyText
-import hu.partygames.ui.designsystem.Gradients
-import hu.partygames.ui.designsystem.HudPart
 import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.NoteRow
@@ -31,10 +29,7 @@ import hu.partygames.ui.designsystem.Notice
 import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
 import hu.partygames.ui.designsystem.SectionTitle
-import hu.partygames.ui.designsystem.Spacing
-import hu.partygames.ui.designsystem.Sticker
 import hu.partygames.ui.designsystem.TextLink
-import hu.partygames.ui.designsystem.WholeWords
 
 /** Used by "Never have I ever" and "Who is most likely to". */
 @Composable
@@ -50,7 +45,6 @@ internal fun PickDeckScreen(play: Play<NhieAction, NhieView>, question: Localize
         end = NhieAction.EndGame,
         heading = deckHeading(
             play.t("kérdés-pakli", "question deck"),
-            if (most) "who?" else "never!",
             "${view.round}/${view.totalRounds}",
         ),
         moment = round,
@@ -68,6 +62,7 @@ internal fun PickDeckScreen(play: Play<NhieAction, NhieView>, question: Localize
     ) {
         RoleLine("megaphone", "${play.t("Felolvassa", "Reading")}: ${view.reader.name}", IconGrad.TEAL)
         DeckCard(view.players, view.reader.language, name) { statement[it] }
+        if (most) TogetherCount(play.language)
         Text(
             shared(view.players, play.language) { question[it] },
             Modifier.fillMaxWidth(),
@@ -75,7 +70,6 @@ internal fun PickDeckScreen(play: Play<NhieAction, NhieView>, question: Localize
             color = Palette.tx,
             textAlign = TextAlign.Center,
         )
-        if (most) TogetherCount(play.language)
         PlayerChips(view.players, view.confessed) { play.send(NhieAction.ToggleConfessed(it)) }
         if (view.storyMode && view.confessed.isNotEmpty()) {
             Notice(play.t("Meséljétek el! (30 mp)", "Tell the story! (30 s)"))
@@ -97,12 +91,7 @@ internal fun SpinnerScreen(play: Play<SpinnerAction, SpinnerState>) {
         play = play,
         title = name,
         end = SpinnerAction.End,
-        heading = deckHeading(play.t("kérdés-pakli", "question deck"), "spin!", count).copy(
-            hud = listOf(
-                HudPart(play.t("kérdés-pakli", "question deck"), Palette.pink),
-                HudPart("${view.players.size} ${play.t("játékos", "players")}"),
-            ),
-        ),
+        heading = deckHeading(null, count),
         moment = count,
         actions = {
             BigButton(play.t("Következő", "Next"), onClick = { play.send(SpinnerAction.Next) })
@@ -169,7 +158,6 @@ internal fun TruthOrDareScreen(play: Play<TruthOrDareAction, TruthOrDareState>) 
         end = TruthOrDareAction.End,
         heading = deckHeading(
             kind ?: t("felelsz vagy mersz", "truth or dare"),
-            "dare!",
             "${t("Kör", "Turn")} ${view.turn + 1}",
         ),
         actions = {
@@ -177,27 +165,16 @@ internal fun TruthOrDareScreen(play: Play<TruthOrDareAction, TruthOrDareState>) 
                 BigButton(t("Megcsináltam", "Done"), icon = "check-circle", onClick = {
                     play.send(TruthOrDareAction.Done)
                 })
-                PartySecondaryButton(
-                    t("Nem vállalom", "I refuse"),
-                    { play.send(TruthOrDareAction.Refuse) },
-                    accent = Accents.pink,
-                    icon = "x-circle",
-                )
-            }
-        },
-        aside = {
-            if (card != null) {
-                TextLink(
-                    t("Másik kártya", "Another card"),
-                    { play.send(TruthOrDareAction.Skip) },
-                    color = Palette.pink,
-                    icon = "shuffle",
-                )
+                FlowRow(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) {
+                    TextLink(t("Nem vállalom", "I refuse"), { play.send(TruthOrDareAction.Refuse) }, icon = "x-circle")
+                    val other = t("Másik kártya", "Another card")
+                    TextLink(other, { play.send(TruthOrDareAction.Skip) }, icon = "shuffle")
+                }
             }
         },
     ) {
         if (card == null) {
-            Choice(play, view.current.name, ::t)
+            Choice(play, view.current, ::t)
         } else {
             val wild = strings(language).spiceLevels.getOrNull(card.spice)
             val title = (kind ?: "").replaceFirstChar { it.uppercase() }
@@ -208,30 +185,19 @@ internal fun TruthOrDareScreen(play: Play<TruthOrDareAction, TruthOrDareState>) 
 
 /** Truth or dare, before the player has picked. */
 @Composable
-private fun Choice(play: Play<TruthOrDareAction, TruthOrDareState>, name: String, t: (String, String) -> String) {
+private fun Choice(play: Play<TruthOrDareAction, TruthOrDareState>, player: Player, t: (String, String) -> String) {
     val type = LocalPartyType.current
-    Column(
-        Modifier.fillMaxWidth().padding(top = Spacing.section),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Text(t("most te jössz", "your turn"), style = type.subtitle.copy(fontSize = 26.sp), color = Palette.blush)
-        WholeWords(name, type.displayL.copy(brush = Gradients.title))
+    Column {
+        BodyText(t("Most te jössz:", "Your turn:"))
+        BigTitle(player.name, 84, player.light)
         BodyText(
             t("Válassz, mielőtt a többiek döntenek helyetted.", "Choose before the others choose for you."),
-            align = TextAlign.Center,
         )
     }
     BigButton(t("Felelek", "Truth"), icon = "question", onClick = { play.send(TruthOrDareAction.Choose(true)) })
     PartySecondaryButton(
         t("Merek", "Dare"),
         { play.send(TruthOrDareAction.Choose(false)) },
-        accent = Accents.pink,
         icon = "fire",
     )
-    Column(
-        Modifier.fillMaxWidth().padding(top = Spacing.section),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Sticker("no chicken", Accents.pink.brush)
-    }
 }

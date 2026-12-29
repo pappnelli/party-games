@@ -12,6 +12,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Density
+import hu.partygames.ui.designsystem.LocalScene
 import hu.partygames.ui.designsystem.PartyTheme
 import hu.partygames.ui.designsystem.Performance
 import kotlinx.coroutines.delay
@@ -53,6 +54,8 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
             LocalSideGame provides controller::startSide,
             LocalBadCards provides controller.badCards,
             LocalUndo provides controller.undo,
+            LocalAbout provides controller.aboutQuestions(),
+            LocalScene provides controller.tour.sceneOf(controller.screen, controller.game.id),
         ) {
             // Remembers each screen's scroll position, so "back" returns to where you were in the list.
             val screens = rememberSaveableStateHolder()
@@ -65,6 +68,9 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
                         Screen.PLAYING -> Playing(controller)
                         Screen.RESULTS -> ResultsScreen(controller)
                         Screen.AWARDS -> AwardsScreen(controller)
+                        Screen.NEXT -> NextGameScreen(controller)
+                        Screen.ABOUT -> AboutScreen(controller)
+                        Screen.PAST -> PastScreen(controller)
                         Screen.CHAOS -> ChaosScreen(controller)
                         Screen.MIX -> MixScreen(controller)
                         Screen.ONLINE -> OnlineScreen(controller)
@@ -75,6 +81,7 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
                         Screen.WELCOME -> WelcomeScreen(controller)
                     }
                 }
+                if (platform.opening) OpeningScreen(controller, controller.tour.city)
                 UndoBar(controller.undo, controller.language, Modifier.align(Alignment.TopCenter))
             }
         }
@@ -94,6 +101,7 @@ private fun Playing(controller: AppController) {
             LocalTwists provides twists,
             LocalGame provides game,
             LocalLeave provides controller.leave,
+            LocalScene provides playScene(id),
         ) {
             running.Content(controller.language) {
                 if (side != null) controller.finishSide() else controller.finishGame()

@@ -42,15 +42,26 @@ data class SketchState(
     val turn: Int = 0,
     val totalTurns: Int,
     val phase: SketchPhase = SketchPhase.PASS,
+    /** The agreed teams in their order of playing; empty when they simply alternate round the table. */
+    val sides: List<List<PlayerId>> = emptyList(),
     override val scores: Map<PlayerId, Int> = emptyMap(),
     override val finished: Boolean = false,
 ) : GameView {
     val card: Card? get() = deck.firstOrNull()
-    val performer: Player get() = players[turn % players.size]
+
+    /** The teams take turns, and so do the members within each. */
+    val performer: Player
+        get() {
+            val side = sides.getOrNull(if (sides.isEmpty()) 0 else turn % sides.size)
+                ?: return players[turn % players.size]
+            val next = side[turn / sides.size % side.size]
+            return players.first { it.id == next }
+        }
     val linesLeft: Int? get() = if (lines == 0) null else lines - strokes.size
 
-    /** Two teams, alternating around the table (used by Activity). */
-    fun team(player: Player): Int = players.indexOf(player) % 2
+    /** Without agreed teams there are two, alternating around the table. */
+    fun team(player: Player): Int =
+        if (sides.isEmpty()) players.indexOf(player) % 2 else sides.indexOfFirst { player.id in it }
 }
 
 sealed interface SketchAction {
@@ -102,8 +113,17 @@ class Sketch(private val cards: List<Card>, private val teams: Boolean, private 
     )
 
     override fun setup(context: SetupContext): SketchState {
-        val turns = context.players.size * context.rules.number(SketchRules.ROUNDS)
-        val deck = cards.dealt(context, turns)
+        // Whoever opens the game is first in the first team.
+        val seats = context.players.map { it.id }
+        val sides = if (!teams) {
+            emptyList()
+        } else {
+            context.teams.map { it.sortedBy(seats::indexOf) }
+                .sortedBy { seats.indexOf(it.first()) }
+        }
+        val turns = if (sides.isEmpty()) seats.size else sides.size * sides.maxOf { it.size }
+        val total = turns * context.rules.number(SketchRules.ROUNDS)
+        val deck = cards.dealt(context, total)
         return SketchState(
             players = context.players,
             deck = deck,
@@ -111,7 +131,8 @@ class Sketch(private val cards: List<Card>, private val teams: Boolean, private 
             teams = teams,
             seconds = context.rules.number(SketchRules.SECONDS),
             lines = if (air) 0 else context.rules.number(SketchRules.LINES),
-            totalTurns = turns,
+            sides = sides,
+            totalTurns = total,
             finished = deck.isEmpty(),
         )
     }

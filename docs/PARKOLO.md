@@ -159,6 +159,10 @@ A 0–11. csomag kész, a `main` ágon; részletek a DESIGN-TERV.md-ben. Még h�
 - Királykupa piros lapjai: a betű sötétebb rózsaszín lett, hogy olvasható legyen.
 - Széles képernyős beállítás (N02): **kész** (két hasáb).
 
+### Este menete és Rólunk (2026-12-29)
+
+Kész: két fül (Játékok, Buli), új töltőképernyő és ikon, az este állapotai, ajánló, kihagyás egy játékra, Rólunk-kérdések, új játéknevek, csapatok, játékonként egy vagy több telefon, új buli-mix (DESIGN-TERV 28.). Hátravan: az este csapatai a szobában játszott Sörpong-bajnokságban (ott még az app sorsol).
+
 ### Új külső (2026-12-29)
 
 A közös elemek, a kezdőlap, a beállítások és a Bomba kész (DESIGN-TERV 27.). Hátravan: a többi játék saját képernyőinek finomítása, a Bulitábla pályája, a Busz és a TV-nézet elrendezése.
@@ -173,9 +177,9 @@ A közös elemek, a kezdőlap, a beállítások és a Bomba kész (DESIGN-TERV 2
 
 ---
 
-## 🕐 Lapok teljes átnézése és nehézségi skála (2026-12-29, kész, összefésülésre vár)
+## 🕐 Lapok teljes átnézése és nehézségi skála (2026-12-29, kész)
 
-Hely: `C:\Users\PappNelli\party-games-lapok`, `wip-lapok` ág, **nincs commitolva**.
+Hely: `C:\Users\PappNelli\party-games-lapok`, `wip-lapok` ág, commitolva, az `uj-design` 06635dc commitjával összefésülve. Nincs feltöltve.
 
 - Kész: mind a 45 pakli átolvasva és javítva; új `level: 1–3` mező (könnyű, közepes, nehéz); „Nehézség” és „Merészség” beállítás a paklis játékokban; a csavarok hibás szövegei javítva; a Káosz mód egyre nehezebb lapokat ad; a Blöffölő új tényei a weben ellenőrizve; tesztek, detekt és formázás rendben.
-- Hátravan: összefésülés a fő mappa commitolatlan munkájával (a `frequency.yaml` innen indult), és kipróbálás telefonon, jók-e a szintek.
+- Hátravan: átvenni az `uj-design` ágba, ha a fő mappa folyamatban lévő munkája (ikonok, képernyők) commitolva van; utána kipróbálni telefonon, jók-e a szintek.

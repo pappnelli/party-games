@@ -131,6 +131,10 @@ data class ChallengeData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class PhotoChallenge(private val cards: List<Card>) : TableGame<ChallengeData>() {
     override val meta = meta("photo-challenge", 3, 12)
+    override fun swap(state: TableState<ChallengeData>, context: ReduceContext): ChallengeData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "shoot" } ?: return null
+        return state.data.copy(deck = cards)
+    }
     override val rules =
         schema(
             rounds(3, 5, 8, default = 3),

@@ -26,19 +26,22 @@ data class CupData(
 )
 
 /**
- * The scorekeeper of a beer pong or flip cup tournament: draws teams and the bracket; the matches are
- * played at a real table and whoever holds the phone taps the winner. Steps "match:N" and "cup".
+ * The scorekeeper of a beer pong or flip cup tournament: takes the agreed teams or draws them, and draws the
+ * bracket; the matches are played at a real table and whoever holds the phone taps the winner. Steps "match:N"
+ * and "cup".
  */
 class CupNight : TableGame<CupData>() {
     override val meta = meta("cup-night", 2)
     override val rules = schema(RuleSetting.Choice(CupRules.TEAM, listOf(1, 2, 3, 4), default = 2))
 
-    override fun deal(context: SetupContext) = CupData(context.rules.number(CupRules.TEAM)) to 1
+    override fun deal(context: SetupContext) = CupData(context.rules.number(CupRules.TEAM), context.teams) to 1
 
     override fun open(state: TableState<CupData>, context: ReduceContext): Opening<CupData> {
         val count = maxOf(2, state.players.size / state.data.size)
         val shuffled = state.ids.shuffled(context.random)
-        val teams = (0 until count).map { team -> shuffled.filterIndexed { index, _ -> index % count == team } }
+        val teams = state.data.teams.ifEmpty {
+            (0 until count).map { team -> shuffled.filterIndexed { index, _ -> index % count == team } }
+        }
         val data = state.data.copy(teams = teams, bracket = Bracket(teams.indices.toList()))
         return Opening(data, "match:0")
     }

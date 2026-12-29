@@ -19,7 +19,6 @@ import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
@@ -33,6 +32,8 @@ import androidx.compose.ui.window.DialogProperties
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.drawFingers
 import hu.partygames.core.model.Language
+import hu.partygames.core.model.Player
+import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.Chip
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
@@ -44,13 +45,19 @@ import kotlinx.coroutines.delay
 /** How long the fingers have to stay as they are before the draw. */
 private const val HOLD_MS = 2_500L
 private const val MAX_TEAMS = 4
-private val TEAM_COLORS = listOf(Color(0xFFFF4D8D), Color(0xFF22C3E6), Color(0xFFFFB627), Color(0xFF7ED957))
+internal val TEAM_COLORS = listOf(Color(0xFFFF4D8D), Color(0xFF22C3E6), Color(0xFFFFB627), Color(0xFF7ED957))
 
 private class Finger(val at: Offset, val team: Int? = null)
 
 /** Everybody puts a finger on the screen, and the phone picks who starts or splits them into teams. */
 @Composable
-internal fun FingerPicker(language: Language, onClose: () -> Unit) {
+internal fun FingerPicker(
+    language: Language,
+    names: List<Player>,
+    onStarter: (String) -> Unit,
+    onTeams: (Map<String, Int>) -> Unit,
+    onClose: () -> Unit,
+) {
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val platform = LocalPlatform.current
     var teams by remember { mutableStateOf(1) }
@@ -133,10 +140,29 @@ internal fun FingerPicker(language: Language, onClose: () -> Unit) {
                         }
                     }
                 }
+                // The phone cannot tell whose finger it was, so the table says it.
+                if (drawn && teams == 1 && names.isNotEmpty()) {
+                    StarterRow(t("Kié az ujj?", "Whose finger?"), names, null) { it?.let(onStarter) }
+                }
+                if (drawn && teams > 1 && names.size >= teams) Colours(language, names, teams, onTeams)
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
                     TextLink(t("Bezárás", "Close"), onClose, icon = "x-circle")
                 }
             }
         }
+    }
+}
+
+/** Everybody taps themselves until the colour is that of their finger; then these are the teams of the evening. */
+@Composable
+private fun Colours(language: Language, names: List<Player>, teams: Int, onTeams: (Map<String, Int>) -> Unit) {
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    var given by remember(teams) { mutableStateOf(emptyMap<String, Int>()) }
+    val light = { player: Player -> TEAM_COLORS[given[player.name] ?: 0] }
+    PeopleRow(t("Koppints magadra a színedig.", "Tap yourself to your colour."), names, { it.name in given }, light) {
+        given = given + (it.name to ((given[it.name] ?: -1) + 1) % teams)
+    }
+    if (given.size == names.size && given.values.toSet().size > 1) {
+        BigButton(t("Legyenek ezek a csapatok", "Keep these teams"), { onTeams(given) })
     }
 }

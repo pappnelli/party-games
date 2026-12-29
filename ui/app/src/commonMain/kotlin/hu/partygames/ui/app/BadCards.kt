@@ -12,7 +12,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import hu.partygames.core.content.CardIndex
 import hu.partygames.core.content.LocalizedText
@@ -21,7 +20,6 @@ import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PartyDialog
-import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
 
 private const val REMEMBERED = 4000
@@ -73,6 +71,20 @@ val LocalRedraw = staticCompositionLocalOf<(() -> Unit)?> { null }
  */
 @Composable
 internal fun BadCardButton(shown: LocalizedText, language: Language, trade: Boolean = true) {
+    if (LocalBadCards.current.find(shown.hu) == null) return
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+        CardTools(shown, language, trade) { text, icon, onClick -> TextLink(text, onClick, icon = icon) }
+    }
+}
+
+/** The two links of a card, drawn by [link], on a line of their own or in the corner of the card. */
+@Composable
+internal fun CardTools(
+    shown: LocalizedText,
+    language: Language,
+    trade: Boolean = true,
+    link: @Composable (String, String, () -> Unit) -> Unit,
+) {
     val bad = LocalBadCards.current
     val card = remember(bad, shown.hu) { bad.find(shown.hu) } ?: return
     LaunchedEffect(card) { bad.see(card) }
@@ -82,13 +94,8 @@ internal fun BadCardButton(shown: LocalizedText, language: Language, trade: Bool
     } else {
         LocalizedText("Rossz lap?", "Bad card?")
     }
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Spacing.block, Alignment.End)) {
-        if (redraw != null) {
-            val other = LocalizedText("Másik lap", "Another card")
-            TextLink(other[language], redraw, icon = "shuffle")
-        }
-        TextLink(label[language], { bad.toggle(card) }, color = Palette.tx2)
-    }
+    if (redraw != null) link(LocalizedText("Másik lap", "Another card")[language], "arrows-clockwise", redraw)
+    link(label[language], "flag") { bad.toggle(card) }
 }
 
 /**

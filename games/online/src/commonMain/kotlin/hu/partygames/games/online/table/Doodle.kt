@@ -30,6 +30,11 @@ data class DoodleData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class DoodleDuel(private val cards: List<Card>) : TableGame<DoodleData>() {
     override val meta = meta("doodle-duel", 3, 12)
+    override fun swap(state: TableState<DoodleData>, context: ReduceContext): DoodleData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "draw" } ?: return null
+        return reopened(state, state.data.copy(deck = cards), context)
+    }
+
     override val rules = schema(rounds(1, 2, 3, default = 1), Grade.setting)
 
     override fun deal(context: SetupContext): Pair<DoodleData, Int> {

@@ -16,7 +16,6 @@ import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.Field
 import hu.partygames.ui.designsystem.Heading
-import hu.partygames.ui.designsystem.HudPart
 import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
@@ -41,14 +40,8 @@ internal fun ChaosScreen(controller: AppController) {
         title = t("Szabálykártyák", "Rule cards"),
         heading = Heading(
             subtitle = t("káosz minden játék fölött", "chaos over every game"),
-            tag = "chaos",
             onBack = { controller.back() },
             backLabel = strings(language).back,
-            hud = listOf(
-                HudPart(t("10 percenként", "every 10 min"), Palette.pink),
-                HudPart(t("új szabály", "a new rule")),
-                HudPart(if (chaos.on) t("be", "on") else t("ki", "off"), Palette.teal),
-            ),
         ),
     ) {
         BodyText(
@@ -96,7 +89,6 @@ internal fun ChaosScreen(controller: AppController) {
                         "x-circle",
                         t("Törlés", "Delete"),
                         onClick = { undo.remove(chaos.own, rule, rule) },
-                        grad = IconGrad.VIOLET,
                     )
                 }
             }

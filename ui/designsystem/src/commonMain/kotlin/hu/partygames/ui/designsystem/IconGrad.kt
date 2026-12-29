@@ -12,8 +12,8 @@ enum class IconGrad(internal val colors: List<Color>) {
     GREEN(Accents.green.colors),
     GOLD(Accents.gold.colors),
     PRISM(listOf(Palette.pink, Palette.violet, Palette.blue, Palette.teal)),
-    LIGHT(listOf(Palette.shine, Color(0xFFD9CCFF))),
-    INK(listOf(Palette.ink, Color(0xFF2A0F3A))),
+    LIGHT(listOf(Palette.tx, Color(0xFFFFE3D0))),
+    INK(listOf(Palette.ink, Color(0xFF43102F))),
 }
 
 /** The gradient that goes with an accent. */

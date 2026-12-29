@@ -65,7 +65,7 @@ class Paranoia(private val cards: List<Card>) :
         return ParanoiaState(
             players = context.players,
             deck = deck,
-            asker = context.players.random(context.random),
+            asker = context.players.first(),
             totalRounds = minOf(context.rules.number(ParanoiaRules.ROUNDS), deck.size),
             finished = deck.isEmpty(),
         )

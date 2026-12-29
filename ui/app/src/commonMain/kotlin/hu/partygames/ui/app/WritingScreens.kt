@@ -4,6 +4,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.snapshots.SnapshotStateList
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.key.Key
+import androidx.compose.ui.input.key.key
+import androidx.compose.ui.input.key.onPreviewKeyEvent
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.games.writing.WritingAction
 import hu.partygames.games.writing.WritingPhase
@@ -38,7 +42,7 @@ internal fun WritingScreen(play: Play<WritingAction, WritingState>, fields: List
         play = play,
         title = gameName(play.language, subtitle),
         end = WritingAction.End,
-        heading = deckHeading(subtitle, tag, count),
+        heading = deckHeading(subtitle, count),
         moment = "writing",
         actions = { WritingButtons(play, typed) },
     ) {
@@ -48,7 +52,7 @@ internal fun WritingScreen(play: Play<WritingAction, WritingState>, fields: List
                 if (view.writing) {
                     Writing(play, fields, typed)
                 } else {
-                    HandOver(writer, Accents.teal) { play.send(WritingAction.Start) }
+                    HandOver(writer) { play.send(WritingAction.Start) }
                 }
             }
 
@@ -65,15 +69,23 @@ private fun Writing(
 ) {
     val view = play.view
     val writer = view.players[view.writer]
+    OnlyFor(writer)
     view.prompt?.let { prompt ->
-        DeckCard(listOf(writer), writer.language, writer.t("Kérdés", "Question"), accent = Accents.teal) {
+        val kicker = if (fields.size > 1) {
+            writer.t("Ötletnek, nem kötelező", "An idea, if you like")
+        } else {
+            writer.t("Kérdés", "Question")
+        }
+        DeckCard(listOf(writer), writer.language, kicker) {
             prompt.text[it]
         }
     }
     fields.forEachIndexed { index, label ->
         Field(
             typed[index],
-            { typed[index] = it.take(LONGEST) },
+            // A new line has no use here, and after one the browser deleted two letters at a time.
+            { typed[index] = it.replace("\n", "").take(LONGEST) },
+            modifier = Modifier.onPreviewKeyEvent { it.key == Key.Enter || it.key == Key.NumPadEnter },
             label = label[writer.language],
             hint = if (fields.size == 1) {
                 "${typed[index].length}/$LONGEST · ${writer.t("senki sem látja, ki írta", "nobody sees who wrote it")}"
@@ -81,6 +93,7 @@ private fun Writing(
                 null
             },
             singleLine = false,
+            low = fields.size > 1,
         )
     }
 }
@@ -93,7 +106,7 @@ private fun Guessing(play: Play<WritingAction, WritingState>, lines: Int) {
     val revealed = view.phase == WritingPhase.REVEAL
     val author = view.author?.name.orEmpty()
     if (lines > 1) {
-        BigName(play.t("mondatai", "statements by"), author, Accents.teal)
+        BigName(play.t("mondatai", "statements by"), author)
         view.lineOrder.forEachIndexed { number, line ->
             val lie = revealed && line == lines - 1
             AnswerLine(number + 1, entry.lines[line], if (lie) play.t("kamu", "lie") else null)
@@ -103,7 +116,7 @@ private fun Guessing(play: Play<WritingAction, WritingState>, lines: Int) {
             Caption(play.t("valaki ezt írta", "somebody wrote"))
             view.lineOrder.forEach { Headline("„${entry.lines[it]}”") }
         }
-        if (revealed) BigName(play.t("írta", "written by"), author, Accents.teal)
+        if (revealed) BigName(play.t("írta", "written by"), author)
     }
     if (revealed) {
         SectionTitle(play.t("Koppints azokra, akik eltalálták:", "Tap everyone who got it:"))
@@ -130,7 +143,6 @@ private fun WritingButtons(play: Play<WritingAction, WritingState>, typed: List<
                 view.players[view.writer].t("Kész, elrejtem", "Done, hide it"),
                 onClick = { play.send(WritingAction.Submit(typed.toList())) },
                 enabled = typed.all { it.isNotBlank() },
-                accent = Accents.teal,
                 icon = "eye-slash",
             )
         }
@@ -138,14 +150,12 @@ private fun WritingButtons(play: Play<WritingAction, WritingState>, typed: List<
         WritingPhase.GUESS -> BigButton(
             play.t("Fedd fel", "Reveal"),
             onClick = { play.send(WritingAction.Reveal) },
-            accent = Accents.teal,
             icon = "eye",
         )
 
         WritingPhase.REVEAL -> BigButton(
             play.t("Következő", "Next"),
             onClick = { play.send(WritingAction.Next) },
-            accent = Accents.teal,
         )
     }
 }

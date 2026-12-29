@@ -32,17 +32,17 @@ import kotlinx.coroutines.delay
 private const val FRAME = 16L
 
 /**
- * The pictured round on several phones: the pictures come by the server's clock, the last one at
- * [Task.Buzz.goAt] fits the task. Nothing changes colour, the picture itself is the signal.
+ * The pictured round on several phones: the pictures come by the server's clock, and the one that fits
+ * the task at [Task.Buzz.goAt]. Nothing changes colour, the picture itself is the signal.
  */
 @Composable
 internal fun SignalBuzzer(task: Task.Buzz, key: Any, language: Language, now: () -> Long, onPress: () -> Unit) {
     var shown by remember(key) { mutableStateOf(-1) }
     LaunchedEffect(key) {
         val last = task.pictures.lastIndex
+        val beat = task.beat.coerceAtLeast(1)
         while (shown < last) {
-            val left = (task.goAt - now()).coerceAtLeast(0)
-            shown = last - ((left + task.beat - 1) / task.beat.coerceAtLeast(1)).toInt()
+            shown = (task.fits + (now() - task.goAt).floorDiv(beat)).coerceAtMost(last.toLong()).toInt()
             delay(FRAME)
         }
     }

@@ -25,17 +25,21 @@ internal fun familyAccent(): Accent = when (LocalGame.current?.family) {
 @Composable
 internal fun TitleCard(players: List<Player>, main: Language, text: (Language) -> String) {
     val kicker = gameName(main, LocalizedText("most", "now")[main])
-    DeckCard(players, main, kicker, accent = familyAccent(), text = text)
+    DeckCard(players, main, kicker, text = text)
 }
 
+private const val SHORT_SECRET = 60
+
+/** @param signed something above already says who may look. */
 @Composable
-internal fun Secret(lines: List<LocalizedText>, language: Language) {
+internal fun Secret(lines: List<LocalizedText>, language: Language, signed: Boolean = false) {
     if (lines.isEmpty()) return
     val accent = familyAccent()
+    if (!signed) OnlyYou(language)
     SectionCard(accent = accent.glow) {
-        Caption(LocalizedText("Csak te látod", "Only you see this")[language], accent.glow)
         lines.forEach {
-            BodyText(it[language])
+            // A word or a number to aim for is what the step is about, so it stands large.
+            if (it[language].length <= SHORT_SECRET) Headline(it[language]) else BodyText(it[language])
             BadCardButton(it, language)
         }
     }

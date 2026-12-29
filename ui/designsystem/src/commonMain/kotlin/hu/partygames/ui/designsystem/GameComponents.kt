@@ -2,7 +2,6 @@ package hu.partygames.ui.designsystem
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
@@ -36,47 +35,64 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 
-private const val FLOAT_MILLIS = 3400
 private const val SPIN_MILLIS = 6000
 private const val PULSE_MILLIS = 1000
 private const val SPARK_MILLIS = 600
 
 /**
- * The big card of a question or a dare, in the family's colour with dark text.
+ * The question or the dare itself: large words straight on the picture.
  *
  * @param other the same text in the group's other languages.
+ * @param kicker what to do with it, above.
+ * @param corner a few words at the right of that.
  */
 @Composable
 fun BigCard(
     text: String,
-    accent: Accent = Accents.pink,
     other: String? = null,
     kicker: String? = null,
     corner: String? = null,
+    /** Links about the card itself, on a line of their own under it. */
+    tools: (@Composable () -> Unit)? = null,
 ) {
     val type = LocalPartyType.current
-    val shape = Radii.large
-    val float = rememberLoop(FLOAT_MILLIS, back = true)
-    Column(
-        Modifier.fillMaxWidth().graphicsLayer { translationY = -3.dp.toPx() * float.value }
-            .glow(accent.glow, shape).background(accent.brush, shape).jelly(CARD_CORNER).clip(shape)
-            .padding(start = 22.dp, end = 22.dp, top = 26.dp, bottom = 22.dp),
-        verticalArrangement = Arrangement.spacedBy(Spacing.medium),
-    ) {
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         if (kicker != null || corner != null) {
+            // With large letters the corner goes under the kicker instead of squeezing it.
             FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                val style = type.label.copy(fontSize = 11.sp, color = Palette.ink.copy(alpha = 0.8f))
-                Text(kicker.orEmpty().uppercase(), style = style)
-                Text(corner.orEmpty().uppercase(), style = style)
+                Text(
+                    kicker.orEmpty().replaceFirstChar { it.uppercase() },
+                    style = type.bodyL.copy(fontSize = 18.sp),
+                    color = Palette.tx,
+                )
+                corner?.let { Text(it, style = type.bodyM, color = Palette.tx2) }
             }
         }
-        val main = type.titleL.copy(fontSize = 30.sp, lineHeight = 34.sp, color = Palette.ink)
-        WholeWords(text, main, Modifier.fillMaxWidth(), TextAlign.Start)
-        other?.let { Text(it, style = type.subtitle.copy(fontSize = 21.sp), color = Palette.ink) }
+        val size = when {
+            text.length < SHORT_CARD -> 38
+            text.length < LONG_CARD -> 32
+            else -> 27
+        }
+        val main = type.titleL.copy(
+            fontSize = size.sp,
+            lineHeight = (size * CARD_LINE).sp,
+            letterSpacing = (-0.02f).em,
+            color = Palette.tx,
+        )
+        WholeWords(text, main.lit(Palette.shadow), Modifier.fillMaxWidth(), TextAlign.Start)
+        other?.let { Text(it, style = type.bodyL, color = Palette.tx2) }
+        tools?.let {
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) { it() }
+        }
     }
 }
+
+private const val SHORT_CARD = 40
+private const val LONG_CARD = 110
+private const val CARD_LINE = 1.17f
 
 /** The rule card in force, on top of every game; a tap swaps it. */
 @Composable
@@ -86,9 +102,7 @@ fun ChaosBar(label: String, text: String, onClick: () -> Unit) {
     val spin = rememberLoop(SPIN_MILLIS)
     val source = remember { MutableInteractionSource() }
     Row(
-        Modifier.fillMaxWidth().pressable(source).glow(Palette.yellow, shape, Glow.HINT)
-            .background(Palette.panelBottom, shape).background(Palette.yellow.copy(alpha = 0.08f), shape)
-            .border(1.dp, Palette.yellow.copy(alpha = 0.55f), shape).clip(shape)
+        Modifier.fillMaxWidth().pressable(source).glass(shape, Palette.gold).clip(shape)
             .clickable(source, indication = FocusRing, role = Role.Button, onClick = onClick)
             .heightIn(min = Heights.touch).padding(horizontal = 14.dp, vertical = Spacing.medium),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
@@ -96,7 +110,7 @@ fun ChaosBar(label: String, text: String, onClick: () -> Unit) {
     ) {
         PartyIcon("spiral", Modifier.graphicsLayer { rotationZ = spin.value * FULL_TURN }, IconGrad.YELLOW, 26.dp)
         Column {
-            Text(label.uppercase(), style = type.label.copy(fontSize = 11.sp), color = Palette.yellow)
+            Text(label, style = type.label, color = Palette.tx2)
             Text(text, style = type.bodyM.copy(fontWeight = type.button.fontWeight), color = Palette.tx)
         }
     }
@@ -108,31 +122,24 @@ fun NoteRow(text: String, icon: String = "push-pin", grad: IconGrad = IconGrad.O
     val type = LocalPartyType.current
     val shape = Radii.field
     Row(
-        Modifier.fillMaxWidth().background(Palette.shine.copy(alpha = 0.04f), shape)
-            .border(1.dp, Palette.line, shape).padding(horizontal = 14.dp, vertical = Spacing.medium),
+        Modifier.fillMaxWidth().glass(shape).padding(horizontal = 14.dp, vertical = Spacing.medium),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         PartyIcon(icon, grad = grad, size = 20.dp)
         Text(text, Modifier.weight(1f), style = type.bodyM, color = Palette.tx)
-        trailing?.let { Text(it, style = type.label.copy(fontSize = 11.sp), color = Palette.yellow) }
+        trailing?.let { Text(it, style = type.label, color = Palette.tx2) }
     }
 }
 
 /**
- * The countdown ring. The last ten seconds pulse in pink.
+ * The countdown ring: a neon tube that burns down. In the last ten seconds it pulses in red.
  *
  * @param left share of the time still left, from 1 down to 0.
  */
 @Composable
-fun CountdownRing(
-    shown: String,
-    left: Float,
-    urgent: Boolean = false,
-    accent: Accent = Accents.yellow,
-    caption: String? = null,
-) {
-    val colors = if (urgent) Accents.pink else accent
+fun CountdownRing(shown: String, left: Float, urgent: Boolean = false, caption: String? = null) {
+    val light = if (urgent) Palette.coral else sceneAccent.glow
     val pulse = rememberLoop(PULSE_MILLIS, back = true)
     Box(
         Modifier.fillMaxWidth().graphicsLayer {
@@ -144,21 +151,24 @@ fun CountdownRing(
     ) {
         val small = LocalSmallRing.current
         Canvas(Modifier.size(if (small) SMALL_RING else RING)) {
-            val width = 17.dp.toPx()
-            val arc = Size(size.width - width, size.height - width)
-            val corner = Offset(width / 2, width / 2)
-            val halo = listOf(colors.to.copy(alpha = 0.3f), Color.Transparent)
-            drawCircle(Brush.radialGradient(halo, center, size.width * HALO_REACH), size.width * HALO_REACH)
-            drawCircle(Palette.bg, size.width / 2 - width / 2)
-            drawArc(Palette.surf3, 0f, FULL_TURN, false, corner, arc, style = Stroke(width))
+            val width = 5.dp.toPx()
+            val inset = 12.dp.toPx()
+            val arc = Size(size.width - 2 * inset, size.height - 2 * inset)
+            val corner = Offset(inset, inset)
+            drawCircle(Palette.bg.copy(alpha = 0.45f), arc.width / 2)
+            drawCircle(Palette.line, arc.width / 2, style = Stroke(width))
             rotate(-QUARTER_TURN) {
-                val sweep = Brush.sweepGradient(listOf(colors.from, colors.to, colors.from))
-                drawArc(sweep, 0f, FULL_TURN * left.coerceIn(0f, 1f), false, corner, arc, style = Stroke(width))
+                val sweep = FULL_TURN * left.coerceIn(0f, 1f)
+                RING_LIGHT.forEach { (thick, alpha) ->
+                    val tube = Stroke(thick.dp.toPx(), cap = StrokeCap.Round)
+                    drawArc(light.copy(alpha = alpha), 0f, sweep, false, corner, arc, style = tube)
+                }
+                drawArc(Palette.shine, 0f, sweep, false, corner, arc, style = Stroke(width, cap = StrokeCap.Round))
             }
         }
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             val type = LocalPartyType.current
-            Text(shown, style = type.numberXl.copy(fontSize = if (small) 44.sp else 68.sp, brush = colors.brush))
+            Text(shown, style = type.numberXl.copy(fontSize = if (small) 42.sp else 62.sp), color = Palette.tx)
             caption?.let { Text(it.uppercase(), style = type.label.copy(fontSize = 11.sp), color = Palette.tx3) }
         }
     }
@@ -193,9 +203,7 @@ fun RoleReveal(icon: String, kicker: String, title: String, accent: Accent = Acc
         verticalArrangement = Arrangement.spacedBy(Spacing.small),
     ) {
         Box(
-            Modifier.size(132.dp).glow(accent.glow, CircleShape)
-                .background(Palette.bg, CircleShape).background(accent.glow.copy(alpha = 0.18f), CircleShape)
-                .border(2.dp, accent.glow, CircleShape),
+            Modifier.size(132.dp).glow(accent.glow, CircleShape, Glow.HINT).glass(CircleShape, accent.glow),
             contentAlignment = Alignment.Center,
         ) {
             Canvas(Modifier.size(150.dp)) {
@@ -205,8 +213,8 @@ fun RoleReveal(icon: String, kicker: String, title: String, accent: Accent = Acc
             }
             PartyIcon(icon, grad = gradOf(accent), size = 72.dp, glow = true)
         }
-        Text(kicker.uppercase(), style = type.label.copy(fontSize = 11.sp), color = accent.glow)
-        WholeWords(title, type.displayM.copy(fontSize = 34.sp, lineHeight = 38.sp, color = Palette.tx))
+        Text(kicker, style = type.label, color = Palette.tx2)
+        WholeWords(title, type.displayL.copy(fontSize = 48.sp, lineHeight = 52.sp, color = Palette.tx).lit(accent.glow))
     }
 }
 
@@ -214,8 +222,7 @@ private const val FULL_TURN = 360f
 private const val QUARTER_TURN = 90f
 private const val PULSE = 0.04f
 private const val SPARK_SHRINK = 0.4f
-private const val HALO_REACH = 0.68f
-private const val CARD_CORNER = 28
+private val RING_LIGHT = listOf(20 to 0.14f, 14 to 0.24f, 9 to 0.45f)
 private val RING = 220.dp
 private val SMALL_RING = 148.dp
 

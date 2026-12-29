@@ -24,6 +24,10 @@ data class ProvokeData(
 /** One player argues a divisive statement, then three quick votes. */
 class ProvocateurNet(private val cards: List<Card>) : TableGame<ProvokeData>() {
     override val meta = meta("provocateur", 3)
+    override fun swap(state: TableState<ProvokeData>, context: ReduceContext): ProvokeData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "debate" } ?: return null
+        return state.data.copy(deck = cards)
+    }
     override val rules = schema(
         rounds(3, 5, 8, default = 5),
         RuleSetting.Choice(TableRules.SECONDS, listOf(60, 90, 180), 90),
@@ -141,6 +145,10 @@ data class BoatData(
 /** Everyone gets a role and pleads for the last seat, then votes anonymously. */
 class LifeboatNet(private val cards: List<Card>) : TableGame<BoatData>() {
     override val meta = meta("lifeboat", 3, 12)
+    override fun swap(state: TableState<BoatData>, context: ReduceContext): BoatData? {
+        val cards = state.data.scenarios.swapped(state.round)?.takeIf { state.step == "speech0" } ?: return null
+        return state.data.copy(scenarios = cards)
+    }
     override val rules = schema(
         rounds(1, 3, 5, default = 3),
         RuleSetting.Choice(TableRules.SECONDS, listOf(20, 30, 60), 30),

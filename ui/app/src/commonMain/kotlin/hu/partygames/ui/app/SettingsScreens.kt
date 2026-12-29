@@ -1,7 +1,6 @@
 package hu.partygames.ui.app
 
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.ProfilePreset
@@ -43,7 +42,6 @@ internal fun SettingsScreen(controller: AppController) {
         title = t("Beállítások", "Settings"),
         heading = Heading(
             subtitle = t("az app egészére", "for the whole app"),
-            tag = "setup",
             onBack = { controller.back() },
             backLabel = strings(language).back,
         ),

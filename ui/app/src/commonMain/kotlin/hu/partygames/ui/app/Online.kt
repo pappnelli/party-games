@@ -49,6 +49,13 @@ class Online(deviceLanguage: Language) {
     /** The seat this device last had, so a reloaded page or a restarted app can take it again. */
     var lastRoom by mutableStateOf<SavedRoom?>(null)
 
+    /** This device is sitting in a room, whatever page is open. */
+    var inRoom by mutableStateOf(false)
+        private set
+
+    /** The game somebody wanted to play on several phones, until the lobby has offered it. */
+    var wanted by mutableStateOf<String?>(null)
+
     /** The connection being made is a return to [lastRoom]. */
     private var returning = false
 
@@ -89,6 +96,7 @@ class Online(deviceLanguage: Language) {
     /** Keeps [lastRoom] in step with the connection: a seat is noted, a vanished room forgotten. */
     fun follow(state: ClientState) {
         val welcome = state.welcome
+        inRoom = welcome != null
         if (welcome != null && welcome.seats.isNotEmpty()) {
             lastRoom = SavedRoom(address, welcome.code, welcome.token, deviceNow())
         } else if (returning && state.error == NetError.NO_SUCH_ROOM) {
@@ -111,6 +119,7 @@ class Online(deviceLanguage: Language) {
 
     fun leave() {
         mixing = false
+        inRoom = false
         lastRoom = null
         client.send(ClientMessage.Leave)
         client.disconnect()

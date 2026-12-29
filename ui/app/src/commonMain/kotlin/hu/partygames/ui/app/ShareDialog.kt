@@ -41,7 +41,7 @@ internal fun ShareDialog(shared: Shared, language: Language, onClose: () -> Unit
     var page by remember(shared) { mutableStateOf(0) }
     val platform = LocalPlatform.current
 
-    PartyDialog(onDismiss = onClose, accent = Palette.teal, title = t("Megosztás", "Share")) {
+    PartyDialog(onDismiss = onClose, title = t("Megosztás", "Share")) {
         Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
             Image(
                 painter = rememberQrCodePainter(codes[page]) { colors { dark = QrBrush.solid(Palette.ink) } },

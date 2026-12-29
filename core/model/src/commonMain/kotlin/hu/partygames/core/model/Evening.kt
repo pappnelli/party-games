@@ -20,6 +20,12 @@ data class NightRecord(
     val lasts: Int = 0,
     val blanks: Int = 0,
     val best: Int = 0,
+    /** Points of each game in the order played, and the games won. */
+    val history: List<Int> = emptyList(),
+    val won: List<String> = emptyList(),
+    /** Every game played, and the sips each of them cost, in the order played. */
+    val played: List<String> = emptyList(),
+    val drinks: List<Int> = emptyList(),
 )
 
 /** What the whole company scored in the games that are won or lost together. */
@@ -45,31 +51,38 @@ fun Map<String, NightRecord>.plusGame(
 ): Map<String, NightRecord> = this + players.associate { player ->
     val scores = players.map { points[it.id] ?: 0 }
     player.name to (this[player.name] ?: NightRecord())
-        .drank(board.sips[player.id] ?: 0, board.lostPoints[player.id] ?: 0)
+        .drank(game, board.sips[player.id] ?: 0, board.lostPoints[player.id] ?: 0)
         .scored(game, points[player.id] ?: 0, top = scores.maxOrNull() ?: 0, bottom = scores.minOrNull() ?: 0)
 }
 
-private fun NightRecord.drank(more: Int, lost: Int) = copy(sips = sips + more, lostPoints = lostPoints + lost)
+private fun NightRecord.drank(game: String, more: Int, lost: Int) = copy(
+    sips = sips + more,
+    lostPoints = lostPoints + lost,
+    played = played + game,
+    drinks = drinks + more,
+)
 
 private fun NightRecord.scored(game: String, earned: Int, top: Int, bottom: Int): NightRecord {
-    val won = top > 0 && earned == top
+    val first = top > 0 && earned == top
     // A game that gives nobody a point neither extends a run nor breaks it.
     val run = when {
         top <= 0 -> streak
-        won -> streak + 1
+        first -> streak + 1
         else -> 0
     }
     return copy(
-        wins = wins + if (won) 1 else 0,
+        wins = wins + if (first) 1 else 0,
         streak = run,
         bestStreak = maxOf(bestStreak, run),
         points = points + earned,
         games = games + 1,
         bluff = bluff + if (game in BluffGames) earned else 0,
         art = art + if (game in ArtGames) earned else 0,
-        lasts = lasts + if (top > 0 && !won && earned == bottom) 1 else 0,
+        lasts = lasts + if (top > 0 && !first && earned == bottom) 1 else 0,
         blanks = blanks + if (top > 0 && earned == 0) 1 else 0,
         best = maxOf(best, earned),
+        history = history + earned,
+        won = if (first) won + game else won,
     )
 }
 

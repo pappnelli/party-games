@@ -77,7 +77,7 @@ class Bomb(private val cards: List<Card>) :
         return BombState(
             players = context.players,
             deck = deck,
-            holderIndex = context.random.nextInt(context.players.size),
+            holderIndex = 0,
             totalRounds = minOf(context.rules.number(BombRules.ROUNDS), deck.size),
             mode = mode,
             fuse = context.rules.number(BombRules.FUSE),

@@ -20,6 +20,10 @@ data class FriendingData(
 /** New pairs every round; each phone shows who to find and what to talk about. */
 class FriendingNet(private val questions: List<Card>) : TableGame<FriendingData>() {
     override val meta = meta("speed-friending", 4)
+    override fun swap(state: TableState<FriendingData>, context: ReduceContext): FriendingData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "talk" } ?: return null
+        return state.data.copy(deck = cards)
+    }
     override val rules = schema(
         rounds(3, 5, 8, default = 5),
         RuleSetting.Choice(TableRules.SECONDS, listOf(120, 180, 300), 180),
@@ -28,7 +32,7 @@ class FriendingNet(private val questions: List<Card>) : TableGame<FriendingData>
 
     override fun deal(context: SetupContext): Pair<FriendingData, Int> {
         val deck = questions.dealt(context, context.rules.number(TableRules.ROUNDS))
-        return FriendingData(deck, context.rules.number(TableRules.SECONDS), facts = context.facts) to
+        return FriendingData(deck, context.rules.number(TableRules.SECONDS), facts = context.answers()) to
             if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
     }
 

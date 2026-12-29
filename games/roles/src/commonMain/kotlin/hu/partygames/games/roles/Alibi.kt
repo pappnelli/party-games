@@ -6,6 +6,7 @@ import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
@@ -44,6 +45,7 @@ data class AlibiState(
     val phase: AlibiPhase = AlibiPhase.CASE,
     override val scores: Map<PlayerId, Int> = emptyMap(),
     override val finished: Boolean = false,
+    val otherCases: List<Card> = emptyList(),
 ) : GameView {
     val caught: Boolean get() = mismatches.size > tolerance
 }
@@ -56,7 +58,17 @@ sealed interface AlibiAction {
     data object End : AlibiAction
 }
 
-class Alibi(private val cards: List<Card>) : GameDefinition<AlibiState, AlibiAction, AlibiState> {
+class Alibi(private val cards: List<Card>) :
+    GameDefinition<AlibiState, AlibiAction, AlibiState>,
+    Redraws<AlibiState> {
+    /** Another case while the story is being read. */
+    override fun redraw(state: AlibiState, context: ReduceContext): AlibiState? {
+        val next = state.otherCases.firstOrNull()
+        if (next == null || state.finished || state.phase != AlibiPhase.CASE) return null
+        val old = listOfNotNull(state.case)
+        return state.copy(case = next, otherCases = state.otherCases.drop(1) + old)
+    }
+
     override val meta = GameMeta(id = "alibi", minPlayers = 3, maxPlayers = 20)
 
     override val rules = RuleSchema(
@@ -70,11 +82,13 @@ class Alibi(private val cards: List<Card>) : GameDefinition<AlibiState, AlibiAct
 
     override fun setup(context: SetupContext): AlibiState {
         val count = context.rules.number(AlibiRules.QUESTIONS)
-        val case = cards.filter { AlibiTags.CASE in it.tags }.dealt(context, 1).firstOrNull()
+        val cases = cards.filter { AlibiTags.CASE in it.tags }.dealt(context, 1)
+        val case = cases.firstOrNull()
         val questions = cards.filter { AlibiTags.QUESTION in it.tags }.dealt(context, count).take(count)
         return AlibiState(
             players = context.players,
             case = case,
+            otherCases = cases.drop(1),
             questions = questions,
             suspects = context.players.shuffled(context.random).take(2),
             tolerance = context.rules.number(AlibiRules.TOLERANCE),

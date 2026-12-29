@@ -18,21 +18,43 @@ import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
 import hu.partygames.ui.designsystem.FamilyColors
 
-enum class GameFamily(val title: LocalizedText, val color: Color, val icon: String) {
-    QUESTIONS(LocalizedText("Kérdés-pakli", "Question decks"), FamilyColors.questionDeck, "question"),
-    QUICK(LocalizedText("Gyors és passzold", "Quick and pass"), FamilyColors.quick, "lightning"),
-    ROLES(LocalizedText("Szerep és előadás", "Roles and speeches"), FamilyColors.hiddenRole, "mask-happy"),
+/** @param short one word for it, where many stand on a line. */
+enum class GameFamily(val title: LocalizedText, val color: Color, val icon: String, val short: LocalizedText = title) {
+    QUESTIONS(
+        LocalizedText("Kérdés-pakli", "Question decks"),
+        FamilyColors.questionDeck,
+        "question",
+        LocalizedText("Kérdések", "Questions"),
+    ),
+    QUICK(
+        LocalizedText("Gyors és passzold", "Quick and pass"),
+        FamilyColors.quick,
+        "lightning",
+        LocalizedText("Gyors", "Quick"),
+    ),
+    ROLES(
+        LocalizedText("Szerep és előadás", "Roles and speeches"),
+        FamilyColors.hiddenRole,
+        "mask-happy",
+        LocalizedText("Titkos", "Secret"),
+    ),
     SCALE(LocalizedText("Skála", "Scale"), FamilyColors.writeAndVote, "gauge"),
-    WRITING(LocalizedText("Írj és szavazz", "Write and vote"), FamilyColors.writeAndVote, "note-pencil"),
-    DRAWING(LocalizedText("Rajzos", "Drawing"), FamilyColors.drawing, "paint-brush"),
-    MUSIC(LocalizedText("Zenés", "Music"), FamilyColors.quick, "music-notes"),
+    WRITING(
+        LocalizedText("Írj és szavazz", "Write and vote"),
+        FamilyColors.writeAndVote,
+        "note-pencil",
+        LocalizedText("Írós", "Writing"),
+    ),
+    DRAWING(LocalizedText("Rajzos", "Drawing"), FamilyColors.drawing, "paint-brush", LocalizedText("Rajz", "Drawing")),
+    MUSIC(LocalizedText("Zenés", "Music"), FamilyColors.quick, "music-notes", LocalizedText("Zene", "Music")),
     SOCIAL(LocalizedText("Ismerkedős", "Getting to know"), FamilyColors.hiddenRole, "handshake"),
-    CARDS(LocalizedText("Kártyás", "Card games"), FamilyColors.cards, "cards-three"),
+    CARDS(LocalizedText("Kártyás", "Card games"), FamilyColors.cards, "cards-three", LocalizedText("Kártya", "Cards")),
     BOARD(LocalizedText("Tábla", "Board"), FamilyColors.quick, "path"),
     COMPANION(
         LocalizedText("Kísérő fizikai lapokhoz", "Companion for real cards"),
         FamilyColors.cards,
         "clipboard-text",
+        LocalizedText("Pontozó", "Scores"),
     ),
 }
 
@@ -103,7 +125,12 @@ class GameEntry<S : Any, A : Any, V : GameView>(
         rules: Map<String, Int>,
         texts: Map<String, String>,
         seed: Long,
-    ): Running<A, V> = Running(LocalGameSession(definition, players, profile, rules, texts, seed), profile, screen)
+        facts: Map<PlayerId, Map<String, String>> = emptyMap(),
+        teams: List<List<PlayerId>> = emptyList(),
+    ): Running<A, V> {
+        val session = LocalGameSession(definition, players, profile, rules, texts, seed, facts = facts, teams = teams)
+        return Running(session, profile, screen)
+    }
 }
 
 /** A game in progress, with its types kept together. */

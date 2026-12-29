@@ -26,16 +26,16 @@ import androidx.compose.ui.unit.sp
 @Composable
 fun WordGrid(words: List<String>, picked: Int? = null) {
     val style = LocalPartyType.current.bodyL.copy(fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
+    val accent = sceneAccent
     Column(verticalArrangement = Arrangement.spacedBy(Spacing.small)) {
         words.withIndex().chunked(2).forEach { pair ->
             Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
                 pair.forEach { (index, word) ->
                     val lit = index == picked
                     val look = if (lit) {
-                        Modifier.glow(Accents.violet.glow, Radii.field).background(Accents.violet.brush, Radii.field)
+                        Modifier.glow(accent.glow, Radii.field, Glow.HINT).sky(accent, Radii.field)
                     } else {
-                        Modifier.background(Palette.shine.copy(alpha = 0.04f), Radii.field)
-                            .border(1.dp, Palette.line, Radii.field)
+                        Modifier.glass(Radii.field)
                     }
                     Column(
                         Modifier.weight(1f).semantics { selected = lit }.then(look).heightIn(min = 44.dp)
@@ -57,15 +57,14 @@ fun VoteRow(name: String, small: String? = null, icon: String = "user", onClick:
     val type = LocalPartyType.current
     val click = if (onClick == null) Modifier else Modifier.clickable(role = Role.Button, onClick = onClick)
     Row(
-        Modifier.fillMaxWidth().clip(Radii.medium).background(Palette.violet.copy(alpha = 0.06f))
-            .border(1.5.dp, Palette.violet.copy(alpha = 0.55f), Radii.medium).then(click)
+        Modifier.fillMaxWidth().glass(Radii.medium).clip(Radii.medium).then(click)
             .heightIn(min = 60.dp).padding(horizontal = Spacing.large, vertical = Spacing.medium),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         PartyIcon(icon, grad = IconGrad.VIOLET, size = 22.dp)
         Column(Modifier.weight(1f)) {
-            Text(name, style = type.bodyL.copy(fontWeight = FontWeight.Bold), color = Palette.tx)
+            Text(name, style = type.bodyL.copy(fontWeight = FontWeight.SemiBold), color = Palette.tx)
             small?.let { Text(it, style = type.bodyM, color = Palette.tx3) }
         }
     }
@@ -75,15 +74,14 @@ fun VoteRow(name: String, small: String? = null, icon: String = "user", onClick:
 @Composable
 fun WarnRow(text: String, icon: String = "warning") {
     Row(
-        Modifier.fillMaxWidth().background(Palette.yellow.copy(alpha = 0.08f), Radii.field)
-            .border(1.dp, Palette.yellow.copy(alpha = 0.55f), Radii.field)
+        Modifier.fillMaxWidth().glass(Radii.field, Palette.gold)
             .padding(horizontal = 14.dp, vertical = Spacing.medium),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium, Alignment.CenterHorizontally),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         PartyIcon(icon, grad = IconGrad.YELLOW, size = 20.dp)
         val style = LocalPartyType.current.bodyM.copy(fontWeight = FontWeight.SemiBold)
-        Text(text, style = style, color = Palette.yellow)
+        Text(text, style = style, color = Palette.tx)
     }
 }
 
@@ -96,7 +94,11 @@ fun Shout(icon: String, title: String, accent: Accent = Accents.violet, grad: Ic
         verticalArrangement = Arrangement.spacedBy(Spacing.small),
     ) {
         PartyIcon(icon, grad = grad, size = 64.dp, glow = true)
-        val style = LocalPartyType.current.displayM.copy(fontSize = 34.sp, lineHeight = 38.sp, brush = accent.brush)
+        val style = LocalPartyType.current.displayL.copy(
+            fontSize = 46.sp,
+            lineHeight = 50.sp,
+            color = Palette.tx,
+        ).lit(accent.glow)
         WholeWords(title, style)
     }
 }

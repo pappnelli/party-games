@@ -36,6 +36,11 @@ data class TournamentData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class Tournament(private val cards: List<Card>) : TableGame<TournamentData>() {
     override val meta = meta("tournament", 3, 16)
+    override fun swap(state: TableState<TournamentData>, context: ReduceContext): TournamentData? {
+        val cards = state.data.questions.swapped(state.round)?.takeIf { state.step == "write" } ?: return null
+        return state.data.copy(questions = cards)
+    }
+
     override val rules = schema(rounds(1, 3, 5, default = 3), Heat.setting)
 
     override fun deal(context: SetupContext): Pair<TournamentData, Int> {

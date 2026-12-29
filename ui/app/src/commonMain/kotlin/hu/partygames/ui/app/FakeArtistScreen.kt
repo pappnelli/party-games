@@ -32,17 +32,17 @@ internal fun FakeArtistScreen(play: Play<FakeArtistAction, FakeArtistState>) {
         play = play,
         title = gameName(play.language, round),
         end = FakeArtistAction.End,
-        heading = deckHeading(subtitle, tag, round),
+        heading = deckHeading(subtitle, round),
         moment = round,
         actions = { FakeButtons(play) },
     ) {
         when (view.phase) {
-            FakePhase.PASS -> HandOver(view.peeker, Accents.yellow) { play.send(FakeArtistAction.Peek) }
+            FakePhase.PASS -> HandOver(view.peeker) { play.send(FakeArtistAction.Peek) }
 
             FakePhase.SECRET -> FakeSecret(play)
 
             FakePhase.DRAW -> {
-                BigName(play.t("rajzol", "drawing"), view.artist.name, Accents.yellow)
+                BigName(play.t("rajzol", "drawing"), view.artist.name, view.artist.light)
                 Centered("$category · ${play.t("húzz egyetlen vonalat!", "draw a single line!")}")
                 DrawingBoard(view.strokes, ink = view.strokes.size % view.players.size, night = true) { stroke, _ ->
                     play.send(FakeArtistAction.Draw(stroke))
@@ -70,7 +70,7 @@ internal fun FakeArtistScreen(play: Play<FakeArtistAction, FakeArtistState>) {
 
             FakePhase.RESULT -> {
                 val fake = view.players.firstOrNull { it.id == view.fake }?.name.orEmpty()
-                BigName(play.t("a hamis művész", "the fake artist"), fake, Accents.yellow)
+                BigName(play.t("a hamis művész", "the fake artist"), fake)
                 Centered(
                     if (view.fakeWon) {
                         play.t("A hamis művész nyert!", "The fake wins!")
@@ -94,6 +94,7 @@ private fun FakeSecret(play: Play<FakeArtistAction, FakeArtistState>) {
     val peeker = view.peeker
     val text = card.text[peeker.language]
     val category = text.substringBefore(':')
+    OnlyFor(peeker)
     if (view.wordVisible) {
         RoleReveal("paint-brush", peeker.t("művész vagy", "you are an artist"), category, Accents.yellow)
         SecretWord(peeker.t("ezt rajzoljuk", "we are drawing"), text.substringAfter(':').trim())
@@ -119,7 +120,6 @@ private fun FakeButtons(play: Play<FakeArtistAction, FakeArtistState>) {
         FakePhase.SECRET -> BigButton(
             view.peeker.t("Láttam, elrejtem", "Got it, hide"),
             onClick = { play.send(FakeArtistAction.Hide) },
-            accent = Accents.yellow,
             icon = "eye-slash",
         )
 
@@ -127,7 +127,6 @@ private fun FakeButtons(play: Play<FakeArtistAction, FakeArtistState>) {
             BigButton(
                 play.t("Eltalálta", "Guessed it"),
                 onClick = { play.send(FakeArtistAction.Guess(true)) },
-                accent = Accents.yellow,
                 icon = "check-circle",
             )
             SecondaryButton(play.t("Nem találta el", "Missed")) { play.send(FakeArtistAction.Guess(false)) }
@@ -136,7 +135,6 @@ private fun FakeButtons(play: Play<FakeArtistAction, FakeArtistState>) {
         FakePhase.RESULT -> BigButton(
             play.t("Következő", "Next"),
             onClick = { play.send(FakeArtistAction.Next) },
-            accent = Accents.yellow,
         )
     }
 }

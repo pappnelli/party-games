@@ -33,6 +33,11 @@ data class ContextData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class OutOfContext(private val cards: List<Card>) : TableGame<ContextData>() {
     override val meta = meta("out-of-context", 3, 12)
+    override fun swap(state: TableState<ContextData>, context: ReduceContext): ContextData? {
+        val cards = state.data.questions.swapped(state.round)?.takeIf { state.step == "write" } ?: return null
+        return state.data.copy(questions = cards)
+    }
+
     override val rules = schema(rounds(1, 3, 5, default = 3), Heat.setting)
 
     override fun deal(context: SetupContext): Pair<ContextData, Int> {

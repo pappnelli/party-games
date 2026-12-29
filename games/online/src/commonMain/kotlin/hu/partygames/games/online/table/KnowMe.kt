@@ -26,11 +26,16 @@ data class KnowData(
 /** "What would Anna answer?" Everyone guesses while Anna answers in secret. */
 class KnowMe(private val cards: List<Card>) : TableGame<KnowData>() {
     override val meta = meta("know-me", 2)
+    override fun swap(state: TableState<KnowData>, context: ReduceContext): KnowData? {
+        val cards = state.data.cards.swapped(state.round)?.takeIf { state.step == "answer" } ?: return null
+        return reopened(state, state.data.copy(cards = cards), context)
+    }
+
     override val rules = schema(rounds(5, 8, 12, default = 8), Heat.setting)
 
     override fun deal(context: SetupContext): Pair<KnowData, Int> {
         val deck = cards.dealt(context, context.rules.number(TableRules.ROUNDS))
-        return KnowData(deck, context.facts) to
+        return KnowData(deck, context.answers()) to
             if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
     }
 

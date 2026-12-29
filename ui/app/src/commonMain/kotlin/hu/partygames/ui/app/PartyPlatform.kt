@@ -41,6 +41,9 @@ enum class Cue {
 
 /** The few things only the device can do. Every method may silently do nothing. */
 interface PartyPlatform {
+    /** Whether the app greets with its opening picture; a browser shows its own while it loads. */
+    val opening: Boolean get() = false
+
     /** Short tick of the bomb. */
     fun tick() = Unit
 

@@ -18,6 +18,7 @@ import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.Chip
 import hu.partygames.ui.designsystem.ChipRow
 import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PickTiles
 import hu.partygames.ui.designsystem.PlayCard
 import hu.partygames.ui.designsystem.RaceLane
@@ -53,7 +54,7 @@ internal fun HorseRaceScreen(play: Play<RaceAction, RaceState>) {
         play = play,
         title = gameName(play.language, subtitle),
         end = RaceAction.End,
-        heading = deckHeading(subtitle, "run!", "${view.bets.size}/${view.players.size}"),
+        heading = deckHeading(subtitle, "${view.bets.size}/${view.players.size}"),
         moment = "${view.phase}",
         actions = {
             when (view.phase) {
@@ -63,7 +64,6 @@ internal fun HorseRaceScreen(play: Play<RaceAction, RaceState>) {
                     BigButton(
                         play.t("Következő lap", "Next card"),
                         onClick = { play.send(RaceAction.Draw) },
-                        accent = Accents.green,
                         icon = "cards",
                     )
                     SecondaryButton(
@@ -74,7 +74,6 @@ internal fun HorseRaceScreen(play: Play<RaceAction, RaceState>) {
                 else -> BigButton(
                     play.t("Vége", "Finish"),
                     onClick = { play.send(RaceAction.Next) },
-                    accent = Accents.green,
                 )
             }
         },
@@ -87,11 +86,11 @@ internal fun HorseRaceScreen(play: Play<RaceAction, RaceState>) {
 private fun Betting(play: Play<RaceAction, RaceState>) {
     val view = play.view
     var sips by remember(view.bets.size) { mutableIntStateOf(2) }
-    BigName(play.t("fogad", "bets"), view.bettor?.name.orEmpty(), Accents.green)
+    BigName(play.t("fogad", "bets"), view.bettor?.name.orEmpty(), view.bettor?.light ?: Palette.pink)
     Caption(play.t("Hány kortyot teszel fel?", "How many sips do you bet?"))
     ChipRow {
         for (bet in 1..MOST_SIPS) {
-            Chip("$bet", onClick = { sips = bet }, selected = bet == sips, accent = Accents.green)
+            Chip("$bet", onClick = { sips = bet }, selected = bet == sips)
         }
     }
     Caption(play.t("Melyik lóra?", "On which horse?"))

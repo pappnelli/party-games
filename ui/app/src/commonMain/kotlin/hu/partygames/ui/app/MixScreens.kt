@@ -1,13 +1,9 @@
 package hu.partygames.ui.app
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -17,26 +13,18 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.standings
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.Heading
-import hu.partygames.ui.designsystem.HudPart
-import hu.partygames.ui.designsystem.IconBox
 import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.LocalPartyType
-import hu.partygames.ui.designsystem.NeonWord
 import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.PartyScreen
-import hu.partygames.ui.designsystem.Radii
+import hu.partygames.ui.designsystem.RoundIconButton
 import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
 import hu.partygames.ui.designsystem.SectionCard
-import hu.partygames.ui.designsystem.Spacing
-import hu.partygames.ui.designsystem.TextLink
-import hu.partygames.ui.designsystem.accentOf
-import hu.partygames.ui.designsystem.gradOf
 
 /** The offered mix: which games, roughly how long, and a button to shuffle again. */
 @Composable
@@ -45,30 +33,24 @@ internal fun MixScreen(controller: AppController) {
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val plan = controller.evening.plan
     val total = plan.sumOf { it.minutes }
-    val preset = hu.partygames.core.model.ProfilePreset.entries.firstOrNull { it.profile == controller.profile }
 
     PartyScreen(
         title = t("Buli-mix", "Party mix"),
         heading = Heading(
             subtitle = t("~$total perc, ${plan.size} játék", "~$total min, ${plural(plan.size, "game")}"),
-            tag = "mix!",
             onBack = { controller.back() },
             backLabel = strings(language).back,
-            hud = listOfNotNull(
-                HudPart("mix", Palette.pink),
-                HudPart("${controller.players.size} ${t("játékos", "players")}"),
-                preset?.let { HudPart(strings(language).presets.getValue(it), Palette.teal) },
-            ),
         ),
         bottomBar = {
-            BigButton(strings(language).start, icon = "martini", onClick = { controller.playNextInMix() })
+            BigButton(strings(language).start, onClick = { controller.playNextInMix() })
             PartySecondaryButton(t("Keverd újra", "Shuffle again"), { controller.offerMix() }, icon = "shuffle")
         },
     ) {
-        Marquee(t("Sorsolt sorrend", "Drawn by lot"))
+        MixTime(controller) { controller.offerMix() }
+        MixMoods(controller) { controller.offerMix() }
         plan.forEachIndexed { index, candidate ->
             val game = controller.games.first { it.id == candidate.id }
-            SectionCard(accent = game.family.color) {
+            SectionCard {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(14.dp),
@@ -78,35 +60,24 @@ internal fun MixScreen(controller: AppController) {
                         "${index + 1}.",
                         Modifier.width(34.dp),
                         style = type.displayM.copy(fontSize = type.titleL.fontSize),
-                        color = game.family.color,
+                        color = Palette.tx2,
                     )
-                    IconBox(gameIcon(game), gradOf(accentOf(game.family.color)))
+                    PartyIcon(gameIcon(game), size = 26.dp)
                     Column(Modifier.weight(1f)) {
                         Text(game.name[language], style = type.titleM, color = Palette.tx)
                         BodyText("~${candidate.minutes} ${t("perc", "min")}")
                     }
+                    RoundIconButton("arrows-clockwise", t("Másik játék ide", "Another game here"), {
+                        controller.swapInMix(index)
+                    })
                 }
             }
         }
         BodyText(
-            t("A pontok összeadódnak, a végén díjátadó.", "Points add up, with awards at the end."),
+            t("Könnyűvel indul, a legnagyobbal zárul.", "Starts light, and the biggest comes last."),
             Modifier.fillMaxWidth(),
             TextAlign.Center,
         )
-    }
-}
-
-@Composable
-private fun Marquee(note: String) {
-    Box(Modifier.fillMaxWidth().padding(vertical = Spacing.medium), contentAlignment = Alignment.Center) {
-        Column(
-            Modifier.background(Palette.surf, Radii.medium).border(2.dp, Accents.gold.glow, Radii.medium)
-                .padding(horizontal = Spacing.section, vertical = Spacing.medium),
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
-            NeonWord("Mix time", Palette.pink, size = 44)
-            Caption(note, Palette.gold)
-        }
     }
 }
 
@@ -117,7 +88,7 @@ internal fun MixStandings(controller: AppController) {
     val standings = controller.evening.mix.standings()
     if (standings.isEmpty()) return
 
-    SectionCard(accent = Palette.pink) {
+    SectionCard {
         val type = LocalPartyType.current
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
             PartyIcon("dice-five", grad = IconGrad.PINK)
@@ -135,7 +106,7 @@ internal fun MixStandings(controller: AppController) {
                 Text(
                     "${record.points} · $penalties",
                     style = type.bodyM,
-                    color = if (index == 0) Palette.yellow else Palette.tx2,
+                    color = if (index == 0) Palette.tx else Palette.tx2,
                 )
             }
         }

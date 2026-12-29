@@ -6,6 +6,7 @@ import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
@@ -43,7 +44,13 @@ sealed interface TruthOrDareAction {
 }
 
 class TruthOrDare(private val cards: List<Card>) :
-    GameDefinition<TruthOrDareState, TruthOrDareAction, TruthOrDareState> {
+    GameDefinition<TruthOrDareState, TruthOrDareAction, TruthOrDareState>,
+    Redraws<TruthOrDareState> {
+    override fun redraw(state: TruthOrDareState, context: ReduceContext): TruthOrDareState? {
+        val pile = if (state.chosenTruth == true) state.truths else state.dares
+        return if (state.finished || state.card == null || pile.size < 2) null else discard(state)
+    }
+
     override val meta = GameMeta(id = "truth-or-dare", minPlayers = 2, maxPlayers = 20)
 
     override val rules = RuleSchema(

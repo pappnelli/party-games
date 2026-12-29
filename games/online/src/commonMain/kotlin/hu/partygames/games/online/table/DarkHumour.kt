@@ -24,6 +24,11 @@ data class HumourData(
 /** Answer the prompt with a card from your hand; everyone votes for the best one. */
 class DarkHumour(private val prompts: List<Card>, private val answers: List<Card>) : TableGame<HumourData>() {
     override val meta = meta("dark-humour", 3, 12)
+    override fun swap(state: TableState<HumourData>, context: ReduceContext): HumourData? {
+        val cards = state.data.prompts.swapped(state.round)?.takeIf { state.step == "play" } ?: return null
+        return state.data.copy(prompts = cards)
+    }
+
     override val rules = schema(rounds(5, 8, 12, default = 8), Heat.setting)
 
     override fun deal(context: SetupContext): Pair<HumourData, Int> {

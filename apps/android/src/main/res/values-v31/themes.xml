@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.PartyGames" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/opening</item>
+        <item name="android:windowSplashScreenBackground">@color/party_sky</item>
+    </style>
+</resources>

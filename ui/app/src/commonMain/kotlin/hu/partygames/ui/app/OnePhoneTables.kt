@@ -25,6 +25,7 @@ import hu.partygames.games.online.table.TenRules
 import hu.partygames.games.online.table.Tournament
 import hu.partygames.games.online.table.miniGames
 import hu.partygames.ui.designsystem.ScoreRow
+import hu.partygames.ui.designsystem.SettingGroup
 
 /** Games that also work on one phone handed around. */
 internal fun passAroundGames(deck: (String) -> List<Card>) = guessingGames(deck) + writtenGames(deck)
@@ -55,7 +56,7 @@ private fun guessingGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         Shades(),
         GameFamily.SCALE,
-        text("Árnyalat", "Shades"),
+        text("Találd el a színt!", "Find the Colour!"),
         text("Egy szóval írd körül a színt!", "Describe a colour with one word!"),
         mapOf(
             TableRules.ROUNDS to Rounds,
@@ -79,7 +80,7 @@ private fun guessingGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         OneNight(),
         GameFamily.ROLES,
-        text("Egy éjszaka", "One Night"),
+        text("Vérfarkasok", "Werewolves"),
         text("Titkos lapok, egy éjszaka, egy szavazás.", "Secret cards, one night, one vote."),
         mapOf(
             TableRules.ROUNDS to Rounds,
@@ -101,7 +102,7 @@ private fun writtenGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         RedFlags(deck("green-flags"), deck("red-flags")),
         GameFamily.WRITING,
-        text("Vörös zászló", "Red Flags"),
+        text("Elrontott randi", "Ruined Date"),
         text("Tökéletes randipartner, amíg valaki el nem rontja.", "A perfect date until somebody ruins it."),
         mapOf(TableRules.ROUNDS to Rounds),
     ) { OnePhoneTable(it) },
@@ -115,21 +116,21 @@ private fun writtenGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         OutOfContext(deck("out-of-context")),
         GameFamily.WRITING,
-        text("Kontextus nélkül", "Out of Context"),
+        text("Kiforgatott szavak", "Twisted Words"),
         text("A válaszod egészen máshol köt ki.", "Your answer ends up somewhere else entirely."),
         mapOf(TableRules.ROUNDS to Rounds),
     ) { OnePhoneTable(it) },
     GameEntry(
         Tournament(deck("tournament")),
         GameFamily.WRITING,
-        text("Bajnokság", "Knockout"),
+        text("Válaszok csatája", "Battle of Answers"),
         text("A válaszok kieséses ágon küzdenek.", "Answers fight it out in a knockout."),
         mapOf(TableRules.ROUNDS to Rounds),
     ) { OnePhoneTable(it) },
     GameEntry(
         CupNight(),
         GameFamily.SOCIAL,
-        text("Sörpong / flip cup kupa", "Beer Pong Cup"),
+        text("Sörpong-bajnokság", "Beer Pong Cup"),
         text("Csapatok, ágrajz és eredmények a nagy kupához.", "Teams, bracket and results for the cup."),
         mapOf(CupRules.TEAM to RuleText(text("Csapatlétszám", "Team size"))),
     ) { OnePhoneTable(it) },
@@ -153,7 +154,6 @@ private fun OnePhoneTable(play: Play<TableAction, TableView>) {
         end = TableAction.End,
         heading = deckHeading(
             if (view.resting) play.t("eredmény", "result") else play.t("játék", "play"),
-            "go!",
             round,
         ),
         moment = view.step,
@@ -169,5 +169,9 @@ private fun OnePhoneTable(play: Play<TableAction, TableView>) {
 private fun Points(view: TableView, play: Play<TableAction, TableView>) {
     view.teamScore?.let { Headline("${play.t("Közös pont", "Team score")}: $it") }
     val ranking = view.players.filter { it.id in view.scores }.sortedByDescending { view.scores[it.id] }
-    ranking.forEachIndexed { place, player -> ScoreRow(place + 1, player.name, "${view.scores[player.id]}") }
+    SettingGroup {
+        ranking.forEachIndexed { place, player ->
+            ScoreRow(place + 1, player.name, "${view.scores[player.id]}", player.light)
+        }
+    }
 }

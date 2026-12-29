@@ -24,6 +24,11 @@ data class PunchData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class PunchlineMini(private val cards: List<Card>) : TableGame<PunchData>() {
     override val meta = meta("punchline", 3)
+    override fun swap(state: TableState<PunchData>, context: ReduceContext): PunchData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "write" } ?: return null
+        return state.data.copy(deck = cards)
+    }
+
     override val rules = schema(Heat.steady)
 
     override fun deal(context: SetupContext): Pair<PunchData, Int> {

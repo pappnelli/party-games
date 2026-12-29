@@ -34,6 +34,10 @@ data class CountryData(
 /** A letter, some categories, a clock. The others may reject a doubtful word. Best in one language. */
 class CountryCity(private val categories: List<Card>) : TableGame<CountryData>() {
     override val meta = meta("country-city", 2)
+    override fun swap(state: TableState<CountryData>, context: ReduceContext): CountryData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "write" } ?: return null
+        return reopened(state, state.data.copy(deck = cards), context)
+    }
     override val rules = schema(
         rounds(3, 5, 8, default = 3),
         RuleSetting.Choice(TableRules.SECONDS, listOf(60, 90, 120), 90),

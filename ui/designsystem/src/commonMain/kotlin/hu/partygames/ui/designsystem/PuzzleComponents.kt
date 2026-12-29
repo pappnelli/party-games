@@ -25,15 +25,13 @@ fun iconNames(puzzle: String): List<String>? = puzzle.trim().split(' ').filter {
     names.isNotEmpty() && names.all { it in PhosphorIcons }
 }
 
-/** A picture puzzle: the signs side by side in a lit frame. */
+/** A picture puzzle: the signs side by side large. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun Rebus(icons: List<String>, small: Boolean = false) {
     val grads = listOf(IconGrad.TEAL, IconGrad.PINK, IconGrad.YELLOW, IconGrad.VIOLET, IconGrad.GREEN)
     FlowRow(
-        Modifier.fillMaxWidth().glow(Palette.orange, Radii.large, Glow.HINT)
-            .background(Palette.bg.copy(alpha = 0.8f), Radii.large)
-            .border(2.dp, Palette.orange.copy(alpha = 0.6f), Radii.large).padding(Spacing.large),
+        Modifier.fillMaxWidth(),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium, Alignment.CenterHorizontally),
         verticalArrangement = Arrangement.spacedBy(Spacing.medium),
     ) {

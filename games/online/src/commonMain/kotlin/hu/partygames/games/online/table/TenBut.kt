@@ -42,6 +42,11 @@ data class TenData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class TenBut(private val ideas: List<Card>) : TableGame<TenData>() {
     override val meta = meta("ten-but", 3)
+    override fun swap(state: TableState<TenData>, context: ReduceContext): TenData? {
+        val cards = state.data.ideas.swapped(state.round)?.takeIf { state.step == "write" } ?: return null
+        return state.data.copy(ideas = cards)
+    }
+
     override val rules = schema(rounds(5, 8, 12, default = 8), RuleSetting.Toggle(TenRules.FINAL, false), Heat.setting)
 
     override fun deal(context: SetupContext): Pair<TenData, Int> {

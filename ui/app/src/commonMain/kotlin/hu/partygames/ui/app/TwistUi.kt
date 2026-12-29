@@ -1,8 +1,8 @@
 package hu.partygames.ui.app
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -12,27 +12,26 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.model.Language
 import hu.partygames.core.net.ClientMessage
 import hu.partygames.core.net.ServerMessage
 import hu.partygames.ui.app.twists.Twist
-import hu.partygames.ui.app.twists.TwistKind
 import hu.partygames.ui.app.twists.TwistTable
 import hu.partygames.ui.app.twists.Twists
-import hu.partygames.ui.designsystem.Accent
-import hu.partygames.ui.designsystem.Accents
-import hu.partygames.ui.designsystem.Chip
-import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.LinkRow
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.PartyDialog
 import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.SectionCard
+import hu.partygames.ui.designsystem.Segmented
 import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
-import hu.partygames.ui.designsystem.gradOf
+import hu.partygames.ui.designsystem.ToggleCard
 
 /** The twists of the game on screen; null outside a game. */
 val LocalTwists = staticCompositionLocalOf<TwistTable?> { null }
@@ -58,68 +57,54 @@ internal fun rememberTwists(controller: AppController, game: String): TwistTable
     TwistTable(controller.houseRules.twists(game), controller.houseRules.shuffled(game))
 }
 
-/** Choosing the twists before a game; folded until tapped. The basic rules are the default. */
+/** Choosing the twists before a game, on a sheet of their own. The basic rules are the default. */
 @Composable
 internal fun TwistPicker(controller: AppController, game: String) {
-    val all = Twists.of(game)
-    if (all.isEmpty()) return
+    if (Twists.of(game).isEmpty()) return
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    val rules = controller.houseRules
-    val chosen = rules.twists(game)
+    val chosen = controller.houseRules.twists(game)
     var open by remember(game) { mutableStateOf(false) }
-
-    SectionCard(onClick = { open = !open }) {
-        Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
-            Named("mask-happy", IconGrad.VIOLET, t("Csavarok", "Twists"), LocalPartyType.current.titleM)
-            if (chosen.isEmpty()) Text(t("Kérsz extrát?", "Add extras?"), color = Palette.tx2)
-        }
-        chosen.forEach { Named(it.kind.icon, gradOf(it.kind.accent), it.name[language]) }
+    val value = when (chosen.size) {
+        0 -> t("Kérsz extrát?", "Add extras?")
+        1 -> chosen.first().name[language]
+        else -> t("${chosen.size} bekapcsolva", "${chosen.size} switched on")
     }
-    if (!open) return
+    LinkRow(t("Csavarok", "Twists"), { open = true }, value)
+    if (open) TwistSheet(controller.houseRules, game, language) { open = false }
+}
 
-    Chip(t("Alapszabály", "Basic rules"), selected = chosen.isEmpty(), onClick = { rules.choose(game, emptyList()) })
-    Chip(t("Meglepetés körönként", "Surprise each round"), icon = "shuffle", onClick = {
-        rules.choose(game, all)
-        rules.set(store(game), SHUFFLE, 1)
-    })
-    all.forEach { twist ->
-        val on = twist in chosen
-        SectionCard(
-            accent = if (on) twist.kind.accent.glow else null,
-            onClick = { rules.choose(game, if (on) chosen - twist else chosen + twist) },
-        ) {
-            val title = "${twist.name[language]} · ${twist.kind.label[language]}"
-            Named(if (on) "check-circle" else twist.kind.icon, gradOf(twist.kind.accent), title)
-            Text(twist.text[language])
+@Composable
+private fun TwistSheet(rules: HouseRules, game: String, language: Language, onClose: () -> Unit) {
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    val chosen = rules.twists(game)
+    PartyDialog(onDismiss = onClose, title = t("Csavarok", "Twists")) {
+        Column {
+            Twists.of(game).forEach { twist ->
+                val on = twist in chosen
+                val flip = { _: Boolean -> rules.choose(game, if (on) chosen - twist else chosen + twist) }
+                ToggleCard(twist.name[language], on, flip, twist.text[language])
+            }
         }
-    }
-    if (chosen.size > 1) {
-        val shuffle = rules.shuffled(game)
-        Chip(t("Mind egyszerre", "All at once"), selected = !shuffle, onClick = {
-            rules.set(store(game), SHUFFLE, 0)
-        })
-        Chip(t("Körönként egy", "One per round"), selected = shuffle, onClick = {
-            rules.set(store(game), SHUFFLE, 1)
-        })
+        if (chosen.size > 1) {
+            val ways = listOf(t("Mind egyszerre", "All at once"), t("Körönként egy", "One per round"))
+            Segmented(ways, if (rules.shuffled(game)) 1 else 0) { rules.set(store(game), SHUFFLE, it) }
+        } else {
+            TextLink(t("Meglepetés körönként", "Surprise each round"), icon = "shuffle", onClick = {
+                rules.choose(game, Twists.of(game))
+                rules.set(store(game), SHUFFLE, 1)
+            })
+        }
+        BigButton(t("Kész", "Done"), onClick = onClose)
     }
 }
 
-private val TwistKind.accent: Accent
-    get() = when (this) {
-        TwistKind.PARTY -> Accents.pink
-        TwistKind.TALK -> Accents.teal
-        TwistKind.FUNNY -> Accents.yellow
-        TwistKind.FLIP -> Accents.violet
-        TwistKind.THRILL -> Accents.orange
-    }
-
 /** An icon and the words it stands for. */
 @Composable
-private fun Named(icon: String, grad: IconGrad, words: String, style: TextStyle = LocalPartyType.current.label) {
+private fun Named(icon: String, words: String) {
     Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small), verticalAlignment = Alignment.CenterVertically) {
-        PartyIcon(icon, grad = grad, size = 20.dp)
-        Text(words, style = style)
+        PartyIcon(icon, size = 20.dp)
+        Text(words, style = LocalPartyType.current.titleM.copy(fontSize = 17.sp))
     }
 }
 
@@ -139,10 +124,10 @@ internal fun TwistBar(table: TwistTable?, moment: String, say: (LocalizedText) -
 @Composable
 private fun InForce(twists: List<Twist>, say: (LocalizedText) -> String, another: (() -> Unit)? = null) {
     if (twists.isEmpty()) return
-    SectionCard(accent = Accents.violet.glow) {
+    SectionCard {
         twists.forEach { twist ->
-            Named(twist.kind.icon, gradOf(twist.kind.accent), say(twist.name))
-            Text(say(twist.text))
+            Named(twist.kind.icon, say(twist.name))
+            Text(say(twist.text), style = LocalPartyType.current.bodyM, color = Palette.tx2)
         }
         if (another != null) {
             TextLink(say(LocalizedText("Másikat!", "Another!")), onClick = another, icon = "shuffle")

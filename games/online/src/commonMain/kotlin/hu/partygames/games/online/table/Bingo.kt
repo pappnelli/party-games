@@ -36,9 +36,9 @@ class Bingo(private val squares: List<Card>) : TableGame<BingoData>() {
         val deck = squares.dealtEnough(context, CELLS)
         val cards = context.players.associate { player ->
             // Squares about the others' profile cards come first.
-            val personal = context.facts.filterKeys { it != player.id }.values.flatMap { facts ->
+            val personal = context.answers().filterKeys { it != player.id }.values.flatMap { facts ->
                 ProfileQuestions.mapNotNull { question ->
-                    facts[question.key]?.let { question.find.fill("answer", it) }
+                    facts[question.key]?.let { question.find(it) }
                 }
             }.distinct().shuffled(context.random).take(CELLS / 2)
             player.id to (personal + deck.shuffled(context.random).map { it.text }).take(CELLS).shuffled(context.random)

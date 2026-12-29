@@ -47,7 +47,7 @@ internal fun KeyHelp(controller: AppController) {
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val close = { controller.keys.help = false }
-    PartyDialog(onDismiss = close, accent = Palette.teal, title = t("Billentyűk", "Keys")) {
+    PartyDialog(onDismiss = close, title = t("Billentyűk", "Keys")) {
         listOf(
             "/" to t("keresés", "search"),
             "?" to t("ez a súgó", "this help"),

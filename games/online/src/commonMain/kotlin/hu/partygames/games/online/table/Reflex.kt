@@ -6,15 +6,14 @@ import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.model.PlayerId
+import hu.partygames.games.quick.GRACE_MILLIS
+import hu.partygames.games.quick.PICTURE_MILLIS
 import hu.partygames.games.quick.Signal
 import hu.partygames.games.quick.signal
 
 private const val MIN_WAIT = 2000L
 private const val MAX_WAIT = 6000L
 private const val EARLY_WEIGHT = 2
-
-/** Time for one picture on the easy, medium and hard level. */
-private val Beats = listOf(1900L, 1500L, 1100L)
 
 data class ReflexData(
     val level: Int = 1,
@@ -44,7 +43,7 @@ class ReflexNet : TableGame<ReflexData>() {
     override fun open(state: TableState<ReflexData>, context: ReduceContext): Opening<ReflexData> {
         val data = state.data
         val next = signal(state.players, data.level, data.classic, data.signal?.kind, context.random)
-        val row = Beats[data.level] * (next.pictures.size - 1).coerceAtLeast(0)
+        val row = PICTURE_MILLIS * next.fits.coerceAtLeast(0)
         val goAt = context.now + context.random.nextLong(MIN_WAIT, MAX_WAIT) + row
         return Opening(data.copy(goAt = goAt, signal = next, reactions = emptyMap()), "go")
     }
@@ -54,8 +53,11 @@ class ReflexNet : TableGame<ReflexData>() {
 
     override fun resolve(state: TableState<ReflexData>, context: ReduceContext): Transition<TableState<ReflexData>> {
         val reactions = state.times.mapValues { it.value - state.data.goAt }
-        val early = reactions.filterValues { it < 0 }.keys
-        val fair = reactions.filterValues { it >= 0 }
+        // With pictures the right one goes by, and a press after it is as wrong as one before it.
+        val pictured = !state.data.signal?.pictures.isNullOrEmpty()
+        val window = if (pictured) PICTURE_MILLIS + GRACE_MILLIS else Long.MAX_VALUE
+        val fair = reactions.filterValues { it in 0..window }
+        val early = reactions.keys - fair.keys
         val winner = fair.minByOrNull { it.value }?.key
         val slowest = fair.maxByOrNull { it.value }?.key?.takeIf { fair.size > 1 }
         return state.copy(data = state.data.copy(reactions = reactions), step = "reveal")
@@ -64,7 +66,7 @@ class ReflexNet : TableGame<ReflexData>() {
     }
 
     override fun render(state: TableState<ReflexData>, viewer: PlayerId?): TableView {
-        val view = table(state, title = text("Gyorsabb kéz", "Fastest hand"))
+        val view = table(state, title = text("Csapj le!", "Slam It!"))
         val signal = state.data.signal
         if (state.step == "go" && signal != null) {
             val pictured = signal.pictures.isNotEmpty()
@@ -74,15 +76,17 @@ class ReflexNet : TableGame<ReflexData>() {
                 } else {
                     text("Várd meg a zöldet!", "Wait for green!")
                 },
-                task = Task.Buzz(state.data.goAt, signal.task, signal.pictures, Beats[state.data.level]),
+                task = Task.Buzz(state.data.goAt, signal.task, signal.pictures, PICTURE_MILLIS, signal.fits),
             )
         }
+        val pictured = !state.data.signal?.pictures.isNullOrEmpty()
         val ranking = state.data.reactions.entries.sortedBy { if (it.value < 0) Long.MAX_VALUE else it.value }
         return view.copy(
             board = ranking.mapIndexed { index, (player, millis) ->
                 val name = state.name(player)
-                val line = if (millis < 0) {
-                    text("$name: korai!", "$name: too early!")
+                val missed = millis < 0 || (pictured && millis > PICTURE_MILLIS + GRACE_MILLIS)
+                val line = if (missed) {
+                    text("$name: elsiette!", "$name: wrong moment!")
                 } else {
                     same("$name: $millis ms")
                 }

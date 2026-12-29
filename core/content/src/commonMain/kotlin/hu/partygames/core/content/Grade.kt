@@ -13,7 +13,8 @@ object Grade {
     /** From easy to hard while the game lasts. */
     const val RISING = 4
 
-    val setting = RuleSetting.Choice(KEY, listOf(MIXED, EASY, MEDIUM, HARD, RISING), MIXED)
+    // Rising comes second: the last choices of a long row are off the screen until it is scrolled.
+    val setting = RuleSetting.Choice(KEY, listOf(MIXED, RISING, EASY, MEDIUM, HARD), MIXED)
 
     /** For games that deal all their cards at once, so nothing can rise. */
     val steady = RuleSetting.Choice(KEY, listOf(MIXED, EASY, MEDIUM, HARD), MIXED)

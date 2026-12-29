@@ -21,8 +21,6 @@ import hu.partygames.ui.designsystem.Chip
 import hu.partygames.ui.designsystem.ChipRow
 import hu.partygames.ui.designsystem.Field
 import hu.partygames.ui.designsystem.Heading
-import hu.partygames.ui.designsystem.HudPart
-import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Notice
 import hu.partygames.ui.designsystem.Palette
@@ -47,14 +45,8 @@ internal fun PackEditor(controller: AppController, pack: OwnPack) {
         title = deck.title[language],
         heading = Heading(
             subtitle = t("pakli-szerkesztő", "deck editor"),
-            tag = "edit",
             onBack = { library.editing = null },
             backLabel = strings(language).back,
-            hud = listOfNotNull(
-                HudPart("${pack.cards.size} ${t("lap", "cards")}", Palette.pink),
-                HudPart("min. ${deck.enough}"),
-                HudPart(t("kétnyelvű", "bilingual"), Palette.teal).takeIf { pack.cards.any { it.en.isNotBlank() } },
-            ),
         ),
         bottomBar = {
             BigButton(t("Kész", "Done"), icon = "check-circle", onClick = { library.editing = null })
@@ -116,7 +108,6 @@ private fun CardList(controller: AppController, pack: OwnPack, deck: EditableDec
                     "x-circle",
                     t("Törlés", "Delete"),
                     onClick = { removeCard(controller, pack, at) },
-                    grad = IconGrad.VIOLET,
                 )
             }
         }

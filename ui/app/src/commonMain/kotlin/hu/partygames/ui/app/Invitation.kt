@@ -43,7 +43,7 @@ internal fun Invitation(link: String, room: String, players: List<Player>, langu
         Chip(t("QR nagyban", "Large QR"), onClick = { large = true }, icon = "qr-code")
     }
     if (large) {
-        PartyDialog(onDismiss = { large = false }, accent = Palette.teal, title = t("Hívd meg őket", "Invite them")) {
+        PartyDialog(onDismiss = { large = false }, title = t("Hívd meg őket", "Invite them")) {
             RoomCode(link, room, shared(players, language) { scan[it] }, 220.dp)
             BigButton(t("Link küldése", "Send the link"), { platform.shareText(link) }, icon = "share-network")
             TextLink(t("Bezárás", "Close"), { large = false }, icon = "x-circle")

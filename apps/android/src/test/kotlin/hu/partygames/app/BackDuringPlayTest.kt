@@ -55,7 +55,7 @@ class BackDuringPlayTest {
         assertEquals(Screen.PLAYING, controller.screen)
 
         back()
-        compose.onNodeWithText("Igen, nézzük az eredményt").performClick()
+        compose.onNodeWithText("Jöhet az eredmény").performClick()
         compose.waitForIdle()
         assertEquals(Screen.RESULTS, controller.screen)
     }

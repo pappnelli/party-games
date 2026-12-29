@@ -96,7 +96,15 @@ fun ScaleDial(guess: Int?, target: Int?, zones: List<Int>, tag: String = "", onT
                 Column(
                     Modifier.offset(x = at.coerceIn(0.dp, width - TAG_WIDTH)).width(TAG_WIDTH),
                     horizontalAlignment = Alignment.CenterHorizontally,
-                ) { Sticker(tag) }
+                ) {
+                    Text(
+                        tag,
+                        Modifier.background(Palette.surf2, Radii.pill).border(2.dp, Palette.shine, Radii.pill)
+                            .padding(horizontal = Spacing.medium, vertical = 2.dp),
+                        style = LocalPartyType.current.button,
+                        color = Palette.tx,
+                    )
+                }
             }
         }
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
@@ -114,7 +122,7 @@ fun AnswerLine(number: Int, text: String, mark: String? = null) {
     Row(
         Modifier.fillMaxWidth().then(light)
             .background(if (lit) Palette.pink.copy(alpha = 0.1f) else Palette.shine.copy(alpha = 0.04f), Radii.medium)
-            .border(1.5.dp, if (lit) Palette.pink else Palette.line2, Radii.medium)
+            .border(1.dp, if (lit) Palette.pink else Palette.line, Radii.medium)
             .heightIn(min = Heights.touch).padding(horizontal = Spacing.large, vertical = 14.dp),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,
@@ -125,8 +133,8 @@ fun AnswerLine(number: Int, text: String, mark: String? = null) {
             verticalArrangement = Arrangement.Center,
             horizontalAlignment = Alignment.CenterHorizontally,
         ) { Text("$number", style = type.label, color = color) }
-        Text(text, Modifier.weight(1f), style = type.bodyL.copy(fontWeight = FontWeight.Bold), color = Palette.tx)
-        mark?.let { Text(it.uppercase(), style = type.label.copy(fontSize = 11.sp), color = Palette.pink) }
+        Text(text, Modifier.weight(1f), style = type.bodyL.copy(fontWeight = FontWeight.SemiBold), color = Palette.tx)
+        mark?.let { Text(it, style = type.label, color = Palette.pink) }
     }
 }
 
@@ -142,15 +150,15 @@ fun ResultBar(
 ) {
     val type = LocalPartyType.current
     Column(
-        Modifier.fillMaxWidth().clip(Radii.large).background(Palette.shine.copy(alpha = 0.04f))
+        Modifier.fillMaxWidth().glass(Radii.large).clip(Radii.large)
             .drawBehind { drawRect(accent.glow.copy(alpha = 0.16f), size = size.copy(width = size.width * share)) }
-            .border(1.5.dp, accent.glow, Radii.large).padding(Spacing.large),
+            .padding(Spacing.large),
         verticalArrangement = Arrangement.spacedBy(Spacing.medium),
     ) {
         Row(horizontalArrangement = Arrangement.spacedBy(Spacing.medium)) {
             Column(Modifier.weight(1f)) {
                 Caption(kicker)
-                Text(text, style = type.bodyL.copy(fontWeight = FontWeight.ExtraBold), color = Palette.tx)
+                Text(text, style = type.bodyL.copy(fontWeight = FontWeight.SemiBold), color = Palette.tx)
             }
             Text("$count", style = type.displayM.copy(fontSize = 34.sp), color = accent.glow)
         }
@@ -163,12 +171,11 @@ fun ResultBar(
 fun PairRow(names: List<String>) {
     // A name that does not fit beside the other goes to the next line whole.
     FlowRow(
-        Modifier.fillMaxWidth().background(Palette.violet.copy(alpha = 0.07f), Radii.field)
-            .border(1.dp, Palette.violet.copy(alpha = 0.45f), Radii.field).padding(Spacing.medium),
+        Modifier.fillMaxWidth().glass(Radii.field).padding(Spacing.medium),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium, Alignment.CenterHorizontally),
         itemVerticalAlignment = Alignment.CenterVertically,
     ) {
-        val style = LocalPartyType.current.bodyL.copy(fontWeight = FontWeight.ExtraBold)
+        val style = LocalPartyType.current.bodyL.copy(fontWeight = FontWeight.SemiBold)
         names.forEachIndexed { index, name ->
             if (index > 0) PartyIcon("handshake", grad = IconGrad.VIOLET, size = 20.dp)
             Text(name, style = style, color = Palette.tx)

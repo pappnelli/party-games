@@ -14,7 +14,8 @@ object Heat {
     /** From mild to daring while the game lasts, within what the party allows. */
     const val RISING = 4
 
-    val setting = RuleSetting.Choice(KEY, listOf(AS_PARTY, LIGHT, PERSONAL, SPICY, RISING), AS_PARTY)
+    // Rising comes second: the last choices of a long row are off the screen until it is scrolled.
+    val setting = RuleSetting.Choice(KEY, listOf(AS_PARTY, RISING, LIGHT, PERSONAL, SPICY), AS_PARTY)
 
     /** For games that need a single card, so nothing can rise. */
     val steady = RuleSetting.Choice(KEY, listOf(AS_PARTY, LIGHT, PERSONAL, SPICY), AS_PARTY)

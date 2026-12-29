@@ -58,6 +58,11 @@ abstract class ImpostorGame(private val cards: List<Card>) : TableGame<ImpostorD
             minOf(context.rules.number(TableRules.ROUNDS), deck.size)
     }
 
+    override fun swap(state: TableState<ImpostorData>, context: ReduceContext): ImpostorData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "read" } ?: return null
+        return reopened(state, state.data.copy(deck = cards), context)
+    }
+
     override fun open(state: TableState<ImpostorData>, context: ReduceContext) = Opening(
         state.data.copy(
             impostor = state.ids.random(context.random),

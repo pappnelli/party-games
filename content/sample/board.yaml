@@ -2,7 +2,7 @@
 - {id: board-0001, spice: 0, intimacy: 0, text: {hu: "Mindenki mutassa meg szavak nélkül, milyen napja volt ma!", en: "Everyone show without words what kind of day you have had!"}}
 - {id: board-0002, spice: 0, intimacy: 0, text: {hu: "Dicsérd meg a melletted ülő nevetését!", en: "Compliment the laugh of the person next to you!"}}
 - {id: board-0003, spice: 0, intimacy: 0, text: {hu: "Utánozd egy hangszer hangját a többieknek!", en: "Imitate the sound of an instrument for the others!"}}
-- {id: board-0004, spice: 0, intimacy: 0, text: {hu: "Mindenki mutasson egyszerre arra, aki szerinte elsőként aludna el ma este!", en: "Everyone point at once to who you think will fall asleep first tonight!"}}
+- {id: board-0004, spice: 0, intimacy: 0, text: {hu: "Mindenki mutasson egyszerre arra, aki szerinte elsőként aludna el ma!", en: "Everyone point at once to who you think will fall asleep first today!"}}
 - {id: board-0005, spice: 0, intimacy: 0, text: {hu: "Találjatok ki közösen nevet egy képzeletbeli hajónak!", en: "Come up with a name for an imaginary ship together!"}}
 - {id: board-0006, spice: 0, intimacy: 0, text: {hu: "Nevezd meg, kit hívnál segítségül a körből egy éjszakai bútorösszeszereléshez!", en: "Name who in the circle you'd call to help assemble furniture at night!"}}
 - {id: board-0007, spice: 0, intimacy: 0, text: {hu: "Mondd el a bal oldali szomszédodnak, minek örültél ma benne!", en: "Tell the person on your left one thing you enjoyed about them today!"}}

@@ -24,6 +24,10 @@ data class InsiderData(
 /** Guess the word with yes/no questions while one of you, who knows it, secretly steers. */
 class InsiderNet(private val words: List<Card>) : TableGame<InsiderData>() {
     override val meta = meta("insider", 4, 12)
+    override fun swap(state: TableState<InsiderData>, context: ReduceContext): InsiderData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "read" } ?: return null
+        return state.data.copy(deck = cards)
+    }
     override val rules = schema(
         rounds(3, 5, 8, default = 3),
         RuleSetting.Choice(TableRules.SECONDS, listOf(180, 300, 480), 300),

@@ -19,6 +19,11 @@ data class VoteData(val deck: List<Card>, val brave: Boolean, val replies: Map<P
 
 /** One card, one anonymous vote each; subclasses say what the choices are and who drinks. */
 abstract class VoteGame(private val cards: List<Card>) : TableGame<VoteData>() {
+    override fun swap(state: TableState<VoteData>, context: ReduceContext): VoteData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "vote" } ?: return null
+        return state.data.copy(deck = cards)
+    }
+
     protected abstract fun options(state: TableState<VoteData>): List<hu.partygames.core.content.LocalizedText>
 
     protected abstract fun losers(state: TableState<VoteData>, replies: Map<PlayerId, Int>): Set<PlayerId>

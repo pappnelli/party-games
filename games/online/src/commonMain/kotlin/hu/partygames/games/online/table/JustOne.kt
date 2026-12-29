@@ -23,6 +23,11 @@ data class JustOneData(
  */
 class JustOne(private val words: List<Card>) : TableGame<JustOneData>() {
     override val meta = meta("just-one", 3, 10)
+    override fun swap(state: TableState<JustOneData>, context: ReduceContext): JustOneData? {
+        val cards = state.data.words.swapped(state.round)?.takeIf { state.step == "clue" } ?: return null
+        return state.data.copy(words = cards)
+    }
+
     override val rules = schema(rounds(8, 13, default = 8), Grade.setting)
 
     override fun deal(context: SetupContext): Pair<JustOneData, Int> {
@@ -35,7 +40,7 @@ class JustOne(private val words: List<Card>) : TableGame<JustOneData>() {
 
     override fun expected(state: TableState<JustOneData>): Set<PlayerId> = when (state.step) {
         "clue" -> state.ids.toSet() - state.turn.id
-        "guess" -> setOf(state.turn.id)
+        "guess", "judge" -> setOf(state.turn.id)
         else -> emptySet()
     }
 
@@ -53,15 +58,34 @@ class JustOne(private val words: List<Card>) : TableGame<JustOneData>() {
     }
 
     override fun resolve(state: TableState<JustOneData>, context: ReduceContext): Transition<TableState<JustOneData>> {
-        if (state.step == "clue") {
-            val clues = state.inputs.mapValues { it.value.first().trim() }.filterValues { it.isNotEmpty() }
-            return state.copy(data = state.data.copy(clues = clues), step = "guess").becomes()
+        val said = state.inputs[state.turn.id]?.first()?.trim()
+        return when {
+            state.step == "clue" -> {
+                val clues = state.inputs.mapValues { it.value.first().trim() }.filterValues { it.isNotEmpty() }
+                state.copy(data = state.data.copy(clues = clues), step = "guess").becomes()
+            }
+
+            state.step == "guess" && said == SPOKEN -> state.copy(step = "judge").becomes()
+
+            else -> scored(state)
         }
-        val guess = state.inputs[state.turn.id]?.first()?.trim().orEmpty()
-        val correct = guess.isNotEmpty() && isWord(state, guess)
+    }
+
+    /** The guess, typed or judged by the table, turned into the round's result. */
+    private fun scored(state: TableState<JustOneData>): Transition<TableState<JustOneData>> {
+        val judged = state.step == "judge"
+        val typed = state.inputs[state.turn.id]?.first()?.trim().orEmpty()
+        // Of a spoken guess only its failure is worth keeping: a right one reads as any other.
+        val guess = when {
+            !judged -> typed
+            typed == "1" -> SPOKEN
+            else -> ""
+        }
+        val correct = if (judged) typed == "0" else guess.isNotEmpty() && isWord(state, guess)
+        val passed = if (judged) typed.isEmpty() else guess.isEmpty()
         val score = (state.teamScore ?: 0) + if (correct) 1 else 0
         // A wrong guess costs the guesser a sip; passing is free.
-        val penalty = if (guess.isNotEmpty() && !correct) penalties(listOf(state.turn.id), 1) else emptyList()
+        val penalty = if (!passed && !correct) penalties(listOf(state.turn.id), 1) else emptyList()
         return state.copy(
             data = state.data.copy(guess = guess, correct = correct),
             step = "result",
@@ -90,15 +114,27 @@ class JustOne(private val words: List<Card>) : TableGame<JustOneData>() {
                         "Kiesett: $dropped. Üresen hagyva passzolsz.",
                         "Cancelled: $dropped. Empty means pass.",
                     ),
-                    task = Task.Write(listOf(text("A tipped", "Your guess")), maxLength = 24, optional = true),
+                    task = Task.Write(
+                        listOf(text("A tipped", "Your guess")),
+                        maxLength = 24,
+                        optional = true,
+                        spoken = true,
+                    ),
                     board = clues.map { Line(same(it)) },
                 )
             }
+
+            "judge" -> view.copy(
+                title = text("Kimondta: eltalálta?", "Said it: was it right?"),
+                board = surviving(state).map { Line(same(it)) },
+                choices = listOf(text("Eltalálta", "Right"), text("Nem találta el", "Wrong")),
+            )
 
             else -> view.copy(
                 title = word,
                 info = when {
                     state.data.correct -> text("Eltalálta!", "Got it!")
+                    state.data.guess == SPOKEN -> text("Nem találta el.", "Wrong.")
                     state.data.guess.isEmpty() -> text("Passz.", "Passed.")
                     else -> text("Nem: ${state.data.guess}", "No: ${state.data.guess}")
                 },

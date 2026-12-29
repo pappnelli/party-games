@@ -8,15 +8,22 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import hu.partygames.core.content.Card
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.model.EveningStage
+import hu.partygames.core.model.Habits
+import hu.partygames.core.model.MIX_MINUTES
 import hu.partygames.core.model.MixCandidate
+import hu.partygames.core.model.MixWish
 import hu.partygames.core.model.NightRecord
 import hu.partygames.core.model.PartyProfile
+import hu.partygames.core.model.PastNight
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
+import hu.partygames.core.model.SavedSetup
 import hu.partygames.core.model.Scoreboard
 import hu.partygames.core.model.Together
 import hu.partygames.core.model.planMix
 import hu.partygames.core.model.plusGame
+import hu.partygames.core.net.deviceNow
 import kotlin.random.Random
 
 /** Starts a short game on top of the current one (e.g. from a Kings Cup card). */
@@ -48,6 +55,14 @@ class Chaos(private val bundled: () -> List<Card>) {
     }
 }
 
+private const val KEPT = 20
+
+/** How much a game loses in the next mix for having been played tonight. */
+private const val PLAYED = 2f
+
+/** Eight hours without a game: the company has gone home. */
+private const val SLEEP = 8 * 60 * 60 * 1000L
+
 /** What happens across games: the awards and the party mix. */
 @Stable
 class Evening {
@@ -55,9 +70,80 @@ class Evening {
 
     var together by mutableStateOf(Together())
 
+    private var marked by mutableStateOf(EveningStage.BEFORE)
+
+    /** A company that has played something is in the middle of its evening, even if nobody announced it. */
+    val stage: EveningStage
+        get() = if (marked == EveningStage.BEFORE && night.isNotEmpty()) EveningStage.ON else marked
+
+    /** Everybody's team for the evening, by name; empty when there are none. */
+    var teams by mutableStateOf(emptyMap<String, Int>())
+
+    /** Other teams, for the next game only. */
+    var teamsOnce by mutableStateOf<Map<String, Int>?>(null)
+
+    var lastPlayed = 0L
+        private set
+
+    /** Earlier evenings, the latest first. */
+    var past by mutableStateOf(emptyList<PastNight>())
+        private set
+
+    /** The games played tonight, in order. */
+    val played: List<String> get() = night.values.maxByOrNull { it.played.size }?.played.orEmpty()
+
+    fun begin() {
+        marked = EveningStage.ON
+    }
+
+    /** Winds the evening up; nothing is lost, so it can also go on. */
+    fun close() {
+        marked = EveningStage.CLOSED
+    }
+
+    /** Puts the last evening away and leaves the page clean for a new one. */
+    fun fresh() {
+        if (night.isNotEmpty()) past = (listOf(PastNight(lastPlayed, night, together, teams)) + past).take(KEPT)
+        night = emptyMap()
+        together = Together()
+        teams = emptyMap()
+        teamsOnce = null
+        mix = emptyMap()
+        stopMix()
+        marked = EveningStage.BEFORE
+    }
+
+    /** Takes up what was saved. An evening nobody wound up ends by itself by the next day. */
+    fun load(saved: SavedSetup, now: Long) {
+        night = saved.night
+        together = saved.together
+        teams = saved.teams
+        lastPlayed = saved.lastPlayed
+        past = saved.pastNights
+        marked = saved.stage
+        if (stage == EveningStage.ON && now - lastPlayed > SLEEP) {
+            marked = if (night.isEmpty()) EveningStage.BEFORE else EveningStage.CLOSED
+        }
+    }
+
     /** The mix being offered or played, with the estimated minutes of each game. */
     var plan by mutableStateOf(emptyList<MixCandidate>())
         private set
+
+    var mixMinutes by mutableStateOf(MIX_MINUTES)
+    var mixMood by mutableStateOf(MixMood.ANY)
+
+    /** What the next mix should be like; a game played tonight rather stays out. */
+    fun wish(habits: Habits) = MixWish(
+        mixMinutes,
+        mixMood.kinds,
+        taste = { id -> (habits[id]?.liking ?: 0f) - if (id in played) PLAYED else 0f },
+    )
+
+    /** Puts another game in the place of one in the plan. */
+    fun swap(index: Int, other: MixCandidate) {
+        plan = plan.toMutableList().also { it[index] = other }
+    }
 
     /** Standings of the running mix only. */
     var mix by mutableStateOf(emptyMap<String, NightRecord>())
@@ -76,6 +162,8 @@ class Evening {
         points: Map<PlayerId, Int>,
         teamScore: Int? = null,
     ) {
+        marked = EveningStage.ON
+        lastPlayed = deviceNow()
         together = together.plus(teamScore)
         night = night.plusGame(game, players, board, points)
         if (mixing) mix = mix.plusGame(game, players, board, points)
@@ -114,19 +202,25 @@ internal val Minutes = mapOf(
 /** Drinking card games are left out of an alcohol-free mix. */
 private val DrinkingGames = setOf("kings-cup", "bus", "horse-race")
 
-/** About three quarters of an hour of games that suit this group. */
+/** The games this many people can play in this mood. */
+internal fun suitable(games: List<GameEntry<*, *, *>>, players: Int, profile: PartyProfile) = games
+    .filter { players in it.minPlayers..it.maxPlayers }
+    .filterNot { profile.drinking == 0 && it.id in DrinkingGames }
+    .filterNot { profile.intimacy == 0 && it.family == GameFamily.SOCIAL }
+
+/** The games of a mix that suit this group and what they wish for. */
 fun partyMix(
     games: List<GameEntry<*, *, *>>,
     players: Int,
     profile: PartyProfile,
+    wish: MixWish,
     random: Random,
 ): List<MixCandidate> {
-    val candidates = games
-        .filter { players in it.minPlayers..it.maxPlayers }
-        .filterNot { profile.drinking == 0 && it.id in DrinkingGames }
-        .filterNot { profile.intimacy == 0 && it.family == GameFamily.SOCIAL }
-        .mapNotNull { game -> Minutes[game.id]?.let { MixCandidate(game.id, game.family.name, it) } }
     // People who want to get to know each other start with exactly that.
-    val preferred = if (profile.intimacy >= 2) setOf(GameFamily.SOCIAL.name) else emptySet()
-    return planMix(candidates, random, preferred)
+    val opening = if (profile.intimacy >= 2) setOf(GameFamily.SOCIAL.name) else emptySet()
+    return planMix(mixCandidates(games, players, profile), random, wish.copy(opening = opening))
 }
+
+internal fun mixCandidates(games: List<GameEntry<*, *, *>>, players: Int, profile: PartyProfile) =
+    suitable(games, players, profile)
+        .mapNotNull { game -> Minutes[game.id]?.let { MixCandidate(game.id, game.family.name, it) } }

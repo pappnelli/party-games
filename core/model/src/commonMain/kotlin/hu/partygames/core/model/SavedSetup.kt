@@ -52,6 +52,14 @@ data class SavedSetup(
     val badCards: List<String> = emptyList(),
     /** Cards already shown, as hashes of their Hungarian text, the oldest first. */
     val seenCards: List<Int> = emptyList(),
+    val stage: EveningStage = EveningStage.BEFORE,
+    /** When the last game of the evening ended, in milliseconds since 1970. */
+    val lastPlayed: Long = 0,
+    /** Earlier evenings, the latest first. */
+    val pastNights: List<PastNight> = emptyList(),
+    val habits: Habits = emptyMap(),
+    /** The teams of the evening by name. */
+    val teams: Map<String, Int> = emptyMap(),
 ) {
     fun encode(): String = json.encodeToString(serializer(), this)
 

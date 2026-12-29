@@ -22,6 +22,7 @@ import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.RoleReveal
+import hu.partygames.ui.designsystem.SecretSign
 import hu.partygames.ui.designsystem.SectionCard
 import hu.partygames.ui.designsystem.Shout
 import hu.partygames.ui.designsystem.Spacing
@@ -72,7 +73,7 @@ internal fun MurdererScreen(play: Play<MurdererAction, MurdererState>) {
         play = play,
         title = gameName(play.language, subtitle),
         end = MurdererAction.End,
-        heading = deckHeading(subtitle, tag, "").copy(night = night, code = code),
+        heading = deckHeading(subtitle, "").copy(night = night, code = code),
         moment = moment,
         actions = { MurdererButtons(play) },
         aside = {
@@ -87,7 +88,7 @@ internal fun MurdererScreen(play: Play<MurdererAction, MurdererState>) {
                 if (view.dealing.showing) {
                     Dealt(play, peeker)
                 } else {
-                    HandOver(peeker, Accents.violet) { play.send(MurdererAction.Peek) }
+                    HandOver(peeker) { play.send(MurdererAction.Peek) }
                 }
             }
 
@@ -101,18 +102,21 @@ internal fun MurdererScreen(play: Play<MurdererAction, MurdererState>) {
             MurderPhase.CHECK ->
                 Choose(play, "magnifying-glass", play.t("Nyomozó, kit vizsgálsz?", "Detective, whom to check?"))
 
-            MurderPhase.CHECKED -> RoleReveal(
-                if (view.checkedMurderer) "knife" else "check-circle",
-                play.t("a vizsgálat eredménye", "what you found"),
-                if (view.checkedMurderer) {
-                    play.t(
-                        "Gyilkos!",
-                        "A murderer!",
-                    )
-                } else {
-                    play.t("Nem gyilkos", "Not a murderer")
-                },
-            )
+            MurderPhase.CHECKED -> {
+                SecretSign(play.t("Csak a nyomozó nézze!", "Detective only!"), open = false)
+                RoleReveal(
+                    if (view.checkedMurderer) "knife" else "check-circle",
+                    play.t("a vizsgálat eredménye", "what you found"),
+                    if (view.checkedMurderer) {
+                        play.t(
+                            "Gyilkos!",
+                            "A murderer!",
+                        )
+                    } else {
+                        play.t("Nem gyilkos", "Not a murderer")
+                    },
+                )
+            }
 
             MurderPhase.DAWN -> Dawn(play)
 
@@ -136,6 +140,7 @@ internal fun MurdererScreen(play: Play<MurdererAction, MurdererState>) {
 private fun Dealt(play: Play<MurdererAction, MurdererState>, peeker: Player) {
     val view = play.view
     val role = view.roles[peeker.id] ?: return
+    OnlyFor(peeker)
     RoleReveal(role.icon, peeker.t("titkos szereped", "your secret role"), role.title(peeker))
     val partners = view.players.filter { it.id != peeker.id && view.roles[it.id] == SecretRole.MURDERER }
     // The view only holds another role for a murderer, who may know their partners.
@@ -183,7 +188,6 @@ private fun MurdererButtons(play: Play<MurdererAction, MurdererState>) {
         view.phase == MurderPhase.CHECKED -> BigButton(
             play.t("Láttam, csukom a szemem", "Seen it, eyes shut"),
             onClick = { play.send(MurdererAction.Sleep) },
-            accent = Accents.violet,
             icon = "moon-stars",
         )
     }
@@ -208,13 +212,13 @@ internal fun AlibiScreen(play: Play<AlibiAction, AlibiState>) {
         play = play,
         title = gameName(play.language, names),
         end = AlibiAction.End,
-        heading = deckHeading(subtitle, tag, names),
+        heading = deckHeading(subtitle, names),
         moment = names,
         actions = { AlibiButtons(play) },
     ) {
         when (view.phase) {
             AlibiPhase.CASE -> {
-                DeckCard(view.players, play.language, play.t("Az ügy", "The case"), accent = Accents.violet) {
+                DeckCard(view.players, play.language, play.t("Az ügy", "The case")) {
                     case.text[it]
                 }
                 WarnRow(play.t("A gyanúsítottak: $names", "The suspects: $names"), "users")
@@ -227,7 +231,7 @@ internal fun AlibiScreen(play: Play<AlibiAction, AlibiState>) {
                         "$names, step aside and agree on your story!",
                     ),
                 )
-                Countdown(view.prepareSeconds, view.phase, ring = Accents.violet) {}
+                Countdown(view.prepareSeconds, view.phase, ring = true) {}
             }
 
             AlibiPhase.QUESTION -> Questioning(play)
@@ -255,10 +259,10 @@ private fun Questioning(play: Play<AlibiAction, AlibiState>) {
     val view = play.view
     val suspect = view.suspects[view.suspect]
     val other = view.suspects[1 - view.suspect]
-    BigName(play.t("gyanúsított", "suspect"), suspect.name, Accents.violet)
+    BigName(play.t("gyanúsított", "suspect"), suspect.name, suspect.light)
     WarnRow(play.t("${other.name} várjon kint!", "${other.name} waits outside!"))
     val number = "${play.t("Kérdés", "Question")} ${view.question + 1}/${view.questions.size}"
-    DeckCard(view.players, suspect.language, number, accent = Accents.violet) {
+    DeckCard(view.players, suspect.language, number) {
         view.questions[view.question].text[it]
     }
 }
@@ -295,5 +299,5 @@ private fun AlibiButtons(play: Play<AlibiAction, AlibiState>) {
 
         AlibiPhase.RESULT -> play.t("Vége", "Finish") to AlibiAction.Continue
     }
-    BigButton(text, onClick = { play.send(action) }, accent = Accents.violet)
+    BigButton(text, onClick = { play.send(action) })
 }

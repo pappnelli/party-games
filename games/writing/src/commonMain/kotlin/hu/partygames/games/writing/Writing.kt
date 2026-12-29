@@ -6,6 +6,7 @@ import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.SetupContext
@@ -37,6 +38,7 @@ data class WritingState(
     val phase: WritingPhase = WritingPhase.WRITE,
     override val scores: Map<PlayerId, Int> = emptyMap(),
     override val finished: Boolean = false,
+    val spare: List<Card> = emptyList(),
 ) : GameView {
     val entry: Entry? get() = order.getOrNull(index)?.let { entries[it] }
 
@@ -59,15 +61,27 @@ sealed interface WritingAction {
  * With one line it is "Who said it?", with three it is "Two truths and a lie" (the lie is typed last).
  */
 class WritingGame(private val id: String, private val cards: List<Card>, val lines: Int) :
-    GameDefinition<WritingState, WritingAction, WritingState> {
+    GameDefinition<WritingState, WritingAction, WritingState>,
+    Redraws<WritingState> {
+    /**
+     * Another question while nobody has answered yet. A topic for statements about oneself is only a help,
+     * so every writer may ask for another.
+     */
+    override fun redraw(state: WritingState, context: ReduceContext): WritingState? {
+        val next = state.spare.firstOrNull()
+        val open = state.phase == WritingPhase.WRITE && (lines > 1 || state.entries.isEmpty())
+        if (next == null || state.finished || !open) return null
+        return state.copy(prompt = next, spare = state.spare.drop(1) + listOfNotNull(state.prompt))
+    }
+
     override val meta = GameMeta(id = id, minPlayers = 3, maxPlayers = 12)
 
     override val rules = RuleSchema(listOf(Heat.steady))
 
-    override fun setup(context: SetupContext) = WritingState(
-        players = context.players,
-        prompt = cards.dealt(context, 1).firstOrNull(),
-    )
+    override fun setup(context: SetupContext): WritingState {
+        val deck = cards.dealt(context, 1)
+        return WritingState(players = context.players, prompt = deck.firstOrNull(), spare = deck.drop(1))
+    }
 
     // A flat table of "this action in this phase"; splitting it would only hide the rules.
     @Suppress("CyclomaticComplexMethod")

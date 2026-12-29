@@ -152,7 +152,7 @@
 - {id: spin-0151, spice: 0, intimacy: 0, text: {hu: "Igyon, aki az utolsó pillanatban szokott csomagolni!", en: "Drink if you always pack at the last minute!"}}
 - {id: spin-0152, spice: 0, intimacy: 0, text: {hu: "{1} mutasson {2:dat} egy képzeletbeli koronázást!", en: "{1}, perform an imaginary coronation for {2}."}}
 - {id: spin-0153, spice: 0, intimacy: 0, text: {hu: "Igyon, aki integetett már vissza valakinek, aki nem is neki integetett!", en: "Drink if you have waved back at someone who was not waving at you!"}}
-- {id: spin-0154, spice: 0, intimacy: 0, text: {hu: "{1} és {2} állítsa össze közösen az este mottóját öt szóban!", en: "{1} and {2}, put together a five-word motto for tonight!"}}
+- {id: spin-0154, spice: 0, intimacy: 0, text: {hu: "{1} és {2} állítsa össze közösen a buli mottóját öt szóban!", en: "{1} and {2}, put together a five-word motto for this party!"}}
 - {id: spin-0155, spice: 0, intimacy: 0, text: {hu: "Igyon, aki gyakran indul el otthonról, aztán visszafordul valamiért!", en: "Drink if you often leave home and turn back for something!"}}
 - {id: spin-0156, spice: 0, intimacy: 0, text: {hu: "{1} beszéljen {2:inst} három mondaton át úgy, mint egy robot!", en: "{1}, talk to {2} like a robot for three sentences."}}
 - {id: spin-0157, spice: 0, intimacy: 0, text: {hu: "Igyon, aki adott már ötcsillagos értékelést csak udvariasságból!", en: "Drink if you have given five stars just to be polite!"}}

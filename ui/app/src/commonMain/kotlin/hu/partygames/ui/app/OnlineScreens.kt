@@ -20,8 +20,6 @@ import hu.partygames.core.model.Language
 import hu.partygames.core.net.ClientState
 import hu.partygames.core.net.NetError
 import hu.partygames.core.net.ServerMessage
-import hu.partygames.games.online.table.ProfileQuestions
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Caption
@@ -39,6 +37,7 @@ import hu.partygames.ui.designsystem.SectionCard
 import hu.partygames.ui.designsystem.SectionTitle
 import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
+import hu.partygames.ui.designsystem.Waiting
 
 internal fun NetError.text() = when (this) {
     NetError.NO_SUCH_ROOM -> LocalizedText("Nincs ilyen szoba.", "There is no such room.")
@@ -90,7 +89,8 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
     val online = controller.online
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    var picked by remember { mutableStateOf<Boolean?>(null) }
+    // Somebody who comes for a certain game opens the room for it.
+    var picked by remember { mutableStateOf(if (online.wanted != null) true else null) }
     // An invitation or a big screen can only be going into a room.
     val joining = online.screenOnly || online.code.isNotEmpty() || picked == false
     val hosting = !joining && picked == true
@@ -101,6 +101,7 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
             controller.back()
         } else {
             picked = null
+            online.wanted = null
             online.code = ""
         }
     }
@@ -116,11 +117,12 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
         else -> t("több telefon", "several phones")
     }
 
+    val tabs = if (online.screenOnly) null else homeTabs(controller, HomeTab.EVENING)
     PartyScreen(
-        title = "Online",
+        tabs = tabs,
+        title = t("Szoba", "Room"),
         heading = Heading(
             subtitle = subtitle,
-            tag = "online",
             onBack = if (online.screenOnly) null else ::back,
             backLabel = strings(language).back,
         ),
@@ -153,13 +155,17 @@ private fun JoinScreen(controller: AppController, state: ClientState) {
         Trouble(state, language)
         when {
             joining -> {
-                if (!online.screenOnly) SeatEditor(online, language)
+                if (!online.screenOnly) {
+                    WhosePhone(controller)
+                    SeatEditor(online, language)
+                }
                 CodeBoxes(online.code, CODE_LENGTH, t("Szobakód", "Room code")) { online.code = it }
                 ServerFields(controller, state)
                 ReturnButton(online, state, language)
             }
 
             hosting -> {
+                WhosePhone(controller)
                 GroupSeats(controller)
                 SeatEditor(online, language)
                 ServerFields(controller, state)
@@ -185,9 +191,17 @@ private fun Trouble(state: ClientState, language: Language) {
             ),
         )
     }
-    if (state.connecting) Note(t("Csatlakozás…", "Connecting…"))
-    if (state.waking) {
-        Note(t("A szerver ébred, ez akár egy percig is tarthat.", "The server is waking up; give it a minute."))
+    if (state.connecting || state.waking) {
+        Waiting(
+            if (state.waking) {
+                t(
+                    "A szerver ébred, ez akár egy percig is tarthat.",
+                    "The server is waking up; give it a minute.",
+                )
+            } else {
+                t("Csatlakozás…", "Connecting…")
+            },
+        )
     }
 }
 
@@ -246,7 +260,7 @@ private const val CODE_LENGTH = 4
 private fun ReturnButton(online: Online, state: ClientState, language: Language) {
     val room = online.returnable().takeUnless { state.connecting } ?: return
     val label = LocalizedText("Vissza a szobába", "Back to room")[language]
-    OutlineButton("$label ${room.code}", { online.comeBack() }, accent = Accents.pink, icon = "arrows-clockwise")
+    OutlineButton("$label ${room.code}", { online.comeBack() }, icon = "arrows-clockwise")
 }
 
 @Composable
@@ -282,15 +296,10 @@ private fun SeatEditor(online: Online, language: Language) {
 @Composable
 private fun ProfileCard(draft: PlayerDraft, language: Language, onChange: (PlayerDraft) -> Unit) {
     var open by remember { mutableStateOf(false) }
-    val filled = draft.facts.count { it.value.isNotBlank() }
-    val label = LocalizedText("Profilkártya (nem kötelező)", "Profile card (optional)")[language]
-    TextLink("$label · $filled/${ProfileQuestions.size}", { open = !open }, color = Palette.tx2, icon = "user")
+    val questions = LocalAbout.current
+    val filled = questions.count { !draft.facts[it.key].isNullOrBlank() }
+    val label = LocalizedText("Rólunk (nem kötelező)", "About us (optional)")[language]
+    TextLink("$label · $filled/${questions.size}", { open = !open }, color = Palette.tx2, icon = "user")
     if (!open) return
-    ProfileQuestions.forEach { question ->
-        Field(
-            draft.facts[question.key].orEmpty(),
-            { onChange(draft.copy(facts = draft.facts + (question.key to it.take(40)))) },
-            label = question.ask[language],
-        )
-    }
+    AboutFields(questions, draft, language, onChange)
 }

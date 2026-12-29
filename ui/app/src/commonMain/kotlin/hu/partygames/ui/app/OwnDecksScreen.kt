@@ -19,7 +19,6 @@ import hu.partygames.core.content.editableDeck
 import hu.partygames.core.model.OwnPack
 import hu.partygames.core.model.ShareCode
 import hu.partygames.core.model.Shared
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Caption
@@ -54,11 +53,12 @@ internal fun OwnDecksScreen(controller: AppController) {
     var sharing by remember { mutableStateOf<OwnPack?>(null) }
     val empty = library.packs.isEmpty() && library.offered == null
 
+    val tabs = homeTabs(controller, HomeTab.EVENING)
     PartyScreen(
+        tabs = tabs,
         title = t("Saját paklik", "Own decks"),
         heading = Heading(
             subtitle = t("a ti kártyáitok", "your own cards"),
-            tag = "decks",
             code = "0".takeIf { empty },
             onBack = { controller.back() },
             backLabel = strings(language).back,
@@ -144,7 +144,7 @@ private fun Offer(controller: AppController, shared: Shared) {
         shared.rules?.let { Text(it.name.take(OwnPack.MAX_NAME), style = type.titleM, color = Palette.tx) }
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Box(Modifier.weight(1f)) {
-                BigButton(t("Hozzáadás", "Add"), accent = Accents.teal, icon = "check", onClick = {
+                BigButton(t("Hozzáadás", "Add"), icon = "check", onClick = {
                     controller.library.answer(true, ::t)
                 })
             }
