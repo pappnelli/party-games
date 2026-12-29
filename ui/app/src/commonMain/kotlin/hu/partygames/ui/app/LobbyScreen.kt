@@ -15,6 +15,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.model.Language
@@ -50,6 +51,9 @@ import hu.partygames.ui.designsystem.TextLink
 /** Labels of the house rules the online games have, by rule key. */
 private val NetRuleLabels = mapOf(
     "rounds" to LocalizedText("Körök száma", "Number of rounds"),
+    "tasks" to LocalizedText("Feladatok", "Tasks"),
+    "level" to LocalizedText("Nehézség", "Difficulty"),
+    Heat.KEY to LocalizedText("Szint", "Level"),
     "seconds" to LocalizedText("Idő (másodperc)", "Time (seconds)"),
     "lines" to LocalizedText("Vonalak száma", "Number of lines"),
     "team" to LocalizedText("Csapatlétszám", "Team size"),
@@ -87,6 +91,15 @@ private val NetRuleLabels = mapOf(
 
 /** Settings whose numbers stand for something. */
 private val NetOptionLabels = mapOf(
+    "tasks" to listOf(LocalizedText("vegyes", "mixed"), LocalizedText("csak piros-zöld", "red and green only")),
+    "level" to
+        listOf(LocalizedText("könnyű", "easy"), LocalizedText("közepes", "medium"), LocalizedText("nehéz", "hard")),
+    Heat.KEY to listOf(
+        LocalizedText("a társaság szerint", "as the party is set"),
+        LocalizedText("könnyed", "light"),
+        LocalizedText("személyes", "personal"),
+        LocalizedText("pikáns", "spicy"),
+    ),
     // Looked up by value: only 0, "until the next rule", needs words.
     "ruleLength" to listOf(LocalizedText("a következő szabályig", "until the next rule")),
     "mode" to listOf(LocalizedText("kategória", "category"), LocalizedText("szótag", "syllable")),
@@ -134,7 +147,8 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
                     val rules = controller.houseRules.numbersOf(key(id))
                     val texts = controller.houseRules.textsOf(key(id))
                     val packs = controller.library.playing
-                    online.client.send(ClientMessage.Start(id, controller.profile, rules, texts, packs))
+                    val seen = controller.seenForRoom()
+                    online.client.send(ClientMessage.Start(id, controller.profile, rules, texts, packs, seen = seen))
                 })
             }
             TextLink(t("Kilépés a szobából", "Leave the room"), { online.leave() }, icon = "sign-out")

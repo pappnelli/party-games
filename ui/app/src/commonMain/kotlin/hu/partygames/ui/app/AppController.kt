@@ -10,6 +10,7 @@ import hu.partygames.core.content.Card
 import hu.partygames.core.content.CardIndex
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.content.fresh
+import hu.partygames.core.content.heated
 import hu.partygames.core.content.withOwn
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.model.Language

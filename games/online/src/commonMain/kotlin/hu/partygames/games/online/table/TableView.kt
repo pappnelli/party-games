@@ -4,6 +4,7 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.GameView
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
+import hu.partygames.games.quick.Stimulus
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
@@ -39,7 +40,13 @@ sealed interface Task {
     /** Press as soon as the server's clock passes [goAt]. */
     @Serializable
     @SerialName("buzz")
-    data class Buzz(val goAt: Long) : Task
+    data class Buzz(
+        val goAt: Long,
+        /** With pictures the round is about them: one comes every [beat] and the last one fits [ask]. */
+        val ask: LocalizedText? = null,
+        val pictures: List<Stimulus> = emptyList(),
+        val beat: Long = 0,
+    ) : Task
 
     /**
      * A sheet to draw on. [lines] is how many lines it may hold, [ink] the forced colour, and with [live]

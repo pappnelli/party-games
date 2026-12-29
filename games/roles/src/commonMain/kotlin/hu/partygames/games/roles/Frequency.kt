@@ -1,7 +1,9 @@
 package hu.partygames.games.roles
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
 import hu.partygames.core.content.fitting
+import hu.partygames.core.content.ofHeat
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -22,12 +24,7 @@ object FrequencyRules {
     const val ROUNDS = "rounds"
     const val ZONES = "zones"
 
-    /** How daring the scales are: as the party is set, or one level picked for this game. */
-    const val HEAT = "heat"
-    const val AS_PARTY = 0
-    const val LIGHT = 1
-    const val PERSONAL = 2
-    const val SPICY = 3
+    const val HEAT = Heat.KEY
 }
 
 enum class FrequencyPhase { PASS, SECRET, GUESS, REVEAL }
@@ -78,19 +75,16 @@ class Frequency(private val cards: List<Card>) :
             RuleSetting.Choice(FrequencyRules.ZONES, listOf(0, 1, 2), default = 1),
             RuleSetting.Choice(
                 FrequencyRules.HEAT,
-                listOf(
-                    FrequencyRules.AS_PARTY,
-                    FrequencyRules.LIGHT,
-                    FrequencyRules.PERSONAL,
-                    FrequencyRules.SPICY,
-                ),
-                default = FrequencyRules.AS_PARTY,
+                listOf(Heat.AS_PARTY, Heat.LIGHT, Heat.PERSONAL, Heat.SPICY),
+                default = Heat.AS_PARTY,
             ),
         ),
     )
 
     override fun setup(context: SetupContext): FrequencyState {
-        val deck = picked(context).shuffled(context.random)
+        val deck = cards.fitting(
+            context.profile,
+        ).ofHeat(context.rules.number(FrequencyRules.HEAT)).shuffled(context.random)
         return FrequencyState(
             players = context.players,
             deck = deck,
@@ -99,19 +93,6 @@ class Frequency(private val cards: List<Card>) :
             zones = ZONE_SIZES[context.rules.number(FrequencyRules.ZONES)],
             finished = deck.isEmpty(),
         )
-    }
-
-    private fun picked(context: SetupContext): List<Card> {
-        val fitting = cards.fitting(context.profile)
-        val heat = context.rules.number(FrequencyRules.HEAT)
-        return fitting.filter {
-            when (heat) {
-                FrequencyRules.LIGHT -> it.spice == 0
-                FrequencyRules.PERSONAL -> it.spice == 1
-                FrequencyRules.SPICY -> it.spice >= 2
-                else -> true
-            }
-        }.ifEmpty { fitting }
     }
 
     override fun reduce(

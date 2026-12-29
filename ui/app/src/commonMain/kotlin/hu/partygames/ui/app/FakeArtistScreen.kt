@@ -55,6 +55,7 @@ internal fun FakeArtistScreen(play: Play<FakeArtistAction, FakeArtistState>) {
                 DrawingBoard(view.strokes, night = true)
                 InkLegend(view.players.map { it.name })
                 Centered(play.t("Ki a hamis művész?", "Who is the fake?"))
+                TogetherCount(play.language)
                 view.players.forEach { player ->
                     VoteRow(player.name, onClick = { play.send(FakeArtistAction.Accuse(player.id)) })
                 }

@@ -35,6 +35,8 @@ data class SpinnerState(
     val totalRounds: Int,
     /** Random players who fill the {1}, {2} places of the card. */
     val cast: List<Player>,
+    /** How many cards so far have named somebody: it says whose turn it is to act. */
+    val named: Int = 0,
     val selected: Set<PlayerId> = emptySet(),
     val activeRules: List<ActiveRule> = emptyList(),
     val ruleLength: Int,
@@ -89,6 +91,8 @@ class Spinner(private val cards: List<Card>) : GameDefinition<SpinnerState, Spin
         }
     }
 
+    private val Card.namesSomebody: Boolean get() = "{1" in text.hu
+
     /** The one who has to act goes round the table; the others on the card are drawn. */
     private fun cast(players: List<Player>, turn: Int, random: Random): List<Player> {
         val actor = players[turn % players.size]
@@ -109,10 +113,13 @@ class Spinner(private val cards: List<Card>) : GameDefinition<SpinnerState, Spin
             emptyList()
         }
         val rest = state.deck.drop(1)
+        // Only a card with a name on it uses up a turn, so the names really alternate.
+        val named = state.named + if (card.namesSomebody) 1 else 0
         val next = state.copy(
+            named = named,
             deck = rest,
             round = minOf(state.round + 1, state.totalRounds),
-            cast = cast(state.players, state.round, context.random),
+            cast = cast(state.players, named, context.random),
             selected = emptySet(),
             activeRules = older + started,
             finished = state.round >= state.totalRounds || rest.isEmpty(),

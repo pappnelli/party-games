@@ -1,6 +1,7 @@
 package hu.partygames.ui.app
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.games.cards.CardRuleType
 import hu.partygames.games.cards.KingsCup
@@ -192,10 +193,10 @@ private fun performanceGames(deck: (String) -> List<Card>) = listOf(
             FrequencyRules.HEAT to RuleText(
                 text("Szint", "Level"),
                 mapOf(
-                    FrequencyRules.AS_PARTY to text("A társaság szerint", "As the party is set"),
-                    FrequencyRules.LIGHT to text("Könnyed", "Light"),
-                    FrequencyRules.PERSONAL to text("Személyes", "Personal"),
-                    FrequencyRules.SPICY to text("Pikáns", "Spicy"),
+                    Heat.AS_PARTY to text("A társaság szerint", "As the party is set"),
+                    Heat.LIGHT to text("Könnyed", "Light"),
+                    Heat.PERSONAL to text("Személyes", "Personal"),
+                    Heat.SPICY to text("Pikáns", "Spicy"),
                 ),
             ),
             FrequencyRules.ZONES to RuleText(

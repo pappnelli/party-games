@@ -78,6 +78,7 @@ internal fun RoomMix(controller: AppController, players: List<Player>) {
                         next.id,
                         controller.profile,
                         shortRules(controller, next.id),
+                        seen = controller.seenForRoom(),
                     ),
                 )
             })

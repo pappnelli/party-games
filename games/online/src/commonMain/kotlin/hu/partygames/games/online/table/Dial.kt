@@ -1,7 +1,10 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.ofHeat
 import hu.partygames.core.engine.ReduceContext
+import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
 import hu.partygames.core.engine.penalties
@@ -20,10 +23,17 @@ data class DialData(val deck: List<Card>, val target: Int = 50, val clue: String
 /** Frequency on several phones: everyone turns their own dial, the average counts. */
 class DialNet(private val spectra: List<Card>) : TableGame<DialData>() {
     override val meta = meta("frequency", 2)
-    override val rules = schema(rounds(5, 8, 12, default = 8))
+    override val rules = schema(
+        rounds(5, 8, 12, default = 8),
+        RuleSetting.Choice(
+            Heat.KEY,
+            listOf(Heat.AS_PARTY, Heat.LIGHT, Heat.PERSONAL, Heat.SPICY),
+            default = Heat.AS_PARTY,
+        ),
+    )
 
     override fun deal(context: SetupContext): Pair<DialData, Int> {
-        val deck = spectra.shuffledFor(context)
+        val deck = spectra.shuffledFor(context).ofHeat(context.rules.number(Heat.KEY))
         return DialData(deck) to minOf(context.rules.number(TableRules.ROUNDS), deck.size)
     }
 

@@ -1,6 +1,9 @@
 package hu.partygames.server
 
+import hu.partygames.core.content.Card
+import hu.partygames.core.content.heated
 import hu.partygames.core.model.OwnPack
+import hu.partygames.core.model.PartyProfile
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.PlayerId
 import hu.partygames.core.model.forSending
@@ -64,6 +67,10 @@ internal class Room(val code: String) {
     var match: Match<*, *, *>? = null
     var nextPlayer = 0
     var twists = emptyList<String>()
+
+    /** The cards the running game draws from, and those the room has already seen, the oldest first. */
+    var deck = emptyList<Card>()
+    val seen = LinkedHashSet<Int>()
     val facts = mutableMapOf<PlayerId, Map<String, String>>()
     var emptySince: Long? = null
 
@@ -74,6 +81,17 @@ internal class Room(val code: String) {
 }
 
 private const val MAX_BAD_CARDS = 1_000
+private const val MAX_SEEN = 4_000
+
+/** What a start brings along besides the game and its rules. */
+class Cards(
+    val packs: List<OwnPack>,
+    val bad: Set<String>,
+    val seen: List<Int>,
+    val profile: PartyProfile,
+    /** Filled with every deck the game loads. */
+    val loaded: MutableList<Card> = mutableListOf(),
+)
 
 /** All rooms, in memory. Every entry point is synchronised; each message is tiny work. */
 // One small function per message kind; they share the room map and its lock.
@@ -81,8 +99,8 @@ private const val MAX_BAD_CARDS = 1_000
 class Hub(
     private val games: List<NetGame<*, *, *>>,
     private val now: () -> Long = System::currentTimeMillis,
-    /** A game built with the host's own cards and without the marked ones; null if this server cannot. */
-    private val withCards: (String, List<OwnPack>, Set<String>) -> NetGame<*, *, *>? = { _, _, _ -> null },
+    /** A game built with the host's own cards and what the room has seen; null if this server cannot. */
+    private val withCards: (String, Cards) -> NetGame<*, *, *>? = { _, _ -> null },
 ) {
     private val rooms = mutableMapOf<String, Room>()
     private val random = SecureRandom()
@@ -243,7 +261,10 @@ class Hub(
     private fun start(room: Room, message: ClientMessage.Start): NetError? {
         val packs = message.packs.forSending()
         val bad = message.badCards.take(MAX_BAD_CARDS).toSet()
-        val own = if (packs.isEmpty() && bad.isEmpty()) null else withCards(message.game, packs, bad)
+        // What the host's phone has shown counts as older than what this room has.
+        val seen = (message.seen.takeLast(MAX_SEEN) - room.seen) + room.seen
+        val cards = Cards(packs, bad, seen, message.profile.heated(message.rules))
+        val own = withCards(message.game, cards)
         val game = own ?: games.firstOrNull { it.id == message.game }
         val players = room.devices.flatMap { it.players }
         val limits = game?.definition?.meta
@@ -255,9 +276,10 @@ class Hub(
             else -> {
                 val facts = room.facts.filterKeys { id -> players.any { it.id == id } }
                 val texts = message.texts.entries.take(MAX_TEXTS).associate { it.key to it.value.take(MAX_TEXT) }
-                val match = Match(game, players, message.profile, message.rules, facts, now, texts = texts)
+                val match = Match(game, players, cards.profile, message.rules, facts, now, texts = texts)
                 if (match.playable) {
                     room.match = match
+                    room.deck = cards.loaded
                     room.twists = emptyList()
                 }
                 if (match.playable) null else NetError.NO_CARDS
@@ -293,7 +315,16 @@ class Hub(
         publish(room)
     }
 
+    /** Notes the cards on show, so that the next game of the room brings others. */
+    private fun remember(room: Room) {
+        val match = room.match ?: return
+        val view = match.snapshot(room.devices.flatMap { device -> device.players.map { it.id } }.toSet())
+        shownCards(room.deck, view.seats.values + view.shared).forEach(room.seen::add)
+        while (room.seen.size > MAX_SEEN) room.seen.remove(room.seen.first())
+    }
+
     private fun publish(room: Room) {
+        remember(room)
         val members = room.devices.flatMap { device ->
             device.players.map { Member(it, device.connection != null) }
         }

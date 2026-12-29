@@ -1,6 +1,7 @@
 package hu.partygames.server
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.fresh
 import hu.partygames.core.content.withOwn
 import hu.partygames.core.content.without
 import hu.partygames.core.net.ClientMessage
@@ -43,9 +44,14 @@ private const val MAX_FRAME = 512L * 1024
 private const val BACKLOG = 64
 private const val YEAR_SECONDS = 365 * 24 * 60 * 60
 
-/** The hub with every game, able to mix a host's own cards into the decks and to leave marked ones out. */
-fun partyHub(deck: (String) -> List<Card>) = Hub(onlineGames(deck)) { id, packs, bad ->
-    OnlineCatalog.firstOrNull { it.id == id }?.create { name -> deck(name).withOwn(name, packs).without(bad) }
+/** The hub with every game, able to mix a host's own cards into the decks and to bring unseen ones. */
+fun partyHub(deck: (String) -> List<Card>) = Hub(onlineGames(deck)) { id, cards ->
+    OnlineCatalog.firstOrNull { it.id == id }?.create { name ->
+        val all = deck(name).withOwn(name, cards.packs).without(cards.bad)
+        cards.loaded.addAll(all)
+        // The spy guesses from the list of every place, so that deck stays whole.
+        if (id == "spy") all else all.fresh(cards.seen, cards.profile)
+    }
 }
 
 /**

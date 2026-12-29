@@ -68,6 +68,8 @@ sealed interface ClientMessage {
         val packs: List<OwnPack> = emptyList(),
         /** Cards the host marked as bad, by their Hungarian text; the server leaves them out. */
         val badCards: List<String> = emptyList(),
+        /** Hashes of the Hungarian texts the host's phone has shown lately, the oldest first. */
+        val seen: List<Int> = emptyList(),
     ) : ClientMessage
 
     @Serializable

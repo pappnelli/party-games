@@ -3,6 +3,7 @@ package hu.partygames.games.quick
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Player
 import kotlin.random.Random
+import kotlinx.serialization.Serializable
 
 /** What has to be true of a picture before the hands may strike. */
 enum class SignalKind { CLASSIC, COLOUR_NAME, ALPHABET, PLUS_MINUS, SAD_FACE, ZERO, SUM, CAPITAL, INITIAL, MOUSE }
@@ -11,6 +12,7 @@ enum class SignalKind { CLASSIC, COLOUR_NAME, ALPHABET, PLUS_MINUS, SAD_FACE, ZE
  * One picture of the row. [tint] colours the text (0 red, 1 blue, 2 green, 3 yellow); [mouse] is how many
  * steps the mouse still is from the cheese.
  */
+@Serializable
 data class Stimulus(val text: LocalizedText, val tint: Int? = null, val mouse: Int? = null)
 
 /** The task of a round and its pictures; only the last one fits the task. */

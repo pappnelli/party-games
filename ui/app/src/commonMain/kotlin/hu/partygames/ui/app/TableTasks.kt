@@ -61,7 +61,11 @@ internal fun TaskInput(task: Task, view: TableView, player: Player, seats: Seats
             ColourBoard(task.grid, confirm) { send(listOf("$it")) }
         }
 
-        is Task.Buzz -> Buzzer(task.goAt, key, player.language, seats.now) { send(listOf("buzz")) }
+        is Task.Buzz -> if (task.pictures.isEmpty()) {
+            Buzzer(task.goAt, key, player.language, seats.now) { send(listOf("buzz")) }
+        } else {
+            SignalBuzzer(task, key, player.language, seats.now) { send(listOf("buzz")) }
+        }
 
         is Task.Bingo -> {
             BingoCard(task, key, player.language, send)

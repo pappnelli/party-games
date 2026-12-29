@@ -136,7 +136,7 @@ private fun headline(play: Play<FastestAction, FastestState>): Pair<String, Colo
 private val Tints = listOf(Palette.err, Palette.teal, Palette.green, Palette.yellow)
 
 @Composable
-private fun Picture(picture: Stimulus, language: Language) {
+internal fun Picture(picture: Stimulus, language: Language) {
     val mouse = picture.mouse
     if (mouse != null) {
         Track(mouse, language)

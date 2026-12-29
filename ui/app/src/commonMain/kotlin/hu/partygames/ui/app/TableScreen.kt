@@ -103,7 +103,7 @@ private fun Passed(seats: Seats, waiting: List<Player>) {
 
 @Composable
 private fun Own(seats: Seats, player: Player) {
-    val view = seats.viewFor(player.id)
+    val view = seats.viewFor(player.id).bare()
     val language = player.language
     val players = listOf(player)
     view.title?.let { title -> TitleCard(players, language) { title[it] } }
