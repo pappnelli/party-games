@@ -36,7 +36,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.layout.onPlaced
@@ -47,7 +47,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-/** Words to pick, over a thin line; the line lights up under a chosen one. Without [onClick] it only tells. */
+/** A small button or a word to pick; the chosen one is light. Without [onClick] it only tells. */
 @Composable
 fun Chip(
     text: String,
@@ -60,9 +60,14 @@ fun Chip(
     val source = remember { MutableInteractionSource() }
     val color = when {
         error -> Palette.err
+        selected -> Palette.ink
         !enabled -> Palette.tx3
-        selected -> Palette.tx
-        else -> Palette.tx2
+        else -> Palette.tx
+    }
+    val look = when {
+        selected -> Modifier.chosen(Radii.pill)
+        onClick == null -> Modifier.background(Palette.scrim, Radii.pill)
+        else -> Modifier.ghost(Radii.pill, if (enabled) color else Palette.line)
     }
     val click = if (onClick == null) {
         Modifier
@@ -76,15 +81,12 @@ fun Chip(
             onClick = onClick,
         )
     }
-    val light = sceneAccent.glow
     Row(
-        click.hairline().then(if (selected && enabled) Modifier.padding(horizontal = 4.dp).tube(light) else Modifier)
-            .heightIn(min = Heights.chip)
-            .padding(horizontal = if (selected && enabled) Spacing.small else Spacing.medium),
+        click.then(look).heightIn(min = Heights.chip).padding(horizontal = 14.dp),
         horizontalArrangement = Arrangement.spacedBy(6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        if (icon != null) PartyIcon(icon, grad = IconGrad.LIGHT, size = 18.dp)
+        if (icon != null) PartyIcon(icon, grad = if (selected) IconGrad.INK else IconGrad.LIGHT, size = 18.dp)
         val weight = if (selected) FontWeight.SemiBold else FontWeight.Normal
         Text(text, style = LocalPartyType.current.bodyM.copy(fontSize = 17.sp, fontWeight = weight), color = color)
     }
@@ -119,22 +121,20 @@ fun PartySwitch(checked: Boolean, onChange: (Boolean) -> Unit, enabled: Boolean 
 }
 
 /**
- * A few options of which one is chosen: words over one thin line, lit under the chosen one. They share the width,
+ * A few options in one rounded bar, the chosen one light. They share the width,
  * and scroll sideways where they do not fit.
  */
 @Composable
 fun Segmented(options: List<String>, selected: Int, onSelect: (Int) -> Unit) {
     val scroll = rememberScrollState()
-    val light = sceneAccent.glow
     val places = remember(options) { mutableStateMapOf<Int, IntRange>() }
     val at = places[selected]
     LaunchedEffect(at) { if (at != null) scroll.scrollTo((at.first + at.last) / 2 - scroll.viewportSize / 2) }
-    BoxWithConstraints(Modifier.fillMaxWidth()) {
+    val track = Modifier.background(Palette.scrim, Radii.pill).border(1.dp, Palette.line2, Radii.pill)
+    BoxWithConstraints(Modifier.fillMaxWidth().then(track).clip(Radii.pill)) {
         val wide = maxWidth
         Row(
-            Modifier.horizontalScroll(scroll).widthIn(min = wide).padding(bottom = 8.dp).hairline()
-                .drawBehind { if (at != null) tube(light, at.first.toFloat(), at.last.toFloat(), size.height) }
-                .padding(horizontal = 2.dp),
+            Modifier.horizontalScroll(scroll).widthIn(min = wide).padding(horizontal = 4.dp),
             horizontalArrangement = Arrangement.SpaceAround,
         ) {
             options.forEachIndexed { index, option ->
@@ -151,16 +151,18 @@ private fun Word(text: String, on: Boolean, onClick: () -> Unit, onPlace: (IntRa
             val from = it.positionInParent().x.toInt()
             onPlace(from..from + it.size.width)
         }.selectable(on, role = Role.RadioButton, onClick = onClick)
-            .heightIn(min = Heights.touch).widthIn(min = Heights.touch).padding(horizontal = 10.dp),
+            .heightIn(min = Heights.touch).padding(vertical = 4.dp)
+            .then(if (on) Modifier.chosen(Radii.pill) else Modifier)
+            .heightIn(min = Heights.touch - 8.dp).widthIn(min = Heights.touch).padding(horizontal = 12.dp),
         contentAlignment = Alignment.Center,
     ) {
         val style = LocalPartyType.current.bodyM.copy(
             fontSize = 17.sp,
             fontWeight = if (on) FontWeight.SemiBold else FontWeight.Normal,
         )
-        val color = if (on) Palette.tx else Palette.tx2
+        val color = if (on) Palette.ink else Palette.tx
         val shown = text.replaceFirstChar { it.uppercase() }
-        Text(shown, style = style.lit(Palette.shadow), color = color, maxLines = 1, softWrap = false)
+        Text(shown, style = style, color = color, maxLines = 1, softWrap = false)
     }
 }
 

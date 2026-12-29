@@ -11,8 +11,8 @@ appId: hu.partygames.app
 - tapOn: "Next"
 - tapOn: "Next"
 - scrollUntilVisible:
-    element: ".*Several phones"
-- tapOn: ".*Several phones"
+    element: "Join a room"
+- tapOn: "Join a room"
 - tapOn: "Open a room"
 - scrollUntilVisible:
     element: "Host on this phone"

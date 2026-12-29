@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.runtime.Composable
@@ -37,7 +38,7 @@ private const val ART = 156
 
 /** So many cards or rounds go by before other figures come. */
 private const val BEATS = 3
-private const val FADE_MILLIS = 1_800
+private const val FADE_MILLIS = 2_600
 private const val SMALL_ONES = 5
 private const val LEAN = 16f
 private const val SWAY = 0.09f
@@ -50,6 +51,9 @@ private const val SMALL_CLEAR = 0.5f
 
 /** This much empty space above the words shows the whole picture; none of it hides the picture. */
 private val ROOM_FOR_PICTURE = 220.dp
+
+/** Up to this size a figure has its own cut, so that it is exactly as soft as the large one and the city. */
+private val SMALL_CUT = 200.dp
 
 /** The line of the title, which the empty space begins under. */
 private val HEADER = 64.dp
@@ -134,10 +138,10 @@ internal fun BoxScope.Figures(scene: Scene, beat: String?, room: () -> Dp) {
 
 @Composable
 private fun Soft(figure: Figure, width: Dp, clock: State<Float>?, pace: Float, strength: () -> Float) {
-    val half = figure.size / 2
-    Box(Modifier.offset(width * figure.x - half, figure.y - half)) {
+    // Counted from the middle: one wider than the page is laid out around it.
+    Box(Modifier.offset(width * (figure.x - 0.5f), figure.y - figure.size / 2).fillMaxWidth(), Alignment.TopCenter) {
         Image(
-            picture("art_${figure.name}"),
+            picture((if (figure.size < SMALL_CUT) "small_" else "art_") + figure.name),
             contentDescription = null,
             Modifier.requiredSize(figure.size).drifting(clock, pace, figure.tilt, strength),
         )

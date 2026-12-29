@@ -116,7 +116,7 @@ fun PickTiles(choices: List<Pair<String, String>>, onPick: (Int) -> Unit) {
                     val (icon, name) = choices[index]
                     val grad = if (index % 2 == 0) IconGrad.GREEN else IconGrad.TEAL
                     Column(
-                        Modifier.weight(1f).glass(Radii.medium).clip(Radii.medium)
+                        Modifier.weight(1f).ghost(Radii.medium).clip(Radii.medium)
                             .clickable(role = Role.Button) { onPick(index) }
                             .heightIn(min = 112.dp).padding(Spacing.medium),
                         verticalArrangement = Arrangement.spacedBy(Spacing.small, Alignment.CenterVertically),

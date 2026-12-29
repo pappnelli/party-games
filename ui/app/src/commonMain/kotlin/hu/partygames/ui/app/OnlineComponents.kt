@@ -12,7 +12,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Text
@@ -33,6 +32,7 @@ import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.FixedLetters
 import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.LocalPartyType
+import hu.partygames.ui.designsystem.Orb
 import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.Radii
@@ -70,7 +70,7 @@ internal fun OfflineCard(title: String, body: String) {
     }
 }
 
-/** A player of the room: a coloured badge with their initials, their name and what is known about them. */
+/** A player of the room: their own light, their name and what is known about them. */
 @Composable
 internal fun MemberRow(seat: Int, name: String, note: String, here: Boolean, icon: String?) {
     val type = LocalPartyType.current
@@ -80,12 +80,7 @@ internal fun MemberRow(seat: Int, name: String, note: String, here: Boolean, ico
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Box(
-            Modifier.size(40.dp).background(AvatarColours[seat % AvatarColours.size], CircleShape),
-            contentAlignment = Alignment.Center,
-        ) {
-            FixedLetters { Text(name.take(2).uppercase(), style = type.label, color = Palette.ink) }
-        }
+        Orb(name, Palette.lights[seat % Palette.lights.size])
         Column(Modifier.weight(1f)) {
             Text(name, style = type.titleM, color = Palette.tx)
             Caption(note)

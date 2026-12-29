@@ -1,6 +1,7 @@
 package hu.partygames.ui.app
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.runtime.Composable
@@ -72,7 +73,7 @@ val LocalRedraw = staticCompositionLocalOf<(() -> Unit)?> { null }
 @Composable
 internal fun BadCardButton(shown: LocalizedText, language: Language, trade: Boolean = true) {
     if (LocalBadCards.current.find(shown.hu) == null) return
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+    FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
         CardTools(shown, language, trade) { text, icon, onClick -> TextLink(text, onClick, icon = icon) }
     }
 }

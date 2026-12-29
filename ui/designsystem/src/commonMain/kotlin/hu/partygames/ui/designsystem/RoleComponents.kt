@@ -1,7 +1,5 @@
 package hu.partygames.ui.designsystem
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -26,14 +24,13 @@ import androidx.compose.ui.unit.sp
 @Composable
 fun WordGrid(words: List<String>, picked: Int? = null) {
     val style = LocalPartyType.current.bodyL.copy(fontWeight = FontWeight.SemiBold, fontSize = 15.sp)
-    val accent = sceneAccent
     Column(verticalArrangement = Arrangement.spacedBy(Spacing.small)) {
         words.withIndex().chunked(2).forEach { pair ->
             Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
                 pair.forEach { (index, word) ->
                     val lit = index == picked
                     val look = if (lit) {
-                        Modifier.glow(accent.glow, Radii.field, Glow.HINT).sky(accent, Radii.field)
+                        Modifier.chosen(Radii.field)
                     } else {
                         Modifier.glass(Radii.field)
                     }
@@ -56,8 +53,9 @@ fun WordGrid(words: List<String>, picked: Int? = null) {
 fun VoteRow(name: String, small: String? = null, icon: String = "user", onClick: (() -> Unit)? = null) {
     val type = LocalPartyType.current
     val click = if (onClick == null) Modifier else Modifier.clickable(role = Role.Button, onClick = onClick)
+    val look = if (onClick == null) Modifier.glass(Radii.medium) else Modifier.ghost(Radii.medium)
     Row(
-        Modifier.fillMaxWidth().glass(Radii.medium).clip(Radii.medium).then(click)
+        Modifier.fillMaxWidth().then(look).clip(Radii.medium).then(click)
             .heightIn(min = 60.dp).padding(horizontal = Spacing.large, vertical = Spacing.medium),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,

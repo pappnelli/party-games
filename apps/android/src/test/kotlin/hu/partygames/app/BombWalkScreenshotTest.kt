@@ -115,7 +115,10 @@ class BombWalkScreenshotTest {
         compose.mainClock.advanceTimeBy(STEP * 2)
         shot("opening")
         assertEquals(2, compose.onAllNodesWithText("Party Games").fetchSemanticsNodes().size)
-        compose.mainClock.advanceTimeBy(STEP * 4)
+        // The tap belongs to the greeting, not to the button behind it.
+        compose.onAllNodesWithText("Buli indítása").onLast().performClick()
+        compose.mainClock.advanceTimeBy(STEP * 2)
+        assertEquals(Screen.HOME, controller.screen)
         assertEquals(1, compose.onAllNodesWithText("Party Games").fetchSemanticsNodes().size)
     }
 

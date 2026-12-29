@@ -1,12 +1,20 @@
 package hu.partygames.ui.designsystem
 
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.State
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.graphicsLayer
@@ -14,47 +22,66 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
 import kotlin.math.PI
 import kotlin.math.sin
+import kotlin.time.TimeSource
 
-private const val CITY_MILLIS = 46_000
-private const val CITY_BREATH = 0.035f
-private const val FIGURE_MILLIS = 19_000
-private const val ROCK = 2.5f
-private const val BURST_MILLIS = 5_200
-private const val BURST_STRENGTH = 0.55f
+/** Everything behind the words moves the same way: this slowly, and no further than this. */
+private const val DRIFT_MILLIS = 32_000
+private const val ROCK = 1.2f
+private val SWAY = 5.dp
+
+/** So much larger than the page, so that no edge shows while the city moves. */
+private const val CITY_SPARE = 1.05f
+private const val CITY_BREATH = 0.012f
+
+/** From this width on the picture drawn for a wide window is the right one. */
+private val WIDE_FROM = 600.dp
+private const val BURST_MILLIS = 9_000
+private const val BURST_STRENGTH = 0.45f
 private const val SMALLEST = 0.35f
 
 private fun wave(at: Float) = sin(2 * PI * at).toFloat()
 
-/** The slow clock the soft figures float on; it stands still with reduced motion or low power. */
+private val Started = TimeSource.Monotonic.markNow()
+
+/** The slow clock of all backgrounds. It goes on from screen to screen; it stands with reduced motion or low power. */
 @Composable
-internal fun rememberDrift(): State<Float>? =
-    if (Performance.lowPower || LocalReducedMotion.current) null else rememberLoop(FIGURE_MILLIS)
+internal fun rememberDrift(): State<Float>? {
+    if (Performance.lowPower || LocalReducedMotion.current) return null
+    val from = remember { Started.elapsedNow().inWholeMilliseconds % DRIFT_MILLIS / DRIFT_MILLIS.toFloat() }
+    val turn = infiniteRepeatable<Float>(tween(DRIFT_MILLIS, easing = LinearEasing))
+    return rememberInfiniteTransition(label = "drift").animateFloat(from, from + 1f, turn, label = "drift")
+}
 
 /** Floats a little, each figure at its own [pace] so that they never move together. */
 internal fun Modifier.drifting(clock: State<Float>?, pace: Float, tilt: Float, strength: () -> Float) = graphicsLayer {
     alpha = strength()
     val at = clock?.value ?: 0f
     val still = clock == null
-    translationX = if (still) 0f else wave(at + pace) * 7.dp.toPx()
-    translationY = if (still) 0f else wave(at + pace * 2) * 10.dp.toPx()
+    translationX = if (still) 0f else wave(at + pace) * SWAY.toPx()
+    translationY = if (still) 0f else wave(at + pace * 2) * SWAY.toPx()
     rotationZ = tilt + if (still) 0f else wave(at + pace * 3) * ROCK
 }
 
-/** The city breathes: it comes nearer and goes away again, too slowly to be noticed as a movement. */
+/** The city sways just as softly as the figures do. */
 @Composable
 internal fun BoxScope.CityPicture(city: City) {
-    val clock = if (Performance.lowPower) null else rememberLoop(CITY_MILLIS)
-    Image(
-        picture("city_${city.name.lowercase()}"),
-        contentDescription = null,
-        Modifier.matchParentSize().graphicsLayer {
-            val near = 1f + CITY_BREATH + CITY_BREATH * wave(clock?.value ?: 0f)
-            scaleX = near
-            scaleY = near
-        },
-        alignment = Alignment.TopCenter,
-        contentScale = ContentScale.Crop,
-    )
+    val clock = rememberDrift()
+    BoxWithConstraints(Modifier.matchParentSize()) {
+        val cut = if (maxWidth < WIDE_FROM) "city" else "wide"
+        Image(
+            picture("${cut}_${city.name.lowercase()}"),
+            contentDescription = null,
+            Modifier.fillMaxSize().graphicsLayer {
+                val at = clock?.value ?: 0f
+                val near = CITY_SPARE + CITY_BREATH * wave(at)
+                scaleX = near
+                scaleY = near
+                translationX = SWAY.toPx() * wave(at * 2)
+            },
+            alignment = Alignment.TopCenter,
+            contentScale = ContentScale.Crop,
+        )
+    }
 }
 
 /** Where a firework goes off, as parts of the width and in dp from the top, how large, and when. */

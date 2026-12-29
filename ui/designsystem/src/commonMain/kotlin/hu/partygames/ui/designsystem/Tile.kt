@@ -19,6 +19,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -57,26 +58,27 @@ fun GameTile(title: String, note: String, picture: String, onClick: () -> Unit, 
 private const val LONG_TITLE = 14
 private const val TIGHT = 1.1f
 
-/** The parts of the app along the very bottom, with a light over the one that is open. */
+/** The parts of the app along the very bottom, with a light behind the one that is open. */
 @Composable
 fun TabBar(tabs: List<Pair<String, String>>, open: Int, onOpen: (Int) -> Unit) {
-    val light = sceneAccent.glow
     Row(
         // Reaches under the system's own bar, however tall that is.
         Modifier.fillMaxWidth()
-            .drawBehind { drawRect(Color(0xE6260E24), size = Size(size.width, size.height * 3)) },
+            .drawBehind { drawRect(Color(0xE6260E24), Offset(-size.width, 0f), Size(size.width * 3, size.height * 3)) },
     ) {
         tabs.forEachIndexed { index, (icon, name) ->
             val on = index == open
-            val glow = Modifier.drawBehind { tube(light, 26.dp.toPx(), size.width - 26.dp.toPx(), 0f) }
+            val mark = if (on) Modifier.chosen(Radii.pill) else Modifier
             Column(
-                Modifier.weight(1f).then(if (on) glow else Modifier)
+                Modifier.weight(1f)
                     .selectable(on, role = Role.Tab) { onOpen(index) }.heightIn(min = 64.dp)
-                    .padding(vertical = Spacing.small),
-                verticalArrangement = Arrangement.spacedBy(3.dp, Alignment.CenterVertically),
+                    .padding(vertical = 6.dp),
+                verticalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterVertically),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
-                PartyIcon(icon, grad = IconGrad.LIGHT, size = 24.dp)
+                Box(mark.padding(horizontal = 20.dp, vertical = 3.dp)) {
+                    PartyIcon(icon, grad = if (on) IconGrad.INK else IconGrad.LIGHT, size = 24.dp)
+                }
                 val style = LocalPartyType.current.label.copy(
                     fontSize = 13.sp,
                     fontWeight = if (on) FontWeight.SemiBold else FontWeight.Normal,

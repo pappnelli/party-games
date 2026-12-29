@@ -38,6 +38,6 @@ internal fun OpeningScreen(controller: AppController, city: City) {
         shown = false
     }
     AnimatedVisibility(shown, enter = EnterTransition.None, exit = fadeOut(tween(FADE_MILLIS))) {
-        Opening(city, line[controller.language])
+        Opening(city, line[controller.language]) { shown = false }
     }
 }

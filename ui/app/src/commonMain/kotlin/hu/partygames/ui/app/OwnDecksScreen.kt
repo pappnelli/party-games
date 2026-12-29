@@ -204,7 +204,6 @@ private fun Import(controller: AppController) {
                 take(code)
                 code = ""
             },
-            color = Palette.pink,
             icon = "plus",
         )
     }

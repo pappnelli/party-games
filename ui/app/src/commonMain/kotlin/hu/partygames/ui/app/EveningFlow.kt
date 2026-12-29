@@ -1,9 +1,6 @@
 package hu.partygames.ui.app
 
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Choice
 import hu.partygames.core.model.EveningStage
@@ -14,7 +11,7 @@ import hu.partygames.core.model.leader
 import hu.partygames.core.model.suggest
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.LinkRow
-import hu.partygames.ui.designsystem.TextLink
+import hu.partygames.ui.designsystem.SecondaryButton
 import kotlin.random.Random
 
 /** The tab of the evening shows what matters now: who is here, or how they stand. */
@@ -91,9 +88,7 @@ internal fun EveningButtons(controller: AppController) {
         EveningStage.BEFORE -> {
             BigButton(t("Buli indítása", "Start the party"), { controller.goTo(Screen.PARTY) }, icon = "confetti")
             // A guest with a code should not have to look for the way in.
-            Box(Modifier.fillMaxWidth().dusk()) {
-                TextLink(t("Csatlakozás szobához", "Join a room"), { controller.openRoom() }, icon = "broadcast")
-            }
+            SecondaryButton(t("Csatlakozás szobához", "Join a room"), { controller.openRoom() }, icon = "broadcast")
         }
 
         EveningStage.ON ->
@@ -101,9 +96,11 @@ internal fun EveningButtons(controller: AppController) {
 
         EveningStage.CLOSED -> {
             BigButton(t("Új buli", "A new party"), { controller.newEvening() }, icon = "confetti")
-            Box(Modifier.fillMaxWidth().dusk()) {
-                TextLink(t("Mégis folytatjuk", "Let's go on"), { controller.evening.begin() }, icon = "fast-forward")
-            }
+            SecondaryButton(
+                t("Mégis folytatjuk", "Let's go on"),
+                { controller.evening.begin() },
+                icon = "fast-forward",
+            )
         }
     }
 }

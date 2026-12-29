@@ -69,6 +69,7 @@ internal fun RoomCode(link: String, room: String, scan: String, size: Dp, onClic
         Caption(scan)
         QrCode(link, size, onClick)
         Text(room, style = LocalPartyType.current.numberL, color = Palette.teal)
-        Note(link)
+        // To be typed by hand: the code is written above it.
+        Note(link.substringAfter("//").substringBefore("/"))
     }
 }

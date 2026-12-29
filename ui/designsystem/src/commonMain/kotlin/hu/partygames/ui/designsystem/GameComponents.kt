@@ -1,7 +1,6 @@
 package hu.partygames.ui.designsystem
 
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
@@ -102,7 +101,7 @@ fun ChaosBar(label: String, text: String, onClick: () -> Unit) {
     val spin = rememberLoop(SPIN_MILLIS)
     val source = remember { MutableInteractionSource() }
     Row(
-        Modifier.fillMaxWidth().pressable(source).glass(shape, Palette.gold).clip(shape)
+        Modifier.fillMaxWidth().pressable(source).ghost(shape, tint = Palette.gold).clip(shape)
             .clickable(source, indication = FocusRing, role = Role.Button, onClick = onClick)
             .heightIn(min = Heights.touch).padding(horizontal = 14.dp, vertical = Spacing.medium),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),

@@ -190,7 +190,7 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
 @Composable
 private fun BigScreenLobby(link: String, code: String, players: List<Player>, waiting: String) {
     Row(horizontalArrangement = Arrangement.spacedBy(Spacing.section)) {
-        Column(Modifier.width(240.dp)) { RoomCode(link, code, waiting, 180.dp) }
+        Column(Modifier.width(290.dp)) { RoomCode(link, code, waiting, 220.dp) }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Spacing.small)) {
             players.chunked(2).forEachIndexed { row, pair ->
                 Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {

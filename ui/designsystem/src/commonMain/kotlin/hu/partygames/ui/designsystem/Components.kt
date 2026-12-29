@@ -106,7 +106,7 @@ fun SecondaryButton(text: String, onClick: () -> Unit, enabled: Boolean = true, 
     val shape = Radii.medium
     val source = remember { MutableInteractionSource() }
     Box(
-        Modifier.fillMaxWidth().pressable(source).glass(shape).clip(shape)
+        Modifier.fillMaxWidth().pressable(source).ghost(shape).clip(shape)
             .clickable(source, indication = FocusRing, enabled = enabled, role = Role.Button, onClick = onClick)
             .heightIn(min = Heights.secondary).padding(horizontal = Spacing.medium, vertical = Spacing.small),
         contentAlignment = Alignment.Center,
@@ -116,7 +116,7 @@ fun SecondaryButton(text: String, onClick: () -> Unit, enabled: Boolean = true, 
     }
 }
 
-/** Plain words for the least important actions; still 48 dp to the finger. */
+/** The smallest button, for the least important actions; still 48 dp to the finger. */
 @Composable
 fun TextLink(
     text: String,
@@ -129,8 +129,10 @@ fun TextLink(
     Row(
         Modifier.pressable(source)
             .clickable(source, indication = FocusRing, enabled = enabled, role = Role.Button, onClick = onClick)
-            .heightIn(min = Heights.touch).padding(horizontal = Spacing.tiny),
-        horizontalArrangement = Arrangement.spacedBy(Spacing.small),
+            .heightIn(min = Heights.touch).padding(vertical = Spacing.tiny)
+            .ghost(Radii.link, if (enabled) color else Palette.line)
+            .heightIn(min = Heights.touch - Spacing.small).padding(horizontal = 14.dp, vertical = Spacing.tiny),
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         if (icon != null) PartyIcon(icon, grad = IconGrad.LIGHT, size = 20.dp)
@@ -154,8 +156,11 @@ fun SectionCard(accent: Color? = null, onClick: (() -> Unit)? = null, content: @
     } else {
         Modifier.clickable(source, indication = FocusRing, role = Role.Button, onClick = onClick)
     }
+    val tint = accent ?: Color.Transparent
+    // One that can be tapped has the edge of a button.
+    val look = if (onClick == null) Modifier.glass(shape, tint) else Modifier.ghost(shape, tint = tint)
     Column(
-        Modifier.fillMaxWidth().then(press).glass(shape, accent ?: Color.Transparent)
+        Modifier.fillMaxWidth().then(press).then(look)
             .clip(shape).then(click).heightIn(min = Heights.touch).padding(Spacing.large),
         verticalArrangement = Arrangement.spacedBy(Spacing.small),
         content = content,

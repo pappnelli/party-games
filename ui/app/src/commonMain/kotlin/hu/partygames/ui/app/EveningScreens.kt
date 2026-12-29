@@ -11,7 +11,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import hu.partygames.core.content.LocalizedText
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.Field
@@ -72,7 +71,6 @@ internal fun ChaosScreen(controller: AppController) {
                 chaos.own.add(typed.trim())
                 typed = ""
             },
-            color = Accents.pink.glow,
             icon = "plus",
             enabled = typed.isNotBlank(),
         )

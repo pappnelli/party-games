@@ -55,15 +55,19 @@ val LocalBigScreen = staticCompositionLocalOf { false }
 /** How wide a page may grow; a wide browser window allows more than a phone's column. */
 val LocalContentWidth = staticCompositionLocalOf { 600.dp }
 
-/** A television is wider than a phone, so more fits in a line. */
-private val BIG_SCREEN_WIDTH = 720.dp
+/** The window is wider than the page: what reaches from edge to edge on a phone gets rounded ends here. */
+val LocalRoomy = staticCompositionLocalOf { false }
 
-/** Measures the content as tall as it likes, then scales it down until the whole of it shows. */
+/** A television is wider than a phone, so more fits in a line. */
+private val BIG_SCREEN_WIDTH = 880.dp
+
+/** Measures the content as tall as it likes, scales it down until the whole of it shows, and centres a short one. */
 private fun Modifier.shrinkToFit() = layout { measurable, constraints ->
     val content = measurable.measure(constraints.copy(minHeight = 0, maxHeight = Constraints.Infinity))
     val scale = minOf(1f, constraints.maxHeight.toFloat() / content.height.coerceAtLeast(1))
     layout(constraints.maxWidth, constraints.maxHeight) {
-        content.placeWithLayer(0, 0) {
+        val left = (constraints.maxHeight - content.height * scale) / 2
+        content.placeWithLayer(0, left.toInt()) {
             scaleX = scale
             scaleY = scale
             transformOrigin = TransformOrigin(0.5f, 0f)
@@ -113,7 +117,8 @@ fun PartyScreen(
         LocalScene provides scene,
         LocalSecrets provides secrets,
     ) {
-        Box(Modifier.fillMaxSize().background(Palette.bg)) {
+        // The picture behind breathes a little over the edges, which must not reach the list beside the page.
+        Box(Modifier.fillMaxSize().clipToBounds().background(Palette.bg)) {
             Backdrop(scene, heading.night, quiet = !heading.low, heading.beat) { room }
             val edges = Modifier.fillMaxSize().secretEdges(secrets.intValue > 0)
             Box(edges.safeDrawingPadding(), contentAlignment = Alignment.TopCenter) {
