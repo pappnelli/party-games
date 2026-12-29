@@ -1,7 +1,8 @@
 package hu.partygames.games.quick
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -64,11 +65,12 @@ class Categories(private val cards: List<Card>) :
         listOf(
             RuleSetting.Choice(CategoriesRules.SECONDS, listOf(0, 5, 10), default = 10),
             RuleSetting.Choice(CategoriesRules.ROUNDS, listOf(3, 5, 10), default = 5),
+            Grade.setting,
         ),
     )
 
     override fun setup(context: SetupContext): CategoriesState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val deck = cards.dealt(context, context.rules.number(CategoriesRules.ROUNDS))
         return CategoriesState(
             players = context.players,
             deck = deck,

@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -24,7 +26,7 @@ abstract class VoteGame(private val cards: List<Card>) : TableGame<VoteData>() {
     protected open fun card(state: TableState<VoteData>) = state.data.deck.of(state.round).text
 
     override fun deal(context: SetupContext): Pair<VoteData, Int> {
-        val deck = cards.shuffledFor(context)
+        val deck = cards.dealt(context, context.rules.number(TableRules.ROUNDS))
         val brave = rules.settings.any { it.key == VoteRules.BRAVE } && context.rules.flag(VoteRules.BRAVE)
         return VoteData(deck, brave) to minOf(context.rules.number(TableRules.ROUNDS), deck.size)
     }
@@ -69,7 +71,8 @@ abstract class VoteGame(private val cards: List<Card>) : TableGame<VoteData>() {
 
 class NeverNet(cards: List<Card>) : VoteGame(cards) {
     override val meta = meta("never-have-i-ever", 2)
-    override val rules = schema(rounds(5, 10, 20, default = 10), RuleSetting.Toggle(VoteRules.BRAVE, false))
+    override val rules =
+        schema(rounds(5, 10, 20, default = 10), RuleSetting.Toggle(VoteRules.BRAVE, false), Heat.setting)
 
     override fun options(state: TableState<VoteData>) =
         listOf(text("Már csináltam", "I have"), text("Még soha", "I never have"))
@@ -81,7 +84,8 @@ class NeverNet(cards: List<Card>) : VoteGame(cards) {
 
 class MostLikelyNet(cards: List<Card>) : VoteGame(cards) {
     override val meta = meta("most-likely", 3)
-    override val rules = schema(rounds(5, 10, 20, default = 10), RuleSetting.Toggle(VoteRules.BRAVE, false))
+    override val rules =
+        schema(rounds(5, 10, 20, default = 10), RuleSetting.Toggle(VoteRules.BRAVE, false), Heat.setting)
 
     override fun options(state: TableState<VoteData>) = state.players.map { same(it.name) }
 
@@ -91,7 +95,8 @@ class MostLikelyNet(cards: List<Card>) : VoteGame(cards) {
 
 class EitherNet(cards: List<Card>) : VoteGame(cards) {
     override val meta = meta("would-you-rather", 3)
-    override val rules = schema(rounds(5, 10, 20, default = 10), RuleSetting.Toggle(VoteRules.BRAVE, true))
+    override val rules =
+        schema(rounds(5, 10, 20, default = 10), RuleSetting.Toggle(VoteRules.BRAVE, true), Heat.setting)
 
     override fun card(state: TableState<VoteData>) = text("Ezt vagy azt?", "Would you rather…?")
 

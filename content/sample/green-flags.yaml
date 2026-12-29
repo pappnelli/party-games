@@ -1,34 +1,34 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: green-0001, spice: 0, intimacy: 0, text: {hu: "isteni a főztje", en: "cooks divinely"}}
 - {id: green-0002, spice: 0, intimacy: 0, text: {hu: "türelmesen elmagyarázza a játékszabályokat", en: "patiently explains the rules of games"}}
-- {id: green-0003, spice: 0, intimacy: 0, text: {hu: "pontosan érkezik a közös programokra", en: "arrives on time for plans"}}
+- {id: green-0003, spice: 0, intimacy: 0, text: {hu: "soha nem késik el, és nem is teszi szóvá, ha te igen", en: "is never late, and never mentions it when you are"}}
 - {id: green-0004, spice: 0, intimacy: 0, text: {hu: "gondosan locsolja a növényeket", en: "waters the plants with care"}}
 - {id: green-0005, spice: 0, intimacy: 0, text: {hu: "figyelmesen végighallgat másokat", en: "listens to others attentively"}}
-- {id: green-0006, spice: 0, intimacy: 0, text: {hu: "ügyesen megjavítja az apróbb hibákat", en: "skilfully fixes small faults"}}
+- {id: green-0006, spice: 0, intimacy: 0, text: {hu: "bármit megszerel egy csavarhúzóval", en: "can fix anything with a screwdriver"}}
 - {id: green-0007, spice: 0, intimacy: 0, text: {hu: "mindig tartja a szavát", en: "always keeps their word"}}
 - {id: green-0008, spice: 0, intimacy: 0, text: {hu: "örömmel szervez kirándulásokat", en: "enjoys organising day trips"}}
 - {id: green-0009, spice: 0, intimacy: 0, text: {hu: "kedvesen fogadja a vendégeket", en: "welcomes guests warmly"}}
 - {id: green-0010, spice: 0, intimacy: 0, text: {hu: "jól bánik a megtakarításaival", en: "handles their savings well"}}
-- {id: green-0011, spice: 0, intimacy: 0, text: {hu: "változatos reggeliket készít", en: "makes varied breakfasts"}}
+- {id: green-0011, spice: 0, intimacy: 0, text: {hu: "vasárnaponként palacsintával ébreszt", en: "wakes you with pancakes on Sundays"}}
 - {id: green-0012, spice: 0, intimacy: 0, text: {hu: "szó nélkül átveszi a legutált házimunkát", en: "takes over the most hated chore without a word"}}
-- {id: green-0013, spice: 0, intimacy: 0, text: {hu: "könnyen talál közös hangot másokkal", en: "easily finds common ground with others"}}
+- {id: green-0013, spice: 0, intimacy: 0, text: {hu: "tíz perc alatt a szüleid kedvence lesz", en: "becomes your parents' favourite in ten minutes"}}
 - {id: green-0014, spice: 0, intimacy: 0, text: {hu: "kiválóan tájékozódik térképpel", en: "is excellent at reading a map"}}
-- {id: green-0015, spice: 0, intimacy: 0, text: {hu: "óvatosan kezeli mások holmiját", en: "handles other people's belongings carefully"}}
-- {id: green-0016, spice: 0, intimacy: 0, text: {hu: "hamar észreveszi a szép részleteket", en: "quickly notices beautiful details"}}
+- {id: green-0015, spice: 0, intimacy: 0, text: {hu: "a kölcsönkért autót teletankolva adja vissza", en: "returns a borrowed car with a full tank"}}
+- {id: green-0016, spice: 0, intimacy: 0, text: {hu: "azonnal észreveszi az új frizurádat", en: "notices your new haircut at once"}}
 - {id: green-0017, spice: 0, intimacy: 0, text: {hu: "élvezetesen mesél az utazásairól", en: "tells lively stories about their travels"}}
 - {id: green-0018, spice: 0, intimacy: 0, text: {hu: "igazságosan osztja szét a süteményt", en: "shares the cake out fairly"}}
-- {id: green-0019, spice: 0, intimacy: 0, text: {hu: "szívesen tanul új dolgokat", en: "is happy to learn new things"}}
+- {id: green-0019, spice: 0, intimacy: 0, text: {hu: "minden évben megtanul valami újat, és neked is megmutatja", en: "learns something new every year and shows you"}}
 - {id: green-0020, spice: 0, intimacy: 0, text: {hu: "ügyel a közös terek rendjére", en: "keeps shared spaces tidy"}}
-- {id: green-0021, spice: 0, intimacy: 0, text: {hu: "remek zenét választ a közös főzéshez", en: "picks great music for cooking together"}}
+- {id: green-0021, spice: 0, intimacy: 0, text: {hu: "mindig tudja, melyik dal kell a pillanathoz", en: "always knows the right song for the moment"}}
 - {id: green-0022, spice: 0, intimacy: 0, text: {hu: "ösztönzi a barátait az álmaikban", en: "encourages friends to follow their dreams"}}
 - {id: green-0023, spice: 0, intimacy: 0, text: {hu: "sosem a telefonját nézi, amikor beszélsz neki", en: "never looks at their phone while you talk"}}
-- {id: green-0024, spice: 0, intimacy: 0, text: {hu: "alaposan megtervezi a bevásárlást", en: "plans the shopping thoroughly"}}
+- {id: green-0024, spice: 0, intimacy: 0, text: {hu: "a boltból mindig hoz neked egy kis meglepetést", en: "always brings you a little treat from the shop"}}
 - {id: green-0025, spice: 0, intimacy: 0, text: {hu: "udvariasan köszönti a szomszédokat", en: "greets the neighbours politely"}}
-- {id: green-0026, spice: 0, intimacy: 0, text: {hu: "szépen gondozza a családi emlékeket", en: "looks after family memories nicely"}}
+- {id: green-0026, spice: 0, intimacy: 0, text: {hu: "emlékszik a napra, amikor megismerkedtetek", en: "remembers the day you met"}}
 - {id: green-0027, spice: 0, intimacy: 0, text: {hu: "kreatívan csomagolja be az ajándékokat", en: "wraps presents creatively"}}
 - {id: green-0028, spice: 0, intimacy: 0, text: {hu: "kiegyensúlyozottan kezeli a nézeteltéréseket", en: "handles disagreements in a balanced way"}}
 - {id: green-0029, spice: 0, intimacy: 0, text: {hu: "élvezettel próbál ki új sportokat", en: "enjoys trying new sports"}}
-- {id: green-0030, spice: 0, intimacy: 0, text: {hu: "számol a váratlan kiadásokkal", en: "budgets for unexpected expenses"}}
+- {id: green-0030, spice: 0, intimacy: 0, text: {hu: "van félretett pénze, és nem is kérkedik vele", en: "has savings and never brags about it"}}
 - {id: green-0031, spice: 0, intimacy: 0, text: {hu: "finom házi kenyeret süt", en: "bakes delicious homemade bread"}}
 - {id: green-0032, spice: 0, intimacy: 0, text: {hu: "lelkes útitárs hosszú vonatutakon", en: "is an enthusiastic companion on long train journeys"}}
 - {id: green-0033, spice: 0, intimacy: 0, text: {hu: "bátorítja a félénk társasjátékosokat", en: "encourages shy board game players"}}
@@ -37,60 +37,60 @@
 - {id: green-0036, spice: 0, intimacy: 0, text: {hu: "meg tud nevettetni a legrosszabb napodon is", en: "can make you laugh on your worst day"}}
 - {id: green-0037, spice: 0, intimacy: 0, text: {hu: "szeretettel ápolja a családi hagyományokat", en: "lovingly keeps family traditions alive"}}
 - {id: green-0038, spice: 0, intimacy: 0, text: {hu: "higgadtan fogadja a kritikát", en: "takes criticism calmly"}}
-- {id: green-0039, spice: 0, intimacy: 0, text: {hu: "ötletes programokat talál esős napokra", en: "comes up with clever plans for rainy days"}}
+- {id: green-0039, spice: 0, intimacy: 0, text: {hu: "egy áramszünetből is gyertyafényes vacsorát csinál", en: "turns a power cut into a candlelit dinner"}}
 - {id: green-0040, spice: 0, intimacy: 0, text: {hu: "megjegyzi, hogyan iszod a kávét", en: "remembers how you take your coffee"}}
 - {id: green-0041, spice: 0, intimacy: 0, text: {hu: "ízletes növényi fogásokat készít", en: "makes tasty plant-based dishes"}}
 - {id: green-0042, spice: 0, intimacy: 0, text: {hu: "örömmel osztja meg a hobbiját", en: "happily shares their hobby"}}
 - {id: green-0043, spice: 0, intimacy: 0, text: {hu: "hazaérés után megírja, hogy rád gondol", en: "texts that they are thinking of you after getting home"}}
 - {id: green-0044, spice: 0, intimacy: 0, text: {hu: "gond nélkül megszereli a laza kilincset", en: "fixes a loose door handle with no trouble"}}
 - {id: green-0045, spice: 0, intimacy: 0, text: {hu: "nyitott mások véleményére", en: "is open to other people's opinions"}}
-- {id: green-0046, spice: 0, intimacy: 0, text: {hu: "szívesen segít a vendégek kabátjaival", en: "gladly helps guests with their coats"}}
+- {id: green-0046, spice: 0, intimacy: 0, text: {hu: "a zuhogó esőben is kimegy érted esernyővel", en: "comes to meet you with an umbrella in pouring rain"}}
 - {id: green-0047, spice: 0, intimacy: 0, text: {hu: "találó könyveket ajánl a barátainak", en: "recommends the perfect books to friends"}}
 - {id: green-0048, spice: 0, intimacy: 0, text: {hu: "olyan ölelést ad, amitől elszáll a gond", en: "gives hugs that make worries disappear"}}
 - {id: green-0049, spice: 0, intimacy: 0, text: {hu: "vidáman bekapcsolódik a közös éneklésbe", en: "cheerfully joins in singing together"}}
 - {id: green-0050, spice: 0, intimacy: 0, text: {hu: "megbecsüli az apró ajándékokat", en: "appreciates small gifts"}}
 - {id: green-0051, spice: 0, intimacy: 0, text: {hu: "gondosan fűszerezi a leveseket", en: "seasons soups with care"}}
-- {id: green-0052, spice: 0, intimacy: 0, text: {hu: "figyelembe veszi mindenki időbeosztását", en: "takes everyone's schedule into account"}}
+- {id: green-0052, spice: 0, intimacy: 0, text: {hu: "sosem kérdezi meg, mikor leszel már kész", en: "never asks when you will finally be ready"}}
 - {id: green-0053, spice: 0, intimacy: 0, text: {hu: "türelemmel tanít új készségeket", en: "teaches new skills patiently"}}
 - {id: green-0054, spice: 0, intimacy: 0, text: {hu: "magabiztosan állít össze útitervet", en: "confidently puts together an itinerary"}}
 - {id: green-0055, spice: 0, intimacy: 0, text: {hu: "otthagyja neked a legjobb falatot", en: "saves the best bite for you"}}
-- {id: green-0056, spice: 0, intimacy: 0, text: {hu: "barátságosan üdvözli az új csapattagokat", en: "greets new team members kindly"}}
+- {id: green-0056, spice: 0, intimacy: 0, text: {hu: "egy vadidegen társaságban sem hagy magadra", en: "never leaves you alone among strangers"}}
 - {id: green-0057, spice: 0, intimacy: 0, text: {hu: "örömmel készít saját kezű ajándékokat", en: "enjoys making handmade presents"}}
 - {id: green-0058, spice: 0, intimacy: 0, text: {hu: "világosan fogalmazza meg a kéréseit", en: "states requests clearly"}}
 - {id: green-0059, spice: 0, intimacy: 0, text: {hu: "büszkén mesél rólad mások előtt", en: "talks about you with pride in front of others"}}
 - {id: green-0060, spice: 0, intimacy: 0, text: {hu: "szívesen fedez fel helyi piacokat", en: "loves exploring local markets"}}
-- {id: green-0061, spice: 0, intimacy: 0, text: {hu: "jól időzíti a közös vacsorát", en: "times a shared dinner well"}}
+- {id: green-0061, spice: 0, intimacy: 0, text: {hu: "kihűlt vacsorával is mosolyogva vár", en: "waits with a smile even when dinner has gone cold"}}
 - {id: green-0062, spice: 0, intimacy: 0, text: {hu: "megjegyzi a családtagjai születésnapját", en: "remembers family members' birthdays"}}
 - {id: green-0063, spice: 0, intimacy: 0, text: {hu: "ötletesen díszíti az ünnepi asztalt", en: "decorates the festive table imaginatively"}}
 - {id: green-0064, spice: 0, intimacy: 0, text: {hu: "becsülettel elismeri a tévedéseit", en: "honestly admits mistakes"}}
 - {id: green-0065, spice: 0, intimacy: 0, text: {hu: "tapintatosan ad visszajelzést", en: "gives feedback tactfully"}}
-- {id: green-0066, spice: 0, intimacy: 0, text: {hu: "lendületesen vezeti a közös tornát", en: "leads the group workout with energy"}}
+- {id: green-0066, spice: 0, intimacy: 0, text: {hu: "rávesz a mozgásra, de sosem a szégyenkezésre", en: "gets you moving without ever making you feel bad"}}
 - {id: green-0067, spice: 0, intimacy: 0, text: {hu: "éjjel is elindul érted, ha lekésed a buszt", en: "comes to get you at night if you miss the bus"}}
-- {id: green-0068, spice: 0, intimacy: 0, text: {hu: "gondosan válogat túraútvonalat", en: "chooses hiking routes with care"}}
+- {id: green-0068, spice: 0, intimacy: 0, text: {hu: "a túrán ő cipeli a nehezebb hátizsákot", en: "carries the heavier backpack on hikes"}}
 - {id: green-0069, spice: 0, intimacy: 0, text: {hu: "kedvvel játszik a család kisebb tagjaival", en: "enjoys playing with the youngest family members"}}
 - {id: green-0070, spice: 0, intimacy: 0, text: {hu: "magától feltölti a lemerülő telefonodat", en: "charges your dying phone without being asked"}}
-- {id: green-0071, spice: 0, intimacy: 0, text: {hu: "különleges salátaönteteket kever", en: "whips up special salad dressings"}}
+- {id: green-0071, spice: 0, intimacy: 0, text: {hu: "megeszi helyetted, amit nem szeretsz", en: "eats the bits you don't like"}}
 - {id: green-0072, spice: 0, intimacy: 0, text: {hu: "figyel a beszélgetés csendesebb résztvevőire", en: "notices the quieter people in a conversation"}}
 - {id: green-0073, spice: 0, intimacy: 0, text: {hu: "lelkesen gondoskodik a vendégek kényelméről", en: "eagerly looks after guests' comfort"}}
 - {id: green-0074, spice: 0, intimacy: 0, text: {hu: "zokszó nélkül viseli, hogy elveszed a takarót", en: "does not complain when you steal the duvet"}}
-- {id: green-0075, spice: 0, intimacy: 0, text: {hu: "könnyen felismeri a madarak hangját", en: "easily recognises birdsong"}}
+- {id: green-0075, spice: 0, intimacy: 0, text: {hu: "bármelyik kutya nevére emlékszik az utcában", en: "remembers the name of every dog on the street"}}
 - {id: green-0076, spice: 0, intimacy: 0, text: {hu: "jó érzékkel választ társasjátékot", en: "has a good feel for picking a board game"}}
 - {id: green-0077, spice: 0, intimacy: 0, text: {hu: "átgondoltan tervezi a havi költségvetését", en: "plans the monthly budget thoughtfully"}}
 - {id: green-0078, spice: 0, intimacy: 0, text: {hu: "szívesen segít eligazodni egy új városban", en: "gladly helps you find your way in a new city"}}
 - {id: green-0079, spice: 0, intimacy: 0, text: {hu: "őszintén örül mások sikereinek", en: "is genuinely happy for others' success"}}
 - {id: green-0080, spice: 0, intimacy: 0, text: {hu: "hallgatja a kedvenc dalodat tizedszer is", en: "listens to your favourite song for the tenth time"}}
 - {id: green-0081, spice: 0, intimacy: 0, text: {hu: "pompás gyümölcsös desszertet készít", en: "makes a gorgeous fruit dessert"}}
-- {id: green-0082, spice: 0, intimacy: 0, text: {hu: "tiszteletben tartja mások pihenőidejét", en: "respects other people's rest"}}
+- {id: green-0082, spice: 0, intimacy: 0, text: {hu: "lábujjhegyen jár, ha te még alszol", en: "tiptoes around while you are asleep"}}
 - {id: green-0083, spice: 0, intimacy: 0, text: {hu: "jókedvűen pakol el a közös játék után", en: "tidies up cheerfully after a group game"}}
-- {id: green-0084, spice: 0, intimacy: 0, text: {hu: "érthetően mutatja meg a telefon hasznos funkcióit", en: "clearly shows useful phone features"}}
+- {id: green-0084, spice: 0, intimacy: 0, text: {hu: "türelmesen megtanítja a nagyit videóhívást indítani", en: "patiently teaches grandma to make video calls"}}
 - {id: green-0085, spice: 0, intimacy: 0, text: {hu: "szívesen fedez fel új múzeumokat", en: "loves discovering new museums"}}
 - {id: green-0086, spice: 0, intimacy: 0, text: {hu: "meghallgatja a családtagjai történeteit", en: "listens to family members' stories"}}
 - {id: green-0087, spice: 0, intimacy: 0, text: {hu: "meglepetésrandit szervez egy sima keddre", en: "plans a surprise date for an ordinary Tuesday"}}
 - {id: green-0088, spice: 0, intimacy: 0, text: {hu: "vidám hangulatot teremt a hosszú utazásokon", en: "keeps the mood up on long journeys"}}
 - {id: green-0089, spice: 0, intimacy: 0, text: {hu: "észreveszi, ha valakinek segítségre van szüksége", en: "notices when someone needs help"}}
-- {id: green-0090, spice: 0, intimacy: 0, text: {hu: "gondosan különválogatja az újrahasznosítható hulladékot", en: "carefully sorts recyclable waste"}}
+- {id: green-0090, spice: 0, intimacy: 0, text: {hu: "magától kiviszi a szemetet", en: "takes the rubbish out without being asked"}}
 - {id: green-0091, spice: 0, intimacy: 0, text: {hu: "finom uzsonnát csomagol kirándulásra", en: "packs a tasty snack for a day out"}}
-- {id: green-0092, spice: 0, intimacy: 0, text: {hu: "lelkesen szervez közös könyvcserét", en: "eagerly organises a book swap"}}
+- {id: green-0092, spice: 0, intimacy: 0, text: {hu: "elolvassa a könyvet, amit ajánlottál", en: "reads the book you recommended"}}
 - {id: green-0093, spice: 0, intimacy: 0, text: {hu: "békésen rendezi a félreértéseket", en: "settles misunderstandings peacefully"}}
 - {id: green-0094, spice: 0, intimacy: 0, text: {hu: "szeretettel készül a családi ünnepekre", en: "gets ready for family celebrations with love"}}
 - {id: green-0095, spice: 0, intimacy: 0, text: {hu: "a kutyák és a nagymamák is azonnal megszeretik", en: "dogs and grannies adore them instantly"}}

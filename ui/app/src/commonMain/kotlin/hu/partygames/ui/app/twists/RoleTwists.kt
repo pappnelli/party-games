@@ -42,10 +42,9 @@ internal val RoleTwists: Map<String, List<Twist>> = mapOf(
         flip(
             "swap",
             "Szerepcsere",
-            "A beszédek előtt mindenki átadhatja vagy megtarthatja a szerepét: a bal szomszéd kéri, egyszer " +
-                "nem utasíthatod el.",
+            "A beszédek előtt, játékonként egyszer, szerepet cserélhetsz a bal szomszédoddal. Nem mondhat nemet.",
             "Swapped seats",
-            "Before the speeches the left neighbour may swap roles with you, once a game.",
+            "Once a game, before the speeches, swap roles with your left neighbour. They cannot refuse.",
         ),
         thrill(
             "objection",
@@ -123,9 +122,9 @@ internal val RoleTwists: Map<String, List<Twist>> = mapOf(
         ),
         flip(
             "shadow",
-            "Álsegítő",
-            "A megfejtés után a szavazás előtt mindenki megmondja, melyik kérdés volt a leggyanúsabb.",
-            "Tell tale question",
+            "Áruló kérdés",
+            "A megfejtés után, szavazás előtt mindenki megmondja, melyik kérdés volt a leggyanúsabb.",
+            "Telltale question",
             "Before voting, everyone names the most suspicious question.",
         ),
         funny(
@@ -182,9 +181,9 @@ internal val RoleTwists: Map<String, List<Twist>> = mapOf(
         party(
             "freeze",
             "Vészjelzés",
-            "Ha valaki az orrára teszi az ujját, mindenki követi. Az utolsó kérdést kap a kiszemelttől.",
+            "Ha valaki az orrára teszi az ujját, mindenki követi. Az utolsó felel a jelzőadó egy kérdésére.",
             "Nose goes",
-            "When one touches their nose, all follow; the last must answer a question.",
+            "When one touches their nose, all follow; the last must answer a question from them.",
         ),
     ),
     "murderer" to listOf(

@@ -2,8 +2,7 @@ package hu.partygames.games.roles
 
 import hu.partygames.core.content.Card
 import hu.partygames.core.content.Heat
-import hu.partygames.core.content.fitting
-import hu.partygames.core.content.ofHeat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -73,18 +72,12 @@ class Frequency(private val cards: List<Card>) :
         listOf(
             RuleSetting.Choice(FrequencyRules.ROUNDS, listOf(5, 8, 12), default = 8),
             RuleSetting.Choice(FrequencyRules.ZONES, listOf(0, 1, 2), default = 1),
-            RuleSetting.Choice(
-                FrequencyRules.HEAT,
-                listOf(Heat.AS_PARTY, Heat.LIGHT, Heat.PERSONAL, Heat.SPICY),
-                default = Heat.AS_PARTY,
-            ),
+            Heat.setting,
         ),
     )
 
     override fun setup(context: SetupContext): FrequencyState {
-        val deck = cards.fitting(
-            context.profile,
-        ).ofHeat(context.rules.number(FrequencyRules.HEAT)).shuffled(context.random)
+        val deck = cards.dealt(context, context.rules.number(FrequencyRules.ROUNDS))
         return FrequencyState(
             players = context.players,
             deck = deck,

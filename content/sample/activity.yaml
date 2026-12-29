@@ -1,501 +1,501 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: act-0001, spice: 0, intimacy: 0, text: {hu: "Sárkányeregetés", en: "Kite flying"}}
-- {id: act-0002, spice: 0, intimacy: 0, text: {hu: "Palacsintasütés", en: "Making pancakes"}}
-- {id: act-0003, spice: 0, intimacy: 0, text: {hu: "Gólya", en: "Stork"}}
-- {id: act-0004, spice: 0, intimacy: 0, text: {hu: "Kincskeresés", en: "Treasure hunt"}}
-- {id: act-0005, spice: 0, intimacy: 0, text: {hu: "Hóemberépítés", en: "Building a snowman"}}
-- {id: act-0006, spice: 0, intimacy: 0, text: {hu: "Labdazsonglőrködés", en: "Juggling balls"}}
-- {id: act-0007, spice: 0, intimacy: 0, text: {hu: "Ajándékcsomagolás", en: "Gift wrapping"}}
-- {id: act-0008, spice: 0, intimacy: 0, text: {hu: "Földgömb", en: "Globe"}}
-- {id: act-0009, spice: 0, intimacy: 0, text: {hu: "Vonatozás", en: "Train ride"}}
-- {id: act-0010, spice: 0, intimacy: 0, text: {hu: "Mézeskalács", en: "Gingerbread"}}
-- {id: act-0011, spice: 0, intimacy: 0, text: {hu: "Kavicsgyűjtés", en: "Pebble collecting"}}
-- {id: act-0012, spice: 0, intimacy: 0, text: {hu: "Biciklipumpa", en: "Bike pump"}}
-- {id: act-0013, spice: 0, intimacy: 0, text: {hu: "Virágültetés", en: "Planting flowers"}}
-- {id: act-0014, spice: 0, intimacy: 0, text: {hu: "Színházi függöny", en: "Theater curtain"}}
-- {id: act-0015, spice: 0, intimacy: 0, text: {hu: "Számológép", en: "Calculator"}}
-- {id: act-0016, spice: 0, intimacy: 0, text: {hu: "Hódgát", en: "Beaver dam"}}
-- {id: act-0017, spice: 0, intimacy: 0, text: {hu: "Ugrókötelezés", en: "Jumping rope"}}
-- {id: act-0018, spice: 0, intimacy: 0, text: {hu: "Teáskanna", en: "Teapot"}}
-- {id: act-0019, spice: 0, intimacy: 0, text: {hu: "Sátorverés", en: "Pitching a tent"}}
-- {id: act-0020, spice: 0, intimacy: 0, text: {hu: "Hegymászó", en: "Mountain climber"}}
-- {id: act-0021, spice: 0, intimacy: 0, text: {hu: "Születésnapi torta", en: "Birthday cake"}}
-- {id: act-0022, spice: 0, intimacy: 0, text: {hu: "Csillagnézés", en: "Stargazing"}}
-- {id: act-0023, spice: 0, intimacy: 0, text: {hu: "Ecset", en: "Paintbrush"}}
-- {id: act-0024, spice: 0, intimacy: 0, text: {hu: "Kerítésfestés", en: "Painting a fence"}}
-- {id: act-0025, spice: 0, intimacy: 0, text: {hu: "Pingvin", en: "Penguin"}}
-- {id: act-0026, spice: 0, intimacy: 0, text: {hu: "Társasjáték", en: "Board game"}}
-- {id: act-0027, spice: 0, intimacy: 0, text: {hu: "Kukoricafőzés", en: "Boiling corn"}}
-- {id: act-0028, spice: 0, intimacy: 0, text: {hu: "Hegedű", en: "Violin"}}
-- {id: act-0029, spice: 0, intimacy: 0, text: {hu: "Távolugrás", en: "Long jump"}}
-- {id: act-0030, spice: 0, intimacy: 0, text: {hu: "Vitorlás hajó", en: "Sailboat"}}
-- {id: act-0031, spice: 0, intimacy: 0, text: {hu: "Tábla törlése", en: "Wiping the board"}}
-- {id: act-0032, spice: 0, intimacy: 0, text: {hu: "Napraforgó", en: "Sunflower"}}
-- {id: act-0033, spice: 0, intimacy: 0, text: {hu: "Habverő", en: "Whisk"}}
-- {id: act-0034, spice: 0, intimacy: 0, text: {hu: "Múzeumlátogatás", en: "Museum visit"}}
-- {id: act-0035, spice: 0, intimacy: 0, text: {hu: "Szánkózás", en: "Sledding"}}
-- {id: act-0036, spice: 0, intimacy: 0, text: {hu: "Tengeralattjáró", en: "Submarine"}}
-- {id: act-0037, spice: 0, intimacy: 0, text: {hu: "Térképolvasás", en: "Reading a map"}}
-- {id: act-0038, spice: 0, intimacy: 0, text: {hu: "Teknősbéka", en: "Turtle"}}
-- {id: act-0039, spice: 0, intimacy: 0, text: {hu: "Ablakpucolás", en: "Cleaning windows"}}
-- {id: act-0040, spice: 0, intimacy: 0, text: {hu: "Tűzijáték", en: "Fireworks"}}
-- {id: act-0041, spice: 0, intimacy: 0, text: {hu: "Varrógép", en: "Sewing machine"}}
-- {id: act-0042, spice: 0, intimacy: 0, text: {hu: "Kuglizás", en: "Bowling"}}
-- {id: act-0043, spice: 0, intimacy: 0, text: {hu: "Gyümölcssaláta", en: "Fruit salad"}}
-- {id: act-0044, spice: 0, intimacy: 0, text: {hu: "Karmester", en: "Conductor"}}
-- {id: act-0045, spice: 0, intimacy: 0, text: {hu: "Esőkabát", en: "Raincoat"}}
-- {id: act-0046, spice: 0, intimacy: 0, text: {hu: "Madárles", en: "Birdwatching"}}
-- {id: act-0047, spice: 0, intimacy: 0, text: {hu: "Szendvicskészítés", en: "Making a sandwich"}}
-- {id: act-0048, spice: 0, intimacy: 0, text: {hu: "Óriáskerék", en: "Ferris wheel"}}
-- {id: act-0049, spice: 0, intimacy: 0, text: {hu: "Horgászat", en: "Fishing"}}
-- {id: act-0050, spice: 0, intimacy: 0, text: {hu: "Papírsárkány", en: "Paper kite"}}
-- {id: act-0051, spice: 0, intimacy: 0, text: {hu: "Könyvtáros", en: "Librarian"}}
-- {id: act-0052, spice: 0, intimacy: 0, text: {hu: "Almaszedés", en: "Picking apples"}}
-- {id: act-0053, spice: 0, intimacy: 0, text: {hu: "Teniszütő", en: "Tennis racket"}}
-- {id: act-0054, spice: 0, intimacy: 0, text: {hu: "Villanykörte", en: "Light bulb"}}
-- {id: act-0055, spice: 0, intimacy: 0, text: {hu: "Fagylaltkehely", en: "Ice cream sundae"}}
-- {id: act-0056, spice: 0, intimacy: 0, text: {hu: "Békaugrás", en: "Frog jump"}}
-- {id: act-0057, spice: 0, intimacy: 0, text: {hu: "Munkavédelmi sisak", en: "Hard hat"}}
-- {id: act-0058, spice: 0, intimacy: 0, text: {hu: "Szivárvány", en: "Rainbow"}}
-- {id: act-0059, spice: 0, intimacy: 0, text: {hu: "Papírhajó", en: "Paper boat"}}
-- {id: act-0060, spice: 0, intimacy: 0, text: {hu: "Zongorázás", en: "Playing the piano"}}
-- {id: act-0061, spice: 0, intimacy: 0, text: {hu: "Túrahátizsák", en: "Hiking backpack"}}
-- {id: act-0062, spice: 0, intimacy: 0, text: {hu: "Kekszszaggatás", en: "Cutting out cookies"}}
-- {id: act-0063, spice: 0, intimacy: 0, text: {hu: "Bálnales", en: "Whale watching"}}
-- {id: act-0064, spice: 0, intimacy: 0, text: {hu: "Keringő", en: "Waltz"}}
-- {id: act-0065, spice: 0, intimacy: 0, text: {hu: "Focikapu", en: "Soccer goal"}}
-- {id: act-0066, spice: 0, intimacy: 0, text: {hu: "Locsolókanna", en: "Watering can"}}
-- {id: act-0067, spice: 0, intimacy: 0, text: {hu: "Repülőtér", en: "Airport"}}
-- {id: act-0068, spice: 0, intimacy: 0, text: {hu: "Szappanbuborék", en: "Soap bubble"}}
-- {id: act-0069, spice: 0, intimacy: 0, text: {hu: "Süni", en: "Hedgehog"}}
-- {id: act-0070, spice: 0, intimacy: 0, text: {hu: "Osztálykirándulás", en: "Class trip"}}
-- {id: act-0071, spice: 0, intimacy: 0, text: {hu: "Húsvéti tojásfestés", en: "Painting Easter eggs"}}
-- {id: act-0072, spice: 0, intimacy: 0, text: {hu: "Bújócska", en: "Hide and seek"}}
-- {id: act-0073, spice: 0, intimacy: 0, text: {hu: "Lépcsőház", en: "Staircase"}}
-- {id: act-0074, spice: 0, intimacy: 0, text: {hu: "Kenyérpirító", en: "Toaster"}}
-- {id: act-0075, spice: 0, intimacy: 0, text: {hu: "Holdraszállás", en: "Moon landing"}}
-- {id: act-0076, spice: 0, intimacy: 0, text: {hu: "Hógolyózás", en: "Snowball fight"}}
-- {id: act-0077, spice: 0, intimacy: 0, text: {hu: "Bevásárlókosár", en: "Shopping basket"}}
-- {id: act-0078, spice: 0, intimacy: 0, text: {hu: "Távcső", en: "Binoculars"}}
-- {id: act-0079, spice: 0, intimacy: 0, text: {hu: "Kutyasétáltatás", en: "Walking the dog"}}
-- {id: act-0080, spice: 0, intimacy: 0, text: {hu: "Pillangófogás", en: "Butterfly catching"}}
-- {id: act-0081, spice: 0, intimacy: 0, text: {hu: "Váltófutás", en: "Relay race"}}
-- {id: act-0082, spice: 0, intimacy: 0, text: {hu: "Fakanál", en: "Wooden spoon"}}
-- {id: act-0083, spice: 0, intimacy: 0, text: {hu: "Gombfelvarrás", en: "Sewing on a button"}}
-- {id: act-0084, spice: 0, intimacy: 0, text: {hu: "Homokvárépítés", en: "Building a sandcastle"}}
-- {id: act-0085, spice: 0, intimacy: 0, text: {hu: "Tűzoltóautó", en: "Fire truck"}}
-- {id: act-0086, spice: 0, intimacy: 0, text: {hu: "Kórus", en: "Choir"}}
-- {id: act-0087, spice: 0, intimacy: 0, text: {hu: "Zöldséghámozás", en: "Peeling vegetables"}}
-- {id: act-0088, spice: 0, intimacy: 0, text: {hu: "Pók", en: "Spider"}}
-- {id: act-0089, spice: 0, intimacy: 0, text: {hu: "Utcai lámpa", en: "Street lamp"}}
-- {id: act-0090, spice: 0, intimacy: 0, text: {hu: "Görkorcsolyázás", en: "Roller skating"}}
-- {id: act-0091, spice: 0, intimacy: 0, text: {hu: "Dolgozatírás", en: "Test taking"}}
-- {id: act-0092, spice: 0, intimacy: 0, text: {hu: "Madárijesztő", en: "Scarecrow"}}
-- {id: act-0093, spice: 0, intimacy: 0, text: {hu: "Takaró", en: "Blanket"}}
-- {id: act-0094, spice: 0, intimacy: 0, text: {hu: "Hárfa", en: "Harp"}}
-- {id: act-0095, spice: 0, intimacy: 0, text: {hu: "Papírlánc készítése", en: "Making a paper chain"}}
-- {id: act-0096, spice: 0, intimacy: 0, text: {hu: "Méhkas", en: "Beehive"}}
-- {id: act-0097, spice: 0, intimacy: 0, text: {hu: "Rizsfőzés", en: "Cooking rice"}}
-- {id: act-0098, spice: 0, intimacy: 0, text: {hu: "Bábjáték", en: "Puppet show"}}
-- {id: act-0099, spice: 0, intimacy: 0, text: {hu: "Sakkjátszma", en: "Chess game"}}
-- {id: act-0100, spice: 0, intimacy: 0, text: {hu: "Vízesés", en: "Waterfall"}}
-- {id: act-0101, spice: 0, intimacy: 0, text: {hu: "Asztalterítés", en: "Setting the table"}}
-- {id: act-0102, spice: 0, intimacy: 0, text: {hu: "Síugrás", en: "Ski jumping"}}
-- {id: act-0103, spice: 0, intimacy: 0, text: {hu: "Ceruzahegyezés", en: "Sharpening a pencil"}}
-- {id: act-0104, spice: 0, intimacy: 0, text: {hu: "Vízi malom", en: "Water mill"}}
-- {id: act-0105, spice: 0, intimacy: 0, text: {hu: "Csillagszóró", en: "Sparkler"}}
-- {id: act-0106, spice: 0, intimacy: 0, text: {hu: "Kaméleon", en: "Chameleon"}}
-- {id: act-0107, spice: 0, intimacy: 0, text: {hu: "Képeslaprajzolás", en: "Drawing a postcard"}}
-- {id: act-0108, spice: 0, intimacy: 0, text: {hu: "Barlangkutatás", en: "Exploring a cave"}}
-- {id: act-0109, spice: 0, intimacy: 0, text: {hu: "Labirintus", en: "Maze"}}
-- {id: act-0110, spice: 0, intimacy: 0, text: {hu: "Lekvárkeverés", en: "Stirring jam"}}
-- {id: act-0111, spice: 0, intimacy: 0, text: {hu: "Hőlégballon", en: "Hot air balloon"}}
-- {id: act-0112, spice: 0, intimacy: 0, text: {hu: "Kézilabdázás", en: "Playing handball"}}
-- {id: act-0113, spice: 0, intimacy: 0, text: {hu: "Levélgereblyézés", en: "Raking leaves"}}
-- {id: act-0114, spice: 0, intimacy: 0, text: {hu: "Trombitálás", en: "Playing the trumpet"}}
-- {id: act-0115, spice: 0, intimacy: 0, text: {hu: "Róka", en: "Fox"}}
-- {id: act-0116, spice: 0, intimacy: 0, text: {hu: "Torta szeletelése", en: "Slicing a cake"}}
-- {id: act-0117, spice: 0, intimacy: 0, text: {hu: "Iskolacsengő", en: "School bell"}}
-- {id: act-0118, spice: 0, intimacy: 0, text: {hu: "Kenuzás", en: "Canoeing"}}
-- {id: act-0119, spice: 0, intimacy: 0, text: {hu: "Porszívózás", en: "Vacuuming"}}
-- {id: act-0120, spice: 0, intimacy: 0, text: {hu: "Esőfelhő", en: "Rain cloud"}}
-- {id: act-0121, spice: 0, intimacy: 0, text: {hu: "Jelmezes felvonulás", en: "Costume parade"}}
-- {id: act-0122, spice: 0, intimacy: 0, text: {hu: "Bohóc", en: "Clown"}}
-- {id: act-0123, spice: 0, intimacy: 0, text: {hu: "Szőlőfürt", en: "Bunch of grapes"}}
-- {id: act-0124, spice: 0, intimacy: 0, text: {hu: "Állatkert", en: "Zoo"}}
-- {id: act-0125, spice: 0, intimacy: 0, text: {hu: "Fazekaskorong", en: "Potter's wheel"}}
-- {id: act-0126, spice: 0, intimacy: 0, text: {hu: "Trambulinozás", en: "Trampolining"}}
-- {id: act-0127, spice: 0, intimacy: 0, text: {hu: "Vászontáska", en: "Tote bag"}}
-- {id: act-0128, spice: 0, intimacy: 0, text: {hu: "Fenyőtoboz", en: "Pine cone"}}
-- {id: act-0129, spice: 0, intimacy: 0, text: {hu: "Rajztábla", en: "Drawing board"}}
-- {id: act-0130, spice: 0, intimacy: 0, text: {hu: "Villamosvezető", en: "Tram driver"}}
-- {id: act-0131, spice: 0, intimacy: 0, text: {hu: "Körhinta", en: "Carousel"}}
-- {id: act-0132, spice: 0, intimacy: 0, text: {hu: "Frisbeedobás", en: "Throwing a frisbee"}}
-- {id: act-0133, spice: 0, intimacy: 0, text: {hu: "Borsófejtés", en: "Shelling peas"}}
-- {id: act-0134, spice: 0, intimacy: 0, text: {hu: "Strandröplabda", en: "Beach volleyball"}}
-- {id: act-0135, spice: 0, intimacy: 0, text: {hu: "Gepárd", en: "Cheetah"}}
-- {id: act-0136, spice: 0, intimacy: 0, text: {hu: "Naptár lapozása", en: "Flipping a calendar"}}
-- {id: act-0137, spice: 0, intimacy: 0, text: {hu: "Tengeri csillag", en: "Starfish"}}
-- {id: act-0138, spice: 0, intimacy: 0, text: {hu: "Csörgődob", en: "Tambourine"}}
-- {id: act-0139, spice: 0, intimacy: 0, text: {hu: "Filmvetítő", en: "Film projector"}}
-- {id: act-0140, spice: 0, intimacy: 0, text: {hu: "Palántaöntözés", en: "Watering seedlings"}}
-- {id: act-0141, spice: 0, intimacy: 0, text: {hu: "Lámpaernyő", en: "Lampshade"}}
-- {id: act-0142, spice: 0, intimacy: 0, text: {hu: "Babzsákdobálás", en: "Beanbag toss"}}
-- {id: act-0143, spice: 0, intimacy: 0, text: {hu: "Kolibri", en: "Hummingbird"}}
-- {id: act-0144, spice: 0, intimacy: 0, text: {hu: "Dugóhúzó", en: "Corkscrew"}}
-- {id: act-0145, spice: 0, intimacy: 0, text: {hu: "Gesztenyegyűjtés", en: "Collecting chestnuts"}}
-- {id: act-0146, spice: 0, intimacy: 0, text: {hu: "Kalácsfonás", en: "Braiding bread"}}
-- {id: act-0147, spice: 0, intimacy: 0, text: {hu: "Gombázás", en: "Mushroom picking"}}
-- {id: act-0148, spice: 0, intimacy: 0, text: {hu: "Dobolás", en: "Drumming"}}
-- {id: act-0149, spice: 0, intimacy: 0, text: {hu: "Lufifújás", en: "Blowing up balloons"}}
-- {id: act-0150, spice: 0, intimacy: 0, text: {hu: "Vakond", en: "Mole"}}
-- {id: act-0151, spice: 0, intimacy: 0, text: {hu: "Sütőtökfaragás", en: "Carving a pumpkin"}}
-- {id: act-0152, spice: 0, intimacy: 0, text: {hu: "Postás", en: "Mail carrier"}}
-- {id: act-0153, spice: 0, intimacy: 0, text: {hu: "Zsiráf", en: "Giraffe"}}
-- {id: act-0154, spice: 0, intimacy: 0, text: {hu: "Szörfdeszka", en: "Surfboard"}}
-- {id: act-0155, spice: 0, intimacy: 0, text: {hu: "Katicabogár", en: "Ladybug"}}
-- {id: act-0156, spice: 0, intimacy: 0, text: {hu: "Gofrisütő", en: "Waffle iron"}}
-- {id: act-0157, spice: 0, intimacy: 0, text: {hu: "Falevélpréselés", en: "Pressing leaves"}}
-- {id: act-0158, spice: 0, intimacy: 0, text: {hu: "Répareszelés", en: "Grating carrots"}}
-- {id: act-0159, spice: 0, intimacy: 0, text: {hu: "Táncpróba", en: "Dance rehearsal"}}
-- {id: act-0160, spice: 0, intimacy: 0, text: {hu: "Mérőszalag", en: "Tape measure"}}
-- {id: act-0161, spice: 0, intimacy: 0, text: {hu: "Uszodasapka", en: "Swim cap"}}
-- {id: act-0162, spice: 0, intimacy: 0, text: {hu: "Rakétaindítás", en: "Rocket launch"}}
-- {id: act-0163, spice: 0, intimacy: 0, text: {hu: "Csiga", en: "Snail"}}
-- {id: act-0164, spice: 0, intimacy: 0, text: {hu: "Színes kréta", en: "Colored chalk"}}
-- {id: act-0165, spice: 0, intimacy: 0, text: {hu: "Szélforgó", en: "Pinwheel"}}
-- {id: act-0166, spice: 0, intimacy: 0, text: {hu: "Pék", en: "Baker"}}
-- {id: act-0167, spice: 0, intimacy: 0, text: {hu: "Kagylógyűjtés", en: "Shell collecting"}}
-- {id: act-0168, spice: 0, intimacy: 0, text: {hu: "Bábszínház", en: "Puppet theater"}}
-- {id: act-0169, spice: 0, intimacy: 0, text: {hu: "Fűnyírás", en: "Mowing the lawn"}}
-- {id: act-0170, spice: 0, intimacy: 0, text: {hu: "Rajzfilm", en: "Cartoon"}}
-- {id: act-0171, spice: 0, intimacy: 0, text: {hu: "Ugróiskola", en: "Hopscotch"}}
-- {id: act-0172, spice: 0, intimacy: 0, text: {hu: "Zsonglőr", en: "Juggler"}}
-- {id: act-0173, spice: 0, intimacy: 0, text: {hu: "Pitypang", en: "Dandelion"}}
-- {id: act-0174, spice: 0, intimacy: 0, text: {hu: "Ágyneműhúzás", en: "Changing bedsheets"}}
-- {id: act-0175, spice: 0, intimacy: 0, text: {hu: "Macska", en: "Cat"}}
-- {id: act-0176, spice: 0, intimacy: 0, text: {hu: "Túrabakancs", en: "Hiking boots"}}
-- {id: act-0177, spice: 0, intimacy: 0, text: {hu: "Zoknipárosítás", en: "Matching socks"}}
-- {id: act-0178, spice: 0, intimacy: 0, text: {hu: "Csúszda", en: "Slide"}}
-- {id: act-0179, spice: 0, intimacy: 0, text: {hu: "Zseblámpa", en: "Flashlight"}}
-- {id: act-0180, spice: 0, intimacy: 0, text: {hu: "Tésztaszűrő", en: "Colander"}}
-- {id: act-0181, spice: 0, intimacy: 0, text: {hu: "Hóesés", en: "Snowfall"}}
-- {id: act-0182, spice: 0, intimacy: 0, text: {hu: "Képes kirakó", en: "Jigsaw puzzle"}}
-- {id: act-0183, spice: 0, intimacy: 0, text: {hu: "Vitorlázás", en: "Sailing"}}
-- {id: act-0184, spice: 0, intimacy: 0, text: {hu: "Harmonika", en: "Accordion"}}
-- {id: act-0185, spice: 0, intimacy: 0, text: {hu: "Szappankészítés", en: "Making soap"}}
-- {id: act-0186, spice: 0, intimacy: 0, text: {hu: "Kenguru", en: "Kangaroo"}}
-- {id: act-0187, spice: 0, intimacy: 0, text: {hu: "Függőhíd", en: "Suspension bridge"}}
-- {id: act-0188, spice: 0, intimacy: 0, text: {hu: "Ejtőernyő", en: "Parachute"}}
-- {id: act-0189, spice: 0, intimacy: 0, text: {hu: "Porolás", en: "Beating a rug"}}
-- {id: act-0190, spice: 0, intimacy: 0, text: {hu: "Hullámvasút", en: "Roller coaster"}}
-- {id: act-0191, spice: 0, intimacy: 0, text: {hu: "Szilvalekvár", en: "Plum jam"}}
-- {id: act-0192, spice: 0, intimacy: 0, text: {hu: "Vulkán", en: "Volcano"}}
-- {id: act-0193, spice: 0, intimacy: 0, text: {hu: "Csokor kötése", en: "Tying a bouquet"}}
-- {id: act-0194, spice: 0, intimacy: 0, text: {hu: "Napozás", en: "Sunbathing"}}
-- {id: act-0195, spice: 0, intimacy: 0, text: {hu: "Vonalzó", en: "Ruler"}}
-- {id: act-0196, spice: 0, intimacy: 0, text: {hu: "Fagylaltárus", en: "Ice cream vendor"}}
-- {id: act-0197, spice: 0, intimacy: 0, text: {hu: "Detektív", en: "Detective"}}
-- {id: act-0198, spice: 0, intimacy: 0, text: {hu: "Cirkuszi sátor", en: "Circus tent"}}
-- {id: act-0199, spice: 0, intimacy: 0, text: {hu: "Ruhahajtogatás", en: "Folding clothes"}}
-- {id: act-0200, spice: 0, intimacy: 0, text: {hu: "Hintaágy", en: "Porch swing"}}
-- {id: act-0201, spice: 0, intimacy: 0, text: {hu: "Szélmalom", en: "Windmill"}}
-- {id: act-0202, spice: 0, intimacy: 0, text: {hu: "Jelmezkészítés", en: "Making a costume"}}
-- {id: act-0203, spice: 0, intimacy: 0, text: {hu: "Delfin", en: "Dolphin"}}
-- {id: act-0204, spice: 0, intimacy: 0, text: {hu: "Fuvola", en: "Flute"}}
-- {id: act-0205, spice: 0, intimacy: 0, text: {hu: "Hegyi túra", en: "Mountain hike"}}
-- {id: act-0206, spice: 0, intimacy: 0, text: {hu: "Postaláda", en: "Mailbox"}}
-- {id: act-0207, spice: 0, intimacy: 0, text: {hu: "Tollaslabda", en: "Badminton"}}
-- {id: act-0208, spice: 0, intimacy: 0, text: {hu: "Pattogatott kukorica", en: "Popcorn"}}
-- {id: act-0209, spice: 0, intimacy: 0, text: {hu: "Akvárium", en: "Aquarium"}}
-- {id: act-0210, spice: 0, intimacy: 0, text: {hu: "Szalvétahajtogatás", en: "Folding napkins"}}
-- {id: act-0211, spice: 0, intimacy: 0, text: {hu: "Festőállvány", en: "Easel"}}
-- {id: act-0212, spice: 0, intimacy: 0, text: {hu: "Napóra", en: "Sundial"}}
-- {id: act-0213, spice: 0, intimacy: 0, text: {hu: "Szalagátvágás", en: "Ribbon cutting"}}
-- {id: act-0214, spice: 0, intimacy: 0, text: {hu: "Jégcsap", en: "Icicle"}}
-- {id: act-0215, spice: 0, intimacy: 0, text: {hu: "Zárjavítás", en: "Fixing a lock"}}
-- {id: act-0216, spice: 0, intimacy: 0, text: {hu: "Víziló", en: "Hippo"}}
-- {id: act-0217, spice: 0, intimacy: 0, text: {hu: "Léggömbárus", en: "Balloon seller"}}
-- {id: act-0218, spice: 0, intimacy: 0, text: {hu: "Süteménydíszítés", en: "Decorating cookies"}}
-- {id: act-0219, spice: 0, intimacy: 0, text: {hu: "Bukfenc", en: "Somersault"}}
-- {id: act-0220, spice: 0, intimacy: 0, text: {hu: "Mókus", en: "Squirrel"}}
-- {id: act-0221, spice: 0, intimacy: 0, text: {hu: "Kolbászsütés", en: "Roasting sausages"}}
-- {id: act-0222, spice: 0, intimacy: 0, text: {hu: "Vasalódeszka", en: "Ironing board"}}
-- {id: act-0223, spice: 0, intimacy: 0, text: {hu: "Báli álarc", en: "Masquerade mask"}}
-- {id: act-0224, spice: 0, intimacy: 0, text: {hu: "Fiókrendezés", en: "Organizing a drawer"}}
-- {id: act-0225, spice: 0, intimacy: 0, text: {hu: "Gejzír", en: "Geyser"}}
-- {id: act-0226, spice: 0, intimacy: 0, text: {hu: "Tánccipő", en: "Dance shoes"}}
-- {id: act-0227, spice: 0, intimacy: 0, text: {hu: "Kerti törpe", en: "Garden gnome"}}
-- {id: act-0228, spice: 0, intimacy: 0, text: {hu: "Kastélytorony", en: "Castle tower"}}
-- {id: act-0229, spice: 0, intimacy: 0, text: {hu: "Fényképezőgép", en: "Camera"}}
-- {id: act-0230, spice: 0, intimacy: 0, text: {hu: "Tésztanyújtás", en: "Rolling out dough"}}
-- {id: act-0231, spice: 0, intimacy: 0, text: {hu: "Kapusvédés", en: "Goalkeeper save"}}
-- {id: act-0232, spice: 0, intimacy: 0, text: {hu: "Túratérkép", en: "Hiking map"}}
-- {id: act-0233, spice: 0, intimacy: 0, text: {hu: "Kakaókeverés", en: "Stirring cocoa"}}
-- {id: act-0234, spice: 0, intimacy: 0, text: {hu: "Mesekönyv", en: "Storybook"}}
-- {id: act-0235, spice: 0, intimacy: 0, text: {hu: "Homokóra", en: "Hourglass"}}
-- {id: act-0236, spice: 0, intimacy: 0, text: {hu: "Dinnyeszeletelés", en: "Slicing a melon"}}
-- {id: act-0237, spice: 0, intimacy: 0, text: {hu: "Paradicsomszedés", en: "Picking tomatoes"}}
-- {id: act-0238, spice: 0, intimacy: 0, text: {hu: "Rénszarvas", en: "Reindeer"}}
-- {id: act-0239, spice: 0, intimacy: 0, text: {hu: "Béka", en: "Frog"}}
-- {id: act-0240, spice: 0, intimacy: 0, text: {hu: "Órajavítás", en: "Repairing a watch"}}
-- {id: act-0241, spice: 0, intimacy: 0, text: {hu: "Csillagász", en: "Astronomer"}}
-- {id: act-0242, spice: 0, intimacy: 0, text: {hu: "Biciklijavítás", en: "Bike repair"}}
-- {id: act-0243, spice: 0, intimacy: 0, text: {hu: "Farsangi fánk", en: "Carnival doughnut"}}
-- {id: act-0244, spice: 0, intimacy: 0, text: {hu: "Kaktusz", en: "Cactus"}}
-- {id: act-0245, spice: 0, intimacy: 0, text: {hu: "Hullahoppkarika", en: "Hula hoop"}}
-- {id: act-0246, spice: 0, intimacy: 0, text: {hu: "Lavina", en: "Avalanche"}}
-- {id: act-0247, spice: 0, intimacy: 0, text: {hu: "Álarcosbál", en: "Masquerade ball"}}
-- {id: act-0248, spice: 0, intimacy: 0, text: {hu: "Vízfesték", en: "Watercolors"}}
-- {id: act-0249, spice: 0, intimacy: 0, text: {hu: "Összecsukható szék", en: "Folding chair"}}
-- {id: act-0250, spice: 0, intimacy: 0, text: {hu: "Kártyakeverés", en: "Shuffling cards"}}
-- {id: act-0251, spice: 1, intimacy: 1, text: {hu: "Rágógumibuborék", en: "Blowing a gum bubble"}}
-- {id: act-0252, spice: 1, intimacy: 1, text: {hu: "Karaoke", en: "Karaoke"}}
-- {id: act-0253, spice: 1, intimacy: 1, text: {hu: "Kifordított pulóver", en: "Inside-out sweater"}}
-- {id: act-0254, spice: 1, intimacy: 1, text: {hu: "Táncparketten botladozás", en: "Stumbling on the dance floor"}}
-- {id: act-0255, spice: 1, intimacy: 1, text: {hu: "Túlsózott leves", en: "Oversalted soup"}}
-- {id: act-0256, spice: 1, intimacy: 1, text: {hu: "Rossz ajtón belépés", en: "Walking through the wrong door"}}
-- {id: act-0257, spice: 1, intimacy: 1, text: {hu: "Borotválkozás", en: "Shaving"}}
-- {id: act-0258, spice: 1, intimacy: 1, text: {hu: "Léggitározás", en: "Playing air guitar"}}
-- {id: act-0259, spice: 1, intimacy: 1, text: {hu: "Szűk cipő", en: "Tight shoes"}}
-- {id: act-0260, spice: 1, intimacy: 1, text: {hu: "Tapsvihar", en: "Round of applause"}}
-- {id: act-0261, spice: 1, intimacy: 1, text: {hu: "Égett pirítós", en: "Burnt toast"}}
-- {id: act-0262, spice: 1, intimacy: 1, text: {hu: "Kócos ébredés", en: "Messy wake-up"}}
-- {id: act-0263, spice: 1, intimacy: 1, text: {hu: "Sminkelés", en: "Putting on make-up"}}
-- {id: act-0264, spice: 1, intimacy: 1, text: {hu: "Félresikerült frizura", en: "Bad haircut"}}
-- {id: act-0265, spice: 1, intimacy: 1, text: {hu: "Hajszárítás", en: "Hair drying"}}
-- {id: act-0266, spice: 1, intimacy: 1, text: {hu: "Fogmosás", en: "Brushing teeth"}}
-- {id: act-0267, spice: 1, intimacy: 1, text: {hu: "Túl nagy falat", en: "Huge mouthful"}}
-- {id: act-0268, spice: 1, intimacy: 1, text: {hu: "Cipőpucolás", en: "Polishing shoes"}}
-- {id: act-0269, spice: 1, intimacy: 1, text: {hu: "Túlcsorduló bőrönd", en: "Overflowing suitcase"}}
-- {id: act-0270, spice: 1, intimacy: 1, text: {hu: "Hajfonás", en: "Braiding hair"}}
-- {id: act-0271, spice: 1, intimacy: 1, text: {hu: "Horgonyvetés", en: "Dropping anchor"}}
-- {id: act-0272, spice: 1, intimacy: 1, text: {hu: "Gépelés", en: "Typing"}}
-- {id: act-0273, spice: 1, intimacy: 1, text: {hu: "Tortaszeletelés", en: "Cutting the cake"}}
-- {id: act-0274, spice: 1, intimacy: 1, text: {hu: "Csiklandozás", en: "Tickling"}}
-- {id: act-0275, spice: 1, intimacy: 1, text: {hu: "Kézenállás", en: "Handstand"}}
-- {id: act-0276, spice: 1, intimacy: 1, text: {hu: "Hangos horkolás", en: "Loud snoring"}}
-- {id: act-0277, spice: 1, intimacy: 1, text: {hu: "Fordítva tartott térkép", en: "Map held upside down"}}
-- {id: act-0278, spice: 1, intimacy: 1, text: {hu: "Libikóka", en: "Seesaw"}}
-- {id: act-0279, spice: 1, intimacy: 1, text: {hu: "Kalapemelés", en: "Tipping your hat"}}
-- {id: act-0280, spice: 1, intimacy: 1, text: {hu: "Nyúl a kalapból", en: "Rabbit out of a hat"}}
-- {id: act-0281, spice: 1, intimacy: 1, text: {hu: "Táncpartner lábára lépés", en: "Stepping on a dance partner's foot"}}
-- {id: act-0282, spice: 1, intimacy: 1, text: {hu: "Szkanderozás", en: "Arm wrestling"}}
-- {id: act-0283, spice: 1, intimacy: 1, text: {hu: "Lepattant gomb", en: "Popped button"}}
-- {id: act-0284, spice: 1, intimacy: 1, text: {hu: "Megafonba kiabálás", en: "Shouting into a megaphone"}}
-- {id: act-0285, spice: 1, intimacy: 1, text: {hu: "Hajkefélés", en: "Brushing hair"}}
-- {id: act-0286, spice: 1, intimacy: 1, text: {hu: "Tükörtojás-sütés", en: "Frying an egg"}}
-- {id: act-0287, spice: 1, intimacy: 1, text: {hu: "Ferde nyakkendő", en: "Crooked tie"}}
-- {id: act-0288, spice: 1, intimacy: 1, text: {hu: "Terítőhúzás", en: "Tablecloth trick"}}
-- {id: act-0289, spice: 1, intimacy: 1, text: {hu: "Integetés a vonatról", en: "Waving from a train"}}
-- {id: act-0290, spice: 1, intimacy: 1, text: {hu: "Jódlizás", en: "Yodelling"}}
-- {id: act-0291, spice: 1, intimacy: 1, text: {hu: "Pacsi", en: "High five"}}
-- {id: act-0292, spice: 1, intimacy: 1, text: {hu: "Ásítás", en: "Yawning"}}
-- {id: act-0293, spice: 1, intimacy: 1, text: {hu: "Meglepetésdoboz", en: "Jack-in-the-box"}}
-- {id: act-0294, spice: 1, intimacy: 1, text: {hu: "Csomagolópapírba gabalyodás", en: "Tangled in wrapping paper"}}
-- {id: act-0295, spice: 1, intimacy: 1, text: {hu: "Túlcsípős vacsora", en: "Too-spicy dinner"}}
-- {id: act-0296, spice: 1, intimacy: 1, text: {hu: "Banánhéjon elcsúszás", en: "Slipping on a banana peel"}}
-- {id: act-0297, spice: 1, intimacy: 1, text: {hu: "Fecsegő fodrász", en: "Chatty hairdresser"}}
-- {id: act-0298, spice: 1, intimacy: 1, text: {hu: "Órára nézés", en: "Checking the watch"}}
-- {id: act-0299, spice: 1, intimacy: 1, text: {hu: "Elszabadult lufi", en: "Runaway balloon"}}
-- {id: act-0300, spice: 1, intimacy: 1, text: {hu: "Jógázás", en: "Doing yoga"}}
-- {id: act-0301, spice: 1, intimacy: 1, text: {hu: "Súlyemelés", en: "Weightlifting"}}
-- {id: act-0302, spice: 1, intimacy: 1, text: {hu: "Pinyátaütés", en: "Hitting a piñata"}}
-- {id: act-0303, spice: 1, intimacy: 1, text: {hu: "Bőröndhúzás", en: "Dragging a suitcase"}}
-- {id: act-0304, spice: 1, intimacy: 1, text: {hu: "Szelfizés", en: "Taking a selfie"}}
-- {id: act-0305, spice: 1, intimacy: 1, text: {hu: "Kígyótánc", en: "Conga line"}}
-- {id: act-0306, spice: 1, intimacy: 1, text: {hu: "Kötélhúzás", en: "Tug of war"}}
-- {id: act-0307, spice: 1, intimacy: 1, text: {hu: "Gyertyafújás", en: "Blowing out candles"}}
-- {id: act-0308, spice: 1, intimacy: 1, text: {hu: "Pantomim", en: "Pantomime"}}
-- {id: act-0309, spice: 1, intimacy: 1, text: {hu: "Hajmosás", en: "Washing your hair"}}
-- {id: act-0310, spice: 1, intimacy: 1, text: {hu: "Tornacipő", en: "Sneaker"}}
-- {id: act-0311, spice: 1, intimacy: 1, text: {hu: "Felfordult piknikkosár", en: "Tipped-over picnic basket"}}
-- {id: act-0312, spice: 1, intimacy: 1, text: {hu: "Szétesett szendvics", en: "Falling-apart sandwich"}}
-- {id: act-0313, spice: 1, intimacy: 1, text: {hu: "Szurkolás", en: "Cheering for a team"}}
-- {id: act-0314, spice: 1, intimacy: 1, text: {hu: "Tangó", en: "Tango"}}
-- {id: act-0315, spice: 1, intimacy: 1, text: {hu: "Iránykeresés", en: "Looking for directions"}}
-- {id: act-0316, spice: 1, intimacy: 1, text: {hu: "Alvajárás", en: "Sleepwalking"}}
-- {id: act-0317, spice: 1, intimacy: 1, text: {hu: "Kifutó tej", en: "Boiling-over milk"}}
-- {id: act-0318, spice: 1, intimacy: 1, text: {hu: "Összegabalyodott fülhallgató", en: "Tangled earphones"}}
-- {id: act-0319, spice: 1, intimacy: 1, text: {hu: "Felfújt arccal fotózás", en: "Taking a photo with puffed cheeks"}}
-- {id: act-0320, spice: 1, intimacy: 1, text: {hu: "Csuklás", en: "Hiccups"}}
-- {id: act-0321, spice: 1, intimacy: 1, text: {hu: "Fekvőtámasz", en: "Push-ups"}}
-- {id: act-0322, spice: 1, intimacy: 1, text: {hu: "Csomaghordás", en: "Carrying parcels"}}
-- {id: act-0323, spice: 1, intimacy: 1, text: {hu: "Összezsugorodott pulóver", en: "Shrunken sweater"}}
-- {id: act-0324, spice: 1, intimacy: 1, text: {hu: "Kerítésen átleső szomszéd", en: "Neighbour peeking over the fence"}}
-- {id: act-0325, spice: 1, intimacy: 1, text: {hu: "Tojásegyensúlyozás", en: "Balancing an egg"}}
-- {id: act-0326, spice: 1, intimacy: 1, text: {hu: "Billegő szék", en: "Wobbly chair"}}
-- {id: act-0327, spice: 1, intimacy: 1, text: {hu: "Hasra esés", en: "Falling flat on your face"}}
-- {id: act-0328, spice: 1, intimacy: 1, text: {hu: "Tetoválás", en: "Getting a tattoo"}}
-- {id: act-0329, spice: 1, intimacy: 1, text: {hu: "Kifordult esernyő", en: "Inside-out umbrella"}}
-- {id: act-0330, spice: 1, intimacy: 1, text: {hu: "Partikürt", en: "Party horn"}}
-- {id: act-0331, spice: 1, intimacy: 1, text: {hu: "Álmos buszutas", en: "Sleepy bus passenger"}}
-- {id: act-0332, spice: 1, intimacy: 1, text: {hu: "Széteső virágcsokor", en: "Falling-apart bouquet"}}
-- {id: act-0333, spice: 1, intimacy: 1, text: {hu: "Szúnyogcsípés", en: "Mosquito bite"}}
-- {id: act-0334, spice: 1, intimacy: 1, text: {hu: "Bókolás a tükörnek", en: "Complimenting the mirror"}}
-- {id: act-0335, spice: 1, intimacy: 1, text: {hu: "Cintányér", en: "Cymbals"}}
-- {id: act-0336, spice: 1, intimacy: 1, text: {hu: "Légycsapás", en: "Swatting a fly"}}
-- {id: act-0337, spice: 1, intimacy: 1, text: {hu: "Esernyőnyitás", en: "Opening an umbrella"}}
-- {id: act-0338, spice: 1, intimacy: 1, text: {hu: "Hagymaaprítás", en: "Chopping onions"}}
-- {id: act-0339, spice: 1, intimacy: 1, text: {hu: "Pizzatészta-dobálás", en: "Tossing pizza dough"}}
-- {id: act-0340, spice: 1, intimacy: 1, text: {hu: "Dobókocka", en: "Rolling dice"}}
-- {id: act-0341, spice: 1, intimacy: 1, text: {hu: "Félrecsúszott szemüveg", en: "Crooked glasses"}}
-- {id: act-0342, spice: 1, intimacy: 1, text: {hu: "Masszírozás", en: "Giving a massage"}}
-- {id: act-0343, spice: 1, intimacy: 1, text: {hu: "Lufidurranás", en: "Popping a balloon"}}
-- {id: act-0344, spice: 1, intimacy: 1, text: {hu: "Spagettiszürcsölés", en: "Slurping spaghetti"}}
-- {id: act-0345, spice: 1, intimacy: 1, text: {hu: "Stoppolás", en: "Hitchhiking"}}
-- {id: act-0346, spice: 1, intimacy: 1, text: {hu: "Elakadt cipzár", en: "Stuck zipper"}}
-- {id: act-0347, spice: 1, intimacy: 1, text: {hu: "Beragadt fiók", en: "Stuck drawer"}}
-- {id: act-0348, spice: 1, intimacy: 1, text: {hu: "Pocsolyába ugrás", en: "Jumping into a puddle"}}
-- {id: act-0349, spice: 1, intimacy: 1, text: {hu: "Célt tévesztő hógolyó", en: "Missed snowball"}}
-- {id: act-0350, spice: 1, intimacy: 1, text: {hu: "Mikrofonpróba", en: "Mic check"}}
-- {id: act-0351, spice: 1, intimacy: 1, text: {hu: "Nevetőgörcs", en: "Fit of laughter"}}
-- {id: act-0352, spice: 1, intimacy: 1, text: {hu: "Tűzgyújtás", en: "Starting a campfire"}}
-- {id: act-0353, spice: 1, intimacy: 1, text: {hu: "Elgurult narancsok", en: "Rolling oranges"}}
-- {id: act-0354, spice: 1, intimacy: 1, text: {hu: "Hajba ragadt falevél", en: "Leaf stuck in hair"}}
-- {id: act-0355, spice: 1, intimacy: 1, text: {hu: "Csomóba kötött cipőfűző", en: "Knotted shoelace"}}
-- {id: act-0356, spice: 1, intimacy: 1, text: {hu: "Összedőlt kártyavár", en: "Collapsed house of cards"}}
-- {id: act-0357, spice: 1, intimacy: 1, text: {hu: "Fordítva feltett kalap", en: "Hat on backwards"}}
-- {id: act-0358, spice: 1, intimacy: 1, text: {hu: "Breaktánc", en: "Breakdancing"}}
-- {id: act-0359, spice: 1, intimacy: 1, text: {hu: "Időjárás-jelentés", en: "Weather forecast"}}
-- {id: act-0360, spice: 1, intimacy: 1, text: {hu: "Kötéltánc", en: "Tightrope walking"}}
-- {id: act-0361, spice: 1, intimacy: 1, text: {hu: "Pókerarc", en: "Poker face"}}
-- {id: act-0362, spice: 1, intimacy: 1, text: {hu: "Visszapattanó pingponglabda", en: "Bouncing ping-pong ball"}}
-- {id: act-0363, spice: 1, intimacy: 1, text: {hu: "Hóangyal", en: "Snow angel"}}
-- {id: act-0364, spice: 1, intimacy: 1, text: {hu: "Körömfestés", en: "Painting your nails"}}
-- {id: act-0365, spice: 1, intimacy: 1, text: {hu: "Nyújtózkodás", en: "Stretching"}}
-- {id: act-0366, spice: 1, intimacy: 1, text: {hu: "Szinkronúszás", en: "Synchronised swimming"}}
-- {id: act-0367, spice: 1, intimacy: 1, text: {hu: "Csapóajtó", en: "Trapdoor"}}
-- {id: act-0368, spice: 1, intimacy: 1, text: {hu: "Hátrafelé séta", en: "Walking backwards"}}
-- {id: act-0369, spice: 1, intimacy: 1, text: {hu: "Tortagyertya", en: "Birthday candles"}}
-- {id: act-0370, spice: 1, intimacy: 1, text: {hu: "Búvárkodás", en: "Scuba diving"}}
-- {id: act-0371, spice: 1, intimacy: 1, text: {hu: "Megolvadt fagylalt", en: "Melted ice cream"}}
-- {id: act-0372, spice: 1, intimacy: 1, text: {hu: "Elsősegély", en: "First aid"}}
-- {id: act-0373, spice: 1, intimacy: 1, text: {hu: "Légiirányítás", en: "Directing an aircraft"}}
-- {id: act-0374, spice: 1, intimacy: 1, text: {hu: "Sorban állás", en: "Queuing"}}
-- {id: act-0375, spice: 1, intimacy: 1, text: {hu: "Tolatás", en: "Reversing a car"}}
-- {id: act-0376, spice: 1, intimacy: 1, text: {hu: "Nyakkendőkötés", en: "Tying a tie"}}
-- {id: act-0377, spice: 2, intimacy: 1, text: {hu: "Jegesborogatás", en: "Ice pack"}}
-- {id: act-0378, spice: 2, intimacy: 1, text: {hu: "Éjszakai üzenet az exnek", en: "Late-night text to an ex"}}
-- {id: act-0379, spice: 2, intimacy: 1, text: {hu: "Számlák kupaca", en: "Pile of bills"}}
-- {id: act-0380, spice: 2, intimacy: 1, text: {hu: "Cetli a hűtőn", en: "Note on the fridge"}}
-- {id: act-0381, spice: 2, intimacy: 1, text: {hu: "Fogyókúra", en: "Being on a diet"}}
-- {id: act-0382, spice: 2, intimacy: 1, text: {hu: "Kellemetlen állásinterjú", en: "Excruciating job interview"}}
-- {id: act-0383, spice: 2, intimacy: 1, text: {hu: "Beragadt lift", en: "Stuck elevator"}}
-- {id: act-0384, spice: 2, intimacy: 1, text: {hu: "Üres pénztárca", en: "Empty wallet"}}
-- {id: act-0385, spice: 2, intimacy: 1, text: {hu: "Dörömbölés a falon", en: "Banging on the wall"}}
-- {id: act-0386, spice: 2, intimacy: 1, text: {hu: "Gyertyafényes vacsora", en: "Candlelit dinner"}}
-- {id: act-0387, spice: 2, intimacy: 1, text: {hu: "Házibuli", en: "House party"}}
-- {id: act-0388, spice: 2, intimacy: 1, text: {hu: "Hazalopakodás", en: "Sneaking back home"}}
-- {id: act-0389, spice: 2, intimacy: 1, text: {hu: "Gyorshajtás", en: "Speeding"}}
-- {id: act-0390, spice: 2, intimacy: 1, text: {hu: "Tablófotó", en: "Class photo"}}
-- {id: act-0391, spice: 2, intimacy: 1, text: {hu: "Randiapp pörgetés", en: "Swiping on a dating app"}}
-- {id: act-0392, spice: 2, intimacy: 1, text: {hu: "Vendégségben elalvás", en: "Falling asleep at a friend's place"}}
-- {id: act-0393, spice: 2, intimacy: 1, text: {hu: "Elfutott vonat", en: "Missed train"}}
-- {id: act-0394, spice: 2, intimacy: 1, text: {hu: "Közös hűtő kifosztása", en: "Raiding the shared fridge"}}
-- {id: act-0395, spice: 2, intimacy: 1, text: {hu: "Fogorvosi fúró", en: "Dentist's drill"}}
-- {id: act-0396, spice: 2, intimacy: 1, text: {hu: "Fülbe súgás", en: "Whispering in someone's ear"}}
-- {id: act-0397, spice: 2, intimacy: 1, text: {hu: "Telefonban kutakodás", en: "Snooping through a phone"}}
-- {id: act-0398, spice: 2, intimacy: 1, text: {hu: "Elázott konyha", en: "Flooded kitchen"}}
-- {id: act-0399, spice: 2, intimacy: 1, text: {hu: "Ráülés a bőröndre", en: "Sitting on a suitcase"}}
-- {id: act-0400, spice: 2, intimacy: 1, text: {hu: "Lakáshirdetés", en: "Apartment listing"}}
-- {id: act-0401, spice: 2, intimacy: 1, text: {hu: "Bocsánatkérő csokor", en: "Apology bouquet"}}
-- {id: act-0402, spice: 2, intimacy: 1, text: {hu: "Térképen vitatkozás", en: "Arguing over a map"}}
-- {id: act-0403, spice: 2, intimacy: 1, text: {hu: "Összeomló prezentáció", en: "Crashing presentation"}}
-- {id: act-0404, spice: 2, intimacy: 1, text: {hu: "Zárt szobaajtó", en: "Locked bedroom door"}}
-- {id: act-0405, spice: 2, intimacy: 1, text: {hu: "Bankkártya elutasítása", en: "Declined bank card"}}
-- {id: act-0406, spice: 2, intimacy: 1, text: {hu: "Kulcslyukon leskelődés", en: "Peeping through a keyhole"}}
-- {id: act-0407, spice: 2, intimacy: 1, text: {hu: "Alvás az asztalon", en: "Sleeping at the desk"}}
-- {id: act-0408, spice: 2, intimacy: 1, text: {hu: "Elveszett útlevél", en: "Lost passport"}}
-- {id: act-0409, spice: 2, intimacy: 1, text: {hu: "Túlóra", en: "Working overtime"}}
-- {id: act-0410, spice: 2, intimacy: 1, text: {hu: "Bokor mögé bújás", en: "Hiding behind a bush"}}
-- {id: act-0411, spice: 2, intimacy: 1, text: {hu: "Odaégett vacsora", en: "Burnt dinner"}}
-- {id: act-0412, spice: 2, intimacy: 1, text: {hu: "Letiltott szám", en: "Blocked number"}}
-- {id: act-0413, spice: 2, intimacy: 1, text: {hu: "Kölcsön visszakérése", en: "Asking for a loan back"}}
-- {id: act-0414, spice: 2, intimacy: 1, text: {hu: "Dühös főbérlő", en: "Furious landlord"}}
-- {id: act-0415, spice: 2, intimacy: 1, text: {hu: "Karácsonyi veszekedés", en: "Christmas argument"}}
-- {id: act-0416, spice: 2, intimacy: 1, text: {hu: "Kimerült pincér", en: "Exhausted waiter"}}
-- {id: act-0417, spice: 2, intimacy: 1, text: {hu: "Tettetett betegség", en: "Faking being ill"}}
-- {id: act-0418, spice: 2, intimacy: 1, text: {hu: "Laptopra ömlő kávé", en: "Coffee spilled on a laptop"}}
-- {id: act-0419, spice: 2, intimacy: 1, text: {hu: "Falon át hallott horkolás", en: "Snoring through the wall"}}
-- {id: act-0420, spice: 2, intimacy: 1, text: {hu: "Elutasított táncfelkérés", en: "Rejected dance invitation"}}
-- {id: act-0421, spice: 2, intimacy: 1, text: {hu: "Elveszett poggyász", en: "Lost luggage"}}
-- {id: act-0422, spice: 2, intimacy: 1, text: {hu: "Síró baba ringatása", en: "Rocking a crying baby"}}
-- {id: act-0423, spice: 2, intimacy: 1, text: {hu: "Adóbevallás", en: "Tax return"}}
-- {id: act-0424, spice: 2, intimacy: 1, text: {hu: "Veszekedés a mosogatáson", en: "Argument over the dishes"}}
-- {id: act-0425, spice: 2, intimacy: 1, text: {hu: "Randi közbeni ásítás", en: "Yawning on a date"}}
-- {id: act-0426, spice: 2, intimacy: 1, text: {hu: "Lakásfelújítás", en: "Home renovation"}}
-- {id: act-0427, spice: 2, intimacy: 1, text: {hu: "Parkolási bírság", en: "Parking ticket"}}
-- {id: act-0428, spice: 2, intimacy: 1, text: {hu: "Tányértörés", en: "Smashing a plate"}}
-- {id: act-0429, spice: 2, intimacy: 1, text: {hu: "Bennmaradt kulcs", en: "Keys locked inside"}}
-- {id: act-0430, spice: 2, intimacy: 1, text: {hu: "Duzzogó barát", en: "Sulking friend"}}
-- {id: act-0431, spice: 2, intimacy: 1, text: {hu: "Fénykép tépése", en: "Tearing up a photo"}}
-- {id: act-0432, spice: 2, intimacy: 1, text: {hu: "Fizetésemelés kérése", en: "Asking for a raise"}}
-- {id: act-0433, spice: 2, intimacy: 1, text: {hu: "Lerobbant autó", en: "Broken-down car"}}
-- {id: act-0434, spice: 2, intimacy: 1, text: {hu: "Falfúrás", en: "Drilling into a wall"}}
-- {id: act-0435, spice: 2, intimacy: 1, text: {hu: "Vakrandi", en: "Blind date"}}
-- {id: act-0436, spice: 2, intimacy: 1, text: {hu: "Malacpersely feltörése", en: "Breaking a piggy bank"}}
-- {id: act-0437, spice: 2, intimacy: 1, text: {hu: "Éjszakai műszak", en: "Night shift"}}
-- {id: act-0438, spice: 2, intimacy: 1, text: {hu: "Nyaralás esőben", en: "Vacation in the rain"}}
-- {id: act-0439, spice: 2, intimacy: 1, text: {hu: "Elfelejtett születésnap", en: "Forgotten birthday"}}
-- {id: act-0440, spice: 2, intimacy: 1, text: {hu: "Költözködő doboz", en: "Moving box"}}
-- {id: act-0441, spice: 2, intimacy: 1, text: {hu: "Törölt fájl", en: "Deleted file"}}
-- {id: act-0442, spice: 2, intimacy: 1, text: {hu: "Kétszer lefoglalt szoba", en: "Double-booked room"}}
-- {id: act-0443, spice: 2, intimacy: 1, text: {hu: "Kínos ajándékcsere", en: "Awkward gift exchange"}}
-- {id: act-0444, spice: 2, intimacy: 1, text: {hu: "Lakógyűlés", en: "Residents' meeting"}}
-- {id: act-0445, spice: 2, intimacy: 1, text: {hu: "Sorbanállás a patikában", en: "Waiting in line at the pharmacy"}}
-- {id: act-0446, spice: 2, intimacy: 1, text: {hu: "Számlafelezés", en: "Splitting the bill"}}
-- {id: act-0447, spice: 2, intimacy: 1, text: {hu: "Borravaló számolgatása", en: "Counting the tip"}}
-- {id: act-0448, spice: 2, intimacy: 1, text: {hu: "Éjszakai nassolás a konyhában", en: "Midnight snacking in the kitchen"}}
-- {id: act-0449, spice: 2, intimacy: 1, text: {hu: "Bútorösszeszerelés", en: "Assembling furniture"}}
-- {id: act-0450, spice: 2, intimacy: 1, text: {hu: "Lekésett csatlakozás", en: "Missed connection"}}
-- {id: act-0451, spice: 2, intimacy: 1, text: {hu: "Vizsgadrukk", en: "Exam jitters"}}
-- {id: act-0452, spice: 2, intimacy: 1, text: {hu: "Nehéz bőrönd cipelése", en: "Hauling a heavy suitcase"}}
-- {id: act-0453, spice: 2, intimacy: 1, text: {hu: "Forgalmi dugó", en: "Traffic jam"}}
-- {id: act-0454, spice: 2, intimacy: 1, text: {hu: "Két szívószál, egy pohár", en: "Two straws, one glass"}}
-- {id: act-0455, spice: 2, intimacy: 1, text: {hu: "Értekezleten szunyókálás", en: "Dozing in a meeting"}}
-- {id: act-0456, spice: 2, intimacy: 1, text: {hu: "Nyaralás anyóssal", en: "Vacation with the mother-in-law"}}
-- {id: act-0457, spice: 2, intimacy: 1, text: {hu: "Kikapcsolt áram", en: "Power cut"}}
-- {id: act-0458, spice: 2, intimacy: 1, text: {hu: "Telefonfüggőség", en: "Phone addiction"}}
-- {id: act-0459, spice: 2, intimacy: 1, text: {hu: "Orvosi váróterem", en: "Doctor's waiting room"}}
-- {id: act-0460, spice: 2, intimacy: 1, text: {hu: "Elutasító levél", en: "Rejection letter"}}
-- {id: act-0461, spice: 2, intimacy: 1, text: {hu: "Elveszett lakáskulcs", en: "Lost house key"}}
-- {id: act-0462, spice: 2, intimacy: 1, text: {hu: "Felmondás", en: "Quitting your job"}}
-- {id: act-0463, spice: 3, intimacy: 1, text: {hu: "Feldöntött esküvői torta", en: "Toppled wedding cake"}}
-- {id: act-0464, spice: 3, intimacy: 1, text: {hu: "Nyitva maradt mikrofon", en: "Hot mic"}}
-- {id: act-0465, spice: 3, intimacy: 1, text: {hu: "Félreküldött üzenet", en: "Message sent to the wrong chat"}}
-- {id: act-0466, spice: 3, intimacy: 1, text: {hu: "Játékszer a bőröndben", en: "Sex toy in the suitcase"}}
-- {id: act-0467, spice: 3, intimacy: 1, text: {hu: "Rosszkor hazaérő lakótárs", en: "Roommate home too early"}}
-- {id: act-0468, spice: 3, intimacy: 1, text: {hu: "Térden állva vallomás", en: "Confession on one knee"}}
-- {id: act-0469, spice: 3, intimacy: 1, text: {hu: "Kivetített keresési előzmények", en: "Search history on the projector"}}
-- {id: act-0470, spice: 3, intimacy: 1, text: {hu: "Gyűrű a pezsgőben", en: "Ring in the champagne"}}
-- {id: act-0471, spice: 3, intimacy: 1, text: {hu: "Idegen szobába tévedés", en: "Wandering into the wrong hotel room"}}
-- {id: act-0472, spice: 3, intimacy: 1, text: {hu: "Szégyenséta hajnalban", en: "Walk of shame"}}
-- {id: act-0473, spice: 3, intimacy: 1, text: {hu: "Lábnyomok az ablak alatt", en: "Footprints under the window"}}
-- {id: act-0474, spice: 3, intimacy: 1, text: {hu: "Flörtölés a pultnál", en: "Flirting at the bar"}}
-- {id: act-0475, spice: 3, intimacy: 1, text: {hu: "Lábflört asztal alatt", en: "Footsie under the table"}}
-- {id: act-0476, spice: 3, intimacy: 1, text: {hu: "Felolvasott napló", en: "Diary read aloud"}}
-- {id: act-0477, spice: 3, intimacy: 1, text: {hu: "Rossz címre ért csomag", en: "Package delivered to the wrong door"}}
-- {id: act-0478, spice: 3, intimacy: 1, text: {hu: "Elrontott leánykérés", en: "Botched proposal"}}
-- {id: act-0479, spice: 3, intimacy: 1, text: {hu: "Pohárral fülelés", en: "Listening through a glass"}}
-- {id: act-0480, spice: 3, intimacy: 1, text: {hu: "Rossz név csókolózáskor", en: "Wrong name while kissing"}}
-- {id: act-0481, spice: 3, intimacy: 1, text: {hu: "Megcsalás", en: "Cheating on a partner"}}
-- {id: act-0482, spice: 3, intimacy: 1, text: {hu: "Lesifotós", en: "Paparazzo"}}
-- {id: act-0483, spice: 3, intimacy: 1, text: {hu: "Szerető a szekrényben", en: "Lover in the wardrobe"}}
-- {id: act-0484, spice: 3, intimacy: 1, text: {hu: "Színpadon elszakadó nadrág", en: "Ripped pants on stage"}}
-- {id: act-0485, spice: 3, intimacy: 1, text: {hu: "Szerelmes levél a zsebben", en: "Love letter in a pocket"}}
-- {id: act-0486, spice: 3, intimacy: 1, text: {hu: "Kulcs nélkül a folyosón", en: "Locked out in the hallway"}}
-- {id: act-0487, spice: 3, intimacy: 1, text: {hu: "Váratlanul megjelenő ex", en: "Ex showing up unannounced"}}
-- {id: act-0488, spice: 3, intimacy: 1, text: {hu: "Darts a főnök fotójára", en: "Darts at the boss's photo"}}
-- {id: act-0489, spice: 3, intimacy: 1, text: {hu: "Nyikorgó ágy", en: "Creaky bed"}}
-- {id: act-0490, spice: 3, intimacy: 1, text: {hu: "Rajtakapott csók a kamrában", en: "Caught kissing in the pantry"}}
-- {id: act-0491, spice: 3, intimacy: 1, text: {hu: "Szökött menyasszony", en: "Runaway bride"}}
-- {id: act-0492, spice: 3, intimacy: 1, text: {hu: "Rúzsfolt a galléron", en: "Lipstick on the collar"}}
-- {id: act-0493, spice: 3, intimacy: 1, text: {hu: "Szerenád erkély alatt", en: "Serenade under a balcony"}}
-- {id: act-0494, spice: 3, intimacy: 1, text: {hu: "Síkosító a fürdőszobában", en: "Lube in the bathroom"}}
-- {id: act-0495, spice: 3, intimacy: 1, text: {hu: "Ablakon kimászó szerető", en: "Lover climbing out the window"}}
-- {id: act-0496, spice: 3, intimacy: 1, text: {hu: "Szakítás az asztalnál", en: "Breakup at the dinner table"}}
-- {id: act-0497, spice: 3, intimacy: 1, text: {hu: "Kiszívott nyak", en: "Hickey on the neck"}}
-- {id: act-0498, spice: 3, intimacy: 1, text: {hu: "Csók a liftben", en: "Kiss in the lift"}}
-- {id: act-0499, spice: 3, intimacy: 1, text: {hu: "Bilincs kulcs nélkül", en: "Handcuffs with no key"}}
-- {id: act-0500, spice: 3, intimacy: 1, text: {hu: "Kinyílt hálószobaajtó", en: "Bedroom door swinging open"}}
+- {id: act-0001, spice: 0, intimacy: 0, level: 2, text: {hu: "Sárkányeregetés", en: "Kite flying"}}
+- {id: act-0002, spice: 0, intimacy: 0, level: 2, text: {hu: "Palacsintasütés", en: "Making pancakes"}}
+- {id: act-0003, spice: 0, intimacy: 0, level: 1, text: {hu: "Gólya", en: "Stork"}}
+- {id: act-0004, spice: 0, intimacy: 0, level: 2, text: {hu: "Kincskeresés", en: "Treasure hunt"}}
+- {id: act-0005, spice: 0, intimacy: 0, level: 1, text: {hu: "Hóemberépítés", en: "Building a snowman"}}
+- {id: act-0006, spice: 0, intimacy: 0, level: 1, text: {hu: "Labdazsonglőrködés", en: "Juggling balls"}}
+- {id: act-0007, spice: 0, intimacy: 0, level: 2, text: {hu: "Ajándékcsomagolás", en: "Gift wrapping"}}
+- {id: act-0008, spice: 0, intimacy: 0, level: 2, text: {hu: "Földgömb", en: "Globe"}}
+- {id: act-0009, spice: 0, intimacy: 0, level: 2, text: {hu: "Vonatozás", en: "Train ride"}}
+- {id: act-0010, spice: 0, intimacy: 0, level: 2, text: {hu: "Mézeskalács", en: "Gingerbread"}}
+- {id: act-0011, spice: 0, intimacy: 0, level: 2, text: {hu: "Kavicsgyűjtés", en: "Pebble collecting"}}
+- {id: act-0012, spice: 0, intimacy: 0, level: 2, text: {hu: "Biciklipumpa", en: "Bike pump"}}
+- {id: act-0013, spice: 0, intimacy: 0, level: 2, text: {hu: "Virágültetés", en: "Planting flowers"}}
+- {id: act-0014, spice: 0, intimacy: 0, level: 3, text: {hu: "Színházi függöny", en: "Theater curtain"}}
+- {id: act-0015, spice: 0, intimacy: 0, level: 2, text: {hu: "Számológép", en: "Calculator"}}
+- {id: act-0016, spice: 0, intimacy: 0, level: 3, text: {hu: "Hódgát", en: "Beaver dam"}}
+- {id: act-0017, spice: 0, intimacy: 0, level: 2, text: {hu: "Ugrókötelezés", en: "Jumping rope"}}
+- {id: act-0018, spice: 0, intimacy: 0, level: 1, text: {hu: "Teáskanna", en: "Teapot"}}
+- {id: act-0019, spice: 0, intimacy: 0, level: 2, text: {hu: "Sátorverés", en: "Pitching a tent"}}
+- {id: act-0020, spice: 0, intimacy: 0, level: 2, text: {hu: "Hegymászó", en: "Mountain climber"}}
+- {id: act-0021, spice: 0, intimacy: 0, level: 1, text: {hu: "Születésnapi torta", en: "Birthday cake"}}
+- {id: act-0022, spice: 0, intimacy: 0, level: 2, text: {hu: "Csillagnézés", en: "Stargazing"}}
+- {id: act-0023, spice: 0, intimacy: 0, level: 2, text: {hu: "Ecset", en: "Paintbrush"}}
+- {id: act-0024, spice: 0, intimacy: 0, level: 2, text: {hu: "Kerítésfestés", en: "Painting a fence"}}
+- {id: act-0025, spice: 0, intimacy: 0, level: 1, text: {hu: "Pingvin", en: "Penguin"}}
+- {id: act-0026, spice: 0, intimacy: 0, level: 2, text: {hu: "Társasjáték", en: "Board game"}}
+- {id: act-0027, spice: 0, intimacy: 0, level: 2, text: {hu: "Kukoricafőzés", en: "Boiling corn"}}
+- {id: act-0028, spice: 0, intimacy: 0, level: 1, text: {hu: "Hegedű", en: "Violin"}}
+- {id: act-0029, spice: 0, intimacy: 0, level: 2, text: {hu: "Távolugrás", en: "Long jump"}}
+- {id: act-0030, spice: 0, intimacy: 0, level: 1, text: {hu: "Vitorlás hajó", en: "Sailboat"}}
+- {id: act-0031, spice: 0, intimacy: 0, level: 2, text: {hu: "Tábla törlése", en: "Wiping the board"}}
+- {id: act-0032, spice: 0, intimacy: 0, level: 1, text: {hu: "Napraforgó", en: "Sunflower"}}
+- {id: act-0033, spice: 0, intimacy: 0, level: 2, text: {hu: "Habverő", en: "Whisk"}}
+- {id: act-0034, spice: 0, intimacy: 0, level: 3, text: {hu: "Múzeumlátogatás", en: "Museum visit"}}
+- {id: act-0035, spice: 0, intimacy: 0, level: 1, text: {hu: "Szánkózás", en: "Sledding"}}
+- {id: act-0036, spice: 0, intimacy: 0, level: 1, text: {hu: "Tengeralattjáró", en: "Submarine"}}
+- {id: act-0037, spice: 0, intimacy: 0, level: 2, text: {hu: "Térképolvasás", en: "Reading a map"}}
+- {id: act-0038, spice: 0, intimacy: 0, level: 1, text: {hu: "Teknősbéka", en: "Turtle"}}
+- {id: act-0039, spice: 0, intimacy: 0, level: 1, text: {hu: "Ablakpucolás", en: "Cleaning windows"}}
+- {id: act-0040, spice: 0, intimacy: 0, level: 1, text: {hu: "Tűzijáték", en: "Fireworks"}}
+- {id: act-0041, spice: 0, intimacy: 0, level: 2, text: {hu: "Varrógép", en: "Sewing machine"}}
+- {id: act-0042, spice: 0, intimacy: 0, level: 1, text: {hu: "Kuglizás", en: "Bowling"}}
+- {id: act-0043, spice: 0, intimacy: 0, level: 2, text: {hu: "Gyümölcssaláta", en: "Fruit salad"}}
+- {id: act-0044, spice: 0, intimacy: 0, level: 2, text: {hu: "Karmester", en: "Conductor"}}
+- {id: act-0045, spice: 0, intimacy: 0, level: 1, text: {hu: "Esőkabát", en: "Raincoat"}}
+- {id: act-0046, spice: 0, intimacy: 0, level: 2, text: {hu: "Madárles", en: "Birdwatching"}}
+- {id: act-0047, spice: 0, intimacy: 0, level: 2, text: {hu: "Szendvicskészítés", en: "Making a sandwich"}}
+- {id: act-0048, spice: 0, intimacy: 0, level: 1, text: {hu: "Óriáskerék", en: "Ferris wheel"}}
+- {id: act-0049, spice: 0, intimacy: 0, level: 1, text: {hu: "Horgászat", en: "Fishing"}}
+- {id: act-0050, spice: 0, intimacy: 0, level: 2, text: {hu: "Bumeráng", en: "Boomerang"}}
+- {id: act-0051, spice: 0, intimacy: 0, level: 2, text: {hu: "Könyvtáros", en: "Librarian"}}
+- {id: act-0052, spice: 0, intimacy: 0, level: 2, text: {hu: "Almaszedés", en: "Picking apples"}}
+- {id: act-0053, spice: 0, intimacy: 0, level: 1, text: {hu: "Teniszütő", en: "Tennis racket"}}
+- {id: act-0054, spice: 0, intimacy: 0, level: 1, text: {hu: "Villanykörte", en: "Light bulb"}}
+- {id: act-0055, spice: 0, intimacy: 0, level: 1, text: {hu: "Fagylaltkehely", en: "Ice cream sundae"}}
+- {id: act-0056, spice: 0, intimacy: 0, level: 2, text: {hu: "Békaugrás", en: "Frog jump"}}
+- {id: act-0057, spice: 0, intimacy: 0, level: 3, text: {hu: "Munkavédelmi sisak", en: "Hard hat"}}
+- {id: act-0058, spice: 0, intimacy: 0, level: 1, text: {hu: "Szivárvány", en: "Rainbow"}}
+- {id: act-0059, spice: 0, intimacy: 0, level: 1, text: {hu: "Papírhajó", en: "Paper boat"}}
+- {id: act-0060, spice: 0, intimacy: 0, level: 1, text: {hu: "Zongorázás", en: "Playing the piano"}}
+- {id: act-0061, spice: 0, intimacy: 0, level: 2, text: {hu: "Túrahátizsák", en: "Hiking backpack"}}
+- {id: act-0062, spice: 0, intimacy: 0, level: 2, text: {hu: "Kekszszaggatás", en: "Cutting out cookies"}}
+- {id: act-0063, spice: 0, intimacy: 0, level: 3, text: {hu: "Bálnales", en: "Whale watching"}}
+- {id: act-0064, spice: 0, intimacy: 0, level: 3, text: {hu: "Keringő", en: "Waltz"}}
+- {id: act-0065, spice: 0, intimacy: 0, level: 2, text: {hu: "Focikapu", en: "Soccer goal"}}
+- {id: act-0066, spice: 0, intimacy: 0, level: 1, text: {hu: "Locsolókanna", en: "Watering can"}}
+- {id: act-0067, spice: 0, intimacy: 0, level: 2, text: {hu: "Repülőtér", en: "Airport"}}
+- {id: act-0068, spice: 0, intimacy: 0, level: 1, text: {hu: "Szappanbuborék", en: "Soap bubble"}}
+- {id: act-0069, spice: 0, intimacy: 0, level: 1, text: {hu: "Süni", en: "Hedgehog"}}
+- {id: act-0070, spice: 0, intimacy: 0, level: 2, text: {hu: "Osztálykirándulás", en: "Class trip"}}
+- {id: act-0071, spice: 0, intimacy: 0, level: 2, text: {hu: "Húsvéti tojásfestés", en: "Painting Easter eggs"}}
+- {id: act-0072, spice: 0, intimacy: 0, level: 1, text: {hu: "Bújócska", en: "Hide and seek"}}
+- {id: act-0073, spice: 0, intimacy: 0, level: 2, text: {hu: "Lépcsőház", en: "Staircase"}}
+- {id: act-0074, spice: 0, intimacy: 0, level: 2, text: {hu: "Kenyérpirító", en: "Toaster"}}
+- {id: act-0075, spice: 0, intimacy: 0, level: 2, text: {hu: "Holdraszállás", en: "Moon landing"}}
+- {id: act-0076, spice: 0, intimacy: 0, level: 1, text: {hu: "Hógolyózás", en: "Snowball fight"}}
+- {id: act-0077, spice: 0, intimacy: 0, level: 2, text: {hu: "Bevásárlókosár", en: "Shopping basket"}}
+- {id: act-0078, spice: 0, intimacy: 0, level: 2, text: {hu: "Távcső", en: "Binoculars"}}
+- {id: act-0079, spice: 0, intimacy: 0, level: 1, text: {hu: "Kutyasétáltatás", en: "Walking the dog"}}
+- {id: act-0080, spice: 0, intimacy: 0, level: 2, text: {hu: "Pillangófogás", en: "Butterfly catching"}}
+- {id: act-0081, spice: 0, intimacy: 0, level: 3, text: {hu: "Váltófutás", en: "Relay race"}}
+- {id: act-0082, spice: 0, intimacy: 0, level: 1, text: {hu: "Fakanál", en: "Wooden spoon"}}
+- {id: act-0083, spice: 0, intimacy: 0, level: 2, text: {hu: "Gombfelvarrás", en: "Sewing on a button"}}
+- {id: act-0084, spice: 0, intimacy: 0, level: 2, text: {hu: "Homokvárépítés", en: "Building a sandcastle"}}
+- {id: act-0085, spice: 0, intimacy: 0, level: 2, text: {hu: "Tűzoltóautó", en: "Fire truck"}}
+- {id: act-0086, spice: 0, intimacy: 0, level: 2, text: {hu: "Kórus", en: "Choir"}}
+- {id: act-0087, spice: 0, intimacy: 0, level: 2, text: {hu: "Zöldséghámozás", en: "Peeling vegetables"}}
+- {id: act-0088, spice: 0, intimacy: 0, level: 1, text: {hu: "Pók", en: "Spider"}}
+- {id: act-0089, spice: 0, intimacy: 0, level: 2, text: {hu: "Utcai lámpa", en: "Street lamp"}}
+- {id: act-0090, spice: 0, intimacy: 0, level: 1, text: {hu: "Görkorcsolyázás", en: "Roller skating"}}
+- {id: act-0091, spice: 0, intimacy: 0, level: 3, text: {hu: "Dolgozatírás", en: "Test taking"}}
+- {id: act-0092, spice: 0, intimacy: 0, level: 2, text: {hu: "Madárijesztő", en: "Scarecrow"}}
+- {id: act-0093, spice: 0, intimacy: 0, level: 1, text: {hu: "Takaró", en: "Blanket"}}
+- {id: act-0094, spice: 0, intimacy: 0, level: 2, text: {hu: "Hárfa", en: "Harp"}}
+- {id: act-0095, spice: 0, intimacy: 0, level: 3, text: {hu: "Papírlánc készítése", en: "Making a paper chain"}}
+- {id: act-0096, spice: 0, intimacy: 0, level: 1, text: {hu: "Méhkas", en: "Beehive"}}
+- {id: act-0097, spice: 0, intimacy: 0, level: 2, text: {hu: "Rizsfőzés", en: "Cooking rice"}}
+- {id: act-0098, spice: 0, intimacy: 0, level: 2, text: {hu: "Bábjáték", en: "Puppet show"}}
+- {id: act-0099, spice: 0, intimacy: 0, level: 2, text: {hu: "Sakkjátszma", en: "Chess game"}}
+- {id: act-0100, spice: 0, intimacy: 0, level: 1, text: {hu: "Vízesés", en: "Waterfall"}}
+- {id: act-0101, spice: 0, intimacy: 0, level: 2, text: {hu: "Asztalterítés", en: "Setting the table"}}
+- {id: act-0102, spice: 0, intimacy: 0, level: 2, text: {hu: "Síugrás", en: "Ski jumping"}}
+- {id: act-0103, spice: 0, intimacy: 0, level: 2, text: {hu: "Ceruzahegyezés", en: "Sharpening a pencil"}}
+- {id: act-0104, spice: 0, intimacy: 0, level: 2, text: {hu: "Vízi malom", en: "Water mill"}}
+- {id: act-0105, spice: 0, intimacy: 0, level: 2, text: {hu: "Csillagszóró", en: "Sparkler"}}
+- {id: act-0106, spice: 0, intimacy: 0, level: 2, text: {hu: "Kaméleon", en: "Chameleon"}}
+- {id: act-0107, spice: 0, intimacy: 0, level: 2, text: {hu: "Képeslaprajzolás", en: "Drawing a postcard"}}
+- {id: act-0108, spice: 0, intimacy: 0, level: 2, text: {hu: "Barlangkutatás", en: "Exploring a cave"}}
+- {id: act-0109, spice: 0, intimacy: 0, level: 2, text: {hu: "Labirintus", en: "Maze"}}
+- {id: act-0110, spice: 0, intimacy: 0, level: 2, text: {hu: "Lekvárkeverés", en: "Stirring jam"}}
+- {id: act-0111, spice: 0, intimacy: 0, level: 1, text: {hu: "Hőlégballon", en: "Hot air balloon"}}
+- {id: act-0112, spice: 0, intimacy: 0, level: 3, text: {hu: "Kézilabdázás", en: "Playing handball"}}
+- {id: act-0113, spice: 0, intimacy: 0, level: 2, text: {hu: "Levélgereblyézés", en: "Raking leaves"}}
+- {id: act-0114, spice: 0, intimacy: 0, level: 1, text: {hu: "Trombitálás", en: "Playing the trumpet"}}
+- {id: act-0115, spice: 0, intimacy: 0, level: 1, text: {hu: "Róka", en: "Fox"}}
+- {id: act-0116, spice: 0, intimacy: 0, level: 2, text: {hu: "Torta szeletelése", en: "Slicing a cake"}}
+- {id: act-0117, spice: 0, intimacy: 0, level: 3, text: {hu: "Iskolacsengő", en: "School bell"}}
+- {id: act-0118, spice: 0, intimacy: 0, level: 2, text: {hu: "Kenuzás", en: "Canoeing"}}
+- {id: act-0119, spice: 0, intimacy: 0, level: 1, text: {hu: "Porszívózás", en: "Vacuuming"}}
+- {id: act-0120, spice: 0, intimacy: 0, level: 2, text: {hu: "Esőfelhő", en: "Rain cloud"}}
+- {id: act-0121, spice: 0, intimacy: 0, level: 3, text: {hu: "Jelmezes felvonulás", en: "Costume parade"}}
+- {id: act-0122, spice: 0, intimacy: 0, level: 1, text: {hu: "Bohóc", en: "Clown"}}
+- {id: act-0123, spice: 0, intimacy: 0, level: 1, text: {hu: "Szőlőfürt", en: "Bunch of grapes"}}
+- {id: act-0124, spice: 0, intimacy: 0, level: 2, text: {hu: "Állatkert", en: "Zoo"}}
+- {id: act-0125, spice: 0, intimacy: 0, level: 2, text: {hu: "Fazekaskorong", en: "Potter's wheel"}}
+- {id: act-0126, spice: 0, intimacy: 0, level: 2, text: {hu: "Trambulinozás", en: "Trampolining"}}
+- {id: act-0127, spice: 0, intimacy: 0, level: 3, text: {hu: "Vászontáska", en: "Tote bag"}}
+- {id: act-0128, spice: 0, intimacy: 0, level: 2, text: {hu: "Fenyőtoboz", en: "Pine cone"}}
+- {id: act-0129, spice: 0, intimacy: 0, level: 3, text: {hu: "Rajztábla", en: "Drawing board"}}
+- {id: act-0130, spice: 0, intimacy: 0, level: 3, text: {hu: "Villamosvezető", en: "Tram driver"}}
+- {id: act-0131, spice: 0, intimacy: 0, level: 1, text: {hu: "Körhinta", en: "Carousel"}}
+- {id: act-0132, spice: 0, intimacy: 0, level: 1, text: {hu: "Frisbeedobás", en: "Throwing a frisbee"}}
+- {id: act-0133, spice: 0, intimacy: 0, level: 3, text: {hu: "Borsófejtés", en: "Shelling peas"}}
+- {id: act-0134, spice: 0, intimacy: 0, level: 2, text: {hu: "Strandröplabda", en: "Beach volleyball"}}
+- {id: act-0135, spice: 0, intimacy: 0, level: 1, text: {hu: "Gepárd", en: "Cheetah"}}
+- {id: act-0136, spice: 0, intimacy: 0, level: 3, text: {hu: "Naptár lapozása", en: "Flipping a calendar"}}
+- {id: act-0137, spice: 0, intimacy: 0, level: 1, text: {hu: "Tengeri csillag", en: "Starfish"}}
+- {id: act-0138, spice: 0, intimacy: 0, level: 2, text: {hu: "Csörgődob", en: "Tambourine"}}
+- {id: act-0139, spice: 0, intimacy: 0, level: 3, text: {hu: "Filmvetítő", en: "Film projector"}}
+- {id: act-0140, spice: 0, intimacy: 0, level: 3, text: {hu: "Palántaöntözés", en: "Watering seedlings"}}
+- {id: act-0141, spice: 0, intimacy: 0, level: 2, text: {hu: "Lámpaernyő", en: "Lampshade"}}
+- {id: act-0142, spice: 0, intimacy: 0, level: 3, text: {hu: "Babzsákdobálás", en: "Beanbag toss"}}
+- {id: act-0143, spice: 0, intimacy: 0, level: 2, text: {hu: "Kolibri", en: "Hummingbird"}}
+- {id: act-0144, spice: 0, intimacy: 0, level: 2, text: {hu: "Dugóhúzó", en: "Corkscrew"}}
+- {id: act-0145, spice: 0, intimacy: 0, level: 2, text: {hu: "Gesztenyegyűjtés", en: "Collecting chestnuts"}}
+- {id: act-0146, spice: 0, intimacy: 0, level: 3, text: {hu: "Kalácsfonás", en: "Braiding bread"}}
+- {id: act-0147, spice: 0, intimacy: 0, level: 2, text: {hu: "Gombázás", en: "Mushroom picking"}}
+- {id: act-0148, spice: 0, intimacy: 0, level: 1, text: {hu: "Dobolás", en: "Drumming"}}
+- {id: act-0149, spice: 0, intimacy: 0, level: 1, text: {hu: "Lufifújás", en: "Blowing up balloons"}}
+- {id: act-0150, spice: 0, intimacy: 0, level: 2, text: {hu: "Vakond", en: "Mole"}}
+- {id: act-0151, spice: 0, intimacy: 0, level: 2, text: {hu: "Sütőtökfaragás", en: "Carving a pumpkin"}}
+- {id: act-0152, spice: 0, intimacy: 0, level: 2, text: {hu: "Postás", en: "Mail carrier"}}
+- {id: act-0153, spice: 0, intimacy: 0, level: 1, text: {hu: "Zsiráf", en: "Giraffe"}}
+- {id: act-0154, spice: 0, intimacy: 0, level: 2, text: {hu: "Szörfdeszka", en: "Surfboard"}}
+- {id: act-0155, spice: 0, intimacy: 0, level: 1, text: {hu: "Katicabogár", en: "Ladybug"}}
+- {id: act-0156, spice: 0, intimacy: 0, level: 2, text: {hu: "Gofrisütő", en: "Waffle iron"}}
+- {id: act-0157, spice: 0, intimacy: 0, level: 3, text: {hu: "Falevélpréselés", en: "Pressing leaves"}}
+- {id: act-0158, spice: 0, intimacy: 0, level: 2, text: {hu: "Répareszelés", en: "Grating carrots"}}
+- {id: act-0159, spice: 0, intimacy: 0, level: 2, text: {hu: "Táncpróba", en: "Dance rehearsal"}}
+- {id: act-0160, spice: 0, intimacy: 0, level: 2, text: {hu: "Mérőszalag", en: "Tape measure"}}
+- {id: act-0161, spice: 0, intimacy: 0, level: 2, text: {hu: "Uszodasapka", en: "Swim cap"}}
+- {id: act-0162, spice: 0, intimacy: 0, level: 2, text: {hu: "Rakétaindítás", en: "Rocket launch"}}
+- {id: act-0163, spice: 0, intimacy: 0, level: 1, text: {hu: "Csiga", en: "Snail"}}
+- {id: act-0164, spice: 0, intimacy: 0, level: 2, text: {hu: "Színes kréta", en: "Colored chalk"}}
+- {id: act-0165, spice: 0, intimacy: 0, level: 2, text: {hu: "Szélforgó", en: "Pinwheel"}}
+- {id: act-0166, spice: 0, intimacy: 0, level: 2, text: {hu: "Pék", en: "Baker"}}
+- {id: act-0167, spice: 0, intimacy: 0, level: 2, text: {hu: "Kagylógyűjtés", en: "Shell collecting"}}
+- {id: act-0168, spice: 0, intimacy: 0, level: 3, text: {hu: "Céllövölde", en: "Shooting gallery"}}
+- {id: act-0169, spice: 0, intimacy: 0, level: 1, text: {hu: "Fűnyírás", en: "Mowing the lawn"}}
+- {id: act-0170, spice: 0, intimacy: 0, level: 3, text: {hu: "Rajzfilm", en: "Cartoon"}}
+- {id: act-0171, spice: 0, intimacy: 0, level: 3, text: {hu: "Ugróiskola", en: "Hopscotch"}}
+- {id: act-0172, spice: 0, intimacy: 0, level: 2, text: {hu: "Zsonglőr", en: "Juggler"}}
+- {id: act-0173, spice: 0, intimacy: 0, level: 2, text: {hu: "Pitypang", en: "Dandelion"}}
+- {id: act-0174, spice: 0, intimacy: 0, level: 2, text: {hu: "Ágyneműhúzás", en: "Changing bedsheets"}}
+- {id: act-0175, spice: 0, intimacy: 0, level: 1, text: {hu: "Macska", en: "Cat"}}
+- {id: act-0176, spice: 0, intimacy: 0, level: 2, text: {hu: "Túrabakancs", en: "Hiking boots"}}
+- {id: act-0177, spice: 0, intimacy: 0, level: 2, text: {hu: "Zoknipárosítás", en: "Matching socks"}}
+- {id: act-0178, spice: 0, intimacy: 0, level: 2, text: {hu: "Csúszda", en: "Slide"}}
+- {id: act-0179, spice: 0, intimacy: 0, level: 1, text: {hu: "Zseblámpa", en: "Flashlight"}}
+- {id: act-0180, spice: 0, intimacy: 0, level: 2, text: {hu: "Tésztaszűrő", en: "Colander"}}
+- {id: act-0181, spice: 0, intimacy: 0, level: 1, text: {hu: "Hóesés", en: "Snowfall"}}
+- {id: act-0182, spice: 0, intimacy: 0, level: 2, text: {hu: "Képes kirakó", en: "Jigsaw puzzle"}}
+- {id: act-0183, spice: 0, intimacy: 0, level: 2, text: {hu: "Vitorlázás", en: "Sailing"}}
+- {id: act-0184, spice: 0, intimacy: 0, level: 2, text: {hu: "Harmonika", en: "Accordion"}}
+- {id: act-0185, spice: 0, intimacy: 0, level: 3, text: {hu: "Szappankészítés", en: "Making soap"}}
+- {id: act-0186, spice: 0, intimacy: 0, level: 1, text: {hu: "Kenguru", en: "Kangaroo"}}
+- {id: act-0187, spice: 0, intimacy: 0, level: 3, text: {hu: "Függőhíd", en: "Suspension bridge"}}
+- {id: act-0188, spice: 0, intimacy: 0, level: 1, text: {hu: "Ejtőernyő", en: "Parachute"}}
+- {id: act-0189, spice: 0, intimacy: 0, level: 3, text: {hu: "Porolás", en: "Beating a rug"}}
+- {id: act-0190, spice: 0, intimacy: 0, level: 1, text: {hu: "Hullámvasút", en: "Roller coaster"}}
+- {id: act-0191, spice: 0, intimacy: 0, level: 2, text: {hu: "Szilvalekvár", en: "Plum jam"}}
+- {id: act-0192, spice: 0, intimacy: 0, level: 1, text: {hu: "Vulkán", en: "Volcano"}}
+- {id: act-0193, spice: 0, intimacy: 0, level: 3, text: {hu: "Csokor kötése", en: "Tying a bouquet"}}
+- {id: act-0194, spice: 0, intimacy: 0, level: 2, text: {hu: "Napozás", en: "Sunbathing"}}
+- {id: act-0195, spice: 0, intimacy: 0, level: 2, text: {hu: "Vonalzó", en: "Ruler"}}
+- {id: act-0196, spice: 0, intimacy: 0, level: 3, text: {hu: "Fagylaltárus", en: "Ice cream vendor"}}
+- {id: act-0197, spice: 0, intimacy: 0, level: 3, text: {hu: "Detektív", en: "Detective"}}
+- {id: act-0198, spice: 0, intimacy: 0, level: 2, text: {hu: "Cirkuszi sátor", en: "Circus tent"}}
+- {id: act-0199, spice: 0, intimacy: 0, level: 2, text: {hu: "Ruhahajtogatás", en: "Folding clothes"}}
+- {id: act-0200, spice: 0, intimacy: 0, level: 2, text: {hu: "Hintaágy", en: "Porch swing"}}
+- {id: act-0201, spice: 0, intimacy: 0, level: 2, text: {hu: "Szélmalom", en: "Windmill"}}
+- {id: act-0202, spice: 0, intimacy: 0, level: 3, text: {hu: "Jelmezkészítés", en: "Making a costume"}}
+- {id: act-0203, spice: 0, intimacy: 0, level: 1, text: {hu: "Delfin", en: "Dolphin"}}
+- {id: act-0204, spice: 0, intimacy: 0, level: 2, text: {hu: "Fuvola", en: "Flute"}}
+- {id: act-0205, spice: 0, intimacy: 0, level: 2, text: {hu: "Hegyi túra", en: "Mountain hike"}}
+- {id: act-0206, spice: 0, intimacy: 0, level: 1, text: {hu: "Postaláda", en: "Mailbox"}}
+- {id: act-0207, spice: 0, intimacy: 0, level: 2, text: {hu: "Tollaslabda", en: "Badminton"}}
+- {id: act-0208, spice: 0, intimacy: 0, level: 1, text: {hu: "Pattogatott kukorica", en: "Popcorn"}}
+- {id: act-0209, spice: 0, intimacy: 0, level: 2, text: {hu: "Akvárium", en: "Aquarium"}}
+- {id: act-0210, spice: 0, intimacy: 0, level: 3, text: {hu: "Szalvétahajtogatás", en: "Folding napkins"}}
+- {id: act-0211, spice: 0, intimacy: 0, level: 2, text: {hu: "Festőállvány", en: "Easel"}}
+- {id: act-0212, spice: 0, intimacy: 0, level: 3, text: {hu: "Napóra", en: "Sundial"}}
+- {id: act-0213, spice: 0, intimacy: 0, level: 3, text: {hu: "Szalagátvágás", en: "Ribbon cutting"}}
+- {id: act-0214, spice: 0, intimacy: 0, level: 1, text: {hu: "Jégcsap", en: "Icicle"}}
+- {id: act-0215, spice: 0, intimacy: 0, level: 3, text: {hu: "Zárjavítás", en: "Fixing a lock"}}
+- {id: act-0216, spice: 0, intimacy: 0, level: 1, text: {hu: "Víziló", en: "Hippo"}}
+- {id: act-0217, spice: 0, intimacy: 0, level: 3, text: {hu: "Léggömbárus", en: "Balloon seller"}}
+- {id: act-0218, spice: 0, intimacy: 0, level: 2, text: {hu: "Süteménydíszítés", en: "Decorating cookies"}}
+- {id: act-0219, spice: 0, intimacy: 0, level: 1, text: {hu: "Bukfenc", en: "Somersault"}}
+- {id: act-0220, spice: 0, intimacy: 0, level: 1, text: {hu: "Mókus", en: "Squirrel"}}
+- {id: act-0221, spice: 0, intimacy: 0, level: 2, text: {hu: "Kolbászsütés", en: "Roasting sausages"}}
+- {id: act-0222, spice: 0, intimacy: 0, level: 2, text: {hu: "Vasalódeszka", en: "Ironing board"}}
+- {id: act-0223, spice: 0, intimacy: 0, level: 3, text: {hu: "Báli álarc", en: "Masquerade mask"}}
+- {id: act-0224, spice: 0, intimacy: 0, level: 3, text: {hu: "Fiókrendezés", en: "Organizing a drawer"}}
+- {id: act-0225, spice: 0, intimacy: 0, level: 3, text: {hu: "Gejzír", en: "Geyser"}}
+- {id: act-0226, spice: 0, intimacy: 0, level: 2, text: {hu: "Tánccipő", en: "Dance shoes"}}
+- {id: act-0227, spice: 0, intimacy: 0, level: 3, text: {hu: "Kerti törpe", en: "Garden gnome"}}
+- {id: act-0228, spice: 0, intimacy: 0, level: 2, text: {hu: "Kastélytorony", en: "Castle tower"}}
+- {id: act-0229, spice: 0, intimacy: 0, level: 1, text: {hu: "Fényképezőgép", en: "Camera"}}
+- {id: act-0230, spice: 0, intimacy: 0, level: 2, text: {hu: "Tésztanyújtás", en: "Rolling out dough"}}
+- {id: act-0231, spice: 0, intimacy: 0, level: 3, text: {hu: "Kapusvédés", en: "Goalkeeper save"}}
+- {id: act-0232, spice: 0, intimacy: 0, level: 3, text: {hu: "Túratérkép", en: "Hiking map"}}
+- {id: act-0233, spice: 0, intimacy: 0, level: 2, text: {hu: "Kakaókeverés", en: "Stirring cocoa"}}
+- {id: act-0234, spice: 0, intimacy: 0, level: 2, text: {hu: "Mesekönyv", en: "Storybook"}}
+- {id: act-0235, spice: 0, intimacy: 0, level: 2, text: {hu: "Homokóra", en: "Hourglass"}}
+- {id: act-0236, spice: 0, intimacy: 0, level: 2, text: {hu: "Dinnyeszeletelés", en: "Slicing a melon"}}
+- {id: act-0237, spice: 0, intimacy: 0, level: 2, text: {hu: "Paradicsomszedés", en: "Picking tomatoes"}}
+- {id: act-0238, spice: 0, intimacy: 0, level: 1, text: {hu: "Rénszarvas", en: "Reindeer"}}
+- {id: act-0239, spice: 0, intimacy: 0, level: 1, text: {hu: "Béka", en: "Frog"}}
+- {id: act-0240, spice: 0, intimacy: 0, level: 3, text: {hu: "Órajavítás", en: "Repairing a watch"}}
+- {id: act-0241, spice: 0, intimacy: 0, level: 3, text: {hu: "Csillagász", en: "Astronomer"}}
+- {id: act-0242, spice: 0, intimacy: 0, level: 2, text: {hu: "Biciklijavítás", en: "Bike repair"}}
+- {id: act-0243, spice: 0, intimacy: 0, level: 3, text: {hu: "Farsangi fánk", en: "Carnival doughnut"}}
+- {id: act-0244, spice: 0, intimacy: 0, level: 1, text: {hu: "Kaktusz", en: "Cactus"}}
+- {id: act-0245, spice: 0, intimacy: 0, level: 1, text: {hu: "Hullahoppkarika", en: "Hula hoop"}}
+- {id: act-0246, spice: 0, intimacy: 0, level: 3, text: {hu: "Lavina", en: "Avalanche"}}
+- {id: act-0247, spice: 0, intimacy: 0, level: 3, text: {hu: "Álarcosbál", en: "Masquerade ball"}}
+- {id: act-0248, spice: 0, intimacy: 0, level: 2, text: {hu: "Vízfesték", en: "Watercolors"}}
+- {id: act-0249, spice: 0, intimacy: 0, level: 2, text: {hu: "Összecsukható szék", en: "Folding chair"}}
+- {id: act-0250, spice: 0, intimacy: 0, level: 2, text: {hu: "Kártyakeverés", en: "Shuffling cards"}}
+- {id: act-0251, spice: 1, intimacy: 1, level: 2, text: {hu: "Rágógumibuborék", en: "Blowing a gum bubble"}}
+- {id: act-0252, spice: 1, intimacy: 1, level: 1, text: {hu: "Karaoke", en: "Karaoke"}}
+- {id: act-0253, spice: 1, intimacy: 1, level: 2, text: {hu: "Kifordított pulóver", en: "Inside-out sweater"}}
+- {id: act-0254, spice: 1, intimacy: 1, level: 2, text: {hu: "Táncparketten botladozás", en: "Stumbling on the dance floor"}}
+- {id: act-0255, spice: 1, intimacy: 1, level: 3, text: {hu: "Túlsózott leves", en: "Oversalted soup"}}
+- {id: act-0256, spice: 1, intimacy: 1, level: 2, text: {hu: "Rossz ajtón belépés", en: "Walking through the wrong door"}}
+- {id: act-0257, spice: 1, intimacy: 1, level: 1, text: {hu: "Borotválkozás", en: "Shaving"}}
+- {id: act-0258, spice: 1, intimacy: 1, level: 2, text: {hu: "Léggitározás", en: "Playing air guitar"}}
+- {id: act-0259, spice: 1, intimacy: 1, level: 2, text: {hu: "Szűk cipő", en: "Tight shoes"}}
+- {id: act-0260, spice: 1, intimacy: 1, level: 2, text: {hu: "Tapsvihar", en: "Round of applause"}}
+- {id: act-0261, spice: 1, intimacy: 1, level: 2, text: {hu: "Égett pirítós", en: "Burnt toast"}}
+- {id: act-0262, spice: 1, intimacy: 1, level: 3, text: {hu: "Kócos ébredés", en: "Messy wake-up"}}
+- {id: act-0263, spice: 1, intimacy: 1, level: 2, text: {hu: "Sminkelés", en: "Putting on make-up"}}
+- {id: act-0264, spice: 1, intimacy: 1, level: 3, text: {hu: "Félresikerült frizura", en: "Bad haircut"}}
+- {id: act-0265, spice: 1, intimacy: 1, level: 2, text: {hu: "Hajszárítás", en: "Hair drying"}}
+- {id: act-0266, spice: 1, intimacy: 1, level: 1, text: {hu: "Fogmosás", en: "Brushing teeth"}}
+- {id: act-0267, spice: 1, intimacy: 1, level: 2, text: {hu: "Túl nagy falat", en: "Huge mouthful"}}
+- {id: act-0268, spice: 1, intimacy: 1, level: 2, text: {hu: "Cipőpucolás", en: "Polishing shoes"}}
+- {id: act-0269, spice: 1, intimacy: 1, level: 2, text: {hu: "Túlcsorduló bőrönd", en: "Overflowing suitcase"}}
+- {id: act-0270, spice: 1, intimacy: 1, level: 2, text: {hu: "Hajfonás", en: "Braiding hair"}}
+- {id: act-0271, spice: 1, intimacy: 1, level: 3, text: {hu: "Horgonyvetés", en: "Dropping anchor"}}
+- {id: act-0272, spice: 1, intimacy: 1, level: 1, text: {hu: "Gépelés", en: "Typing"}}
+- {id: act-0273, spice: 1, intimacy: 1, level: 2, text: {hu: "Pezsgőbontás", en: "Popping open champagne"}}
+- {id: act-0274, spice: 1, intimacy: 1, level: 2, text: {hu: "Csiklandozás", en: "Tickling"}}
+- {id: act-0275, spice: 1, intimacy: 1, level: 1, text: {hu: "Kézenállás", en: "Handstand"}}
+- {id: act-0276, spice: 1, intimacy: 1, level: 2, text: {hu: "Hangos horkolás", en: "Loud snoring"}}
+- {id: act-0277, spice: 1, intimacy: 1, level: 3, text: {hu: "Fordítva tartott térkép", en: "Map held upside down"}}
+- {id: act-0278, spice: 1, intimacy: 1, level: 1, text: {hu: "Libikóka", en: "Seesaw"}}
+- {id: act-0279, spice: 1, intimacy: 1, level: 2, text: {hu: "Kalapemelés", en: "Tipping your hat"}}
+- {id: act-0280, spice: 1, intimacy: 1, level: 2, text: {hu: "Nyúl a kalapból", en: "Rabbit out of a hat"}}
+- {id: act-0281, spice: 1, intimacy: 1, level: 3, text: {hu: "Táncpartner lábára lépés", en: "Stepping on a dance partner's foot"}}
+- {id: act-0282, spice: 1, intimacy: 1, level: 2, text: {hu: "Szkanderozás", en: "Arm wrestling"}}
+- {id: act-0283, spice: 1, intimacy: 1, level: 3, text: {hu: "Lepattant gomb", en: "Popped button"}}
+- {id: act-0284, spice: 1, intimacy: 1, level: 2, text: {hu: "Megafonba kiabálás", en: "Shouting into a megaphone"}}
+- {id: act-0285, spice: 1, intimacy: 1, level: 1, text: {hu: "Hajkefélés", en: "Brushing hair"}}
+- {id: act-0286, spice: 1, intimacy: 1, level: 2, text: {hu: "Tükörtojás-sütés", en: "Frying an egg"}}
+- {id: act-0287, spice: 1, intimacy: 1, level: 2, text: {hu: "Ferde nyakkendő", en: "Crooked tie"}}
+- {id: act-0288, spice: 1, intimacy: 1, level: 2, text: {hu: "Terítőhúzás", en: "Tablecloth trick"}}
+- {id: act-0289, spice: 1, intimacy: 1, level: 2, text: {hu: "Integetés a vonatról", en: "Waving from a train"}}
+- {id: act-0290, spice: 1, intimacy: 1, level: 3, text: {hu: "Jódlizás", en: "Yodelling"}}
+- {id: act-0291, spice: 1, intimacy: 1, level: 1, text: {hu: "Pacsi", en: "High five"}}
+- {id: act-0292, spice: 1, intimacy: 1, level: 1, text: {hu: "Ásítás", en: "Yawning"}}
+- {id: act-0293, spice: 1, intimacy: 1, level: 3, text: {hu: "Meglepetésdoboz", en: "Jack-in-the-box"}}
+- {id: act-0294, spice: 1, intimacy: 1, level: 2, text: {hu: "Csomagolópapírba gabalyodás", en: "Tangled in wrapping paper"}}
+- {id: act-0295, spice: 1, intimacy: 1, level: 3, text: {hu: "Túlcsípős vacsora", en: "Too-spicy dinner"}}
+- {id: act-0296, spice: 1, intimacy: 1, level: 2, text: {hu: "Banánhéjon elcsúszás", en: "Slipping on a banana peel"}}
+- {id: act-0297, spice: 1, intimacy: 1, level: 3, text: {hu: "Fecsegő fodrász", en: "Chatty hairdresser"}}
+- {id: act-0298, spice: 1, intimacy: 1, level: 2, text: {hu: "Órára nézés", en: "Checking the watch"}}
+- {id: act-0299, spice: 1, intimacy: 1, level: 2, text: {hu: "Elszabadult lufi", en: "Runaway balloon"}}
+- {id: act-0300, spice: 1, intimacy: 1, level: 1, text: {hu: "Jógázás", en: "Doing yoga"}}
+- {id: act-0301, spice: 1, intimacy: 1, level: 1, text: {hu: "Súlyemelés", en: "Weightlifting"}}
+- {id: act-0302, spice: 1, intimacy: 1, level: 2, text: {hu: "Pinyátaütés", en: "Hitting a piñata"}}
+- {id: act-0303, spice: 1, intimacy: 1, level: 2, text: {hu: "Bőröndhúzás", en: "Dragging a suitcase"}}
+- {id: act-0304, spice: 1, intimacy: 1, level: 1, text: {hu: "Szelfizés", en: "Taking a selfie"}}
+- {id: act-0305, spice: 1, intimacy: 1, level: 3, text: {hu: "Kígyótánc", en: "Conga line"}}
+- {id: act-0306, spice: 1, intimacy: 1, level: 2, text: {hu: "Kötélhúzás", en: "Tug of war"}}
+- {id: act-0307, spice: 1, intimacy: 1, level: 1, text: {hu: "Gyertyafújás", en: "Blowing out candles"}}
+- {id: act-0308, spice: 1, intimacy: 1, level: 3, text: {hu: "Pantomim", en: "Pantomime"}}
+- {id: act-0309, spice: 1, intimacy: 1, level: 1, text: {hu: "Hajmosás", en: "Washing your hair"}}
+- {id: act-0310, spice: 1, intimacy: 1, level: 2, text: {hu: "Tornacipő", en: "Sneaker"}}
+- {id: act-0311, spice: 1, intimacy: 1, level: 2, text: {hu: "Felfordult piknikkosár", en: "Tipped-over picnic basket"}}
+- {id: act-0312, spice: 1, intimacy: 1, level: 3, text: {hu: "Szétesett szendvics", en: "Falling-apart sandwich"}}
+- {id: act-0313, spice: 1, intimacy: 1, level: 2, text: {hu: "Szurkolás", en: "Cheering for a team"}}
+- {id: act-0314, spice: 1, intimacy: 1, level: 2, text: {hu: "Tangó", en: "Tango"}}
+- {id: act-0315, spice: 1, intimacy: 1, level: 3, text: {hu: "Útbaigazítás", en: "Giving directions"}}
+- {id: act-0316, spice: 1, intimacy: 1, level: 3, text: {hu: "Alvajárás", en: "Sleepwalking"}}
+- {id: act-0317, spice: 1, intimacy: 1, level: 2, text: {hu: "Kifutó tej", en: "Boiling-over milk"}}
+- {id: act-0318, spice: 1, intimacy: 1, level: 2, text: {hu: "Összegabalyodott fülhallgató", en: "Tangled earphones"}}
+- {id: act-0319, spice: 1, intimacy: 1, level: 2, text: {hu: "Csücsörítős szelfi", en: "Duck-face selfie"}}
+- {id: act-0320, spice: 1, intimacy: 1, level: 2, text: {hu: "Csuklás", en: "Hiccups"}}
+- {id: act-0321, spice: 1, intimacy: 1, level: 1, text: {hu: "Fekvőtámasz", en: "Push-ups"}}
+- {id: act-0322, spice: 1, intimacy: 1, level: 3, text: {hu: "Csomaghordás", en: "Carrying parcels"}}
+- {id: act-0323, spice: 1, intimacy: 1, level: 3, text: {hu: "Összezsugorodott pulóver", en: "Shrunken sweater"}}
+- {id: act-0324, spice: 1, intimacy: 1, level: 3, text: {hu: "Kerítésen átleső szomszéd", en: "Neighbour peeking over the fence"}}
+- {id: act-0325, spice: 1, intimacy: 1, level: 2, text: {hu: "Tojásegyensúlyozás", en: "Balancing an egg"}}
+- {id: act-0326, spice: 1, intimacy: 1, level: 2, text: {hu: "Billegő szék", en: "Wobbly chair"}}
+- {id: act-0327, spice: 1, intimacy: 1, level: 2, text: {hu: "Hasra esés", en: "Falling flat on your face"}}
+- {id: act-0328, spice: 1, intimacy: 1, level: 2, text: {hu: "Tetoválás", en: "Getting a tattoo"}}
+- {id: act-0329, spice: 1, intimacy: 1, level: 2, text: {hu: "Kifordult esernyő", en: "Inside-out umbrella"}}
+- {id: act-0330, spice: 1, intimacy: 1, level: 3, text: {hu: "Partikürt", en: "Party horn"}}
+- {id: act-0331, spice: 1, intimacy: 1, level: 3, text: {hu: "Kapaszkodás a buszon", en: "Holding on in a bus"}}
+- {id: act-0332, spice: 1, intimacy: 1, level: 2, text: {hu: "Csokordobás", en: "Tossing the bouquet"}}
+- {id: act-0333, spice: 1, intimacy: 1, level: 2, text: {hu: "Szúnyogcsípés", en: "Mosquito bite"}}
+- {id: act-0334, spice: 1, intimacy: 1, level: 3, text: {hu: "Bókolás a tükörnek", en: "Complimenting the mirror"}}
+- {id: act-0335, spice: 1, intimacy: 1, level: 2, text: {hu: "Cintányér", en: "Cymbals"}}
+- {id: act-0336, spice: 1, intimacy: 1, level: 2, text: {hu: "Légycsapás", en: "Swatting a fly"}}
+- {id: act-0337, spice: 1, intimacy: 1, level: 1, text: {hu: "Esernyőnyitás", en: "Opening an umbrella"}}
+- {id: act-0338, spice: 1, intimacy: 1, level: 2, text: {hu: "Hagymaaprítás", en: "Chopping onions"}}
+- {id: act-0339, spice: 1, intimacy: 1, level: 2, text: {hu: "Pizzatészta-dobálás", en: "Tossing pizza dough"}}
+- {id: act-0340, spice: 1, intimacy: 1, level: 2, text: {hu: "Dobókocka", en: "Rolling dice"}}
+- {id: act-0341, spice: 1, intimacy: 1, level: 3, text: {hu: "Félrecsúszott szemüveg", en: "Crooked glasses"}}
+- {id: act-0342, spice: 1, intimacy: 1, level: 2, text: {hu: "Masszírozás", en: "Giving a massage"}}
+- {id: act-0343, spice: 1, intimacy: 1, level: 2, text: {hu: "Lufidurranás", en: "Popping a balloon"}}
+- {id: act-0344, spice: 1, intimacy: 1, level: 2, text: {hu: "Spagettiszürcsölés", en: "Slurping spaghetti"}}
+- {id: act-0345, spice: 1, intimacy: 1, level: 2, text: {hu: "Stoppolás", en: "Hitchhiking"}}
+- {id: act-0346, spice: 1, intimacy: 1, level: 2, text: {hu: "Elakadt cipzár", en: "Stuck zipper"}}
+- {id: act-0347, spice: 1, intimacy: 1, level: 3, text: {hu: "Beragadt fiók", en: "Stuck drawer"}}
+- {id: act-0348, spice: 1, intimacy: 1, level: 1, text: {hu: "Pocsolyába ugrás", en: "Jumping into a puddle"}}
+- {id: act-0349, spice: 1, intimacy: 1, level: 2, text: {hu: "Hógolyó a nyakban", en: "Snowball down the neck"}}
+- {id: act-0350, spice: 1, intimacy: 1, level: 3, text: {hu: "Mikrofonpróba", en: "Mic check"}}
+- {id: act-0351, spice: 1, intimacy: 1, level: 2, text: {hu: "Nevetőgörcs", en: "Fit of laughter"}}
+- {id: act-0352, spice: 1, intimacy: 1, level: 2, text: {hu: "Tűzgyújtás", en: "Starting a campfire"}}
+- {id: act-0353, spice: 1, intimacy: 1, level: 3, text: {hu: "Elgurult narancsok", en: "Rolling oranges"}}
+- {id: act-0354, spice: 1, intimacy: 1, level: 2, text: {hu: "Hajba ragadt falevél", en: "Leaf stuck in hair"}}
+- {id: act-0355, spice: 1, intimacy: 1, level: 3, text: {hu: "Csomóba kötött cipőfűző", en: "Knotted shoelace"}}
+- {id: act-0356, spice: 1, intimacy: 1, level: 2, text: {hu: "Összedőlt kártyavár", en: "Collapsed house of cards"}}
+- {id: act-0357, spice: 1, intimacy: 1, level: 3, text: {hu: "Fordítva feltett kalap", en: "Hat on backwards"}}
+- {id: act-0358, spice: 1, intimacy: 1, level: 2, text: {hu: "Breaktánc", en: "Breakdancing"}}
+- {id: act-0359, spice: 1, intimacy: 1, level: 3, text: {hu: "Időjárás-jelentés", en: "Weather forecast"}}
+- {id: act-0360, spice: 1, intimacy: 1, level: 2, text: {hu: "Kötéltánc", en: "Tightrope walking"}}
+- {id: act-0361, spice: 1, intimacy: 1, level: 3, text: {hu: "Pókerarc", en: "Poker face"}}
+- {id: act-0362, spice: 1, intimacy: 1, level: 2, text: {hu: "Pingpong", en: "Ping-pong"}}
+- {id: act-0363, spice: 1, intimacy: 1, level: 2, text: {hu: "Hóangyal", en: "Snow angel"}}
+- {id: act-0364, spice: 1, intimacy: 1, level: 2, text: {hu: "Körömfestés", en: "Painting your nails"}}
+- {id: act-0365, spice: 1, intimacy: 1, level: 2, text: {hu: "Nyújtózkodás", en: "Stretching"}}
+- {id: act-0366, spice: 1, intimacy: 1, level: 3, text: {hu: "Szinkronúszás", en: "Synchronised swimming"}}
+- {id: act-0367, spice: 1, intimacy: 1, level: 3, text: {hu: "Csapóajtó", en: "Trapdoor"}}
+- {id: act-0368, spice: 1, intimacy: 1, level: 2, text: {hu: "Hátrafelé séta", en: "Walking backwards"}}
+- {id: act-0369, spice: 1, intimacy: 1, level: 1, text: {hu: "Gördeszkázás", en: "Skateboarding"}}
+- {id: act-0370, spice: 1, intimacy: 1, level: 2, text: {hu: "Búvárkodás", en: "Scuba diving"}}
+- {id: act-0371, spice: 1, intimacy: 1, level: 2, text: {hu: "Megolvadt fagylalt", en: "Melted ice cream"}}
+- {id: act-0372, spice: 1, intimacy: 1, level: 3, text: {hu: "Elsősegély", en: "First aid"}}
+- {id: act-0373, spice: 1, intimacy: 1, level: 3, text: {hu: "Légiirányítás", en: "Directing an aircraft"}}
+- {id: act-0374, spice: 1, intimacy: 1, level: 3, text: {hu: "Sorban állás", en: "Queuing"}}
+- {id: act-0375, spice: 1, intimacy: 1, level: 2, text: {hu: "Tolatás", en: "Reversing a car"}}
+- {id: act-0376, spice: 1, intimacy: 1, level: 2, text: {hu: "Nyakkendőkötés", en: "Tying a tie"}}
+- {id: act-0377, spice: 2, intimacy: 1, level: 2, text: {hu: "Jegesborogatás", en: "Ice pack"}}
+- {id: act-0378, spice: 2, intimacy: 1, level: 3, text: {hu: "Éjszakai üzenet az exnek", en: "Late-night text to an ex"}}
+- {id: act-0379, spice: 2, intimacy: 1, level: 3, text: {hu: "Számlák kupaca", en: "Pile of bills"}}
+- {id: act-0380, spice: 2, intimacy: 1, level: 3, text: {hu: "Cetli a hűtőn", en: "Note on the fridge"}}
+- {id: act-0381, spice: 2, intimacy: 1, level: 2, text: {hu: "Fogyókúra", en: "Being on a diet"}}
+- {id: act-0382, spice: 2, intimacy: 1, level: 3, text: {hu: "Kellemetlen állásinterjú", en: "Excruciating job interview"}}
+- {id: act-0383, spice: 2, intimacy: 1, level: 2, text: {hu: "Beragadt lift", en: "Stuck elevator"}}
+- {id: act-0384, spice: 2, intimacy: 1, level: 2, text: {hu: "Üres pénztárca", en: "Empty wallet"}}
+- {id: act-0385, spice: 2, intimacy: 1, level: 2, text: {hu: "Dörömbölés a falon", en: "Banging on the wall"}}
+- {id: act-0386, spice: 2, intimacy: 1, level: 2, text: {hu: "Gyertyafényes vacsora", en: "Candlelit dinner"}}
+- {id: act-0387, spice: 2, intimacy: 1, level: 2, text: {hu: "Házibuli", en: "House party"}}
+- {id: act-0388, spice: 2, intimacy: 1, level: 3, text: {hu: "Hazalopakodás", en: "Sneaking back home"}}
+- {id: act-0389, spice: 2, intimacy: 1, level: 2, text: {hu: "Gyorshajtás", en: "Speeding"}}
+- {id: act-0390, spice: 2, intimacy: 1, level: 3, text: {hu: "Tablófotó", en: "Class photo"}}
+- {id: act-0391, spice: 2, intimacy: 1, level: 3, text: {hu: "Randiapp pörgetés", en: "Swiping on a dating app"}}
+- {id: act-0392, spice: 2, intimacy: 1, level: 2, text: {hu: "Vendégségben elalvás", en: "Falling asleep at a friend's place"}}
+- {id: act-0393, spice: 2, intimacy: 1, level: 2, text: {hu: "Elfutott vonat", en: "Missed train"}}
+- {id: act-0394, spice: 2, intimacy: 1, level: 3, text: {hu: "Közös hűtő kifosztása", en: "Raiding the shared fridge"}}
+- {id: act-0395, spice: 2, intimacy: 1, level: 2, text: {hu: "Fogorvosi fúró", en: "Dentist's drill"}}
+- {id: act-0396, spice: 2, intimacy: 1, level: 2, text: {hu: "Fülbe súgás", en: "Whispering in someone's ear"}}
+- {id: act-0397, spice: 2, intimacy: 1, level: 2, text: {hu: "Telefonban kutakodás", en: "Snooping through a phone"}}
+- {id: act-0398, spice: 2, intimacy: 1, level: 3, text: {hu: "Elázott konyha", en: "Flooded kitchen"}}
+- {id: act-0399, spice: 2, intimacy: 1, level: 2, text: {hu: "Ráülés a bőröndre", en: "Sitting on a suitcase"}}
+- {id: act-0400, spice: 2, intimacy: 1, level: 3, text: {hu: "Lakásnézés", en: "Flat viewing"}}
+- {id: act-0401, spice: 2, intimacy: 1, level: 3, text: {hu: "Bocsánatkérés", en: "Apologizing"}}
+- {id: act-0402, spice: 2, intimacy: 1, level: 3, text: {hu: "Térképen vitatkozás", en: "Arguing over a map"}}
+- {id: act-0403, spice: 2, intimacy: 1, level: 3, text: {hu: "Unalmas előadás", en: "Boring presentation"}}
+- {id: act-0404, spice: 2, intimacy: 1, level: 2, text: {hu: "Kulcskeresés", en: "Searching for your keys"}}
+- {id: act-0405, spice: 2, intimacy: 1, level: 3, text: {hu: "Pénzkivétel az automatából", en: "Withdrawing cash"}}
+- {id: act-0406, spice: 2, intimacy: 1, level: 2, text: {hu: "Kulcslyukon leskelődés", en: "Peeping through a keyhole"}}
+- {id: act-0407, spice: 2, intimacy: 1, level: 1, text: {hu: "Alvás az asztalon", en: "Sleeping at the desk"}}
+- {id: act-0408, spice: 2, intimacy: 1, level: 2, text: {hu: "Elveszett útlevél", en: "Lost passport"}}
+- {id: act-0409, spice: 2, intimacy: 1, level: 2, text: {hu: "Túlóra", en: "Working overtime"}}
+- {id: act-0410, spice: 2, intimacy: 1, level: 2, text: {hu: "Bokor mögé bújás", en: "Hiding behind a bush"}}
+- {id: act-0411, spice: 2, intimacy: 1, level: 1, text: {hu: "Odaégett vacsora", en: "Burnt dinner"}}
+- {id: act-0412, spice: 2, intimacy: 1, level: 2, text: {hu: "Telefon lecsapása", en: "Slamming down the phone"}}
+- {id: act-0413, spice: 2, intimacy: 1, level: 3, text: {hu: "Kölcsön visszakérése", en: "Asking for a loan back"}}
+- {id: act-0414, spice: 2, intimacy: 1, level: 3, text: {hu: "Dühös főbérlő", en: "Furious landlord"}}
+- {id: act-0415, spice: 2, intimacy: 1, level: 3, text: {hu: "Karácsonyi veszekedés", en: "Christmas argument"}}
+- {id: act-0416, spice: 2, intimacy: 1, level: 2, text: {hu: "Kimerült pincér", en: "Exhausted waiter"}}
+- {id: act-0417, spice: 2, intimacy: 1, level: 3, text: {hu: "Tettetett betegség", en: "Faking being ill"}}
+- {id: act-0418, spice: 2, intimacy: 1, level: 2, text: {hu: "Laptopra ömlő kávé", en: "Coffee spilled on a laptop"}}
+- {id: act-0419, spice: 2, intimacy: 1, level: 2, text: {hu: "Falon át hallott horkolás", en: "Snoring through the wall"}}
+- {id: act-0420, spice: 2, intimacy: 1, level: 3, text: {hu: "Elutasított táncfelkérés", en: "Rejected dance invitation"}}
+- {id: act-0421, spice: 2, intimacy: 1, level: 3, text: {hu: "Elveszett poggyász", en: "Lost luggage"}}
+- {id: act-0422, spice: 2, intimacy: 1, level: 2, text: {hu: "Síró baba ringatása", en: "Rocking a crying baby"}}
+- {id: act-0423, spice: 2, intimacy: 1, level: 3, text: {hu: "Adóbevallás", en: "Tax return"}}
+- {id: act-0424, spice: 2, intimacy: 1, level: 3, text: {hu: "Veszekedés a mosogatáson", en: "Argument over the dishes"}}
+- {id: act-0425, spice: 2, intimacy: 1, level: 3, text: {hu: "Randi közbeni ásítás", en: "Yawning on a date"}}
+- {id: act-0426, spice: 2, intimacy: 1, level: 3, text: {hu: "Lakásfelújítás", en: "Home renovation"}}
+- {id: act-0427, spice: 2, intimacy: 1, level: 2, text: {hu: "Parkolási bírság", en: "Parking ticket"}}
+- {id: act-0428, spice: 2, intimacy: 1, level: 1, text: {hu: "Tányértörés", en: "Smashing a plate"}}
+- {id: act-0429, spice: 2, intimacy: 1, level: 2, text: {hu: "Bennmaradt kulcs", en: "Keys locked inside"}}
+- {id: act-0430, spice: 2, intimacy: 1, level: 3, text: {hu: "Duzzogó barát", en: "Sulking friend"}}
+- {id: act-0431, spice: 2, intimacy: 1, level: 2, text: {hu: "Fénykép tépése", en: "Tearing up a photo"}}
+- {id: act-0432, spice: 2, intimacy: 1, level: 3, text: {hu: "Fizetésemelés kérése", en: "Asking for a raise"}}
+- {id: act-0433, spice: 2, intimacy: 1, level: 1, text: {hu: "Lerobbant autó", en: "Broken-down car"}}
+- {id: act-0434, spice: 2, intimacy: 1, level: 1, text: {hu: "Falfúrás", en: "Drilling into a wall"}}
+- {id: act-0435, spice: 2, intimacy: 1, level: 3, text: {hu: "Vakrandi", en: "Blind date"}}
+- {id: act-0436, spice: 2, intimacy: 1, level: 2, text: {hu: "Malacpersely feltörése", en: "Breaking a piggy bank"}}
+- {id: act-0437, spice: 2, intimacy: 1, level: 3, text: {hu: "Éjszakai műszak", en: "Night shift"}}
+- {id: act-0438, spice: 2, intimacy: 1, level: 3, text: {hu: "Nyaralás esőben", en: "Vacation in the rain"}}
+- {id: act-0439, spice: 2, intimacy: 1, level: 2, text: {hu: "Elfelejtett születésnap", en: "Forgotten birthday"}}
+- {id: act-0440, spice: 2, intimacy: 1, level: 2, text: {hu: "Dobozpakolás", en: "Packing boxes"}}
+- {id: act-0441, spice: 2, intimacy: 1, level: 3, text: {hu: "Lefagyott számítógép", en: "Frozen computer"}}
+- {id: act-0442, spice: 2, intimacy: 1, level: 3, text: {hu: "Szállodai bejelentkezés", en: "Hotel check-in"}}
+- {id: act-0443, spice: 2, intimacy: 1, level: 3, text: {hu: "Kínos ajándék", en: "Awkward gift"}}
+- {id: act-0444, spice: 2, intimacy: 1, level: 3, text: {hu: "Lakógyűlés", en: "Residents' meeting"}}
+- {id: act-0445, spice: 2, intimacy: 1, level: 2, text: {hu: "Sorbanállás a patikában", en: "Waiting in line at the pharmacy"}}
+- {id: act-0446, spice: 2, intimacy: 1, level: 3, text: {hu: "Számlafelezés", en: "Splitting the bill"}}
+- {id: act-0447, spice: 2, intimacy: 1, level: 3, text: {hu: "Borravaló számolgatása", en: "Counting the tip"}}
+- {id: act-0448, spice: 2, intimacy: 1, level: 2, text: {hu: "Titkos nassolás", en: "Secret snacking"}}
+- {id: act-0449, spice: 2, intimacy: 1, level: 2, text: {hu: "Bútorösszeszerelés", en: "Assembling furniture"}}
+- {id: act-0450, spice: 2, intimacy: 1, level: 2, text: {hu: "Rohanás a beszálláshoz", en: "Running to the boarding gate"}}
+- {id: act-0451, spice: 2, intimacy: 1, level: 3, text: {hu: "Vizsgadrukk", en: "Exam jitters"}}
+- {id: act-0452, spice: 2, intimacy: 1, level: 1, text: {hu: "Költözködés", en: "Moving house"}}
+- {id: act-0453, spice: 2, intimacy: 1, level: 2, text: {hu: "Forgalmi dugó", en: "Traffic jam"}}
+- {id: act-0454, spice: 2, intimacy: 1, level: 2, text: {hu: "Két szívószál, egy pohár", en: "Two straws, one glass"}}
+- {id: act-0455, spice: 2, intimacy: 1, level: 1, text: {hu: "Értekezleten szunyókálás", en: "Dozing in a meeting"}}
+- {id: act-0456, spice: 2, intimacy: 1, level: 3, text: {hu: "Nyaralás anyóssal", en: "Vacation with the mother-in-law"}}
+- {id: act-0457, spice: 2, intimacy: 1, level: 2, text: {hu: "Áramszünet", en: "Power cut"}}
+- {id: act-0458, spice: 2, intimacy: 1, level: 3, text: {hu: "Telefonfüggőség", en: "Phone addiction"}}
+- {id: act-0459, spice: 2, intimacy: 1, level: 2, text: {hu: "Orvosi váróterem", en: "Doctor's waiting room"}}
+- {id: act-0460, spice: 2, intimacy: 1, level: 3, text: {hu: "Elutasító levél", en: "Rejection letter"}}
+- {id: act-0461, spice: 2, intimacy: 1, level: 2, text: {hu: "Megszólaló riasztó", en: "Alarm going off"}}
+- {id: act-0462, spice: 2, intimacy: 1, level: 3, text: {hu: "Felmondás", en: "Quitting your job"}}
+- {id: act-0463, spice: 3, intimacy: 1, level: 2, text: {hu: "Feldöntött esküvői torta", en: "Toppled wedding cake"}}
+- {id: act-0464, spice: 3, intimacy: 1, level: 2, text: {hu: "Nyitva maradt mikrofon", en: "Hot mic"}}
+- {id: act-0465, spice: 3, intimacy: 1, level: 3, text: {hu: "Félreküldött üzenet", en: "Message sent to the wrong chat"}}
+- {id: act-0466, spice: 3, intimacy: 1, level: 2, text: {hu: "Játékszer a bőröndben", en: "Sex toy in the suitcase"}}
+- {id: act-0467, spice: 3, intimacy: 1, level: 3, text: {hu: "Rosszkor hazaérő lakótárs", en: "Roommate home too early"}}
+- {id: act-0468, spice: 3, intimacy: 1, level: 3, text: {hu: "Térden állva vallomás", en: "Confession on one knee"}}
+- {id: act-0469, spice: 3, intimacy: 1, level: 3, text: {hu: "Kivetített keresési előzmények", en: "Search history on the projector"}}
+- {id: act-0470, spice: 3, intimacy: 1, level: 2, text: {hu: "Gyűrű a pezsgőben", en: "Ring in the champagne"}}
+- {id: act-0471, spice: 3, intimacy: 1, level: 3, text: {hu: "Idegen szobába tévedés", en: "Wandering into the wrong hotel room"}}
+- {id: act-0472, spice: 3, intimacy: 1, level: 3, text: {hu: "Szégyenséta hajnalban", en: "Walk of shame"}}
+- {id: act-0473, spice: 3, intimacy: 1, level: 2, text: {hu: "Leskelődő szomszéd", en: "Peeping neighbor"}}
+- {id: act-0474, spice: 3, intimacy: 1, level: 3, text: {hu: "Flörtölés a pultnál", en: "Flirting at the bar"}}
+- {id: act-0475, spice: 3, intimacy: 1, level: 2, text: {hu: "Lábflört asztal alatt", en: "Footsie under the table"}}
+- {id: act-0476, spice: 3, intimacy: 1, level: 3, text: {hu: "Felolvasott napló", en: "Diary read aloud"}}
+- {id: act-0477, spice: 3, intimacy: 1, level: 3, text: {hu: "Más csomagjának kibontása", en: "Opening someone else's parcel"}}
+- {id: act-0478, spice: 3, intimacy: 1, level: 3, text: {hu: "Elrontott leánykérés", en: "Botched proposal"}}
+- {id: act-0479, spice: 3, intimacy: 1, level: 2, text: {hu: "Pohárral fülelés", en: "Listening through a glass"}}
+- {id: act-0480, spice: 3, intimacy: 1, level: 3, text: {hu: "Rossz név csókolózáskor", en: "Wrong name while kissing"}}
+- {id: act-0481, spice: 3, intimacy: 1, level: 2, text: {hu: "Rajtakapás", en: "Catching someone in the act"}}
+- {id: act-0482, spice: 3, intimacy: 1, level: 3, text: {hu: "Lesifotós", en: "Paparazzo"}}
+- {id: act-0483, spice: 3, intimacy: 1, level: 2, text: {hu: "Szerető a szekrényben", en: "Lover in the wardrobe"}}
+- {id: act-0484, spice: 3, intimacy: 1, level: 2, text: {hu: "Színpadon elszakadó nadrág", en: "Ripped pants on stage"}}
+- {id: act-0485, spice: 3, intimacy: 1, level: 3, text: {hu: "Szerelmes levél a zsebben", en: "Love letter in a pocket"}}
+- {id: act-0486, spice: 3, intimacy: 1, level: 2, text: {hu: "Kulcs nélkül a folyosón", en: "Locked out in the hallway"}}
+- {id: act-0487, spice: 3, intimacy: 1, level: 3, text: {hu: "Váratlanul megjelenő ex", en: "Ex showing up unannounced"}}
+- {id: act-0488, spice: 3, intimacy: 1, level: 3, text: {hu: "Darts a főnök fotójára", en: "Darts at the boss's photo"}}
+- {id: act-0489, spice: 3, intimacy: 1, level: 1, text: {hu: "Nyikorgó ágy", en: "Creaky bed"}}
+- {id: act-0490, spice: 3, intimacy: 1, level: 2, text: {hu: "Rajtakapott csók a kamrában", en: "Caught kissing in the pantry"}}
+- {id: act-0491, spice: 3, intimacy: 1, level: 2, text: {hu: "Szökött menyasszony", en: "Runaway bride"}}
+- {id: act-0492, spice: 3, intimacy: 1, level: 2, text: {hu: "Rúzsfolt a galléron", en: "Lipstick on the collar"}}
+- {id: act-0493, spice: 3, intimacy: 1, level: 2, text: {hu: "Szerenád erkély alatt", en: "Serenade under a balcony"}}
+- {id: act-0494, spice: 3, intimacy: 1, level: 2, text: {hu: "Síkosító", en: "Lube"}}
+- {id: act-0495, spice: 3, intimacy: 1, level: 2, text: {hu: "Ablakon kimászó szerető", en: "Lover climbing out the window"}}
+- {id: act-0496, spice: 3, intimacy: 1, level: 3, text: {hu: "Szakítás az asztalnál", en: "Breakup at the dinner table"}}
+- {id: act-0497, spice: 3, intimacy: 1, level: 2, text: {hu: "Kiszívott nyak", en: "Hickey on the neck"}}
+- {id: act-0498, spice: 3, intimacy: 1, level: 1, text: {hu: "Csók a liftben", en: "Kiss in the lift"}}
+- {id: act-0499, spice: 3, intimacy: 1, level: 1, text: {hu: "Bilincs kulcs nélkül", en: "Handcuffs with no key"}}
+- {id: act-0500, spice: 3, intimacy: 1, level: 3, text: {hu: "Rányitni valakire", en: "Walking in on someone"}}

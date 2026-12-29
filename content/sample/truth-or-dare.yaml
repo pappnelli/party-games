@@ -1,8 +1,8 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: tod-0001, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik játékban vagy annyira rossz vesztes, hogy a többiek már félnek tőle?", en: "At which game are you such a sore loser that the others dread it?"}}
 - {id: tod-0002, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik konyhai katasztrófádat emlegetik máig a barátaid?", en: "Which kitchen disaster of yours do your friends still bring up?"}}
-- {id: tod-0003, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik kirándulásodra emlékszel a legszívesebben?", en: "Which trip do you remember most fondly?"}}
-- {id: tod-0004, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen ajándéknak örültél a legjobban?", en: "Which gift made you happiest?"}}
+- {id: tod-0003, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik kirándulásod vagy nyaralásod volt a legnagyobb katasztrófa?", en: "Which trip or holiday of yours was the biggest disaster?"}}
+- {id: tod-0004, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik ajándéknál kellett a legjobban színészkedned, hogy örülsz?", en: "Which gift made you act the hardest to look pleased?"}}
 - {id: tod-0005, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi az a feladat, amit mindig rád sóznak, pedig rosszul csinálod?", en: "What job do people always dump on you even though you do it badly?"}}
 - {id: tod-0006, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi a legfurcsább szokás a családodban, amiről sokáig azt hitted, mindenhol így van?", en: "What odd family habit did you long believe everyone had?"}}
 - {id: tod-0007, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legfurcsább dolog, amit valaha megkóstoltál?", en: "What was the weirdest thing you ever tasted?"}}
@@ -11,7 +11,7 @@
 - {id: tod-0010, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi a legfurcsább tárgy, amihez gyerekként ragaszkodtál?", en: "What was the strangest object you were attached to as a child?"}}
 - {id: tod-0011, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik dalt énekled teli torokból, amikor senki sem hallja?", en: "Which song do you belt out when nobody can hear you?"}}
 - {id: tod-0012, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik állatra hasonlítasz reggel, és miért?", en: "Which animal are you most like in the morning, and why?"}}
-- {id: tod-0013, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legötletesebb jelmezed?", en: "What was your most creative costume?"}}
+- {id: tod-0013, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a leggyengébb jelmezed, és mit mondtál, minek öltöztél?", en: "What was your weakest costume, and what did you claim to be?"}}
 - {id: tod-0014, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legnagyobb félresiklás, ami egy utazásodon történt?", en: "What was the biggest thing to go wrong on one of your trips?"}}
 - {id: tod-0015, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mivel töltötted az időt az iskolában, amikor figyelned kellett volna?", en: "How did you pass the time at school when you should have been listening?"}}
 - {id: tod-0016, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mit csinálsz, amikor biztosan tudod, hogy senki sem látja?", en: "What do you do when you are sure nobody can see you?"}}
@@ -24,13 +24,13 @@
 - {id: tod-0023, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legviccesebb félreértésed egy játék közben?", en: "What was your funniest misunderstanding during a game?"}}
 - {id: tod-0024, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi a leghosszabb idő, ameddig egy növényed életben maradt, és mi lett a veszte?", en: "What is the longest one of your plants has survived, and what finished it off?"}}
 - {id: tod-0025, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik dalt nem bírod hallani egy régi emlék miatt?", en: "Which song can you not stand to hear because of an old memory?"}}
-- {id: tod-0026, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen szuperképességet választanál egy napra?", en: "Which superpower would you choose for a day?"}}
+- {id: tod-0026, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mire használnád először a láthatatlanságot, ha őszinte vagy?", en: "What would you use invisibility for first, if you are honest?"}}
 - {id: tod-0027, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mit tudnak rólad a szomszédaid, amit jobb lenne, ha nem tudnának?", en: "What do your neighbors know about you that you wish they did not?"}}
 - {id: tod-0028, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi az a program, amire mindig igent mondasz, aztán megbánod?", en: "What plan do you always say yes to and then regret?"}}
 - {id: tod-0029, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik fogadalmad tartott a legrövidebb ideig?", en: "Which resolution of yours lasted the shortest time?"}}
 - {id: tod-0030, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legfurcsább hely, ahol valaha aludtál?", en: "What is the strangest place you have ever slept?"}}
 - {id: tod-0031, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik ételt dugod el mások elől otthon?", en: "Which food do you hide from others at home?"}}
-- {id: tod-0032, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen feladatot bíznak rád gyakran a barátaid?", en: "What task do your friends often entrust to you?"}}
+- {id: tod-0032, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mit nem bíznának rád soha a barátaid, és miért?", en: "What would your friends never trust you with, and why?"}}
 - {id: tod-0033, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik mesefigura viselkedésében ismersz magadra?", en: "Which cartoon character do you recognize yourself in?"}}
 - {id: tod-0034, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Miről hiszik a barátaid, hogy értesz hozzá, pedig nem?", en: "What do your friends think you are good at when you are not?"}}
 - {id: tod-0035, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legkínosabb pillanatod egy osztály- vagy céges kiránduláson?", en: "What was your most embarrassing moment on a school or company trip?"}}
@@ -38,7 +38,7 @@
 - {id: tod-0037, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik társasjáték szabályát magyarázod mindig rosszul?", en: "Which board game do you always explain wrong?"}}
 - {id: tod-0038, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Hol tévedtél el a legviccesebben?", en: "Where is the funniest place you ever got lost?"}}
 - {id: tod-0039, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik meglepetés sült el nálad a legrosszabbul?", en: "Which surprise of yours backfired the worst?"}}
-- {id: tod-0040, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen tehetségedet ismerik kevesen?", en: "Which talent of yours do few people know about?"}}
+- {id: tod-0040, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen haszontalan dologra vagy titokban nagyon büszke?", en: "What useless thing are you secretly very proud of?"}}
 - {id: tod-0041, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik közös étkezés fajult nálatok nagy vitává, és min?", en: "Which shared meal turned into a big argument, and over what?"}}
 - {id: tod-0042, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen csalást vetettél már be egy játékban?", en: "What kind of cheating have you tried in a game?"}}
 - {id: tod-0043, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mit mondogat egy rokonod, amit már te is mondasz?", en: "Which saying of a relative do you now catch yourself using?"}}
@@ -58,7 +58,7 @@
 - {id: tod-0057, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Melyik ételt rontottad el vendégek érkezése előtt?", en: "Which dish did you ruin right before guests arrived?"}}
 - {id: tod-0058, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Milyen ürüggyel mondtál már le egy baráti programot?", en: "What excuse did you use to cancel a plan with friends?"}}
 - {id: tod-0059, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Mikor tévesztettél össze két embert egy társaságban?", en: "When did you mix up two people in a group?"}}
-- {id: tod-0060, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Melyik közös játékban sértődtél meg indokolatlanul?", en: "In which shared game did you take offense for no reason?"}}
+- {id: tod-0060, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Melyik játékon sértődtél meg úgy, hogy ott is hagytad?", en: "Which game made you so offended that you walked out?"}}
 - {id: tod-0061, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Mi volt a legügyetlenebb próbálkozásod, hogy jó benyomást kelts?", en: "What was your clumsiest attempt to make a good impression?"}}
 - {id: tod-0062, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Milyen apró vásárlást bántál meg szinte azonnal?", en: "What small purchase did you regret almost immediately?"}}
 - {id: tod-0063, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Mikor bókoltál valakinek olyan ügyetlenül, hogy zavarba jöttél?", en: "When did you compliment someone so clumsily that you got flustered?"}}
@@ -69,7 +69,7 @@
 - {id: tod-0068, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Mikor tapsoltál rosszkor egy előadáson?", en: "When did you clap at the wrong time at a performance?"}}
 - {id: tod-0069, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Milyen jelentéktelen dolgon vitatkoztál a leghosszabban?", en: "What trivial thing did you argue about the longest?"}}
 - {id: tod-0070, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Mi volt a legkínosabb megszólítás, amit egy tanárodnak mondtál?", en: "What was the most embarrassing way you addressed a teacher?"}}
-- {id: tod-0071, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Melyik társasági szokásodat szeretnéd levetkőzni?", en: "Which social habit would you like to shake off?"}}
+- {id: tod-0071, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Mivel hozod zavarba magad szinte minden társaságban?", en: "How do you embarrass yourself in almost any company?"}}
 - {id: tod-0072, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Mikor próbáltál magabiztosnak tűnni, miközben teljesen elbizonytalanodtál?", en: "When did you try to look confident while feeling totally unsure?"}}
 - {id: tod-0073, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Mi volt a legkínosabb dolog, amit egy vendég a lakásodban meglátott?", en: "What is the most embarrassing thing a guest has spotted in your home?"}}
 - {id: tod-0074, spice: 1, intimacy: 1, tags: [truth], text: {hu: "Mi volt a legmulatságosabb tévedésed tömegközlekedésen?", en: "What was your funniest mistake on public transport?"}}
@@ -84,9 +84,9 @@
 - {id: tod-0083, spice: 2, intimacy: 1, tags: [truth], text: {hu: "Milyen közösségi oldalas szokásodat találod kínosnak?", en: "Which social media habit of yours do you find embarrassing?"}}
 - {id: tod-0084, spice: 2, intimacy: 1, tags: [truth], text: {hu: "Melyik pénzügyi butaságodat nem mesélted el a családodnak?", en: "Which money blunder have you not told your family about?"}}
 - {id: tod-0085, spice: 2, intimacy: 1, tags: [truth], text: {hu: "Milyen vitád volt már a családoddal a saját döntéseid miatt?", en: "What argument did you have with your family over your own decisions?"}}
-- {id: tod-0086, spice: 2, intimacy: 1, tags: [truth], text: {hu: "Melyik utazásodon érezted úgy, hogy rossz társaságot választottál?", en: "On which trip did you feel you'd picked the wrong company?"}}
+- {id: tod-0086, spice: 2, intimacy: 1, tags: [truth], text: {hu: "Kivel nem utaznál el többet, és mi történt?", en: "Who would you never travel with again, and what happened?"}}
 - {id: tod-0087, spice: 2, intimacy: 1, tags: [truth], text: {hu: "Mit tettél, amikor egy vendég átlépte a határaidat?", en: "What did you do when a guest crossed your boundaries?"}}
-- {id: tod-0088, spice: 2, intimacy: 1, tags: [truth], text: {hu: "Melyik tanulmányoddal kapcsolatos döntésedet kérdőjelezted meg később?", en: "Which decision about your studies did you question later?"}}
+- {id: tod-0088, spice: 2, intimacy: 1, tags: [truth], text: {hu: "Mit tanultál úgy, hogy máig semmire sem használtad?", en: "What did you study that you have never used for anything?"}}
 - {id: tod-0089, spice: 2, intimacy: 1, tags: [truth], text: {hu: "Milyen mindennapi szokásod miatt kaptál már komoly kritikát?", en: "What everyday habit of yours has gotten you serious criticism?"}}
 - {id: tod-0090, spice: 2, intimacy: 1, tags: [truth], text: {hu: "Mikor irigyelted egy barátod sikerét, és hogyan kezelted?", en: "When did you envy a friend's success, and how did you handle it?"}}
 - {id: tod-0091, spice: 2, intimacy: 1, tags: [truth], text: {hu: "Mi volt a legkellemetlenebb munkahelyi konfliktusod?", en: "What was your most unpleasant conflict at work?"}}
@@ -99,15 +99,15 @@
 - {id: tod-0098, spice: 3, intimacy: 1, tags: [truth], text: {hu: "Milyen felnőtt kalandod részlete derült ki egy családi ünnepen?", en: "What adult adventure of yours came to light at a family celebration?"}}
 - {id: tod-0099, spice: 3, intimacy: 1, tags: [truth], text: {hu: "Mi volt a legkínosabb elszólásod egy étteremben, amit a szomszéd asztal is hallott?", en: "What was your most embarrassing slip in a restaurant that the next table heard too?"}}
 - {id: tod-0100, spice: 3, intimacy: 1, tags: [truth], text: {hu: "Melyik titkos fantáziádról lenne a legkínosabb beszélned a társaság előtt?", en: "Which secret fantasy of yours would be the most embarrassing to talk about in front of the group?"}}
-- {id: tod-0101, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Sorolj fel tíz gyümölcsöt tíz másodperc alatt, különben bókolj a bal szomszédodnak!", en: "Name ten fruits in ten seconds or compliment your left-hand neighbor!"}}
+- {id: tod-0101, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Sorolj fel tíz gyümölcsöt tíz másodperc alatt!", en: "Name ten fruits in ten seconds!"}}
 - {id: tod-0102, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Állj egy lábon húsz másodpercig!", en: "Stand on one leg for twenty seconds!"}}
-- {id: tod-0103, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Tapsolj egy ritmust, és kérd meg a kört, hogy ismételje meg!", en: "Clap a rhythm and ask the group to repeat it!"}}
+- {id: tod-0103, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Tapsolj egy ritmust, amit az egész körnek hibátlanul utánoznia kell!", en: "Clap a rhythm that the whole group must copy without a mistake!"}}
 - {id: tod-0104, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd el a nevedet visszafelé betűzve!", en: "Say your name spelled backwards!"}}
-- {id: tod-0105, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj három kedves szót a melletted ülőnek!", en: "Say three kind words to the person next to you!"}}
+- {id: tod-0105, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj három bókot a melletted ülőnek úgy, hogy közben sértődött arcot vágsz!", en: "Pay the person next to you three compliments while looking offended!"}}
 - {id: tod-0106, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj öt országot úgy, hogy mindegyik előtt tapsolsz egyet!", en: "Name five countries, clapping once before each!"}}
 - {id: tod-0107, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Rajzolj a levegőbe egy állatot, és hagyd, hogy a többiek kitalálják!", en: "Draw an animal in the air and let the others guess it!"}}
 - {id: tod-0108, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd ki háromszor gyorsan: répa, retek, mogyoró!", en: "Say three times fast: carrot, radish, peanut!"}}
-- {id: tod-0109, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki egy új nevet a társaságotoknak!", en: "Come up with a new name for your group!"}}
+- {id: tod-0109, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki csatakiáltást a társaságnak, és vezényeld is le!", en: "Invent a battle cry for the group and lead everyone in it!"}}
 - {id: tod-0110, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Számolj vissza húsztól kettesével!", en: "Count backwards from twenty by twos!"}}
 - {id: tod-0111, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Sorolj fel öt fiúnevet és öt lánynevet ugyanazzal a betűvel, húsz másodperc alatt!", en: "Name five boys' and five girls' names with the same initial in twenty seconds!"}}
 - {id: tod-0112, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj egy rímet a melletted ülő keresztnevére!", en: "Say a rhyme for the name of the person next to you!"}}
@@ -115,56 +115,56 @@
 - {id: tod-0114, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj el egy mondatot úgy, hogy egyszer sem ér össze a két ajkad!", en: "Say a whole sentence without letting your lips touch!"}}
 - {id: tod-0115, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Nevess három különböző hangon!", en: "Laugh in three different voices!"}}
 - {id: tod-0116, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd el a reggeli rutinodat sportközvetítő hangján!", en: "Describe your morning routine as a sports commentator!"}}
-- {id: tod-0117, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki egy rövid köszöntést, és tanítsd meg a körnek!", en: "Make up a short greeting and teach it to the group!"}}
-- {id: tod-0118, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj öt szót, amely azonos betűvel kezdődik!", en: "Say five words that start with the same letter!"}}
+- {id: tod-0117, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki egy titkos kézfogást, és tanítsd meg a bal oldali szomszédodnak!", en: "Invent a secret handshake and teach it to your left-hand neighbor!"}}
+- {id: tod-0118, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj nyolc szót tíz másodperc alatt, amely ugyanazzal a betűvel kezdődik!", en: "Say eight words in ten seconds that start with the same letter!"}}
 - {id: tod-0119, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Rajzolj egy kört az egyik kezeddel, miközben a másikkal négyzetet rajzolsz!", en: "Draw a circle with one hand while drawing a square with the other!"}}
 - {id: tod-0120, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Fogd be az orrod, és mondj egy romantikus mondatot a tőled jobbra ülőnek!", en: "Hold your nose and say something romantic to the person on your right!"}}
 - {id: tod-0121, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd ki a hét napjait fordított sorrendben!", en: "Say the days of the week in reverse order!"}}
-- {id: tod-0122, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Alkoss egy mondatot a felhő, kanál és bicikli szavakkal!", en: "Make a sentence with the words cloud, spoon and bicycle!"}}
+- {id: tod-0122, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mesélj egy szerelmi történetet a felhő, a kanál és a bicikli szavakkal!", en: "Tell a love story using the words cloud, spoon and bicycle!"}}
 - {id: tod-0123, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Kérj mindenkitől egy-egy színt, majd ismételd el őket sorrendben!", en: "Ask everyone for a color, then repeat them in order!"}}
-- {id: tod-0124, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mutass három különböző arckifejezést egymás után!", en: "Show three different facial expressions in a row!"}}
+- {id: tod-0124, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Játszd el szavak nélkül, hogy nyersz a lottón, aztán elveszted a szelvényt!", en: "Act out without words winning the lottery and then losing the ticket!"}}
 - {id: tod-0125, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Beszélj a következő köröd végéig úgy, hogy minden mondatod végére odateszed: tisztelettel!", en: "Until your next turn, end every sentence with: respectfully!"}}
-- {id: tod-0126, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj egy kedves köszönőmondatot a házigazdának!", en: "Say a kind thank-you sentence to the host!"}}
+- {id: tod-0126, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Tarts lakásbemutatót tíz másodpercben, mint egy túlbuzgó ingatlanügynök!", en: "Give a ten-second tour of the room like an overeager estate agent!"}}
 - {id: tod-0127, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Fütyülj egy ismert dallamot, amíg valaki felismeri!", en: "Whistle a well-known tune until someone recognizes it!"}}
 - {id: tod-0128, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mutasd meg a kezedben lévő vagy legközelebbi tárgyat úgy, mintha milliókat érne!", en: "Present the nearest object as if it were worth millions!"}}
-- {id: tod-0129, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj három szót, amely rímel a ház szóra!", en: "Say three words that rhyme with house!"}}
+- {id: tod-0129, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Rappelj négy sort a melletted ülőről!", en: "Rap four lines about the person next to you!"}}
 - {id: tod-0130, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Érintsd meg felváltva a jobb könyököddel a bal térdedet ötször!", en: "Touch your left knee with your right elbow alternately five times!"}}
-- {id: tod-0131, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki egy egymondatos mesét egy elveszett sapkáról!", en: "Make up a one-sentence fairy tale about a lost hat!"}}
+- {id: tod-0131, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mesélj el egy közismert mesét öt másodperc alatt!", en: "Tell a well-known fairy tale in five seconds!"}}
 - {id: tod-0132, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd el a hónapokat márciustól júliusig fordított sorrendben!", en: "Say the months from March to July in reverse order!"}}
-- {id: tod-0133, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Kérj egy témát a melletted ülőtől, és mondj róla három szót!", en: "Ask the person next to you for a topic and say three words about it!"}}
+- {id: tod-0133, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Tarts fél percig komoly előadást a krumpliról mint világhatalomról!", en: "Give a serious thirty-second lecture on the potato as a world power!"}}
 - {id: tod-0134, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Próbáld megérinteni az orrod hegyét a nyelveddel, amíg a kör ötig számol!", en: "Try to touch the tip of your nose with your tongue while the group counts to five!"}}
-- {id: tod-0135, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mosolyogj rá sorban mindenkire a körben!", en: "Smile at everyone in the circle one by one!"}}
-- {id: tod-0136, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki egy vicces nevet egy pékségnek!", en: "Come up with a funny name for a bakery!"}}
-- {id: tod-0137, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd ki a saját keresztnevedet háromféle hangsúllyal!", en: "Say your own first name with three different emphases!"}}
+- {id: tod-0135, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Nézz mélyen mindenki szemébe sorban, és bólints úgy, mintha tudnád a titkát!", en: "Look deep into everyone's eyes in turn and nod as if you knew their secret!"}}
+- {id: tod-0136, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Vedd fel a rendelést mindenkitől, mint egy nagyon sértődött pincér!", en: "Take everyone's order like a deeply offended waiter!"}}
+- {id: tod-0137, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Játszd el, hogy horgászol, és a melletted ülő a hal!", en: "Act out fishing, with the person next to you as the fish!"}}
 - {id: tod-0138, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd el az ábécét, ameddig csak bírod, egyetlen levegővel!", en: "Recite as much of the alphabet as you can in a single breath!"}}
-- {id: tod-0139, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Kopogj egy rövid ritmust az asztalon!", en: "Tap a short rhythm on the table!"}}
+- {id: tod-0139, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Játssz el egy dobszólót az asztalon, világsztárként!", en: "Play a drum solo on the table like a world star!"}}
 - {id: tod-0140, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj egy-egy dolgot két játékosról, amiben titokban irigyled őket!", en: "Name one thing you secretly envy about each of two players!"}}
-- {id: tod-0141, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Alkoss három szót a ház szóhoz hozzáillesztve egy-egy másik szót!", en: "Make three words by adding another word to the word house!"}}
+- {id: tod-0141, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mutasd be, hogyan parkol be az, aki sosem találja el elsőre!", en: "Show how someone parks who never gets it right first time!"}}
 - {id: tod-0142, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Válassz egy játékost, és utánozd le mindazt, amit tíz másodpercig csinál!", en: "Pick a player and copy everything they do for ten seconds!"}}
 - {id: tod-0143, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj egy mondatot úgy, hogy minden szava ugyanazzal a betűvel kezdődjön!", en: "Say a sentence where every word starts with the same letter!"}}
 - {id: tod-0144, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Számolj el tizenötig úgy, hogy minden harmadik szám helyett tapsolsz!", en: "Count to fifteen, clapping instead of every third number!"}}
-- {id: tod-0145, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki egy új fagylaltízt, és nevezd el!", en: "Come up with a new ice cream flavor and name it!"}}
-- {id: tod-0146, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mutasd meg szavak nélkül, milyen az arcod, amikor meglepődsz!", en: "Show without words what your face looks like when you're surprised!"}}
+- {id: tod-0145, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Adj hangot egy bútornak, és panaszkodj az ő nevében!", en: "Give a piece of furniture a voice and complain on its behalf!"}}
+- {id: tod-0146, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Játszd el, hogy hatalmas pók mászik a hátadon!", en: "Act as if a huge spider is crawling up your back!"}}
 - {id: tod-0147, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mutasd meg az utolsó fotót a telefonodon, és meséld el egy mondatban!", en: "Show the last photo on your phone and explain it in one sentence!"}}
 - {id: tod-0148, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Kérd meg a kört, hogy találjon ki neked egy kedves becenevet!", en: "Ask the group to come up with a kind nickname for you!"}}
-- {id: tod-0149, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj három szót, amely a vízzel kapcsolatos!", en: "Say three words related to water!"}}
+- {id: tod-0149, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Jelentkezz be élőben tudósítóként a hűtő elől!", en: "Report live from the fridge as a news correspondent!"}}
 - {id: tod-0150, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Tarts egy párnát vagy könyvet a fejeden, és sétálj vele egy kört a szobában!", en: "Balance a cushion or a book on your head and walk once around the room!"}}
 - {id: tod-0151, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondj egy bókot olyan ünnepélyesen, mintha díjat adnál át!", en: "Give a compliment as solemnly as if you were handing out an award!"}}
 - {id: tod-0152, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Énekeld el a keresztnevedet egy általad kitalált dallamra!", en: "Sing your first name to a tune you make up!"}}
-- {id: tod-0153, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mesélj el egy apró ügyetlenséget, amin ma már nevetsz!", en: "Tell about a small clumsiness you laugh at today!"}}
+- {id: tod-0153, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Játszd el, hogyan mész fel egy lépcsőn, ami nem ott van, ahol hitted!", en: "Act out climbing a stair that is not where you thought!"}}
 - {id: tod-0154, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Beszélj fél percig suttogva egy általad választott ételről!", en: "Whisper for half a minute about a food you choose!"}}
 - {id: tod-0155, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Találj ki egy mulatságos címet a saját életedről szóló filmnek!", en: "Come up with an amusing title for a movie about your own life!"}}
 - {id: tod-0156, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mutasd meg a legfurcsább táncmozdulatodat tíz másodpercig!", en: "Show your weirdest dance move for ten seconds!"}}
 - {id: tod-0157, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondj egy mondatot csücsörítve!", en: "Say a sentence with pursed lips!"}}
 - {id: tod-0158, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Utánozd egy állat hangját, amíg a kör kitalálja!", en: "Imitate an animal's sound until the group guesses it!"}}
-- {id: tod-0159, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Vallj be egy ártalmatlan dolgot, amit rendszeresen halogatsz!", en: "Admit a harmless thing you keep putting off!"}}
+- {id: tod-0159, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Beszélj a következő körödig úgy, mint egy túl kedves telefonos ügyintéző!", en: "Talk like an overly friendly call centre agent until your next turn!"}}
 - {id: tod-0160, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Beszélj húsz másodpercig úgy, hogy minden mondatod kérdéssel végződjön!", en: "Speak for twenty seconds so that every sentence ends as a question!"}}
 - {id: tod-0161, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Találj ki reklámszöveget a cipődhöz egy mondatban!", en: "Come up with an ad slogan for your shoe in one sentence!"}}
 - {id: tod-0162, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Kérj a körtől egy szót, és foglald bele egy romantikus bókba!", en: "Ask the group for a word and work it into a romantic compliment!"}}
-- {id: tod-0163, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondd el a legrosszabb frizurád történetét egy mondatban!", en: "Tell the story of your worst haircut in one sentence!"}}
+- {id: tod-0163, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Hívd fel képzeletben a fodrászodat, és tegyél panaszt a hajad nevében!", en: "Make a pretend call to your hairdresser and complain on behalf of your hair!"}}
 - {id: tod-0164, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Dúdolj el egy dallamot csukott szájjal, míg valaki felismeri!", en: "Hum a tune with your mouth closed until someone recognizes it!"}}
 - {id: tod-0165, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Beszélj tíz másodpercig nagyon lassan, majd tíz másodpercig nagyon gyorsan!", en: "Speak very slowly for ten seconds, then very fast for ten seconds!"}}
-- {id: tod-0166, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Nevezz meg egy furcsa ételpárosítást, amelyet kedvelsz!", en: "Name a weird food combination you like!"}}
+- {id: tod-0166, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Kérd meg egy tárgy kezét térden állva!", en: "Propose to an object on one knee!"}}
 - {id: tod-0167, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondj három túlzó dicséretet egy közeli tárgyról!", en: "Give three exaggerated praises to a nearby object!"}}
 - {id: tod-0168, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Kérd meg a többieket, hogy válasszanak neked egy új becenevet erre a körre!", en: "Ask the others to pick a new nickname for you for this round!"}}
 - {id: tod-0169, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondd el egy mondatban, miért lennél szörnyű kalóz!", en: "Say in one sentence why you would make a terrible pirate!"}}
@@ -172,33 +172,33 @@
 - {id: tod-0171, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Sorolj fel öt kifogást, amellyel elkerülnéd a mosogatást!", en: "Name five excuses you'd use to avoid washing the dishes!"}}
 - {id: tod-0172, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondd el a kedvenc filmed történetét három szóban!", en: "Tell the story of your favorite movie in three words!"}}
 - {id: tod-0173, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Tapsolj el egy dallamot, és hagyd, hogy a kör kitalálja!", en: "Clap a melody and let the group guess it!"}}
-- {id: tod-0174, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Meséld el a legfurcsább álmodat egy mondatban!", en: "Tell your weirdest dream in one sentence!"}}
+- {id: tod-0174, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Játszd el fél percben a legfurcsább álmodat!", en: "Act out your weirdest dream in thirty seconds!"}}
 - {id: tod-0175, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Alkoss egy túlzottan lelkes köszöntést egy későn érkező vendégnek!", en: "Give an overly enthusiastic greeting to a guest who arrives late!"}}
-- {id: tod-0176, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Valld be, milyen füllentéssel kerültél már el egy kellemetlen beszélgetést!", en: "Admit what excuse you've used to get out of an awkward conversation!"}}
-- {id: tod-0177, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondd el, milyen munkahelyi feladatot végeztél már félvállról!", en: "Tell about a work task you've done half-heartedly!"}}
-- {id: tod-0178, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Nevezz meg egy vásárlást, amely miatt később aggódtál a pénzedért!", en: "Name a purchase that later made you worry about your money!"}}
-- {id: tod-0179, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mesélj el egy vitát, amelyet egy lakótársaddal a rend miatt folytattál!", en: "Tell about an argument you had with a roommate about tidiness!"}}
-- {id: tod-0180, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Valld be, milyen szokásodat próbáltad elrejteni egy randin!", en: "Admit what habit you tried to hide on a date!"}}
+- {id: tod-0176, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondj le fél perc alatt egy képzelt programot a leghihetetlenebb kifogással!", en: "Cancel an imaginary plan in thirty seconds with the wildest excuse!"}}
+- {id: tod-0177, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Játszd el, hogyan dolgozol, amikor a főnök néz, és hogyan, amikor nem!", en: "Act out how you work when the boss is watching and when not!"}}
+- {id: tod-0178, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondd meg, mennyit költöttél a legdrágább dologra, ami most rajtad van!", en: "Say how much you paid for the most expensive thing you are wearing!"}}
+- {id: tod-0179, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Játszd el a legidegesítőbb lakótársat, akivel valaha éltél!", en: "Impersonate the most annoying person you have ever lived with!"}}
+- {id: tod-0180, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Játszd el, hogyan viselkedsz egy első randin!", en: "Act out how you behave on a first date!"}}
 - {id: tod-0181, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mutasd meg a telefonod képernyőidejét, és magyarázd meg a legnagyobb tételt!", en: "Show your screen time and justify the biggest item!"}}
-- {id: tod-0182, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Nevezd meg azt a közösségi oldalt, ahol a legtöbb időt vesztegeted!", en: "Name the social media site where you waste the most time!"}}
-- {id: tod-0183, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mesélj egy utazásról, amelyen megbántad a választott programot!", en: "Tell about a trip where you regretted the activity you chose!"}}
-- {id: tod-0184, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Valld be, melyik egészségügyi ellenőrzést halogatod a legtovább!", en: "Admit which health check-up you're putting off the longest!"}}
+- {id: tod-0182, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mutasd meg a legrégebbi fotót a közösségi oldaladon!", en: "Show the oldest photo on your social media!"}}
+- {id: tod-0183, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Hagyd, hogy a kör megnézze a telefonod kezdőképernyőjét, és véleményezze!", en: "Let the group look at your phone's home screen and give their verdict!"}}
+- {id: tod-0184, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Fogadj meg valamit hangosan, amit egy héten belül végre elintézel!", en: "Vow out loud to finally sort out one thing within a week!"}}
 - {id: tod-0185, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Olvasd fel a keresési előzményeid közül az egyik vállalhatót, és magyarázd meg!", en: "Read out one presentable item from your search history and explain it!"}}
 - {id: tod-0186, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondd el, melyik jelenlévőnek tartozol egy bocsánatkéréssel vagy köszönettel!", en: "Say which person here you owe an apology or a thank you!"}}
-- {id: tod-0187, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mesélj arról, mikor érezted magad kellemetlenül vendégként!", en: "Tell about a time you felt uncomfortable as a guest!"}}
-- {id: tod-0188, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Valld be, milyen rossz szokásod zavarja leginkább a környezetedet!", en: "Admit which bad habit of yours bothers the people around you most!"}}
-- {id: tod-0189, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondd el, milyen feladaton kaptál össze egy kollégáddal!", en: "Tell what task you clashed with a coworker over!"}}
-- {id: tod-0190, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Nevezz meg egy dolgot, amit egy korábbi kapcsolatodból tanultál!", en: "Name something you learned from a past relationship!"}}
-- {id: tod-0191, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Meséld el, mikor kértél utoljára bocsánatot valakitől!", en: "Tell when you last apologized to someone!"}}
-- {id: tod-0192, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Valld be, milyen kényelmetlen igazságot hallgattál el egy barátod előtt!", en: "Admit what uncomfortable truth you kept from a friend!"}}
-- {id: tod-0193, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Valld be a körnek, mi volt a legkínosabb intim félreértésed!", en: "Admit to the group your most embarrassing intimate misunderstanding!"}}
-- {id: tod-0194, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Valld be, mi a legmerészebb dolog, amit valaha egy buliban csináltál!", en: "Admit the boldest thing you have ever done at a party!"}}
-- {id: tod-0195, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Meséld el a legkínosabb dolgot, ami egy szállodai szobában történt veled!", en: "Tell the most embarrassing thing that happened to you in a hotel room!"}}
+- {id: tod-0187, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Játszd el, hogyan próbálsz eljönni egy unalmas vendégségből!", en: "Act out how you try to get away from a boring visit!"}}
+- {id: tod-0188, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Hagyd, hogy mindenki egy szóval megmondja a legrosszabb szokásodat!", en: "Let everyone name your worst habit in one word!"}}
+- {id: tod-0189, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Játszd el a legidegesítőbb kollégádat egy megbeszélésen!", en: "Impersonate your most annoying coworker in a meeting!"}}
+- {id: tod-0190, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Írj a kör előtt szóban egy hirdetést: Eladó az exem!", en: "Improvise an advert for the group: my ex for sale!"}}
+- {id: tod-0191, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Kérj bocsánatot drámaian valakitől a körből, és mondd meg, miért!", en: "Apologize dramatically to someone here and say what for!"}}
+- {id: tod-0192, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondj egy őszinte kritikát és egy őszinte dicséretet a jobb oldali szomszédodnak!", en: "Give your right-hand neighbor one honest criticism and one honest compliment!"}}
+- {id: tod-0193, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Mondj egy hétköznapi mondatot a legcsábítóbb hangodon!", en: "Say an everyday sentence in your most seductive voice!"}}
+- {id: tod-0194, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Olvasd fel egy üzeneted a telefonodról úgy, mintha erotikus regény lenne!", en: "Read out a text from your phone as if it were an erotic novel!"}}
+- {id: tod-0195, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Flörtölj fél percig egy bútordarabbal!", en: "Flirt with a piece of furniture for thirty seconds!"}}
 - {id: tod-0196, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Valld be, milyen keresésedet lenne a legkínosabb kivetítve látnod!", en: "Admit which search of yours would be most embarrassing to see on a big screen!"}}
-- {id: tod-0197, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Mondd el, mi a legvakmerőbb dolog, amit szerelemből tettél!", en: "Tell the most reckless thing you have done for love!"}}
-- {id: tod-0198, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Meséld el, milyen elszólásod miatt pirultál el egy ünnepi beszéd közben!", en: "Tell what slip of the tongue made you blush during a celebratory speech!"}}
-- {id: tod-0199, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Valld be, mikor próbáltál flörtölni úgy, hogy nagyon félresikerült!", en: "Admit a time you tried to flirt and it went badly wrong!"}}
-- {id: tod-0200, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Mondd el, milyen kellemetlen részlet derült ki rólad egy iskolai találkozón!", en: "Tell what uncomfortable detail about you came out at a school reunion!"}}
+- {id: tod-0197, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Mondd ki, kivel csókolóznál a jelenlévők közül, és indokold meg!", en: "Say who here you would kiss, and why!"}}
+- {id: tod-0198, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Mondj esküvői beszédet a két szomszédodnak, benne egy botrányos részlettel!", en: "Give a wedding speech for your two neighbors with one scandalous detail!"}}
+- {id: tod-0199, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Vesd be a legjobb csajozós vagy pasizós dumádat a veled szemben ülőn!", en: "Try your best pick-up line on the person across from you!"}}
+- {id: tod-0200, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Hagyd, hogy a kör kitaláljon neked egy pikáns becenevet, és viseld a játék végéig!", en: "Let the group give you a spicy nickname to keep for the rest of the game!"}}
 - {id: tod-0201, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mit szervezel túl, amikor rád bízzák a programot?", en: "What do you over-organize when the plans are left to you?"}}
 - {id: tod-0202, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen becenevet adtál magadban valakinek, akinek nem tudtad a nevét?", en: "What nickname did you secretly give someone whose name you did not know?"}}
 - {id: tod-0203, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik ételt tanultad meg a legtöbb próbálkozás után?", en: "Which dish took you the most attempts to get right?"}}
@@ -217,9 +217,9 @@
 - {id: tod-0216, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik születésnapod sikerült a legrosszabbul, és miért?", en: "Which of your birthdays went worst, and why?"}}
 - {id: tod-0217, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mit rejtesz el gyorsan, ha váratlan vendég csönget?", en: "What do you quickly hide when an unexpected guest rings?"}}
 - {id: tod-0218, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi az az étel, amit sokáig rosszul ejtettél ki vagy félreértettél?", en: "Which food did you mispronounce or misunderstand for ages?"}}
-- {id: tod-0219, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Miben derült ki rólad meglepetésre, hogy jó vagy?", en: "What did you surprise everyone by being good at?"}}
+- {id: tod-0219, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Miben tartod magad jobbnak bárkinél ebben a szobában?", en: "What do you think you do better than anyone in this room?"}}
 - {id: tod-0220, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen apróságban vagy teljesen megbízhatatlan?", en: "What small thing are you completely unreliable at?"}}
-- {id: tod-0221, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik tábori vagy kirándulós emlékeden mosolyogsz ma is?", en: "Which camp or trip memory still makes you smile?"}}
+- {id: tod-0221, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Kire hagytad rá egyszer, hogy ő vigye el a balhét helyetted?", en: "Whom did you once let take the blame for you?"}}
 - {id: tod-0222, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi a legfurcsább dolog, amit valaha megjavítani próbáltál?", en: "What is the oddest thing you ever tried to repair?"}}
 - {id: tod-0223, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik ünnepi készülődés ment nálatok teljesen félre?", en: "Which holiday preparation went completely wrong at your place?"}}
 - {id: tod-0224, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik ruhában vagy cipőben jártál a legrosszabbul az időjárás miatt?", en: "When did the weather punish you most for your clothes or shoes?"}}
@@ -229,7 +229,7 @@
 - {id: tod-0228, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mit törtél el, amiről máig nem tud a tulajdonosa?", en: "What did you break that the owner still does not know about?"}}
 - {id: tod-0229, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mit eszel, ha senki sem látja, és lusta vagy főzni?", en: "What do you eat when nobody is watching and you cannot be bothered to cook?"}}
 - {id: tod-0230, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Miről tudnál felkészülés nélkül tíz percig beszélni?", en: "What could you talk about for ten minutes without preparing?"}}
-- {id: tod-0231, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik régi fényképed hoz jókedvre?", en: "Which of your old photos puts you in a good mood?"}}
+- {id: tod-0231, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik régi fényképedet tüntetnéd el örökre?", en: "Which old photo of yours would you make disappear forever?"}}
 - {id: tod-0232, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legnagyobb bakid egy iskolai szereplés közben?", en: "What was your biggest blunder during a school performance?"}}
 - {id: tod-0233, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik dalra kezdesz táncolni akkor is, ha épp nem kellene?", en: "Which song makes you dance even when you really should not?"}}
 - {id: tod-0234, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik helyre nem mersz visszamenni egy kínos eset miatt?", en: "Where do you not dare go back to because of an awkward incident?"}}
@@ -239,11 +239,11 @@
 - {id: tod-0238, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen szabályt vezetnél be a barátaidnak, hogy téged ne idegesítsenek?", en: "What rule would you make for your friends so they stop annoying you?"}}
 - {id: tod-0239, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen konyhai tévhitben éltél sokáig?", en: "What kitchen myth did you believe for a long time?"}}
 - {id: tod-0240, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik témánál tudják a barátaid, hogy most órákig beszélni fogsz?", en: "Which topic tells your friends you are about to talk for hours?"}}
-- {id: tod-0241, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legszebb kilátás, amit másokkal együtt láttál?", en: "What was the most beautiful view you saw together with others?"}}
+- {id: tod-0241, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik híres látnivaló volt a legnagyobb csalódás?", en: "Which famous sight was your biggest letdown?"}}
 - {id: tod-0242, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik hobbiba fektettél a legtöbb pénzt a legkevesebb eredménnyel?", en: "Which hobby cost you the most for the least result?"}}
-- {id: tod-0243, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen szerepet választanál egy közös kincskeresésben?", en: "Which role would you choose in a shared treasure hunt?"}}
+- {id: tod-0243, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mit csinálnál a kincsekkel, ha a jelenlévők nélkül találnád meg?", en: "What would you do with a treasure if you found it without the others here?"}}
 - {id: tod-0244, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik édességből nem tudsz megállni, és mit teszel, hogy ne derüljön ki?", en: "Which sweet can you not stop eating, and how do you cover it up?"}}
-- {id: tod-0245, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi volt a legkedvesebb segítség, amit váratlanul kaptál?", en: "What was the kindest help you received unexpectedly?"}}
+- {id: tod-0245, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Milyen szívességgel tartozol valakinek, amit remélsz, hogy elfelejtett?", en: "What favor do you owe someone and hope they have forgotten?"}}
 - {id: tod-0246, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Kinek a helyében lennél egy napig kíváncsiságból a jelenlévők közül, és miért?", en: "Whose shoes here would you step into for a day out of curiosity, and why?"}}
 - {id: tod-0247, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Melyik meccs vagy verseny közben viselkedtél a legviccesebben?", en: "During which match or contest did you behave most ridiculously?"}}
 - {id: tod-0248, spice: 0, intimacy: 0, tags: [truth], text: {hu: "Mi a legfurcsább név, amit valaha egy tárgynak adtál?", en: "What is the oddest name you ever gave an object?"}}
@@ -300,102 +300,102 @@
 - {id: tod-0299, spice: 3, intimacy: 1, tags: [truth], text: {hu: "Mi volt a legkínosabb elszólásod egy munkahelyi ünnepségen?", en: "What was your most embarrassing slip at a work celebration?"}}
 - {id: tod-0300, spice: 3, intimacy: 1, tags: [truth], text: {hu: "Melyik alkalmi kapcsolatodról derült ki egy vendégségben, hogy mások is tudnak róla?", en: "Which casual fling of yours turned out at a visit to be known by others too?"}}
 - {id: tod-0301, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Olvasd fel a legutóbb küldött emojidat, és játszd el az arcoddal!", en: "Name the last emoji you sent and act it out with your face!"}}
-- {id: tod-0302, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj egy kedves üdvözlést a veled szemben ülőnek!", en: "Say a kind hello to the person sitting across from you!"}}
-- {id: tod-0303, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Számolj el harmincig ötösével!", en: "Count to thirty by fives!"}}
+- {id: tod-0302, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Köszönj mindenkinek a körben más-más hangon!", en: "Greet everyone in the circle in a different voice!"}}
+- {id: tod-0303, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Számolj harmincig úgy, mintha minden szám egyre jobban felháborítana!", en: "Count to thirty as if each number outraged you more!"}}
 - {id: tod-0304, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Koppints hármat a térdeden, majd ismételd meg a ritmust tapsolva!", en: "Tap your knee three times, then repeat the rhythm by clapping!"}}
 - {id: tod-0305, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj öt dolgot, amit látsz, mindegyiket más hangszínen!", en: "Name five things you can see, each in a different voice!"}}
 - {id: tod-0306, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj egy mondatot visszafelé, szavanként, gondolkodás nélkül!", en: "Say a sentence with its words in reverse order without stopping to think!"}}
 - {id: tod-0307, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Énekeld el, hogy éhes vagy, operaáriaként!", en: "Sing that you are hungry as an opera aria!"}}
-- {id: tod-0308, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki egy nevet egy barátságos sárkánynak!", en: "Come up with a name for a friendly dragon!"}}
+- {id: tod-0308, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Játszd el, hogy sárkány vagy, akinek elfogyott a tüze!", en: "Act like a dragon that has run out of fire!"}}
 - {id: tod-0309, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Érintsd össze felváltva a hüvelykujjadat a többi ujjaddal tíz másodpercig!", en: "Touch your thumb to your other fingers one after another for ten seconds!"}}
 - {id: tod-0310, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Kérj egy szót a körtől, és énekeld el egy gyerekdal dallamára!", en: "Ask the group for a word and sing it to a nursery tune!"}}
 - {id: tod-0311, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Beszélj húsz másodpercig egy kanálról úgy, hogy egyszer sem akadsz meg!", en: "Talk about a spoon for twenty seconds without hesitating once!"}}
 - {id: tod-0312, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Hagyd, hogy a jobb oldali szomszédod beállítsa a frizurádat, és viseld egy körig!", en: "Let your right-hand neighbor style your hair and keep it for one round!"}}
-- {id: tod-0313, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki egy rövid jelszót egy vidám csapatnak!", en: "Come up with a short motto for a cheerful team!"}}
+- {id: tod-0313, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Tarts motivációs beszédet egy csapatnak, amely most kapott ki húsz nullára!", en: "Give a pep talk to a team that has just lost twenty nil!"}}
 - {id: tod-0314, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Cseréld meg a két cipődet vagy zoknidat, és maradj így a következő körödig!", en: "Swap your shoes or socks over and stay like that until your next turn!"}}
 - {id: tod-0315, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd fel kétszer gyorsan hiba nélkül: Mit sütsz, kis szűcs?", en: "Say this twice fast without a mistake: red lorry, yellow lorry!"}}
 - {id: tod-0316, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Menj el az ajtóig és vissza lassított felvételben, drámai zenét dúdolva!", en: "Walk to the door and back in slow motion while humming dramatic music!"}}
 - {id: tod-0317, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Dobold el az asztalon egy ismert dal ritmusát, amíg valaki ki nem találja!", en: "Drum the rhythm of a well-known song on the table until someone guesses it!"}}
-- {id: tod-0318, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Kérj egy betűt a körből, és mondj vele kezdődő ételt!", en: "Ask the group for a letter and name a food that starts with it!"}}
+- {id: tod-0318, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Kérj egy betűt, és mondj vele tíz másodperc alatt öt ételt!", en: "Ask for a letter and name five foods with it in ten seconds!"}}
 - {id: tod-0319, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Nevettesd meg a tőled balra ülőt fél percen belül, hozzáérés nélkül!", en: "Make the person on your left laugh within thirty seconds without touching them!"}}
 - {id: tod-0320, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Utánozd tapsolással az eső kopogását tíz másodpercig!", en: "Imitate the sound of rain by clapping for ten seconds!"}}
 - {id: tod-0321, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Sorolj fel hat dolgot, ami zöld, mielőtt a kör tízig számol!", en: "Name six green things before the group counts to ten!"}}
 - {id: tod-0322, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd ki egymás után háromszor: sárga bögre, görbe bögre!", en: "Say three times in a row: yellow mug, crooked mug!"}}
 - {id: tod-0323, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki egy címet egy macskáról szóló mesének!", en: "Come up with a title for a story about a cat!"}}
 - {id: tod-0324, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Dicsérd meg magad fél percig megállás nélkül!", en: "Praise yourself for thirty seconds without stopping!"}}
-- {id: tod-0325, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Rajzolj az ujjaddal egy csillagot a levegőbe!", en: "Draw a star in the air with your finger!"}}
+- {id: tod-0325, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Játszd el, hogy láthatatlan falba ütközöl, és keresed az ajtót!", en: "Act out walking into an invisible wall and looking for the door!"}}
 - {id: tod-0326, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj öt dolgot a hűtődből, amíg egy lábon állsz!", en: "Name five things in your fridge while standing on one leg!"}}
 - {id: tod-0327, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Sorold fel a körben ülőket cipőméret szerint, ahogy szerinted következnek!", en: "Rank everyone in the circle by shoe size as you guess it!"}}
 - {id: tod-0328, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Kérd meg a melletted ülőt, hogy mondjon egy állatot, majd nevezz meg egy másikat ugyanazzal a kezdőbetűvel!", en: "Ask the person next to you to name an animal, then name another with the same first letter!"}}
 - {id: tod-0329, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Tartsd a tekintetedet a veled szemben ülőn, és ne nevess húsz másodpercig!", en: "Hold eye contact with the person opposite without laughing for twenty seconds!"}}
-- {id: tod-0330, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki egy egymondatos történetet egy piros esernyőről!", en: "Make up a one-sentence story about a red umbrella!"}}
+- {id: tod-0330, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj el egy rémtörténetet, amelyben a gyilkos egy esernyő!", en: "Tell a horror story in which the killer is an umbrella!"}}
 - {id: tod-0331, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Írd le a nevedet a levegőbe a csípőddel!", en: "Write your name in the air with your hips!"}}
 - {id: tod-0332, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Sorold fel a körben ülők keresztnevét visszafelé, megállás nélkül!", en: "Say the names of everyone in the circle in reverse order without stopping!"}}
 - {id: tod-0333, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Kopogj egyet, tapsolj kettőt, majd ismételd meg a sort háromszor!", en: "Knock once, clap twice, then repeat the sequence three times!"}}
-- {id: tod-0334, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Nevezz meg három dolgot, ami kellemesen meleg!", en: "Name three things that are pleasantly warm!"}}
-- {id: tod-0335, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj egy mondatot, amelyben szerepel a hegy és a méz szó!", en: "Say a sentence with the words mountain and honey!"}}
+- {id: tod-0334, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Vitatkozz magaddal két hangon arról, hogy nyitva legyen-e az ablak!", en: "Argue with yourself in two voices about opening the window!"}}
+- {id: tod-0335, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Játszd el, hogy medve vagy, aki most találta meg a mézet!", en: "Act like a bear that has just found the honey!"}}
 - {id: tod-0336, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Tapsolj minden alkalommal, ha valaki kimondja az igen szót, amíg újra te következel!", en: "Clap every time someone says yes until it is your turn again!"}}
 - {id: tod-0337, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Tarts meg egy tollat az orrod és a felső ajkad között tíz másodpercig!", en: "Hold a pen between your nose and upper lip for ten seconds!"}}
-- {id: tod-0338, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Kérj egy színt a körből, és nevezz meg három ilyen színű tárgyat!", en: "Ask the group for a color and name three objects of that color!"}}
+- {id: tod-0338, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Hozz valamit a szobából húsz másodperc alatt, ami piros!", en: "Fetch something red from the room within twenty seconds!"}}
 - {id: tod-0339, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd el, mit csináltál ma, visszafelé, a végétől az elejéig!", en: "Describe your day backwards, from the end to the start!"}}
 - {id: tod-0340, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Számolj vissza tíztől, és minden páros számnál csettints!", en: "Count down from ten and snap your fingers at every even number!"}}
 - {id: tod-0341, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Hívd ki a jobb oldali szomszédodat szkanderre vagy hüvelykujj-birkózásra!", en: "Challenge your right-hand neighbor to a thumb war!"}}
-- {id: tod-0342, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Találj ki egy vidám nevet egy kishajónak!", en: "Come up with a cheerful name for a little boat!"}}
-- {id: tod-0343, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj három szót, amely a télre emlékeztet!", en: "Say three words that remind you of winter!"}}
+- {id: tod-0342, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Játszd el egy süllyedő hajó kapitányát, aki szerint minden rendben!", en: "Play the captain of a sinking ship who insists all is well!"}}
+- {id: tod-0343, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mutasd be mozdulatokkal, hogyan öltözöl fel tetőtől talpig a nagy hidegre!", en: "Mime getting dressed from head to toe for the freezing cold!"}}
 - {id: tod-0344, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Csukd be a szemed, és mondd meg három ember pólójának a színét!", en: "Close your eyes and name the color of three people's tops!"}}
 - {id: tod-0345, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Válaszolj a kör három kérdésére úgy, hogy csak nyávogsz!", en: "Answer three questions from the group by meowing only!"}}
-- {id: tod-0346, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd ki a hónapok közül azokat, amelyek a j betűvel kezdődnek!", en: "Say the months that start with the letter J!"}}
+- {id: tod-0346, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondd ki a hónapokat ábécésorrendben!", en: "Say the months in alphabetical order!"}}
 - {id: tod-0347, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Kérd meg a kört, hogy válasszon egy szót, és mondj hozzá egy rímet!", en: "Ask the group to pick a word and say a rhyme for it!"}}
 - {id: tod-0348, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Mondj egy lelkes beszédet tíz másodpercben a mellette ülő hajáról!", en: "Give a passionate ten-second speech about your neighbor's hair!"}}
-- {id: tod-0349, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Nevezz meg négy dolgot, amelyet meg lehet osztani a barátokkal!", en: "Name four things that can be shared with friends!"}}
+- {id: tod-0349, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Oszd el a jelenlévőket egy zombifilm szereplőire, és mondd meg, ki hal meg előbb!", en: "Cast everyone here in a zombie film and say who dies first!"}}
 - {id: tod-0350, spice: 0, intimacy: 0, tags: [dare], text: {hu: "Hagyd, hogy a kör válasszon egy pózt, és tartsd meg a következő játékosig!", en: "Let the group choose a pose and hold it until the next player is done!"}}
 - {id: tod-0351, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondd el a kedvenc ételed nevét három különböző érzelemmel!", en: "Say the name of your favorite dish with three different emotions!"}}
 - {id: tod-0352, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Találj ki egy túlzó reklámmondatot egy zoknihoz!", en: "Come up with an exaggerated ad line for a sock!"}}
-- {id: tod-0353, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Vallj be egy apró tévedést, amit sokáig nem vettél észre!", en: "Admit a small mistake you didn't notice for a long time!"}}
+- {id: tod-0353, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Játszd el, hogyan nézel, amikor nem érted, de bólogatsz!", en: "Show the face you make when you do not understand but nod along!"}}
 - {id: tod-0354, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondj búcsúbeszédet egy elfogyott süteménynek két mondatban!", en: "Give a farewell speech to a cake that's all gone in two sentences!"}}
 - {id: tod-0355, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mutasd meg az arcoddal, hogyan reagálsz egy váratlan dicséretre!", en: "Show with your face how you react to an unexpected compliment!"}}
 - {id: tod-0356, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Add el a jobb oldali szomszédodat a körnek egy harminc másodperces reklámban!", en: "Sell your right-hand neighbor to the group in a thirty-second advert!"}}
-- {id: tod-0357, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondd el, milyen ártalmatlan divatot próbáltál ki kíváncsiságból!", en: "Tell about a harmless fashion you tried out of curiosity!"}}
+- {id: tod-0357, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Vonulj végig a szobán egy borzalmas új divat bemutatójaként!", en: "Walk the room as the model for a dreadful new fashion!"}}
 - {id: tod-0358, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Beszélj tizenöt másodpercig úgy, hogy minden szót eltúlzottan tagolsz!", en: "Speak for fifteen seconds overpronouncing every word!"}}
-- {id: tod-0359, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Nevezz meg egy feladatot, amelyhez indokolatlanul sokáig készülődtél!", en: "Name a task you spent unreasonably long getting ready for!"}}
+- {id: tod-0359, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Játszd el fél percben, hogyan készülsz el reggel késésben!", en: "Act out in thirty seconds how you get ready when running late!"}}
 - {id: tod-0360, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Találj ki egy vicces nevet egy nagyon lassú tánclépésnek!", en: "Come up with a funny name for a very slow dance step!"}}
 - {id: tod-0361, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondd el egy mondatban, mi a legbénább dolog, amit ma csináltál!", en: "Say in one sentence the clumsiest thing you did today!"}}
 - {id: tod-0362, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondj el egy verssort a lehető legdrámaibban, térden állva!", en: "Recite a line of poetry as dramatically as you can, down on one knee!"}}
 - {id: tod-0363, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Utánozd a hangoddal egy álmos macska reggeli köszönését!", en: "Imitate with your voice a sleepy cat's morning greeting!"}}
-- {id: tod-0364, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Vallj be egy jelentéktelen dolgot, amiben túlságosan versengő vagy!", en: "Admit a trivial thing you're far too competitive about!"}}
+- {id: tod-0364, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Vívj drámai párbajt a bal oldali szomszédoddal láthatatlan karddal!", en: "Fight a dramatic duel with your left-hand neighbor using invisible swords!"}}
 - {id: tod-0365, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondj egy udvarias mondatot úgy, mintha óriási titkot árulnál el!", en: "Say a polite sentence as if you were revealing a huge secret!"}}
 - {id: tod-0366, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Találj ki három kifogást arra, miért késett el egy teknős!", en: "Come up with three excuses for why a turtle was late!"}}
-- {id: tod-0367, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondd el egy mondatban, milyen bók hozott már zavarba!", en: "Say in one sentence what kind of compliment has embarrassed you!"}}
+- {id: tod-0367, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Hagyd, hogy három ember bókoljon neked, és csak annyit mondhatsz, hogy tudom!", en: "Let three people compliment you and reply only: I know!"}}
 - {id: tod-0368, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Próbálj tíz másodpercig komoly arcot vágni, miközben a többiek nevettetnek!", en: "Try to keep a serious face for ten seconds while the others try to make you laugh!"}}
-- {id: tod-0369, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Sorolj fel három dolgot, amelyből túlságosan sokáig válogatsz!", en: "Name three things you take far too long choosing!"}}
+- {id: tod-0369, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Játszd el, ahogy negyedórája állsz a nyitott hűtő előtt!", en: "Act out standing at the open fridge for a quarter of an hour!"}}
 - {id: tod-0370, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Köszöntsd a kört olyan hangosan, mintha egy nagy teremben lennétek!", en: "Greet the group as loudly as if you were in a huge hall!"}}
 - {id: tod-0371, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondj egy egymondatos bocsánatkérést egy elrontott sütemény nevében!", en: "Give a one-sentence apology on behalf of a ruined cake!"}}
-- {id: tod-0372, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mesélj el egy alkalmat, amikor félreismertél egy helyzetet!", en: "Tell about a time you misjudged a situation!"}}
+- {id: tod-0372, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Játszd el, hogy egy vadidegent régi barátként üdvözölsz, aztán rájössz!", en: "Act out greeting a stranger as an old friend and then realizing!"}}
 - {id: tod-0373, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Találj ki egy furcsa, de ehető pizzafeltétet!", en: "Come up with a strange but edible pizza topping!"}}
 - {id: tod-0374, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Mondd ki a kedvenc színedet öt különböző hangsúllyal!", en: "Say your favorite color with five different emphases!"}}
 - {id: tod-0375, spice: 1, intimacy: 1, tags: [dare], text: {hu: "Kérj egy játékostól egy szót, és alkoss vele túlzó bókot!", en: "Ask a player for a word and make an exaggerated compliment with it!"}}
-- {id: tod-0376, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Valld be, milyen feladatra mondtad már, hogy kész vagy vele, pedig még dolgoztál rajta!", en: "Admit what task you've said was done when you were still working on it!"}}
-- {id: tod-0377, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondd el, melyik apró kiadásod gyűlt össze meglepően nagy összeggé!", en: "Tell which small expense of yours added up to a surprisingly large sum!"}}
-- {id: tod-0378, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mesélj egy családi nézeteltérésről, amelyben később változott a véleményed!", en: "Tell about a family disagreement where your opinion later changed!"}}
-- {id: tod-0379, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Valld be, milyen együttélési szabályt volt nehéz betartanod!", en: "Admit what house rule was hard for you to follow when living with others!"}}
-- {id: tod-0380, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondd el, milyen tulajdonság miatt léptél már vissza egy randitól!", en: "Say what quality made you pull out of a date!"}}
-- {id: tod-0381, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Nevezz meg egy baráti ígéretet, amelyet nehezen tudtál teljesíteni!", en: "Name a promise to a friend that you found hard to keep!"}}
-- {id: tod-0382, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mesélj egy bejegyzésedről, amelyet utólag inkább töröltél!", en: "Tell about a post of yours that you later deleted!"}}
-- {id: tod-0383, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Valld be, milyen tanulási célodat halogattad túl sokáig!", en: "Admit what study goal you put off for too long!"}}
+- {id: tod-0376, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Magyarázd meg a főnöködnek a kör előtt, miért nincs kész a munka!", en: "Explain to your boss, in front of the group, why the work is not done!"}}
+- {id: tod-0377, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Találd ki, melyik játékos költ a legtöbbet butaságra, és indokold!", en: "Name the player who spends the most on nonsense, and justify it!"}}
+- {id: tod-0378, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Játszd el a családod egy tipikus vasárnapi ebédjét, minden szereplővel!", en: "Act out your family's typical Sunday lunch, playing everyone!"}}
+- {id: tod-0379, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Olvass be fél percben egy képzelt lakótársnak, aki sosem mosogat!", en: "Tell off an imaginary flatmate who never washes up, for thirty seconds!"}}
+- {id: tod-0380, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Szakíts egy tárggyal úgy, hogy ne bántsd meg!", en: "Break up with an object without hurting its feelings!"}}
+- {id: tod-0381, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondd meg, melyik jelenlévőt hívnád fel hajnali háromkor bajban, és miért!", en: "Say who here you would call in trouble at three in the morning, and why!"}}
+- {id: tod-0382, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Diktálj a körnek egy tökéletesen hazug közösségi bejegyzést a mai napodról!", en: "Dictate a completely dishonest social media post about your day!"}}
+- {id: tod-0383, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondd el, mit írna rólad egy kegyetlenül őszinte önéletrajz!", en: "Recite what a brutally honest CV would say about you!"}}
 - {id: tod-0384, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondd el, mikor tettél úgy, mintha jól éreznéd magad, pedig menekülni akartál!", en: "Tell about a time you pretended to have fun while wanting to escape!"}}
-- {id: tod-0385, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Nevezz meg egy szokást, amelyen a pihenésed érdekében változtatnál!", en: "Name a habit you'd change for the sake of your rest!"}}
-- {id: tod-0386, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mesélj egy utazásról, amelyen nehezen alkalmazkodtál a többiekhez!", en: "Tell about a trip where you found it hard to adapt to the others!"}}
-- {id: tod-0387, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Valld be, milyen munkahelyi beszélgetést halogattál kellemetlenség miatt!", en: "Admit what work conversation you put off because of the awkwardness!"}}
-- {id: tod-0388, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondd el, mire költöttél egyszer többet, mint eredetileg tervezted!", en: "Tell what you once spent more on than you originally planned!"}}
-- {id: tod-0389, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Nevezz meg egy helyzetet, amelyben másnaposan megbántad a késői lefekvést!", en: "Name a situation where you regretted going to bed late while hungover!"}}
-- {id: tod-0390, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mesélj arról, mikor nehezteltél egy barátodra anélkül, hogy szóltál volna!", en: "Tell about a time you resented a friend without telling them!"}}
-- {id: tod-0391, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Valld be, milyen rossz szokásodhoz ragaszkodsz a kritikák ellenére!", en: "Admit which bad habit you cling to despite the criticism!"}}
-- {id: tod-0392, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Mondd el, milyen döntésedről volt nehéz beszélned a családoddal!", en: "Tell what decision was hard to talk to your family about!"}}
+- {id: tod-0385, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Add át a telefonodat a bal oldali szomszédodnak a következő körödig!", en: "Hand your phone to your left-hand neighbor until your next turn!"}}
+- {id: tod-0386, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Válaszd ki, ki lenne itt a legrosszabb útitársad, és indokold meg!", en: "Pick who here would be your worst travel companion and say why!"}}
+- {id: tod-0387, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Kérj fizetésemelést a jobb oldali szomszédodtól, aki csak nemet mondhat!", en: "Ask your right-hand neighbor for a raise; they may only say no!"}}
+- {id: tod-0388, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Védd meg a legfölöslegesebb vásárlásodat, mintha bíróság előtt állnál!", en: "Defend your most pointless purchase as if in court!"}}
+- {id: tod-0389, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Játszd el, hogyan nézel ki egy másnapos hétfői értekezleten!", en: "Show what you look like at a hungover Monday meeting!"}}
+- {id: tod-0390, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Játszd el a „nem haragszom” mondatot háromféle haraggal!", en: "Say “I'm not angry” in three different kinds of angry!"}}
+- {id: tod-0391, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Kérd meg a kört, hogy egyszerre mutasson rá a legmakacsabb emberre!", en: "Get the group to point at the most stubborn person all at once!"}}
+- {id: tod-0392, spice: 2, intimacy: 1, tags: [dare], text: {hu: "Jelentsd be a családodnak a kör előtt, hogy cirkuszba szegődsz!", en: "Announce to your family, played by the group, that you are joining the circus!"}}
 - {id: tod-0393, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Valld be a körnek, mikor mondtál ki hangosan olyat, amit csak gondolni akartál!", en: "Admit to the group when you said out loud something you only meant to think!"}}
-- {id: tod-0394, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Meséld el, mikor hallott meg valaki egy nagyon kínos felnőtt vallomásodat!", en: "Tell about a time someone overheard a very embarrassing adult confession of yours!"}}
-- {id: tod-0395, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Mondd el, milyen merész megjegyzésed hangzott el véletlenül egy esküvőn!", en: "Tell what bold remark of yours slipped out at a wedding!"}}
-- {id: tod-0396, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Meséld el, mikor kellett észrevétlenül kiosonnod valahonnan reggel!", en: "Tell about a morning you had to sneak out of somewhere unnoticed!"}}
-- {id: tod-0397, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Meséld el, milyen intim üzeneted került egyszer rossz címzetthez!", en: "Tell what intimate message of yours once went to the wrong recipient!"}}
+- {id: tod-0394, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Suttogj a jobb oldali szomszédod fülébe valamit, amitől elpirul!", en: "Whisper something in your right-hand neighbor's ear to make them blush!"}}
+- {id: tod-0395, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Játszd el, hogyan csábítanál el valakit egy bevásárlókocsival!", en: "Show how you would seduce someone using a shopping trolley!"}}
+- {id: tod-0396, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Játszd el, hogyan osonsz ki reggel valakitől cipővel a kezedben!", en: "Act out sneaking out of someone's place in the morning, shoes in hand!"}}
+- {id: tod-0397, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Diktálj egy forró üzenetet, amelyet véletlenül a nagynénéd kap meg!", en: "Dictate a steamy message that your aunt receives by accident!"}}
 - {id: tod-0398, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Mondd el, kinek a neve csúszott ki a szádon a lehető legrosszabb pillanatban!", en: "Say whose name slipped out at the worst possible moment!"}}
 - {id: tod-0399, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Valld be, mikor buktál le egy titkolt randival!", en: "Admit when you were caught out on a secret date!"}}
-- {id: tod-0400, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Meséld el, mikor szóltak rád hangosan egy étteremben a viselkedésed miatt!", en: "Tell about the time you were loudly called out in a restaurant for your behavior!"}}
+- {id: tod-0400, spice: 3, intimacy: 1, tags: [dare], text: {hu: "Sorold be a kört aszerint, ki csókolhat a legjobban szerinted!", en: "Rank the group by who you think is the best kisser!"}}

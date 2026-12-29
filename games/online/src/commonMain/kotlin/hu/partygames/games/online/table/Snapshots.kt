@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -130,10 +132,14 @@ data class ChallengeData(
 class PhotoChallenge(private val cards: List<Card>) : TableGame<ChallengeData>() {
     override val meta = meta("photo-challenge", 3, 12)
     override val rules =
-        schema(rounds(3, 5, 8, default = 3), RuleSetting.Choice(TableRules.SECONDS, listOf(60, 90, 120), 60))
+        schema(
+            rounds(3, 5, 8, default = 3),
+            RuleSetting.Choice(TableRules.SECONDS, listOf(60, 90, 120), 60),
+            Grade.setting,
+        )
 
     override fun deal(context: SetupContext): Pair<ChallengeData, Int> {
-        val deck = cards.shuffledFor(context)
+        val deck = cards.dealt(context, context.rules.number(TableRules.ROUNDS))
         val rounds = minOf(context.rules.number(TableRules.ROUNDS), deck.size)
         return ChallengeData(deck, context.rules.number(TableRules.SECONDS)) to rounds
     }

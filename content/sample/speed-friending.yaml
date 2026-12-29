@@ -32,7 +32,7 @@
 - {id: sf-0031, spice: 0, intimacy: 0, text: {hu: "Melyik foglalkozást próbálnád ki egy napra?", en: "Which job would you try for a day?"}}
 - {id: sf-0032, spice: 0, intimacy: 0, text: {hu: "Mitől érzed magad otthon egy új helyen?", en: "What makes you feel at home in a new place?"}}
 - {id: sf-0033, spice: 0, intimacy: 0, text: {hu: "Milyen programot szerveznél egy vegyes korú társaságnak?", en: "What activity would you organise for a mixed-age group?"}}
-- {id: sf-0034, spice: 0, intimacy: 0, text: {hu: "Melyik gyümölcsöt fedeznéd fel új formában?", en: "Which fruit would you like to discover in a new form?"}}
+- {id: sf-0034, spice: 0, intimacy: 0, text: {hu: "Mi az, amit sosem ennél meg, és miért?", en: "What would you never eat, and why?"}}
 - {id: sf-0035, spice: 0, intimacy: 0, text: {hu: "Hogyan töltenél egy napot telefon nélkül?", en: "How would you spend a day without your phone?"}}
 - {id: sf-0036, spice: 0, intimacy: 0, text: {hu: "Milyen épületet néznél meg közelebbről?", en: "What building would you like to look at more closely?"}}
 - {id: sf-0037, spice: 0, intimacy: 0, text: {hu: "Melyik közös étkezésre emlékszel szívesen?", en: "Which shared meal do you remember fondly?"}}
@@ -40,16 +40,16 @@
 - {id: sf-0039, spice: 0, intimacy: 0, text: {hu: "Milyen ruhadarabban érzed magad különösen kényelmesen?", en: "What piece of clothing makes you feel especially comfortable?"}}
 - {id: sf-0040, spice: 0, intimacy: 0, text: {hu: "Hogyan képzelsz el egy igazán jó játszóteret?", en: "How do you picture a really good playground?"}}
 - {id: sf-0041, spice: 0, intimacy: 0, text: {hu: "Melyik nyelvet tanulnád meg szívesen, és miért?", en: "Which language would you love to learn, and why?"}}
-- {id: sf-0042, spice: 0, intimacy: 0, text: {hu: "Milyen hangokból állna össze egy nyugodt reggel?", en: "What sounds would make up a calm morning?"}}
+- {id: sf-0042, spice: 0, intimacy: 0, text: {hu: "Mi az első gondolatod, amikor megszólal az ébresztő?", en: "What is your first thought when the alarm goes off?"}}
 - {id: sf-0043, spice: 0, intimacy: 0, text: {hu: "Mit néznél meg először egy számodra új városban?", en: "What would you look at first in a city you do not know?"}}
 - {id: sf-0044, spice: 0, intimacy: 0, text: {hu: "Melyik társas feladatban érzed magad elemében?", en: "Which group task are you in your element with?"}}
-- {id: sf-0045, spice: 0, intimacy: 0, text: {hu: "Hogyan rendeznél be egy olvasósarkot?", en: "How would you furnish a reading corner?"}}
+- {id: sf-0045, spice: 0, intimacy: 0, text: {hu: "Mit vinnél magaddal egy lakatlan szigetre?", en: "What would you take to a desert island?"}}
 - {id: sf-0046, spice: 0, intimacy: 0, text: {hu: "Milyen uzsonnát szerettél régen?", en: "What snack did you use to love?"}}
 - {id: sf-0047, spice: 0, intimacy: 0, text: {hu: "Mitől lesz élvezetes számodra egy séta?", en: "What makes a walk enjoyable for you?"}}
 - {id: sf-0048, spice: 0, intimacy: 0, text: {hu: "Melyik sportot néznéd meg szívesen élőben?", en: "Which sport would you love to watch live?"}}
 - {id: sf-0049, spice: 0, intimacy: 0, text: {hu: "Milyen növényt nevelnél az ablakban?", en: "What plant would you grow on your windowsill?"}}
 - {id: sf-0050, spice: 0, intimacy: 0, text: {hu: "Hogyan töltenél egy napot a hegyekben?", en: "How would you spend a day in the mountains?"}}
-- {id: sf-0051, spice: 0, intimacy: 0, text: {hu: "Melyik ünnepi díszt készítenéd el saját kezűleg?", en: "Which holiday decoration would you make by hand?"}}
+- {id: sf-0051, spice: 0, intimacy: 0, text: {hu: "Melyik ünnepet törölnéd el, és miért?", en: "Which holiday would you abolish, and why?"}}
 - {id: sf-0052, spice: 0, intimacy: 0, text: {hu: "Milyen tulajdonságot értékelsz egy jó csapattársban?", en: "What quality do you value in a good teammate?"}}
 - {id: sf-0053, spice: 0, intimacy: 0, text: {hu: "Mit vinnél ajándékba egy frissen beköltözött szomszédnak?", en: "What would you give a neighbour who has just moved in?"}}
 - {id: sf-0054, spice: 0, intimacy: 0, text: {hu: "Melyik regényből készítenél filmet?", en: "Which novel would you turn into a film?"}}
@@ -60,21 +60,21 @@
 - {id: sf-0059, spice: 0, intimacy: 0, text: {hu: "Milyen témáról tudnál lelkesen mesélni?", en: "What topic could you talk about enthusiastically?"}}
 - {id: sf-0060, spice: 0, intimacy: 0, text: {hu: "Hogyan alakítanál át egy üres udvart közös használatra?", en: "How would you transform an empty yard for shared use?"}}
 - {id: sf-0061, spice: 0, intimacy: 0, text: {hu: "Melyik gyerekkori kirándulásod maradt meg benned?", en: "Which childhood trip has stayed with you?"}}
-- {id: sf-0062, spice: 0, intimacy: 0, text: {hu: "Milyen illatot választanál egy pékség bejáratához?", en: "What smell would you choose for a bakery entrance?"}}
+- {id: sf-0062, spice: 0, intimacy: 0, text: {hu: "Mire költötted életed legfölöslegesebb pénzét?", en: "What is the most pointless thing you ever spent money on?"}}
 - {id: sf-0063, spice: 0, intimacy: 0, text: {hu: "Kivel beszélgetnél szívesen egy órát, és miért?", en: "Who would you love to talk to for an hour, and why?"}}
 - {id: sf-0064, spice: 0, intimacy: 0, text: {hu: "Melyik évszakban indulnál hosszú vonatútra?", en: "In which season would you take a long train ride?"}}
 - {id: sf-0065, spice: 0, intimacy: 0, text: {hu: "Hogyan választanál társaságot egy főzőversenyhez?", en: "How would you choose a team for a cooking contest?"}}
 - {id: sf-0066, spice: 0, intimacy: 0, text: {hu: "Milyen különleges képességet adnál egy mesehősnek?", en: "What special power would you give a fairy-tale hero?"}}
-- {id: sf-0067, spice: 0, intimacy: 0, text: {hu: "Melyik dal nélküli zenemű hangulatát szereted?", en: "Which instrumental piece has a mood you love?"}}
+- {id: sf-0067, spice: 0, intimacy: 0, text: {hu: "Melyik dal volt rajtad ragadva a legtovább?", en: "Which song has been stuck in your head the longest?"}}
 - {id: sf-0068, spice: 0, intimacy: 0, text: {hu: "Mit tennél egy időkapszulába a jelenből?", en: "What would you put in a time capsule from today?"}}
-- {id: sf-0069, spice: 0, intimacy: 0, text: {hu: "Milyen feladatot vállalnál egy közös kertben?", en: "What task would you take on in a shared garden?"}}
+- {id: sf-0069, spice: 0, intimacy: 0, text: {hu: "Milyen szuperképességet választanál, ha csak hétköznapi dolgokra lenne jó?", en: "What superpower would you pick if it only worked for everyday things?"}}
 - {id: sf-0070, spice: 0, intimacy: 0, text: {hu: "Hogyan képzeled el a tökéletes piaci barangolást?", en: "How do you picture the perfect stroll through a market?"}}
 - {id: sf-0071, spice: 0, intimacy: 0, text: {hu: "Milyen gyerekkori álmodra emlékszel?", en: "What childhood dream do you remember?"}}
 - {id: sf-0072, spice: 0, intimacy: 0, text: {hu: "Milyen közlekedési eszközzel fedeznél fel egy szigetet?", en: "What vehicle would you explore an island with?"}}
 - {id: sf-0073, spice: 0, intimacy: 0, text: {hu: "Mitől lesz egy házigazda vendégszerető?", en: "What makes a host welcoming?"}}
 - {id: sf-0074, spice: 0, intimacy: 0, text: {hu: "Melyik kézműves technikát próbálnád ki?", en: "Which craft technique would you try?"}}
 - {id: sf-0075, spice: 0, intimacy: 0, text: {hu: "Hogyan nézne ki egy saját társasjátékod?", en: "What would your own board game look like?"}}
-- {id: sf-0076, spice: 0, intimacy: 0, text: {hu: "Milyen reggeli italt kínálnál egy vendégnek?", en: "What breakfast drink would you offer a guest?"}}
+- {id: sf-0076, spice: 0, intimacy: 0, text: {hu: "Mit szoktál titokban nassolni?", en: "What do you snack on in secret?"}}
 - {id: sf-0077, spice: 0, intimacy: 0, text: {hu: "Melyik természeti jelenséget figyelnéd meg közelről?", en: "Which natural phenomenon would you watch up close?"}}
 - {id: sf-0078, spice: 0, intimacy: 0, text: {hu: "Mit szerettél a legjobban az iskolai szünetekben?", en: "What did you love most about school breaks?"}}
 - {id: sf-0079, spice: 0, intimacy: 0, text: {hu: "Milyen zenére mozogsz szívesen?", en: "What music do you love to move to?"}}
@@ -82,17 +82,17 @@
 - {id: sf-0081, spice: 0, intimacy: 0, text: {hu: "Melyik ételnek adnál új nevet, és milyet?", en: "Which food would you rename, and to what?"}}
 - {id: sf-0082, spice: 0, intimacy: 0, text: {hu: "Milyen ajándék elkészítésében kérnél segítséget?", en: "What gift would you ask for help making?"}}
 - {id: sf-0083, spice: 0, intimacy: 0, text: {hu: "Mitől válik érdekessé egy múzeum számodra?", en: "What makes a museum interesting to you?"}}
-- {id: sf-0084, spice: 0, intimacy: 0, text: {hu: "Melyik madár hangját ismered fel szívesen?", en: "Which bird's song do you like to recognise?"}}
+- {id: sf-0084, spice: 0, intimacy: 0, text: {hu: "Milyen állat lennél, és miért?", en: "What animal would you be, and why?"}}
 - {id: sf-0085, spice: 0, intimacy: 0, text: {hu: "Hogyan terveznél meg egy kellemes vasárnapot?", en: "How would you plan a pleasant Sunday?"}}
 - {id: sf-0086, spice: 0, intimacy: 0, text: {hu: "Milyen történetet mesélnél egy tábortűznél?", en: "What story would you tell by a campfire?"}}
-- {id: sf-0087, spice: 0, intimacy: 0, text: {hu: "Melyik hétköznapi tárgy formáját találod szépnek?", en: "Which everyday object do you find beautifully shaped?"}}
+- {id: sf-0087, spice: 0, intimacy: 0, text: {hu: "Melyik tárgyadhoz ragaszkodsz teljesen indokolatlanul?", en: "Which of your things are you unreasonably attached to?"}}
 - {id: sf-0088, spice: 0, intimacy: 0, text: {hu: "Mit próbálnál ki egy tengerparti nyaraláson?", en: "What would you try on a seaside holiday?"}}
 - {id: sf-0089, spice: 0, intimacy: 0, text: {hu: "Milyen közös játékot javasolnál egy vonatútra?", en: "What group game would you suggest for a train journey?"}}
 - {id: sf-0090, spice: 0, intimacy: 0, text: {hu: "Hogyan választasz filmet egy társasággal?", en: "How do you choose a film with a group?"}}
-- {id: sf-0091, spice: 0, intimacy: 0, text: {hu: "Melyik fűszer illata hoz jó hangulatba?", en: "Which spice's smell puts you in a good mood?"}}
+- {id: sf-0091, spice: 0, intimacy: 0, text: {hu: "Mi az, amiben a családod szerint reménytelen vagy?", en: "What does your family say you are hopeless at?"}}
 - {id: sf-0092, spice: 0, intimacy: 0, text: {hu: "Milyen lenne egy vidám iskolai kirándulás programja?", en: "What would a fun school trip programme look like?"}}
 - {id: sf-0093, spice: 0, intimacy: 0, text: {hu: "Mit fedeznél fel szívesen egy erdei ösvény végén?", en: "What would you love to discover at the end of a forest path?"}}
-- {id: sf-0094, spice: 0, intimacy: 0, text: {hu: "Melyik régi mesterség munkáját néznéd meg?", en: "Which old craft would you like to watch?"}}
+- {id: sf-0094, spice: 0, intimacy: 0, text: {hu: "Melyik korban éltél volna a legszívesebben?", en: "Which era would you most like to have lived in?"}}
 - {id: sf-0095, spice: 0, intimacy: 0, text: {hu: "Hogyan rendeznél be egy apró kávézót?", en: "How would you furnish a tiny café?"}}
 - {id: sf-0096, spice: 0, intimacy: 0, text: {hu: "Milyen közös hagyományt indítanál a barátaiddal?", en: "What shared tradition would you start with your friends?"}}
 - {id: sf-0097, spice: 0, intimacy: 0, text: {hu: "Mit vinnél egy batyus vacsorára?", en: "What would you bring to a bring-a-dish dinner?"}}
@@ -175,7 +175,7 @@
 - {id: sf-0174, spice: 2, intimacy: 1, text: {hu: "Mit kezdesz azzal, ha egy ismerősöd mást mutat magáról az interneten?", en: "What do you do when an acquaintance shows a different self online?"}}
 - {id: sf-0175, spice: 2, intimacy: 1, text: {hu: "Milyen kellemetlen tanulságot hozott egy közös nyaralás?", en: "What uncomfortable lesson did a shared holiday teach you?"}}
 - {id: sf-0176, spice: 2, intimacy: 1, text: {hu: "Hogyan mondanád el egy vendégnek, hogy ideje indulnia?", en: "How would you tell a guest it is time to go?"}}
-- {id: sf-0177, spice: 2, intimacy: 1, text: {hu: "Melyik ártalmatlan egészségügyi teendődet nehéz időben elintézned?", en: "Which routine health errand do you struggle to get done in time?"}}
+- {id: sf-0177, spice: 2, intimacy: 1, text: {hu: "Mit halogatsz jelenleg a legszégyenletesebben?", en: "What are you putting off most shamefully right now?"}}
 - {id: sf-0178, spice: 2, intimacy: 1, text: {hu: "Mit tanultál abból, amikor nem mondtad ki időben, amit gondolsz?", en: "What did you learn from not saying what you thought in time?"}}
 - {id: sf-0179, spice: 2, intimacy: 1, text: {hu: "Milyen hatással van rád, ha összehasonlítod magad másokkal?", en: "How does comparing yourself with others affect you?"}}
 - {id: sf-0180, spice: 2, intimacy: 1, text: {hu: "Hogyan osztanád fel igazságosan a közös kiadásokat egy utazáson?", en: "How would you split shared costs fairly on a trip?"}}

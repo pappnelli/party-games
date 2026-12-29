@@ -1,273 +1,273 @@
 # Picture puzzles: icon names (see ui/designsystem/icons.txt), a bar, the answer. Format: see GenerateContentTask in build-logic.
-- {id: emo-0002, spice: 0, intimacy: 0, tags: [film], text: {hu: "boat snowflake heart-break|Titanic", en: "boat snowflake heart-break|Titanic"}}
-- {id: emo-0004, spice: 0, intimacy: 0, tags: [film], text: {hu: "crown snowflake heart|Jégvarázs", en: "crown snowflake heart|Frozen"}}
-- {id: emo-0005, spice: 0, intimacy: 0, tags: [film], text: {hu: "fish magnifying-glass waves|Némó nyomában", en: "fish magnifying-glass waves|Finding Nemo"}}
-- {id: emo-0007, spice: 0, intimacy: 0, tags: [film], text: {hu: "ghost prohibit lightning|Szellemirtók", en: "ghost prohibit lightning|Ghostbusters"}}
-- {id: emo-0008, spice: 0, intimacy: 0, tags: [film], text: {hu: "dna bone island|Jurassic Park", en: "dna bone island|Jurassic Park"}}
-- {id: emo-0010, spice: 0, intimacy: 0, tags: [film], text: {hu: "balloon house|Fel!", en: "balloon house|Up"}}
-- {id: emo-0012, spice: 0, intimacy: 0, tags: [film], text: {hu: "lightning eyeglasses magic-wand|Harry Potter", en: "lightning eyeglasses magic-wand|Harry Potter"}}
-- {id: emo-0013, spice: 0, intimacy: 0, tags: [film], text: {hu: "skull boat coins|A Karib-tenger kalózai", en: "skull boat coins|Pirates of the Caribbean"}}
-- {id: emo-0014, spice: 0, intimacy: 0, tags: [film], text: {hu: "robot plant rocket|WALL-E", en: "robot plant rocket|WALL-E"}}
-- {id: emo-0015, spice: 0, intimacy: 0, tags: [film], text: {hu: "boxing-glove person-simple-run stairs|Rocky", en: "boxing-glove person-simple-run stairs|Rocky"}}
-- {id: emo-0016, spice: 0, intimacy: 0, tags: [film], text: {hu: "ticket coin factory|Charlie és a csokigyár", en: "ticket coin factory|Charlie and the Chocolate Factory"}}
-- {id: emo-0018, spice: 0, intimacy: 0, tags: [film], text: {hu: "alien phone house|E. T.", en: "alien phone house|E.T."}}
-- {id: emo-0019, spice: 0, intimacy: 0, tags: [saying], text: {hu: "sun-horizon alarm coins|Ki korán kel, aranyat lel", en: "bird alarm bug-beetle|The early bird catches the worm"}}
-- {id: emo-0022, spice: 0, intimacy: 0, tags: [film], text: {hu: "car lightning clock|Vissza a jövőbe", en: "car lightning clock|Back to the Future"}}
-- {id: emo-0024, spice: 0, intimacy: 0, tags: [film], text: {hu: "baby house tree-evergreen|Reszkessetek, betörők!", en: "baby house tree-evergreen|Home Alone"}}
-- {id: emo-0025, spice: 0, intimacy: 0, tags: [film], text: {hu: "cowboy-hat rocket|Toy Story", en: "cowboy-hat rocket|Toy Story"}}
-- {id: emo-0026, spice: 0, intimacy: 0, tags: [film], text: {hu: "snowflake acorn paw-print|Jégkorszak", en: "snowflake acorn paw-print|Ice Age"}}
-- {id: emo-0028, spice: 0, intimacy: 0, tags: [film], text: {hu: "pill sunglasses rabbit|Mátrix", en: "pill sunglasses rabbit|The Matrix"}}
-- {id: emo-0029, spice: 0, intimacy: 0, tags: [film], text: {hu: "detective martini|James Bond", en: "detective martini|James Bond"}}
-- {id: emo-0030, spice: 0, intimacy: 0, tags: [saying], text: {hu: "dog megaphone prohibit tooth|Amelyik kutya ugat, az nem harap", en: "dog megaphone prohibit tooth|A barking dog never bites"}}
-- {id: emo-0032, spice: 0, intimacy: 0, tags: [saying], text: {hu: "users-three cooking-pot fire|Sok szakács elsózza a levest", en: "chef-hat chef-hat chef-hat cooking-pot|Too many cooks spoil the broth"}}
-- {id: emo-0034, spice: 0, intimacy: 0, tags: [saying], text: {hu: "sparkle not-equals coins|Nem mind arany, ami fénylik", en: "sparkle not-equals coins|All that glitters is not gold"}}
-- {id: emo-0035, spice: 0, intimacy: 0, tags: [saying], text: {hu: "handshake lifebuoy users|Bajban ismerszik meg a barát", en: "handshake lifebuoy users|A friend in need is a friend indeed"}}
-- {id: emo-0036, spice: 0, intimacy: 0, tags: [song], text: {hu: "crown microphone-stage shooting-star|Bohemian Rhapsody", en: "crown microphone-stage shooting-star|Bohemian Rhapsody"}}
-- {id: emo-0038, spice: 0, intimacy: 0, tags: [song], text: {hu: "umbrella cloud-rain person|Umbrella", en: "umbrella cloud-rain person|Umbrella"}}
-- {id: emo-0041, spice: 0, intimacy: 0, tags: [song], text: {hu: "bell bell snowflake|Jingle Bells", en: "bell bell snowflake|Jingle Bells"}}
-- {id: emo-0043, spice: 0, intimacy: 0, tags: [song], text: {hu: "hand-waving hand-waving hand-waving|Bye Bye Bye", en: "hand-waving hand-waving hand-waving|Bye Bye Bye"}}
-- {id: emo-0049, spice: 0, intimacy: 0, tags: [film], text: {hu: "flower-tulip clock paw-print|A Szépség és a Szörnyeteg", en: "flower-tulip clock paw-print|Beauty and the Beast"}}
-- {id: emo-0052, spice: 0, intimacy: 0, tags: [film], text: {hu: "rocket grains planet|Csillagok között", en: "rocket grains planet|Interstellar"}}
-- {id: emo-0054, spice: 0, intimacy: 0, tags: [saying], text: {hu: "bird hand greater-than bird bird tree|Jobb ma egy veréb, mint holnap egy túzok", en: "bird hand greater-than bird bird tree|A bird in the hand is worth two in the bush"}}
-- {id: emo-0055, spice: 0, intimacy: 0, tags: [saying], text: {hu: "hammer fire gear|Addig üsd a vasat, amíg meleg", en: "hammer fire gear|Strike while the iron is hot"}}
-- {id: emo-0056, spice: 0, intimacy: 0, tags: [saying], text: {hu: "gift horse tooth eye-slash|Ajándék lónak ne nézd a fogát", en: "gift horse tooth eye-slash|Don't look a gift horse in the mouth"}}
-- {id: emo-0057, spice: 0, intimacy: 0, tags: [saying], text: {hu: "speaker-slash coins|Hallgatni arany", en: "speaker-slash coins|Silence is golden"}}
-- {id: emo-0058, spice: 0, intimacy: 0, tags: [saying], text: {hu: "leaf prohibit wind prohibit|Nem zörög a haraszt, ha a szél nem fújja", en: "fire prohibit cloud prohibit|There is no smoke without fire"}}
-- {id: emo-0059, spice: 0, intimacy: 0, tags: [saying], text: {hu: "hourglass person-simple-run prohibit|Az idő nem vár senkire", en: "hourglass person-simple-run prohibit|Time waits for no one"}}
-- {id: emo-0060, spice: 0, intimacy: 0, tags: [film], text: {hu: "car flag-checkered trophy|Verdák", en: "car flag-checkered trophy|Cars"}}
-- {id: emo-0061, spice: 0, intimacy: 0, tags: [film], text: {hu: "airplane island volleyball|Számkivetett", en: "airplane island volleyball|Cast Away"}}
-- {id: emo-0062, spice: 0, intimacy: 0, tags: [film], text: {hu: "mountains music-notes|A muzsika hangja", en: "mountains music-notes|The Sound of Music"}}
-- {id: emo-0063, spice: 0, intimacy: 0, tags: [film], text: {hu: "bus speedometer bomb|Féktelenül", en: "bus speedometer bomb|Speed"}}
-- {id: emo-0064, spice: 0, intimacy: 0, tags: [film], text: {hu: "robot clock-counter-clockwise sunglasses|Terminátor", en: "robot clock-counter-clockwise sunglasses|The Terminator"}}
-- {id: emo-0065, spice: 0, intimacy: 0, tags: [film], text: {hu: "user planet potted-plant|Mentőexpedíció", en: "user planet potted-plant|The Martian"}}
-- {id: emo-0066, spice: 0, intimacy: 0, tags: [film], text: {hu: "meteor planet rocket|Armageddon", en: "meteor planet rocket|Armageddon"}}
-- {id: emo-0067, spice: 0, intimacy: 0, tags: [film], text: {hu: "tornado cow house|Twister", en: "tornado cow house|Twister"}}
-- {id: emo-0068, spice: 0, intimacy: 0, tags: [film], text: {hu: "car speedometer fire|Halálos iramban", en: "car speedometer fire|The Fast and the Furious"}}
-- {id: emo-0069, spice: 0, intimacy: 0, tags: [film], text: {hu: "dice-five tree-palm paw-print|Jumanji", en: "dice-five tree-palm paw-print|Jumanji"}}
-- {id: emo-0070, spice: 0, intimacy: 0, tags: [film], text: {hu: "shield microphone-stage heart|Több mint testőr", en: "shield microphone-stage heart|The Bodyguard"}}
-- {id: emo-0071, spice: 0, intimacy: 0, tags: [film], text: {hu: "high-heel dress handbag|Az ördög Pradát visel", en: "high-heel dress handbag|The Devil Wears Prada"}}
-- {id: emo-0072, spice: 0, intimacy: 0, tags: [film], text: {hu: "question money television|Gettómilliomos", en: "question money television|Slumdog Millionaire"}}
-- {id: emo-0073, spice: 0, intimacy: 0, tags: [film], text: {hu: "high-heel clock crown|Hamupipőke", en: "high-heel clock crown|Cinderella"}}
-- {id: emo-0074, spice: 0, intimacy: 0, tags: [film], text: {hu: "notebook heart|Szerelmünk lapjai", en: "notebook heart|The Notebook"}}
-- {id: emo-0075, spice: 0, intimacy: 0, tags: [film], text: {hu: "tornado house dog|Óz, a csodák csodája", en: "tornado house dog|The Wizard of Oz"}}
-- {id: emo-0076, spice: 0, intimacy: 0, tags: [film], text: {hu: "alien egg rocket|A nyolcadik utas: a Halál", en: "alien egg rocket|Alien"}}
-- {id: emo-0077, spice: 0, intimacy: 0, tags: [saying], text: {hu: "clock equals money|Az idő pénz", en: "clock equals money|Time is money"}}
-- {id: emo-0078, spice: 0, intimacy: 0, tags: [saying], text: {hu: "heart equals eye-slash|A szerelem vak", en: "heart equals eye-slash|Love is blind"}}
-- {id: emo-0079, spice: 0, intimacy: 0, tags: [saying], text: {hu: "cloud-rain arrow-right sun|Eső után jön a napsütés", en: "cloud-rain arrow-right sun|After the rain comes the sun"}}
-- {id: emo-0080, spice: 0, intimacy: 0, tags: [saying], text: {hu: "magnifying-glass hourglass person|Aki kíváncsi, hamar megöregszik", en: "magnifying-glass cat skull|Curiosity killed the cat"}}
-- {id: emo-0081, spice: 0, intimacy: 0, tags: [saying], text: {hu: "wall ear|A falnak is füle van", en: "wall ear|Walls have ears"}}
-- {id: emo-0082, spice: 0, intimacy: 0, tags: [saying], text: {hu: "brain equals barbell|A tudás hatalom", en: "brain equals barbell|Knowledge is power"}}
-- {id: emo-0083, spice: 0, intimacy: 0, tags: [song], text: {hu: "microphone cloud-rain umbrella|Singin' in the Rain", en: "microphone cloud-rain umbrella|Singin' in the Rain"}}
-- {id: emo-0084, spice: 0, intimacy: 0, tags: [song], text: {hu: "rocket person|Rocket Man", en: "rocket person|Rocket Man"}}
-- {id: emo-0085, spice: 0, intimacy: 0, tags: [song], text: {hu: "money money money|Money, Money, Money", en: "money money money|Money, Money, Money"}}
-- {id: emo-0086, spice: 0, intimacy: 0, tags: [song], text: {hu: "disco-ball crown|Dancing Queen", en: "disco-ball crown|Dancing Queen"}}
-- {id: emo-0087, spice: 0, intimacy: 0, tags: [song], text: {hu: "diamond sparkle cloud-moon|Diamonds", en: "diamond sparkle cloud-moon|Diamonds"}}
-- {id: emo-0088, spice: 0, intimacy: 0, tags: [song], text: {hu: "road-horizon house mountains|Take Me Home, Country Roads", en: "road-horizon house mountains|Take Me Home, Country Roads"}}
-- {id: emo-0089, spice: 0, intimacy: 0, tags: [song], text: {hu: "wall wall student|Another Brick in the Wall", en: "wall wall student|Another Brick in the Wall"}}
-- {id: emo-0090, spice: 0, intimacy: 0, tags: [film], text: {hu: "crown cat sun-horizon|Az oroszlánkirály", en: "crown cat sun-horizon|The Lion King"}}
-- {id: emo-0091, spice: 0, intimacy: 0, tags: [film], text: {hu: "magic-wand student diamond|Harry Potter és a bölcsek köve", en: "magic-wand student diamond|Harry Potter and the Philosopher's Stone"}}
-- {id: emo-0092, spice: 0, intimacy: 0, tags: [film], text: {hu: "chef-hat paw-print cooking-pot|L'ecsó", en: "chef-hat paw-print cooking-pot|Ratatouille"}}
-- {id: emo-0093, spice: 0, intimacy: 0, tags: [film], text: {hu: "fish crown waves|A kis hableány", en: "fish crown waves|The Little Mermaid"}}
-- {id: emo-0094, spice: 0, intimacy: 0, tags: [film], text: {hu: "crown clock-counter-clockwise diamonds-four|A Gyűrűk Ura: A király visszatér", en: "crown clock-counter-clockwise diamonds-four|The Return of the King"}}
-- {id: emo-0095, spice: 0, intimacy: 0, tags: [film], text: {hu: "potted-plant bed user-plus|Hófehérke és a hét törpe", en: "potted-plant bed user-plus|Snow White"}}
-- {id: emo-0096, spice: 0, intimacy: 0, tags: [film], text: {hu: "sparkle magic-wand diamond|Aladdin", en: "sparkle magic-wand diamond|Aladdin"}}
-- {id: emo-0097, spice: 0, intimacy: 0, tags: [film], text: {hu: "flower-tulip bed clock|Csipkerózsika", en: "flower-tulip bed clock|Sleeping Beauty"}}
-- {id: emo-0098, spice: 0, intimacy: 0, tags: [film], text: {hu: "car boat airplane|80 nap alatt a Föld körül", en: "car boat airplane|Around the World in 80 Days"}}
-- {id: emo-0099, spice: 0, intimacy: 0, tags: [film], text: {hu: "bug-beetle scales coins|Mézengúz", en: "bug-beetle scales coins|Bee Movie"}}
-- {id: emo-0100, spice: 0, intimacy: 0, tags: [film], text: {hu: "bug-beetle house tree|Egy bogár élete", en: "bug-beetle house tree|A Bug's Life"}}
-- {id: emo-0101, spice: 0, intimacy: 0, tags: [film], text: {hu: "bug-beetle magnifying-glass person|A Hangya", en: "bug-beetle magnifying-glass person|Ant-Man"}}
-- {id: emo-0102, spice: 0, intimacy: 0, tags: [film], text: {hu: "egg person-simple-run factory|Csibefutam", en: "egg person-simple-run factory|Chicken Run"}}
-- {id: emo-0103, spice: 0, intimacy: 0, tags: [film], text: {hu: "dog cat heart|Susi és Tekergő", en: "dog cat heart|Lady and the Tramp"}}
-- {id: emo-0104, spice: 0, intimacy: 0, tags: [film], text: {hu: "dog dog dog|101 kiskutya", en: "dog dog dog|101 Dalmatians"}}
-- {id: emo-0105, spice: 0, intimacy: 0, tags: [film], text: {hu: "cat sign-out flag|Csizmás, a kandúr", en: "cat sign-out flag|Puss in Boots"}}
-- {id: emo-0106, spice: 0, intimacy: 0, tags: [film], text: {hu: "tree paw-print baby|A dzsungel könyve", en: "tree paw-print baby|The Jungle Book"}}
-- {id: emo-0107, spice: 0, intimacy: 0, tags: [film], text: {hu: "fish question magnifying-glass|Szenilla nyomában", en: "fish question magnifying-glass|Finding Dory"}}
-- {id: emo-0108, spice: 0, intimacy: 0, tags: [film], text: {hu: "skull music-notes flower-tulip|Coco", en: "skull music-notes flower-tulip|Coco"}}
-- {id: emo-0109, spice: 0, intimacy: 0, tags: [film], text: {hu: "brain smiley drop|Agymanók", en: "brain smiley drop|Inside Out"}}
-- {id: emo-0110, spice: 0, intimacy: 0, tags: [film], text: {hu: "ghost factory sign-out|Szörny Rt.", en: "ghost factory sign-out|Monsters, Inc."}}
-- {id: emo-0111, spice: 0, intimacy: 0, tags: [film], text: {hu: "rabbit shield paw-print|Zootropolis", en: "rabbit shield paw-print|Zootopia"}}
-- {id: emo-0112, spice: 0, intimacy: 0, tags: [film], text: {hu: "microphone-stage paw-print trophy|Énekelj!", en: "microphone-stage paw-print trophy|Sing"}}
-- {id: emo-0113, spice: 0, intimacy: 0, tags: [film], text: {hu: "bird music-notes snowflake|Táncoló talpak", en: "bird music-notes snowflake|Happy Feet"}}
-- {id: emo-0114, spice: 0, intimacy: 0, tags: [film], text: {hu: "bird bird detective|A Madagaszkár pingvinjei", en: "bird bird detective|Penguins of Madagascar"}}
-- {id: emo-0115, spice: 0, intimacy: 0, tags: [film], text: {hu: "boat paw-print island|Madagaszkár", en: "boat paw-print island|Madagascar"}}
-- {id: emo-0116, spice: 0, intimacy: 0, tags: [film], text: {hu: "snowflake drop sun|Jégkorszak 2. – Az olvadás", en: "snowflake drop sun|Ice Age: The Meltdown"}}
-- {id: emo-0117, spice: 0, intimacy: 0, tags: [film], text: {hu: "graduation-cap brain magic-wand|Matilda", en: "graduation-cap brain magic-wand|Matilda"}}
-- {id: emo-0118, spice: 0, intimacy: 0, tags: [film], text: {hu: "rabbit clock crown|Alice Csodaországban", en: "rabbit clock crown|Alice in Wonderland"}}
-- {id: emo-0119, spice: 0, intimacy: 0, tags: [film], text: {hu: "star airplane boat|Pán Péter", en: "star airplane boat|Peter Pan"}}
-- {id: emo-0120, spice: 0, intimacy: 0, tags: [film], text: {hu: "sailboat waves island|Vaiana", en: "sailboat waves island|Moana"}}
-- {id: emo-0121, spice: 0, intimacy: 0, tags: [film], text: {hu: "robot heart barbell|A vasóriás", en: "robot heart barbell|The Iron Giant"}}
-- {id: emo-0122, spice: 0, intimacy: 0, tags: [film], text: {hu: "boat music-notes baby|Az óceánjáró zongorista legendája", en: "boat music-notes baby|The Legend of 1900"}}
-- {id: emo-0123, spice: 0, intimacy: 0, tags: [film], text: {hu: "skull tree-evergreen gift|Karácsonyi lidércnyomás", en: "skull tree-evergreen gift|The Nightmare Before Christmas"}}
-- {id: emo-0124, spice: 0, intimacy: 0, tags: [film], text: {hu: "shield sparkle barbell|Gladiátor", en: "shield sparkle barbell|Gladiator"}}
-- {id: emo-0125, spice: 0, intimacy: 0, tags: [film], text: {hu: "horse wall fire|Trója", en: "horse wall fire|Troy"}}
-- {id: emo-0126, spice: 0, intimacy: 0, tags: [film], text: {hu: "crown microphone speaker-slash|A király beszéde", en: "crown microphone speaker-slash|The King's Speech"}}
-- {id: emo-0127, spice: 0, intimacy: 0, tags: [film], text: {hu: "bed brain spiral|Eredet", en: "bed brain spiral|Inception"}}
-- {id: emo-0128, spice: 0, intimacy: 0, tags: [film], text: {hu: "snowflake house knife|Ragyogás", en: "snowflake house knife|The Shining"}}
-- {id: emo-0129, spice: 0, intimacy: 0, tags: [film], text: {hu: "ghost eye baby|Hatodik érzék", en: "ghost eye baby|The Sixth Sense"}}
-- {id: emo-0130, spice: 0, intimacy: 0, tags: [film], text: {hu: "cow speaker-slash knife|A bárányok hallgatnak", en: "cow speaker-slash knife|The Silence of the Lambs"}}
-- {id: emo-0131, spice: 0, intimacy: 0, tags: [film], text: {hu: "umbrella handbag magic-wand|Mary Poppins", en: "umbrella handbag magic-wand|Mary Poppins"}}
-- {id: emo-0132, spice: 0, intimacy: 0, tags: [film], text: {hu: "balloon skull smiley|Az", en: "balloon skull smiley|It"}}
-- {id: emo-0133, spice: 0, intimacy: 0, tags: [film], text: {hu: "alien grains eye|Jelek", en: "alien grains eye|Signs"}}
-- {id: emo-0134, spice: 0, intimacy: 0, tags: [film], text: {hu: "car robot arrows-clockwise|Transformers", en: "car robot arrows-clockwise|Transformers"}}
-- {id: emo-0135, spice: 0, intimacy: 0, tags: [film], text: {hu: "boat fish warning|A cápa", en: "boat fish warning|Jaws"}}
-- {id: emo-0136, spice: 0, intimacy: 0, tags: [film], text: {hu: "rocket warning house|Apollo 13", en: "rocket warning house|Apollo 13"}}
-- {id: emo-0137, spice: 0, intimacy: 0, tags: [film], text: {hu: "star rocket shield|Csillagok háborúja", en: "star rocket shield|Star Wars"}}
-- {id: emo-0138, spice: 0, intimacy: 0, tags: [film], text: {hu: "cowboy-hat magnifying-glass skull|Az elveszett frigyláda fosztogatói", en: "cowboy-hat magnifying-glass skull|Raiders of the Lost Ark"}}
-- {id: emo-0139, spice: 0, intimacy: 0, tags: [film], text: {hu: "person-simple-run bed gift|Forrest Gump", en: "person-simple-run bed gift|Forrest Gump"}}
-- {id: emo-0140, spice: 0, intimacy: 0, tags: [film], text: {hu: "snowflake alarm gift|Polar Expressz", en: "snowflake alarm gift|The Polar Express"}}
-- {id: emo-0141, spice: 0, intimacy: 0, tags: [film], text: {hu: "bus snowflake detective|Gyilkosság az Orient expresszen", en: "bus snowflake detective|Murder on the Orient Express"}}
-- {id: emo-0142, spice: 0, intimacy: 0, tags: [film], text: {hu: "boat detective skull|Halál a Níluson", en: "boat detective skull|Death on the Nile"}}
-- {id: emo-0143, spice: 0, intimacy: 0, tags: [film], text: {hu: "sunglasses alien user|Men in Black – Sötét zsaruk", en: "sunglasses alien user|Men in Black"}}
-- {id: emo-0144, spice: 0, intimacy: 0, tags: [film], text: {hu: "moon-stars mask-happy car|A sötét lovag", en: "moon-stars mask-happy car|The Dark Knight"}}
-- {id: emo-0145, spice: 0, intimacy: 0, tags: [film], text: {hu: "hammer lightning cloud|Thor", en: "hammer lightning cloud|Thor"}}
-- {id: emo-0146, spice: 0, intimacy: 0, tags: [film], text: {hu: "shield flag star|Amerika Kapitány", en: "shield flag star|Captain America"}}
-- {id: emo-0147, spice: 0, intimacy: 0, tags: [film], text: {hu: "robot gear heart|Vasember", en: "robot gear heart|Iron Man"}}
-- {id: emo-0148, spice: 0, intimacy: 0, tags: [film], text: {hu: "user-plus users shield|A hihetetlen család", en: "user-plus users shield|The Incredibles"}}
-- {id: emo-0149, spice: 0, intimacy: 0, tags: [film], text: {hu: "bug-beetle person-simple-run shield|Pókember: Irány a Pókverzum!", en: "bug-beetle person-simple-run shield|Spider-Man: Into the Spider-Verse"}}
-- {id: emo-0150, spice: 0, intimacy: 0, tags: [film], text: {hu: "wine users house|Bazi nagy görög lagzi", en: "wine users house|My Big Fat Greek Wedding"}}
-- {id: emo-0151, spice: 0, intimacy: 0, tags: [film], text: {hu: "heart-straight heart-straight heart-straight heart-straight skull|Négy esküvő és egy temetés", en: "heart-straight heart-straight heart-straight heart-straight skull|Four Weddings and a Funeral"}}
-- {id: emo-0152, spice: 0, intimacy: 0, tags: [film], text: {hu: "house bell bed|A Grand Budapest Hotel", en: "house bell bed|The Grand Budapest Hotel"}}
-- {id: emo-0153, spice: 0, intimacy: 0, tags: [film], text: {hu: "users-three robot warning|A Mitchellék a gépek ellen", en: "users-three robot warning|The Mitchells vs. the Machines"}}
-- {id: emo-0154, spice: 0, intimacy: 0, tags: [film], text: {hu: "detective crown|Sherlock Holmes", en: "detective crown|Sherlock Holmes"}}
-- {id: emo-0155, spice: 0, intimacy: 0, tags: [film], text: {hu: "car flag-checkered flag-checkered|Verdák 2.", en: "car flag-checkered flag-checkered|Cars 2"}}
-- {id: emo-0156, spice: 0, intimacy: 0, tags: [film], text: {hu: "microphone star heart|Csillag születik", en: "microphone star heart|A Star Is Born"}}
-- {id: emo-0157, spice: 0, intimacy: 0, tags: [film], text: {hu: "clock arrows-clockwise smiley|Idétlen időkig", en: "clock arrows-clockwise smiley|Groundhog Day"}}
-- {id: emo-0158, spice: 0, intimacy: 0, tags: [film], text: {hu: "paw-print house heart|Kutyám, Hachi", en: "paw-print house heart|Hachi: A Dog's Tale"}}
-- {id: emo-0159, spice: 0, intimacy: 0, tags: [film], text: {hu: "graduation-cap music-notes users|Iskola a sziklán", en: "graduation-cap music-notes users|School of Rock"}}
-- {id: emo-0160, spice: 0, intimacy: 0, tags: [film], text: {hu: "bed person brain|Másnaposok", en: "bed person brain|The Hangover"}}
-- {id: emo-0161, spice: 0, intimacy: 0, tags: [film], text: {hu: "cards money detective|Casino Royale", en: "cards money detective|Casino Royale"}}
-- {id: emo-0162, spice: 0, intimacy: 0, tags: [film], text: {hu: "poker-chip users-three detective|Ocean's Eleven – Tripla vagy semmi", en: "poker-chip users-three detective|Ocean's Eleven"}}
-- {id: emo-0163, spice: 0, intimacy: 0, tags: [film], text: {hu: "car bomb money|Az olasz meló", en: "car bomb money|The Italian Job"}}
-- {id: emo-0164, spice: 0, intimacy: 0, tags: [film], text: {hu: "mountains cow heart|Túl a barátságon", en: "mountains cow heart|Brokeback Mountain"}}
-- {id: emo-0165, spice: 0, intimacy: 0, tags: [film], text: {hu: "pill brain barbell|Csúcshatás", en: "pill brain barbell|Limitless"}}
-- {id: emo-0166, spice: 0, intimacy: 0, tags: [saying], text: {hu: "dog cat boxing-glove|Úgy élnek, mint kutya és macska", en: "dog cat boxing-glove|They fight like cats and dogs"}}
-- {id: emo-0167, spice: 0, intimacy: 0, tags: [saying], text: {hu: "dog cow mask-happy|Báránybőrbe bújt farkas", en: "dog cow mask-happy|A wolf in sheep's clothing"}}
-- {id: emo-0168, spice: 0, intimacy: 0, tags: [saying], text: {hu: "tree arrow-down plant|Nem esik messze az alma a fájától", en: "tree arrow-down plant|The apple doesn't fall far from the tree"}}
-- {id: emo-0169, spice: 0, intimacy: 0, tags: [saying], text: {hu: "bed arrows-clockwise moon-stars|Ki mint veti ágyát, úgy alussza álmát", en: "bed arrows-clockwise moon-stars|As you make your bed, so you must lie in it"}}
-- {id: emo-0170, spice: 0, intimacy: 0, tags: [saying], text: {hu: "person path arrow-right flag-checkered|Lassan járj, tovább érsz", en: "person path arrow-right flag-checkered|Slow and steady wins the race"}}
-- {id: emo-0171, spice: 0, intimacy: 0, tags: [saying], text: {hu: "megaphone minus speaker-slash coins|Beszélni ezüst, hallgatni arany", en: "megaphone minus speaker-slash coins|Speech is silver, silence is golden"}}
-- {id: emo-0172, spice: 0, intimacy: 0, tags: [saying], text: {hu: "house house hand-pointing|Mindenki a maga háza előtt söpörjön", en: "house house hand-pointing|Sweep before your own door"}}
-- {id: emo-0173, spice: 0, intimacy: 0, tags: [saying], text: {hu: "dress not-equals person|Nem a ruha teszi az embert", en: "dress not-equals person|Clothes don't make the man"}}
-- {id: emo-0174, spice: 0, intimacy: 0, tags: [saying], text: {hu: "cloud-rain arrow-right sun sparkle|Minden rosszban van valami jó", en: "cloud-rain arrow-right sun sparkle|Every cloud has a silver lining"}}
-- {id: emo-0175, spice: 0, intimacy: 0, tags: [saying], text: {hu: "coin coin coin coins|Sok kicsi sokra megy", en: "coin coin coin coins|Many a little makes a mickle"}}
-- {id: emo-0176, spice: 0, intimacy: 0, tags: [saying], text: {hu: "eye-slash heart-break prohibit|Amit a szem nem lát, azért a szív nem fáj", en: "eye-slash heart-break prohibit|Out of sight, out of mind"}}
-- {id: emo-0177, spice: 0, intimacy: 0, tags: [saying], text: {hu: "fire hand wind|Akit a kása megégetett, a tejet is megfújja", en: "fire hand wind|Once burned, twice shy"}}
-- {id: emo-0178, spice: 0, intimacy: 0, tags: [saying], text: {hu: "drop waves mountains|Lassú víz partot mos", en: "drop waves mountains|Still waters run deep"}}
-- {id: emo-0179, spice: 0, intimacy: 0, tags: [saying], text: {hu: "wind arrow-right tornado|Aki szelet vet, vihart arat", en: "wind arrow-right tornado|Sow the wind, reap the whirlwind"}}
-- {id: emo-0180, spice: 0, intimacy: 0, tags: [saying], text: {hu: "hand hand arrow-down minus|Ki sokat markol, keveset fog", en: "hand hand arrow-down minus|Grasp all, lose all"}}
-- {id: emo-0181, spice: 0, intimacy: 0, tags: [saying], text: {hu: "bird bird users|Madarat tolláról, embert barátjáról", en: "bird bird users|Birds of a feather flock together"}}
-- {id: emo-0182, spice: 0, intimacy: 0, tags: [saying], text: {hu: "sun-horizon brain lightbulb|Reggel okosabb az ember, mint este", en: "sun-horizon brain lightbulb|Sleep on it"}}
-- {id: emo-0183, spice: 0, intimacy: 0, tags: [saying], text: {hu: "globe-simple arrow-right house heart|Mindenütt jó, de legjobb otthon", en: "globe-simple arrow-right house heart|There is no place like home"}}
-- {id: emo-0184, spice: 0, intimacy: 0, tags: [saying], text: {hu: "ear arrow-right ear|Egyik fülén be, a másikon ki", en: "ear arrow-right ear|In one ear and out the other"}}
-- {id: emo-0185, spice: 0, intimacy: 0, tags: [saying], text: {hu: "hand drop hand|Egyik kéz mossa a másikat", en: "hand drop hand|One hand washes the other"}}
-- {id: emo-0186, spice: 0, intimacy: 0, tags: [saying], text: {hu: "eye equals eye tooth equals tooth|Szemet szemért, fogat fogért", en: "eye equals eye tooth equals tooth|An eye for an eye, a tooth for a tooth"}}
-- {id: emo-0187, spice: 0, intimacy: 0, tags: [saying], text: {hu: "cooking-pot arrow-up smiley|Evés közben jön meg az étvágy", en: "cooking-pot arrow-up smiley|Appetite comes with eating"}}
-- {id: emo-0188, spice: 0, intimacy: 0, tags: [saying], text: {hu: "hammer tree-evergreen barbell|Nagy fába vágta a fejszéjét", en: "hammer tree-evergreen barbell|Bite off more than you can chew"}}
-- {id: emo-0189, spice: 0, intimacy: 0, tags: [saying], text: {hu: "drop fire not-equals|Tűz és víz", en: "drop fire not-equals|Like fire and water"}}
-- {id: emo-0190, spice: 0, intimacy: 0, tags: [saying], text: {hu: "cloud-rain clock-counter-clockwise umbrella|Eső után köpönyeg", en: "cloud-rain clock-counter-clockwise umbrella|It's no use locking the stable after the horse has bolted"}}
-- {id: emo-0191, spice: 0, intimacy: 0, tags: [saying], text: {hu: "megaphone wind note-pencil|Szó elszáll, írás megmarad", en: "megaphone wind note-pencil|Spoken words fly away, written words remain"}}
-- {id: emo-0192, spice: 0, intimacy: 0, tags: [saying], text: {hu: "check clock not-equals clock arrow-right|Amit ma megtehetsz, ne halaszd holnapra", en: "check clock not-equals clock arrow-right|Don't put off till tomorrow what you can do today"}}
-- {id: emo-0193, spice: 0, intimacy: 0, tags: [saying], text: {hu: "wine star megaphone prohibit|Jó bornak nem kell cégér", en: "wine star megaphone prohibit|Good wine needs no bush"}}
-- {id: emo-0194, spice: 0, intimacy: 0, tags: [saying], text: {hu: "tree tree tree eye-slash|Nem látja a fától az erdőt", en: "tree tree tree eye-slash|Can't see the wood for the trees"}}
-- {id: emo-0195, spice: 0, intimacy: 0, tags: [saying], text: {hu: "wall clock crown|Nem egy nap alatt épült Róma", en: "wall clock crown|Rome wasn't built in a day"}}
-- {id: emo-0196, spice: 0, intimacy: 0, tags: [saying], text: {hu: "mountains arrow-right paw-print|Hegyek vajúdtak, egér született", en: "mountains arrow-right paw-print|The mountain has brought forth a mouse"}}
-- {id: emo-0197, spice: 0, intimacy: 0, tags: [saying], text: {hu: "shield trophy|Aki mer, az nyer", en: "shield trophy|Fortune favours the bold"}}
-- {id: emo-0198, spice: 0, intimacy: 0, tags: [saying], text: {hu: "eye eye greater-than eye|Több szem többet lát", en: "eye eye greater-than eye|Two heads are better than one"}}
-- {id: emo-0199, spice: 0, intimacy: 0, tags: [saying], text: {hu: "hammer push-pin brain|Fején találta a szöget", en: "hammer push-pin brain|Hit the nail on the head"}}
-- {id: emo-0200, spice: 0, intimacy: 0, tags: [saying], text: {hu: "hourglass first-aid heart|Az idő minden sebet begyógyít", en: "hourglass first-aid heart|Time heals all wounds"}}
-- {id: emo-0201, spice: 0, intimacy: 0, tags: [saying], text: {hu: "heart equals mountains|Kőből van a szíve", en: "heart equals mountains|A heart of stone"}}
-- {id: emo-0202, spice: 0, intimacy: 0, tags: [saying], text: {hu: "plant arrow-right grains|Ki mint vet, úgy arat", en: "plant arrow-right grains|You reap what you sow"}}
-- {id: emo-0203, spice: 0, intimacy: 0, tags: [saying], text: {hu: "eye hand question|Nem hisz a szemének", en: "eye hand question|Can't believe your eyes"}}
-- {id: emo-0204, spice: 0, intimacy: 0, tags: [saying], text: {hu: "magnifying-glass push-pin grains grains|Tűt keres a szénakazalban", en: "magnifying-glass push-pin grains grains|A needle in a haystack"}}
-- {id: emo-0205, spice: 0, intimacy: 0, tags: [saying], text: {hu: "coin trash x|Fabatkát sem ér", en: "coin trash x|Not worth a brass farthing"}}
-- {id: emo-0206, spice: 0, intimacy: 0, tags: [saying], text: {hu: "egg egg egg hand-palm|Ne tegyél fel mindent egy lapra", en: "egg egg egg hand-palm|Don't put all your eggs in one basket"}}
-- {id: emo-0207, spice: 0, intimacy: 0, tags: [saying], text: {hu: "trophy crown-simple arrow-up brain|Fejébe szállt a dicsőség", en: "trophy crown-simple arrow-up brain|Success went to their head"}}
-- {id: emo-0208, spice: 0, intimacy: 0, tags: [saying], text: {hu: "drop arrow-right eye|Tiszta vizet önt a pohárba", en: "drop arrow-right eye|Come clean"}}
-- {id: emo-0209, spice: 0, intimacy: 0, tags: [saying], text: {hu: "ear x speaker-slash|Füle botját sem mozdítja", en: "ear x speaker-slash|Turn a deaf ear"}}
-- {id: emo-0210, spice: 0, intimacy: 0, tags: [saying], text: {hu: "drop trash not-equals drop|Kár a kiömlött tejért sírni", en: "drop trash not-equals drop|Don't cry over spilt milk"}}
-- {id: emo-0211, spice: 0, intimacy: 0, tags: [saying], text: {hu: "house fire siren|Ég a ház a feje fölött", en: "house fire siren|The house is on fire over their head"}}
-- {id: emo-0212, spice: 0, intimacy: 0, tags: [saying], text: {hu: "handbag x coins|Nincs egy fia vasa sem", en: "handbag x coins|Not have a penny to your name"}}
-- {id: emo-0213, spice: 0, intimacy: 0, tags: [saying], text: {hu: "house house cloud|Légvárakat épít", en: "house house cloud|Build castles in the air"}}
-- {id: emo-0214, spice: 0, intimacy: 0, tags: [saying], text: {hu: "bug-beetle arrow-right mountains|Bolhából elefántot csinál", en: "bug-beetle arrow-right mountains|Make a mountain out of a molehill"}}
-- {id: emo-0215, spice: 0, intimacy: 0, tags: [saying], text: {hu: "clover clover hand|Mindenki a maga szerencséjének kovácsa", en: "clover clover hand|Every man is the architect of his own fortune"}}
-- {id: emo-0216, spice: 0, intimacy: 0, tags: [saying], text: {hu: "money speaker-hifi megaphone|A pénz beszél", en: "money speaker-hifi megaphone|Money talks"}}
-- {id: emo-0217, spice: 0, intimacy: 0, tags: [saying], text: {hu: "money x smiley|A pénz nem boldogít", en: "money x smiley|Money can't buy happiness"}}
-- {id: emo-0218, spice: 0, intimacy: 0, tags: [saying], text: {hu: "users barbell|Egységben az erő", en: "users barbell|Unity is strength"}}
-- {id: emo-0219, spice: 0, intimacy: 0, tags: [saying], text: {hu: "arrow-up arrow-down arrows-clockwise|Ami felmegy, az le is jön", en: "arrow-up arrow-down arrows-clockwise|What goes up must come down"}}
-- {id: emo-0220, spice: 0, intimacy: 0, tags: [saying], text: {hu: "clock star sparkle|Jobb későn, mint soha", en: "clock star sparkle|Better late than never"}}
-- {id: emo-0221, spice: 0, intimacy: 0, tags: [saying], text: {hu: "eye hand-pointing flag|Először gondolkodj, aztán cselekedj", en: "eye hand-pointing flag|Look before you leap"}}
-- {id: emo-0222, spice: 0, intimacy: 0, tags: [saying], text: {hu: "path path path crown|Minden út Rómába vezet", en: "path path path crown|All roads lead to Rome"}}
-- {id: emo-0223, spice: 0, intimacy: 0, tags: [saying], text: {hu: "note-pencil greater-than knife|A toll erősebb a kardnál", en: "note-pencil greater-than knife|The pen is mightier than the sword"}}
-- {id: emo-0224, spice: 0, intimacy: 0, tags: [saying], text: {hu: "camera greater-than notebook notebook notebook|Egy kép többet mond ezer szónál", en: "camera greater-than notebook notebook notebook|A picture is worth a thousand words"}}
-- {id: emo-0225, spice: 0, intimacy: 0, tags: [song], text: {hu: "star question diamond|Hull a pelyhes fehér hó", en: "star question diamond|Twinkle, Twinkle, Little Star"}}
-- {id: emo-0226, spice: 0, intimacy: 0, tags: [song], text: {hu: "bug-beetle airplane|Katalinka, szállj el", en: "bug-beetle airplane|Ladybird, Ladybird"}}
-- {id: emo-0227, spice: 0, intimacy: 0, tags: [song], text: {hu: "cloud-rain cloud-rain hand-palm|Ess, eső, ess", en: "cloud-rain cloud-rain hand-palm|Rain, Rain, Go Away"}}
-- {id: emo-0228, spice: 0, intimacy: 0, tags: [song], text: {hu: "sun hand-waving cloud|Süss fel nap", en: "sun hand-waving cloud|You Are My Sunshine"}}
-- {id: emo-0229, spice: 0, intimacy: 0, tags: [song], text: {hu: "link link link|Lánc, lánc, eszterlánc", en: "link link link|Chain of Fools"}}
-- {id: emo-0230, spice: 0, intimacy: 0, tags: [song], text: {hu: "bird drop drop|Kis kacsa fürdik", en: "bird drop drop|Rubber Duckie"}}
-- {id: emo-0231, spice: 0, intimacy: 0, tags: [song], text: {hu: "rabbit leaf leaf bed|Nyuszi ül a fűben", en: "rabbit leaf leaf bed|Little Bunny Foo Foo"}}
-- {id: emo-0232, spice: 0, intimacy: 0, tags: [song], text: {hu: "paw-print acorn tree|Mókuska, mókuska", en: "paw-print acorn tree|The Squirrel Song"}}
-- {id: emo-0233, spice: 0, intimacy: 0, tags: [song], text: {hu: "bus arrows-clockwise arrows-clockwise|A busz kereke forog", en: "bus arrows-clockwise arrows-clockwise|The Wheels on the Bus"}}
-- {id: emo-0234, spice: 0, intimacy: 0, tags: [song], text: {hu: "sailboat waves waves music-notes|Evezz, evezz, kis hajó", en: "sailboat waves waves music-notes|Row, Row, Row Your Boat"}}
-- {id: emo-0235, spice: 0, intimacy: 0, tags: [song], text: {hu: "star star star sparkle|Csillagok, csillagok", en: "star star star sparkle|A Sky Full of Stars"}}
-- {id: emo-0236, spice: 0, intimacy: 0, tags: [song], text: {hu: "cow cow music-notes|Boci, boci tarka", en: "cow cow music-notes|Old MacDonald Had a Farm"}}
-- {id: emo-0237, spice: 0, intimacy: 0, tags: [song], text: {hu: "egg wall arrow-down|Humpty Dumpty", en: "egg wall arrow-down|Humpty Dumpty"}}
-- {id: emo-0238, spice: 0, intimacy: 0, tags: [song], text: {hu: "bird hand-waving airplane|Szállj el, kismadár", en: "bird hand-waving airplane|Fly Away"}}
-- {id: emo-0239, spice: 0, intimacy: 0, tags: [song], text: {hu: "house leaf leaf|Nád a házam teteje", en: "house leaf leaf|Our House"}}
-- {id: emo-0240, spice: 0, intimacy: 0, tags: [song], text: {hu: "lightbulb drop fire|Petróleumlámpa", en: "lightbulb drop fire|Light My Fire"}}
-- {id: emo-0241, spice: 0, intimacy: 0, tags: [song], text: {hu: "star crown trophy|We Are the Champions", en: "star crown trophy|We Are the Champions"}}
-- {id: emo-0242, spice: 0, intimacy: 0, tags: [song], text: {hu: "hand hand music-notes boxing-glove|We Will Rock You", en: "hand hand music-notes boxing-glove|We Will Rock You"}}
-- {id: emo-0243, spice: 0, intimacy: 0, tags: [song], text: {hu: "sun-horizon smiley music-notes|Here Comes the Sun", en: "sun-horizon smiley music-notes|Here Comes the Sun"}}
-- {id: emo-0244, spice: 0, intimacy: 0, tags: [song], text: {hu: "clock-counter-clockwise heart-break|Yesterday", en: "clock-counter-clockwise heart-break|Yesterday"}}
-- {id: emo-0245, spice: 0, intimacy: 0, tags: [song], text: {hu: "tree-evergreen heart-break gift|Last Christmas", en: "tree-evergreen heart-break gift|Last Christmas"}}
-- {id: emo-0246, spice: 0, intimacy: 0, tags: [song], text: {hu: "tree-evergreen gift user|All I Want for Christmas Is You", en: "tree-evergreen gift user|All I Want for Christmas Is You"}}
-- {id: emo-0247, spice: 0, intimacy: 0, tags: [song], text: {hu: "eye paw-print boxing-glove|Eye of the Tiger", en: "eye paw-print boxing-glove|Eye of the Tiger"}}
-- {id: emo-0248, spice: 0, intimacy: 0, tags: [song], text: {hu: "timer rocket flag-checkered|The Final Countdown", en: "timer rocket flag-checkered|The Final Countdown"}}
-- {id: emo-0249, spice: 0, intimacy: 0, tags: [song], text: {hu: "road-horizon fire skull|Highway to Hell", en: "road-horizon fire skull|Highway to Hell"}}
-- {id: emo-0250, spice: 0, intimacy: 0, tags: [song], text: {hu: "cloud-rain heart drop|Purple Rain", en: "cloud-rain heart drop|Purple Rain"}}
-- {id: emo-0251, spice: 0, intimacy: 0, tags: [song], text: {hu: "house bed tree-palm|Hotel California", en: "house bed tree-palm|Hotel California"}}
-- {id: emo-0252, spice: 0, intimacy: 0, tags: [song], text: {hu: "stairs cloud star|Stairway to Heaven", en: "stairs cloud star|Stairway to Heaven"}}
-- {id: emo-0253, spice: 0, intimacy: 0, tags: [song], text: {hu: "snowflake hand sign-out|Let It Go", en: "snowflake hand sign-out|Let It Go"}}
-- {id: emo-0254, spice: 0, intimacy: 0, tags: [song], text: {hu: "heart boat arrow-right|My Heart Will Go On", en: "heart boat arrow-right|My Heart Will Go On"}}
-- {id: emo-0255, spice: 0, intimacy: 0, tags: [song], text: {hu: "diamond person person person|Single Ladies", en: "diamond person person person|Single Ladies"}}
-- {id: emo-0256, spice: 0, intimacy: 0, tags: [song], text: {hu: "fish baby music-notes|Baby Shark", en: "fish baby music-notes|Baby Shark"}}
-- {id: emo-0257, spice: 0, intimacy: 0, tags: [song], text: {hu: "horse sunglasses music-notes|Gangnam Style", en: "horse sunglasses music-notes|Gangnam Style"}}
-- {id: emo-0258, spice: 0, intimacy: 0, tags: [song], text: {hu: "high-heel car dress|Barbie Girl", en: "high-heel car dress|Barbie Girl"}}
-- {id: emo-0259, spice: 0, intimacy: 0, tags: [song], text: {hu: "cloud-rain user user user|It's Raining Men", en: "cloud-rain user user user|It's Raining Men"}}
-- {id: emo-0260, spice: 0, intimacy: 0, tags: [song], text: {hu: "sun person-simple-run smiley|Walking on Sunshine", en: "sun person-simple-run smiley|Walking on Sunshine"}}
-- {id: emo-0261, spice: 0, intimacy: 0, tags: [song], text: {hu: "airplane hand-waving clock|Leaving on a Jet Plane", en: "airplane hand-waving clock|Leaving on a Jet Plane"}}
-- {id: emo-0262, spice: 0, intimacy: 0, tags: [song], text: {hu: "airplane moon-stars music-notes|Fly Me to the Moon", en: "airplane moon-stars music-notes|Fly Me to the Moon"}}
-- {id: emo-0263, spice: 0, intimacy: 0, tags: [song], text: {hu: "baby heart smiley|Sweet Child o' Mine", en: "baby heart smiley|Sweet Child o' Mine"}}
-- {id: emo-0264, spice: 0, intimacy: 0, tags: [song], text: {hu: "phone user question|Call Me Maybe", en: "phone user question|Call Me Maybe"}}
-- {id: emo-0265, spice: 0, intimacy: 0, tags: [song], text: {hu: "hand-waving phone clock|Hello", en: "hand-waving phone clock|Hello"}}
-- {id: emo-0266, spice: 0, intimacy: 0, tags: [song], text: {hu: "smiley smiley hand hand|Happy", en: "smiley smiley hand hand|Happy"}}
-- {id: emo-0267, spice: 0, intimacy: 0, tags: [song], text: {hu: "eye-slash lightbulb lightbulb|Blinding Lights", en: "eye-slash lightbulb lightbulb|Blinding Lights"}}
-- {id: emo-0268, spice: 0, intimacy: 0, tags: [song], text: {hu: "skull user x|Bad Guy", en: "skull user x|Bad Guy"}}
-- {id: emo-0269, spice: 0, intimacy: 0, tags: [song], text: {hu: "wind arrows-clockwise flag|Wind of Change", en: "wind arrows-clockwise flag|Wind of Change"}}
-- {id: emo-0270, spice: 0, intimacy: 0, tags: [song], text: {hu: "person heart-straight first-aid|Stayin' Alive", en: "person heart-straight first-aid|Stayin' Alive"}}
-- {id: emo-0271, spice: 0, intimacy: 0, tags: [song], text: {hu: "cloud-moon brain sparkle|Sweet Dreams", en: "cloud-moon brain sparkle|Sweet Dreams (Are Made of This)"}}
-- {id: emo-0272, spice: 0, intimacy: 0, tags: [song], text: {hu: "moon-stars person-simple-run skull|Thriller", en: "moon-stars person-simple-run skull|Thriller"}}
-- {id: emo-0273, spice: 0, intimacy: 0, tags: [song], text: {hu: "confetti person person music-notes|Macarena", en: "confetti person person music-notes|Macarena"}}
-- {id: emo-0274, spice: 0, intimacy: 0, tags: [song], text: {hu: "snowflake snowflake hand-palm|Let It Snow", en: "snowflake snowflake hand-palm|Let It Snow"}}
-- {id: emo-0275, spice: 0, intimacy: 0, tags: [song], text: {hu: "snowflake tree-evergreen music-notes|White Christmas", en: "snowflake tree-evergreen music-notes|White Christmas"}}
-- {id: emo-0276, spice: 0, intimacy: 0, tags: [song], text: {hu: "moon-stars speaker-slash star|Csendes éj", en: "moon-stars speaker-slash star|Silent Night"}}
-- {id: emo-0277, spice: 0, intimacy: 0, tags: [song], text: {hu: "confetti gift cheers|Boldog születésnapot", en: "confetti gift cheers|Happy Birthday to You"}}
-- {id: emo-0278, spice: 0, intimacy: 0, tags: [song], text: {hu: "tree-evergreen sparkle heart|Ó, szép fenyő", en: "tree-evergreen sparkle heart|O Christmas Tree"}}
-- {id: emo-0279, spice: 0, intimacy: 0, tags: [song], text: {hu: "bell tree-evergreen smiley|Kiskarácsony, nagykarácsony", en: "bell tree-evergreen smiley|We Wish You a Merry Christmas"}}
-- {id: emo-0280, spice: 0, intimacy: 0, tags: [song], text: {hu: "bird eye moon-stars|Blackbird", en: "bird eye moon-stars|Blackbird"}}
-- {id: emo-0281, spice: 0, intimacy: 0, tags: [song], text: {hu: "wine leaf sun|Érik a szőlő", en: "wine leaf sun|Red Red Wine"}}
-- {id: emo-0282, spice: 0, intimacy: 0, tags: [song], text: {hu: "flower-tulip fire house|Virágéknál ég a világ", en: "flower-tulip fire house|Flowers on the Wall"}}
-- {id: emo-0283, spice: 0, intimacy: 0, tags: [song], text: {hu: "flower-tulip question heart|Ha én rózsa volnék", en: "flower-tulip question heart|Kiss from a Rose"}}
-- {id: emo-0284, spice: 0, intimacy: 0, tags: [song], text: {hu: "diamonds-four user waves|Gyöngyhajú lány", en: "diamonds-four user waves|Diamond Girl"}}
-- {id: emo-0285, spice: 0, intimacy: 0, tags: [film], text: {hu: "airplane sunglasses|Top Gun", en: "airplane sunglasses|Top Gun"}}
-- {id: emo-0286, spice: 0, intimacy: 0, tags: [film], text: {hu: "planet person arrow-down|Gravitáció", en: "planet person arrow-down|Gravity"}}
-- {id: emo-0287, spice: 0, intimacy: 0, tags: [film], text: {hu: "wind wind house fire|Elfújta a szél", en: "wind wind house fire|Gone with the Wind"}}
-- {id: emo-0288, spice: 0, intimacy: 0, tags: [film], text: {hu: "bomb brain fire|Oppenheimer", en: "bomb brain fire|Oppenheimer"}}
-- {id: emo-0289, spice: 0, intimacy: 0, tags: [film], text: {hu: "alien tree planet|Avatar", en: "alien tree planet|Avatar"}}
-- {id: emo-0290, spice: 0, intimacy: 0, tags: [film], text: {hu: "horse horse flag-checkered|Ben-Hur", en: "horse horse flag-checkered|Ben-Hur"}}
-- {id: emo-0291, spice: 0, intimacy: 0, tags: [film], text: {hu: "boat ghost|Szellemhajó", en: "boat ghost|Ghost Ship"}}
-- {id: emo-0292, spice: 0, intimacy: 0, tags: [film], text: {hu: "hourglass planet grains|Dűne", en: "hourglass planet grains|Dune"}}
-- {id: emo-0293, spice: 0, intimacy: 0, tags: [film], text: {hu: "person-simple-run detective airplane|Kapj el, ha tudsz", en: "person-simple-run detective airplane|Catch Me If You Can"}}
-- {id: emo-0294, spice: 0, intimacy: 0, tags: [saying], text: {hu: "hourglass flower-tulip|A türelem rózsát terem", en: "hourglass flower-tulip|Patience is a virtue"}}
-- {id: emo-0295, spice: 0, intimacy: 0, tags: [saying], text: {hu: "flower-tulip not-equals knife|Nincsen rózsa tövis nélkül", en: "flower-tulip not-equals knife|There is no rose without a thorn"}}
-- {id: emo-0296, spice: 0, intimacy: 0, tags: [song], text: {hu: "brain cloud globe-simple|Imagine", en: "brain cloud globe-simple|Imagine"}}
+- {id: emo-0002, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "boat snowflake heart-break|Titanic", en: "boat snowflake heart-break|Titanic"}}
+- {id: emo-0004, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "crown snowflake heart|Jégvarázs", en: "crown snowflake heart|Frozen"}}
+- {id: emo-0005, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "fish magnifying-glass waves|Némó nyomában", en: "fish magnifying-glass waves|Finding Nemo"}}
+- {id: emo-0007, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "ghost prohibit lightning|Szellemirtók", en: "ghost prohibit lightning|Ghostbusters"}}
+- {id: emo-0008, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "dna bone island|Jurassic Park", en: "dna bone island|Jurassic Park"}}
+- {id: emo-0010, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "balloon house|Fel!", en: "balloon house|Up"}}
+- {id: emo-0012, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "lightning eyeglasses magic-wand|Harry Potter", en: "lightning eyeglasses magic-wand|Harry Potter"}}
+- {id: emo-0013, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "skull boat coins|A Karib-tenger kalózai", en: "skull boat coins|Pirates of the Caribbean"}}
+- {id: emo-0014, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "robot plant rocket|WALL-E", en: "robot plant rocket|WALL-E"}}
+- {id: emo-0015, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "boxing-glove person-simple-run stairs|Rocky", en: "boxing-glove person-simple-run stairs|Rocky"}}
+- {id: emo-0016, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "ticket coin factory|Charlie és a csokigyár", en: "ticket coin factory|Charlie and the Chocolate Factory"}}
+- {id: emo-0018, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "alien phone house|E. T.", en: "alien phone house|E.T."}}
+- {id: emo-0019, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "sun-horizon alarm coins|Ki korán kel, aranyat lel", en: "bird alarm bug-beetle|The early bird catches the worm"}}
+- {id: emo-0022, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "car lightning clock|Vissza a jövőbe", en: "car lightning clock|Back to the Future"}}
+- {id: emo-0024, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "baby house tree-evergreen|Reszkessetek, betörők!", en: "baby house tree-evergreen|Home Alone"}}
+- {id: emo-0025, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "cowboy-hat rocket|Toy Story", en: "cowboy-hat rocket|Toy Story"}}
+- {id: emo-0026, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "snowflake acorn paw-print|Jégkorszak", en: "snowflake acorn paw-print|Ice Age"}}
+- {id: emo-0028, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "pill sunglasses rabbit|Mátrix", en: "pill sunglasses rabbit|The Matrix"}}
+- {id: emo-0029, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "detective martini|James Bond", en: "detective martini|James Bond"}}
+- {id: emo-0030, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "dog megaphone prohibit tooth|Amelyik kutya ugat, az nem harap", en: "dog megaphone prohibit tooth|A barking dog never bites"}}
+- {id: emo-0032, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "users-three cooking-pot fire|Sok szakács elsózza a levest", en: "chef-hat chef-hat chef-hat cooking-pot|Too many cooks spoil the broth"}}
+- {id: emo-0034, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "sparkle not-equals coins|Nem mind arany, ami fénylik", en: "sparkle not-equals coins|All that glitters is not gold"}}
+- {id: emo-0035, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "handshake lifebuoy users|Bajban ismerszik meg a barát", en: "handshake lifebuoy users|A friend in need is a friend indeed"}}
+- {id: emo-0036, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "crown microphone-stage shooting-star|Bohemian Rhapsody", en: "crown microphone-stage shooting-star|Bohemian Rhapsody"}}
+- {id: emo-0038, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "umbrella cloud-rain person|Umbrella", en: "umbrella cloud-rain person|Umbrella"}}
+- {id: emo-0041, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "bell bell snowflake|Jingle Bells", en: "bell bell snowflake|Jingle Bells"}}
+- {id: emo-0043, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "hand-waving hand-waving hand-waving|Bye Bye Bye", en: "hand-waving hand-waving hand-waving|Bye Bye Bye"}}
+- {id: emo-0049, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "flower-tulip clock paw-print|A Szépség és a Szörnyeteg", en: "flower-tulip clock paw-print|Beauty and the Beast"}}
+- {id: emo-0052, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "rocket clock grains planet|Csillagok között", en: "rocket clock grains planet|Interstellar"}}
+- {id: emo-0054, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "bird hand greater-than bird bird tree|Jobb ma egy veréb, mint holnap egy túzok", en: "bird hand greater-than bird bird tree|A bird in the hand is worth two in the bush"}}
+- {id: emo-0055, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "hammer fire gear|Addig üsd a vasat, amíg meleg", en: "hammer fire gear|Strike while the iron is hot"}}
+- {id: emo-0056, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "gift horse tooth eye-slash|Ajándék lónak ne nézd a fogát", en: "gift horse tooth eye-slash|Don't look a gift horse in the mouth"}}
+- {id: emo-0057, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "dog tooth beer-bottle|Kutyaharapást szőrével", en: "dog tooth beer-bottle|Hair of the dog"}}
+- {id: emo-0058, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "leaf prohibit wind prohibit|Nem zörög a haraszt, ha a szél nem fújja", en: "fire prohibit cloud prohibit|There is no smoke without fire"}}
+- {id: emo-0059, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "hourglass person-simple-run prohibit|Az idő nem vár senkire", en: "hourglass person-simple-run prohibit|Time waits for no one"}}
+- {id: emo-0060, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "car flag-checkered trophy|Verdák", en: "car flag-checkered trophy|Cars"}}
+- {id: emo-0061, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "airplane island volleyball|Számkivetett", en: "airplane island volleyball|Cast Away"}}
+- {id: emo-0062, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "mountains music-notes|A muzsika hangja", en: "mountains music-notes|The Sound of Music"}}
+- {id: emo-0063, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "bus speedometer bomb|Féktelenül", en: "bus speedometer bomb|Speed"}}
+- {id: emo-0064, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "robot clock-counter-clockwise sunglasses|Terminátor", en: "robot clock-counter-clockwise sunglasses|The Terminator"}}
+- {id: emo-0065, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "user planet potted-plant|Mentőexpedíció", en: "user planet potted-plant|The Martian"}}
+- {id: emo-0066, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "meteor planet rocket|Armageddon", en: "meteor planet rocket|Armageddon"}}
+- {id: emo-0067, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "tornado cow house|Twister", en: "tornado cow house|Twister"}}
+- {id: emo-0068, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "car speedometer fire|Halálos iramban", en: "car speedometer fire|The Fast and the Furious"}}
+- {id: emo-0069, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "dice-five tree-palm paw-print|Jumanji", en: "dice-five tree-palm paw-print|Jumanji"}}
+- {id: emo-0070, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "shield microphone-stage heart|Több mint testőr", en: "shield microphone-stage heart|The Bodyguard"}}
+- {id: emo-0071, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "high-heel dress handbag|Az ördög Pradát visel", en: "high-heel dress handbag|The Devil Wears Prada"}}
+- {id: emo-0072, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "question money television|Gettómilliomos", en: "question money television|Slumdog Millionaire"}}
+- {id: emo-0073, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "high-heel clock crown|Hamupipőke", en: "high-heel clock crown|Cinderella"}}
+- {id: emo-0074, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "notebook heart|Szerelmünk lapjai", en: "notebook heart|The Notebook"}}
+- {id: emo-0075, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "tornado house dog|Óz, a csodák csodája", en: "tornado house dog|The Wizard of Oz"}}
+- {id: emo-0076, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "alien egg rocket|A nyolcadik utas: a Halál", en: "alien egg rocket|Alien"}}
+- {id: emo-0077, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "clock equals money|Az idő pénz", en: "clock equals money|Time is money"}}
+- {id: emo-0078, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "heart equals eye-slash|A szerelem vak", en: "heart equals eye-slash|Love is blind"}}
+- {id: emo-0079, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "cloud-rain arrow-right sun|Eső után jön a napsütés", en: "cloud-rain arrow-right sun|After the rain comes the sun"}}
+- {id: emo-0080, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "magnifying-glass hourglass person|Aki kíváncsi, hamar megöregszik", en: "magnifying-glass cat skull|Curiosity killed the cat"}}
+- {id: emo-0081, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "wall ear|A falnak is füle van", en: "wall ear|Walls have ears"}}
+- {id: emo-0082, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "brain equals barbell|A tudás hatalom", en: "brain equals barbell|Knowledge is power"}}
+- {id: emo-0083, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "microphone cloud-rain umbrella|Singin' in the Rain", en: "microphone cloud-rain umbrella|Singin' in the Rain"}}
+- {id: emo-0084, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "rocket person|Rocket Man", en: "rocket person|Rocket Man"}}
+- {id: emo-0085, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "money money money|Money, Money, Money", en: "money money money|Money, Money, Money"}}
+- {id: emo-0086, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "disco-ball crown|Dancing Queen", en: "disco-ball crown|Dancing Queen"}}
+- {id: emo-0087, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "diamond sparkle cloud-moon|Diamonds", en: "diamond sparkle cloud-moon|Diamonds"}}
+- {id: emo-0088, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "road-horizon house mountains|Take Me Home, Country Roads", en: "road-horizon house mountains|Take Me Home, Country Roads"}}
+- {id: emo-0089, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "wall wall student|Another Brick in the Wall", en: "wall wall student|Another Brick in the Wall"}}
+- {id: emo-0090, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "crown cat sun-horizon|Az oroszlánkirály", en: "crown cat sun-horizon|The Lion King"}}
+- {id: emo-0091, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "notebook wine heart|Bridget Jones naplója", en: "notebook wine heart|Bridget Jones's Diary"}}
+- {id: emo-0092, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "chef-hat paw-print cooking-pot|L'ecsó", en: "chef-hat paw-print cooking-pot|Ratatouille"}}
+- {id: emo-0093, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "fish crown waves|A kis hableány", en: "fish crown waves|The Little Mermaid"}}
+- {id: emo-0094, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "eye mountains fire diamond|A Gyűrűk Ura", en: "eye mountains fire diamond|The Lord of the Rings"}}
+- {id: emo-0095, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "snowflake dress users-three users-three user|Hófehérke és a hét törpe", en: "snowflake dress users-three users-three user|Snow White and the Seven Dwarfs"}}
+- {id: emo-0096, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "hand lightbulb ghost sparkle|Aladdin", en: "hand lightbulb ghost sparkle|Aladdin"}}
+- {id: emo-0097, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "crown bed hourglass heart|Csipkerózsika", en: "crown bed hourglass heart|Sleeping Beauty"}}
+- {id: emo-0098, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "globe-simple clock balloon boat|80 nap alatt a Föld körül", en: "globe-simple clock balloon boat|Around the World in 80 Days"}}
+- {id: emo-0099, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "bug-beetle flower-tulip scales|Mézengúz", en: "bug-beetle flower-tulip scales|Bee Movie"}}
+- {id: emo-0100, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "bug-beetle house tree|Egy bogár élete", en: "bug-beetle house tree|A Bug's Life"}}
+- {id: emo-0101, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "person arrow-down bug-beetle|A Hangya", en: "person arrow-down bug-beetle|Ant-Man"}}
+- {id: emo-0102, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "egg bird person-simple-run|Csibefutam", en: "egg bird person-simple-run|Chicken Run"}}
+- {id: emo-0103, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "dog cat heart|Susi és Tekergő", en: "dog cat heart|Lady and the Tramp"}}
+- {id: emo-0104, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "dog dog dog|101 kiskutya", en: "dog dog dog|101 Dalmatians"}}
+- {id: emo-0105, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "cat cowboy-hat knife|Csizmás, a kandúr", en: "cat cowboy-hat knife|Puss in Boots"}}
+- {id: emo-0106, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "tree paw-print baby|A dzsungel könyve", en: "tree paw-print baby|The Jungle Book"}}
+- {id: emo-0107, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "fish brain question waves|Szenilla nyomában", en: "fish brain question waves|Finding Dory"}}
+- {id: emo-0108, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "skull music-notes flower-tulip|Coco", en: "skull music-notes flower-tulip|Coco"}}
+- {id: emo-0109, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "brain smiley drop|Agymanók", en: "brain smiley drop|Inside Out"}}
+- {id: emo-0110, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "ghost factory baby|Szörny Rt.", en: "ghost factory baby|Monsters, Inc."}}
+- {id: emo-0111, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "rabbit siren paw-print|Zootropolis", en: "rabbit siren paw-print|Zootopia"}}
+- {id: emo-0112, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "microphone-stage paw-print trophy|Énekelj!", en: "microphone-stage paw-print trophy|Sing"}}
+- {id: emo-0113, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "bird music-notes snowflake|Táncoló talpak", en: "bird music-notes snowflake|Happy Feet"}}
+- {id: emo-0114, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "bird snowflake detective island|A Madagaszkár pingvinjei", en: "bird snowflake detective island|Penguins of Madagascar"}}
+- {id: emo-0115, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "boat paw-print island|Madagaszkár", en: "boat paw-print island|Madagascar"}}
+- {id: emo-0116, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "moon-stars rocket baby baby baby|Gru", en: "moon-stars rocket baby baby baby|Despicable Me"}}
+- {id: emo-0117, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "baby notebook magic-wand|Matilda", en: "baby notebook magic-wand|Matilda"}}
+- {id: emo-0118, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "rabbit clock cards crown|Alice Csodaországban", en: "rabbit clock cards crown|Alice in Wonderland"}}
+- {id: emo-0119, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "baby wind star skull boat|Pán Péter", en: "baby wind star skull boat|Peter Pan"}}
+- {id: emo-0120, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "sailboat waves island|Vaiana", en: "sailboat waves island|Moana"}}
+- {id: emo-0121, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "robot heart barbell|A vasóriás", en: "robot heart barbell|The Iron Giant"}}
+- {id: emo-0122, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "mask-happy money siren|A nagy pénzrablás", en: "mask-happy money siren|Money Heist"}}
+- {id: emo-0123, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "skull tree-evergreen gift|Karácsonyi lidércnyomás", en: "skull tree-evergreen gift|The Nightmare Before Christmas"}}
+- {id: emo-0124, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "knife shield cat crown|Gladiátor", en: "knife shield cat crown|Gladiator"}}
+- {id: emo-0125, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "horse wall fire|Trója", en: "horse wall fire|Troy"}}
+- {id: emo-0126, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "crown microphone speaker-slash|A király beszéde", en: "crown microphone speaker-slash|The King's Speech"}}
+- {id: emo-0127, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "bed brain spiral|Eredet", en: "bed brain spiral|Inception"}}
+- {id: emo-0128, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "snowflake house knife|Ragyogás", en: "snowflake house knife|The Shining"}}
+- {id: emo-0129, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "ghost eye baby|Hatodik érzék", en: "ghost eye baby|The Sixth Sense"}}
+- {id: emo-0130, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "cow speaker-slash knife|A bárányok hallgatnak", en: "cow speaker-slash knife|The Silence of the Lambs"}}
+- {id: emo-0131, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "umbrella handbag magic-wand|Mary Poppins", en: "umbrella handbag magic-wand|Mary Poppins"}}
+- {id: emo-0132, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "balloon skull smiley|Az", en: "balloon skull smiley|It"}}
+- {id: emo-0133, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "alien grains eye|Jelek", en: "alien grains eye|Signs"}}
+- {id: emo-0134, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "car robot arrows-clockwise|Transformers", en: "car robot arrows-clockwise|Transformers"}}
+- {id: emo-0135, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "fish tooth boat warning|A cápa", en: "fish tooth boat warning|Jaws"}}
+- {id: emo-0136, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "rocket moon-stars warning|Apollo 13", en: "rocket moon-stars warning|Apollo 13"}}
+- {id: emo-0137, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "star rocket shield|Csillagok háborúja", en: "star rocket shield|Star Wars"}}
+- {id: emo-0138, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "cowboy-hat magnifying-glass skull|Az elveszett frigyláda fosztogatói", en: "cowboy-hat magnifying-glass skull|Raiders of the Lost Ark"}}
+- {id: emo-0139, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "person-simple-run road-horizon gift|Forrest Gump", en: "person-simple-run road-horizon gift|Forrest Gump"}}
+- {id: emo-0140, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "snowflake ticket bell gift|Polar Expressz", en: "snowflake ticket bell gift|The Polar Express"}}
+- {id: emo-0141, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "bed snowflake knife detective|Gyilkosság az Orient expresszen", en: "bed snowflake knife detective|Murder on the Orient Express"}}
+- {id: emo-0142, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "boat sun skull detective|Halál a Níluson", en: "boat sun skull detective|Death on the Nile"}}
+- {id: emo-0143, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "sunglasses alien user|Men in Black – Sötét zsaruk", en: "sunglasses alien user|Men in Black"}}
+- {id: emo-0144, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "moon-stars cards mask-happy|A sötét lovag", en: "moon-stars cards mask-happy|The Dark Knight"}}
+- {id: emo-0145, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "hammer lightning cloud|Thor", en: "hammer lightning cloud|Thor"}}
+- {id: emo-0146, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "shield flag star|Amerika Kapitány", en: "shield flag star|Captain America"}}
+- {id: emo-0147, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "robot person heart lightning|Vasember", en: "robot person heart lightning|Iron Man"}}
+- {id: emo-0148, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "users baby shield lightning|A hihetetlen család", en: "users baby shield lightning|The Incredibles"}}
+- {id: emo-0149, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "bug-beetle mask-happy link|Pókember", en: "bug-beetle mask-happy link|Spider-Man"}}
+- {id: emo-0150, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "users-three users-three heart champagne|Bazi nagy görög lagzi", en: "users-three users-three heart champagne|My Big Fat Greek Wedding"}}
+- {id: emo-0151, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "heart-straight heart-straight heart-straight heart-straight skull|Négy esküvő és egy temetés", en: "heart-straight heart-straight heart-straight heart-straight skull|Four Weddings and a Funeral"}}
+- {id: emo-0152, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "mountains house bell bed|A Grand Budapest Hotel", en: "mountains house bell bed|The Grand Budapest Hotel"}}
+- {id: emo-0153, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "dog money money champagne|A Wall Street farkasa", en: "dog money money champagne|The Wolf of Wall Street"}}
+- {id: emo-0154, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "detective crown|Sherlock Holmes", en: "detective crown|Sherlock Holmes"}}
+- {id: emo-0155, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "lifebuoy waves sunglasses|Baywatch", en: "lifebuoy waves sunglasses|Baywatch"}}
+- {id: emo-0156, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "microphone star heart|Csillag születik", en: "microphone star heart|A Star Is Born"}}
+- {id: emo-0157, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "clock arrows-clockwise smiley|Idétlen időkig", en: "clock arrows-clockwise smiley|Groundhog Day"}}
+- {id: emo-0158, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "dog clock heart-break|Hachi", en: "dog clock heart-break|Hachi: A Dog's Tale"}}
+- {id: emo-0159, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "graduation-cap music-notes users|Iskola a sziklán", en: "graduation-cap music-notes users|School of Rock"}}
+- {id: emo-0160, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "beer-bottle bed question tooth|Másnaposok", en: "beer-bottle bed question tooth|The Hangover"}}
+- {id: emo-0161, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "cards poker-chip martini|Casino Royale", en: "cards poker-chip martini|Casino Royale"}}
+- {id: emo-0162, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "poker-chip users-three detective|Ocean's Eleven – Tripla vagy semmi", en: "poker-chip users-three detective|Ocean's Eleven"}}
+- {id: emo-0163, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "ghost heart hand|Ghost", en: "ghost heart hand|Ghost"}}
+- {id: emo-0164, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "cowboy-hat heart cowboy-hat mountains|Túl a barátságon", en: "cowboy-hat heart cowboy-hat mountains|Brokeback Mountain"}}
+- {id: emo-0165, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "crown knife snowflake fire|Trónok harca", en: "crown knife snowflake fire|Game of Thrones"}}
+- {id: emo-0166, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "dog cat boxing-glove|Úgy élnek, mint kutya és macska", en: "dog cat boxing-glove|They fight like cats and dogs"}}
+- {id: emo-0167, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "dog mask-happy cow cow|Báránybőrbe bújt farkas", en: "dog mask-happy cow cow|A wolf in sheep's clothing"}}
+- {id: emo-0168, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "tree arrow-down plant|Nem esik messze az alma a fájától", en: "tree arrow-down plant|The apple doesn't fall far from the tree"}}
+- {id: emo-0169, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "bed arrows-clockwise moon-stars|Ki mint veti ágyát, úgy alussza álmát", en: "bed arrows-clockwise moon-stars|As you make your bed, so you must lie in it"}}
+- {id: emo-0170, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "person path arrow-right flag-checkered|Lassan járj, tovább érsz", en: "person path arrow-right flag-checkered|Slow and steady wins the race"}}
+- {id: emo-0171, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "megaphone minus speaker-slash coins|Beszélni ezüst, hallgatni arany", en: "megaphone minus speaker-slash coins|Speech is silver, silence is golden"}}
+- {id: emo-0172, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "house house hand-pointing|Mindenki a maga háza előtt söpörjön", en: "house house hand-pointing|Sweep before your own door"}}
+- {id: emo-0173, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "dress not-equals person|Nem a ruha teszi az embert", en: "dress not-equals person|Clothes don't make the man"}}
+- {id: emo-0174, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "trash magnifying-glass diamond|Minden rosszban van valami jó", en: "cloud sparkle|Every cloud has a silver lining"}}
+- {id: emo-0175, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "coin coin coin coins|Sok kicsi sokra megy", en: "coin coin coin coins|Many a little makes a mickle"}}
+- {id: emo-0176, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "eye-slash heart-break prohibit|Amit a szem nem lát, azért a szív nem fáj", en: "eye-slash brain prohibit|Out of sight, out of mind"}}
+- {id: emo-0177, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "fire hand wind|Akit a kása megégetett, a tejet is megfújja", en: "fire hand warning warning|Once burned, twice shy"}}
+- {id: emo-0178, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "hourglass waves mountains|Lassú víz partot mos", en: "speaker-slash waves arrow-down|Still waters run deep"}}
+- {id: emo-0179, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "wind arrow-right tornado|Aki szelet vet, vihart arat", en: "wind arrow-right tornado|Sow the wind, reap the whirlwind"}}
+- {id: emo-0180, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "hand coins coins coins minus|Ki sokat markol, keveset fog", en: "hand coins coins coins minus|Grasp all, lose all"}}
+- {id: emo-0181, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "bird bird users|Madarat tolláról, embert barátjáról", en: "bird bird users|Birds of a feather flock together"}}
+- {id: emo-0182, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "sun-horizon brain lightbulb|Reggel okosabb az ember, mint este", en: "bed moon-stars lightbulb|Sleep on it"}}
+- {id: emo-0183, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "globe-simple arrow-right house heart|Mindenütt jó, de legjobb otthon", en: "globe-simple arrow-right house heart|There is no place like home"}}
+- {id: emo-0184, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "ear arrow-right ear|Egyik fülén be, a másikon ki", en: "ear arrow-right ear|In one ear and out the other"}}
+- {id: emo-0185, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "hand drop hand|Egyik kéz mossa a másikat", en: "hand drop hand|One hand washes the other"}}
+- {id: emo-0186, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "eye equals eye tooth equals tooth|Szemet szemért, fogat fogért", en: "eye equals eye tooth equals tooth|An eye for an eye, a tooth for a tooth"}}
+- {id: emo-0187, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "cooking-pot arrow-up smiley|Evés közben jön meg az étvágy", en: "cooking-pot arrow-up smiley|Appetite comes with eating"}}
+- {id: emo-0188, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "hammer tree-evergreen barbell|Nagy fába vágta a fejszéjét", en: "tooth cooking-pot cooking-pot cooking-pot|Bite off more than you can chew"}}
+- {id: emo-0189, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "drop fire not-equals|Tűz és víz", en: "drop fire not-equals|Like fire and water"}}
+- {id: emo-0190, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "cloud-rain clock-counter-clockwise umbrella|Eső után köpönyeg", en: "horse sign-out house clock|Shut the stable door after the horse has bolted"}}
+- {id: emo-0191, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "megaphone wind note-pencil|Szó elszáll, írás megmarad", en: "megaphone wind note-pencil|Spoken words fly away, written words remain"}}
+- {id: emo-0192, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "check clock not-equals clock arrow-right|Amit ma megtehetsz, ne halaszd holnapra", en: "check clock not-equals clock arrow-right|Don't put off till tomorrow what you can do today"}}
+- {id: emo-0193, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "wine star megaphone prohibit|Jó bornak nem kell cégér", en: "wine star megaphone prohibit|Good wine needs no bush"}}
+- {id: emo-0194, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "tree tree tree eye-slash|Nem látja a fától az erdőt", en: "tree tree tree eye-slash|Can't see the wood for the trees"}}
+- {id: emo-0195, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "wall clock crown|Nem egy nap alatt épült Róma", en: "wall clock crown|Rome wasn't built in a day"}}
+- {id: emo-0196, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "mountains arrow-right paw-print|Hegyek vajúdtak, egér született", en: "megaphone siren x|Much ado about nothing"}}
+- {id: emo-0197, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "shield trophy|Aki mer, az nyer", en: "shield trophy|Fortune favours the bold"}}
+- {id: emo-0198, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "eye eye greater-than eye|Több szem többet lát", en: "brain brain greater-than brain|Two heads are better than one"}}
+- {id: emo-0199, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "hammer push-pin brain|Fején találta a szöget", en: "hammer push-pin brain|Hit the nail on the head"}}
+- {id: emo-0200, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "hourglass first-aid heart|Az idő minden sebet begyógyít", en: "hourglass first-aid heart|Time heals all wounds"}}
+- {id: emo-0201, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "heart equals mountains|Kőből van a szíve", en: "heart equals mountains|A heart of stone"}}
+- {id: emo-0202, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "plant arrow-right grains|Ki mint vet, úgy arat", en: "plant arrow-right grains|You reap what you sow"}}
+- {id: emo-0203, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "eye x question|Nem hisz a szemének", en: "eye x question|Can't believe your eyes"}}
+- {id: emo-0204, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "magnifying-glass push-pin grains grains|Tűt keres a szénakazalban", en: "magnifying-glass push-pin grains grains|A needle in a haystack"}}
+- {id: emo-0205, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "coin x arrow-counter-clockwise|Rossz pénz nem vész el", en: "coin x arrow-counter-clockwise|A bad penny always turns up"}}
+- {id: emo-0206, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "coins coins arrow-right spade prohibit|Ne tegyél fel mindent egy lapra", en: "egg egg egg handbag prohibit|Don't put all your eggs in one basket"}}
+- {id: emo-0207, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "trophy arrow-up brain|Fejébe szállt a dicsőség", en: "trophy arrow-up brain|Success went to their head"}}
+- {id: emo-0208, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "sparkle drop arrow-right wine|Tiszta vizet önt a pohárba", en: "megaphone sparkle drop|Come clean"}}
+- {id: emo-0209, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "megaphone arrow-right ear x|Süket fülekre talál", en: "megaphone arrow-right ear x|Fall on deaf ears"}}
+- {id: emo-0210, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "cow drop arrow-down prohibit|Kár a kiömlött tejért sírni", en: "cow drop arrow-down prohibit|Don't cry over spilt milk"}}
+- {id: emo-0211, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "house fire siren|Ég a ház a feje fölött", en: "house fire siren|The house is on fire over their head"}}
+- {id: emo-0212, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "handbag x coins|Nincs egy fia vasa sem", en: "handbag x coins|Not have a penny to your name"}}
+- {id: emo-0213, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "crown house cloud|Légvárakat épít", en: "crown house cloud|Build castles in the air"}}
+- {id: emo-0214, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "bug-beetle arrow-right mountains|Bolhából elefántot csinál", en: "bug-beetle arrow-right mountains|Make a mountain out of a molehill"}}
+- {id: emo-0215, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "hammer clover person|Mindenki a maga szerencséjének kovácsa", en: "hammer clover person|Every man is the architect of his own fortune"}}
+- {id: emo-0216, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "money megaphone|A pénz beszél", en: "money megaphone|Money talks"}}
+- {id: emo-0217, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "money x smiley|A pénz nem boldogít", en: "money x smiley|Money can't buy happiness"}}
+- {id: emo-0218, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "users barbell|Egységben az erő", en: "users barbell|Unity is strength"}}
+- {id: emo-0219, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "arrow-up arrow-right arrow-down|Ami felmegy, az le is jön", en: "arrow-up arrow-right arrow-down|What goes up must come down"}}
+- {id: emo-0220, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "hourglass check greater-than x|Jobb későn, mint soha", en: "hourglass check greater-than x|Better late than never"}}
+- {id: emo-0221, spice: 0, intimacy: 0, level: 3, tags: [saying], text: {hu: "brain arrow-right hand|Először gondolkodj, aztán cselekedj", en: "eye arrow-right person-simple-run|Look before you leap"}}
+- {id: emo-0222, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "path path path crown|Minden út Rómába vezet", en: "path path path crown|All roads lead to Rome"}}
+- {id: emo-0223, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "note-pencil greater-than knife|A toll erősebb a kardnál", en: "note-pencil greater-than knife|The pen is mightier than the sword"}}
+- {id: emo-0224, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "camera greater-than notebook notebook notebook|Egy kép többet mond ezer szónál", en: "camera greater-than notebook notebook notebook|A picture is worth a thousand words"}}
+- {id: emo-0225, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "snowflake snowflake snowflake gift|Hull a pelyhes fehér hó", en: "star sparkle star-four star|Twinkle, Twinkle, Little Star"}}
+- {id: emo-0226, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "bug-beetle airplane|Katalinka, szállj el", en: "bug-beetle airplane|Ladybird, Ladybird"}}
+- {id: emo-0227, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "cloud-rain cloud-rain hand-palm|Ess, eső, ess", en: "cloud-rain cloud-rain hand-palm|Rain, Rain, Go Away"}}
+- {id: emo-0228, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "sun hand-waving cloud|Süss fel, nap", en: "hand-pointing heart sun|You Are My Sunshine"}}
+- {id: emo-0229, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "link link link|Lánc, lánc, eszterlánc", en: "link link link smiley|Chain of Fools"}}
+- {id: emo-0230, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "bird drop drop|Kis kacsa fürdik", en: "bird drop drop|Rubber Duckie"}}
+- {id: emo-0231, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "rabbit leaf leaf bed|Nyuszi ül a fűben", en: "rabbit egg path|Here Comes Peter Cottontail"}}
+- {id: emo-0232, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "acorn tree paw-print|Mókuska, mókuska", en: "smiley hand hand|If You're Happy and You Know It"}}
+- {id: emo-0233, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "bus arrows-clockwise arrows-clockwise|A busz kereke forog", en: "bus arrows-clockwise arrows-clockwise|The Wheels on the Bus"}}
+- {id: emo-0234, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "sailboat waves waves music-notes|Evezz, evezz, kis hajó", en: "sailboat waves waves music-notes|Row, Row, Row Your Boat"}}
+- {id: emo-0235, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "star star star sparkle|Csillagok, csillagok", en: "star star star sparkle|A Sky Full of Stars"}}
+- {id: emo-0236, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "cow cow music-notes|Boci, boci tarka", en: "cow bird horse house|Old MacDonald Had a Farm"}}
+- {id: emo-0237, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "egg wall arrow-down|Humpty Dumpty", en: "egg wall arrow-down|Humpty Dumpty"}}
+- {id: emo-0238, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "bird hand-waving airplane|Szállj el, kismadár", en: "bird hand-waving airplane|Fly Away"}}
+- {id: emo-0239, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "house leaf leaf|Nád a házam teteje", en: "house users heart|Our House"}}
+- {id: emo-0240, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "drop fire lightbulb|Petróleumlámpa", en: "fire fire heart|Light My Fire"}}
+- {id: emo-0241, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "star crown trophy|We Are the Champions", en: "star crown trophy|We Are the Champions"}}
+- {id: emo-0242, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "hand hand music-notes boxing-glove|We Will Rock You", en: "hand hand music-notes boxing-glove|We Will Rock You"}}
+- {id: emo-0243, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "sun-horizon smiley music-notes|Here Comes the Sun", en: "sun-horizon smiley music-notes|Here Comes the Sun"}}
+- {id: emo-0244, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "clock-counter-clockwise heart-break|Yesterday", en: "clock-counter-clockwise heart-break|Yesterday"}}
+- {id: emo-0245, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "tree-evergreen heart-break gift|Last Christmas", en: "tree-evergreen heart-break gift|Last Christmas"}}
+- {id: emo-0246, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "tree-evergreen gift user|All I Want for Christmas Is You", en: "tree-evergreen gift user|All I Want for Christmas Is You"}}
+- {id: emo-0247, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "eye paw-print boxing-glove|Eye of the Tiger", en: "eye paw-print boxing-glove|Eye of the Tiger"}}
+- {id: emo-0248, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "timer rocket flag-checkered|The Final Countdown", en: "timer rocket flag-checkered|The Final Countdown"}}
+- {id: emo-0249, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "road-horizon fire skull|Highway to Hell", en: "road-horizon fire skull|Highway to Hell"}}
+- {id: emo-0250, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "cloud-rain heart drop|Purple Rain", en: "cloud-rain heart drop|Purple Rain"}}
+- {id: emo-0251, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "house bed tree-palm|Hotel California", en: "house bed tree-palm|Hotel California"}}
+- {id: emo-0252, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "stairs cloud star|Stairway to Heaven", en: "stairs cloud star|Stairway to Heaven"}}
+- {id: emo-0253, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "snowflake hand sign-out|Let It Go", en: "snowflake hand sign-out|Let It Go"}}
+- {id: emo-0254, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "heart boat arrow-right|My Heart Will Go On", en: "heart boat arrow-right|My Heart Will Go On"}}
+- {id: emo-0255, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "diamond person person person|Single Ladies", en: "diamond person person person|Single Ladies"}}
+- {id: emo-0256, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "fish baby music-notes|Baby Shark", en: "fish baby music-notes|Baby Shark"}}
+- {id: emo-0257, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "horse sunglasses music-notes|Gangnam Style", en: "horse sunglasses music-notes|Gangnam Style"}}
+- {id: emo-0258, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "high-heel car dress|Barbie Girl", en: "high-heel car dress|Barbie Girl"}}
+- {id: emo-0259, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "cloud-rain user user user|It's Raining Men", en: "cloud-rain user user user|It's Raining Men"}}
+- {id: emo-0260, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "sun person-simple-run smiley|Walking on Sunshine", en: "sun person-simple-run smiley|Walking on Sunshine"}}
+- {id: emo-0261, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "airplane hand-waving clock|Leaving on a Jet Plane", en: "airplane hand-waving clock|Leaving on a Jet Plane"}}
+- {id: emo-0262, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "airplane moon-stars heart|Fly Me to the Moon", en: "airplane moon-stars heart|Fly Me to the Moon"}}
+- {id: emo-0263, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "baby heart smiley|Sweet Child o' Mine", en: "baby heart smiley|Sweet Child o' Mine"}}
+- {id: emo-0264, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "phone user question|Call Me Maybe", en: "phone user question|Call Me Maybe"}}
+- {id: emo-0265, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "hand-waving phone clock|Hello", en: "hand-waving phone clock|Hello"}}
+- {id: emo-0266, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "smiley smiley hand hand|Happy", en: "smiley smiley hand hand|Happy"}}
+- {id: emo-0267, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "eye-slash lightbulb lightbulb|Blinding Lights", en: "eye-slash lightbulb lightbulb|Blinding Lights"}}
+- {id: emo-0268, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "warning user skull|Bad Guy", en: "warning user skull|Bad Guy"}}
+- {id: emo-0269, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "wind arrows-clockwise flag|Wind of Change", en: "wind arrows-clockwise flag|Wind of Change"}}
+- {id: emo-0270, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "disco-ball heart first-aid|Stayin' Alive", en: "disco-ball heart first-aid|Stayin' Alive"}}
+- {id: emo-0271, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "cloud-moon brain sparkle|Sweet Dreams", en: "cloud-moon brain sparkle|Sweet Dreams (Are Made of This)"}}
+- {id: emo-0272, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "moon-stars person-simple-run skull|Thriller", en: "moon-stars person-simple-run skull|Thriller"}}
+- {id: emo-0273, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "confetti person person music-notes|Macarena", en: "confetti person person music-notes|Macarena"}}
+- {id: emo-0274, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "snowflake snowflake hand-palm|Let It Snow", en: "snowflake snowflake hand-palm|Let It Snow"}}
+- {id: emo-0275, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "snowflake tree-evergreen music-notes|White Christmas", en: "snowflake tree-evergreen music-notes|White Christmas"}}
+- {id: emo-0276, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "moon-stars speaker-slash star|Csendes éj", en: "moon-stars speaker-slash star|Silent Night"}}
+- {id: emo-0277, spice: 0, intimacy: 0, level: 1, tags: [song], text: {hu: "confetti gift cheers|Boldog születésnapot", en: "confetti gift cheers|Happy Birthday to You"}}
+- {id: emo-0278, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "tree-evergreen sparkle heart|Ó, szép fenyő", en: "tree-evergreen sparkle heart|O Christmas Tree"}}
+- {id: emo-0279, spice: 0, intimacy: 0, level: 2, tags: [song], text: {hu: "bell tree-evergreen smiley|Kiskarácsony, nagykarácsony", en: "bell tree-evergreen smiley|We Wish You a Merry Christmas"}}
+- {id: emo-0280, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "bird eye moon-stars|Blackbird", en: "bird eye moon-stars|Blackbird"}}
+- {id: emo-0281, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "wine leaf sun|Érik a szőlő", en: "wine wine heart|Red Red Wine"}}
+- {id: emo-0282, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "flower-tulip fire house|Virágéknál ég a világ", en: "flower-tulip flower-tulip wall|Flowers on the Wall"}}
+- {id: emo-0283, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "flower-tulip question heart|Ha én rózsa volnék", en: "heart flower-tulip|Kiss from a Rose"}}
+- {id: emo-0284, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "car mountains road-horizon|Autó egy szerpentinen", en: "car road-horizon heart|Life Is a Highway"}}
+- {id: emo-0285, spice: 0, intimacy: 0, level: 1, tags: [film], text: {hu: "airplane sunglasses|Top Gun", en: "airplane sunglasses|Top Gun"}}
+- {id: emo-0286, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "planet person arrow-down|Gravitáció", en: "planet person arrow-down|Gravity"}}
+- {id: emo-0287, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "wind wind house fire|Elfújta a szél", en: "wind wind house fire|Gone with the Wind"}}
+- {id: emo-0288, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "bomb brain fire|Oppenheimer", en: "bomb brain fire|Oppenheimer"}}
+- {id: emo-0289, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "alien tree planet|Avatar", en: "alien tree planet|Avatar"}}
+- {id: emo-0290, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "horse horse flag-checkered|Ben-Hur", en: "horse horse flag-checkered|Ben-Hur"}}
+- {id: emo-0291, spice: 0, intimacy: 0, level: 2, tags: [film], text: {hu: "ghost smiley house|Casper", en: "ghost smiley house|Casper"}}
+- {id: emo-0292, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "hourglass planet grains|Dűne", en: "hourglass planet grains|Dune"}}
+- {id: emo-0293, spice: 0, intimacy: 0, level: 3, tags: [film], text: {hu: "person-simple-run detective airplane|Kapj el, ha tudsz", en: "person-simple-run detective airplane|Catch Me If You Can"}}
+- {id: emo-0294, spice: 0, intimacy: 0, level: 2, tags: [saying], text: {hu: "hourglass flower-tulip|A türelem rózsát terem", en: "hourglass flower-tulip|Patience is a virtue"}}
+- {id: emo-0295, spice: 0, intimacy: 0, level: 1, tags: [saying], text: {hu: "flower-tulip not-equals knife|Nincsen rózsa tövis nélkül", en: "flower-tulip not-equals knife|There is no rose without a thorn"}}
+- {id: emo-0296, spice: 0, intimacy: 0, level: 3, tags: [song], text: {hu: "brain cloud globe-simple|Imagine", en: "brain cloud globe-simple|Imagine"}}

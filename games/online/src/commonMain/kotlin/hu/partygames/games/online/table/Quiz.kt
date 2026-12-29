@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -35,11 +37,15 @@ data class QuizData(
 /** Four answers, one is right, and the faster you are the more it is worth. */
 class Quiz(private val cards: List<Card>) : TableGame<QuizData>() {
     override val meta = meta("quiz", 2)
-    override val rules = schema(rounds(5, 8, 12, default = 8), RuleSetting.Toggle(QuizRules.OWN, false))
+    override val rules = schema(
+        rounds(5, 8, 12, default = 8),
+        RuleSetting.Toggle(QuizRules.OWN, false),
+        Grade.setting,
+    )
 
     override fun deal(context: SetupContext): Pair<QuizData, Int> {
         val own = context.rules.flag(QuizRules.OWN)
-        val questions = cards.shuffledFor(context).map { card ->
+        val questions = cards.dealt(context, context.rules.number(TableRules.ROUNDS)).map { card ->
             val parts = card.parts()
             QuizQuestion(parts.first(), parts.drop(1))
         }

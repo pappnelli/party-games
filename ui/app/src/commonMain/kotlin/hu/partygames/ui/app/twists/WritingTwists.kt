@@ -101,8 +101,7 @@ internal val WritingTwists: Map<String, List<Twist>> = mapOf(
         thrill(
             "rule",
             "Csak egy feltétellel",
-            "A kisebbség hozzátehet egy csavart a másik opcióhoz. Aki még így is tartja magát hozzá, " +
-                "felteszi a kezét.",
+            "A kisebbség hozzátehet egy csavart a győztes opcióhoz. Aki így is kitart mellette, felteszi a kezét.",
             "Add a catch",
             "The minority adds a catch to the winning option. Raise your hand if you still choose it.",
         ),
@@ -139,7 +138,7 @@ internal val WritingTwists: Map<String, List<Twist>> = mapOf(
         talk(
             "inside",
             "Belső poén",
-            "Kapjon egy büntetést kiosztani, akinek a válasza egy közös élményre épül.",
+            "Akinek a válasza közös élményre épül, kioszthat egy büntetést.",
             "Inside joke",
             "A line built on a shared memory earns a penalty to hand out.",
         ),
@@ -183,7 +182,7 @@ internal val WritingTwists: Map<String, List<Twist>> = mapOf(
         party(
             "crown",
             "Átverőkirály",
-            "Aki a legtöbb embert vitte be a csőbe, a következő körben királyként megszólítást kér.",
+            "Aki a legtöbb embert átverte, a következő körben megmondja, hogyan szólítsátok.",
             "Trickster crown",
             "The best liar picks what the table calls them next round.",
         ),
@@ -317,9 +316,9 @@ internal val WritingTwists: Map<String, List<Twist>> = mapOf(
         flip(
             "swap",
             "Tükör",
-            "Gondolkodás előtt mondja ki valaki a hiba fordítottját; a pontozás marad az eredetire.",
+            "Felfedés után mindenki bevallja, mennyire igaz rá magára ez a hiba, szintén 1–10-ig.",
             "Mirror",
-            "Someone states the opposite flaw first; rate the original anyway.",
+            "After the reveal everyone admits how true the flaw is of themselves, also from 1 to 10.",
         ),
         thrill(
             "real",
@@ -361,14 +360,14 @@ internal val WritingTwists: Map<String, List<Twist>> = mapOf(
         talk(
             "been",
             "Jártál ott?",
-            "Akinek a városában már jártál, arról mesélj egy emléket.",
+            "Aki járt már a városban, amit írt, elmesél róla egy emléket.",
             "Been there",
-            "Share a memory of a place you wrote.",
+            "If you have been to the city you wrote, share a memory of it.",
         ),
         party(
             "stop",
             "STOP kiáltás",
-            "Aki elsőnek kész, „STOP”-ot kiált: a többiek lassabb kézzel, a másik kezükkel fejezik be.",
+            "Aki elsőnek kész, „STOP”-ot kiált: a többiek a másik kezükkel fejezik be.",
             "Stop!",
             "First to finish shouts stop; the rest type with the other hand.",
         ),
@@ -405,7 +404,7 @@ internal val WritingTwists: Map<String, List<Twist>> = mapOf(
         party(
             "like",
             "Lájk vihar",
-            "Tetsző posztnál koppintsatok az asztalon; a leghangosabb poszt szerzője büntetést oszt.",
+            "Ha tetszik egy poszt, koppintsatok az asztalon; a leghangosabb poszt szerzője büntetést oszt.",
             "Table likes",
             "Drum your likes; the loudest post hands out a penalty.",
         ),
@@ -488,7 +487,7 @@ internal val WritingTwists: Map<String, List<Twist>> = mapOf(
         funny(
             "poet",
             "Költői név",
-            "A nyom legyen úgy hangzó, mint egy drága festék neve.",
+            "A nyom úgy hangozzon, mint egy drága festék neve.",
             "Paint name",
             "Clue it like a fancy paint colour.",
         ),
@@ -539,14 +538,14 @@ internal val WritingTwists: Map<String, List<Twist>> = mapOf(
         thrill(
             "best",
             "Legjobb barát próba",
-            "Aki háromszor egymás után mellétrafál, bókot kell mondania a kérdezettnek.",
+            "Aki háromszor egymás után mellétrafál, bókot mond a kérdezettnek.",
             "Friend test",
             "Miss three times running and pay a compliment.",
         ),
         funny(
             "act",
             "Ahogy ő mondaná",
-            "Tipped a másik hangján és stílusában mondd ki.",
+            "A tippedet a másik hangján és stílusában mondd ki.",
             "Their voice",
             "Say your guess in their voice.",
         ),

@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -37,12 +39,13 @@ class BombNet(private val cards: List<Card>) : TableGame<BombNetData>() {
         rounds(1, 3, 6, 10, default = 3),
         RuleSetting.Choice(BombRules.MODE, listOf(BombRules.CATEGORY, BombRules.SYLLABLE), BombRules.CATEGORY),
         RuleSetting.Choice(BombRules.FUSE, listOf(0, 1, 2), default = 1),
+        Grade.setting,
     )
 
     override fun deal(context: SetupContext): Pair<BombNetData, Int> {
         val syllables = context.rules.number(BombRules.MODE) == BombRules.SYLLABLE
         val tag = if (syllables) "syllable" else "category"
-        val deck = cards.filter { tag in it.tags }.shuffledFor(context)
+        val deck = cards.filter { tag in it.tags }.dealt(context, context.rules.number(TableRules.ROUNDS))
         val rounds = if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
         return BombNetData(deck, context.rules.number(BombRules.FUSE)) to rounds
     }
@@ -100,7 +103,7 @@ class BombNet(private val cards: List<Card>) : TableGame<BombNetData>() {
                 direct = true,
             )
 
-            else -> table(state, title = card, info = text("$name-nál a bomba!", "$name has the bomb!")).copy(
+            else -> table(state, title = card, info = text("A bomba $name kezében van!", "$name has the bomb!")).copy(
                 task = viewer?.let { Task.Pick(listOf(text("Mondtam, passzolom!", "Said it, pass it on!"))) },
                 direct = true,
                 fuseAt = state.data.explodeAt.takeIf { viewer == holder(state).id },

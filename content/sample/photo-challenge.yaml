@@ -1,161 +1,161 @@
 # Photo Challenge: what to photograph. Format: see GenerateContentTask in build-logic.
-- {id: photo-0001, spice: 0, intimacy: 0, text: {hu: "Fotózz tornyot három különböző tárgyból!", en: "Take a photo of a tower made of three different objects!"}}
-- {id: photo-0002, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki királyként ül egy széken!", en: "Take a photo of someone sitting on a chair like royalty!"}}
-- {id: photo-0003, spice: 0, intimacy: 0, text: {hu: "Fotózz mosolygós arcot tárgyakból kirakva!", en: "Take a photo of a smiling face laid out with objects!"}}
-- {id: photo-0004, spice: 0, intimacy: 0, text: {hu: "Fotózz cipőt, amelyből ceruzacsokor nő ki!", en: "Take a photo of a shoe with a bouquet of pencils growing out of it!"}}
-- {id: photo-0005, spice: 0, intimacy: 0, text: {hu: "Fotózz két kezet, amelyek szívet formálnak!", en: "Take a photo of two hands forming a heart!"}}
-- {id: photo-0006, spice: 0, intimacy: 0, text: {hu: "Fotózz bögrét rögtönzött kalapban!", en: "Take a photo of a mug in an improvised hat!"}}
-- {id: photo-0007, spice: 0, intimacy: 0, text: {hu: "Fotózz repülő párnát a levegőben!", en: "Take a photo of a cushion flying through the air!"}}
-- {id: photo-0008, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki óriásként tart egy apró tárgyat!", en: "Take a photo of someone holding a tiny object like a giant!"}}
-- {id: photo-0009, spice: 0, intimacy: 0, text: {hu: "Fotózz kanyargós utat egymás mellé rakott tárgyakból!", en: "Take a photo of a winding road made of objects placed side by side!"}}
-- {id: photo-0010, spice: 0, intimacy: 0, text: {hu: "Fotózz kanalat, amely bajuszként díszít egy arcot!", en: "Take a photo of a spoon decorating a face as a moustache!"}}
-- {id: photo-0011, spice: 0, intimacy: 0, text: {hu: "Fotózz házikót összehajtott papírból!", en: "Take a photo of a little house made of folded paper!"}}
-- {id: photo-0012, spice: 0, intimacy: 0, text: {hu: "Fotózz díjátadót, ahol egy plüssállat veheti át a kitüntetést!", en: "Take a photo of an award ceremony where a soft toy gets the prize!"}}
-- {id: photo-0013, spice: 0, intimacy: 0, text: {hu: "Fotózz zoknibábot nagy meglepetés közben!", en: "Take a photo of a sock puppet in a moment of great surprise!"}}
-- {id: photo-0014, spice: 0, intimacy: 0, text: {hu: "Fotózz poharakból rakott dobogót egy győztessel!", en: "Take a photo of a podium built from cups with a winner on it!"}}
-- {id: photo-0015, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki szemöldökkel mutat döbbenetet!", en: "Take a photo of someone showing shock with just their eyebrows!"}}
-- {id: photo-0016, spice: 0, intimacy: 0, text: {hu: "Fotózz könyvet, amely takaróként borít be egy tárgyat!", en: "Take a photo of a book covering an object like a blanket!"}}
-- {id: photo-0017, spice: 0, intimacy: 0, text: {hu: "Fotózz papírból hajtott hajót egy tálban!", en: "Take a photo of a folded paper boat in a bowl!"}}
-- {id: photo-0018, spice: 0, intimacy: 0, text: {hu: "Fotózz két játékost, akik egyszerre ásítanak!", en: "Take a photo of two players yawning at the same time!"}}
-- {id: photo-0019, spice: 0, intimacy: 0, text: {hu: "Fotózz órát mutató kéztartást valódi óra nélkül!", en: "Take a photo of a hand pose telling the time without a real clock!"}}
-- {id: photo-0020, spice: 0, intimacy: 0, text: {hu: "Fotózz gyümölcsöt trónon, párnák között!", en: "Take a photo of a piece of fruit on a throne among cushions!"}}
-- {id: photo-0021, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki láthatatlan kutyát sétáltat!", en: "Take a photo of someone walking an invisible dog!"}}
-- {id: photo-0022, spice: 0, intimacy: 0, text: {hu: "Fotózz napocskát evőeszközökből kirakva!", en: "Take a photo of a sun laid out with cutlery!"}}
-- {id: photo-0023, spice: 0, intimacy: 0, text: {hu: "Fotózz a legunalmasabb tárgyat, mintha reklámban szerepelne!", en: "Take a photo of the most boring object as if it starred in an advert!"}}
-- {id: photo-0024, spice: 0, intimacy: 0, text: {hu: "Fotózz két arcot, amelyek ugyanazt a grimaszt vágják!", en: "Take a photo of two faces pulling the same grimace!"}}
-- {id: photo-0025, spice: 0, intimacy: 0, text: {hu: "Fotózz papírkoronát egy váratlan tárgy fején!", en: "Take a photo of a paper crown on an unexpected object!"}}
-- {id: photo-0026, spice: 0, intimacy: 0, text: {hu: "Fotózz versenypályát, amelyen két cipő indul!", en: "Take a photo of a race track with two shoes at the start!"}}
-- {id: photo-0027, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki hatalmasra nyitott szemmel bámul egy sütit!", en: "Take a photo of someone staring wide-eyed at a biscuit!"}}
-- {id: photo-0028, spice: 0, intimacy: 0, text: {hu: "Fotózz hidat két könyv között egy papírlapból!", en: "Take a photo of a bridge between two books made of a sheet of paper!"}}
-- {id: photo-0029, spice: 0, intimacy: 0, text: {hu: "Fotózz kézfejre rajzolt apró arcot integetés közben!", en: "Take a photo of a tiny face drawn on a hand, waving!"}}
-- {id: photo-0030, spice: 0, intimacy: 0, text: {hu: "Fotózz párnákból épült várat egy őrzővel!", en: "Take a photo of a castle built of cushions with a guard!"}}
-- {id: photo-0031, spice: 0, intimacy: 0, text: {hu: "Fotózz szalvétából készített pillangót!", en: "Take a photo of a butterfly made from a napkin!"}}
-- {id: photo-0032, spice: 0, intimacy: 0, text: {hu: "Fotózz diadalittas győztest egy teljesen üres kézzel!", en: "Take a photo of a triumphant champion holding absolutely nothing!"}}
-- {id: photo-0033, spice: 0, intimacy: 0, text: {hu: "Fotózz vonatot egymás mögé sorolt bögrékből!", en: "Take a photo of a train of mugs lined up one behind another!"}}
-- {id: photo-0034, spice: 0, intimacy: 0, text: {hu: "Fotózz arcot, amely egy papírlap kivágott keretéből kukucskál!", en: "Take a photo of a face peeking out of a frame cut from paper!"}}
-- {id: photo-0035, spice: 0, intimacy: 0, text: {hu: "Fotózz kanapén pihenő cipőpárt betakarva!", en: "Take a photo of a pair of shoes resting on the sofa, tucked in!"}}
-- {id: photo-0036, spice: 0, intimacy: 0, text: {hu: "Fotózz egyensúlyozó mutatványt könyvvel a fej tetején!", en: "Take a photo of a balancing act with a book on top of a head!"}}
-- {id: photo-0037, spice: 0, intimacy: 0, text: {hu: "Fotózz virágot színes ruhadarabokból kirakva!", en: "Take a photo of a flower laid out with colourful clothes!"}}
-- {id: photo-0038, spice: 0, intimacy: 0, text: {hu: "Fotózz szemüveget egy gyümölcsön!", en: "Take a photo of a piece of fruit wearing glasses!"}}
-- {id: photo-0039, spice: 0, intimacy: 0, text: {hu: "Fotózz két játékost, akik egymásnak háttal pózolnak!", en: "Take a photo of two players posing back to back!"}}
-- {id: photo-0040, spice: 0, intimacy: 0, text: {hu: "Fotózz apró tárgyat, amely egy nagy tál közepén trónol!", en: "Take a photo of a tiny object enthroned in the middle of a big bowl!"}}
-- {id: photo-0041, spice: 0, intimacy: 0, text: {hu: "Fotózz valamit, ami úgy néz ki, mintha visszanézne rád!", en: "Take a photo of something that looks as if it is staring back at you!"}}
-- {id: photo-0042, spice: 0, intimacy: 0, text: {hu: "Fotózz szendvicset, amelynek arca van!", en: "Take a photo of a sandwich with a face!"}}
-- {id: photo-0043, spice: 0, intimacy: 0, text: {hu: "Fotózz játékost, aki óriási fülként tart két tányért a feje mellé!", en: "Take a photo of a player holding two plates by their head as giant ears!"}}
-- {id: photo-0044, spice: 0, intimacy: 0, text: {hu: "Fotózz alagutat egymás mögé állított székekből!", en: "Take a photo of a tunnel of chairs placed one behind another!"}}
-- {id: photo-0045, spice: 0, intimacy: 0, text: {hu: "Fotózz puha játékot, amely könyvet olvas!", en: "Take a photo of a soft toy reading a book!"}}
-- {id: photo-0046, spice: 0, intimacy: 0, text: {hu: "Fotózz két kezet, amelyek nyuszifület formálnak valaki feje fölött!", en: "Take a photo of two hands making bunny ears above someone's head!"}}
-- {id: photo-0047, spice: 0, intimacy: 0, text: {hu: "Fotózz ceruzákból kirakott csillagot!", en: "Take a photo of a star laid out with pencils!"}}
-- {id: photo-0048, spice: 0, intimacy: 0, text: {hu: "Fotózz kalapot, amelynek egy zokni a dísze!", en: "Take a photo of a hat decorated with a sock!"}}
-- {id: photo-0049, spice: 0, intimacy: 0, text: {hu: "Fotózz egy gólörömöt, amely a levegőben megdermedt!", en: "Take a photo of a goal celebration frozen in mid-air!"}}
-- {id: photo-0050, spice: 0, intimacy: 0, text: {hu: "Fotózz táskát, amelyből színes kendő kandikál ki nyelvként!", en: "Take a photo of a bag with a colourful scarf peeking out like a tongue!"}}
-- {id: photo-0051, spice: 0, intimacy: 0, text: {hu: "Fotózz szemeket eltakaró legyezőt összehajtott papírból!", en: "Take a photo of a fan of folded paper hiding someone's eyes!"}}
-- {id: photo-0052, spice: 0, intimacy: 0, text: {hu: "Fotózz egy karmestert, aki kanállal vezényli a tárgyakat!", en: "Take a photo of a conductor leading the objects with a spoon!"}}
-- {id: photo-0053, spice: 0, intimacy: 0, text: {hu: "Fotózz a szoba legcsúnyább tárgyát a legszebb oldaláról!", en: "Take a photo of the ugliest thing in the room from its best side!"}}
-- {id: photo-0054, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki párnával a hóna alatt indulna aludni!", en: "Take a photo of someone heading to bed with a cushion under their arm!"}}
-- {id: photo-0055, spice: 0, intimacy: 0, text: {hu: "Fotózz házi szörnyet ruhadarabokból, két papírszemmel!", en: "Take a photo of a homemade monster of clothes with two paper eyes!"}}
-- {id: photo-0056, spice: 0, intimacy: 0, text: {hu: "Fotózz egy romantikus lassúzást egy seprűvel!", en: "Take a photo of a romantic slow dance with a broom!"}}
-- {id: photo-0057, spice: 0, intimacy: 0, text: {hu: "Fotózz labirintust könyvekből, benne egy apró utazóval!", en: "Take a photo of a maze of books with a tiny traveller inside!"}}
-- {id: photo-0058, spice: 0, intimacy: 0, text: {hu: "Fotózz gyümölcshéjból kanyarított mosolyt egy tányéron!", en: "Take a photo of a smile carved from fruit peel on a plate!"}}
-- {id: photo-0059, spice: 0, intimacy: 0, text: {hu: "Fotózz két játékost, akik tenyerükkel kaput formálnak!", en: "Take a photo of two players forming a gate with their palms!"}}
-- {id: photo-0060, spice: 0, intimacy: 0, text: {hu: "Fotózz mesebeli állatot törölközőből hajtogatva!", en: "Take a photo of a mythical creature folded from a towel!"}}
-- {id: photo-0061, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki egy óriási ajándékot ölel át!", en: "Take a photo of someone hugging a giant present!"}}
-- {id: photo-0062, spice: 0, intimacy: 0, text: {hu: "Fotózz nyakkendőt viselő palackot!", en: "Take a photo of a bottle wearing a tie!"}}
-- {id: photo-0063, spice: 0, intimacy: 0, text: {hu: "Fotózz színes ruhákból kirakott szivárványt!", en: "Take a photo of a rainbow laid out with colourful clothes!"}}
-- {id: photo-0064, spice: 0, intimacy: 0, text: {hu: "Fotózz felfedezőt, aki papírhengerekkel kémleli a horizontot!", en: "Take a photo of an explorer scanning the horizon through paper tubes!"}}
-- {id: photo-0065, spice: 0, intimacy: 0, text: {hu: "Fotózz a saját kezedet úgy, mintha egy óriásé lenne!", en: "Take a photo of your own hand so that it looks like a giant's!"}}
-- {id: photo-0066, spice: 0, intimacy: 0, text: {hu: "Fotózz két játékost, akik szoborként merevedtek meg!", en: "Take a photo of two players frozen as statues!"}}
-- {id: photo-0067, spice: 0, intimacy: 0, text: {hu: "Fotózz egy körözési fotót az eltűnt távirányítóról!", en: "Take a photo of a wanted poster for the missing remote control!"}}
-- {id: photo-0068, spice: 0, intimacy: 0, text: {hu: "Fotózz párnából készült szendvicset két játékos között!", en: "Take a photo of a cushion sandwich between two players!"}}
-- {id: photo-0069, spice: 0, intimacy: 0, text: {hu: "Fotózz vidám arcot, amelyet egy bögre füle keretez!", en: "Take a photo of a cheerful face framed by a mug handle!"}}
-- {id: photo-0070, spice: 0, intimacy: 0, text: {hu: "Fotózz rakétát egymásra állított dobozokból!", en: "Take a photo of a rocket of stacked boxes!"}}
-- {id: photo-0071, spice: 0, intimacy: 0, text: {hu: "Fotózz láthatatlan kötélhúzást teljes erőbedobással!", en: "Take a photo of an invisible tug of war at full effort!"}}
-- {id: photo-0072, spice: 0, intimacy: 0, text: {hu: "Fotózz egy zoknit, mintha értékes műtárgy lenne a múzeumban!", en: "Take a photo of a sock as if it were a priceless museum piece!"}}
-- {id: photo-0073, spice: 0, intimacy: 0, text: {hu: "Fotózz plüssállatot törölközőbe csavarva, fürdőzés után!", en: "Take a photo of a soft toy wrapped in a towel after a bath!"}}
-- {id: photo-0074, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki egy könyv mögül leskelődik!", en: "Take a photo of someone peeking from behind a book!"}}
-- {id: photo-0075, spice: 0, intimacy: 0, text: {hu: "Fotózz elegáns pincért, aki zoknit szolgál fel tálcán!", en: "Take a photo of an elegant waiter serving a sock on a tray!"}}
-- {id: photo-0076, spice: 0, intimacy: 0, text: {hu: "Fotózz papírnyilakat, amelyek mind egy vicces tárgyra mutatnak!", en: "Take a photo of paper arrows all pointing at one funny object!"}}
-- {id: photo-0077, spice: 0, intimacy: 0, text: {hu: "Fotózz kézárnyékból formált madarat a falon!", en: "Take a photo of a bird made of hand shadows on the wall!"}}
-- {id: photo-0078, spice: 0, intimacy: 0, text: {hu: "Fotózz két zoknit, amelyek bábként beszélgetnek!", en: "Take a photo of two socks chatting as puppets!"}}
-- {id: photo-0079, spice: 0, intimacy: 0, text: {hu: "Fotózz egy szuperhőst takaróköpennyel a bevetés előtt!", en: "Take a photo of a superhero in a blanket cape before a mission!"}}
-- {id: photo-0080, spice: 0, intimacy: 0, text: {hu: "Fotózz apró tárgyakból kirakott hangjegyet!", en: "Take a photo of a music note laid out with tiny objects!"}}
-- {id: photo-0081, spice: 0, intimacy: 0, text: {hu: "Fotózz széken ülő kalapot, amely vendégként érkezett!", en: "Take a photo of a hat sitting on a chair, arrived as a guest!"}}
-- {id: photo-0082, spice: 0, intimacy: 0, text: {hu: "Fotózz két embert, akik könyvből épült fal két oldaláról kukucskálnak!", en: "Take a photo of two people peeking round both sides of a wall of books!"}}
-- {id: photo-0083, spice: 0, intimacy: 0, text: {hu: "Fotózz virágcsokorként összefogott színes ceruzákat!", en: "Take a photo of coloured pencils held together like a bouquet!"}}
-- {id: photo-0084, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki ünnepélyesen meghajol egy bögre előtt!", en: "Take a photo of someone bowing solemnly to a mug!"}}
-- {id: photo-0085, spice: 0, intimacy: 0, text: {hu: "Fotózz villából és szalvétából készült táncost!", en: "Take a photo of a dancer made of a fork and a napkin!"}}
-- {id: photo-0086, spice: 0, intimacy: 0, text: {hu: "Fotózz a tükörképedet egy kanálban, a lehető legviccesebben!", en: "Take a photo of your reflection in a spoon, as funny as you can!"}}
-- {id: photo-0087, spice: 0, intimacy: 0, text: {hu: "Fotózz papírból készült halat egy kék ruhadarabon!", en: "Take a photo of a paper fish on a blue piece of clothing!"}}
-- {id: photo-0088, spice: 0, intimacy: 0, text: {hu: "Fotózz játékost, aki nyújtózva próbál óriásnak látszani!", en: "Take a photo of a player stretching to look like a giant!"}}
-- {id: photo-0089, spice: 0, intimacy: 0, text: {hu: "Fotózz kacskaringós kígyót egy sálból!", en: "Take a photo of a squiggly snake made from a scarf!"}}
-- {id: photo-0090, spice: 0, intimacy: 0, text: {hu: "Fotózz kalózt papírból készült szemfedővel!", en: "Take a photo of a pirate with a paper eye patch!"}}
-- {id: photo-0091, spice: 0, intimacy: 0, text: {hu: "Fotózz cirkuszi mutatványt egy pörgő tányér utánzásával!", en: "Take a photo of a circus act miming a spinning plate!"}}
-- {id: photo-0092, spice: 0, intimacy: 0, text: {hu: "Fotózz párnák közé rejtett játékot, amelynek csak a füle látszik!", en: "Take a photo of a toy hidden among cushions with only its ears showing!"}}
-- {id: photo-0093, spice: 0, intimacy: 0, text: {hu: "Fotózz robotarcot dobozokból és kupakokból!", en: "Take a photo of a robot face made of boxes and bottle caps!"}}
-- {id: photo-0094, spice: 0, intimacy: 0, text: {hu: "Fotózz két játékost, akik egymás vállára hajtják a fejüket!", en: "Take a photo of two players resting their heads on each other's shoulders!"}}
-- {id: photo-0095, spice: 0, intimacy: 0, text: {hu: "Fotózz csészét, amelynek papírból készült szárnyai vannak!", en: "Take a photo of a cup with paper wings!"}}
-- {id: photo-0096, spice: 0, intimacy: 0, text: {hu: "Fotózz tekergő folyót egy hosszú kendőből!", en: "Take a photo of a winding river made from a long scarf!"}}
-- {id: photo-0097, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki papírlappal takarja el az arcát, csak a szeme látszik!", en: "Take a photo of someone hiding their face behind paper with only their eyes showing!"}}
-- {id: photo-0098, spice: 0, intimacy: 0, text: {hu: "Fotózz apró kirándulót egy könyvekből rakott hegy csúcsán!", en: "Take a photo of a tiny hiker on top of a mountain of books!"}}
-- {id: photo-0099, spice: 0, intimacy: 0, text: {hu: "Fotózz egymásba kapaszkodó evőeszközökből álló láncot!", en: "Take a photo of a chain of cutlery holding on to each other!"}}
-- {id: photo-0100, spice: 0, intimacy: 0, text: {hu: "Fotózz játékost, aki nagyítónak használja a hüvelyk- és mutatóujját!", en: "Take a photo of a player using their thumb and forefinger as a magnifying glass!"}}
-- {id: photo-0101, spice: 0, intimacy: 0, text: {hu: "Fotózz egy süti utolsó pillanatait drámai megvilágításban!", en: "Take a photo of a biscuit's final moments in dramatic lighting!"}}
-- {id: photo-0102, spice: 0, intimacy: 0, text: {hu: "Fotózz két játékost, akik ugyanabba a sálba bújtak!", en: "Take a photo of two players snuggled into the same scarf!"}}
-- {id: photo-0103, spice: 0, intimacy: 0, text: {hu: "Fotózz asztali lámpát, amely könyvből készült kalapot visel!", en: "Take a photo of a desk lamp wearing a hat made of a book!"}}
-- {id: photo-0104, spice: 0, intimacy: 0, text: {hu: "Fotózz ceruzát, amely egy papírra rajzolt pályán száguld!", en: "Take a photo of a pencil racing on a track drawn on paper!"}}
-- {id: photo-0105, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, akit elnyelt a kanapé!", en: "Take a photo of someone being swallowed by the sofa!"}}
-- {id: photo-0106, spice: 0, intimacy: 0, text: {hu: "Fotózz konyharuhából hajtogatott kiskutyát!", en: "Take a photo of a puppy folded from a tea towel!"}}
-- {id: photo-0107, spice: 0, intimacy: 0, text: {hu: "Fotózz egy testépítőt, aki poharakkal edz!", en: "Take a photo of a bodybuilder training with cups!"}}
-- {id: photo-0108, spice: 0, intimacy: 0, text: {hu: "Fotózz apró tárgyakból kirakott kérdőjelet!", en: "Take a photo of a question mark laid out with tiny objects!"}}
-- {id: photo-0109, spice: 0, intimacy: 0, text: {hu: "Fotózz sapkás bögrét egy pár cipő mellett, indulásra készen!", en: "Take a photo of a mug in a hat beside a pair of shoes, ready to set off!"}}
-- {id: photo-0110, spice: 0, intimacy: 0, text: {hu: "Fotózz egy albumborítót egy kitalált zenekarnak!", en: "Take a photo of an album cover for a made-up band!"}}
-- {id: photo-0111, spice: 0, intimacy: 0, text: {hu: "Fotózz egy magányos tárgyat úgy, hogy megsajnáljuk!", en: "Take a photo of a lonely object so that we feel sorry for it!"}}
-- {id: photo-0112, spice: 0, intimacy: 0, text: {hu: "Fotózz szenvedélyes koncertet egy láthatatlan hegedűn!", en: "Take a photo of a passionate recital on an invisible violin!"}}
-- {id: photo-0113, spice: 0, intimacy: 0, text: {hu: "Fotózz gombokból kirakott hernyót egy papírlapon!", en: "Take a photo of a caterpillar of buttons on a sheet of paper!"}}
-- {id: photo-0114, spice: 0, intimacy: 0, text: {hu: "Fotózz egy párnát, amelyen két papírszem álmosan pislog!", en: "Take a photo of a cushion blinking sleepily with two paper eyes!"}}
-- {id: photo-0115, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki egy kanállal mikrofonként énekel!", en: "Take a photo of someone singing into a spoon as a microphone!"}}
-- {id: photo-0116, spice: 0, intimacy: 0, text: {hu: "Fotózz két tárgyat, amelyek nyilvánvalóan szerelmesek!", en: "Take a photo of two objects that are obviously in love!"}}
-- {id: photo-0117, spice: 0, intimacy: 0, text: {hu: "Fotózz valakit, aki túlzott büszkeséggel mutat egy firkát!", en: "Take a photo of someone showing off a doodle with far too much pride!"}}
-- {id: photo-0118, spice: 0, intimacy: 0, text: {hu: "Fotózz kupakokból kirakott mancsnyomot!", en: "Take a photo of a paw print laid out with bottle caps!"}}
-- {id: photo-0119, spice: 0, intimacy: 0, text: {hu: "Fotózz szobai divatbemutatót egy kendőből készült köpennyel!", en: "Take a photo of a living-room fashion show with a cape made from a scarf!"}}
-- {id: photo-0120, spice: 0, intimacy: 0, text: {hu: "Fotózz két játékost, akik egyszerre lepődnek meg egy ajándékon!", en: "Take a photo of two players surprised by a present at the same moment!"}}
-- {id: photo-0121, spice: 1, intimacy: 1, text: {hu: "Fotózz játékost, aki egy párnának suttogja a legnagyobb titkát!", en: "Take a photo of a player whispering their biggest secret to a cushion!"}}
-- {id: photo-0122, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki lebukott egy süteményes tál mellett!", en: "Take a photo of someone caught next to a plate of biscuits!"}}
-- {id: photo-0123, spice: 1, intimacy: 1, text: {hu: "Fotózz két játékost, akik túlzásba vitt udvariassággal engedik előre egymást!", en: "Take a photo of two players being far too polite about letting each other go first!"}}
-- {id: photo-0124, spice: 1, intimacy: 1, text: {hu: "Fotózz a legrémültebb arcot, amit egy csengetésre vágni lehet!", en: "Take a photo of the most horrified face anyone can pull at a doorbell!"}}
-- {id: photo-0125, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki kacér pillantást vet egy csábító desszertre!", en: "Take a photo of someone giving a flirty look to a tempting dessert!"}}
-- {id: photo-0126, spice: 1, intimacy: 1, text: {hu: "Fotózz játékost, aki kelletlenül visel egy óriási papírmedált!", en: "Take a photo of a player reluctantly wearing a giant paper medal!"}}
-- {id: photo-0127, spice: 1, intimacy: 1, text: {hu: "Fotózz két embert, akik ugyanarra az utolsó falatra pályáznak!", en: "Take a photo of two people after the same last morsel!"}}
-- {id: photo-0128, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki kínos grimasz mögé rejti a csalódását egy ajándék láttán!", en: "Take a photo of someone hiding their disappointment at a present behind an awkward grimace!"}}
-- {id: photo-0129, spice: 1, intimacy: 1, text: {hu: "Fotózz vörös szőnyeges pózt papírrajongók előtt!", en: "Take a photo of a red carpet pose in front of paper fans!"}}
-- {id: photo-0130, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki egy túl kicsi szalvétával próbál legyezni!", en: "Take a photo of someone trying to fan themselves with a far too small napkin!"}}
-- {id: photo-0131, spice: 1, intimacy: 1, text: {hu: "Fotózz játékost, aki egy játékvezető előtt ártatlannak tetteti magát!", en: "Take a photo of a player acting innocent in front of a referee!"}}
-- {id: photo-0132, spice: 1, intimacy: 1, text: {hu: "Fotózz két embert, akik egy széken próbálnak elegánsan osztozni!", en: "Take a photo of two people trying to share one chair elegantly!"}}
-- {id: photo-0133, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki tükör előtt gyakorolja a győztes mosolyát!", en: "Take a photo of someone practising their winner's smile in the mirror!"}}
-- {id: photo-0134, spice: 1, intimacy: 1, text: {hu: "Fotózz egy lesifotót egy kanapén pihenő világsztárról!", en: "Take a photo of a paparazzi shot of a superstar lounging on the sofa!"}}
-- {id: photo-0135, spice: 1, intimacy: 1, text: {hu: "Fotózz csalódott szakácsot egy félresikerült papírétel mellett!", en: "Take a photo of a disappointed chef beside a failed paper dish!"}}
-- {id: photo-0136, spice: 1, intimacy: 1, text: {hu: "Fotózz két játékost, akik eltúlzott féltékenységgel néznek ugyanarra a plüssre!", en: "Take a photo of two players looking at the same soft toy with exaggerated jealousy!"}}
-- {id: photo-0137, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki papírból vágott bajusszal igyekszik felismerhetetlen maradni!", en: "Take a photo of someone trying to stay unrecognised with a paper moustache!"}}
-- {id: photo-0138, spice: 1, intimacy: 1, text: {hu: "Fotózz játékost, aki ünnepélyesen bocsánatot kér egy feldöntött bábutól!", en: "Take a photo of a player solemnly apologising to a knocked-over game piece!"}}
-- {id: photo-0139, spice: 1, intimacy: 1, text: {hu: "Fotózz divatbírót, aki rosszallóan szemlél egy zokniból készült kalapot!", en: "Take a photo of a fashion judge frowning at a hat made of a sock!"}}
-- {id: photo-0140, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki túl lelkesen tapsol a saját rajzának!", en: "Take a photo of someone applauding their own drawing far too keenly!"}}
-- {id: photo-0141, spice: 1, intimacy: 1, text: {hu: "Fotózz egy zavart meghajlást egy üres szék előtt!", en: "Take a photo of an awkward bow to an empty chair!"}}
-- {id: photo-0142, spice: 1, intimacy: 1, text: {hu: "Fotózz két embert, akik összekeverik a kézfogást az öleléssel!", en: "Take a photo of two people muddling up a handshake and a hug!"}}
-- {id: photo-0143, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki nagy titokként őriz egy kekszet!", en: "Take a photo of someone guarding a biscuit like a great secret!"}}
-- {id: photo-0144, spice: 1, intimacy: 1, text: {hu: "Fotózz egy leeső papírkorona drámai megmentését!", en: "Take a photo of the dramatic rescue of a falling paper crown!"}}
-- {id: photo-0145, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki egy plüssállattól vár táncfelkérést!", en: "Take a photo of someone waiting for a soft toy to ask them to dance!"}}
-- {id: photo-0146, spice: 1, intimacy: 1, text: {hu: "Fotózz túl szigorú zsűrit, amely egyetlen kekszet pontoz!", en: "Take a photo of an overly strict jury scoring a single biscuit!"}}
-- {id: photo-0147, spice: 1, intimacy: 1, text: {hu: "Fotózz játékost, aki szégyenlősen rejti el a saját portrérajzát!", en: "Take a photo of a player shyly hiding a portrait of themselves!"}}
-- {id: photo-0148, spice: 1, intimacy: 1, text: {hu: "Fotózz két embert, akik egymásnak háttal versengenek a legdrámaibb arckifejezésért!", en: "Take a photo of two people back to back competing for the most dramatic expression!"}}
-- {id: photo-0149, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki hírességként próbál észrevétlenül átsétálni a szobán!", en: "Take a photo of someone trying to cross the room unnoticed like a celebrity!"}}
-- {id: photo-0150, spice: 1, intimacy: 1, text: {hu: "Fotózz játékost, aki zavarban van egy túl nagyra masnizott ajándéktól!", en: "Take a photo of a player embarrassed by a present with a giant bow!"}}
-- {id: photo-0151, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki egy seprűt kér fel ünnepi keringőre!", en: "Take a photo of someone asking a broom for a formal waltz!"}}
-- {id: photo-0152, spice: 1, intimacy: 1, text: {hu: "Fotózz két játékost, akik túl lelkesen ünnepelnek egy apró győzelmet!", en: "Take a photo of two players celebrating a tiny win far too wildly!"}}
-- {id: photo-0153, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki büszkén pózol egy teljesen elrontott hajtogatás mellett!", en: "Take a photo of someone posing proudly beside a completely botched paper fold!"}}
-- {id: photo-0154, spice: 1, intimacy: 1, text: {hu: "Fotózz játékost, aki egy papírmikrofon előtt elakad a köszönőbeszédében!", en: "Take a photo of a player stuck mid thank-you speech at a paper microphone!"}}
-- {id: photo-0155, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki egy plüssállat rosszalló tekintete előtt rejteget egy nasit!", en: "Take a photo of someone hiding a snack from a soft toy's disapproving gaze!"}}
-- {id: photo-0156, spice: 1, intimacy: 1, text: {hu: "Fotózz két embert, akik ugyanabban a pózban próbálnak menőbbnek látszani!", en: "Take a photo of two people trying to look cooler in the same pose!"}}
-- {id: photo-0157, spice: 1, intimacy: 1, text: {hu: "Fotózz játékost, aki rémülten veszi észre a zoknit a vállán!", en: "Take a photo of a player horrified to find a sock on their shoulder!"}}
-- {id: photo-0158, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki ünnepélyesen bemutatja a legfurcsább talált kalapot!", en: "Take a photo of someone solemnly presenting the strangest hat they found!"}}
-- {id: photo-0159, spice: 1, intimacy: 1, text: {hu: "Fotózz két játékost, akik eltúlzott sértődöttséggel fordulnak el egymástól!", en: "Take a photo of two players turning away from each other in exaggerated offence!"}}
-- {id: photo-0160, spice: 1, intimacy: 1, text: {hu: "Fotózz valakit, aki egy párna előtt gyakorolja a legbájosabb bemutatkozását!", en: "Take a photo of someone practising their most charming introduction to a cushion!"}}
+- {id: photo-0001, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz tornyot három különböző tárgyból!", en: "Take a photo of a tower made of three different objects!"}}
+- {id: photo-0002, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki királyként ül egy széken!", en: "Take a photo of someone sitting on a chair like royalty!"}}
+- {id: photo-0003, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz mosolygós arcot tárgyakból kirakva!", en: "Take a photo of a smiling face laid out with objects!"}}
+- {id: photo-0004, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz cipőt, amelyből ceruzacsokor nő ki!", en: "Take a photo of a shoe with a bouquet of pencils growing out of it!"}}
+- {id: photo-0005, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz két kezet, amelyek szívet formálnak!", en: "Take a photo of two hands forming a heart!"}}
+- {id: photo-0006, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz bögrét rögtönzött kalapban!", en: "Take a photo of a mug in an improvised hat!"}}
+- {id: photo-0007, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz repülő párnát a levegőben!", en: "Take a photo of a cushion flying through the air!"}}
+- {id: photo-0008, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki óriásként tart egy apró tárgyat!", en: "Take a photo of someone holding a tiny object like a giant!"}}
+- {id: photo-0009, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz kanyargós utat egymás mellé rakott tárgyakból!", en: "Take a photo of a winding road made of objects placed side by side!"}}
+- {id: photo-0010, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz kanalat, amely bajuszként díszít egy arcot!", en: "Take a photo of a spoon decorating a face as a moustache!"}}
+- {id: photo-0011, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz házikót összehajtott papírból!", en: "Take a photo of a little house made of folded paper!"}}
+- {id: photo-0012, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz díjátadót, ahol egy plüssállat veheti át a kitüntetést!", en: "Take a photo of an award ceremony where a soft toy gets the prize!"}}
+- {id: photo-0013, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz zoknibábot nagy meglepetés közben!", en: "Take a photo of a sock puppet in a moment of great surprise!"}}
+- {id: photo-0014, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz poharakból rakott dobogót egy győztessel!", en: "Take a photo of a podium built from cups with a winner on it!"}}
+- {id: photo-0015, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki szemöldökkel mutat döbbenetet!", en: "Take a photo of someone showing shock with just their eyebrows!"}}
+- {id: photo-0016, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz könyvet, amely takaróként borít be egy tárgyat!", en: "Take a photo of a book covering an object like a blanket!"}}
+- {id: photo-0017, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz papírból hajtott hajót egy tálban!", en: "Take a photo of a folded paper boat in a bowl!"}}
+- {id: photo-0018, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz két játékost, akik egyszerre ásítanak!", en: "Take a photo of two players yawning at the same time!"}}
+- {id: photo-0019, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz órát mutató kéztartást valódi óra nélkül!", en: "Take a photo of a hand pose telling the time without a real clock!"}}
+- {id: photo-0020, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz gyümölcsöt trónon, párnák között!", en: "Take a photo of a piece of fruit on a throne among cushions!"}}
+- {id: photo-0021, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki láthatatlan kutyát sétáltat!", en: "Take a photo of someone walking an invisible dog!"}}
+- {id: photo-0022, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz napocskát evőeszközökből kirakva!", en: "Take a photo of a sun laid out with cutlery!"}}
+- {id: photo-0023, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz a legunalmasabb tárgyat, mintha reklámban szerepelne!", en: "Take a photo of the most boring object as if it starred in an advert!"}}
+- {id: photo-0024, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz két arcot, amelyek ugyanazt a grimaszt vágják!", en: "Take a photo of two faces pulling the same grimace!"}}
+- {id: photo-0025, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz papírkoronát egy váratlan tárgy fején!", en: "Take a photo of a paper crown on an unexpected object!"}}
+- {id: photo-0026, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz versenypályát, amelyen két cipő indul!", en: "Take a photo of a race track with two shoes at the start!"}}
+- {id: photo-0027, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki hatalmasra nyitott szemmel bámul egy sütit!", en: "Take a photo of someone staring wide-eyed at a biscuit!"}}
+- {id: photo-0028, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz hidat két könyv között egy papírlapból!", en: "Take a photo of a bridge between two books made of a sheet of paper!"}}
+- {id: photo-0029, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz kézfejre rajzolt apró arcot integetés közben!", en: "Take a photo of a tiny face drawn on a hand, waving!"}}
+- {id: photo-0030, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz párnákból épült várat egy őrzővel!", en: "Take a photo of a castle built of cushions with a guard!"}}
+- {id: photo-0031, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz szalvétából készített pillangót!", en: "Take a photo of a butterfly made from a napkin!"}}
+- {id: photo-0032, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz diadalittas győztest egy teljesen üres kézzel!", en: "Take a photo of a triumphant champion holding absolutely nothing!"}}
+- {id: photo-0033, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz vonatot egymás mögé sorolt bögrékből!", en: "Take a photo of a train of mugs lined up one behind another!"}}
+- {id: photo-0034, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz arcot, amely egy papírlap kivágott keretéből kukucskál!", en: "Take a photo of a face peeking out of a frame cut from paper!"}}
+- {id: photo-0035, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz kanapén pihenő cipőpárt betakarva!", en: "Take a photo of a pair of shoes resting on the sofa, tucked in!"}}
+- {id: photo-0036, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz egyensúlyozó mutatványt könyvvel a fej tetején!", en: "Take a photo of a balancing act with a book on top of a head!"}}
+- {id: photo-0037, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz virágot színes ruhadarabokból kirakva!", en: "Take a photo of a flower laid out with colourful clothes!"}}
+- {id: photo-0038, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz szemüveget egy gyümölcsön!", en: "Take a photo of a piece of fruit wearing glasses!"}}
+- {id: photo-0039, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz két játékost, akik egymásnak háttal pózolnak!", en: "Take a photo of two players posing back to back!"}}
+- {id: photo-0040, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz apró tárgyat, amely egy nagy tál közepén trónol!", en: "Take a photo of a tiny object enthroned in the middle of a big bowl!"}}
+- {id: photo-0041, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz valamit, ami úgy néz ki, mintha visszanézne rád!", en: "Take a photo of something that looks as if it is staring back at you!"}}
+- {id: photo-0042, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz szendvicset, amelynek arca van!", en: "Take a photo of a sandwich with a face!"}}
+- {id: photo-0043, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz játékost, aki óriási fülként tart két tányért a feje mellé!", en: "Take a photo of a player holding two plates by their head as giant ears!"}}
+- {id: photo-0044, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz alagutat egymás mögé állított székekből!", en: "Take a photo of a tunnel of chairs placed one behind another!"}}
+- {id: photo-0045, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz puha játékot, amely könyvet olvas!", en: "Take a photo of a soft toy reading a book!"}}
+- {id: photo-0046, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz két kezet, amelyek nyuszifület formálnak valaki feje fölött!", en: "Take a photo of two hands making bunny ears above someone's head!"}}
+- {id: photo-0047, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz ceruzákból kirakott csillagot!", en: "Take a photo of a star laid out with pencils!"}}
+- {id: photo-0048, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz kalapot, amelynek egy zokni a dísze!", en: "Take a photo of a hat decorated with a sock!"}}
+- {id: photo-0049, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz egy gólörömöt, amely a levegőben megdermedt!", en: "Take a photo of a goal celebration frozen in mid-air!"}}
+- {id: photo-0050, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz táskát, amelyből színes kendő kandikál ki nyelvként!", en: "Take a photo of a bag with a colourful scarf peeking out like a tongue!"}}
+- {id: photo-0051, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz szemeket eltakaró legyezőt összehajtott papírból!", en: "Take a photo of a fan of folded paper hiding someone's eyes!"}}
+- {id: photo-0052, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz egy karmestert, aki kanállal vezényli a tárgyakat!", en: "Take a photo of a conductor leading the objects with a spoon!"}}
+- {id: photo-0053, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz a szoba legcsúnyább tárgyát a legszebb oldaláról!", en: "Take a photo of the ugliest thing in the room from its best side!"}}
+- {id: photo-0054, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki párnával a hóna alatt indulna aludni!", en: "Take a photo of someone heading to bed with a cushion under their arm!"}}
+- {id: photo-0055, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz házi szörnyet ruhadarabokból, két papírszemmel!", en: "Take a photo of a homemade monster of clothes with two paper eyes!"}}
+- {id: photo-0056, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz egy romantikus lassúzást egy seprűvel!", en: "Take a photo of a romantic slow dance with a broom!"}}
+- {id: photo-0057, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz labirintust könyvekből, benne egy apró utazóval!", en: "Take a photo of a maze of books with a tiny traveller inside!"}}
+- {id: photo-0058, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz gyümölcshéjból kanyarított mosolyt egy tányéron!", en: "Take a photo of a smile carved from fruit peel on a plate!"}}
+- {id: photo-0059, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz két játékost, akik tenyerükkel kaput formálnak!", en: "Take a photo of two players forming a gate with their palms!"}}
+- {id: photo-0060, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz mesebeli állatot törölközőből hajtogatva!", en: "Take a photo of a mythical creature folded from a towel!"}}
+- {id: photo-0061, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki egy óriási ajándékot ölel át!", en: "Take a photo of someone hugging a giant present!"}}
+- {id: photo-0062, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz nyakkendőt viselő palackot!", en: "Take a photo of a bottle wearing a tie!"}}
+- {id: photo-0063, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz színes ruhákból kirakott szivárványt!", en: "Take a photo of a rainbow laid out with colourful clothes!"}}
+- {id: photo-0064, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz felfedezőt, aki papírhengerekkel kémleli a horizontot!", en: "Take a photo of an explorer scanning the horizon through paper tubes!"}}
+- {id: photo-0065, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz a saját kezedet úgy, mintha egy óriásé lenne!", en: "Take a photo of your own hand so that it looks like a giant's!"}}
+- {id: photo-0066, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz két játékost, akik szoborként merevedtek meg!", en: "Take a photo of two players frozen as statues!"}}
+- {id: photo-0067, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz egy körözési fotót az eltűnt távirányítóról!", en: "Take a photo of a wanted poster for the missing remote control!"}}
+- {id: photo-0068, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz párnából készült szendvicset két játékos között!", en: "Take a photo of a cushion sandwich between two players!"}}
+- {id: photo-0069, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz vidám arcot, amelyet egy bögre füle keretez!", en: "Take a photo of a cheerful face framed by a mug handle!"}}
+- {id: photo-0070, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz rakétát egymásra állított dobozokból!", en: "Take a photo of a rocket of stacked boxes!"}}
+- {id: photo-0071, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz láthatatlan kötélhúzást teljes erőbedobással!", en: "Take a photo of an invisible tug of war at full effort!"}}
+- {id: photo-0072, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz egy zoknit, mintha értékes műtárgy lenne a múzeumban!", en: "Take a photo of a sock as if it were a priceless museum piece!"}}
+- {id: photo-0073, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz plüssállatot törölközőbe csavarva, fürdőzés után!", en: "Take a photo of a soft toy wrapped in a towel after a bath!"}}
+- {id: photo-0074, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki egy könyv mögül leskelődik!", en: "Take a photo of someone peeking from behind a book!"}}
+- {id: photo-0075, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz elegáns pincért, aki zoknit szolgál fel tálcán!", en: "Take a photo of an elegant waiter serving a sock on a tray!"}}
+- {id: photo-0076, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz papírnyilakat, amelyek mind egy vicces tárgyra mutatnak!", en: "Take a photo of paper arrows all pointing at one funny object!"}}
+- {id: photo-0077, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz kézárnyékból formált madarat a falon!", en: "Take a photo of a bird made of hand shadows on the wall!"}}
+- {id: photo-0078, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz két zoknit, amelyek bábként beszélgetnek!", en: "Take a photo of two socks chatting as puppets!"}}
+- {id: photo-0079, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz egy szuperhőst takaróköpennyel a bevetés előtt!", en: "Take a photo of a superhero in a blanket cape before a mission!"}}
+- {id: photo-0080, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz apró tárgyakból kirakott hangjegyet!", en: "Take a photo of a music note laid out with tiny objects!"}}
+- {id: photo-0081, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz széken ülő kalapot, amely vendégként érkezett!", en: "Take a photo of a hat sitting on a chair, arrived as a guest!"}}
+- {id: photo-0082, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz két embert, akik könyvből épült fal két oldaláról kukucskálnak!", en: "Take a photo of two people peeking round both sides of a wall of books!"}}
+- {id: photo-0083, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz virágcsokorként összefogott színes ceruzákat!", en: "Take a photo of coloured pencils held together like a bouquet!"}}
+- {id: photo-0084, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki ünnepélyesen meghajol egy bögre előtt!", en: "Take a photo of someone bowing solemnly to a mug!"}}
+- {id: photo-0085, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz villából és szalvétából készült táncost!", en: "Take a photo of a dancer made of a fork and a napkin!"}}
+- {id: photo-0086, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz a tükörképedet egy kanálban, a lehető legviccesebben!", en: "Take a photo of your reflection in a spoon, as funny as you can!"}}
+- {id: photo-0087, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz papírból készült halat egy kék ruhadarabon!", en: "Take a photo of a paper fish on a blue piece of clothing!"}}
+- {id: photo-0088, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz játékost, aki nyújtózva próbál óriásnak látszani!", en: "Take a photo of a player stretching to look like a giant!"}}
+- {id: photo-0089, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz kacskaringós kígyót egy sálból!", en: "Take a photo of a squiggly snake made from a scarf!"}}
+- {id: photo-0090, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz kalózt papírból készült szemfedővel!", en: "Take a photo of a pirate with a paper eye patch!"}}
+- {id: photo-0091, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz cirkuszi mutatványt egy pörgő tányér utánzásával!", en: "Take a photo of a circus act miming a spinning plate!"}}
+- {id: photo-0092, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz párnák közé rejtett játékot, amelynek csak a füle látszik!", en: "Take a photo of a toy hidden among cushions with only its ears showing!"}}
+- {id: photo-0093, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz robotarcot dobozokból és kupakokból!", en: "Take a photo of a robot face made of boxes and bottle caps!"}}
+- {id: photo-0094, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz két játékost, akik egymás vállára hajtják a fejüket!", en: "Take a photo of two players resting their heads on each other's shoulders!"}}
+- {id: photo-0095, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz csészét, amelynek papírból készült szárnyai vannak!", en: "Take a photo of a cup with paper wings!"}}
+- {id: photo-0096, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz tekergő folyót egy hosszú kendőből!", en: "Take a photo of a winding river made from a long scarf!"}}
+- {id: photo-0097, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki papírlappal takarja el az arcát, csak a szeme látszik!", en: "Take a photo of someone hiding their face behind paper with only their eyes showing!"}}
+- {id: photo-0098, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz apró kirándulót egy könyvekből rakott hegy csúcsán!", en: "Take a photo of a tiny hiker on top of a mountain of books!"}}
+- {id: photo-0099, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz egymásba kapaszkodó evőeszközökből álló láncot!", en: "Take a photo of a chain of cutlery holding on to each other!"}}
+- {id: photo-0100, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz játékost, aki nagyítónak használja a hüvelyk- és mutatóujját!", en: "Take a photo of a player using their thumb and forefinger as a magnifying glass!"}}
+- {id: photo-0101, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz egy süti utolsó pillanatait drámai megvilágításban!", en: "Take a photo of a biscuit's final moments in dramatic lighting!"}}
+- {id: photo-0102, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz két játékost, akik ugyanabba a sálba bújtak!", en: "Take a photo of two players snuggled into the same scarf!"}}
+- {id: photo-0103, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz asztali lámpát, amely könyvből készült kalapot visel!", en: "Take a photo of a desk lamp wearing a hat made of a book!"}}
+- {id: photo-0104, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz ceruzát, amely egy papírra rajzolt pályán száguld!", en: "Take a photo of a pencil racing on a track drawn on paper!"}}
+- {id: photo-0105, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, akit elnyelt a kanapé!", en: "Take a photo of someone being swallowed by the sofa!"}}
+- {id: photo-0106, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz konyharuhából hajtogatott kiskutyát!", en: "Take a photo of a puppy folded from a tea towel!"}}
+- {id: photo-0107, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz egy testépítőt, aki poharakkal edz!", en: "Take a photo of a bodybuilder training with cups!"}}
+- {id: photo-0108, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz apró tárgyakból kirakott kérdőjelet!", en: "Take a photo of a question mark laid out with tiny objects!"}}
+- {id: photo-0109, spice: 0, intimacy: 0, level: 2, text: {hu: "Fotózz sapkás bögrét egy pár cipő mellett, indulásra készen!", en: "Take a photo of a mug in a hat beside a pair of shoes, ready to set off!"}}
+- {id: photo-0110, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz egy albumborítót egy kitalált zenekarnak!", en: "Take a photo of an album cover for a made-up band!"}}
+- {id: photo-0111, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz egy magányos tárgyat úgy, hogy megsajnáljuk!", en: "Take a photo of a lonely object so that we feel sorry for it!"}}
+- {id: photo-0112, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz szenvedélyes koncertet egy láthatatlan hegedűn!", en: "Take a photo of a passionate recital on an invisible violin!"}}
+- {id: photo-0113, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz gombokból kirakott hernyót egy papírlapon!", en: "Take a photo of a caterpillar of buttons on a sheet of paper!"}}
+- {id: photo-0114, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz egy párnát, amelyen két papírszem álmosan pislog!", en: "Take a photo of a cushion blinking sleepily with two paper eyes!"}}
+- {id: photo-0115, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki egy kanállal mikrofonként énekel!", en: "Take a photo of someone singing into a spoon as a microphone!"}}
+- {id: photo-0116, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz két tárgyat, amelyek nyilvánvalóan szerelmesek!", en: "Take a photo of two objects that are obviously in love!"}}
+- {id: photo-0117, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz valakit, aki túlzott büszkeséggel mutat egy firkát!", en: "Take a photo of someone showing off a doodle with far too much pride!"}}
+- {id: photo-0118, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz kupakokból kirakott mancsnyomot!", en: "Take a photo of a paw print laid out with bottle caps!"}}
+- {id: photo-0119, spice: 0, intimacy: 0, level: 3, text: {hu: "Fotózz szobai divatbemutatót egy kendőből készült köpennyel!", en: "Take a photo of a living-room fashion show with a cape made from a scarf!"}}
+- {id: photo-0120, spice: 0, intimacy: 0, level: 1, text: {hu: "Fotózz két játékost, akik egyszerre lepődnek meg egy ajándékon!", en: "Take a photo of two players surprised by a present at the same moment!"}}
+- {id: photo-0121, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz játékost, aki egy párnának suttogja a legnagyobb titkát!", en: "Take a photo of a player whispering their biggest secret to a cushion!"}}
+- {id: photo-0122, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz valakit, aki lebukott egy süteményes tál mellett!", en: "Take a photo of someone caught next to a plate of biscuits!"}}
+- {id: photo-0123, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz két játékost, akik túlzásba vitt udvariassággal engedik előre egymást!", en: "Take a photo of two players being far too polite about letting each other go first!"}}
+- {id: photo-0124, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz a legrémültebb arcot, amit egy csengetésre vágni lehet!", en: "Take a photo of the most horrified face anyone can pull at a doorbell!"}}
+- {id: photo-0125, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz valakit, aki kacér pillantást vet egy csábító desszertre!", en: "Take a photo of someone giving a flirty look to a tempting dessert!"}}
+- {id: photo-0126, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz játékost, aki kelletlenül visel egy óriási papírmedált!", en: "Take a photo of a player reluctantly wearing a giant paper medal!"}}
+- {id: photo-0127, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz két embert, akik ugyanarra az utolsó falatra pályáznak!", en: "Take a photo of two people after the same last morsel!"}}
+- {id: photo-0128, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz valakit, aki kínos grimasz mögé rejti a csalódását egy ajándék láttán!", en: "Take a photo of someone hiding their disappointment at a present behind an awkward grimace!"}}
+- {id: photo-0129, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz vörös szőnyeges pózt papírrajongók előtt!", en: "Take a photo of a red carpet pose in front of paper fans!"}}
+- {id: photo-0130, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz valakit, aki egy túl kicsi szalvétával próbál legyezni!", en: "Take a photo of someone trying to fan themselves with a far too small napkin!"}}
+- {id: photo-0131, spice: 1, intimacy: 1, level: 3, text: {hu: "Fotózz játékost, aki egy játékvezető előtt ártatlannak tetteti magát!", en: "Take a photo of a player acting innocent in front of a referee!"}}
+- {id: photo-0132, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz két embert, akik egy széken próbálnak elegánsan osztozni!", en: "Take a photo of two people trying to share one chair elegantly!"}}
+- {id: photo-0133, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz valakit, aki tükör előtt gyakorolja a győztes mosolyát!", en: "Take a photo of someone practising their winner's smile in the mirror!"}}
+- {id: photo-0134, spice: 1, intimacy: 1, level: 3, text: {hu: "Fotózz egy lesifotót egy kanapén pihenő világsztárról!", en: "Take a photo of a paparazzi shot of a superstar lounging on the sofa!"}}
+- {id: photo-0135, spice: 1, intimacy: 1, level: 3, text: {hu: "Fotózz csalódott szakácsot egy félresikerült papírétel mellett!", en: "Take a photo of a disappointed chef beside a failed paper dish!"}}
+- {id: photo-0136, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz két játékost, akik eltúlzott féltékenységgel néznek ugyanarra a plüssre!", en: "Take a photo of two players looking at the same soft toy with exaggerated jealousy!"}}
+- {id: photo-0137, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz valakit, aki papírból vágott bajusszal igyekszik felismerhetetlen maradni!", en: "Take a photo of someone trying to stay unrecognised with a paper moustache!"}}
+- {id: photo-0138, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz játékost, aki ünnepélyesen bocsánatot kér egy feldöntött bábutól!", en: "Take a photo of a player solemnly apologising to a knocked-over game piece!"}}
+- {id: photo-0139, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz divatbírót, aki rosszallóan szemlél egy zokniból készült kalapot!", en: "Take a photo of a fashion judge frowning at a hat made of a sock!"}}
+- {id: photo-0140, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz valakit, aki túl lelkesen tapsol a saját rajzának!", en: "Take a photo of someone applauding their own drawing far too keenly!"}}
+- {id: photo-0141, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz egy zavart meghajlást egy üres szék előtt!", en: "Take a photo of an awkward bow to an empty chair!"}}
+- {id: photo-0142, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz két embert, akik összekeverik a kézfogást az öleléssel!", en: "Take a photo of two people muddling up a handshake and a hug!"}}
+- {id: photo-0143, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz valakit, aki nagy titokként őriz egy kekszet!", en: "Take a photo of someone guarding a biscuit like a great secret!"}}
+- {id: photo-0144, spice: 1, intimacy: 1, level: 3, text: {hu: "Fotózz egy leeső papírkorona drámai megmentését!", en: "Take a photo of the dramatic rescue of a falling paper crown!"}}
+- {id: photo-0145, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz valakit, aki egy plüssállattól vár táncfelkérést!", en: "Take a photo of someone waiting for a soft toy to ask them to dance!"}}
+- {id: photo-0146, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz túl szigorú zsűrit, amely egyetlen kekszet pontoz!", en: "Take a photo of an overly strict jury scoring a single biscuit!"}}
+- {id: photo-0147, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz játékost, aki szégyenlősen rejti el a saját portrérajzát!", en: "Take a photo of a player shyly hiding a portrait of themselves!"}}
+- {id: photo-0148, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz két embert, akik egymásnak háttal versengenek a legdrámaibb arckifejezésért!", en: "Take a photo of two people back to back competing for the most dramatic expression!"}}
+- {id: photo-0149, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz valakit, aki hírességként próbál észrevétlenül átsétálni a szobán!", en: "Take a photo of someone trying to cross the room unnoticed like a celebrity!"}}
+- {id: photo-0150, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz játékost, aki zavarban van egy túl nagyra masnizott ajándéktól!", en: "Take a photo of a player embarrassed by a present with a giant bow!"}}
+- {id: photo-0151, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz valakit, aki egy seprűt kér fel ünnepi keringőre!", en: "Take a photo of someone asking a broom for a formal waltz!"}}
+- {id: photo-0152, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz két játékost, akik túl lelkesen ünnepelnek egy apró győzelmet!", en: "Take a photo of two players celebrating a tiny win far too wildly!"}}
+- {id: photo-0153, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz valakit, aki büszkén pózol egy teljesen elrontott hajtogatás mellett!", en: "Take a photo of someone posing proudly beside a completely botched paper fold!"}}
+- {id: photo-0154, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz játékost, aki egy papírmikrofon előtt elakad a köszönőbeszédében!", en: "Take a photo of a player stuck mid thank-you speech at a paper microphone!"}}
+- {id: photo-0155, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz valakit, aki egy plüssállat rosszalló tekintete előtt rejteget egy nasit!", en: "Take a photo of someone hiding a snack from a soft toy's disapproving gaze!"}}
+- {id: photo-0156, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz két embert, akik ugyanabban a pózban próbálnak menőbbnek látszani!", en: "Take a photo of two people trying to look cooler in the same pose!"}}
+- {id: photo-0157, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz játékost, aki rémülten veszi észre a zoknit a vállán!", en: "Take a photo of a player horrified to find a sock on their shoulder!"}}
+- {id: photo-0158, spice: 1, intimacy: 1, level: 2, text: {hu: "Fotózz valakit, aki ünnepélyesen bemutatja a legfurcsább talált kalapot!", en: "Take a photo of someone solemnly presenting the strangest hat they found!"}}
+- {id: photo-0159, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz két játékost, akik eltúlzott sértődöttséggel fordulnak el egymástól!", en: "Take a photo of two players turning away from each other in exaggerated offence!"}}
+- {id: photo-0160, spice: 1, intimacy: 1, level: 1, text: {hu: "Fotózz valakit, aki egy párna előtt gyakorolja a legbájosabb bemutatkozását!", en: "Take a photo of someone practising their most charming introduction to a cushion!"}}

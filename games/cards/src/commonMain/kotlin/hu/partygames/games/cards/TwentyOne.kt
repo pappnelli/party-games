@@ -1,6 +1,8 @@
 package hu.partygames.games.cards
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -33,14 +35,17 @@ sealed interface TwentyOneAction {
     data object End : TwentyOneAction
 }
 
+/** About how many rules a game sees; only for spreading the levels over it. */
+private const val IDEAS_A_GAME = 9
+
 /** A companion for counting to 21 out loud: it remembers the rules and the slip-ups. */
 class TwentyOne(private val cards: List<Card>) : GameDefinition<TwentyOneState, TwentyOneAction, TwentyOneState> {
     override val meta = GameMeta(id = "twenty-one", minPlayers = 3, maxPlayers = 20)
 
-    override val rules = RuleSchema()
+    override val rules = RuleSchema(listOf(Grade.setting))
 
     override fun setup(context: SetupContext) =
-        TwentyOneState(players = context.players, ideas = cards.shuffled(context.random))
+        TwentyOneState(players = context.players, ideas = cards.dealt(context, IDEAS_A_GAME))
 
     override fun reduce(
         state: TwentyOneState,

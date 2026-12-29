@@ -6,13 +6,13 @@
 - {id: wyr-0005, spice: 0, intimacy: 0, text: {hu: "Soha többé nem fázni|Soha többé nem izzadni a hőségben", en: "Never feel cold again|Never sweat in a heatwave again"}}
 - {id: wyr-0006, spice: 0, intimacy: 0, text: {hu: "Bármilyen nyelven társalogni|Bárhol tökéletesen tájékozódni", en: "Chat in any language|Find your way perfectly anywhere"}}
 - {id: wyr-0007, spice: 0, intimacy: 0, text: {hu: "Tárgyakat érintés nélkül mozgatni|Apró tárgyakat azonnal megtalálni", en: "Move objects without touching them|Find small items instantly"}}
-- {id: wyr-0008, spice: 0, intimacy: 0, text: {hu: "Szélirányt irányítani|Esőfelhőket arrébb terelni", en: "Control the wind's direction|Push rain clouds aside"}}
+- {id: wyr-0008, spice: 0, intimacy: 0, text: {hu: "Mindig napsütést rendelni magadnak|Mindig havat rendelni karácsonyra", en: "Always order sunshine for yourself|Always order snow for Christmas"}}
 - {id: wyr-0009, spice: 0, intimacy: 0, text: {hu: "Remekül utánozni madárhangokat|Élethűen rajzolni állatokat", en: "Imitate birdsong brilliantly|Draw animals true to life"}}
 - {id: wyr-0010, spice: 0, intimacy: 0, text: {hu: "Kézről olvasni a hangulatot|Hangból felismerni a füllentést", en: "Read moods from palms|Detect a fib by the voice"}}
 - {id: wyr-0011, spice: 0, intimacy: 0, text: {hu: "Tökéletesen zsonglőrködni|Bárhol biztosan egyensúlyozni", en: "Juggle perfectly|Keep your balance anywhere"}}
 - {id: wyr-0012, spice: 0, intimacy: 0, text: {hu: "Soha többé nem mosogatni|Soha többé nem vasalni", en: "Never wash up again|Never iron again"}}
 - {id: wyr-0013, spice: 0, intimacy: 0, text: {hu: "Kívánságra megváltoztatni hajszínt|Naponta új hangszínt választani", en: "Change hair colour on a whim|Choose a new tone of voice daily"}}
-- {id: wyr-0014, spice: 0, intimacy: 0, text: {hu: "Gondolatban térképet rajzolni|Fejben pontosan mérni távolságot", en: "Draw maps in your head|Measure distances precisely by eye"}}
+- {id: wyr-0014, spice: 0, intimacy: 0, text: {hu: "Soha el nem tévedni|Soha el nem késni", en: "Never get lost|Never be late"}}
 - {id: wyr-0015, spice: 0, intimacy: 0, text: {hu: "Pillanatok alatt megtanulni táncokat|Első hallásra elénekelni dallamokat", en: "Learn dances in moments|Sing tunes after one hearing"}}
 - {id: wyr-0016, spice: 0, intimacy: 0, text: {hu: "Egyszerre két könyvet olvasni|Két beszélgetést követni egyszerre", en: "Read two books at once|Follow two conversations at once"}}
 - {id: wyr-0017, spice: 0, intimacy: 0, text: {hu: "Álmaidat reggel visszanézni|Kedvenc emlékeidet újra átélni", en: "Replay your dreams in the morning|Relive your favourite memories"}}
@@ -21,7 +21,7 @@
 - {id: wyr-0020, spice: 0, intimacy: 0, text: {hu: "Gyorsan felfedezni a társasjátékok nyerő lépését|Bármilyen rejtvényt megfejteni", en: "Spot the winning move in any board game|Solve any puzzle"}}
 - {id: wyr-0021, spice: 0, intimacy: 0, text: {hu: "Könnyedén kézen állni|Fáradhatatlanul görkorcsolyázni", en: "Stand on your hands with ease|Rollerskate without ever tiring"}}
 - {id: wyr-0022, spice: 0, intimacy: 0, text: {hu: "Megérezni, mikor készül el az étel|Bármilyen alapanyaghoz receptet találni", en: "Sense when food is ready|Find a recipe for any ingredient"}}
-- {id: wyr-0023, spice: 0, intimacy: 0, text: {hu: "Ránézésre megbecsülni egy tárgy korát|Tapintásra felismerni az anyagát", en: "Judge an object's age by sight|Know its material by touch"}}
+- {id: wyr-0023, spice: 0, intimacy: 0, text: {hu: "Minden receptet fejből tudni|Minden viccet fejből tudni", en: "Know every recipe by heart|Know every joke by heart"}}
 - {id: wyr-0024, spice: 0, intimacy: 0, text: {hu: "Bárkit megnevettetni|Bárkit megnyugtatni", en: "Make anyone laugh|Calm anyone down"}}
 - {id: wyr-0025, spice: 0, intimacy: 0, text: {hu: "Szavak nélkül értetni magad|Minden félreértést azonnal tisztázni", en: "Make yourself understood without words|Clear up any misunderstanding at once"}}
 - {id: wyr-0026, spice: 0, intimacy: 0, text: {hu: "Megjósolni a következő dalt|Előre tudni a film végét", en: "Predict the next song|Know how a film ends in advance"}}
@@ -59,31 +59,31 @@
 - {id: wyr-0058, spice: 0, intimacy: 0, text: {hu: "Papírsárkány méretű lepkével utazni|Hátasló méretű teknőssel kirándulni", en: "Travel on a kite-sized butterfly|Trek on a horse-sized tortoise"}}
 - {id: wyr-0059, spice: 0, intimacy: 0, text: {hu: "Kakaóillatú esőben sétálni|Vaníliaillatú szélben biciklizni", en: "Walk in cocoa-scented rain|Cycle in a vanilla-scented wind"}}
 - {id: wyr-0060, spice: 0, intimacy: 0, text: {hu: "Mesélő padon pihenni|Találós kérdéseket feladó liftben utazni", en: "Rest on a storytelling bench|Ride a lift that asks riddles"}}
-- {id: wyr-0061, spice: 0, intimacy: 0, text: {hu: "Reggelire frissen sült péksütemény|Vacsorára házi készítésű tészta", en: "Freshly baked pastry for breakfast|Homemade pasta for dinner"}}
-- {id: wyr-0062, spice: 0, intimacy: 0, text: {hu: "Csípős leves hideg napon|Hűs gyümölcsleves meleg napon", en: "Spicy soup on a cold day|Chilled fruit soup on a warm day"}}
-- {id: wyr-0063, spice: 0, intimacy: 0, text: {hu: "Illatos tea egy könyv mellé|Habos kakaó egy film mellé", en: "Fragrant tea with a book|Frothy cocoa with a film"}}
-- {id: wyr-0064, spice: 0, intimacy: 0, text: {hu: "Piknik sokféle apró falattal|Hosszú vacsora több fogással", en: "A picnic of many little bites|A long dinner with several courses"}}
-- {id: wyr-0065, spice: 0, intimacy: 0, text: {hu: "Sütőtökös rizottó kóstolása|Gombás lepény felfedezése", en: "Tasting pumpkin risotto|Discovering mushroom flatbread"}}
-- {id: wyr-0066, spice: 0, intimacy: 0, text: {hu: "Fagylaltkészítés barátokkal|Palacsintasütés a társasággal", en: "Making ice cream with friends|Making pancakes with a group"}}
+- {id: wyr-0061, spice: 0, intimacy: 0, text: {hu: "Soha többé nem enni csokit|Soha többé nem enni sajtot", en: "Never eat chocolate again|Never eat cheese again"}}
+- {id: wyr-0062, spice: 0, intimacy: 0, text: {hu: "Mindig langyos leves|Mindig félig olvadt fagyi", en: "Always lukewarm soup|Always half-melted ice cream"}}
+- {id: wyr-0063, spice: 0, intimacy: 0, text: {hu: "Kávé és tea nélkül élni|Cukor nélkül élni", en: "Live without coffee and tea|Live without sugar"}}
+- {id: wyr-0064, spice: 0, intimacy: 0, text: {hu: "Minden nap ugyanazt enni|Soha kétszer nem enni ugyanazt", en: "Eat the same thing every day|Never eat the same thing twice"}}
+- {id: wyr-0065, spice: 0, intimacy: 0, text: {hu: "Ketchup a palacsintán|Lekvár a pizzán", en: "Ketchup on your pancakes|Jam on your pizza"}}
+- {id: wyr-0066, spice: 0, intimacy: 0, text: {hu: "Örökké ingyen fagyi|Örökké ingyen pizza", en: "Free ice cream forever|Free pizza forever"}}
 - {id: wyr-0067, spice: 0, intimacy: 0, text: {hu: "Új fűszerek kipróbálása|Ismeretlen gyümölcsök megkóstolása", en: "Trying new spices|Tasting unfamiliar fruit"}}
-- {id: wyr-0068, spice: 0, intimacy: 0, text: {hu: "Ropogós pizza közös feltétekkel|Töltött lepény saját mártogatósokkal", en: "Crispy pizza with shared toppings|Stuffed flatbread with your own dips"}}
-- {id: wyr-0069, spice: 0, intimacy: 0, text: {hu: "Kerti sütögetés sok vendéggel|Benti levesparti szűk körben", en: "A garden barbecue with lots of guests|An indoor soup party for a few"}}
-- {id: wyr-0070, spice: 0, intimacy: 0, text: {hu: "Saját kenyér sütése|Házi sajt készítése", en: "Baking your own bread|Making homemade cheese"}}
+- {id: wyr-0068, spice: 0, intimacy: 0, text: {hu: "Mindent kanállal enni|Mindent pálcikával enni", en: "Eat everything with a spoon|Eat everything with chopsticks"}}
+- {id: wyr-0069, spice: 0, intimacy: 0, text: {hu: "Mindig te főzz mindenkire|Mindig te mosogass mindenki után", en: "Always cook for everyone|Always wash up after everyone"}}
+- {id: wyr-0070, spice: 0, intimacy: 0, text: {hu: "Só nélkül enni egy évig|Desszert nélkül élni egy évig", en: "A year of food without salt|A year without dessert"}}
 - {id: wyr-0071, spice: 0, intimacy: 0, text: {hu: "Ízek felismerése bekötött szemmel|Fűszerek felismerése illat alapján", en: "Identifying tastes blindfolded|Identifying spices by smell"}}
-- {id: wyr-0072, spice: 0, intimacy: 0, text: {hu: "Csokoládékóstoló vezetővel|Gyümölcskóstoló egy termelőnél", en: "A guided chocolate tasting|A fruit tasting at a grower's"}}
-- {id: wyr-0073, spice: 0, intimacy: 0, text: {hu: "Tésztakészítés nagyméretű asztalnál|Gombóckészítés vidám csapatban", en: "Making pasta at a big table|Making dumplings with a merry crew"}}
-- {id: wyr-0074, spice: 0, intimacy: 0, text: {hu: "Vacsora kizárólag szezonális alapanyagokból|Ebéd kizárólag helyi termékekből", en: "Dinner from seasonal ingredients only|Lunch from local produce only"}}
-- {id: wyr-0075, spice: 0, intimacy: 0, text: {hu: "Friss limonádé kerti játékhoz|Forró almás ital téli sétához", en: "Fresh lemonade for garden games|Hot apple drink for a winter walk"}}
-- {id: wyr-0076, spice: 0, intimacy: 0, text: {hu: "Többféle apró desszert|Hatalmas szelet kedvenc sütemény", en: "Several tiny desserts|One huge slice of your favourite cake"}}
-- {id: wyr-0077, spice: 0, intimacy: 0, text: {hu: "Szakáccsal készített ünnepi menü|Barátokkal összeállított meglepetésmenü", en: "A festive menu cooked with a chef|A surprise menu put together with friends"}}
+- {id: wyr-0072, spice: 0, intimacy: 0, text: {hu: "Reggelire maradék pizza|Vacsorára gabonapehely", en: "Leftover pizza for breakfast|Cereal for dinner"}}
+- {id: wyr-0073, spice: 0, intimacy: 0, text: {hu: "Minden falat túl csípős|Minden falat teljesen íztelen", en: "Every bite far too spicy|Every bite completely bland"}}
+- {id: wyr-0074, spice: 0, intimacy: 0, text: {hu: "Csak zöld ételt enni egy hétig|Csak fehér ételt enni egy hétig", en: "Eat only green food for a week|Eat only white food for a week"}}
+- {id: wyr-0075, spice: 0, intimacy: 0, text: {hu: "A nagymamád főzzön rád egész életedben|Egy sztárséf főzzön rád egy évig", en: "Grandma cooks for you all your life|A star chef cooks for you for a year"}}
+- {id: wyr-0076, spice: 0, intimacy: 0, text: {hu: "Az utolsó szelet mindig a tiéd|Az első szelet mindig a tiéd", en: "The last slice is always yours|The first slice is always yours"}}
+- {id: wyr-0077, spice: 0, intimacy: 0, text: {hu: "Krumpli nélkül élni|Kenyér nélkül élni", en: "Live without potatoes|Live without bread"}}
 - {id: wyr-0078, spice: 0, intimacy: 0, text: {hu: "Rejtélyes hozzávalóból főzni|Sorsolt konyhai eszközzel alkotni", en: "Cooking with a mystery ingredient|Creating with a randomly drawn utensil"}}
 - {id: wyr-0079, spice: 0, intimacy: 0, text: {hu: "Hegyi menedékházban forró leves|Vízparti teraszon grillezett zöldségek", en: "Hot soup in a mountain hut|Grilled vegetables on a waterside terrace"}}
-- {id: wyr-0080, spice: 0, intimacy: 0, text: {hu: "Frissen facsart gyümölcslé|Házi fűszeres jegestea", en: "Freshly squeezed fruit juice|Homemade spiced iced tea"}}
+- {id: wyr-0080, spice: 0, intimacy: 0, text: {hu: "Mindig más választ neked az étlapról|Mindig te választasz mindenkinek", en: "Someone else always picks your meal|You always pick for everyone"}}
 - {id: wyr-0081, spice: 0, intimacy: 0, text: {hu: "Vonatos körutazás több megállóval|Hajóút sok rövid kirándulással", en: "A train tour with several stops|A cruise with lots of short trips"}}
 - {id: wyr-0082, spice: 0, intimacy: 0, text: {hu: "Hegycsúcsról nézni a napkeltét|Tengerpartról nézni a naplementét", en: "Watching sunrise from a summit|Watching sunset from the beach"}}
 - {id: wyr-0083, spice: 0, intimacy: 0, text: {hu: "Ismeretlen város utcáit bejárni|Nemzeti park ösvényeit felfedezni", en: "Walking the streets of an unknown city|Exploring national park trails"}}
-- {id: wyr-0084, spice: 0, intimacy: 0, text: {hu: "Hosszú hétvége egy szigeten|Ugyanannyi idő egy erdei kunyhóban", en: "A long weekend on an island|The same time in a forest cabin"}}
-- {id: wyr-0085, spice: 0, intimacy: 0, text: {hu: "Helyi vezetővel barangolni|Saját térképpel felfedezni a környéket", en: "Wandering with a local guide|Exploring the area with your own map"}}
+- {id: wyr-0084, spice: 0, intimacy: 0, text: {hu: "Egy hét egy lakatlan szigeten egyedül|Egy hét ott a legidegesítőbb ismerősöddel", en: "A week alone on a desert island|A week there with the most annoying person you know"}}
+- {id: wyr-0085, spice: 0, intimacy: 0, text: {hu: "Térkép nélkül utazni|Poggyász nélkül utazni", en: "Travel without a map|Travel without luggage"}}
 - {id: wyr-0086, spice: 0, intimacy: 0, text: {hu: "Hőlégballonból látni a tájat|Üvegfenekű hajóból figyelni a tengert", en: "Seeing the land from a hot-air balloon|Watching the sea from a glass-bottomed boat"}}
 - {id: wyr-0087, spice: 0, intimacy: 0, text: {hu: "Havas hegyek között túrázni|Virágzó réteken kerékpározni", en: "Hiking among snowy mountains|Cycling through flowering meadows"}}
 - {id: wyr-0088, spice: 0, intimacy: 0, text: {hu: "Éjszakai vonattal átszelni egy országot|Nappali hajóval felfedezni a partot", en: "Crossing a country on a night train|Exploring the coast by boat in daylight"}}
@@ -91,59 +91,59 @@
 - {id: wyr-0090, spice: 0, intimacy: 0, text: {hu: "Sivatagi csillagnézés|Északi fények megfigyelése", en: "Desert stargazing|Watching the northern lights"}}
 - {id: wyr-0091, spice: 0, intimacy: 0, text: {hu: "Kanyargós hegyi úton buszozni|Széles folyón komppal átkelni", en: "Riding a bus up a winding mountain road|Crossing a wide river by ferry"}}
 - {id: wyr-0092, spice: 0, intimacy: 0, text: {hu: "Régi várakat felfedezni|Modern kilátókat végigjárni", en: "Exploring old castles|Touring modern lookout towers"}}
-- {id: wyr-0093, spice: 0, intimacy: 0, text: {hu: "Utazás kizárólag hátizsákkal|Kirándulás minden nap új útitárssal", en: "Travelling with only a backpack|Hiking with a new companion every day"}}
-- {id: wyr-0094, spice: 0, intimacy: 0, text: {hu: "Csendes tó mellett nyaralni|Élénk kikötő közelében pihenni", en: "A holiday by a quiet lake|A break near a lively harbour"}}
+- {id: wyr-0093, spice: 0, intimacy: 0, text: {hu: "Egész úton síró baba melletted|Egész úton beszédes utas melletted", en: "A crying baby beside you all flight|A chatterbox beside you all flight"}}
+- {id: wyr-0094, spice: 0, intimacy: 0, text: {hu: "Nyaralás a sarkvidéken|Nyaralás a sivatagban", en: "A holiday in the Arctic|A holiday in the desert"}}
 - {id: wyr-0095, spice: 0, intimacy: 0, text: {hu: "Föld alatti barlangban túrázni|Függőhidakon átkelni az erdő felett", en: "Hiking through underground caves|Crossing rope bridges above a forest"}}
 - {id: wyr-0096, spice: 0, intimacy: 0, text: {hu: "Tengerparti világítótornyot meglátogatni|Hegyi csillagvizsgálóba feljutni", en: "Visiting a seaside lighthouse|Climbing to a mountain observatory"}}
-- {id: wyr-0097, spice: 0, intimacy: 0, text: {hu: "Szokatlan szobrok nyomába eredni|Különleges kerteket felkeresni", en: "Hunting down unusual statues|Seeking out special gardens"}}
+- {id: wyr-0097, spice: 0, intimacy: 0, text: {hu: "Egy éjszaka egy múzeumba zárva|Egy éjszaka egy bevásárlóközpontba zárva", en: "A night locked in a museum|A night locked in a shopping centre"}}
 - {id: wyr-0098, spice: 0, intimacy: 0, text: {hu: "Lakóhajóval végigjárni a csatornákat|Lakóautóval bebarangolni a vidéket", en: "Touring canals on a houseboat|Roaming the countryside in a camper"}}
 - {id: wyr-0099, spice: 0, intimacy: 0, text: {hu: "Tavaszi utazás virágzó vidékeken|Őszi kirándulás színes erdőkben", en: "A spring trip through blossom|An autumn hike in colourful woods"}}
 - {id: wyr-0100, spice: 0, intimacy: 0, text: {hu: "Kora reggeli piac egy idegen városban|Esti séta ugyanott a folyóparton", en: "An early market in a foreign city|An evening riverside stroll there"}}
 - {id: wyr-0101, spice: 0, intimacy: 0, text: {hu: "Havi plusz szabadnap|Heti egy rövidebb munkanap", en: "An extra day off each month|A shorter working day each week"}}
 - {id: wyr-0102, spice: 0, intimacy: 0, text: {hu: "Nagyobb ajándék egyszer évente|Apró meglepetés minden hónapban", en: "A bigger gift once a year|A little surprise every month"}}
-- {id: wyr-0103, spice: 0, intimacy: 0, text: {hu: "Több idő jut egy kedvenc hobbira|Keret jut egy új hobbi kipróbálására", en: "More time for a favourite hobby|Money to try a new hobby"}}
+- {id: wyr-0103, spice: 0, intimacy: 0, text: {hu: "Tízszer annyi szabadidő|Tízszer annyi pénz", en: "Ten times as much free time|Ten times as much money"}}
 - {id: wyr-0104, spice: 0, intimacy: 0, text: {hu: "Belépő minden múzeumba egy évig|Jegy havonta egy előadásra", en: "A year's entry to every museum|A ticket to one show a month"}}
 - {id: wyr-0105, spice: 0, intimacy: 0, text: {hu: "Váratlan pénzjutalom most|Hosszabb fizetett szabadság később", en: "A surprise cash bonus now|Longer paid leave later"}}
-- {id: wyr-0106, spice: 0, intimacy: 0, text: {hu: "Kedvezmény minden utazási jegyre|Ingyenes belépés minden strandra", en: "A discount on every travel ticket|Free entry to every beach"}}
+- {id: wyr-0106, spice: 0, intimacy: 0, text: {hu: "Egész életedben ingyen repülni|Egész életedben ingyen lakni szállodában", en: "Fly for free all your life|Stay in hotels for free all your life"}}
 - {id: wyr-0107, spice: 0, intimacy: 0, text: {hu: "Kiadós ebédszünet minden munkanapon|Korábbi kezdés és korábbi hazamenetel", en: "A generous lunch break every workday|An earlier start and earlier finish"}}
 - {id: wyr-0108, spice: 0, intimacy: 0, text: {hu: "Támogatás egy saját találmányhoz|Ösztöndíj egy választott tanfolyamhoz", en: "Funding for your own invention|A scholarship for a chosen course"}}
-- {id: wyr-0109, spice: 0, intimacy: 0, text: {hu: "Könyvutalvány minden évszakban|Színházjegy minden évben", en: "A book voucher every season|A theatre ticket every year"}}
+- {id: wyr-0109, spice: 0, intimacy: 0, text: {hu: "Imádott munka kevés pénzért|Unalmas munka rengeteg pénzért", en: "A job you love for little money|A boring job for loads of money"}}
 - {id: wyr-0110, spice: 0, intimacy: 0, text: {hu: "Mindig hét órakor kelni, hétvégén is|Soha nem feküdni le éjfél előtt", en: "Always get up at seven, weekends too|Never go to bed before midnight"}}
 - {id: wyr-0111, spice: 0, intimacy: 0, text: {hu: "Gazdagabb program rövidebb nyaraláson|Egyszerűbb program hosszabb nyaraláson", en: "A packed programme on a shorter holiday|A simple programme on a longer holiday"}}
-- {id: wyr-0112, spice: 0, intimacy: 0, text: {hu: "Kedvenc boltodban állandó kedvezmény|Kedvenc éttermedben havi ajándékétel", en: "A standing discount at your favourite shop|A free monthly meal at your favourite restaurant"}}
+- {id: wyr-0112, spice: 0, intimacy: 0, text: {hu: "Találni tízezer forintot minden hónapban|Találni egymilliót egyszer az életben", en: "Find a little cash every month|Find a fortune once in your life"}}
 - {id: wyr-0113, spice: 0, intimacy: 0, text: {hu: "Szabad délután spontán tervekre|Előre tervezhető teljes szombat", en: "A free afternoon for spontaneous plans|A whole Saturday you can plan ahead"}}
-- {id: wyr-0114, spice: 0, intimacy: 0, text: {hu: "Kezdőtőke egy apró vállalkozáshoz|Mentorálás egy ambiciózus ötlethez", en: "Seed money for a tiny business|Mentoring for an ambitious idea"}}
+- {id: wyr-0114, spice: 0, intimacy: 0, text: {hu: "Híresnek lenni, de szegénynek|Gazdagnak lenni, de ismeretlennek", en: "Be famous but poor|Be rich but unknown"}}
 - {id: wyr-0115, spice: 0, intimacy: 0, text: {hu: "Drágább élmény egyedül|Szerényebb élmény jó társasággal", en: "A pricier experience alone|A humbler experience in good company"}}
 - {id: wyr-0116, spice: 0, intimacy: 0, text: {hu: "Egy hétig telefon nélkül nyaralni|Egy hétig rossz időben, de telefonnal nyaralni", en: "A week's holiday with no phone|A week of bad weather with your phone"}}
-- {id: wyr-0117, spice: 0, intimacy: 0, text: {hu: "Fordítófüles utazáshoz|Zsebméretű útvonaltervező túrázáshoz", en: "A translator earpiece for travel|A pocket route planner for hiking"}}
+- {id: wyr-0117, spice: 0, intimacy: 0, text: {hu: "Internet nélkül élni egy hónapig|Melegvíz nélkül élni egy hónapig", en: "A month without internet|A month without hot water"}}
 - {id: wyr-0118, spice: 0, intimacy: 0, text: {hu: "Nyomtató, amely bármilyen képet életre kelt|Vetítő, amely bármilyen tájat megjelenít", en: "A printer that brings any picture to life|A projector that shows any landscape"}}
 - {id: wyr-0119, spice: 0, intimacy: 0, text: {hu: "Okosóra, amely szünetet javasol|Lámpa, amely a hangulathoz igazodik", en: "A smartwatch that suggests breaks|A lamp that adapts to your mood"}}
-- {id: wyr-0120, spice: 0, intimacy: 0, text: {hu: "Korlátlan tárhely fényképeknek|Gyors kereső minden feljegyzéshez", en: "Unlimited storage for photos|A fast search through all your notes"}}
-- {id: wyr-0121, spice: 0, intimacy: 0, text: {hu: "Játékvezérlő mozdulatokkal|Billentyűzet személyre szabható gombokkal", en: "A motion game controller|A keyboard with customisable keys"}}
+- {id: wyr-0120, spice: 0, intimacy: 0, text: {hu: "Mindig húsz százalékon a telefonod|Mindig akadozik az interneted", en: "Your phone is always at twenty percent|Your internet is always patchy"}}
+- {id: wyr-0121, spice: 0, intimacy: 0, text: {hu: "Robot, amely takarít, de sértődős|Robot, amely főz, de rosszul", en: "A robot that cleans but sulks|A robot that cooks, but badly"}}
 - {id: wyr-0122, spice: 0, intimacy: 0, text: {hu: "Vízálló fényképezőgép|Zsebben hordható távcső", en: "A waterproof camera|A pocket telescope"}}
-- {id: wyr-0123, spice: 0, intimacy: 0, text: {hu: "Vetítés az otthoni falra|Zenehallgatás térhatású hangszórókkal", en: "Projecting films onto your wall at home|Listening with surround speakers"}}
-- {id: wyr-0124, spice: 0, intimacy: 0, text: {hu: "Digitális rajztábla|Hordozható zeneszerkesztő", en: "A digital drawing tablet|A portable music editor"}}
-- {id: wyr-0125, spice: 0, intimacy: 0, text: {hu: "Szavakkal irányítható térkép|Kézjelekkel kezelhető zenelejátszó", en: "A map you control by words|A music player you control by gestures"}}
+- {id: wyr-0123, spice: 0, intimacy: 0, text: {hu: "Elveszíteni az összes fotódat|Elveszíteni az összes névjegyedet", en: "Lose all your photos|Lose all your contacts"}}
+- {id: wyr-0124, spice: 0, intimacy: 0, text: {hu: "Hangosan felolvasott üzenetek|Nyilvános keresési előzmények", en: "Your messages read aloud|Your search history made public"}}
+- {id: wyr-0125, spice: 0, intimacy: 0, text: {hu: "Csak nagybetűvel írhatsz üzenetet|Csak hangulatjelekkel írhatsz üzenetet", en: "Only text in capitals|Only text in emojis"}}
 - {id: wyr-0126, spice: 0, intimacy: 0, text: {hu: "Apró robot, amely növényeket gondoz|Gép, amely személyre szabott teát készít", en: "A little robot that tends plants|A machine that brews tea just for you"}}
-- {id: wyr-0127, spice: 0, intimacy: 0, text: {hu: "Különleges pillanatokat rögzítő kamera|Helyszínek hangjait felvevő készülék", en: "A camera that captures special moments|A device that records the sounds of places"}}
+- {id: wyr-0127, spice: 0, intimacy: 0, text: {hu: "Mosógép nélkül élni|Hűtő nélkül élni", en: "Live without a washing machine|Live without a fridge"}}
 - {id: wyr-0128, spice: 0, intimacy: 0, text: {hu: "Gyors internet minden kiránduláson|Biztos térerő minden vonatúton", en: "Fast internet on every outing|Solid signal on every train ride"}}
 - {id: wyr-0129, spice: 0, intimacy: 0, text: {hu: "Elektronikus könyv tele regényekkel|Zenelejátszó végtelen koncertfelvétellel", en: "An e-reader full of novels|A player with endless concert recordings"}}
 - {id: wyr-0130, spice: 0, intimacy: 0, text: {hu: "Távirányítós kisautó akadálypályára|Programozható robot rejtvényekhez", en: "A remote-control car for an obstacle course|A programmable robot for puzzles"}}
 - {id: wyr-0131, spice: 0, intimacy: 0, text: {hu: "Élő koncert a kedvenc előadóddal|Színházi premier kiváló szereplőkkel", en: "A live gig by your favourite artist|A theatre premiere with a superb cast"}}
-- {id: wyr-0132, spice: 0, intimacy: 0, text: {hu: "Társasjáték új szabályokkal|Kártyajáték váratlan fordulatokkal", en: "A board game with new rules|A card game with unexpected twists"}}
+- {id: wyr-0132, spice: 0, intimacy: 0, text: {hu: "Csak vígjátékot nézni életed végéig|Csak krimit nézni életed végéig", en: "Only comedies for life|Only crime films for life"}}
 - {id: wyr-0133, spice: 0, intimacy: 0, text: {hu: "Vígjáték baráti mozizáson|Kalandfilm szabadtéri vetítésen", en: "A comedy on a film night with friends|An adventure film at an open-air screening"}}
-- {id: wyr-0134, spice: 0, intimacy: 0, text: {hu: "Festeni egy tóparton|Fényképezni egy botanikus kertben", en: "Painting by a lake|Photographing in a botanical garden"}}
+- {id: wyr-0134, spice: 0, intimacy: 0, text: {hu: "Életed egyetlen dallal aláfestve|Életed egy idegesítő mesélővel", en: "Your life with one song on repeat|Your life with an annoying narrator"}}
 - {id: wyr-0135, spice: 0, intimacy: 0, text: {hu: "Tánctanfolyam a barátokkal|Közös dobóra a csapattal", en: "A dance course with friends|A drum circle with the team"}}
-- {id: wyr-0136, spice: 0, intimacy: 0, text: {hu: "Tollaslabda a parkban|Asztalitenisz a teraszon", en: "Badminton in the park|Table tennis on the terrace"}}
-- {id: wyr-0137, spice: 0, intimacy: 0, text: {hu: "Rejtélyes történetet olvasni|Fordulatos hangjátékot hallgatni", en: "Reading a mystery story|Listening to a twisty audio play"}}
+- {id: wyr-0136, spice: 0, intimacy: 0, text: {hu: "Egy világbajnok ellen sakkozni|Egy világbajnok ellen pingpongozni", en: "Play chess against a world champion|Play table tennis against a world champion"}}
+- {id: wyr-0137, spice: 0, intimacy: 0, text: {hu: "Sosem tudni meg a filmek végét|Mindig tudni előre a filmek végét", en: "Never learn how films end|Always know how films end"}}
 - {id: wyr-0138, spice: 0, intimacy: 0, text: {hu: "Rögtönzött színjátékban szerepelni|Közönség előtt történetet mesélni", en: "Acting in an improvised play|Telling a story to an audience"}}
 - {id: wyr-0139, spice: 0, intimacy: 0, text: {hu: "Kórusban énekelni|Zenekarban ütőhangszeren játszani", en: "Singing in a choir|Playing percussion in a band"}}
-- {id: wyr-0140, spice: 0, intimacy: 0, text: {hu: "Hétvégi sakkverseny|Délutáni kincskereső játék", en: "A weekend chess tournament|An afternoon treasure hunt"}}
+- {id: wyr-0140, spice: 0, intimacy: 0, text: {hu: "Bújócska egy kastélyban|Fogócska egy vízibirodalomban", en: "Hide-and-seek in a castle|Tag in a water park"}}
 - {id: wyr-0141, spice: 0, intimacy: 0, text: {hu: "Vízi túra kenuban|Erdei kaland kötélpályán", en: "A canoe trip on the water|A high-ropes adventure in the woods"}}
-- {id: wyr-0142, spice: 0, intimacy: 0, text: {hu: "Képregényt rajzolni|Rövid animációt készíteni", en: "Drawing a comic|Making a short animation"}}
+- {id: wyr-0142, spice: 0, intimacy: 0, text: {hu: "Képregényhős legjobb barátjának lenni|Képregényhős főellenségének lenni", en: "Be a superhero's best friend|Be a superhero's arch-enemy"}}
 - {id: wyr-0143, spice: 0, intimacy: 0, text: {hu: "Kedvenc regényed filmes feldolgozása|Kedvenc filmed színpadi változata", en: "A film version of your favourite novel|A stage version of your favourite film"}}
 - {id: wyr-0144, spice: 0, intimacy: 0, text: {hu: "Nagy kirakó közösen|Összetett szabadulószoba csapatban", en: "A big jigsaw together|A complex escape room as a team"}}
-- {id: wyr-0145, spice: 0, intimacy: 0, text: {hu: "Tavaszi futóverseny|Nyári úszóverseny", en: "A spring running race|A summer swimming race"}}
+- {id: wyr-0145, spice: 0, intimacy: 0, text: {hu: "Lefutni egy maratont edzés nélkül|Átúszni egy tavat hajnalban", en: "Run a marathon untrained|Swim across a lake at dawn"}}
 - {id: wyr-0146, spice: 1, intimacy: 1, text: {hu: "Véletlenül tapsolni egy csendes jelenetnél|Nevetni egy ünnepélyes beszéd végén", en: "Accidentally clap during a quiet scene|Laugh at the end of a solemn speech"}}
 - {id: wyr-0147, spice: 1, intimacy: 1, text: {hu: "Túláradóan köszönteni egy alig ismert vendéget|Hosszan integetni valakinek, aki mást várt", en: "Greet a barely known guest too effusively|Wave on at someone expecting another"}}
 - {id: wyr-0148, spice: 1, intimacy: 1, text: {hu: "Egy órán át csak gondolkodás nélkül igazat mondani|Egy egész estét némán végigülni", en: "An hour of blurting out the truth|A whole evening in total silence"}}
@@ -151,19 +151,19 @@
 - {id: wyr-0150, spice: 1, intimacy: 1, text: {hu: "Hangosan dicsérni a házigazda félkész tortáját|Késznek nézni az asztaldísz alapanyagait", en: "Loudly praise the host's half-made cake|Think the centrepiece supplies are finished"}}
 - {id: wyr-0151, spice: 1, intimacy: 1, text: {hu: "Véletlenül elküldeni a főnöködnek egy szívecskét|A családi csoportba küldeni egy flörtölős üzenetet", en: "Accidentally send your boss a heart|Send a flirty text to the family chat"}}
 - {id: wyr-0152, spice: 1, intimacy: 1, text: {hu: "Mindenki előtt elfelejteni a házigazda nevét|Mindenki előtt elfelejteni a saját mondandódat", en: "Forget the host's name in front of all|Forget your own point in front of all"}}
-- {id: wyr-0153, spice: 1, intimacy: 1, text: {hu: "Túl hangosan dúdolni a váróteremben|Hangosan számolni egy társasjáték lépéseit", en: "Hum too loudly in a waiting room|Count your board game moves out loud"}}
+- {id: wyr-0153, spice: 1, intimacy: 1, text: {hu: "A gyomrod korogjon a néma csendben|A telefonod csörögjön a néma csendben", en: "Your stomach rumbles in dead silence|Your phone rings in dead silence"}}
 - {id: wyr-0154, spice: 1, intimacy: 1, text: {hu: "Jelmezben érkezni egy elegáns vacsorára|Estélyiben érkezni egy kerti grillezésre", en: "Turn up in costume to a smart dinner|Turn up in evening wear to a barbecue"}}
 - {id: wyr-0155, spice: 1, intimacy: 1, text: {hu: "Minden viccedet kétszer elmagyarázni|Soha senki viccén nem nevetni elsőként", en: "Explain every joke of yours twice|Never be first to laugh at any joke"}}
 - {id: wyr-0156, spice: 1, intimacy: 1, text: {hu: "Kacagni egy viccen, amit nem értettél|Komolyan válaszolni egy játékos ugratásra", en: "Laugh at a joke you didn't get|Answer playful teasing seriously"}}
 - {id: wyr-0157, spice: 1, intimacy: 1, text: {hu: "Véletlenül túl hosszú búcsúbeszédet tartani|Ünnepélyes köszöntőt mondani idő előtt", en: "Accidentally give an overlong farewell speech|Deliver a solemn toast too early"}}
 - {id: wyr-0158, spice: 1, intimacy: 1, text: {hu: "Rossz asztalhoz ülni egy ismerős étteremben|Más kabátját felpróbálni induláskor", en: "Sit at the wrong table in a familiar restaurant|Try on someone else's coat when leaving"}}
 - {id: wyr-0159, spice: 1, intimacy: 1, text: {hu: "Hangosan énekelni a buszon fülhallgatóval|Táncolni a boltban, miközben ismerős figyel", en: "Sing aloud on the bus with earphones in|Dance in a shop while a friend watches"}}
-- {id: wyr-0160, spice: 1, intimacy: 1, text: {hu: "Észrevenni, hogy a matrica még a cipődön van|Felfedezni, hogy az inged címkéje kilóg", en: "Notice the sticker is still on your shoe|Discover your shirt label is sticking out"}}
+- {id: wyr-0160, spice: 1, intimacy: 1, text: {hu: "Egész nap kifordított pulóverben járni|Egész nap két különböző cipőben járni", en: "Wear your jumper inside out all day|Wear two different shoes all day"}}
 - {id: wyr-0161, spice: 1, intimacy: 1, text: {hu: "Magadat ajánlani táncpartnernek, majd megbotlani|Jelentkezni énekelni, majd elfelejteni a dallamot", en: "Volunteer as dance partner and then trip|Sign up to sing and forget the tune"}}
 - {id: wyr-0162, spice: 1, intimacy: 1, text: {hu: "Egy randin végig spenóttal a fogaid közt ülni|Egy randin végig felhúzatlan cipzárral ülni", en: "Sit through a date with spinach in your teeth|Sit through a date with your zip undone"}}
 - {id: wyr-0163, spice: 1, intimacy: 1, text: {hu: "Megkapni ugyanazt az ajándékot háromszor|Kapni egy drága, de rémes ajándékot", en: "Get the same present three times|Get an expensive but awful present"}}
 - {id: wyr-0164, spice: 1, intimacy: 1, text: {hu: "Csoportkép készítésekor végig pislogni|Felvételen végig a kamerának háttal állni", en: "Blink through the whole group photo|Stand with your back to the camera all video"}}
-- {id: wyr-0165, spice: 1, intimacy: 1, text: {hu: "Vendégségben túl hamar repetát kérni|A desszert előtt jóllakottnak nyilvánítani magad", en: "Ask for seconds too soon as a guest|Declare yourself full before dessert"}}
+- {id: wyr-0165, spice: 1, intimacy: 1, text: {hu: "Elejteni a házigazda tortáját|Elaludni a házigazda kanapéján", en: "Drop the host's cake|Fall asleep on the host's sofa"}}
 - {id: wyr-0166, spice: 1, intimacy: 1, text: {hu: "Félórán át beszélni kedvenc sorozatodról|Ugyanennyi ideig mutogatni nyaralási képeket", en: "Talk about your favourite series for half an hour|Show holiday photos just as long"}}
 - {id: wyr-0167, spice: 1, intimacy: 1, text: {hu: "Nyilvánosan megvédeni egy furcsa ételpárosítást|A társaság előtt beismerni egy különös szokást", en: "Publicly defend a weird food pairing|Admit a strange habit to the group"}}
 - {id: wyr-0168, spice: 1, intimacy: 1, text: {hu: "Megkérdezni a házigazdát, mikor jön már|Megköszönni a vacsorát annak, aki nem főzött", en: "Ask the host when they're arriving|Thank someone who didn't cook for dinner"}}
@@ -172,7 +172,7 @@
 - {id: wyr-0171, spice: 1, intimacy: 1, text: {hu: "Minden üzenetedet a fél társaság lássa|Minden fotódat a fél társaság lássa", en: "Half your friends see all your texts|Half your friends see all your photos"}}
 - {id: wyr-0172, spice: 1, intimacy: 1, text: {hu: "Mindig veszíteni társasban|Mindig nyerni, de senki nem akar veled játszani", en: "Always lose at board games|Always win but nobody wants to play you"}}
 - {id: wyr-0173, spice: 1, intimacy: 1, text: {hu: "Egy évig mindenkinek magázva köszönni|Egy évig mindenkit becézve szólítani", en: "Greet everyone formally for a year|Use pet names for everyone for a year"}}
-- {id: wyr-0174, spice: 1, intimacy: 1, text: {hu: "Örömtáncot járni egy apró siker után|Diadalmasan meghajolni egy átlagos dobás után", en: "Do a victory dance after a tiny success|Take a bow after an ordinary throw"}}
+- {id: wyr-0174, spice: 1, intimacy: 1, text: {hu: "Tapsot kapni minden belépésedkor|Dobpergést kapni minden mondatod előtt", en: "Applause whenever you walk in|A drum roll before everything you say"}}
 - {id: wyr-0175, spice: 1, intimacy: 1, text: {hu: "Rossz dalt indítani a közös énekléshez|Egészen más ütemben kezdeni a tapsolást", en: "Start the wrong song in a singalong|Clap to a completely different beat"}}
 - {id: wyr-0176, spice: 1, intimacy: 1, text: {hu: "Megmondani, hogy rémes a barátod új frizurája|Órákig dicsérni, mert megkérdezte", en: "Say your friend's new haircut is awful|Praise it for hours because they asked"}}
 - {id: wyr-0177, spice: 1, intimacy: 1, text: {hu: "Mindig te legyél az első vendég a bulin|Mindig te legyél az utolsó, akit ki kell tessékelni", en: "Always be first to arrive at a party|Always be the last one shown the door"}}
@@ -180,17 +180,17 @@
 - {id: wyr-0179, spice: 1, intimacy: 1, text: {hu: "Szünet nélkül kérdezgetni egy új ismerőst|Hosszan mesélni magadról kérdés nélkül", en: "Question a new acquaintance nonstop|Talk about yourself at length unasked"}}
 - {id: wyr-0180, spice: 1, intimacy: 1, text: {hu: "Túl sokáig integetni egy távolodó busznak|Végig mosolyogni egy kínosan hosszú búcsúnál", en: "Wave too long at a departing bus|Smile through an awkwardly long goodbye"}}
 - {id: wyr-0181, spice: 1, intimacy: 1, text: {hu: "Félreérteni az öltözködési kérést egy bulira|Tévesen feljegyezni a buli kezdési időpontját", en: "Misread the dress code for a party|Note the wrong start time for a party"}}
-- {id: wyr-0182, spice: 1, intimacy: 1, text: {hu: "Megmutatni a telefonodon egy félresikerült szelfit|Véletlenül kedvelni egy régi bejegyzést", en: "Show a failed selfie on your phone|Accidentally like an old post"}}
+- {id: wyr-0182, spice: 1, intimacy: 1, text: {hu: "Mindenki lássa a legrosszabb szelfidet|Mindenki hallja a legrosszabb hangüzenetedet", en: "Everyone sees your worst selfie|Everyone hears your worst voice note"}}
 - {id: wyr-0183, spice: 1, intimacy: 1, text: {hu: "Kimaradni egy legendás buliból|Ott lenni, de semmire sem emlékezni belőle", en: "Miss a legendary party|Be there but remember none of it"}}
 - {id: wyr-0184, spice: 1, intimacy: 1, text: {hu: "Az egész este alatt csuklani|Az egész este alatt ásítozni a házigazdára", en: "Hiccup all evening|Yawn at your host all evening"}}
 - {id: wyr-0185, spice: 1, intimacy: 1, text: {hu: "Soha többé nem tudni hazudni|Soha többé nem tudni megtartani egy titkot", en: "Never be able to lie again|Never be able to keep a secret again"}}
-- {id: wyr-0186, spice: 1, intimacy: 1, text: {hu: "Véletlenül a saját poharadnak koccintani|Koccintáskor hosszú beszédet kezdeni", en: "Accidentally clink your own glass|Start a long speech while toasting"}}
+- {id: wyr-0186, spice: 1, intimacy: 1, text: {hu: "Leönteni magad egy fontos találkozón|Leönteni valaki mást egy fontos találkozón", en: "Spill a drink on yourself at a key meeting|Spill a drink on someone else there"}}
 - {id: wyr-0187, spice: 1, intimacy: 1, text: {hu: "Mindenkinek te szervezd a programokat|Mindig oda menj, ahova a többiek akarnak", en: "Organise everything for everyone|Always go wherever the others want"}}
 - {id: wyr-0188, spice: 1, intimacy: 1, text: {hu: "Tévedésből felállni egy díjat átvenni|Elaludni a saját díjátadódon", en: "Stand up to collect someone else's prize|Fall asleep at your own award ceremony"}}
-- {id: wyr-0189, spice: 1, intimacy: 1, text: {hu: "Személyes találkozón felolvasni egy túl hivatalos köszöntőt|Ünnepi beszédben túl bizalmasan fogalmazni", en: "Read an overly formal greeting in person|Get too familiar in a formal speech"}}
+- {id: wyr-0189, spice: 1, intimacy: 1, text: {hu: "Elsírni magad egy köszöntő közben|Röhögőgörcsöt kapni egy köszöntő közben", en: "Burst into tears during a toast|Get the giggles during a toast"}}
 - {id: wyr-0190, spice: 1, intimacy: 1, text: {hu: "Véletlenül bekiabálni a választ a kvízmester előtt|Rögtön elárulni a csapat titkos stratégiáját", en: "Blurt the answer out before the quizmaster finishes|Instantly reveal your team's secret strategy"}}
 - {id: wyr-0191, spice: 1, intimacy: 1, text: {hu: "Megérkezni a randira túlságosan elegánsan|Laza öltözékben menni egy elegáns találkozóra", en: "Arrive overdressed for a date|Go casual to a formal meeting"}}
-- {id: wyr-0192, spice: 1, intimacy: 1, text: {hu: "Bevallani, hogy nem ismerted a házigazda kedvenc zenéjét|Tévesen idézni a kedvenc filmed címét", en: "Admit you don't know the host's favourite music|Misquote your favourite film's title"}}
+- {id: wyr-0192, spice: 1, intimacy: 1, text: {hu: "Letagadni a kedvenc gagyi sorozatodat|Letagadni a kedvenc gagyi zenédet", en: "Deny your favourite trashy series|Deny your favourite trashy music"}}
 - {id: wyr-0193, spice: 1, intimacy: 1, text: {hu: "Hangosan felolvasni egy árcédulát ajándékozáskor|Megkérdezni, mennyibe került a kapott ajándék", en: "Read a price tag aloud when giving a gift|Ask how much your present cost"}}
 - {id: wyr-0194, spice: 1, intimacy: 1, text: {hu: "Mindig te fizesd a kávét mindenkinek|Mindig te mosogass el minden vendégség után", en: "Always pay for everyone's coffee|Always wash up after every gathering"}}
 - {id: wyr-0195, spice: 1, intimacy: 1, text: {hu: "Túl korán rákezdeni a születésnapi dalra|Túl sokáig folytatni a tapsot a köszöntő után", en: "Start the birthday song too early|Keep clapping too long after a toast"}}
@@ -204,74 +204,74 @@
 - {id: wyr-0203, spice: 1, intimacy: 1, text: {hu: "Végigjárni a bulit fordítva felvett pulóverben|Észrevétlenül két különböző zokniban érkezni", en: "Go round a party in an inside-out jumper|Arrive unnoticed in two different socks"}}
 - {id: wyr-0204, spice: 1, intimacy: 1, text: {hu: "Tévesen azt hinni, hogy neked integetnek a színpadról|Visszamosolyogni egy mögötted állónak", en: "Think someone on stage is waving at you|Smile back at someone meant for behind you"}}
 - {id: wyr-0205, spice: 1, intimacy: 1, text: {hu: "Barátok előtt gyakorolni egy romantikus bókot|Hangosan próbálgatni egy randihoz választott köszönést", en: "Practise a romantic compliment before friends|Rehearse a date greeting out loud"}}
-- {id: wyr-0206, spice: 1, intimacy: 1, text: {hu: "Rossz ajtón belépni egy nyilvános rendezvényen|Más társaság asztalánál keresni az ismerőseidet", en: "Walk in the wrong door at a public event|Look for friends at another group's table"}}
+- {id: wyr-0206, spice: 1, intimacy: 1, text: {hu: "Beülni egy idegen autójába tévedésből|Megölelni egy idegent tévedésből", en: "Get into a stranger's car by mistake|Hug a stranger by mistake"}}
 - {id: wyr-0207, spice: 1, intimacy: 1, text: {hu: "Egy évig csak hangüzenetet küldeni|Egy évig csak telefonhívással intézni mindent", en: "Send only voice notes for a year|Do everything by phone call for a year"}}
 - {id: wyr-0208, spice: 1, intimacy: 1, text: {hu: "Táncolnod kelljen minden zenére, amit hallasz|Énekelned kelljen minden mondatot, ha izgulsz", en: "Have to dance to any music you hear|Have to sing whenever you are nervous"}}
 - {id: wyr-0209, spice: 1, intimacy: 1, text: {hu: "Félhangosan beszélgetni a kedvenc növényeddel vendégek előtt|Becézgetni a biciklidet a barátaid füle hallatára", en: "Chat half aloud to your plant before guests|Call your bike pet names within friends' earshot"}}
 - {id: wyr-0210, spice: 1, intimacy: 1, text: {hu: "Karaokén egyedül elénekelni egy hosszú balladát|Egyedül táncolni az üres táncparketten", en: "Sing a long ballad solo at karaoke|Dance alone on an empty dance floor"}}
-- {id: wyr-0211, spice: 1, intimacy: 1, text: {hu: "Véletlenül túl sok hangulatjelet küldeni a főzős csoportba|Ünnepélyes üzenetet írni egy laza programról", en: "Accidentally flood the cooking chat with emojis|Write a solemn message about a casual plan"}}
+- {id: wyr-0211, spice: 1, intimacy: 1, text: {hu: "Mindenki lássa, amikor gépelsz és törölsz|Mindenki lássa, mikor olvastad az üzenetét", en: "Everyone sees you type and delete|Everyone sees when you read their text"}}
 - {id: wyr-0212, spice: 1, intimacy: 1, text: {hu: "Összekeverni az ikerpár tagjait egész este|Rossz nevet mondani a koccintásnál", en: "Mix up a pair of twins all evening|Say the wrong name during a toast"}}
 - {id: wyr-0213, spice: 1, intimacy: 1, text: {hu: "Észrevétlen maradni minden buliban|Mindig te legyél a figyelem középpontjában", en: "Go unnoticed at every party|Always be the centre of attention"}}
 - {id: wyr-0214, spice: 1, intimacy: 1, text: {hu: "Mindig mindent percre pontosan megtervezni|Soha semmit nem tervezni előre", en: "Always plan everything to the minute|Never plan anything in advance"}}
-- {id: wyr-0215, spice: 1, intimacy: 1, text: {hu: "Helytelenül kimondani egy étel nevét a társaság előtt|Magabiztosan lefordítani egy idegen szót tévesen", en: "Mispronounce a dish name in front of the group|Confidently mistranslate a foreign word"}}
-- {id: wyr-0216, spice: 1, intimacy: 1, text: {hu: "Késve reagálni egy csoportos viccre|Komoly arccal végighallgatni egy nyilvánvaló tréfát", en: "React late to a group joke|Listen to an obvious prank with a straight face"}}
+- {id: wyr-0215, spice: 1, intimacy: 1, text: {hu: "Fél évig rosszul mondani a főnököd nevét|Fél évig rosszul mondják a te nevedet", en: "Get your boss's name wrong for months|Have your own name said wrong for months"}}
+- {id: wyr-0216, spice: 1, intimacy: 1, text: {hu: "Rossz temetésre beülni|Rossz esküvőre beülni", en: "Sit down at the wrong funeral|Sit down at the wrong wedding"}}
 - {id: wyr-0217, spice: 1, intimacy: 1, text: {hu: "Az anyósod lássa a teljes galériádat|A főnököd lássa a teljes keresési előzményedet", en: "Your mother-in-law sees your whole gallery|Your boss sees your whole search history"}}
-- {id: wyr-0218, spice: 1, intimacy: 1, text: {hu: "Saját sütésű süteményt kínálni túl sokszor|Újra és újra rákérdezni, ízlett-e a vacsora", en: "Offer your homemade cake too often|Keep asking whether they liked dinner"}}
+- {id: wyr-0218, spice: 1, intimacy: 1, text: {hu: "A nagymamád kezelje a közösségi oldaladat|A főnököd kezelje a közösségi oldaladat", en: "Grandma runs your social media|Your boss runs your social media"}}
 - {id: wyr-0219, spice: 1, intimacy: 1, text: {hu: "Egy idegen esküvőjén ragadni egész este|A saját volt partnered esküvőjén ülni az első sorban", en: "Be stuck at a stranger's wedding all night|Sit front row at your ex's wedding"}}
 - {id: wyr-0220, spice: 1, intimacy: 1, text: {hu: "Baráti kvízen magabiztosan tévedni a legegyszerűbb kérdésben|Sokáig töprengeni egy nyilvánvaló válaszon", en: "Confidently miss the easiest quiz question|Ponder an obvious answer for ages"}}
 - {id: wyr-0221, spice: 1, intimacy: 1, text: {hu: "Mindig kimondani, amit a ruhákról gondolsz|Mindig kimondani, amit a főztekről gondolsz", en: "Always say what you think of outfits|Always say what you think of cooking"}}
-- {id: wyr-0222, spice: 2, intimacy: 1, text: {hu: "Visszakérni egy régóta halogatott kölcsönt|Bevallani, hogy most nem tudod megadni a tartozásod", en: "Ask back a long-overdue loan|Admit you can't repay your debt right now"}}
-- {id: wyr-0223, spice: 2, intimacy: 1, text: {hu: "Megmondani a barátodnak, hogy megbántott|Meghallgatni, mivel bántottad meg őt", en: "Tell your friend they hurt you|Hear how you hurt them"}}
-- {id: wyr-0224, spice: 2, intimacy: 1, text: {hu: "Lakótársaddal felosztani a váratlan javítás árát|Újraosztani a közös kiadásokat egy vita után", en: "Split a surprise repair bill with your flatmate|Redivide shared costs after a row"}}
-- {id: wyr-0225, spice: 2, intimacy: 1, text: {hu: "Bevallani a munkahelyeden, hogy nem érted a feladatot|Segítséget kérni közvetlenül a határidő előtt", en: "Admit at work you don't get the task|Ask for help right before the deadline"}}
-- {id: wyr-0226, spice: 2, intimacy: 1, text: {hu: "Exednek elmondani, hogy nem szeretnél barátságot|Tőle hallani, hogy távolságra van szüksége", en: "Tell your ex you don't want to be friends|Hear them say they need distance"}}
-- {id: wyr-0227, spice: 2, intimacy: 1, text: {hu: "Lemondani egy drága közös utat pénz miatt|Olcsóbb úticélt javasolni a társaságnak", en: "Cancel an expensive shared trip over money|Suggest a cheaper destination to the group"}}
-- {id: wyr-0228, spice: 2, intimacy: 1, text: {hu: "Őszintén beszélni egy régóta halogatott fogorvosi vizitről|Időpontot kérni egy kellemetlen szűrővizsgálatra", en: "Talk honestly about a long-delayed dental visit|Book an unpleasant screening test"}}
-- {id: wyr-0229, spice: 2, intimacy: 1, text: {hu: "Másnaposan végigülni egy hosszú munkaértekezletet|Másnaposan előadást tartani a csapatnak", en: "Sit through a long work meeting hungover|Present to the team hungover"}}
-- {id: wyr-0230, spice: 2, intimacy: 1, text: {hu: "Visszautasítani egy rokon üzleti ötletét|Kritikát mondani egy barát vállalkozási tervéről", en: "Turn down a relative's business idea|Criticise a friend's business plan"}}
-- {id: wyr-0231, spice: 2, intimacy: 1, text: {hu: "Elismerni, hogy irigyelted egy barátod sikerét|Bevallani, hogy nem tudtál örülni egy jó hírének", en: "Admit you envied a friend's success|Admit you couldn't be happy at their good news"}}
-- {id: wyr-0232, spice: 2, intimacy: 1, text: {hu: "Leállítani egy bántó munkahelyi pletykát|Szólni annak, akiről a pletyka szól", en: "Shut down hurtful office gossip|Tell the person the gossip is about"}}
-- {id: wyr-0233, spice: 2, intimacy: 1, text: {hu: "Törölni egy meggondolatlan nyilvános véleményt|Látható helyen javítani a tévedésedet", en: "Delete a rash public opinion|Correct your mistake somewhere visible"}}
-- {id: wyr-0234, spice: 2, intimacy: 1, text: {hu: "Megbeszélni a lakótársaddal a rendszeres zajt|Szembesülni azzal, hogy téged tartanak zajosnak", en: "Raise the constant noise with your flatmate|Face being seen as the noisy one"}}
-- {id: wyr-0235, spice: 2, intimacy: 1, text: {hu: "Visszakérni a barátodnál felejtett értékes tárgyad|Bevallani, hogy megsérült a tőle kölcsönkapott eszköz", en: "Ask back a valuable left at a friend's|Admit their borrowed gadget got damaged"}}
-- {id: wyr-0236, spice: 2, intimacy: 1, text: {hu: "Kihagyni egy találkozót kimerültség miatt|Korábban távozni és ezt őszintén megindokolni", en: "Skip a meet-up out of exhaustion|Leave early and say honestly why"}}
-- {id: wyr-0237, spice: 2, intimacy: 1, text: {hu: "Megmondani egy randipartnernek, hogy nincs szikra|Ugyanezt hallani tőle a vacsora végén", en: "Tell a date there's no spark|Hear the same at the end of dinner"}}
-- {id: wyr-0238, spice: 2, intimacy: 1, text: {hu: "Számon kérni egy igazságtalan feladatbeosztást|Elfogadni, hogy a te munkádat is kritizálják", en: "Challenge an unfair share of tasks|Accept that your work gets criticised too"}}
-- {id: wyr-0239, spice: 2, intimacy: 1, text: {hu: "Megvallani, hogy elolvastad más naplóját|Beismerni, hogy felbontottad más levelét", en: "Confess you read someone's diary|Admit you opened someone's letter"}}
-- {id: wyr-0240, spice: 2, intimacy: 1, text: {hu: "Visszautasítani a család anyagi segítségét|Elfogadni, hogy beleszólást kérnek érte", en: "Refuse your family's financial help|Accept that they want a say in return"}}
-- {id: wyr-0241, spice: 2, intimacy: 1, text: {hu: "Beszélni a barátoddal a megingott bizalomról|Időt kérni, mielőtt újra megbízol benne", en: "Talk to a friend about shaken trust|Ask for time before trusting them again"}}
-- {id: wyr-0242, spice: 2, intimacy: 1, text: {hu: "Exed éjjeli üzenetére reggel válaszolni|Rögtön jelezni, hogy nem kívánsz beszélgetni", en: "Answer your ex's night message in the morning|Say at once you don't want to talk"}}
-- {id: wyr-0243, spice: 2, intimacy: 1, text: {hu: "Felmondani egy rosszul működő munkahelyen|Maradni és nehéz feltételekről tárgyalni", en: "Quit a badly run workplace|Stay and negotiate tough terms"}}
-- {id: wyr-0244, spice: 2, intimacy: 1, text: {hu: "Megkérni a lakótársat, hogy keressen új otthont|Elfogadni, hogy ő kéri ugyanezt tőled", en: "Ask your flatmate to find a new home|Accept that they ask the same of you"}}
+- {id: wyr-0222, spice: 2, intimacy: 1, text: {hu: "Az exednek tartozni pénzzel|A főnöködnek tartozni szívességgel", en: "Owe your ex money|Owe your boss a favour"}}
+- {id: wyr-0223, spice: 2, intimacy: 1, text: {hu: "Olyan barát, aki mindig őszinte|Olyan barát, aki mindig melléd áll", en: "A friend who is always honest|A friend who always takes your side"}}
+- {id: wyr-0224, spice: 2, intimacy: 1, text: {hu: "Lakótárs, aki sosem mosogat|Lakótárs, aki sosem fizet időben", en: "A flatmate who never washes up|A flatmate who never pays on time"}}
+- {id: wyr-0225, spice: 2, intimacy: 1, text: {hu: "Utált munka szuper kollégákkal|Álommunka elviselhetetlen kollégákkal", en: "A job you hate with great colleagues|A dream job with unbearable colleagues"}}
+- {id: wyr-0226, spice: 2, intimacy: 1, text: {hu: "Az exed legyen a főnököd|Az exed legyen a szomszédod", en: "Have your ex as your boss|Have your ex as your neighbour"}}
+- {id: wyr-0227, spice: 2, intimacy: 1, text: {hu: "Luxusnyaralás hitelből|Sátorozás a saját pénzedből", en: "A luxury holiday on credit|Camping on your own money"}}
+- {id: wyr-0228, spice: 2, intimacy: 1, text: {hu: "Egy óra a fogorvosnál|Egy nap az okmányirodában", en: "An hour at the dentist|A day at the registry office"}}
+- {id: wyr-0229, spice: 2, intimacy: 1, text: {hu: "Másnaposan előadást tartani|Másnaposan gyerekzsúrra vigyázni", en: "Give a presentation hungover|Supervise a children's party hungover"}}
+- {id: wyr-0230, spice: 2, intimacy: 1, text: {hu: "A rokonod legyen a főnököd|A rokonod legyen a beosztottad", en: "A relative is your boss|A relative works for you"}}
+- {id: wyr-0231, spice: 2, intimacy: 1, text: {hu: "A legjobb barátod legyen nálad sokkal gazdagabb|A legjobb barátod legyen nálad sokkal vonzóbb", en: "Your best friend is far richer than you|Your best friend is far better looking"}}
+- {id: wyr-0232, spice: 2, intimacy: 1, text: {hu: "Rólad szóljon az irodai pletyka|Rád fogják, hogy te indítottad", en: "Be the subject of the office gossip|Be blamed for starting it"}}
+- {id: wyr-0233, spice: 2, intimacy: 1, text: {hu: "Mindenki lássa a bankszámládat|Mindenki lássa az üzeneteidet", en: "Everyone sees your bank account|Everyone sees your messages"}}
+- {id: wyr-0234, spice: 2, intimacy: 1, text: {hu: "Lakótárs, aki hajnalban trombitál|Lakótárs, aki sosem mosogat", en: "A flatmate who plays trumpet at dawn|A flatmate who never washes up"}}
+- {id: wyr-0235, spice: 2, intimacy: 1, text: {hu: "Elveszíteni a barátod kabátját|Összetörni a barátod telefonját", en: "Lose your friend's coat|Smash your friend's phone"}}
+- {id: wyr-0236, spice: 2, intimacy: 1, text: {hu: "Másnaposan esküvőre menni|Másnaposan gyerekzsúrra menni", en: "Go to a wedding hungover|Go to a children's party hungover"}}
+- {id: wyr-0237, spice: 2, intimacy: 1, text: {hu: "Rémes randi, ami öt óráig tart|Remek randi, ami után sosem hív fel", en: "A terrible date that lasts five hours|A great date who never calls again"}}
+- {id: wyr-0238, spice: 2, intimacy: 1, text: {hu: "Főnök, aki mindenbe beleszól|Főnök, aki sosem válaszol", en: "A boss who meddles in everything|A boss who never replies"}}
+- {id: wyr-0239, spice: 2, intimacy: 1, text: {hu: "A barátaid elolvassák a naplódat|A szüleid elolvassák a csevegéseidet", en: "Your friends read your diary|Your parents read your chats"}}
+- {id: wyr-0240, spice: 2, intimacy: 1, text: {hu: "Hazaköltözni a szüleidhez egy évre|Hozzád költözzenek a szüleid egy évre", en: "Move back in with your parents for a year|Your parents move in with you for a year"}}
+- {id: wyr-0241, spice: 2, intimacy: 1, text: {hu: "Tudni, ki beszél ki a hátad mögött|Sosem tudni meg, hogy kibeszélnek", en: "Know who talks behind your back|Never find out that they do"}}
+- {id: wyr-0242, spice: 2, intimacy: 1, text: {hu: "Összefutni az exeddel melegítőben|Összefutni az exeddel és az új párjával", en: "Meet your ex while in a tracksuit|Meet your ex with their new partner"}}
+- {id: wyr-0243, spice: 2, intimacy: 1, text: {hu: "Utált munka dupla fizetésért|Imádott munka fele fizetésért", en: "A job you hate for double pay|A job you love for half pay"}}
+- {id: wyr-0244, spice: 2, intimacy: 1, text: {hu: "Együtt lakni az exeddel egy hónapig|Együtt lakni az anyósoddal egy évig", en: "Live with your ex for a month|Live with your mother-in-law for a year"}}
 - {id: wyr-0245, spice: 2, intimacy: 1, text: {hu: "Kiderüljön, hogy szépítettél az önéletrajzodon|Kiderüljön, hogy nem voltál beteg, amikor kivettél egy napot", en: "Be found out for padding your CV|Be found out for faking a sick day"}}
-- {id: wyr-0246, spice: 2, intimacy: 1, text: {hu: "Szóvá tenni, hogy valaki rendszeresen rád terheli a munkát|Visszautasítani a következő hasonló kérést", en: "Point out someone keeps dumping work on you|Turn down the next similar request"}}
-- {id: wyr-0247, spice: 2, intimacy: 1, text: {hu: "Megmondani a társaságnak, hogy nem fér bele a drága vacsora|Külön fizetést kérni egy közös számlánál", en: "Tell the group a pricey dinner is beyond you|Ask to pay separately on a shared bill"}}
-- {id: wyr-0248, spice: 2, intimacy: 1, text: {hu: "Beismerni egy barátnak, hogy kibeszélted|Bocsánatot kérni azért, hogy továbbadtad a titkát", en: "Admit to a friend you gossiped about them|Apologise for passing on their secret"}}
-- {id: wyr-0249, spice: 2, intimacy: 1, text: {hu: "Közölni a családdal egy váratlan pályaváltást|Elmondani, hogy kételkedsz a jelenlegi szakmádban", en: "Tell your family about a surprise career change|Say you doubt your current career"}}
-- {id: wyr-0250, spice: 2, intimacy: 1, text: {hu: "Új időpontot kérni egy elmulasztott vizsgálatra|Őszintén elmondani, miért halogattad", en: "Rebook a medical test you missed|Say honestly why you put it off"}}
-- {id: wyr-0251, spice: 2, intimacy: 1, text: {hu: "Megbeszélni egy utazótárssal az eltérő költségkeretet|Előre tisztázni, ki milyen programot fizet", en: "Discuss different budgets with a travel mate|Settle in advance who pays for what"}}
-- {id: wyr-0252, spice: 2, intimacy: 1, text: {hu: "Bevallani, hogy hamis indokkal mondtál le egy programot|Elmondani, hogy valójában nem volt kedved elmenni", en: "Admit you cancelled with a made-up reason|Say you simply didn't feel like going"}}
-- {id: wyr-0253, spice: 2, intimacy: 1, text: {hu: "Rákérdezni, miért hagytak ki egy baráti tervből|Elfogadni a választ akkor is, ha fájdalmas", en: "Ask why you were left out of friends' plans|Accept the answer even if it hurts"}}
-- {id: wyr-0254, spice: 2, intimacy: 1, text: {hu: "Jelezni a vezetődnek, hogy kiégtél|Szabadnapot kérni, mielőtt teljesen kimerülsz", en: "Tell your manager you're burnt out|Ask for a day off before you're drained"}}
-- {id: wyr-0255, spice: 2, intimacy: 1, text: {hu: "Személyesen tisztázni egy bántó online hozzászólást|Nyilvánosan bocsánatot kérni a saját megjegyzésedért", en: "Settle a hurtful online comment in person|Publicly apologise for your own remark"}}
-- {id: wyr-0256, spice: 2, intimacy: 1, text: {hu: "Újra tárgyalni egy közös albérlet szabályait|Elismerni, hogy te sem tartottad be őket", en: "Renegotiate the rules of a shared flat|Admit you didn't keep them either"}}
-- {id: wyr-0257, spice: 2, intimacy: 1, text: {hu: "Elárulni a párodnak egy elhallgatott vásárlást|Meghallgatni, hogy ő miben volt veled őszintétlen", en: "Reveal a hidden purchase to your partner|Hear where they were dishonest with you"}}
-- {id: wyr-0258, spice: 2, intimacy: 1, text: {hu: "Szólni a barátodnak, hogy kihasználva érzed magad|Meghallgatni tőle ugyanezt rólad", en: "Tell a friend you feel used|Hear the same about you from them"}}
-- {id: wyr-0259, spice: 2, intimacy: 1, text: {hu: "Visszalépni egy vállalt munkahelyi feladattól|Segítséget kérni és megosztani az elismerést", en: "Back out of a work task you took on|Ask for help and share the credit"}}
-- {id: wyr-0260, spice: 2, intimacy: 1, text: {hu: "Feladni egy régóta őrzött füllentést|Bevallani, hogy éveken át hallgattál egy tévedésről", en: "Come clean about a long-kept fib|Admit you kept quiet about a mistake for years"}}
-- {id: wyr-0261, spice: 2, intimacy: 1, text: {hu: "Megkérdezni egy barátot, miért távolodott el|Elmondani neki, miért keresed kevesebbet", en: "Ask a friend why they drifted away|Tell them why you get in touch less"}}
-- {id: wyr-0262, spice: 2, intimacy: 1, text: {hu: "Lemondani egy előfizetést pénzhiány miatt|Őszintén beszélni a kiadásaid átszervezéséről", en: "Cancel a subscription for lack of money|Talk honestly about reshuffling your spending"}}
-- {id: wyr-0263, spice: 2, intimacy: 1, text: {hu: "Tisztázni egy félreértést az osztálytalálkozón|Bevallani, hogy nem emlékszel egy régi közös eseményre", en: "Clear up a misunderstanding at a class reunion|Admit you don't remember a shared event"}}
-- {id: wyr-0264, spice: 2, intimacy: 1, text: {hu: "Jelezni a rokonnak, hogy nem fogadod meg a tanácsát|Megkérni, hogy ne kérdezzen a magánéletedről", en: "Tell a relative you won't take their advice|Ask them not to probe your private life"}}
+- {id: wyr-0246, spice: 2, intimacy: 1, text: {hu: "Mindig te dolgozz ünnepnapokon|Mindig te szervezd a céges bulit", en: "Always work on public holidays|Always organise the office party"}}
+- {id: wyr-0247, spice: 2, intimacy: 1, text: {hu: "Mindig te fizess, és hálásak érte|Sosem fizetsz, de felhánytorgatják", en: "Always pay and be thanked|Never pay but be reminded of it"}}
+- {id: wyr-0248, spice: 2, intimacy: 1, text: {hu: "Egy barátod titkát véletlenül elmondani|A saját titkodat véletlenül elmondani", en: "Let slip a friend's secret|Let slip your own secret"}}
+- {id: wyr-0249, spice: 2, intimacy: 1, text: {hu: "Holnap felmondani tartalék nélkül|Tíz évig maradni a mostani munkádban", en: "Quit tomorrow with no savings|Stay in your current job for ten years"}}
+- {id: wyr-0250, spice: 2, intimacy: 1, text: {hu: "Tudni, mikor halsz meg|Tudni, hogyan halsz meg", en: "Know when you will die|Know how you will die"}}
+- {id: wyr-0251, spice: 2, intimacy: 1, text: {hu: "Utazni valakivel, aki mindenen spórol|Utazni valakivel, aki mindenre költ", en: "Travel with someone who skimps on everything|Travel with someone who splurges"}}
+- {id: wyr-0252, spice: 2, intimacy: 1, text: {hu: "Lebukni egy hamis kifogással|Végigülni a programot, amit le akartál mondani", en: "Get caught with a fake excuse|Sit through the plan you wanted to cancel"}}
+- {id: wyr-0253, spice: 2, intimacy: 1, text: {hu: "Kihagynak egy közös nyaralásból|Meghívnak, de csak sajnálatból", en: "Be left out of a group holiday|Be invited, but only out of pity"}}
+- {id: wyr-0254, spice: 2, intimacy: 1, text: {hu: "Hétnapos munkahét fele munkával|Négynapos munkahét dupla munkával", en: "A seven-day week with half the work|A four-day week with double the work"}}
+- {id: wyr-0255, spice: 2, intimacy: 1, text: {hu: "Az összes régi hozzászólásod újra megjelenik|Az összes keresésed nyilvános egy napig", en: "All your old comments resurface|All your searches are public for a day"}}
+- {id: wyr-0256, spice: 2, intimacy: 1, text: {hu: "Lakótársnak az exed|Szomszédnak a főnököd", en: "Your ex as a flatmate|Your boss as a neighbour"}}
+- {id: wyr-0257, spice: 2, intimacy: 1, text: {hu: "A párod lássa a bankszámládat|A párod lássa az üzeneteidet", en: "Your partner sees your bank account|Your partner sees your messages"}}
+- {id: wyr-0258, spice: 2, intimacy: 1, text: {hu: "Barát, aki mindig késik egy órát|Barát, aki mindig elfelejti a pénztárcáját", en: "A friend who is always an hour late|A friend who always forgets their wallet"}}
+- {id: wyr-0259, spice: 2, intimacy: 1, text: {hu: "Más arassa le a sikeredet|Rád kenjék más hibáját", en: "Someone else takes credit for your win|You get blamed for someone else's mistake"}}
+- {id: wyr-0260, spice: 2, intimacy: 1, text: {hu: "Egy hétig csak igazat mondani|Egy hétig minden szavadat kétségbe vonják", en: "Tell only the truth for a week|Have every word you say doubted for a week"}}
+- {id: wyr-0261, spice: 2, intimacy: 1, text: {hu: "Egyetlen igaz barát|Húsz felszínes haver", en: "One true friend|Twenty shallow mates"}}
+- {id: wyr-0262, spice: 2, intimacy: 1, text: {hu: "Lemondani a kávézásról a pénz miatt|Lemondani a sorozatokról a pénz miatt", en: "Give up café coffee to save money|Give up streaming to save money"}}
+- {id: wyr-0263, spice: 2, intimacy: 1, text: {hu: "Osztálytalálkozó, ahol senki sem ismer meg|Osztálytalálkozó, ahol mindenre emlékeznek", en: "A reunion where nobody recognises you|A reunion where they remember everything"}}
+- {id: wyr-0264, spice: 2, intimacy: 1, text: {hu: "Vasárnaponként kötelező családi ebéd|Hetente kötelező egyórás családi hívás", en: "Compulsory family lunch every Sunday|Compulsory hour-long family call every week"}}
 - {id: wyr-0265, spice: 2, intimacy: 1, text: {hu: "Fizetéscsökkentéssel kevesebbet dolgozni|Több pénzért minden hétvégén elérhetőnek lenni", en: "Work less for a pay cut|Be on call every weekend for more money"}}
-- {id: wyr-0266, spice: 2, intimacy: 1, text: {hu: "Őszintén megmondani, hogy nem tetszik egy drága ajándék|Megkérdezni, visszacserélhető-e az ajándék", en: "Say honestly you dislike an expensive gift|Ask whether it can be exchanged"}}
-- {id: wyr-0267, spice: 2, intimacy: 1, text: {hu: "Elmondani egy utastársnak, hogy egyedül folytatnád az utat|Elfogadni, hogy ő külön programot választ", en: "Tell a travel mate you'd go on alone|Accept that they choose a separate plan"}}
+- {id: wyr-0266, spice: 2, intimacy: 1, text: {hu: "Minden évben ronda ajándékot kapni|Minden évben elfelejtik a születésnapod", en: "Get an ugly present every year|Have your birthday forgotten every year"}}
+- {id: wyr-0267, spice: 2, intimacy: 1, text: {hu: "Elveszíteni az útleveledet külföldön|Elveszíteni a telefonodat külföldön", en: "Lose your passport abroad|Lose your phone abroad"}}
 - {id: wyr-0268, spice: 2, intimacy: 1, text: {hu: "Elveszíteni egy régi barátot vita nélkül|Nagyot veszekedni vele, de megtartani", en: "Lose an old friend without a row|Have a huge row but keep them"}}
 - {id: wyr-0269, spice: 2, intimacy: 1, text: {hu: "Tudni, mit mondanak rólad a hátad mögött|Soha meg nem tudni, ki beszélt ki", en: "Know what is said behind your back|Never learn who talked about you"}}
-- {id: wyr-0270, spice: 2, intimacy: 1, text: {hu: "Bevallani, hogy titokban nézegeted az exed oldalát|Elmondani neki, hogy még mindig hiányzik", en: "Admit you secretly check your ex's page|Tell them you still miss them"}}
-- {id: wyr-0271, spice: 2, intimacy: 1, text: {hu: "Megkérni a társaságot, hogy hagyják abba az ugratást|Elismerni, hogy te is túl messzire mentél", en: "Ask the group to stop teasing you|Admit you went too far as well"}}
-- {id: wyr-0272, spice: 2, intimacy: 1, text: {hu: "Elmondani egy randin, hogy még nem léptél túl az exeden|Meghallgatni ugyanezt a másiktól", en: "Say on a date you're not over your ex|Hear the same from the other person"}}
-- {id: wyr-0273, spice: 2, intimacy: 1, text: {hu: "Visszajelezni egy barátnak, hogy nem tudsz több kölcsönt adni|Megkérni őt, hogy ne vállaljon helyetted kiadásokat", en: "Tell a friend you can't lend any more|Ask them not to commit you to expenses"}}
+- {id: wyr-0270, spice: 2, intimacy: 1, text: {hu: "Véletlenül kedvelni az exed régi fotóját|Véletlenül felhívni az exedet éjjel", en: "Accidentally like your ex's old photo|Accidentally call your ex at night"}}
+- {id: wyr-0271, spice: 2, intimacy: 1, text: {hu: "Te legyél a társaság örök viccalanya|Te legyél, akivel senki sem mer viccelni", en: "Be the group's eternal joke target|Be the one nobody dares to joke with"}}
+- {id: wyr-0272, spice: 2, intimacy: 1, text: {hu: "Randi valakivel, aki az exéről beszél|Randi valakivel, aki az exedet ismeri", en: "A date who talks about their ex|A date who knows your ex"}}
+- {id: wyr-0273, spice: 2, intimacy: 1, text: {hu: "Kölcsönadni egy barátnak, aki sosem adja meg|Kölcsönkérni attól, aki naponta emlegeti", en: "Lend to a friend who never repays|Borrow from one who mentions it daily"}}
 - {id: wyr-0274, spice: 3, intimacy: 1, text: {hu: "Az esküvőn felolvassák a régi szerelmes leveleidet|Az esküvőn levetítik a régi üzeneteidet az exednek", en: "Your old love letters are read at your wedding|Your old texts to your ex are shown at your wedding"}}
 - {id: wyr-0275, spice: 3, intimacy: 1, text: {hu: "Céges bulin megcsókolni a kollégádat|Céges bulin bevallani a főnöködnek, hogy tetszik", en: "Kiss a colleague at the office party|Tell your boss at the party that you fancy them"}}
 - {id: wyr-0276, spice: 3, intimacy: 1, text: {hu: "Randi közben rossz néven szólítani a partnered|Ágyban rossz néven szólítani a partnered", en: "Call your date the wrong name over dinner|Call your partner the wrong name in bed"}}

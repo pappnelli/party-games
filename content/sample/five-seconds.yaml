@@ -1,301 +1,301 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: five-0001, spice: 0, intimacy: 0, text: {hu: "Mondj 3 fagylaltízt!", en: "Name 3 ice cream flavours!"}}
-- {id: five-0002, spice: 0, intimacy: 0, text: {hu: "Mondj 3 erdei állatot!", en: "Name 3 forest animals!"}}
-- {id: five-0003, spice: 0, intimacy: 0, text: {hu: "Mondj 3 labdajátékot!", en: "Name 3 ball games!"}}
-- {id: five-0004, spice: 0, intimacy: 0, text: {hu: "Mondj 3 konyhai eszközt!", en: "Name 3 kitchen utensils!"}}
-- {id: five-0005, spice: 0, intimacy: 0, text: {hu: "Mondj 3 európai fővárost!", en: "Name 3 European capitals!"}}
-- {id: five-0006, spice: 0, intimacy: 0, text: {hu: "Mondj 3 tavaszi virágot!", en: "Name 3 spring flowers!"}}
-- {id: five-0007, spice: 0, intimacy: 0, text: {hu: "Mondj 3 társasjátékot!", en: "Name 3 board games!"}}
-- {id: five-0008, spice: 0, intimacy: 0, text: {hu: "Mondj 3 közlekedési eszközt!", en: "Name 3 means of transport!"}}
-- {id: five-0009, spice: 0, intimacy: 0, text: {hu: "Mondj 3 reggeli italt!", en: "Name 3 breakfast drinks!"}}
-- {id: five-0010, spice: 0, intimacy: 0, text: {hu: "Mondj 3 időjárási jelenséget!", en: "Name 3 weather phenomena!"}}
-- {id: five-0011, spice: 0, intimacy: 0, text: {hu: "Mondj 3 pizzafeltétet!", en: "Name 3 pizza toppings!"}}
-- {id: five-0012, spice: 0, intimacy: 0, text: {hu: "Mondj 3 házi kedvencet!", en: "Name 3 pets!"}}
-- {id: five-0013, spice: 0, intimacy: 0, text: {hu: "Mondj 3 vízi sportot!", en: "Name 3 water sports!"}}
-- {id: five-0014, spice: 0, intimacy: 0, text: {hu: "Mondj 3 iskolai tantárgyat!", en: "Name 3 school subjects!"}}
-- {id: five-0015, spice: 0, intimacy: 0, text: {hu: "Mondj 3 szigeten található dolgot!", en: "Name 3 things you find on an island!"}}
-- {id: five-0016, spice: 0, intimacy: 0, text: {hu: "Mondj 3 őszi termést!", en: "Name 3 autumn harvest items!"}}
-- {id: five-0017, spice: 0, intimacy: 0, text: {hu: "Mondj 3 születésnapi meglepetést!", en: "Name 3 birthday surprises!"}}
-- {id: five-0018, spice: 0, intimacy: 0, text: {hu: "Mondj 3 úti célt!", en: "Name 3 travel destinations!"}}
-- {id: five-0019, spice: 0, intimacy: 0, text: {hu: "Mondj 3 kenyérre kenhető ételt!", en: "Name 3 spreads for bread!"}}
-- {id: five-0020, spice: 0, intimacy: 0, text: {hu: "Mondj 3 ruhadarabot!", en: "Name 3 items of clothing!"}}
-- {id: five-0021, spice: 0, intimacy: 0, text: {hu: "Mondj 3 levesfajtát!", en: "Name 3 kinds of soup!"}}
-- {id: five-0022, spice: 0, intimacy: 0, text: {hu: "Mondj 3 madarat!", en: "Name 3 birds!"}}
-- {id: five-0023, spice: 0, intimacy: 0, text: {hu: "Mondj 3 téli sportot!", en: "Name 3 winter sports!"}}
-- {id: five-0024, spice: 0, intimacy: 0, text: {hu: "Mondj 3 íróasztalon található tárgyat!", en: "Name 3 things on a desk!"}}
-- {id: five-0025, spice: 0, intimacy: 0, text: {hu: "Mondj 3 tengerparti tevékenységet!", en: "Name 3 things to do at the seaside!"}}
-- {id: five-0026, spice: 0, intimacy: 0, text: {hu: "Mondj 3 zöldséget!", en: "Name 3 vegetables!"}}
-- {id: five-0027, spice: 0, intimacy: 0, text: {hu: "Mondj 3 ünnepi díszt!", en: "Name 3 festive decorations!"}}
-- {id: five-0028, spice: 0, intimacy: 0, text: {hu: "Mondj 3 járműalkatrészt!", en: "Name 3 vehicle parts!"}}
-- {id: five-0029, spice: 0, intimacy: 0, text: {hu: "Mondj 3 délutáni elfoglaltságot!", en: "Name 3 afternoon activities!"}}
-- {id: five-0030, spice: 0, intimacy: 0, text: {hu: "Mondj 3 színt!", en: "Name 3 colours!"}}
-- {id: five-0031, spice: 0, intimacy: 0, text: {hu: "Mondj 3 gyümölcsöt!", en: "Name 3 fruits!"}}
-- {id: five-0032, spice: 0, intimacy: 0, text: {hu: "Mondj 3 tengeri élőlényt!", en: "Name 3 sea creatures!"}}
-- {id: five-0033, spice: 0, intimacy: 0, text: {hu: "Mondj 3 csapatsportot!", en: "Name 3 team sports!"}}
-- {id: five-0034, spice: 0, intimacy: 0, text: {hu: "Mondj 3 rajzeszközt!", en: "Name 3 drawing tools!"}}
-- {id: five-0035, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hegyi látnivalót!", en: "Name 3 mountain sights!"}}
-- {id: five-0036, spice: 0, intimacy: 0, text: {hu: "Mondj 3 fűszert!", en: "Name 3 spices!"}}
-- {id: five-0037, spice: 0, intimacy: 0, text: {hu: "Mondj 3 ajándékcsomagoláshoz szükséges dolgot!", en: "Name 3 things you need to wrap a present!"}}
-- {id: five-0038, spice: 0, intimacy: 0, text: {hu: "Mondj 3 ékszert!", en: "Name 3 pieces of jewellery!"}}
-- {id: five-0039, spice: 0, intimacy: 0, text: {hu: "Mondj 3 esti szokást!", en: "Name 3 evening habits!"}}
-- {id: five-0040, spice: 0, intimacy: 0, text: {hu: "Mondj 3 geometriai formát!", en: "Name 3 geometric shapes!"}}
-- {id: five-0041, spice: 0, intimacy: 0, text: {hu: "Mondj 3 süteményt!", en: "Name 3 cakes!"}}
-- {id: five-0042, spice: 0, intimacy: 0, text: {hu: "Mondj 3 rovart!", en: "Name 3 insects!"}}
-- {id: five-0043, spice: 0, intimacy: 0, text: {hu: "Mondj 3 sportfelszerelést!", en: "Name 3 pieces of sports equipment!"}}
-- {id: five-0044, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hangszert!", en: "Name 3 musical instruments!"}}
-- {id: five-0045, spice: 0, intimacy: 0, text: {hu: "Mondj 3 könyvtári szabályt!", en: "Name 3 library rules!"}}
-- {id: five-0046, spice: 0, intimacy: 0, text: {hu: "Mondj 3 kerti munkát!", en: "Name 3 garden jobs!"}}
-- {id: five-0047, spice: 0, intimacy: 0, text: {hu: "Mondj 3 játszótéri eszközt!", en: "Name 3 pieces of playground equipment!"}}
-- {id: five-0048, spice: 0, intimacy: 0, text: {hu: "Mondj 3 vonaton látható dolgot!", en: "Name 3 things you see on a train!"}}
-- {id: five-0049, spice: 0, intimacy: 0, text: {hu: "Mondj 3 szendvicsbe illő alapanyagot!", en: "Name 3 sandwich ingredients!"}}
-- {id: five-0050, spice: 0, intimacy: 0, text: {hu: "Mondj 3 természetes anyagot!", en: "Name 3 natural materials!"}}
-- {id: five-0051, spice: 0, intimacy: 0, text: {hu: "Mondj 3 tésztafélét!", en: "Name 3 kinds of pasta!"}}
-- {id: five-0052, spice: 0, intimacy: 0, text: {hu: "Mondj 3 háztáji állatot!", en: "Name 3 farmyard animals!"}}
-- {id: five-0053, spice: 0, intimacy: 0, text: {hu: "Mondj 3 mozgásformát!", en: "Name 3 forms of exercise!"}}
-- {id: five-0054, spice: 0, intimacy: 0, text: {hu: "Mondj 3 fürdőszobai tárgyat!", en: "Name 3 things in a bathroom!"}}
-- {id: five-0055, spice: 0, intimacy: 0, text: {hu: "Mondj 3 csokimárkát!", en: "Name 3 chocolate brands!"}}
-- {id: five-0056, spice: 0, intimacy: 0, text: {hu: "Mondj 3 cserepes növényt!", en: "Name 3 potted plants!"}}
-- {id: five-0057, spice: 0, intimacy: 0, text: {hu: "Mondj 3 csapatjátékhoz szükséges dolgot!", en: "Name 3 things you need for a team game!"}}
-- {id: five-0058, spice: 0, intimacy: 0, text: {hu: "Mondj 3 autómárkát!", en: "Name 3 car brands!"}}
-- {id: five-0059, spice: 0, intimacy: 0, text: {hu: "Mondj 3 uzsonnát!", en: "Name 3 snacks!"}}
-- {id: five-0060, spice: 0, intimacy: 0, text: {hu: "Mondj 3 napszakot!", en: "Name 3 times of day!"}}
-- {id: five-0061, spice: 0, intimacy: 0, text: {hu: "Mondj 3 sajtfajtát!", en: "Name 3 kinds of cheese!"}}
-- {id: five-0062, spice: 0, intimacy: 0, text: {hu: "Mondj 3 sivatagi állatot!", en: "Name 3 desert animals!"}}
-- {id: five-0063, spice: 0, intimacy: 0, text: {hu: "Mondj 3 táncstílust!", en: "Name 3 dance styles!"}}
-- {id: five-0064, spice: 0, intimacy: 0, text: {hu: "Mondj 3 kézműves alapanyagot!", en: "Name 3 craft materials!"}}
-- {id: five-0065, spice: 0, intimacy: 0, text: {hu: "Mondj 3 múzeumban látható tárgyat!", en: "Name 3 things you see in a museum!"}}
-- {id: five-0066, spice: 0, intimacy: 0, text: {hu: "Mondj 3 fafajtát!", en: "Name 3 kinds of tree!"}}
-- {id: five-0067, spice: 0, intimacy: 0, text: {hu: "Mondj 3 vendégváró falatot!", en: "Name 3 finger foods for guests!"}}
-- {id: five-0068, spice: 0, intimacy: 0, text: {hu: "Mondj 3 utazáshoz hasznos holmit!", en: "Name 3 useful things for travelling!"}}
-- {id: five-0069, spice: 0, intimacy: 0, text: {hu: "Mondj 3 reggeli teendőt!", en: "Name 3 morning chores!"}}
-- {id: five-0070, spice: 0, intimacy: 0, text: {hu: "Mondj 3 évszakot!", en: "Name 3 seasons!"}}
-- {id: five-0071, spice: 0, intimacy: 0, text: {hu: "Mondj 3 palacsintatölteléket!", en: "Name 3 pancake fillings!"}}
-- {id: five-0072, spice: 0, intimacy: 0, text: {hu: "Mondj 3 tóparton élő állatot!", en: "Name 3 animals that live by a lake!"}}
-- {id: five-0073, spice: 0, intimacy: 0, text: {hu: "Mondj 3 szabadtéri játékot!", en: "Name 3 outdoor games!"}}
-- {id: five-0074, spice: 0, intimacy: 0, text: {hu: "Mondj 3 varróeszközt!", en: "Name 3 sewing tools!"}}
-- {id: five-0075, spice: 0, intimacy: 0, text: {hu: "Mondj 3 mesehőst!", en: "Name 3 storybook heroes!"}}
-- {id: five-0076, spice: 0, intimacy: 0, text: {hu: "Mondj 3 illatos növényt!", en: "Name 3 fragrant plants!"}}
-- {id: five-0077, spice: 0, intimacy: 0, text: {hu: "Mondj 3 kiránduláson használható eszközt!", en: "Name 3 tools to use on a hike!"}}
-- {id: five-0078, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hajón található dolgot!", en: "Name 3 things you find on a ship!"}}
-- {id: five-0079, spice: 0, intimacy: 0, text: {hu: "Mondj 3 meleg italt!", en: "Name 3 hot drinks!"}}
-- {id: five-0080, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hétvégi programot!", en: "Name 3 weekend activities!"}}
-- {id: five-0081, spice: 0, intimacy: 0, text: {hu: "Mondj 3 salátaalapanyagot!", en: "Name 3 salad ingredients!"}}
-- {id: five-0082, spice: 0, intimacy: 0, text: {hu: "Mondj 3 éjszaka aktív állatot!", en: "Name 3 nocturnal animals!"}}
-- {id: five-0083, spice: 0, intimacy: 0, text: {hu: "Mondj 3 nyári olimpiai sportágat!", en: "Name 3 summer Olympic sports!"}}
-- {id: five-0084, spice: 0, intimacy: 0, text: {hu: "Mondj 3 tisztítóeszközt!", en: "Name 3 cleaning tools!"}}
-- {id: five-0085, spice: 0, intimacy: 0, text: {hu: "Mondj 3 épületrészt!", en: "Name 3 parts of a building!"}}
-- {id: five-0086, spice: 0, intimacy: 0, text: {hu: "Mondj 3 piacon kapható árut!", en: "Name 3 things sold at a market!"}}
-- {id: five-0087, spice: 0, intimacy: 0, text: {hu: "Mondj 3 képeslapra illő jókívánságot!", en: "Name 3 good wishes for a postcard!"}}
-- {id: five-0088, spice: 0, intimacy: 0, text: {hu: "Mondj 3 kerékpáros védőfelszerelést!", en: "Name 3 pieces of cycling protection!"}}
-- {id: five-0089, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hűtőben tárolt ételt!", en: "Name 3 foods kept in the fridge!"}}
-- {id: five-0090, spice: 0, intimacy: 0, text: {hu: "Mondj 3 fehér dolgot!", en: "Name 3 white things!"}}
-- {id: five-0091, spice: 0, intimacy: 0, text: {hu: "Mondj 3 szószt!", en: "Name 3 sauces!"}}
-- {id: five-0092, spice: 0, intimacy: 0, text: {hu: "Mondj 3 állatkerti lakót!", en: "Name 3 zoo residents!"}}
-- {id: five-0093, spice: 0, intimacy: 0, text: {hu: "Mondj 3 vízparti játékot!", en: "Name 3 games to play by the water!"}}
-- {id: five-0094, spice: 0, intimacy: 0, text: {hu: "Mondj 3 barkácseszközt!", en: "Name 3 DIY tools!"}}
-- {id: five-0095, spice: 0, intimacy: 0, text: {hu: "Mondj 3 közösségi épületet!", en: "Name 3 public buildings!"}}
-- {id: five-0096, spice: 0, intimacy: 0, text: {hu: "Mondj 3 veteményesben termő növényt!", en: "Name 3 plants that grow in a vegetable patch!"}}
-- {id: five-0097, spice: 0, intimacy: 0, text: {hu: "Mondj 3 vendéglátáshoz szükséges edényt!", en: "Name 3 dishes needed for hosting!"}}
-- {id: five-0098, spice: 0, intimacy: 0, text: {hu: "Mondj 3 híres hidat!", en: "Name 3 famous bridges!"}}
-- {id: five-0099, spice: 0, intimacy: 0, text: {hu: "Mondj 3 ropogós ennivalót!", en: "Name 3 crunchy snacks!"}}
-- {id: five-0100, spice: 0, intimacy: 0, text: {hu: "Mondj 3 híres folyót!", en: "Name 3 famous rivers!"}}
-- {id: five-0101, spice: 0, intimacy: 0, text: {hu: "Mondj 3 gabonafélét!", en: "Name 3 cereal grains!"}}
-- {id: five-0102, spice: 0, intimacy: 0, text: {hu: "Mondj 3 négylábú állatot!", en: "Name 3 four-legged animals!"}}
-- {id: five-0103, spice: 0, intimacy: 0, text: {hu: "Mondj 3 sportpályán hallható hangot!", en: "Name 3 sounds you hear on a sports pitch!"}}
-- {id: five-0104, spice: 0, intimacy: 0, text: {hu: "Mondj 3 világító eszközt!", en: "Name 3 light sources!"}}
-- {id: five-0105, spice: 0, intimacy: 0, text: {hu: "Mondj 3 színházi kelléket!", en: "Name 3 theatre props!"}}
-- {id: five-0106, spice: 0, intimacy: 0, text: {hu: "Mondj 3 foglalkozást!", en: "Name 3 professions!"}}
-- {id: five-0107, spice: 0, intimacy: 0, text: {hu: "Mondj 3 piros dolgot!", en: "Name 3 red things!"}}
-- {id: five-0108, spice: 0, intimacy: 0, text: {hu: "Mondj 3 utazási szállásfajtát!", en: "Name 3 types of holiday accommodation!"}}
-- {id: five-0109, spice: 0, intimacy: 0, text: {hu: "Mondj 3 kerek ételt!", en: "Name 3 round foods!"}}
-- {id: five-0110, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hétköznapi örömöt!", en: "Name 3 everyday pleasures!"}}
-- {id: five-0111, spice: 0, intimacy: 0, text: {hu: "Mondj 3 péksüteményt!", en: "Name 3 pastries!"}}
-- {id: five-0112, spice: 0, intimacy: 0, text: {hu: "Mondj 3 csíkos állatot!", en: "Name 3 striped animals!"}}
-- {id: five-0113, spice: 0, intimacy: 0, text: {hu: "Mondj 3 medencében használható eszközt!", en: "Name 3 things you use in a pool!"}}
-- {id: five-0114, spice: 0, intimacy: 0, text: {hu: "Mondj 3 irodaszert!", en: "Name 3 stationery items!"}}
-- {id: five-0115, spice: 0, intimacy: 0, text: {hu: "Mondj 3 mozihoz illő harapnivalót!", en: "Name 3 snacks that go with a film!"}}
-- {id: five-0116, spice: 0, intimacy: 0, text: {hu: "Mondj 3 erdei növényt!", en: "Name 3 forest plants!"}}
-- {id: five-0117, spice: 0, intimacy: 0, text: {hu: "Mondj 3 zenei műfajt!", en: "Name 3 music genres!"}}
-- {id: five-0118, spice: 0, intimacy: 0, text: {hu: "Mondj 3 közúti táblát!", en: "Name 3 road signs!"}}
-- {id: five-0119, spice: 0, intimacy: 0, text: {hu: "Mondj 3 savanyú ízű ételt!", en: "Name 3 sour foods!"}}
-- {id: five-0120, spice: 0, intimacy: 0, text: {hu: "Mondj 3 mesterséget!", en: "Name 3 crafts!"}}
-- {id: five-0121, spice: 0, intimacy: 0, text: {hu: "Mondj 3 köretet!", en: "Name 3 side dishes!"}}
-- {id: five-0122, spice: 0, intimacy: 0, text: {hu: "Mondj 3 repülni képes állatot!", en: "Name 3 animals that can fly!"}}
-- {id: five-0123, spice: 0, intimacy: 0, text: {hu: "Mondj 3 ügyességi játékot!", en: "Name 3 skill games!"}}
-- {id: five-0124, spice: 0, intimacy: 0, text: {hu: "Mondj 3 kerekes dolgot!", en: "Name 3 things with wheels!"}}
-- {id: five-0125, spice: 0, intimacy: 0, text: {hu: "Mondj 3 magyar várost!", en: "Name 3 Hungarian cities!"}}
-- {id: five-0126, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hűsítő nyári dolgot!", en: "Name 3 refreshing summer things!"}}
-- {id: five-0127, spice: 0, intimacy: 0, text: {hu: "Mondj 3 szomszédnak adható segítséget!", en: "Name 3 ways to help a neighbour!"}}
-- {id: five-0128, spice: 0, intimacy: 0, text: {hu: "Mondj 3 utazás közbeni időtöltést!", en: "Name 3 ways to pass time while travelling!"}}
-- {id: five-0129, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hideg desszertet!", en: "Name 3 cold desserts!"}}
-- {id: five-0130, spice: 0, intimacy: 0, text: {hu: "Mondj 3 otthoni hangot!", en: "Name 3 sounds at home!"}}
-- {id: five-0131, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hüvelyest!", en: "Name 3 legumes!"}}
-- {id: five-0132, spice: 0, intimacy: 0, text: {hu: "Mondj 3 vízben élő madarat!", en: "Name 3 water birds!"}}
-- {id: five-0133, spice: 0, intimacy: 0, text: {hu: "Mondj 3 téli szabadtéri játékot!", en: "Name 3 outdoor winter games!"}}
-- {id: five-0134, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hálószobai bútort!", en: "Name 3 bedroom furniture items!"}}
-- {id: five-0135, spice: 0, intimacy: 0, text: {hu: "Mondj 3 mosolyt fakasztó dolgot!", en: "Name 3 things that make you smile!"}}
-- {id: five-0136, spice: 0, intimacy: 0, text: {hu: "Mondj 3 fűszernövényt!", en: "Name 3 culinary herbs!"}}
-- {id: five-0137, spice: 0, intimacy: 0, text: {hu: "Mondj 3 mesebeli lényt!", en: "Name 3 mythical creatures!"}}
-- {id: five-0138, spice: 0, intimacy: 0, text: {hu: "Mondj 3 gyerekkori játékot!", en: "Name 3 childhood toys!"}}
-- {id: five-0139, spice: 0, intimacy: 0, text: {hu: "Mondj 3 ébresztőhangot!", en: "Name 3 alarm sounds!"}}
-- {id: five-0140, spice: 0, intimacy: 0, text: {hu: "Mondj 3 pihentető tevékenységet!", en: "Name 3 relaxing activities!"}}
-- {id: five-0141, spice: 0, intimacy: 0, text: {hu: "Mondj 3 gyümölcslevet!", en: "Name 3 fruit juices!"}}
-- {id: five-0142, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hosszú nyakú állatot!", en: "Name 3 long-necked animals!"}}
-- {id: five-0143, spice: 0, intimacy: 0, text: {hu: "Mondj 3 kirándulóhelyet!", en: "Name 3 places for a day trip!"}}
-- {id: five-0144, spice: 0, intimacy: 0, text: {hu: "Mondj 3 kézben hordható tárgyat!", en: "Name 3 things you can carry in your hand!"}}
-- {id: five-0145, spice: 0, intimacy: 0, text: {hu: "Mondj 3 mesebeli helyszínt!", en: "Name 3 fairy-tale settings!"}}
-- {id: five-0146, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hideg dolgot!", en: "Name 3 cold things!"}}
-- {id: five-0147, spice: 0, intimacy: 0, text: {hu: "Mondj 3 társaságban játszható kártyajátékot!", en: "Name 3 card games to play in company!"}}
-- {id: five-0148, spice: 0, intimacy: 0, text: {hu: "Mondj 3 elektromos készüléket!", en: "Name 3 electrical appliances!"}}
-- {id: five-0149, spice: 0, intimacy: 0, text: {hu: "Mondj 3 hideg italt!", en: "Name 3 cold drinks!"}}
-- {id: five-0150, spice: 0, intimacy: 0, text: {hu: "Mondj 3 idegen nyelvet!", en: "Name 3 foreign languages!"}}
-- {id: five-0151, spice: 1, intimacy: 1, text: {hu: "Mondj 3 félresikerült ajándékot!", en: "Name 3 gifts that went wrong!"}}
-- {id: five-0152, spice: 1, intimacy: 1, text: {hu: "Mondj 3 táncparketten elkövetett bakit!", en: "Name 3 blunders on the dance floor!"}}
-- {id: five-0153, spice: 1, intimacy: 1, text: {hu: "Mondj 3 furcsa ételpárosítást!", en: "Name 3 weird food pairings!"}}
-- {id: five-0154, spice: 1, intimacy: 1, text: {hu: "Mondj 3 frizurával kapcsolatos malőrt!", en: "Name 3 hair mishaps!"}}
-- {id: five-0155, spice: 1, intimacy: 1, text: {hu: "Mondj 3 rossz helyen megszólaló hangot!", en: "Name 3 sounds that go off in the wrong place!"}}
-- {id: five-0156, spice: 1, intimacy: 1, text: {hu: "Mondj 3 utazási bakit!", en: "Name 3 travel blunders!"}}
-- {id: five-0157, spice: 1, intimacy: 1, text: {hu: "Mondj 3 túlzásba vitt bókot!", en: "Name 3 over-the-top compliments!"}}
-- {id: five-0158, spice: 1, intimacy: 1, text: {hu: "Mondj 3 bosszantó ébresztési módot!", en: "Name 3 annoying ways to wake someone!"}}
-- {id: five-0159, spice: 1, intimacy: 1, text: {hu: "Mondj 3 közös főzésnél kialakuló vitát!", en: "Name 3 arguments that start when cooking together!"}}
-- {id: five-0160, spice: 1, intimacy: 1, text: {hu: "Mondj 3 elhibázott bemutatkozást!", en: "Name 3 botched introductions!"}}
-- {id: five-0161, spice: 1, intimacy: 1, text: {hu: "Mondj 3 furcsa házirendet!", en: "Name 3 odd house rules!"}}
-- {id: five-0162, spice: 1, intimacy: 1, text: {hu: "Mondj 3 rosszul időzített nevetést!", en: "Name 3 badly timed laughs!"}}
-- {id: five-0163, spice: 1, intimacy: 1, text: {hu: "Mondj 3 törékeny dolgot!", en: "Name 3 fragile things!"}}
-- {id: five-0164, spice: 1, intimacy: 1, text: {hu: "Mondj 3 túl hangos reggeli szokást!", en: "Name 3 noisy morning habits!"}}
-- {id: five-0165, spice: 1, intimacy: 1, text: {hu: "Mondj 3 kellemetlen ruhaválasztást!", en: "Name 3 uncomfortable outfit choices!"}}
-- {id: five-0166, spice: 1, intimacy: 1, text: {hu: "Mondj 3 csapatvezetői baklövést!", en: "Name 3 blunders a team leader can make!"}}
-- {id: five-0167, spice: 1, intimacy: 1, text: {hu: "Mondj 3 gyakran elfelejtett nevet!", en: "Name 3 names people often forget!"}}
-- {id: five-0168, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dolgot, amit sosem találsz meg időben!", en: "Name 3 things you can never find in time!"}}
-- {id: five-0169, spice: 1, intimacy: 1, text: {hu: "Mondj 3 rossz szokást vezetés közben!", en: "Name 3 bad habits behind the wheel!"}}
-- {id: five-0170, spice: 1, intimacy: 1, text: {hu: "Mondj 3 kínos megszólítást!", en: "Name 3 awkward ways to address someone!"}}
-- {id: five-0171, spice: 1, intimacy: 1, text: {hu: "Mondj 3 szomszédokat zavaró zajt!", en: "Name 3 noises that disturb the neighbours!"}}
-- {id: five-0172, spice: 1, intimacy: 1, text: {hu: "Mondj 3 széteső partiételt!", en: "Name 3 party foods that fall apart!"}}
-- {id: five-0173, spice: 1, intimacy: 1, text: {hu: "Mondj 3 rosszul sikerült csoportképet!", en: "Name 3 group photos gone wrong!"}}
-- {id: five-0174, spice: 1, intimacy: 1, text: {hu: "Mondj 3 túl lelkes szurkolói szokást!", en: "Name 3 over-enthusiastic fan habits!"}}
-- {id: five-0175, spice: 1, intimacy: 1, text: {hu: "Mondj 3 félresikerült sminkötletet!", en: "Name 3 makeup ideas gone wrong!"}}
-- {id: five-0176, spice: 1, intimacy: 1, text: {hu: "Mondj 3 meglepetést eláruló jelet!", en: "Name 3 signs that give away a surprise!"}}
-- {id: five-0177, spice: 1, intimacy: 1, text: {hu: "Mondj 3 flörtölésre alkalmatlan helyet!", en: "Name 3 bad places to flirt!"}}
-- {id: five-0178, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dolgot, amin meg lehet botlani!", en: "Name 3 things you can trip over!"}}
-- {id: five-0179, spice: 1, intimacy: 1, text: {hu: "Mondj 3 módot a csalásra társasjátékban!", en: "Name 3 ways to cheat at a board game!"}}
-- {id: five-0180, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dolgot, amit félreért az automatikus javítás!", en: "Name 3 things autocorrect gets wrong!"}}
-- {id: five-0181, spice: 1, intimacy: 1, text: {hu: "Mondj 3 furcsán viselkedő háziállatot!", en: "Name 3 pets that behave strangely!"}}
-- {id: five-0182, spice: 1, intimacy: 1, text: {hu: "Mondj 3 okot, amiért vita lesz társasozásnál!", en: "Name 3 reasons board game night ends in a row!"}}
-- {id: five-0183, spice: 1, intimacy: 1, text: {hu: "Mondj 3 iskolai feleléskor előforduló bakit!", en: "Name 3 blunders when answering in class!"}}
-- {id: five-0184, spice: 1, intimacy: 1, text: {hu: "Mondj 3 étteremben félreértett rendelést!", en: "Name 3 misunderstood restaurant orders!"}}
-- {id: five-0185, spice: 1, intimacy: 1, text: {hu: "Mondj 3 öltözködés közben elkövethető hibát!", en: "Name 3 mistakes you can make while getting dressed!"}}
-- {id: five-0186, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dolgot, amitől könnyezni lehet!", en: "Name 3 things that can make you cry!"}}
-- {id: five-0187, spice: 1, intimacy: 1, text: {hu: "Mondj 3 udvarlás közben elsüthető közhelyet!", en: "Name 3 clichés you might use when courting!"}}
-- {id: five-0188, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dolgot, amit otthon felejtesz utazáskor!", en: "Name 3 things you forget to pack!"}}
-- {id: five-0189, spice: 1, intimacy: 1, text: {hu: "Mondj 3 vendégségben túl sokáig tartó búcsút!", en: "Name 3 goodbyes at a dinner party that drag on too long!"}}
-- {id: five-0190, spice: 1, intimacy: 1, text: {hu: "Mondj 3 ártalmatlan kifogást takarítás ellen!", en: "Name 3 harmless excuses for skipping the cleaning!"}}
-- {id: five-0191, spice: 1, intimacy: 1, text: {hu: "Mondj 3 félbehagyott házimunkát!", en: "Name 3 half-finished chores!"}}
-- {id: five-0192, spice: 1, intimacy: 1, text: {hu: "Mondj 3 munkahelyi közös programon előforduló bakit!", en: "Name 3 blunders at a work outing!"}}
-- {id: five-0193, spice: 1, intimacy: 1, text: {hu: "Mondj 3 elolvadt édességet!", en: "Name 3 melted sweets!"}}
-- {id: five-0194, spice: 1, intimacy: 1, text: {hu: "Mondj 3 ciki ruhadivatot!", en: "Name 3 embarrassing fashion trends!"}}
-- {id: five-0195, spice: 1, intimacy: 1, text: {hu: "Mondj 3 születésnapi tortával történhető malőrt!", en: "Name 3 mishaps with a birthday cake!"}}
-- {id: five-0196, spice: 1, intimacy: 1, text: {hu: "Mondj 3 félresikerült csapatnevet!", en: "Name 3 team names that went wrong!"}}
-- {id: five-0197, spice: 1, intimacy: 1, text: {hu: "Mondj 3 rossz csevegésindítót!", en: "Name 3 bad conversation starters!"}}
-- {id: five-0198, spice: 1, intimacy: 1, text: {hu: "Mondj 3 eltévedési okot!", en: "Name 3 reasons for getting lost!"}}
-- {id: five-0199, spice: 1, intimacy: 1, text: {hu: "Mondj 3 szomszédtól kapott furcsa ajándékot!", en: "Name 3 odd gifts from a neighbour!"}}
-- {id: five-0200, spice: 1, intimacy: 1, text: {hu: "Mondj 3 túl hosszúra nyúlt történetet!", en: "Name 3 stories that went on too long!"}}
-- {id: five-0201, spice: 1, intimacy: 1, text: {hu: "Mondj 3 túl harsány kiegészítőt!", en: "Name 3 over-the-top accessories!"}}
-- {id: five-0202, spice: 1, intimacy: 1, text: {hu: "Mondj 3 konyhában összecserélhető fűszert!", en: "Name 3 spices you can mix up in the kitchen!"}}
-- {id: five-0203, spice: 1, intimacy: 1, text: {hu: "Mondj 3 hangulatrontó mondatot!", en: "Name 3 mood-killing sentences!"}}
-- {id: five-0204, spice: 1, intimacy: 1, text: {hu: "Mondj 3 túlcsomagolt dolgot!", en: "Name 3 things people overpack!"}}
-- {id: five-0205, spice: 1, intimacy: 1, text: {hu: "Mondj 3 zavarba ejtő randevús csendet!", en: "Name 3 awkward silences on a date!"}}
-- {id: five-0206, spice: 1, intimacy: 1, text: {hu: "Mondj 3 hangot, amitől feláll a szőr a hátadon!", en: "Name 3 sounds that make your skin crawl!"}}
-- {id: five-0207, spice: 1, intimacy: 1, text: {hu: "Mondj 3 rosszul időzített telefonhívást!", en: "Name 3 badly timed phone calls!"}}
-- {id: five-0208, spice: 1, intimacy: 1, text: {hu: "Mondj 3 idegesítő csengőhangot!", en: "Name 3 annoying ringtones!"}}
-- {id: five-0209, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dalt, amit mindenki hamisan énekel!", en: "Name 3 songs everyone sings off-key!"}}
-- {id: five-0210, spice: 1, intimacy: 1, text: {hu: "Mondj 3 túlbonyolított reggeli készülődést!", en: "Name 3 overcomplicated morning routines!"}}
-- {id: five-0211, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dolgot, amit kanapén ülve csinálsz!", en: "Name 3 things you do on the sofa!"}}
-- {id: five-0212, spice: 1, intimacy: 1, text: {hu: "Mondj 3 reakciót egy rossz viccre!", en: "Name 3 reactions to a bad joke!"}}
-- {id: five-0213, spice: 1, intimacy: 1, text: {hu: "Mondj 3 elveszett holmit!", en: "Name 3 lost belongings!"}}
-- {id: five-0214, spice: 1, intimacy: 1, text: {hu: "Mondj 3 túlzottan lelkes köszöntést!", en: "Name 3 overly enthusiastic greetings!"}}
-- {id: five-0215, spice: 1, intimacy: 1, text: {hu: "Mondj 3 furcsa becenevet!", en: "Name 3 odd nicknames!"}}
-- {id: five-0216, spice: 1, intimacy: 1, text: {hu: "Mondj 3 jelmezt, ami hamar kényelmetlen!", en: "Name 3 costumes that soon get uncomfortable!"}}
-- {id: five-0217, spice: 1, intimacy: 1, text: {hu: "Mondj 3 mondatot, amit telefonálás végén mondasz!", en: "Name 3 things you say to end a phone call!"}}
-- {id: five-0218, spice: 1, intimacy: 1, text: {hu: "Mondj 3 fodrásznál elhangzó mondatot!", en: "Name 3 things said at the hairdresser's!"}}
-- {id: five-0219, spice: 1, intimacy: 1, text: {hu: "Mondj 3 helyzetet, amikor kínos a taps!", en: "Name 3 situations where applause is awkward!"}}
-- {id: five-0220, spice: 1, intimacy: 1, text: {hu: "Mondj 3 otthon vendégek elől elpakolandó holmit!", en: "Name 3 things to put away before guests arrive!"}}
-- {id: five-0221, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dolgot, ami otthon marad a pikniken!", en: "Name 3 things forgotten for a picnic!"}}
-- {id: five-0222, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dolgot, amivel valakire ráijeszthetsz!", en: "Name 3 ways to make someone jump!"}}
-- {id: five-0223, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dolgot, amivel fel lehet vágni!", en: "Name 3 things people show off with!"}}
-- {id: five-0224, spice: 1, intimacy: 1, text: {hu: "Mondj 3 főzés közben összekoszolható ruhadarabot!", en: "Name 3 clothes that get stained while cooking!"}}
-- {id: five-0225, spice: 1, intimacy: 1, text: {hu: "Mondj 3 dolgot, amit sorban állva csinálsz!", en: "Name 3 things you do while queuing!"}}
-- {id: five-0226, spice: 1, intimacy: 1, text: {hu: "Mondj 3 kifogást a késésre!", en: "Name 3 excuses for being late!"}}
-- {id: five-0227, spice: 2, intimacy: 1, text: {hu: "Mondj 3 másnaposan nehéz munkahelyi feladatot!", en: "Name 3 tasks that are hard at work with a hangover!"}}
-- {id: five-0228, spice: 2, intimacy: 1, text: {hu: "Mondj 3 barátságot próbára tevő vitát!", en: "Name 3 arguments that test a friendship!"}}
-- {id: five-0229, spice: 2, intimacy: 1, text: {hu: "Mondj 3 váratlan háztartási kiadást!", en: "Name 3 unexpected household expenses!"}}
-- {id: five-0230, spice: 2, intimacy: 1, text: {hu: "Mondj 3 volt partnerrel kapcsolatos dilemmát!", en: "Name 3 dilemmas involving an ex!"}}
-- {id: five-0231, spice: 2, intimacy: 1, text: {hu: "Mondj 3 lakótárssal megosztandó költséget!", en: "Name 3 costs to share with a flatmate!"}}
-- {id: five-0232, spice: 2, intimacy: 1, text: {hu: "Mondj 3 vendégség lemondására kitalált kifogást!", en: "Name 3 invented excuses for cancelling a dinner!"}}
-- {id: five-0233, spice: 2, intimacy: 1, text: {hu: "Mondj 3 munkahelyi igazságtalanságot!", en: "Name 3 injustices at work!"}}
-- {id: five-0234, spice: 2, intimacy: 1, text: {hu: "Mondj 3 közösségi oldalon megbánt bejegyzést!", en: "Name 3 social media posts you might regret!"}}
-- {id: five-0235, spice: 2, intimacy: 1, text: {hu: "Mondj 3 halogatott egészségügyi vizsgálatot!", en: "Name 3 health check-ups people put off!"}}
-- {id: five-0236, spice: 2, intimacy: 1, text: {hu: "Mondj 3 családi nézeteltérést!", en: "Name 3 family disagreements!"}}
-- {id: five-0237, spice: 2, intimacy: 1, text: {hu: "Mondj 3 dolgot, amire elmegy a fizetés!", en: "Name 3 things your salary disappears on!"}}
-- {id: five-0238, spice: 2, intimacy: 1, text: {hu: "Mondj 3 rosszul sikerült felnőtt randit!", en: "Name 3 grown-up dates that went badly!"}}
-- {id: five-0239, spice: 2, intimacy: 1, text: {hu: "Mondj 3 utazást megnehezítő iratproblémát!", en: "Name 3 document problems that complicate travel!"}}
-- {id: five-0240, spice: 2, intimacy: 1, text: {hu: "Mondj 3 baráttól eltitkolt sérelmet!", en: "Name 3 grievances kept from a friend!"}}
-- {id: five-0241, spice: 2, intimacy: 1, text: {hu: "Mondj 3 lakótársak közti takarítási konfliktust!", en: "Name 3 cleaning conflicts between flatmates!"}}
-- {id: five-0242, spice: 2, intimacy: 1, text: {hu: "Mondj 3 hétfő reggeli panaszt!", en: "Name 3 Monday morning complaints!"}}
-- {id: five-0243, spice: 2, intimacy: 1, text: {hu: "Mondj 3 munkahelyi felmondási okot!", en: "Name 3 reasons to quit a job!"}}
-- {id: five-0244, spice: 2, intimacy: 1, text: {hu: "Mondj 3 meggondolatlan éjszakai vásárlást!", en: "Name 3 reckless late-night purchases!"}}
-- {id: five-0245, spice: 2, intimacy: 1, text: {hu: "Mondj 3 randevún kerülendő témát!", en: "Name 3 topics to avoid on a date!"}}
-- {id: five-0246, spice: 2, intimacy: 1, text: {hu: "Mondj 3 családi összejövetelen fellángoló vitát!", en: "Name 3 arguments that flare up at a family gathering!"}}
-- {id: five-0247, spice: 2, intimacy: 1, text: {hu: "Mondj 3 titokban fenntartott rossz szokást!", en: "Name 3 bad habits kept secret!"}}
-- {id: five-0248, spice: 2, intimacy: 1, text: {hu: "Mondj 3 hibát egy állásinterjún!", en: "Name 3 mistakes at a job interview!"}}
-- {id: five-0249, spice: 2, intimacy: 1, text: {hu: "Mondj 3 rossz szokást, amit megváltoztatnál!", en: "Name 3 bad habits you would change!"}}
-- {id: five-0250, spice: 2, intimacy: 1, text: {hu: "Mondj 3 hozzáállást, ami egy csapatban idegesít!", en: "Name 3 attitudes that annoy you in a team!"}}
-- {id: five-0251, spice: 2, intimacy: 1, text: {hu: "Mondj 3 nyaralást megkeserítő szervezési hibát!", en: "Name 3 holiday-ruining planning mistakes!"}}
-- {id: five-0252, spice: 2, intimacy: 1, text: {hu: "Mondj 3 módot, ahogy valaki féltékennyé teszi az exét!", en: "Name 3 ways people make an ex jealous!"}}
-- {id: five-0253, spice: 2, intimacy: 1, text: {hu: "Mondj 3 túlhajszoltságra utaló jelet!", en: "Name 3 signs of overwork!"}}
-- {id: five-0254, spice: 2, intimacy: 1, text: {hu: "Mondj 3 dolgot, amit a szüleid elől rejtenél el!", en: "Name 3 things you would hide from your parents!"}}
-- {id: five-0255, spice: 2, intimacy: 1, text: {hu: "Mondj 3 dolgot, ami miatt nem tudsz aludni!", en: "Name 3 things that keep you awake!"}}
-- {id: five-0256, spice: 2, intimacy: 1, text: {hu: "Mondj 3 felnőttkori pályaváltási okot!", en: "Name 3 reasons to change careers as an adult!"}}
-- {id: five-0257, spice: 2, intimacy: 1, text: {hu: "Mondj 3 fizetés előtti takarékossági ötletet!", en: "Name 3 money-saving ideas before payday!"}}
-- {id: five-0258, spice: 2, intimacy: 1, text: {hu: "Mondj 3 dolgot, amit volt partnertől kínos visszakérni!", en: "Name 3 things that are awkward to ask an ex to return!"}}
-- {id: five-0259, spice: 2, intimacy: 1, text: {hu: "Mondj 3 kínos étrendi kérést vendégségben!", en: "Name 3 awkward dietary requests at a dinner party!"}}
-- {id: five-0260, spice: 2, intimacy: 1, text: {hu: "Mondj 3 témát, amiről a család hallgat!", en: "Name 3 topics your family avoids!"}}
-- {id: five-0261, spice: 2, intimacy: 1, text: {hu: "Mondj 3 lakáskeresést nehezítő feltételt!", en: "Name 3 conditions that make flat-hunting harder!"}}
-- {id: five-0262, spice: 2, intimacy: 1, text: {hu: "Mondj 3 vasárnap esti gondot!", en: "Name 3 Sunday evening worries!"}}
-- {id: five-0263, spice: 2, intimacy: 1, text: {hu: "Mondj 3 utazási társak közti nézeteltérést!", en: "Name 3 disagreements between travel companions!"}}
-- {id: five-0264, spice: 2, intimacy: 1, text: {hu: "Mondj 3 kifogást, amiért nem hívtál vissza valakit!", en: "Name 3 excuses for not calling someone back!"}}
-- {id: five-0265, spice: 2, intimacy: 1, text: {hu: "Mondj 3 online ismerkedésnél intő jelet!", en: "Name 3 warning signs when dating online!"}}
-- {id: five-0266, spice: 2, intimacy: 1, text: {hu: "Mondj 3 baráti találkozón kerülgetett témát!", en: "Name 3 topics friends tiptoe around!"}}
-- {id: five-0267, spice: 2, intimacy: 1, text: {hu: "Mondj 3 okot, amiért nehéz fizetésemelést kérni!", en: "Name 3 reasons it is hard to ask for a raise!"}}
-- {id: five-0268, spice: 2, intimacy: 1, text: {hu: "Mondj 3 dolgot, amitől rettegsz a fogorvosnál!", en: "Name 3 things you dread at the dentist!"}}
-- {id: five-0269, spice: 2, intimacy: 1, text: {hu: "Mondj 3 mondatot, amit szüleidtől utálsz hallani!", en: "Name 3 sentences you hate hearing from your parents!"}}
-- {id: five-0270, spice: 2, intimacy: 1, text: {hu: "Mondj 3 testi tünetet, amit stressz okozhat!", en: "Name 3 physical symptoms stress can cause!"}}
-- {id: five-0271, spice: 2, intimacy: 1, text: {hu: "Mondj 3 vendég előtt kínos lakáshibát!", en: "Name 3 embarrassing flaws in your home when guests visit!"}}
-- {id: five-0272, spice: 2, intimacy: 1, text: {hu: "Mondj 3 munkahelyi konfliktust kiváltó megjegyzést!", en: "Name 3 remarks that start a conflict at work!"}}
-- {id: five-0273, spice: 2, intimacy: 1, text: {hu: "Mondj 3 párkapcsolati féltékenységet kiváltó helyzetet!", en: "Name 3 situations that cause jealousy in a relationship!"}}
-- {id: five-0274, spice: 2, intimacy: 1, text: {hu: "Mondj 3 álmatlan éjszakát okozó felnőttgondot!", en: "Name 3 grown-up worries that cost you sleep!"}}
-- {id: five-0275, spice: 2, intimacy: 1, text: {hu: "Mondj 3 érzést, ami szakítás után jelentkezhet!", en: "Name 3 feelings that follow a breakup!"}}
-- {id: five-0276, spice: 2, intimacy: 1, text: {hu: "Mondj 3 üzenetet, amit hajnalban nem küldenél el!", en: "Name 3 messages you should not send at dawn!"}}
-- {id: five-0277, spice: 2, intimacy: 1, text: {hu: "Mondj 3 dolgot, amit sokáig halogatsz!", en: "Name 3 things you keep putting off!"}}
-- {id: five-0278, spice: 2, intimacy: 1, text: {hu: "Mondj 3 barátnak nehezen bevallható irigységet!", en: "Name 3 envies that are hard to admit to a friend!"}}
-- {id: five-0279, spice: 3, intimacy: 1, text: {hu: "Mondj 3 esküvőn elszólással leleplezhető titkot!", en: "Name 3 secrets a slip of the tongue could reveal at a wedding!"}}
-- {id: five-0280, spice: 3, intimacy: 1, text: {hu: "Mondj 3 szenvedélyes csóknál félbeszakító helyzetet!", en: "Name 3 situations that interrupt a passionate kiss!"}}
-- {id: five-0281, spice: 3, intimacy: 1, text: {hu: "Mondj 3 dolgot, amit sosem vallanál be a főnöködnek!", en: "Name 3 things you would never admit to your boss!"}}
-- {id: five-0282, spice: 3, intimacy: 1, text: {hu: "Mondj 3 okot, amiért valaki nem alszik otthon!", en: "Name 3 reasons someone does not sleep at home!"}}
-- {id: five-0283, spice: 3, intimacy: 1, text: {hu: "Mondj 3 céges bulin megbánható beszédtémát!", en: "Name 3 topics you might regret raising at a work party!"}}
-- {id: five-0284, spice: 3, intimacy: 1, text: {hu: "Mondj 3 vendégségben előkerülő intim tárgyat!", en: "Name 3 intimate items that turn up while visiting!"}}
-- {id: five-0285, spice: 3, intimacy: 1, text: {hu: "Mondj 3 helyet, ahol tilosban csókolóznál!", en: "Name 3 places you should not be kissing!"}}
-- {id: five-0286, spice: 3, intimacy: 1, text: {hu: "Mondj 3 családi ünnepen lelepleződő vad kalandot!", en: "Name 3 wild adventures exposed at a family celebration!"}}
-- {id: five-0287, spice: 3, intimacy: 1, text: {hu: "Mondj 3 zavarba ejtő találkozást egy éjszaka után!", en: "Name 3 awkward encounters after a night together!"}}
-- {id: five-0288, spice: 3, intimacy: 1, text: {hu: "Mondj 3 dolgot, amit egy exnek sosem mondanál ki!", en: "Name 3 things you would never say to an ex out loud!"}}
-- {id: five-0289, spice: 3, intimacy: 1, text: {hu: "Mondj 3 kifogást, amikor rajtakapnak a naplóolvasáson!", en: "Name 3 excuses for being caught reading a diary!"}}
-- {id: five-0290, spice: 3, intimacy: 1, text: {hu: "Mondj 3 mondatot, ami megöli a romantikát!", en: "Name 3 lines that kill the romance!"}}
-- {id: five-0291, spice: 3, intimacy: 1, text: {hu: "Mondj 3 rossz címzettnek küldött intim üzenetet!", en: "Name 3 intimate messages sent to the wrong person!"}}
-- {id: five-0292, spice: 3, intimacy: 1, text: {hu: "Mondj 3 titkot, amit a legjobb barátod tud rólad!", en: "Name 3 secrets your best friend knows about you!"}}
-- {id: five-0293, spice: 3, intimacy: 1, text: {hu: "Mondj 3 ágyban kimondott rossz nevet!", en: "Name 3 wrong names said in bed!"}}
-- {id: five-0294, spice: 3, intimacy: 1, text: {hu: "Mondj 3 dolgot, amit randi előtt titokban csinálsz!", en: "Name 3 things you secretly do before a date!"}}
-- {id: five-0295, spice: 3, intimacy: 1, text: {hu: "Mondj 3 intim becenevet, ami kiderült az irodában!", en: "Name 3 pet names that got out at the office!"}}
-- {id: five-0296, spice: 3, intimacy: 1, text: {hu: "Mondj 3 szülők előtt előkerülő merész vallomást!", en: "Name 3 bold confessions that come up in front of your parents!"}}
-- {id: five-0297, spice: 3, intimacy: 1, text: {hu: "Mondj 3 csábító mozdulatot!", en: "Name 3 seductive moves!"}}
-- {id: five-0298, spice: 3, intimacy: 1, text: {hu: "Mondj 3 dolgot, ami felnőttjátéknak is elmegy!", en: "Name 3 things that could pass as adult toys!"}}
-- {id: five-0299, spice: 3, intimacy: 1, text: {hu: "Mondj 3 szomszéd által kibontott intim csomagot!", en: "Name 3 intimate parcels opened by a neighbour!"}}
-- {id: five-0300, spice: 3, intimacy: 1, text: {hu: "Mondj 3 dolgot, ami a hálószobában hangulatrontó!", en: "Name 3 bedroom mood killers!"}}
+- {id: five-0001, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 fagylaltízt!", en: "Name 3 ice cream flavours!"}}
+- {id: five-0002, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 erdei állatot!", en: "Name 3 forest animals!"}}
+- {id: five-0003, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 labdajátékot!", en: "Name 3 ball games!"}}
+- {id: five-0004, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 konyhai eszközt!", en: "Name 3 kitchen utensils!"}}
+- {id: five-0005, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 európai fővárost!", en: "Name 3 European capitals!"}}
+- {id: five-0006, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 tavaszi virágot!", en: "Name 3 spring flowers!"}}
+- {id: five-0007, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 társasjátékot!", en: "Name 3 board games!"}}
+- {id: five-0008, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 közlekedési eszközt!", en: "Name 3 means of transport!"}}
+- {id: five-0009, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 reggeli italt!", en: "Name 3 breakfast drinks!"}}
+- {id: five-0010, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 időjárási jelenséget!", en: "Name 3 weather phenomena!"}}
+- {id: five-0011, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 pizzafeltétet!", en: "Name 3 pizza toppings!"}}
+- {id: five-0012, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 házi kedvencet!", en: "Name 3 pets!"}}
+- {id: five-0013, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 vízi sportot!", en: "Name 3 water sports!"}}
+- {id: five-0014, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 iskolai tantárgyat!", en: "Name 3 school subjects!"}}
+- {id: five-0015, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, amit lakatlan szigetre vinnél!", en: "Name 3 things you would take to a desert island!"}}
+- {id: five-0016, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 őszi termést!", en: "Name 3 autumn harvest items!"}}
+- {id: five-0017, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, ami egy szülinapi bulihoz kell!", en: "Name 3 things a birthday party needs!"}}
+- {id: five-0018, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 úti célt!", en: "Name 3 travel destinations!"}}
+- {id: five-0019, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 kenyérre kenhető ételt!", en: "Name 3 spreads for bread!"}}
+- {id: five-0020, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 ruhadarabot!", en: "Name 3 items of clothing!"}}
+- {id: five-0021, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 levesfajtát!", en: "Name 3 kinds of soup!"}}
+- {id: five-0022, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 madarat!", en: "Name 3 birds!"}}
+- {id: five-0023, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 téli sportot!", en: "Name 3 winter sports!"}}
+- {id: five-0024, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 íróasztalon található tárgyat!", en: "Name 3 things on a desk!"}}
+- {id: five-0025, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 tengerparti tevékenységet!", en: "Name 3 things to do at the seaside!"}}
+- {id: five-0026, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 zöldséget!", en: "Name 3 vegetables!"}}
+- {id: five-0027, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 ünnepi díszt!", en: "Name 3 festive decorations!"}}
+- {id: five-0028, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 autóalkatrészt!", en: "Name 3 car parts!"}}
+- {id: five-0029, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 délutáni elfoglaltságot!", en: "Name 3 afternoon activities!"}}
+- {id: five-0030, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 színt!", en: "Name 3 colours!"}}
+- {id: five-0031, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 gyümölcsöt!", en: "Name 3 fruits!"}}
+- {id: five-0032, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 tengeri élőlényt!", en: "Name 3 sea creatures!"}}
+- {id: five-0033, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 csapatsportot!", en: "Name 3 team sports!"}}
+- {id: five-0034, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 rajzeszközt!", en: "Name 3 drawing tools!"}}
+- {id: five-0035, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, amit a hegyekben látsz!", en: "Name 3 things you see in the mountains!"}}
+- {id: five-0036, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 fűszert!", en: "Name 3 spices!"}}
+- {id: five-0037, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 dolgot, amit nehéz becsomagolni!", en: "Name 3 things that are hard to gift-wrap!"}}
+- {id: five-0038, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 ékszert!", en: "Name 3 pieces of jewellery!"}}
+- {id: five-0039, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 esti szokást!", en: "Name 3 evening habits!"}}
+- {id: five-0040, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 geometriai formát!", en: "Name 3 geometric shapes!"}}
+- {id: five-0041, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 süteményt!", en: "Name 3 cakes!"}}
+- {id: five-0042, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 rovart!", en: "Name 3 insects!"}}
+- {id: five-0043, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 sportfelszerelést!", en: "Name 3 pieces of sports equipment!"}}
+- {id: five-0044, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 hangszert!", en: "Name 3 musical instruments!"}}
+- {id: five-0045, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 könyvtári szabályt!", en: "Name 3 library rules!"}}
+- {id: five-0046, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 kerti munkát!", en: "Name 3 garden jobs!"}}
+- {id: five-0047, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 játszótéri eszközt!", en: "Name 3 pieces of playground equipment!"}}
+- {id: five-0048, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 vonaton látható dolgot!", en: "Name 3 things you see on a train!"}}
+- {id: five-0049, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 szendvicsbe illő alapanyagot!", en: "Name 3 sandwich ingredients!"}}
+- {id: five-0050, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 természetes anyagot!", en: "Name 3 natural materials!"}}
+- {id: five-0051, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 tésztafélét!", en: "Name 3 kinds of pasta!"}}
+- {id: five-0052, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 háztáji állatot!", en: "Name 3 farmyard animals!"}}
+- {id: five-0053, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 mozgásformát!", en: "Name 3 forms of exercise!"}}
+- {id: five-0054, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 fürdőszobai tárgyat!", en: "Name 3 things in a bathroom!"}}
+- {id: five-0055, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 csokimárkát!", en: "Name 3 chocolate brands!"}}
+- {id: five-0056, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 cserepes növényt!", en: "Name 3 potted plants!"}}
+- {id: five-0057, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, amibe bele lehet rúgni!", en: "Name 3 things you can kick!"}}
+- {id: five-0058, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 autómárkát!", en: "Name 3 car brands!"}}
+- {id: five-0059, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 édességet!", en: "Name 3 sweets!"}}
+- {id: five-0060, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 napszakot!", en: "Name 3 times of day!"}}
+- {id: five-0061, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 sajtfajtát!", en: "Name 3 kinds of cheese!"}}
+- {id: five-0062, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 sivatagi állatot!", en: "Name 3 desert animals!"}}
+- {id: five-0063, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 táncstílust!", en: "Name 3 dance styles!"}}
+- {id: five-0064, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, ami papírból van!", en: "Name 3 things made of paper!"}}
+- {id: five-0065, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 múzeumban látható tárgyat!", en: "Name 3 things you see in a museum!"}}
+- {id: five-0066, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 fafajtát!", en: "Name 3 kinds of tree!"}}
+- {id: five-0067, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 chipsízt!", en: "Name 3 crisp flavours!"}}
+- {id: five-0068, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 utazáshoz hasznos holmit!", en: "Name 3 useful things for travelling!"}}
+- {id: five-0069, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 reggeli teendőt!", en: "Name 3 morning chores!"}}
+- {id: five-0070, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 évszakot!", en: "Name 3 seasons!"}}
+- {id: five-0071, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 palacsintatölteléket!", en: "Name 3 pancake fillings!"}}
+- {id: five-0072, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 tóparton élő állatot!", en: "Name 3 animals that live by a lake!"}}
+- {id: five-0073, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 szabadtéri játékot!", en: "Name 3 outdoor games!"}}
+- {id: five-0074, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 varróeszközt!", en: "Name 3 sewing tools!"}}
+- {id: five-0075, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 mesehőst!", en: "Name 3 storybook heroes!"}}
+- {id: five-0076, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 illatos növényt!", en: "Name 3 fragrant plants!"}}
+- {id: five-0077, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, ami egy túrázó hátizsákjában van!", en: "Name 3 things in a hiker's backpack!"}}
+- {id: five-0078, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 hajón található dolgot!", en: "Name 3 things you find on a ship!"}}
+- {id: five-0079, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 meleg italt!", en: "Name 3 hot drinks!"}}
+- {id: five-0080, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 hétvégi programot!", en: "Name 3 weekend activities!"}}
+- {id: five-0081, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 salátaalapanyagot!", en: "Name 3 salad ingredients!"}}
+- {id: five-0082, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 éjszaka aktív állatot!", en: "Name 3 nocturnal animals!"}}
+- {id: five-0083, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 nyári olimpiai sportágat!", en: "Name 3 summer Olympic sports!"}}
+- {id: five-0084, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 tisztítóeszközt!", en: "Name 3 cleaning tools!"}}
+- {id: five-0085, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 épületrészt!", en: "Name 3 parts of a building!"}}
+- {id: five-0086, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 piacon kapható árut!", en: "Name 3 things sold at a market!"}}
+- {id: five-0087, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 köszönést!", en: "Name 3 ways to say hello!"}}
+- {id: five-0088, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, amit a fejedre vehetsz!", en: "Name 3 things you can wear on your head!"}}
+- {id: five-0089, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 hűtőben tárolt ételt!", en: "Name 3 foods kept in the fridge!"}}
+- {id: five-0090, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 fehér dolgot!", en: "Name 3 white things!"}}
+- {id: five-0091, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 szószt!", en: "Name 3 sauces!"}}
+- {id: five-0092, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 állatkerti lakót!", en: "Name 3 zoo residents!"}}
+- {id: five-0093, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, amit a strandra viszel!", en: "Name 3 things you take to the beach!"}}
+- {id: five-0094, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 barkácseszközt!", en: "Name 3 DIY tools!"}}
+- {id: five-0095, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 épületet, ami minden városban van!", en: "Name 3 buildings every town has!"}}
+- {id: five-0096, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 veteményesben termő növényt!", en: "Name 3 plants that grow in a vegetable patch!"}}
+- {id: five-0097, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, amiből inni lehet!", en: "Name 3 things you can drink from!"}}
+- {id: five-0098, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 híres hidat!", en: "Name 3 famous bridges!"}}
+- {id: five-0099, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 ropogós ennivalót!", en: "Name 3 crunchy snacks!"}}
+- {id: five-0100, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 híres folyót!", en: "Name 3 famous rivers!"}}
+- {id: five-0101, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 gabonafélét!", en: "Name 3 cereal grains!"}}
+- {id: five-0102, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 négylábú állatot!", en: "Name 3 four-legged animals!"}}
+- {id: five-0103, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, amit egy szurkoló kiabál!", en: "Name 3 things a fan shouts!"}}
+- {id: five-0104, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 világító eszközt!", en: "Name 3 light sources!"}}
+- {id: five-0105, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 dolgot, amit egy színházban látsz!", en: "Name 3 things you see in a theatre!"}}
+- {id: five-0106, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 foglalkozást!", en: "Name 3 professions!"}}
+- {id: five-0107, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 piros dolgot!", en: "Name 3 red things!"}}
+- {id: five-0108, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 helyet, ahol nyaraláskor aludhatsz!", en: "Name 3 places to sleep on holiday!"}}
+- {id: five-0109, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 kerek ételt!", en: "Name 3 round foods!"}}
+- {id: five-0110, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 hétköznapi örömöt!", en: "Name 3 everyday pleasures!"}}
+- {id: five-0111, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 péksüteményt!", en: "Name 3 pastries!"}}
+- {id: five-0112, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 csíkos állatot!", en: "Name 3 striped animals!"}}
+- {id: five-0113, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, ami nem süllyed el a vízben!", en: "Name 3 things that float!"}}
+- {id: five-0114, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 irodaszert!", en: "Name 3 stationery items!"}}
+- {id: five-0115, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 mozihoz illő harapnivalót!", en: "Name 3 snacks that go with a film!"}}
+- {id: five-0116, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 erdei növényt!", en: "Name 3 forest plants!"}}
+- {id: five-0117, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 zenei műfajt!", en: "Name 3 music genres!"}}
+- {id: five-0118, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 közúti táblát!", en: "Name 3 road signs!"}}
+- {id: five-0119, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 savanyú ízű ételt!", en: "Name 3 sour foods!"}}
+- {id: five-0120, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 egyenruhás foglalkozást!", en: "Name 3 jobs with a uniform!"}}
+- {id: five-0121, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 köretet!", en: "Name 3 side dishes!"}}
+- {id: five-0122, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 repülni képes állatot!", en: "Name 3 animals that can fly!"}}
+- {id: five-0123, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 videójátékot vagy mobiljátékot!", en: "Name 3 video games or mobile games!"}}
+- {id: five-0124, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 kerekes dolgot!", en: "Name 3 things with wheels!"}}
+- {id: five-0125, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 magyar várost!", en: "Name 3 Hungarian cities!"}}
+- {id: five-0126, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, ami lehűt a melegben!", en: "Name 3 things that cool you down in the heat!"}}
+- {id: five-0127, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, amit a szomszédtól kérsz kölcsön!", en: "Name 3 things you borrow from a neighbour!"}}
+- {id: five-0128, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 utazás közbeni időtöltést!", en: "Name 3 ways to pass time while travelling!"}}
+- {id: five-0129, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 hideg desszertet!", en: "Name 3 cold desserts!"}}
+- {id: five-0130, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 hangos dolgot!", en: "Name 3 loud things!"}}
+- {id: five-0131, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 hüvelyest!", en: "Name 3 legumes!"}}
+- {id: five-0132, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 vízben élő madarat!", en: "Name 3 water birds!"}}
+- {id: five-0133, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 téli szabadtéri játékot!", en: "Name 3 outdoor winter games!"}}
+- {id: five-0134, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 hálószobai bútort!", en: "Name 3 bedroom furniture items!"}}
+- {id: five-0135, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 mosolyt fakasztó dolgot!", en: "Name 3 things that make you smile!"}}
+- {id: five-0136, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 fűszernövényt!", en: "Name 3 culinary herbs!"}}
+- {id: five-0137, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 mesebeli lényt!", en: "Name 3 mythical creatures!"}}
+- {id: five-0138, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 gyerekkori játékot!", en: "Name 3 childhood toys!"}}
+- {id: five-0139, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 dolgot, ami sípol vagy csipog!", en: "Name 3 things that beep!"}}
+- {id: five-0140, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 pihentető tevékenységet!", en: "Name 3 relaxing activities!"}}
+- {id: five-0141, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 gyümölcslevet!", en: "Name 3 fruit juices!"}}
+- {id: five-0142, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 hosszú nyakú állatot!", en: "Name 3 long-necked animals!"}}
+- {id: five-0143, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 kirándulóhelyet!", en: "Name 3 places for a day trip!"}}
+- {id: five-0144, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 kézben hordható tárgyat!", en: "Name 3 things you can carry in your hand!"}}
+- {id: five-0145, spice: 0, intimacy: 0, level: 3, text: {hu: "Mondj 3 mesebeli helyszínt!", en: "Name 3 fairy-tale settings!"}}
+- {id: five-0146, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 hideg dolgot!", en: "Name 3 cold things!"}}
+- {id: five-0147, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 társaságban játszható kártyajátékot!", en: "Name 3 card games to play in company!"}}
+- {id: five-0148, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 elektromos készüléket!", en: "Name 3 electrical appliances!"}}
+- {id: five-0149, spice: 0, intimacy: 0, level: 1, text: {hu: "Mondj 3 hideg italt!", en: "Name 3 cold drinks!"}}
+- {id: five-0150, spice: 0, intimacy: 0, level: 2, text: {hu: "Mondj 3 idegen nyelvet!", en: "Name 3 foreign languages!"}}
+- {id: five-0151, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 rossz ajándékot!", en: "Name 3 bad presents!"}}
+- {id: five-0152, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 béna táncmozdulatot!", en: "Name 3 lame dance moves!"}}
+- {id: five-0153, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 furcsa ételpárosítást!", en: "Name 3 weird food pairings!"}}
+- {id: five-0154, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 borzalmas frizurát!", en: "Name 3 terrible hairstyles!"}}
+- {id: five-0155, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 helyet, ahol kínos, ha megcsörren a telefonod!", en: "Name 3 places where a ringing phone is embarrassing!"}}
+- {id: five-0156, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, ami elromolhat egy nyaraláson!", en: "Name 3 things that can go wrong on a holiday!"}}
+- {id: five-0157, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 nyálas bókot!", en: "Name 3 cheesy compliments!"}}
+- {id: five-0158, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 bosszantó ébresztési módot!", en: "Name 3 annoying ways to wake someone!"}}
+- {id: five-0159, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit oda lehet égetni!", en: "Name 3 things you can burn in the kitchen!"}}
+- {id: five-0160, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, amit bemutatkozáskor mondanak!", en: "Name 3 things people say when they introduce themselves!"}}
+- {id: five-0161, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 szabályt, amit egy nagymama hozna!", en: "Name 3 rules a grandma would make!"}}
+- {id: five-0162, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 helyet, ahol nem illik nevetni!", en: "Name 3 places where you should not laugh!"}}
+- {id: five-0163, spice: 1, intimacy: 1, level: 1, text: {hu: "Mondj 3 törékeny dolgot!", en: "Name 3 fragile things!"}}
+- {id: five-0164, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amitől reggel felébredsz!", en: "Name 3 things that wake you up in the morning!"}}
+- {id: five-0165, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 kényelmetlen ruhadarabot!", en: "Name 3 uncomfortable items of clothing!"}}
+- {id: five-0166, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 idegesítő főnöki szokást!", en: "Name 3 annoying boss habits!"}}
+- {id: five-0167, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 régimódi keresztnevet!", en: "Name 3 old-fashioned first names!"}}
+- {id: five-0168, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit folyton keresel!", en: "Name 3 things you are always looking for!"}}
+- {id: five-0169, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 rossz szokást vezetés közben!", en: "Name 3 bad habits behind the wheel!"}}
+- {id: five-0170, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 cuki megszólítást!", en: "Name 3 cute things to call someone!"}}
+- {id: five-0171, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 szomszédokat zavaró zajt!", en: "Name 3 noises that disturb the neighbours!"}}
+- {id: five-0172, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 ételt, amivel biztosan leeszed magad!", en: "Name 3 foods you always spill on yourself!"}}
+- {id: five-0173, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 pózt, amit fotózáskor vágnak!", en: "Name 3 poses people strike in photos!"}}
+- {id: five-0174, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, amit egy őrült rajongó csinál!", en: "Name 3 things a crazy fan does!"}}
+- {id: five-0175, spice: 1, intimacy: 1, level: 1, text: {hu: "Mondj 3 dolgot, ami egy sminktáskában van!", en: "Name 3 things in a make-up bag!"}}
+- {id: five-0176, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, ami elárul egy meglepetésbulit!", en: "Name 3 things that give away a surprise party!"}}
+- {id: five-0177, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 flörtölésre alkalmatlan helyet!", en: "Name 3 bad places to flirt!"}}
+- {id: five-0178, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amin meg lehet botlani!", en: "Name 3 things you can trip over!"}}
+- {id: five-0179, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 módot a csalásra társasjátékban!", en: "Name 3 ways to cheat at a board game!"}}
+- {id: five-0180, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, amit félreért az automatikus javítás!", en: "Name 3 things autocorrect gets wrong!"}}
+- {id: five-0181, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit egy macska lever az asztalról!", en: "Name 3 things a cat knocks off the table!"}}
+- {id: five-0182, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 okot, amiért vita lesz társasozásnál!", en: "Name 3 reasons board game night ends in a row!"}}
+- {id: five-0183, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 iskolai kifogást!", en: "Name 3 school excuses!"}}
+- {id: five-0184, spice: 1, intimacy: 1, level: 1, text: {hu: "Mondj 3 gyorséttermi ételt!", en: "Name 3 fast food dishes!"}}
+- {id: five-0185, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 öltözködési bakit!", en: "Name 3 mistakes people make when getting dressed!"}}
+- {id: five-0186, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amitől könnyezni lehet!", en: "Name 3 things that can make you cry!"}}
+- {id: five-0187, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 béna csajozós vagy pasizós dumát!", en: "Name 3 lame chat-up lines!"}}
+- {id: five-0188, spice: 1, intimacy: 1, level: 1, text: {hu: "Mondj 3 dolgot, amit otthon felejtesz utazáskor!", en: "Name 3 things you forget to pack!"}}
+- {id: five-0189, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 mondatot, amivel lelépsz egy buliból!", en: "Name 3 lines for leaving a party!"}}
+- {id: five-0190, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 ártalmatlan kifogást takarítás ellen!", en: "Name 3 harmless excuses for skipping the cleaning!"}}
+- {id: five-0191, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 házimunkát, amit utálsz!", en: "Name 3 chores you hate!"}}
+- {id: five-0192, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 csapatépítő programot!", en: "Name 3 team-building activities!"}}
+- {id: five-0193, spice: 1, intimacy: 1, level: 1, text: {hu: "Mondj 3 dolgot, ami elolvad!", en: "Name 3 things that melt!"}}
+- {id: five-0194, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 ciki ruhadivatot!", en: "Name 3 embarrassing fashion trends!"}}
+- {id: five-0195, spice: 1, intimacy: 1, level: 1, text: {hu: "Mondj 3 dolgot, amit tortára tehetsz!", en: "Name 3 things you can put on a cake!"}}
+- {id: five-0196, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 jó nevet egy kvízcsapatnak!", en: "Name 3 good names for a quiz team!"}}
+- {id: five-0197, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 rossz csevegésindítót!", en: "Name 3 bad conversation starters!"}}
+- {id: five-0198, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 eltévedési okot!", en: "Name 3 reasons for getting lost!"}}
+- {id: five-0199, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amivel egy nagymama kínál!", en: "Name 3 things a grandma offers her guests!"}}
+- {id: five-0200, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 témát, amiről órákig tudnál beszélni!", en: "Name 3 topics you could talk about for hours!"}}
+- {id: five-0201, spice: 1, intimacy: 1, level: 1, text: {hu: "Mondj 3 csillogó dolgot!", en: "Name 3 sparkly things!"}}
+- {id: five-0202, spice: 1, intimacy: 1, level: 1, text: {hu: "Mondj 3 büdös dolgot!", en: "Name 3 things that stink!"}}
+- {id: five-0203, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 hangulatrontó mondatot!", en: "Name 3 mood-killing sentences!"}}
+- {id: five-0204, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amiből mindig túl sokat pakolsz!", en: "Name 3 things you always pack too many of!"}}
+- {id: five-0205, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 módot, hogy megtörj egy kínos csendet!", en: "Name 3 ways to break an awkward silence!"}}
+- {id: five-0206, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 hangot, amitől feláll a szőr a hátadon!", en: "Name 3 sounds that make your skin crawl!"}}
+- {id: five-0207, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 embert, akinek nem veszed fel a telefont!", en: "Name 3 people whose calls you do not pick up!"}}
+- {id: five-0208, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 módot, hogy valakinek az agyára menj!", en: "Name 3 ways to get on someone's nerves!"}}
+- {id: five-0209, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dalt, amit mindenki hamisan énekel!", en: "Name 3 songs everyone sings off-key!"}}
+- {id: five-0210, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit reggel elfelejtesz!", en: "Name 3 things you forget in the morning!"}}
+- {id: five-0211, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit kanapén ülve csinálsz!", en: "Name 3 things you do on the sofa!"}}
+- {id: five-0212, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 reakciót egy rossz viccre!", en: "Name 3 reactions to a bad joke!"}}
+- {id: five-0213, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, ami a kanapé mögé esik!", en: "Name 3 things that fall behind the sofa!"}}
+- {id: five-0214, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 állatot, amit jól tudsz utánozni!", en: "Name 3 animals you can imitate well!"}}
+- {id: five-0215, spice: 1, intimacy: 1, level: 1, text: {hu: "Mondj 3 vicces kutyanevet!", en: "Name 3 funny dog names!"}}
+- {id: five-0216, spice: 1, intimacy: 1, level: 1, text: {hu: "Mondj 3 jelmezt!", en: "Name 3 costumes!"}}
+- {id: five-0217, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 mondatot, amit telefonálás végén mondasz!", en: "Name 3 things you say to end a phone call!"}}
+- {id: five-0218, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 fodrásznál elhangzó mondatot!", en: "Name 3 things said at the hairdresser's!"}}
+- {id: five-0219, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, amit étteremben nem illik!", en: "Name 3 things you should not do in a restaurant!"}}
+- {id: five-0220, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 otthon vendégek elől elpakolandó holmit!", en: "Name 3 things to put away before guests arrive!"}}
+- {id: five-0221, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, ami otthon marad a pikniken!", en: "Name 3 things forgotten for a picnic!"}}
+- {id: five-0222, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, amivel valakire ráijeszthetsz!", en: "Name 3 ways to make someone jump!"}}
+- {id: five-0223, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amivel fel lehet vágni!", en: "Name 3 things people show off with!"}}
+- {id: five-0224, spice: 1, intimacy: 1, level: 3, text: {hu: "Mondj 3 foltot, ami nem jön ki a ruhából!", en: "Name 3 stains that never come out!"}}
+- {id: five-0225, spice: 1, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit sorban állva csinálsz!", en: "Name 3 things you do while queuing!"}}
+- {id: five-0226, spice: 1, intimacy: 1, level: 1, text: {hu: "Mondj 3 kifogást a késésre!", en: "Name 3 excuses for being late!"}}
+- {id: five-0227, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit másnaposan utálsz!", en: "Name 3 things you hate when you are hungover!"}}
+- {id: five-0228, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 okot, amiért barátok összevesznek!", en: "Name 3 reasons friends fall out!"}}
+- {id: five-0229, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 váratlan háztartási kiadást!", en: "Name 3 unexpected household expenses!"}}
+- {id: five-0230, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 okot, amiért nem hívod vissza az exedet!", en: "Name 3 reasons not to call your ex back!"}}
+- {id: five-0231, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amin lakótársak összevesznek!", en: "Name 3 things flatmates argue about!"}}
+- {id: five-0232, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 kifogást, amivel lemondasz egy programot!", en: "Name 3 excuses for cancelling plans!"}}
+- {id: five-0233, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, ami idegesít a munkahelyeden!", en: "Name 3 things that annoy you at work!"}}
+- {id: five-0234, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit kár kiposztolni!", en: "Name 3 things you should not post online!"}}
+- {id: five-0235, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 orvost, akihez senki nem megy szívesen!", en: "Name 3 kinds of doctor nobody likes visiting!"}}
+- {id: five-0236, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 kérdést, amit a rokonok mindig feltesznek!", en: "Name 3 questions relatives always ask!"}}
+- {id: five-0237, spice: 2, intimacy: 1, level: 1, text: {hu: "Mondj 3 dolgot, amire elmegy a fizetés!", en: "Name 3 things your salary disappears on!"}}
+- {id: five-0238, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 módot, hogy elronts egy randit!", en: "Name 3 ways to ruin a date!"}}
+- {id: five-0239, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 iratot, ami utazáshoz kellhet!", en: "Name 3 documents you may need for travelling!"}}
+- {id: five-0240, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, amit nem mondasz meg egy barátnak!", en: "Name 3 things you do not tell a friend!"}}
+- {id: five-0241, spice: 2, intimacy: 1, level: 1, text: {hu: "Mondj 3 dolgot, amit a lakótársad megeszik előled!", en: "Name 3 foods a flatmate steals from you!"}}
+- {id: five-0242, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 hétfő reggeli panaszt!", en: "Name 3 Monday morning complaints!"}}
+- {id: five-0243, spice: 2, intimacy: 1, level: 1, text: {hu: "Mondj 3 okot a felmondásra!", en: "Name 3 reasons to quit a job!"}}
+- {id: five-0244, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit hajnalban veszel a neten!", en: "Name 3 things people buy online at 3 a.m.!"}}
+- {id: five-0245, spice: 2, intimacy: 1, level: 1, text: {hu: "Mondj 3 randevún kerülendő témát!", en: "Name 3 topics to avoid on a date!"}}
+- {id: five-0246, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 témát, amiből vita lesz a családi ebéden!", en: "Name 3 topics that start a row at a family lunch!"}}
+- {id: five-0247, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 titkos rossz szokást!", en: "Name 3 secret bad habits!"}}
+- {id: five-0248, spice: 2, intimacy: 1, level: 1, text: {hu: "Mondj 3 hibát egy állásinterjún!", en: "Name 3 mistakes at a job interview!"}}
+- {id: five-0249, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 újévi fogadalmat!", en: "Name 3 New Year's resolutions!"}}
+- {id: five-0250, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 idegesítő kollégatípust!", en: "Name 3 annoying types of colleague!"}}
+- {id: five-0251, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 turistacsapdát!", en: "Name 3 tourist traps!"}}
+- {id: five-0252, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 módot, hogy féltékennyé tedd az exedet!", en: "Name 3 ways to make an ex jealous!"}}
+- {id: five-0253, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 jelet, hogy szabadságra van szükséged!", en: "Name 3 signs that you need a holiday!"}}
+- {id: five-0254, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit a szüleid elől rejtenél el!", en: "Name 3 things you would hide from your parents!"}}
+- {id: five-0255, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, ami miatt nem tudsz aludni!", en: "Name 3 things that keep you awake!"}}
+- {id: five-0256, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 állást, amit sosem vállalnál el!", en: "Name 3 jobs you would never take!"}}
+- {id: five-0257, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 olcsó vacsorát fizetés előttre!", en: "Name 3 cheap dinners for the week before payday!"}}
+- {id: five-0258, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, ami az exnél szokott maradni!", en: "Name 3 things people leave at an ex's place!"}}
+- {id: five-0259, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 ételt, amit csak udvariasságból eszel meg!", en: "Name 3 foods you only eat to be polite!"}}
+- {id: five-0260, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 témát, amiről a család hallgat!", en: "Name 3 topics your family avoids!"}}
+- {id: five-0261, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amitől rémálom egy albérlet!", en: "Name 3 things that make a rented flat a nightmare!"}}
+- {id: five-0262, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, ami elrontja a vasárnap estét!", en: "Name 3 things that spoil a Sunday evening!"}}
+- {id: five-0263, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 idegesítő dolgot, amit egy útitárs csinálhat!", en: "Name 3 annoying things a travel companion can do!"}}
+- {id: five-0264, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 kifogást, amiért nem hívtál vissza valakit!", en: "Name 3 excuses for not calling someone back!"}}
+- {id: five-0265, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 vészjelet egy randiprofilon!", en: "Name 3 red flags on a dating profile!"}}
+- {id: five-0266, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit kölcsönadsz, de sosem kapsz vissza!", en: "Name 3 things you lend and never get back!"}}
+- {id: five-0267, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, amit egy fizetésemelésből vennél!", en: "Name 3 things you would buy after a pay rise!"}}
+- {id: five-0268, spice: 2, intimacy: 1, level: 1, text: {hu: "Mondj 3 dolgot, amitől rettegsz a fogorvosnál!", en: "Name 3 things you dread at the dentist!"}}
+- {id: five-0269, spice: 2, intimacy: 1, level: 1, text: {hu: "Mondj 3 mondatot, amit szüleidtől utálsz hallani!", en: "Name 3 sentences you hate hearing from your parents!"}}
+- {id: five-0270, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 testi tünetet, amit stressz okozhat!", en: "Name 3 physical symptoms stress can cause!"}}
+- {id: five-0271, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, ami mindig elromlik a lakásban!", en: "Name 3 things that always break at home!"}}
+- {id: five-0272, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 irodai közhelyet!", en: "Name 3 office clichés!"}}
+- {id: five-0273, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amitől féltékeny lesz az ember!", en: "Name 3 things that make people jealous!"}}
+- {id: five-0274, spice: 2, intimacy: 1, level: 1, text: {hu: "Mondj 3 számlát, amit be kell fizetni!", en: "Name 3 bills you have to pay!"}}
+- {id: five-0275, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit szakítás után csinálnak!", en: "Name 3 things people do after a breakup!"}}
+- {id: five-0276, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 embert, akinek hajnalban nem jó ötlet írni!", en: "Name 3 people you should not text at 3 a.m.!"}}
+- {id: five-0277, spice: 2, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit sokáig halogatsz!", en: "Name 3 things you keep putting off!"}}
+- {id: five-0278, spice: 2, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, amit irigyelsz másoktól!", en: "Name 3 things you envy in other people!"}}
+- {id: five-0279, spice: 3, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, amit tilos kimondani egy esküvőn!", en: "Name 3 things you must never say at a wedding!"}}
+- {id: five-0280, spice: 3, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, ami félbeszakít egy csókot!", en: "Name 3 things that interrupt a kiss!"}}
+- {id: five-0281, spice: 3, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit sosem vallanál be a főnöködnek!", en: "Name 3 things you would never admit to your boss!"}}
+- {id: five-0282, spice: 3, intimacy: 1, level: 2, text: {hu: "Mondj 3 okot, amiért valaki nem alszik otthon!", en: "Name 3 reasons someone does not sleep at home!"}}
+- {id: five-0283, spice: 3, intimacy: 1, level: 1, text: {hu: "Mondj 3 dolgot, amit céges bulin nem kéne csinálni!", en: "Name 3 things you should not do at a work party!"}}
+- {id: five-0284, spice: 3, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit elrejtesz, ha anyád a hálószobádba lép!", en: "Name 3 things you hide when your mum walks into your bedroom!"}}
+- {id: five-0285, spice: 3, intimacy: 1, level: 1, text: {hu: "Mondj 3 helyet, ahol tilosban csókolóznál!", en: "Name 3 places you should not be kissing!"}}
+- {id: five-0286, spice: 3, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, amit az unokáidnak majd letagadsz!", en: "Name 3 things you will deny to your grandchildren!"}}
+- {id: five-0287, spice: 3, intimacy: 1, level: 3, text: {hu: "Mondj 3 embert, akibe kínos belefutni egy kaland után!", en: "Name 3 people it is awkward to bump into after a one-night stand!"}}
+- {id: five-0288, spice: 3, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit egy exnek sosem mondanál ki!", en: "Name 3 things you would never say to an ex out loud!"}}
+- {id: five-0289, spice: 3, intimacy: 1, level: 3, text: {hu: "Mondj 3 kifogást, ha rajtakapnak a párod telefonjával!", en: "Name 3 excuses for being caught with your partner's phone!"}}
+- {id: five-0290, spice: 3, intimacy: 1, level: 2, text: {hu: "Mondj 3 mondatot, ami megöli a romantikát!", en: "Name 3 lines that kill the romance!"}}
+- {id: five-0291, spice: 3, intimacy: 1, level: 3, text: {hu: "Mondj 3 embert, akinek ne menjen el egy pikáns üzenet!", en: "Name 3 people who must never get your spicy text by mistake!"}}
+- {id: five-0292, spice: 3, intimacy: 1, level: 3, text: {hu: "Mondj 3 titkot, amit a legjobb barátod tud rólad!", en: "Name 3 secrets your best friend knows about you!"}}
+- {id: five-0293, spice: 3, intimacy: 1, level: 1, text: {hu: "Mondj 3 nevet, amit nem jó kimondani az ágyban!", en: "Name 3 names you should not say in bed!"}}
+- {id: five-0294, spice: 3, intimacy: 1, level: 2, text: {hu: "Mondj 3 dolgot, amit randi előtt titokban csinálsz!", en: "Name 3 things you secretly do before a date!"}}
+- {id: five-0295, spice: 3, intimacy: 1, level: 3, text: {hu: "Mondj 3 ciki becenevet, amit párok használnak!", en: "Name 3 embarrassing pet names couples use!"}}
+- {id: five-0296, spice: 3, intimacy: 1, level: 2, text: {hu: "Mondj 3 helyet, ahol szex közben rajtakaphatnak!", en: "Name 3 places where you could get caught having sex!"}}
+- {id: five-0297, spice: 3, intimacy: 1, level: 2, text: {hu: "Mondj 3 csábító mozdulatot!", en: "Name 3 seductive moves!"}}
+- {id: five-0298, spice: 3, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, ami felnőttjátéknak is elmegy!", en: "Name 3 things that could pass as adult toys!"}}
+- {id: five-0299, spice: 3, intimacy: 1, level: 3, text: {hu: "Mondj 3 dolgot, amit diszkrét csomagolásban kérsz!", en: "Name 3 things you order in plain packaging!"}}
+- {id: five-0300, spice: 3, intimacy: 1, level: 1, text: {hu: "Mondj 3 dolgot, ami a hálószobában hangulatrontó!", en: "Name 3 bedroom mood killers!"}}

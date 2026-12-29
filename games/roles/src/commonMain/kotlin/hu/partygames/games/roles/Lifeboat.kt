@@ -1,7 +1,8 @@
 package hu.partygames.games.roles
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -68,11 +69,12 @@ class Lifeboat(private val cards: List<Card>) :
         listOf(
             RuleSetting.Choice(LifeboatRules.SECONDS, listOf(30, 45, 60), default = 30),
             RuleSetting.Choice(LifeboatRules.ROUNDS, listOf(1, 3, 5), default = 3),
+            Grade.steady,
         ),
     )
 
     override fun setup(context: SetupContext): LifeboatState {
-        val (scenarios, roles) = cards.fitting(context.profile).shuffled(context.random)
+        val (scenarios, roles) = cards.dealt(context, context.rules.number(LifeboatRules.ROUNDS))
             .partition { "scenario" in it.tags }
         return LifeboatState(
             players = context.players,

@@ -1,7 +1,8 @@
 package hu.partygames.games.drawing
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -96,11 +97,13 @@ class Sketch(private val cards: List<Card>, private val teams: Boolean, private 
             RuleSetting.Choice(SketchRules.LINES, listOf(0, 3, 5, 8), default = if (teams) 0 else 5)
                 .takeUnless { air },
             RuleSetting.Choice(SketchRules.ROUNDS, listOf(1, 2, 3), default = 2),
+            Grade.setting,
         ),
     )
 
     override fun setup(context: SetupContext): SketchState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val turns = context.players.size * context.rules.number(SketchRules.ROUNDS)
+        val deck = cards.dealt(context, turns)
         return SketchState(
             players = context.players,
             deck = deck,
@@ -108,7 +111,7 @@ class Sketch(private val cards: List<Card>, private val teams: Boolean, private 
             teams = teams,
             seconds = context.rules.number(SketchRules.SECONDS),
             lines = if (air) 0 else context.rules.number(SketchRules.LINES),
-            totalTurns = context.players.size * context.rules.number(SketchRules.ROUNDS),
+            totalTurns = turns,
             finished = deck.isEmpty(),
         )
     }

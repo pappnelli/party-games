@@ -1,7 +1,8 @@
 package hu.partygames.games.writing
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -61,11 +62,11 @@ class WritingGame(private val id: String, private val cards: List<Card>, val lin
     GameDefinition<WritingState, WritingAction, WritingState> {
     override val meta = GameMeta(id = id, minPlayers = 3, maxPlayers = 12)
 
-    override val rules = RuleSchema()
+    override val rules = RuleSchema(listOf(Heat.steady))
 
     override fun setup(context: SetupContext) = WritingState(
         players = context.players,
-        prompt = cards.fitting(context.profile).randomOrNull(context.random),
+        prompt = cards.dealt(context, 1).firstOrNull(),
     )
 
     // A flat table of "this action in this phase"; splitting it would only hide the rules.

@@ -1,6 +1,6 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
 - {id: darka-0001, spice: 0, intimacy: 0, text: {hu: "a nyugdíjba vonult szerencsecsillag", en: "a retired lucky star"}}
-- {id: darka-0002, spice: 0, intimacy: 0, text: {hu: "egy váróteremben ragadt időutazó", en: "a time traveller stuck in a waiting room"}}
+- {id: darka-0002, spice: 0, intimacy: 0, text: {hu: "egy időutazó, aki tegnapra kért időpontot", en: "a time traveller booking for yesterday"}}
 - {id: darka-0003, spice: 0, intimacy: 0, text: {hu: "a palacsinták titkos érdekvédelmi egyesülete", en: "the secret pancake trade union"}}
 - {id: darka-0004, spice: 0, intimacy: 0, text: {hu: "egy hóember nyári állásinterjúja", en: "a snowman's summer job interview"}}
 - {id: darka-0005, spice: 0, intimacy: 0, text: {hu: "a saját halotti torára elkésett nagybácsi", en: "an uncle who was late to his own wake"}}
@@ -109,16 +109,16 @@
 - {id: darka-0108, spice: 0, intimacy: 0, text: {hu: "egy hivatal, amely szerint hivatalosan nem élek", en: "an office that says I am officially dead"}}
 - {id: darka-0109, spice: 0, intimacy: 0, text: {hu: "egy bélyegző, amely három generáción át késett", en: "a rubber stamp three generations overdue"}}
 - {id: darka-0110, spice: 0, intimacy: 0, text: {hu: "egy ügyintéző, aki épp ekkor megy ebédelni", en: "a clerk going to lunch at that very moment"}}
-- {id: darka-0111, spice: 0, intimacy: 0, text: {hu: "a kávéautomatának tartott teaest", en: "a tea party thrown for the coffee machine"}}
+- {id: darka-0111, spice: 0, intimacy: 0, text: {hu: "egy kávéautomata, amely csak könnyeket fogad el", en: "a coffee machine that only accepts tears"}}
 - {id: darka-0112, spice: 0, intimacy: 0, text: {hu: "egy rendszerhiba, amely törölte a teljes életművemet", en: "a crash that erased my life's work"}}
 - {id: darka-0113, spice: 0, intimacy: 0, text: {hu: "egy nyomtató, amely vérszagot érez a határidő előtt", en: "a printer that smells blood before a deadline"}}
 - {id: darka-0114, spice: 0, intimacy: 0, text: {hu: "egy csapatépítő, ahonnan senki nem tér haza épen", en: "a team building nobody returns from intact"}}
 - {id: darka-0115, spice: 0, intimacy: 0, text: {hu: "egy motivációs poszter egy elbocsátott kolléga helyén", en: "a motivational poster on a sacked colleague's desk"}}
 - {id: darka-0116, spice: 0, intimacy: 0, text: {hu: "egy búcsúajándék, amit én fizettem a saját kirúgásomra", en: "a farewell present I paid for myself when fired"}}
-- {id: darka-0117, spice: 0, intimacy: 0, text: {hu: "a nyomozó után szimatoló nyom", en: "a clue sniffing after the detective"}}
+- {id: darka-0117, spice: 0, intimacy: 0, text: {hu: "egy nyomozó, aki saját magát gyanúsítja", en: "a detective whose main suspect is themselves"}}
 - {id: darka-0118, spice: 0, intimacy: 0, text: {hu: "a HR mosolya, mielőtt bezárja az ajtót", en: "the HR smile before the door closes"}}
 - {id: darka-0119, spice: 0, intimacy: 0, text: {hu: "egy főnök, aki a temetésről is otthoni munkát kér", en: "a boss asking you to work from the funeral"}}
-- {id: darka-0120, spice: 0, intimacy: 0, text: {hu: "egy szökőkútba beiratkozott úszómester", en: "a swimming instructor enrolled in a fountain"}}
+- {id: darka-0120, spice: 0, intimacy: 0, text: {hu: "egy úszómester, aki fél a víztől", en: "a lifeguard who is afraid of water"}}
 - {id: darka-0121, spice: 0, intimacy: 0, text: {hu: "egy határidő, amely valóban halálos", en: "a deadline that really is deadly"}}
 - {id: darka-0122, spice: 0, intimacy: 0, text: {hu: "a kiégés, amely már saját íróasztalt kapott", en: "burnout with its own desk by now"}}
 - {id: darka-0123, spice: 0, intimacy: 0, text: {hu: "egy gyakornok, akit a fénymásolónál felejtettek 2019-ben", en: "an intern left at the copier in 2019"}}
@@ -134,27 +134,27 @@
 - {id: darka-0133, spice: 0, intimacy: 0, text: {hu: "a karmestert vezénylő első hegedű", en: "a first violin conducting the conductor"}}
 - {id: darka-0134, spice: 0, intimacy: 0, text: {hu: "egy pince, ahonnan valaki visszakopog", en: "a cellar where something knocks back"}}
 - {id: darka-0135, spice: 0, intimacy: 0, text: {hu: "egy telefonhívás a saját számomról", en: "a phone call from my own number"}}
-- {id: darka-0136, spice: 0, intimacy: 0, text: {hu: "egy ünnepi beszédre készülő mikrofon", en: "a microphone preparing for a festive speech"}}
+- {id: darka-0136, spice: 0, intimacy: 0, text: {hu: "egy mikrofon, amely túl sokat hallott", en: "a microphone that has heard too much"}}
 - {id: darka-0137, spice: 0, intimacy: 0, text: {hu: "egy régi babaőr, amelyben idegen dúdol", en: "an old monitor with a stranger humming on it"}}
 - {id: darka-0138, spice: 0, intimacy: 0, text: {hu: "egy labirintus közepére telepített információspult", en: "an information desk set up in the middle of a maze"}}
 - {id: darka-0139, spice: 0, intimacy: 0, text: {hu: "egy padláson talált fotó, amelyen én vagyok 1890-ben", en: "an 1890 photo from the attic with me in it"}}
 - {id: darka-0140, spice: 0, intimacy: 0, text: {hu: "egy sakkpartit megszakító huszárvágás", en: "a knight's move interrupting a chess game"}}
 - {id: darka-0141, spice: 0, intimacy: 0, text: {hu: "egy önmagát beindító fűnyíró és a szomszéd törpéi", en: "a self-starting mower and the neighbour's gnomes"}}
-- {id: darka-0142, spice: 0, intimacy: 0, text: {hu: "egy csónakot javító tengerészmalac", en: "a guinea pig repairing a boat"}}
+- {id: darka-0142, spice: 0, intimacy: 0, text: {hu: "egy tengerimalac, aki több gyászjelentést élt túl", en: "a guinea pig that has outlived several obituaries"}}
 - {id: darka-0143, spice: 0, intimacy: 0, text: {hu: "egy porszívórobot, amely átkenta a titkot az egész lakásban", en: "a robot vacuum spreading the secret round the flat"}}
 - {id: darka-0144, spice: 0, intimacy: 0, text: {hu: "egy ruhapróbára érkező madárijesztő", en: "a scarecrow arriving for a costume fitting"}}
 - {id: darka-0145, spice: 0, intimacy: 0, text: {hu: "egy okosóra, amely szerint már három napja nem élek", en: "a smartwatch saying I died three days ago"}}
 - {id: darka-0146, spice: 0, intimacy: 0, text: {hu: "egy hangasszisztens, amely mindent elmond az anyósomnak", en: "a voice assistant telling my mother-in-law everything"}}
-- {id: darka-0147, spice: 0, intimacy: 0, text: {hu: "a türelmesen sorban álló dominók", en: "dominoes patiently queuing"}}
+- {id: darka-0147, spice: 0, intimacy: 0, text: {hu: "egy dominósor, amely az egész családot magával rántotta", en: "a row of dominoes that took the whole family down"}}
 - {id: darka-0148, spice: 0, intimacy: 0, text: {hu: "egy telefon, amely a temetés közepén bulizenét indít", en: "a phone blasting party music mid funeral"}}
 - {id: darka-0149, spice: 0, intimacy: 0, text: {hu: "egy esküvő, amelyen a torta előbb dőlt be, mint a házasság", en: "a wedding where the cake collapsed before the marriage"}}
 - {id: darka-0150, spice: 0, intimacy: 0, text: {hu: "egy menyasszonyi csokor, amelyet senki sem akar elkapni", en: "a bridal bouquet nobody wants to catch"}}
 - {id: darka-0151, spice: 0, intimacy: 0, text: {hu: "a szakácsot megfűszerező receptkönyv", en: "a recipe book seasoning the chef"}}
 - {id: darka-0152, spice: 0, intimacy: 0, text: {hu: "egy válást ünneplő háromemeletes torta", en: "a three tier divorce cake"}}
-- {id: darka-0153, spice: 0, intimacy: 0, text: {hu: "a szökésre készülő szabadnap", en: "a day off planning its escape"}}
+- {id: darka-0153, spice: 0, intimacy: 0, text: {hu: "egy szabadnap, amelyet betegen töltöttem", en: "a day off spent being ill"}}
 - {id: darka-0154, spice: 0, intimacy: 0, text: {hu: "egy takarítóversenyt rendező pormacska", en: "a dust bunny organising a cleaning contest"}}
 - {id: darka-0155, spice: 0, intimacy: 0, text: {hu: "egy évforduló, amelyre csak az egyik fél emlékszik", en: "an anniversary only one of them remembers"}}
-- {id: darka-0156, spice: 0, intimacy: 0, text: {hu: "egy szótlan konferenciát vezető szónok", en: "a speaker chairing a silent conference"}}
+- {id: darka-0156, spice: 0, intimacy: 0, text: {hu: "egy szónok, aki elfelejtette, ki halt meg", en: "a speaker who forgot who had died"}}
 - {id: darka-0157, spice: 0, intimacy: 0, text: {hu: "egy lánykérés, amelyre a válasz egy hosszú sóhaj", en: "a proposal answered with a long sigh"}}
 - {id: darka-0158, spice: 0, intimacy: 0, text: {hu: "egy randi, amely a másik anyukájával végződött", en: "a date that ended up with their mum"}}
 - {id: darka-0159, spice: 0, intimacy: 0, text: {hu: "egy önsegítő könyv, amely a felénél feladja", en: "a self help book that gives up halfway"}}
@@ -162,7 +162,7 @@
 - {id: darka-0161, spice: 0, intimacy: 0, text: {hu: "egy meditációs alkalmazás, amely azt mondja, hogy menekülj", en: "a meditation app telling you to run"}}
 - {id: darka-0162, spice: 0, intimacy: 0, text: {hu: "egy jógaóra, ahonnan mentővel visznek el", en: "a yoga class you leave by ambulance"}}
 - {id: darka-0163, spice: 0, intimacy: 0, text: {hu: "egy újévi fogadalom, amely januárban elhunyt", en: "a resolution that passed away in January"}}
-- {id: darka-0164, spice: 0, intimacy: 0, text: {hu: "egy tortaszeletnek öltözött cukrász", en: "a confectioner dressed as a slice of cake"}}
+- {id: darka-0164, spice: 0, intimacy: 0, text: {hu: "egy cukrász, aki mindent sóval készít", en: "a confectioner who makes everything with salt"}}
 - {id: darka-0165, spice: 0, intimacy: 0, text: {hu: "egy edzőbérlet, amely érintetlenül halt meg", en: "a gym pass that died unused"}}
 - {id: darka-0166, spice: 0, intimacy: 0, text: {hu: "egy maraton, amelyet a célban már senki nem vár", en: "a marathon with nobody left at the finish"}}
 - {id: darka-0167, spice: 0, intimacy: 0, text: {hu: "egy gyerekkori álom mai, szürke irodai változata", en: "a childhood dream now working in a grey office"}}
@@ -174,12 +174,12 @@
 - {id: darka-0173, spice: 0, intimacy: 0, text: {hu: "egy herceg, aki csókra békává változik vissza", en: "a prince who turns back into a frog when kissed"}}
 - {id: darka-0174, spice: 0, intimacy: 0, text: {hu: "egy teáskannában alakuló vihar", en: "a storm brewing in a teapot"}}
 - {id: darka-0175, spice: 0, intimacy: 0, text: {hu: "a hét törpe munkaügyi pere", en: "the seven dwarfs' employment tribunal"}}
-- {id: darka-0176, spice: 0, intimacy: 0, text: {hu: "egy zártkörű nyitóünnepség", en: "a private grand opening"}}
+- {id: darka-0176, spice: 0, intimacy: 0, text: {hu: "egy zártkörű rendezvény, ahová engem sem engedtek be", en: "a private party that would not let me in either"}}
 - {id: darka-0177, spice: 0, intimacy: 0, text: {hu: "egy mézeskalácsház, amelyre lecsapott az építéshatóság", en: "a gingerbread house hit by building control"}}
 - {id: darka-0178, spice: 0, intimacy: 0, text: {hu: "egy három kismalacot kilakoltató befektető", en: "a developer evicting the three little pigs"}}
 - {id: darka-0179, spice: 0, intimacy: 0, text: {hu: "a saját visszhangjával duettező barlangász", en: "a caver singing a duet with his own echo"}}
 - {id: darka-0180, spice: 0, intimacy: 0, text: {hu: "egy Mikulás, akit a rénszarvasok beperelték", en: "a Santa being sued by the reindeer"}}
-- {id: darka-0181, spice: 0, intimacy: 0, text: {hu: "a csomagolását bontogató ajándékszalag", en: "a gift ribbon opening its own wrapping"}}
+- {id: darka-0181, spice: 0, intimacy: 0, text: {hu: "egy gyönyörűen becsomagolt számla", en: "a beautifully gift-wrapped bill"}}
 - {id: darka-0182, spice: 0, intimacy: 0, text: {hu: "egy gyalogátkelőn átvonuló állatkert", en: "a zoo crossing at the pedestrian crossing"}}
 - {id: darka-0183, spice: 0, intimacy: 0, text: {hu: "egy húsvéti nyúl álcázott adóellenőrzés közben", en: "an Easter bunny doing an undercover tax audit"}}
 - {id: darka-0184, spice: 0, intimacy: 0, text: {hu: "egy hóember, aki tavasszal végrendelkezik", en: "a snowman writing a will in spring"}}
@@ -187,24 +187,24 @@
 - {id: darka-0186, spice: 0, intimacy: 0, text: {hu: "egy tűzijáték, amely a polgármester parókáját választotta", en: "a firework that chose the mayor's wig"}}
 - {id: darka-0187, spice: 0, intimacy: 0, text: {hu: "egy szülinapi gyertyaerdő, amelyhez tűzoltó kellett", en: "so many birthday candles the fire brigade came"}}
 - {id: darka-0188, spice: 0, intimacy: 0, text: {hu: "egy meglepetésbuli, ahol az ünnepelt elájult", en: "a surprise party where the guest of honour fainted"}}
-- {id: darka-0189, spice: 0, intimacy: 0, text: {hu: "a titkos receptet őrző üres doboz", en: "an empty box guarding the secret recipe"}}
+- {id: darka-0189, spice: 0, intimacy: 0, text: {hu: "egy üres doboz, amelyért mindenki pert indított", en: "an empty box everyone went to court over"}}
 - {id: darka-0190, spice: 0, intimacy: 0, text: {hu: "egy ajándékba kapott, már monogramozott sírhely", en: "a gift grave plot already monogrammed"}}
 - {id: darka-0191, spice: 0, intimacy: 0, text: {hu: "a nagypapa műfogsora díszdobozban", en: "grandpa's false teeth in a gift box"}}
 - {id: darka-0192, spice: 0, intimacy: 0, text: {hu: "egy fél pár cipő az autópálya szélén", en: "a single shoe by the motorway"}}
 - {id: darka-0193, spice: 0, intimacy: 0, text: {hu: "a szivárványt kereső színtévesztő kaméleon", en: "a colour-blind chameleon looking for the rainbow"}}
 - {id: darka-0194, spice: 0, intimacy: 0, text: {hu: "egy gyanúsan nehéz szőnyeg, amit éjjel cipelnek", en: "a suspiciously heavy rug carried out at night"}}
 - {id: darka-0195, spice: 0, intimacy: 0, text: {hu: "egy ásó, amelyet a szomszéd mosolyogva kér vissza", en: "a spade the neighbour asks for back with a smile"}}
-- {id: darka-0196, spice: 0, intimacy: 0, text: {hu: "egy könyvjelzőnek álló könyvmoly", en: "a bookworm working as a bookmark"}}
+- {id: darka-0196, spice: 0, intimacy: 0, text: {hu: "egy könyvmoly, aki megette a végrendeletet", en: "a bookworm that ate the will"}}
 - {id: darka-0197, spice: 0, intimacy: 0, text: {hu: "egy alibi, amelyben három ponton sántít a kutya", en: "an alibi with three holes and a dog"}}
-- {id: darka-0198, spice: 0, intimacy: 0, text: {hu: "egy kerti partit rendező vakond", en: "a mole throwing a garden party"}}
+- {id: darka-0198, spice: 0, intimacy: 0, text: {hu: "egy vakond, aki mindent látott", en: "a mole who saw everything"}}
 - {id: darka-0199, spice: 0, intimacy: 0, text: {hu: "a keresztrejtvényből elszökött meghatározás", en: "a clue that escaped from a crossword"}}
 - {id: darka-0200, spice: 0, intimacy: 0, text: {hu: "egy detektív, aki inkább nem akarja tudni", en: "a detective who would rather not know"}}
 - {id: darka-0201, spice: 0, intimacy: 0, text: {hu: "a kötéltáncosnak jelentkező cipőfűző", en: "a shoelace applying to be a tightrope walker"}}
 - {id: darka-0202, spice: 0, intimacy: 0, text: {hu: "egy felhőkarcolóval versenyző zsiráf", en: "a giraffe competing with a skyscraper"}}
 - {id: darka-0203, spice: 0, intimacy: 0, text: {hu: "egy tanúvédelmi program, amelybe anyu is utánam jött", en: "a witness protection scheme mum followed me into"}}
-- {id: darka-0204, spice: 0, intimacy: 0, text: {hu: "egy ünnepi menüre tévedt szakácskönyv", en: "a cookbook that strayed onto the festive menu"}}
+- {id: darka-0204, spice: 0, intimacy: 0, text: {hu: "egy szakácskönyv, amelyben kedvenc nagynéném is szerepel", en: "a cookbook featuring my favourite aunt"}}
 - {id: darka-0205, spice: 0, intimacy: 0, text: {hu: "egy börtönben tartott osztálytalálkozó", en: "a class reunion held in prison"}}
-- {id: darka-0206, spice: 0, intimacy: 0, text: {hu: "egy elvarázsolt kastély gondnoki értekezlete", en: "the caretakers' meeting of an enchanted castle"}}
+- {id: darka-0206, spice: 0, intimacy: 0, text: {hu: "egy elvarázsolt kastély rezsiszámlája", en: "the heating bill of an enchanted castle"}}
 - {id: darka-0207, spice: 0, intimacy: 0, text: {hu: "a bolygók közé tévedt tekegolyó", en: "a bowling ball lost among the planets"}}
 - {id: darka-0208, spice: 0, intimacy: 0, text: {hu: "egy lottónyeremény, amelyet a nadrággal együtt mostak ki", en: "a winning ticket washed with the trousers"}}
 - {id: darka-0209, spice: 0, intimacy: 0, text: {hu: "egy repülőjegy tegnapi dátummal", en: "a plane ticket dated yesterday"}}
@@ -214,7 +214,7 @@
 - {id: darka-0213, spice: 0, intimacy: 0, text: {hu: "egy gyászjelentés, amelyet előre megírtak rólam", en: "an obituary already written about me"}}
 - {id: darka-0214, spice: 0, intimacy: 0, text: {hu: "egy lakás, amely csak kriptának nevezhető", en: "a flat best described as a crypt"}}
 - {id: darka-0215, spice: 0, intimacy: 0, text: {hu: "egy albérlet ingyen penésszel és lakó kísértettel", en: "a rental with free mould and a resident ghost"}}
-- {id: darka-0216, spice: 0, intimacy: 0, text: {hu: "egy erdőben elrejtett fából vaskarika", en: "a wooden iron ring hidden in a forest"}}
+- {id: darka-0216, spice: 0, intimacy: 0, text: {hu: "egy erdő, ahonnan csak a kutya tért vissza", en: "a forest only the dog came back from"}}
 - {id: darka-0217, spice: 0, intimacy: 0, text: {hu: "egy főbérlő, aki a kaucióval együtt tűnt el", en: "a landlord who vanished with the deposit"}}
 - {id: darka-0218, spice: 0, intimacy: 0, text: {hu: "egy szerelő, aki 2017-ben mondta, hogy jön", en: "a repair person who said in 2017 they were coming"}}
 - {id: darka-0219, spice: 0, intimacy: 0, text: {hu: "egy csőtörés pontosan a biztosítás lejárta után", en: "a burst pipe the day after the insurance ran out"}}
@@ -228,7 +228,7 @@
 - {id: darka-0227, spice: 0, intimacy: 0, text: {hu: "egy lottószelvény, amely utólag kinevetett", en: "a lottery ticket that laughed at me afterwards"}}
 - {id: darka-0228, spice: 0, intimacy: 0, text: {hu: "egy ajándékutalvány egy csődbe ment temetkezési céghez", en: "a gift card for a bankrupt funeral home"}}
 - {id: darka-0229, spice: 0, intimacy: 0, text: {hu: "egy kuponfüzet a sürgősségi osztályra", en: "a coupon book for the emergency room"}}
-- {id: darka-0230, spice: 0, intimacy: 0, text: {hu: "egy alagút végén világító elemlámpa", en: "a torch shining at the end of a tunnel"}}
+- {id: darka-0230, spice: 0, intimacy: 0, text: {hu: "egy alagút, amelynek a végén lekapcsolták a fényt", en: "a tunnel where they switched off the light at the end"}}
 - {id: darka-0231, spice: 0, intimacy: 0, text: {hu: "a pirítósra pályázó kenyérpirító", en: "a toaster applying to be toast"}}
 - {id: darka-0232, spice: 0, intimacy: 0, text: {hu: "egy törzsvásárlói kártya a balesetin", en: "a loyalty card at the trauma unit"}}
 - {id: darka-0233, spice: 0, intimacy: 0, text: {hu: "a reggeli műsort vezető hold", en: "the moon hosting the breakfast show"}}
@@ -239,15 +239,15 @@
 - {id: darka-0238, spice: 0, intimacy: 0, text: {hu: "egy pszichológus titkos listája a legrosszabb eseteiről", en: "a psychologist's secret list of worst cases"}}
 - {id: darka-0239, spice: 0, intimacy: 0, text: {hu: "egy álom, amelyben az exem a vizsgáztató", en: "a dream where my ex is the examiner"}}
 - {id: darka-0240, spice: 0, intimacy: 0, text: {hu: "egy visszatérő rémálom, amelyért túlórapénz jár", en: "a recurring nightmare paid at overtime rates"}}
-- {id: darka-0241, spice: 0, intimacy: 0, text: {hu: "a konyhába költözött főzőiskola", en: "a cookery school that moved into the kitchen"}}
+- {id: darka-0241, spice: 0, intimacy: 0, text: {hu: "egy főzőiskola, ahol senki nem kóstol", en: "a cookery school where nobody tastes anything"}}
 - {id: darka-0242, spice: 0, intimacy: 0, text: {hu: "egy sárkány tojásából kikelt rántotta", en: "scrambled eggs hatched from a dragon's egg"}}
 - {id: darka-0243, spice: 0, intimacy: 0, text: {hu: "a belső hangom, amely csak sértegetni tud", en: "an inner voice that only does insults"}}
 - {id: darka-0244, spice: 0, intimacy: 0, text: {hu: "egy emlék, amely hajnali kettőkor támad", en: "a memory that attacks at two in the morning"}}
-- {id: darka-0245, spice: 0, intimacy: 0, text: {hu: "a kertkapura nyíló diadalmenet", en: "a triumphal parade opening onto the garden gate"}}
-- {id: darka-0246, spice: 0, intimacy: 0, text: {hu: "egy vendégkönyvbe beiratkozó vendéglő", en: "a restaurant signing the guest book"}}
+- {id: darka-0245, spice: 0, intimacy: 0, text: {hu: "egy diadalmenet, amelyre csak én jöttem el", en: "a victory parade only I turned up to"}}
+- {id: darka-0246, spice: 0, intimacy: 0, text: {hu: "egy vendégkönyv, tele bocsánatkérésekkel", en: "a guest book full of apologies"}}
 - {id: darka-0247, spice: 0, intimacy: 0, text: {hu: "egy kínos köszönés, amin tíz éve rágódom", en: "an awkward hello I have replayed for ten years"}}
 - {id: darka-0248, spice: 0, intimacy: 0, text: {hu: "egy éjféli napozásra induló denevér", en: "a bat setting off to sunbathe at midnight"}}
-- {id: darka-0249, spice: 0, intimacy: 0, text: {hu: "a szüretre meghívott szőlőprés", en: "a wine press invited to the grape harvest"}}
+- {id: darka-0249, spice: 0, intimacy: 0, text: {hu: "egy borász, aki csak a bánatát issza", en: "a winemaker who only drinks their sorrows"}}
 - {id: darka-0250, spice: 0, intimacy: 0, text: {hu: "egy üzenet, amelyet látott, de soha nem válaszolt rá", en: "a message seen and never answered"}}
 - {id: darka-0251, spice: 0, intimacy: 0, text: {hu: "egy baráti társaság, amelynek van egy másik csoportja nélkülem", en: "friends with a second group chat without me"}}
 - {id: darka-0252, spice: 0, intimacy: 0, text: {hu: "egy születésnap, amelyre csak a bankom emlékezett", en: "a birthday only my bank remembered"}}
@@ -265,7 +265,7 @@
 - {id: darka-0264, spice: 0, intimacy: 0, text: {hu: "egy ünnepi menet élén guruló talicska", en: "a wheelbarrow rolling at the head of the parade"}}
 - {id: darka-0265, spice: 0, intimacy: 0, text: {hu: "egy kolléga, aki hangosan körmöt vág", en: "a colleague clipping their nails out loud"}}
 - {id: darka-0266, spice: 0, intimacy: 0, text: {hu: "egy irodai titok, amelyet a takarító is tud", en: "an office secret even the cleaner knows"}}
-- {id: darka-0267, spice: 0, intimacy: 0, text: {hu: "a hajóorrtól tanácsot kérő kapitány", en: "a captain asking the ship's bow for advice"}}
+- {id: darka-0267, spice: 0, intimacy: 0, text: {hu: "egy kapitány, aki elsőként hagyta el a hajót", en: "a captain who left the ship first"}}
 - {id: darka-0268, spice: 0, intimacy: 0, text: {hu: "egy karácsonyi ajándék a főnöktől, a nevem nélkül", en: "a Christmas gift from the boss with no name on it"}}
 - {id: darka-0269, spice: 0, intimacy: 0, text: {hu: "egy nyugdíjas búcsúztató, amelyre senki sem ért rá", en: "a retirement do nobody had time for"}}
 - {id: darka-0270, spice: 0, intimacy: 0, text: {hu: "egy csendes jajkiáltás az irodai mosogatóból", en: "a quiet cry from the office sink"}}
@@ -279,14 +279,14 @@
 - {id: darka-0278, spice: 0, intimacy: 0, text: {hu: "egy bolhapiacon vett doboz, amely zümmög", en: "a flea market box that hums"}}
 - {id: darka-0279, spice: 0, intimacy: 0, text: {hu: "egy régi lakáskulcs, amely egy ismeretlen ajtót nyit", en: "an old key opening a door nobody knows"}}
 - {id: darka-0280, spice: 0, intimacy: 0, text: {hu: "egy szerelmes levél, rossz szomszédnak bedobva", en: "a love letter posted to the wrong neighbour"}}
-- {id: darka-0281, spice: 0, intimacy: 0, text: {hu: "a váróteremben várakozó váróteremőr", en: "a waiting room guard waiting in the waiting room"}}
+- {id: darka-0281, spice: 0, intimacy: 0, text: {hu: "egy várakozó, aki már elfelejtette, mire vár", en: "a patient who forgot what they were waiting for"}}
 - {id: darka-0282, spice: 0, intimacy: 0, text: {hu: "egy házassági tanácsadó, aki épp válik", en: "a marriage counsellor mid divorce"}}
 - {id: darka-0283, spice: 0, intimacy: 0, text: {hu: "egy gyűrű, amely az előző menyasszonytól maradt", en: "a ring left over from the last fiancée"}}
 - {id: darka-0284, spice: 0, intimacy: 0, text: {hu: "egy anyós, aki pótkulcsot csináltatott", en: "a mother-in-law who had a spare key cut"}}
 - {id: darka-0285, spice: 0, intimacy: 0, text: {hu: "egy após, aki mindent videóra vesz", en: "a father-in-law filming everything"}}
 - {id: darka-0286, spice: 0, intimacy: 0, text: {hu: "egy gyermeki őszinteség a gyászoló vendégek előtt", en: "brutal honesty in front of the mourners"}}
 - {id: darka-0287, spice: 0, intimacy: 0, text: {hu: "egy vacsoravendég, aki a harmadik napja marad", en: "a dinner guest now on day three"}}
-- {id: darka-0288, spice: 0, intimacy: 0, text: {hu: "egy alvó mesehőst ébresztő altató", en: "a lullaby waking a sleeping fairytale hero"}}
+- {id: darka-0288, spice: 0, intimacy: 0, text: {hu: "egy altatódal, amelytől mindenki örökre elalszik", en: "a lullaby that puts everyone to sleep forever"}}
 - {id: darka-0289, spice: 0, intimacy: 0, text: {hu: "egy vendégágy, amelyből nincs menekvés", en: "a guest bed with no escape"}}
 - {id: darka-0290, spice: 0, intimacy: 0, text: {hu: "egy nyaralás a család teljes haragosaival", en: "a holiday with every relative I am feuding with"}}
 - {id: darka-0291, spice: 0, intimacy: 0, text: {hu: "a padláson tárolt elveszett kontinens", en: "a lost continent stored in the attic"}}
@@ -297,156 +297,156 @@
 - {id: darka-0296, spice: 0, intimacy: 0, text: {hu: "egy benzinkút, amely sosem zárt be, és sosem nyitott ki", en: "a petrol station that never closed and never opened"}}
 - {id: darka-0297, spice: 0, intimacy: 0, text: {hu: "egy hajókirándulás kapitány nélkül", en: "a boat trip with no captain"}}
 - {id: darka-0298, spice: 0, intimacy: 0, text: {hu: "egy fagylaltért sorakozó pingvincsalád", en: "a penguin family queuing for ice cream"}}
-- {id: darka-0299, spice: 0, intimacy: 0, text: {hu: "a szökőkutat meglátogató tengeri hullám", en: "a sea wave visiting a fountain"}}
+- {id: darka-0299, spice: 0, intimacy: 0, text: {hu: "egy szökőkút, amely visszaadja a kívánságokat", en: "a fountain that hands wishes back"}}
 - {id: darka-0300, spice: 0, intimacy: 0, text: {hu: "egy koncertre behangolt kapucsengő", en: "a doorbell tuned up for a concert"}}
 - {id: darka-0301, spice: 1, intimacy: 1, text: {hu: "a nyitóbeszéd közben elfogyó levegő", en: "the air running out during the opening speech"}}
 - {id: darka-0302, spice: 1, intimacy: 1, text: {hu: "egy vendég, aki hazavitte az asztaldíszt", en: "a guest who took the centrepiece home"}}
-- {id: darka-0303, spice: 1, intimacy: 1, text: {hu: "a tortaszeletért kialakult asztali határvita", en: "a border dispute at the table over a slice of cake"}}
+- {id: darka-0303, spice: 1, intimacy: 1, text: {hu: "egy szelet tortáért kirobbant családi háború", en: "a family war over one slice of cake"}}
 - {id: darka-0304, spice: 1, intimacy: 1, text: {hu: "egy bók, amit mindenki sértésnek hallott", en: "a compliment everyone heard as an insult"}}
 - {id: darka-0305, spice: 1, intimacy: 1, text: {hu: "a bemutatkozás, amelyből névfelejtő verseny lett", en: "an introduction that became a name-forgetting contest"}}
-- {id: darka-0306, spice: 1, intimacy: 1, text: {hu: "egy házigazda, aki saját vendégeit ültette lépcsőre", en: "a host who seated their own guests on the stairs"}}
+- {id: darka-0306, spice: 1, intimacy: 1, text: {hu: "egy házigazda, aki belépőt szed a saját bulijára", en: "a host charging entry to their own party"}}
 - {id: darka-0307, spice: 1, intimacy: 1, text: {hu: "a csapatnév, amit senki nem vállalt", en: "a team name nobody would own up to"}}
 - {id: darka-0308, spice: 1, intimacy: 1, text: {hu: "egy tánclépés, amelyből asztaldíszborulás lett", en: "a dance step that toppled the table decorations"}}
 - {id: darka-0309, spice: 1, intimacy: 1, text: {hu: "a pirítós, amelyért két szakács megsértődött", en: "the toast that offended two chefs"}}
 - {id: darka-0310, spice: 1, intimacy: 1, text: {hu: "egy köszöntés, amely rossz ünnepeltnek szólt", en: "a greeting addressed to the wrong birthday person"}}
-- {id: darka-0311, spice: 1, intimacy: 1, text: {hu: "a kirándulás, amelynek vezetője eltévesztette a parkolót", en: "a hike whose leader picked the wrong car park"}}
+- {id: darka-0311, spice: 1, intimacy: 1, text: {hu: "egy túravezető, aki az első kanyarban sírni kezdett", en: "a tour guide who began crying at the first bend"}}
 - {id: darka-0312, spice: 1, intimacy: 1, text: {hu: "egy jelmez, amit mindenki másnak ismert fel", en: "a costume everyone recognised as something else"}}
 - {id: darka-0313, spice: 1, intimacy: 1, text: {hu: "a meghívó, amelyről lemaradt a házigazda neve", en: "an invitation that left off the host's name"}}
 - {id: darka-0314, spice: 1, intimacy: 1, text: {hu: "egy játékvezető, aki magának ítélte a díjat", en: "a referee who awarded himself the prize"}}
 - {id: darka-0315, spice: 1, intimacy: 1, text: {hu: "a vendégkönyvbe írt búcsú, amely túl korán érkezett", en: "a farewell in the guest book that came far too early"}}
-- {id: darka-0316, spice: 1, intimacy: 1, text: {hu: "egy sütemény, amelyet mindenki másnak kínált", en: "a cake everyone offered to somebody else"}}
+- {id: darka-0316, spice: 1, intimacy: 1, text: {hu: "egy házi sütemény, amelyet a kutya is visszautasított", en: "a homemade cake even the dog refused"}}
 - {id: darka-0317, spice: 1, intimacy: 1, text: {hu: "a közös fotózásból kimaradt ünnepelt", en: "a guest of honour left out of the group photo"}}
 - {id: darka-0318, spice: 1, intimacy: 1, text: {hu: "egy asztaltársaság, amely külön desszertet követelt", en: "a table demanding its own dessert"}}
-- {id: darka-0319, spice: 1, intimacy: 1, text: {hu: "a túravezető, akit a csoport vezetett vissza", en: "a tour guide the group had to lead back"}}
-- {id: darka-0320, spice: 1, intimacy: 1, text: {hu: "egy szavalat, amely alatt elfogyott az ünnepi menü", en: "a recital during which the festive menu ran out"}}
+- {id: darka-0319, spice: 1, intimacy: 1, text: {hu: "egy túravezető, akit a csoport szavazással leváltott", en: "a tour guide voted out by the group"}}
+- {id: darka-0320, spice: 1, intimacy: 1, text: {hu: "egy saját költésű vers, tizennyolc versszakban", en: "a self-written poem in eighteen verses"}}
 - {id: darka-0321, spice: 1, intimacy: 1, text: {hu: "a névkártya, amely két vendéget összeveszített", en: "a name card that set two guests against each other"}}
 - {id: darka-0322, spice: 1, intimacy: 1, text: {hu: "egy vetélkedő, amit a zsűri veszített el", en: "a quiz the jury managed to lose"}}
-- {id: darka-0323, spice: 1, intimacy: 1, text: {hu: "a leves, amelyről minden vendég mást állított", en: "a soup every guest described differently"}}
+- {id: darka-0323, spice: 1, intimacy: 1, text: {hu: "egy leves, amelyről senki nem tudja, mi volt", en: "a soup nobody can identify"}}
 - {id: darka-0324, spice: 1, intimacy: 1, text: {hu: "egy ajándékcsere, amelyből tulajdonjogi tárgyalás lett", en: "a gift swap that turned into an ownership hearing"}}
 - {id: darka-0325, spice: 1, intimacy: 1, text: {hu: "a keringő, amely a ruhafogasnál ért véget", en: "a waltz that ended at the coat rack"}}
 - {id: darka-0326, spice: 1, intimacy: 1, text: {hu: "egy szónok, aki saját bemutatását is megtapsolta", en: "a speaker who applauded his own introduction"}}
 - {id: darka-0327, spice: 1, intimacy: 1, text: {hu: "a társasjáték, amelyből házszabályalkotó gyűlés lett", en: "a board game that became a house rules assembly"}}
-- {id: darka-0328, spice: 1, intimacy: 1, text: {hu: "egy vendég, aki a házigazdának adott takarítási tanácsot", en: "a guest giving the host cleaning advice"}}
+- {id: darka-0328, spice: 1, intimacy: 1, text: {hu: "egy vendég, aki fehér kesztyűben ellenőrzi a port", en: "a guest checking for dust in white gloves"}}
 - {id: darka-0329, spice: 1, intimacy: 1, text: {hu: "a koszorú, amelyet mindenki más ünnepre hozott", en: "a wreath everyone else brought to a different occasion"}}
 - {id: darka-0330, spice: 1, intimacy: 1, text: {hu: "egy piknik, ahol a takaró fontosabb vendég lett", en: "a picnic where the blanket became the main guest"}}
 - {id: darka-0331, spice: 1, intimacy: 1, text: {hu: "a karaokeest, amelyről a mikrofon menekült", en: "a karaoke night the microphone fled from"}}
 - {id: darka-0332, spice: 1, intimacy: 1, text: {hu: "egy névnap, amelyre maga az ünnepelt sem számított", en: "a name day not even its owner expected"}}
 - {id: darka-0333, spice: 1, intimacy: 1, text: {hu: "a szomszéd, aki bemutatkozás helyett kertet bírált", en: "a neighbour who reviewed the garden instead of saying hello"}}
-- {id: darka-0334, spice: 1, intimacy: 1, text: {hu: "egy csapatfotó, amelyen csak a fényképész mosolygott", en: "a group photo where only the photographer smiled"}}
+- {id: darka-0334, spice: 1, intimacy: 1, text: {hu: "egy csoportkép, amelyről engem kivágtak", en: "a group photo I was cropped out of"}}
 - {id: darka-0335, spice: 1, intimacy: 1, text: {hu: "a vendégségben újraosztott ülésrend", en: "a seating plan redealt halfway through the visit"}}
 - {id: darka-0336, spice: 1, intimacy: 1, text: {hu: "egy főzőverseny, amelynek győztese elvitte a sót", en: "a cooking contest whose winner walked off with the salt"}}
 - {id: darka-0337, spice: 1, intimacy: 1, text: {hu: "a jelmezes felvonulás, amelyen senki nem ismerte fel a szervezőt", en: "a costume parade where nobody recognised the organiser"}}
-- {id: darka-0338, spice: 1, intimacy: 1, text: {hu: "egy pohárköszöntő, amely közben mindenki helyet cserélt", en: "a toast during which everyone swapped seats"}}
+- {id: darka-0338, spice: 1, intimacy: 1, text: {hu: "egy pohárköszöntő, amely alatt lement a nap", en: "a toast during which the sun went down"}}
 - {id: darka-0339, spice: 1, intimacy: 1, text: {hu: "a sült, amelyért a házigazda a sütőt hibáztatta", en: "a roast the host blamed on the oven"}}
 - {id: darka-0340, spice: 1, intimacy: 1, text: {hu: "egy kerti verseny, amelyből locsolási vita támadt", en: "a garden contest that sparked a watering dispute"}}
 - {id: darka-0341, spice: 1, intimacy: 1, text: {hu: "a vendég, aki távozáskor újra bemutatkozott", en: "a guest who introduced themselves again on leaving"}}
-- {id: darka-0342, spice: 1, intimacy: 1, text: {hu: "egy székfoglaló, amelyből területi követelés lett", en: "an inaugural speech that became a territorial claim"}}
+- {id: darka-0342, spice: 1, intimacy: 1, text: {hu: "a nagybácsi, aki mindent jobban tud", en: "an uncle who knows everything better"}}
 - {id: darka-0343, spice: 1, intimacy: 1, text: {hu: "a zsűritag, aki saját tortáját pontozta", en: "a judge scoring his own cake"}}
 - {id: darka-0344, spice: 1, intimacy: 1, text: {hu: "egy köszönetnyilvánítás, amelyből kimaradt a segítő", en: "a thank you speech that left out the helper"}}
 - {id: darka-0345, spice: 1, intimacy: 1, text: {hu: "a közös éneklés, amelyet mindenki más hangnemben kezdett", en: "a sing-along everyone started in a different key"}}
 - {id: darka-0346, spice: 1, intimacy: 1, text: {hu: "egy ajándék, amelyet a készítője ismert fel először", en: "a present its own maker recognised first"}}
-- {id: darka-0347, spice: 1, intimacy: 1, text: {hu: "a teremavatás, amelyre rossz kulcs érkezett", en: "a hall opening with the wrong key delivered"}}
+- {id: darka-0347, spice: 1, intimacy: 1, text: {hu: "az a barát, aki csak költözéskor nem ér rá", en: "the friend who is only busy when you move house"}}
 - {id: darka-0348, spice: 1, intimacy: 1, text: {hu: "egy vendéglátó, aki a desszertet nevezte főételnek", en: "a host who called the dessert the main course"}}
 - {id: darka-0349, spice: 1, intimacy: 1, text: {hu: "a táncpartner, aki a kabátfogast vezette fel", en: "a dance partner who led the coat rack onto the floor"}}
-- {id: darka-0350, spice: 1, intimacy: 1, text: {hu: "egy szomszédünnep, amelyen mindenki kerítést mért", en: "a street party where everyone measured fences"}}
+- {id: darka-0350, spice: 1, intimacy: 1, text: {hu: "egy szomszéd, aki a kerítést éjjel odébb tolja", en: "a neighbour who moves the fence at night"}}
 - {id: darka-0351, spice: 1, intimacy: 1, text: {hu: "a társasjátékos, aki a szabálymagyarázat alatt nyert", en: "a player who won during the rules explanation"}}
 - {id: darka-0352, spice: 1, intimacy: 1, text: {hu: "egy virágcsokor, amelyet az ajándékozó hazakért", en: "a bouquet the giver asked to take back home"}}
-- {id: darka-0353, spice: 1, intimacy: 1, text: {hu: "a csapatépítés, amelyen mindenki külön asztalhoz ült", en: "a team-building day with everyone at separate tables"}}
+- {id: darka-0353, spice: 1, intimacy: 1, text: {hu: "egy csapatépítő, amely után hárman felmondtak", en: "a team-building day after which three people resigned"}}
 - {id: darka-0354, spice: 1, intimacy: 1, text: {hu: "egy díszbeszéd, amely a születésnapost máshogy nevezte", en: "a speech that called the birthday person something else"}}
-- {id: darka-0355, spice: 1, intimacy: 1, text: {hu: "a vendég, aki a házigazdától kérte a vendéglistát", en: "a guest asking the host for the guest list"}}
+- {id: darka-0355, spice: 1, intimacy: 1, text: {hu: "egy vendég, akit senki sem hívott meg", en: "a guest nobody admits to inviting"}}
 - {id: darka-0356, spice: 1, intimacy: 1, text: {hu: "egy kvíz, amelyben a kérdező is megbukott", en: "a quiz where even the quizmaster failed"}}
 - {id: darka-0357, spice: 1, intimacy: 1, text: {hu: "a sütiverseny, ahol minden díjat a cukrász rokona kapott", en: "a baking contest where the baker's relative won everything"}}
 - {id: darka-0358, spice: 1, intimacy: 1, text: {hu: "egy kirándulás, amelyet a büfénél feladtak", en: "a hike abandoned at the snack bar"}}
 - {id: darka-0359, spice: 1, intimacy: 1, text: {hu: "a zenekar, amely saját bevonulását is lekéste", en: "a band that missed its own entrance"}}
 - {id: darka-0360, spice: 1, intimacy: 1, text: {hu: "egy ajándékzacskó, amelyből az árcédula köszönt ki", en: "a gift bag with the price tag waving hello"}}
 - {id: darka-0361, spice: 1, intimacy: 1, text: {hu: "a vendég, aki a házigazda receptjét javítgatta", en: "a guest who kept correcting the host's recipe"}}
-- {id: darka-0362, spice: 1, intimacy: 1, text: {hu: "egy ünnepség, ahol a szalagot rossz oldalon vágták át", en: "a ceremony where the ribbon was cut on the wrong side"}}
+- {id: darka-0362, spice: 1, intimacy: 1, text: {hu: "egy önként jelentkező, akit senki sem választott", en: "a volunteer nobody picked"}}
 - {id: darka-0363, spice: 1, intimacy: 1, text: {hu: "a versmondó, aki a zsűri nevét kérte súgásnak", en: "a reciter asking the jury's name as a prompt"}}
-- {id: darka-0364, spice: 1, intimacy: 1, text: {hu: "egy közös főzés, amelyen mindenki főszakács lett", en: "a cooking session where everyone became head chef"}}
+- {id: darka-0364, spice: 1, intimacy: 1, text: {hu: "hét szakács és egyetlen odaégett tojás", en: "seven chefs and one burnt egg"}}
 - {id: darka-0365, spice: 1, intimacy: 1, text: {hu: "a torta, amelyért a vendégek újra sorba álltak", en: "a cake the guests queued up for again"}}
 - {id: darka-0366, spice: 1, intimacy: 1, text: {hu: "egy iskolai találkozó, ahol senki nem ismerte a szervezőt", en: "a school reunion where nobody knew the organiser"}}
-- {id: darka-0367, spice: 1, intimacy: 1, text: {hu: "a bálterem, amelyben a büfénél alakult ki táncparkett", en: "a ballroom where the dance floor formed by the buffet"}}
+- {id: darka-0367, spice: 1, intimacy: 1, text: {hu: "az anyukám profilképe a táncparkettről", en: "my mum's profile picture from the dance floor"}}
 - {id: darka-0368, spice: 1, intimacy: 1, text: {hu: "egy játékos, aki a díjat már kezdéskor átvette", en: "a player who collected the prize at kick-off"}}
-- {id: darka-0369, spice: 1, intimacy: 1, text: {hu: "a vendég, aki a bejáratot ruhatárnak nézte", en: "a guest who mistook the entrance for the cloakroom"}}
+- {id: darka-0369, spice: 1, intimacy: 1, text: {hu: "egy vendég, aki pizsamában érkezett", en: "a guest who arrived in pyjamas"}}
 - {id: darka-0370, spice: 1, intimacy: 1, text: {hu: "egy búcsúzkodás, amely újabb vacsorába torkollott", en: "a goodbye that turned into another dinner"}}
 - {id: darka-0371, spice: 1, intimacy: 1, text: {hu: "a házigazda, aki a saját sütijét dicsérte idegenként", en: "a host praising their own cake as if a stranger"}}
 - {id: darka-0372, spice: 1, intimacy: 1, text: {hu: "egy versenykiírás, amelyből a nyeremény kimaradt", en: "a contest announcement that forgot the prize"}}
 - {id: darka-0373, spice: 1, intimacy: 1, text: {hu: "a névsorolvasás, amelyen a szervező nem jelentkezett", en: "a roll call where the organiser did not answer"}}
 - {id: darka-0374, spice: 1, intimacy: 1, text: {hu: "egy tánctanár, akit a kezdők vezettek körbe", en: "a dance teacher led around by the beginners"}}
 - {id: darka-0375, spice: 1, intimacy: 1, text: {hu: "a szomszéd, aki a sövény fölött osztott főzési tanácsokat", en: "a neighbour handing out cooking advice over the hedge"}}
-- {id: darka-0376, spice: 1, intimacy: 1, text: {hu: "egy menükártya, amely több vitát keltett a vacsoránál", en: "a menu card that caused more debate than the dinner"}}
+- {id: darka-0376, spice: 1, intimacy: 1, text: {hu: "egy étlap, amelyen minden fogás bocsánatot kér", en: "a menu on which every dish apologises"}}
 - {id: darka-0377, spice: 1, intimacy: 1, text: {hu: "a vendég, aki a házirendet ünnepi műsornak hitte", en: "a guest who took the house rules for a festive performance"}}
 - {id: darka-0378, spice: 1, intimacy: 1, text: {hu: "egy díjátadó, ahol a díjazott adta át a díjakat", en: "an award ceremony where the winner handed out the awards"}}
-- {id: darka-0379, spice: 1, intimacy: 1, text: {hu: "a kirándulók, akik a kilátás előtt leültek uzsonnázni", en: "hikers who sat down for a snack just before the view"}}
+- {id: darka-0379, spice: 1, intimacy: 1, text: {hu: "egy kilátó, ahonnan csak a köd látszik", en: "a viewpoint with a view of nothing but fog"}}
 - {id: darka-0380, spice: 1, intimacy: 1, text: {hu: "egy köszöntő, amelyet a születésnapos félbeszakított", en: "a speech the birthday person interrupted"}}
 - {id: darka-0381, spice: 1, intimacy: 1, text: {hu: "a csapatkapitány, aki mindenkit tartaléknak nevezett", en: "a team captain calling everyone a substitute"}}
 - {id: darka-0382, spice: 1, intimacy: 1, text: {hu: "egy ajándék, amelyet háromszor adtak tovább ugyanott", en: "a present regifted three times in the same room"}}
-- {id: darka-0383, spice: 1, intimacy: 1, text: {hu: "a tálalás, amelyből mindenki saját adagját mentette", en: "a serving where everyone rescued their own portion"}}
+- {id: darka-0383, spice: 1, intimacy: 1, text: {hu: "a főfogás, amely visszanézett", en: "a main course that stared back"}}
 - {id: darka-0384, spice: 1, intimacy: 1, text: {hu: "egy kerti parti, amelyen a napernyő kapta a főhelyet", en: "a garden party where the parasol got the place of honour"}}
 - {id: darka-0385, spice: 1, intimacy: 1, text: {hu: "a meghívott, aki a házigazdát is igazoltatta", en: "an invitee who asked the host for ID"}}
 - {id: darka-0386, spice: 1, intimacy: 1, text: {hu: "egy zsúr, amelyen a felnőttek vitáztak a szabályokon", en: "a party where the grown-ups argued over the rules"}}
 - {id: darka-0387, spice: 1, intimacy: 1, text: {hu: "a szónok, aki a búcsú előtt új beszédet kezdett", en: "a speaker starting a new speech just before goodbye"}}
-- {id: darka-0388, spice: 1, intimacy: 1, text: {hu: "egy cserepes növény, amelyet minden vendég másnak adott", en: "a potted plant every guest passed to someone else"}}
+- {id: darka-0388, spice: 1, intimacy: 1, text: {hu: "egy szobanövény, amely már a harmadik gazdáját temeti", en: "a house plant burying its third owner"}}
 - {id: darka-0389, spice: 1, intimacy: 1, text: {hu: "a vacsora, amelyen a szakács kért receptet", en: "a dinner where the chef asked for the recipe"}}
-- {id: darka-0390, spice: 1, intimacy: 1, text: {hu: "egy társaság, amely a kezdést ünnepelte zárásig", en: "a group celebrating the start until closing time"}}
+- {id: darka-0390, spice: 1, intimacy: 1, text: {hu: "egy társaság, amely kedden kezdte és nem hagyta abba", en: "a crowd that started on Tuesday and never stopped"}}
 - {id: darka-0391, spice: 1, intimacy: 1, text: {hu: "a játék, amelyből a győztes saját magát zárta ki", en: "a game where the winner disqualified himself"}}
 - {id: darka-0392, spice: 1, intimacy: 1, text: {hu: "egy jelmezverseny, amelyen a zsűri öltözött be legjobban", en: "a costume contest where the jury dressed up best"}}
 - {id: darka-0393, spice: 1, intimacy: 1, text: {hu: "a házigazda, aki a saját székére foglalást kért", en: "a host who needed a reservation for their own chair"}}
-- {id: darka-0394, spice: 1, intimacy: 1, text: {hu: "egy kirándulócsapat, amely a térkép szélén fordult vissza", en: "a hiking group that turned back at the edge of the map"}}
+- {id: darka-0394, spice: 1, intimacy: 1, text: {hu: "egy túracsapat, amely egy fővel kevesebben tért vissza", en: "a hiking group that came back one short"}}
 - {id: darka-0395, spice: 1, intimacy: 1, text: {hu: "a szavaló, aki a vers helyett a műsorfüzetet mondta", en: "a reciter who read the programme instead of the poem"}}
-- {id: darka-0396, spice: 1, intimacy: 1, text: {hu: "egy vendég, aki a díszpárnát ültette maga mellé", en: "a guest who seated a cushion next to themselves"}}
+- {id: darka-0396, spice: 1, intimacy: 1, text: {hu: "egy vendég, aki a díszpárnával beszélget", en: "a guest deep in talks with a cushion"}}
 - {id: darka-0397, spice: 1, intimacy: 1, text: {hu: "a pite, amelyből a zsűri csak a tányért találta", en: "a pie of which the jury found only the plate"}}
 - {id: darka-0398, spice: 1, intimacy: 1, text: {hu: "egy ünnepi menet, amelyet a szervező rossz irányba indított", en: "a parade the organiser sent off in the wrong direction"}}
 - {id: darka-0399, spice: 1, intimacy: 1, text: {hu: "a kórustag, aki egyedül kezdte a ráadást", en: "a choir member who began the encore alone"}}
-- {id: darka-0400, spice: 1, intimacy: 1, text: {hu: "egy szomszéd, aki a kerti széket sajátjának nevezte", en: "a neighbour claiming the garden chair as theirs"}}
+- {id: darka-0400, spice: 1, intimacy: 1, text: {hu: "egy szomszéd távcsővel és nagyon sok idővel", en: "a neighbour with binoculars and a lot of time"}}
 - {id: darka-0401, spice: 1, intimacy: 1, text: {hu: "a csapat, amely a rajt előtt kiosztotta az érmeket", en: "a team that handed out the medals before the start"}}
 - {id: darka-0402, spice: 1, intimacy: 1, text: {hu: "egy vendégkönyv, amelyben a házigazda válaszolt magának", en: "a guest book where the host replied to himself"}}
-- {id: darka-0403, spice: 1, intimacy: 1, text: {hu: "a felszolgáló, aki a menüt a szakácstól kérdezte", en: "a server asking the chef what was on the menu"}}
+- {id: darka-0403, spice: 1, intimacy: 1, text: {hu: "egy pincér, aki csak a fejét rázza", en: "a waiter who just shakes his head"}}
 - {id: darka-0404, spice: 1, intimacy: 1, text: {hu: "egy ünnepelt, aki más gyertyáit fújta el", en: "a guest of honour blowing out someone else's candles"}}
 - {id: darka-0405, spice: 1, intimacy: 1, text: {hu: "a süteményes tál, amely körül diplomáciai tárgyalás kezdődött", en: "a cake platter that sparked diplomatic talks"}}
 - {id: darka-0406, spice: 1, intimacy: 1, text: {hu: "egy bújócska, amelyben mindenki ugyanoda bújt", en: "a game of hide and seek where everyone hid in one spot"}}
 - {id: darka-0407, spice: 1, intimacy: 1, text: {hu: "a vendég, aki a köszöntő helyett bevásárlólistát olvasott", en: "a guest reading a shopping list instead of a toast"}}
-- {id: darka-0408, spice: 1, intimacy: 1, text: {hu: "egy szervező, aki a résztvevőktől kérte a programot", en: "an organiser asking the participants for the programme"}}
+- {id: darka-0408, spice: 1, intimacy: 1, text: {hu: "egy szervező, aki a kezdéskor lelépett", en: "an organiser who fled as things started"}}
 - {id: darka-0409, spice: 1, intimacy: 1, text: {hu: "a táncverseny, amelyen a bíró botlott el először", en: "a dance contest where the judge tripped first"}}
-- {id: darka-0410, spice: 1, intimacy: 1, text: {hu: "egy névtábla, amelyet mindenki javítgatott", en: "a name plate everyone kept correcting"}}
+- {id: darka-0410, spice: 1, intimacy: 1, text: {hu: "egy névtábla, rajta csak annyi, hogy ő az", en: "a name badge that just says that one"}}
 - {id: darka-0411, spice: 1, intimacy: 1, text: {hu: "a piknik, amelyen a házigazda a kosarat ültette maga mellé", en: "a picnic where the host seated the basket next to them"}}
 - {id: darka-0412, spice: 1, intimacy: 1, text: {hu: "egy vendég, aki a vacsorát előételnek nézte", en: "a guest who mistook dinner for the starter"}}
-- {id: darka-0413, spice: 1, intimacy: 1, text: {hu: "a díjazott, aki a saját méltatását folytatta", en: "a winner who carried on his own tribute"}}
+- {id: darka-0413, spice: 1, intimacy: 1, text: {hu: "egy köszönőbeszéd, amelyben mindenki szóba került, csak én nem", en: "a thank-you speech naming everyone but me"}}
 - {id: darka-0414, spice: 1, intimacy: 1, text: {hu: "egy közös játék, amelyben a bíró is fellebbezett", en: "a group game where even the referee appealed"}}
 - {id: darka-0415, spice: 1, intimacy: 1, text: {hu: "a szomszéd, aki a virágágyásnak tartott beszédet", en: "a neighbour giving a speech to the flower bed"}}
 - {id: darka-0416, spice: 1, intimacy: 1, text: {hu: "egy sütikóstoló, amelyen a recept lett a főszereplő", en: "a cake tasting where the recipe stole the show"}}
 - {id: darka-0417, spice: 1, intimacy: 1, text: {hu: "a színpadi bevonulás, amely a ruhatárba vezetett", en: "a stage entrance that led into the cloakroom"}}
-- {id: darka-0418, spice: 1, intimacy: 1, text: {hu: "egy vendég, aki a házszám alapján választott asztalt", en: "a guest choosing a table by the house number"}}
+- {id: darka-0418, spice: 1, intimacy: 1, text: {hu: "egy vendég, aki véletlenül másik esküvőre ment", en: "a guest who went to the wrong wedding"}}
 - {id: darka-0419, spice: 1, intimacy: 1, text: {hu: "a tábortűz, amely körül mindenki más történetet fejezett be", en: "a campfire where everyone finished a different story"}}
-- {id: darka-0420, spice: 1, intimacy: 1, text: {hu: "egy koccintás, amelyből pohárszámlálás lett", en: "a toast that turned into a glass count"}}
+- {id: darka-0420, spice: 1, intimacy: 1, text: {hu: "egy koccintás, amelyet csak a szőnyeg élvezett", en: "a toast only the carpet enjoyed"}}
 - {id: darka-0421, spice: 1, intimacy: 1, text: {hu: "a túravezető, aki a saját jelzését követte körbe", en: "a tour guide following his own markers in circles"}}
 - {id: darka-0422, spice: 1, intimacy: 1, text: {hu: "egy asztaldísz, amely eltakarta az ünnepeltet", en: "a centrepiece that hid the guest of honour"}}
-- {id: darka-0423, spice: 1, intimacy: 1, text: {hu: "a vetélkedő, amelynek kérdéseit a közönség javította", en: "a quiz whose questions the audience corrected"}}
-- {id: darka-0424, spice: 1, intimacy: 1, text: {hu: "egy szomszédtalálkozó, amelyen a kapu maradt nyitva", en: "a neighbourhood meet-up where the gate stayed open"}}
+- {id: darka-0423, spice: 1, intimacy: 1, text: {hu: "egy kvíz, amelynek minden válasza az én exem", en: "a quiz where every answer is my ex"}}
+- {id: darka-0424, spice: 1, intimacy: 1, text: {hu: "egy lakógyűlés, ahol már név szerint szavaznak ellenem", en: "a residents' meeting voting against me by name"}}
 - {id: darka-0425, spice: 1, intimacy: 1, text: {hu: "a vendég, aki a házigazdának tartotta a pincért", en: "a guest who took the waiter for the host"}}
-- {id: darka-0426, spice: 1, intimacy: 1, text: {hu: "egy táncrend, amelyet mindenki más sorrendben olvasott", en: "a dance order everyone read differently"}}
+- {id: darka-0426, spice: 1, intimacy: 1, text: {hu: "egy tánc, amely után orvost kellett hívni", en: "a dance that called for a doctor"}}
 - {id: darka-0427, spice: 1, intimacy: 1, text: {hu: "a meglepetés, amelyre az ünnepelt hívta fel a figyelmet", en: "a surprise the guest of honour pointed out"}}
-- {id: darka-0428, spice: 1, intimacy: 1, text: {hu: "egy énekkar, amely a közönséget kérte fel szólóra", en: "a choir calling the audience up for a solo"}}
+- {id: darka-0428, spice: 1, intimacy: 1, text: {hu: "egy kórus, amelyből csak a hamis hang hallatszik", en: "a choir in which only the wrong note is audible"}}
 - {id: darka-0429, spice: 1, intimacy: 1, text: {hu: "a csapatvezető, aki magának osztotta a szünetet", en: "a team leader who awarded himself the break"}}
 - {id: darka-0430, spice: 1, intimacy: 1, text: {hu: "egy sütemény, amelyet a zsűri asztaldísznek nézett", en: "a cake the jury mistook for a table decoration"}}
-- {id: darka-0431, spice: 1, intimacy: 1, text: {hu: "a vendég, aki a kabátját fogadta régi ismerősként", en: "a guest greeting their own coat as an old friend"}}
+- {id: darka-0431, spice: 1, intimacy: 1, text: {hu: "egy vendég, aki már a kabátját is köszöntötte", en: "a guest who has started greeting coats"}}
 - {id: darka-0432, spice: 1, intimacy: 1, text: {hu: "egy kirándulás, amelyen a csoport a büfé nyitására várt", en: "a hike where the group waited for the snack bar to open"}}
 - {id: darka-0433, spice: 1, intimacy: 1, text: {hu: "a pohárköszöntő, amelyből a poharak lemaradtak", en: "a toast with the glasses left out"}}
-- {id: darka-0434, spice: 1, intimacy: 1, text: {hu: "egy közös vacsora, amelyen mindenki más receptet védett", en: "a group dinner where everyone defended a different recipe"}}
+- {id: darka-0434, spice: 1, intimacy: 1, text: {hu: "egy vacsora, ahol mindenki mindenki ellen szövetkezik", en: "a dinner where everyone plots against everyone"}}
 - {id: darka-0435, spice: 1, intimacy: 1, text: {hu: "a jelmez, amely miatt a házigazdát nem engedték be", en: "a costume that got the host refused entry"}}
 - {id: darka-0436, spice: 1, intimacy: 1, text: {hu: "egy versenyző, aki a kezdő sípszót ünnepelte győzelemként", en: "a runner celebrating the starting whistle as victory"}}
 - {id: darka-0437, spice: 1, intimacy: 1, text: {hu: "a szomszéd, aki a házavatón saját házát mutogatta", en: "a neighbour showing off their own house at a housewarming"}}
-- {id: darka-0438, spice: 1, intimacy: 1, text: {hu: "egy ajándék, amelynek csomagolását ünnepelték tovább", en: "a present whose wrapping kept being celebrated"}}
+- {id: darka-0438, spice: 1, intimacy: 1, text: {hu: "egy ajándék, amelynek a doboza volt a jobbik része", en: "a present whose box was the best part"}}
 - {id: darka-0439, spice: 1, intimacy: 1, text: {hu: "a társasjáték, amelyben a dobókocka lett döntőbíró", en: "a board game where the die became the final judge"}}
 - {id: darka-0440, spice: 1, intimacy: 1, text: {hu: "egy vendég, aki a konyhában keresett nézőteret", en: "a guest looking for the auditorium in the kitchen"}}
 - {id: darka-0441, spice: 1, intimacy: 1, text: {hu: "a műsorvezető, aki magát kérte fel konferálásra", en: "a presenter who invited himself to do the announcing"}}
-- {id: darka-0442, spice: 1, intimacy: 1, text: {hu: "egy tálca, amelyet mindenki más asztalhoz irányított", en: "a tray everyone sent to a different table"}}
+- {id: darka-0442, spice: 1, intimacy: 1, text: {hu: "egy tálca, amelyhez senki sem mer hozzányúlni", en: "a tray nobody dares to touch"}}
 - {id: darka-0443, spice: 1, intimacy: 1, text: {hu: "a kirándulók, akik a kiindulópontnál készítettek célfotót", en: "hikers taking a finish photo at the starting point"}}
 - {id: darka-0444, spice: 1, intimacy: 1, text: {hu: "egy névnap, amelyen a torta más nevet viselt", en: "a name day with a different name on the cake"}}
 - {id: darka-0445, spice: 1, intimacy: 1, text: {hu: "a házigazda, aki vendégeitől kérte a házirendet", en: "a host asking the guests for the house rules"}}
 - {id: darka-0446, spice: 1, intimacy: 1, text: {hu: "egy közös tánc, amelyből sorban állás lett", en: "a group dance that turned into a queue"}}
 - {id: darka-0447, spice: 1, intimacy: 1, text: {hu: "a zsűri, amely a saját értékelését díjazta", en: "a jury that gave a prize to its own verdict"}}
-- {id: darka-0448, spice: 1, intimacy: 1, text: {hu: "egy piknikkosár, amelynek tartalmán a szakács is meglepődött", en: "a picnic basket whose contents surprised even the cook"}}
+- {id: darka-0448, spice: 1, intimacy: 1, text: {hu: "egy piknikkosár, amelyben valami megmozdult", en: "a picnic basket in which something moved"}}
 - {id: darka-0449, spice: 1, intimacy: 1, text: {hu: "a vendég, aki a búcsú után újra sorba állt", en: "a guest who queued up again after saying goodbye"}}
 - {id: darka-0450, spice: 1, intimacy: 1, text: {hu: "egy ünnepi bevonulás, amely a hátsó kijáraton ért véget", en: "a festive entrance that ended at the back exit"}}
 - {id: darka-0451, spice: 2, intimacy: 1, text: {hu: "a kifogásként felmutatott lejárt számla", en: "an expired invoice waved as an excuse"}}
@@ -460,7 +460,7 @@
 - {id: darka-0459, spice: 2, intimacy: 1, text: {hu: "a számlák közé rejtett üdülési ajánlat", en: "a holiday offer hidden among the bills"}}
 - {id: darka-0460, spice: 2, intimacy: 1, text: {hu: "egy munkahelyi vita tanújává lett szobanövény", en: "a house plant that witnessed an office row"}}
 - {id: darka-0461, spice: 2, intimacy: 1, text: {hu: "a randevún megérkező fizetési felszólítás", en: "a payment demand arriving on a date"}}
-- {id: darka-0462, spice: 2, intimacy: 1, text: {hu: "egy lakótársi gyűlés elnök nélkül maradt jegyzőkönyve", en: "chairless minutes of a flatmates' meeting"}}
+- {id: darka-0462, spice: 2, intimacy: 1, text: {hu: "egy lakógyűlés, amelyen csak a macska jelent meg", en: "a flat meeting only the cat attended"}}
 - {id: darka-0463, spice: 2, intimacy: 1, text: {hu: "a barát háta mögött elindított panaszáradat", en: "a flood of complaints started behind a friend's back"}}
 - {id: darka-0464, spice: 2, intimacy: 1, text: {hu: "egy félresikerült fizetésemelési tárgyalás", en: "a pay rise negotiation gone wrong"}}
 - {id: darka-0465, spice: 2, intimacy: 1, text: {hu: "a fogorvosi időpontig halogatott fogfájás", en: "a toothache postponed until the dentist appointment"}}
@@ -469,7 +469,7 @@
 - {id: darka-0468, spice: 2, intimacy: 1, text: {hu: "egy üres bankszámlához érkező luxusajánlat", en: "a luxury offer arriving to an empty bank account"}}
 - {id: darka-0469, spice: 2, intimacy: 1, text: {hu: "a munkaidő végén érkező sürgős feladat", en: "an urgent task landing at the end of the workday"}}
 - {id: darka-0470, spice: 2, intimacy: 1, text: {hu: "egy barát által visszakért évek óta őrzött titok", en: "a secret a friend wants back after years"}}
-- {id: darka-0471, spice: 2, intimacy: 1, text: {hu: "a szállásfoglalásból kimaradt második ágy", en: "a second bed missing from the booking"}}
+- {id: darka-0471, spice: 2, intimacy: 1, text: {hu: "egyetlen ágy, három nyaraló", en: "a single bed for three holidaymakers"}}
 - {id: darka-0472, spice: 2, intimacy: 1, text: {hu: "egy kínos csenddel végződő béralku", en: "a salary haggle ending in awkward silence"}}
 - {id: darka-0473, spice: 2, intimacy: 1, text: {hu: "a lejárt ételt rejtő vendégváró tál", en: "a party platter hiding expired food"}}
 - {id: darka-0474, spice: 2, intimacy: 1, text: {hu: "egy iskolai találkozón előkerült régi tartozás", en: "an old debt resurfacing at a school reunion"}}
@@ -479,8 +479,8 @@
 - {id: darka-0478, spice: 2, intimacy: 1, text: {hu: "egy titokban meghosszabbított előfizetés", en: "a secretly renewed subscription"}}
 - {id: darka-0479, spice: 2, intimacy: 1, text: {hu: "a családi ünnepen elszámolt költségvetés", en: "the budget settled up at a family party"}}
 - {id: darka-0480, spice: 2, intimacy: 1, text: {hu: "egy randin felbukkanó kéretlen életvezetési tanács", en: "unsolicited life advice popping up on a date"}}
-- {id: darka-0481, spice: 2, intimacy: 1, text: {hu: "a külföldön elveszett iratokra váró útitárs", en: "a travel companion waiting on documents lost abroad"}}
-- {id: darka-0482, spice: 2, intimacy: 1, text: {hu: "egy munkahelyi értékelés saját magát cáfoló mondata", en: "a self-contradicting line in a work appraisal"}}
+- {id: darka-0481, spice: 2, intimacy: 1, text: {hu: "egy útitárs, aki az én útlevelemmel ment haza", en: "a travel companion who flew home on my passport"}}
+- {id: darka-0482, spice: 2, intimacy: 1, text: {hu: "egy munkahelyi értékelés, amely sóhajjal kezdődik", en: "a work appraisal that begins with a sigh"}}
 - {id: darka-0483, spice: 2, intimacy: 1, text: {hu: "a kölcsönadott pénz helyett érkező kifogás", en: "an excuse arriving instead of the money you lent"}}
 - {id: darka-0484, spice: 2, intimacy: 1, text: {hu: "egy baráti meghívás mögé bújtatott szívességkérés", en: "a favour disguised as a friendly invitation"}}
 - {id: darka-0485, spice: 2, intimacy: 1, text: {hu: "a közös lakásban önálló életet kezdő mosatlan", en: "dirty dishes taking on a life of their own"}}
@@ -488,16 +488,16 @@
 - {id: darka-0487, spice: 2, intimacy: 1, text: {hu: "a hajnali műszakot követelő álmatlanság", en: "insomnia demanding the dawn shift"}}
 - {id: darka-0488, spice: 2, intimacy: 1, text: {hu: "egy elmaradt visszahívásból kinőtt sértődés", en: "a grudge grown out of an unreturned call"}}
 - {id: darka-0489, spice: 2, intimacy: 1, text: {hu: "a szakítást túlélő közös előfizetés", en: "a shared subscription that survived the breakup"}}
-- {id: darka-0490, spice: 2, intimacy: 1, text: {hu: "egy banki ügyintézésre szánt teljes szabadnap", en: "a whole day off set aside for banking"}}
+- {id: darka-0490, spice: 2, intimacy: 1, text: {hu: "egy szabadnap, amelyet a bankban töltöttem", en: "a day off spent at the bank"}}
 - {id: darka-0491, spice: 2, intimacy: 1, text: {hu: "a munkahelyi kávéfőző mellett kötött törékeny béke", en: "a fragile truce struck by the office coffee machine"}}
 - {id: darka-0492, spice: 2, intimacy: 1, text: {hu: "egy régi barát esküvőjén kiosztott gyerekasztal", en: "a seat at the kids' table at an old friend's wedding"}}
 - {id: darka-0493, spice: 2, intimacy: 1, text: {hu: "a bőröndben felejtett visszaútra szánt jegy", en: "a return ticket forgotten in the packed suitcase"}}
 - {id: darka-0494, spice: 2, intimacy: 1, text: {hu: "egy szomszéd panaszából lett lakógyűlési napirend", en: "a neighbour's complaint on the residents' meeting agenda"}}
 - {id: darka-0495, spice: 2, intimacy: 1, text: {hu: "a másnaposságra időzített családi költözés", en: "a family house move timed for your hangover"}}
-- {id: darka-0496, spice: 2, intimacy: 1, text: {hu: "egy rosszul sikerült próbanap emléklapja", en: "a keepsake card from a failed trial day"}}
+- {id: darka-0496, spice: 2, intimacy: 1, text: {hu: "egy próbanap, amely délelőtt tízig tartott", en: "a trial day that lasted until ten in the morning"}}
 - {id: darka-0497, spice: 2, intimacy: 1, text: {hu: "a titokban megvett drága kabát árcédulája", en: "the price tag of a secretly bought coat"}}
 - {id: darka-0498, spice: 2, intimacy: 1, text: {hu: "egy társasági meghívásnak álcázott munkakérés", en: "a work request disguised as a social invite"}}
-- {id: darka-0499, spice: 2, intimacy: 1, text: {hu: "a rendelőben eltöltött teljes ebédszünet", en: "a whole lunch break spent at the clinic"}}
+- {id: darka-0499, spice: 2, intimacy: 1, text: {hu: "egy rendelő, ahol már néven köszöntenek", en: "a clinic that greets me by first name"}}
 - {id: darka-0500, spice: 2, intimacy: 1, text: {hu: "egy ismerősnek küldött téves állásajánlás", en: "a job recommendation sent to the wrong person"}}
 - {id: darka-0501, spice: 2, intimacy: 1, text: {hu: "a közös kasszából hiányzó magyarázat", en: "an explanation missing from the shared kitty"}}
 - {id: darka-0502, spice: 2, intimacy: 1, text: {hu: "egy randevú, amelyen előkerült az ex kutyája", en: "a date where the ex's dog came up"}}
@@ -507,15 +507,15 @@
 - {id: darka-0506, spice: 2, intimacy: 1, text: {hu: "egy főnöki dicséretbe csomagolt túlóra", en: "overtime wrapped in praise from the boss"}}
 - {id: darka-0507, spice: 2, intimacy: 1, text: {hu: "a vásárlási blokkhoz fűzött otthoni magyarázat", en: "a story invented at home to go with a receipt"}}
 - {id: darka-0508, spice: 2, intimacy: 1, text: {hu: "egy online vita másnap is látható nyoma", en: "an online argument still visible the next day"}}
-- {id: darka-0509, spice: 2, intimacy: 1, text: {hu: "a vendégágyban felfedezett házi feladat", en: "homework discovered in the guest bed"}}
+- {id: darka-0509, spice: 2, intimacy: 1, text: {hu: "egy vendégágy, amelyben más már aludt", en: "a guest bed somebody was already asleep in"}}
 - {id: darka-0510, spice: 2, intimacy: 1, text: {hu: "egy régi füllentésre épült osztálytalálkozó", en: "a school reunion built on an old fib"}}
 - {id: darka-0511, spice: 2, intimacy: 1, text: {hu: "a fogorvosi váróban újragondolt prioritások", en: "priorities rethought in the dentist's waiting room"}}
 - {id: darka-0512, spice: 2, intimacy: 1, text: {hu: "egy vissza nem adott lakáskulcs körüli vita", en: "a dispute over an unreturned flat key"}}
-- {id: darka-0513, spice: 2, intimacy: 1, text: {hu: "a születésnapi vacsorát terhelő szervizdíj", en: "a service charge weighing on a birthday dinner"}}
+- {id: darka-0513, spice: 2, intimacy: 1, text: {hu: "egy szervizdíj, amely drágább, mint a vacsora", en: "a service charge higher than the dinner"}}
 - {id: darka-0514, spice: 2, intimacy: 1, text: {hu: "egy másnap reggelre vállalt önkéntes feladat", en: "a volunteering task taken on for a hungover morning"}}
 - {id: darka-0515, spice: 2, intimacy: 1, text: {hu: "a közös nyaralás után kiállított baráti számla", en: "a friendly bill issued after a group holiday"}}
 - {id: darka-0516, spice: 2, intimacy: 1, text: {hu: "egy állásból távozó kollégára hagyott összes feladat", en: "all the tasks dumped on a departing colleague"}}
-- {id: darka-0517, spice: 2, intimacy: 1, text: {hu: "a szülői tanácsként érkező pályamódosítási terv", en: "a career change plan delivered as parental advice"}}
+- {id: darka-0517, spice: 2, intimacy: 1, text: {hu: "anyám karrierterve az én életemre", en: "my mother's career plan for my life"}}
 - {id: darka-0518, spice: 2, intimacy: 1, text: {hu: "egy hibás foglalás miatt osztozó útitárspár", en: "travel partners sharing a bed after a booking mistake"}}
 - {id: darka-0519, spice: 2, intimacy: 1, text: {hu: "a titokban fenntartott második közösségi profil", en: "a secretly maintained second social profile"}}
 - {id: darka-0520, spice: 2, intimacy: 1, text: {hu: "egy soha véget nem érő részletfizetési terv", en: "an instalment plan that never ends"}}
@@ -527,10 +527,10 @@
 - {id: darka-0526, spice: 2, intimacy: 1, text: {hu: "egy másnapos reggelen csörgő ügyfélszolgálat", en: "a customer service call ringing on a hungover morning"}}
 - {id: darka-0527, spice: 2, intimacy: 1, text: {hu: "a házibuli után megmaradt kéretlen takarítás", en: "unwanted cleaning left over from a house party"}}
 - {id: darka-0528, spice: 2, intimacy: 1, text: {hu: "egy régóta halogatott szakmai vizsga behívója", en: "the summons to a long-postponed professional exam"}}
-- {id: darka-0529, spice: 2, intimacy: 1, text: {hu: "a lejáró szerződésre érkező automatikus gratuláció", en: "an automatic congratulations on your expiring contract"}}
+- {id: darka-0529, spice: 2, intimacy: 1, text: {hu: "egy gépi levél, amely a kirúgásomhoz gratulál", en: "an automatic email congratulating me on being fired"}}
 - {id: darka-0530, spice: 2, intimacy: 1, text: {hu: "egy baráti tanácsként tálalt ítélet", en: "a verdict served up as friendly advice"}}
 - {id: darka-0531, spice: 2, intimacy: 1, text: {hu: "a munkahelyen eltűnt hétvégi tervek", en: "weekend plans that vanished at work"}}
-- {id: darka-0532, spice: 2, intimacy: 1, text: {hu: "egy hibásnak bizonyult lakásmegosztási megállapodás", en: "a flat sharing deal that proved to be flawed"}}
+- {id: darka-0532, spice: 2, intimacy: 1, text: {hu: "egy lakótárs, aki ajtó helyett függönyt ígért", en: "a flatmate who promised a curtain instead of a door"}}
 - {id: darka-0533, spice: 2, intimacy: 1, text: {hu: "a családi kölcsönből lett állandó napirend", en: "a family loan that became a standing agenda item"}}
 - {id: darka-0534, spice: 2, intimacy: 1, text: {hu: "egy randevún váratlanul érkező munkahívás", en: "a work call arriving during a date"}}
 - {id: darka-0535, spice: 2, intimacy: 1, text: {hu: "a szállásadó által elhallgatott éjszakai építkezés", en: "night-time building work the landlord never mentioned"}}
@@ -539,10 +539,10 @@
 - {id: darka-0538, spice: 2, intimacy: 1, text: {hu: "egy költözéskor előkerült bontatlan felszólítás", en: "an unopened final demand found while moving"}}
 - {id: darka-0539, spice: 2, intimacy: 1, text: {hu: "a lejárt útlevél mellett megvásárolt repülőjegy", en: "a plane ticket bought with an expired passport"}}
 - {id: darka-0540, spice: 2, intimacy: 1, text: {hu: "egy vendégségben feltálalt sikertelen diéta", en: "a failed diet served up at a dinner party"}}
-- {id: darka-0541, spice: 2, intimacy: 1, text: {hu: "a szakítás után közösen gondozott szobanövény", en: "a house plant cared for jointly after the breakup"}}
+- {id: darka-0541, spice: 2, intimacy: 1, text: {hu: "egy szobanövény közös felügyeleti joggal", en: "a house plant in joint custody"}}
 - {id: darka-0542, spice: 2, intimacy: 1, text: {hu: "egy fizetésemelés helyett kapott motivációs bögre", en: "a motivational mug given instead of a pay rise"}}
 - {id: darka-0543, spice: 2, intimacy: 1, text: {hu: "a barátnak tett ígéretre küldött harmadik emlékeztető", en: "a third reminder of a promise to a friend"}}
-- {id: darka-0544, spice: 2, intimacy: 1, text: {hu: "egy lakótársi szerződésbe foglalt polchossz", en: "a shelf length written into the flatmate agreement"}}
+- {id: darka-0544, spice: 2, intimacy: 1, text: {hu: "egy lakótársi szerződés, tizenhat melléklettel", en: "a flatmate agreement with sixteen appendices"}}
 - {id: darka-0545, spice: 2, intimacy: 1, text: {hu: "a rendelőben elhalasztott szabadságterv", en: "holiday plans postponed at the doctor's surgery"}}
 - {id: darka-0546, spice: 2, intimacy: 1, text: {hu: "egy régi ismerős kéretlen karriertanácsa", en: "unrequested career advice from an old acquaintance"}}
 - {id: darka-0547, spice: 2, intimacy: 1, text: {hu: "a másnaposságot ünneplő túl hangos ébresztő", en: "a far too loud alarm celebrating your hangover"}}
@@ -550,11 +550,11 @@
 - {id: darka-0549, spice: 2, intimacy: 1, text: {hu: "a munkahelyi ebédnél előkerült felmondási terv", en: "a resignation plan surfacing at the work lunch"}}
 - {id: darka-0550, spice: 2, intimacy: 1, text: {hu: "egy kétes ürüggyel elhalasztott baráti beszélgetés", en: "a talk with a friend put off on a shaky pretext"}}
 - {id: darka-0551, spice: 2, intimacy: 1, text: {hu: "a nyaralás végére elfogyott közös keret", en: "the shared budget gone by the end of the holiday"}}
-- {id: darka-0552, spice: 2, intimacy: 1, text: {hu: "egy albérleti vita közepén csöpögő csap", en: "a tap dripping in the middle of a flat dispute"}}
+- {id: darka-0552, spice: 2, intimacy: 1, text: {hu: "egy csöpögő csap, amely mindent hallott", en: "a dripping tap that heard everything"}}
 - {id: darka-0553, spice: 2, intimacy: 1, text: {hu: "a társaságnak letagadott drága hóbort", en: "a pricey craze denied to your friends"}}
-- {id: darka-0554, spice: 2, intimacy: 1, text: {hu: "egy régi osztálytárs elől rejtegetett szakdolgozat", en: "a thesis hidden from an old classmate"}}
+- {id: darka-0554, spice: 2, intimacy: 1, text: {hu: "egy szakdolgozat, amelyet egyedül anyám olvasott", en: "a thesis only my mum has read"}}
 - {id: darka-0555, spice: 2, intimacy: 1, text: {hu: "a fizetési felszólításhoz mellékelt jókívánság", en: "good wishes enclosed with a payment demand"}}
-- {id: darka-0556, spice: 2, intimacy: 1, text: {hu: "egy szünet nélkül tartott munkavédelmi előadás", en: "a health and safety lecture with no break"}}
+- {id: darka-0556, spice: 2, intimacy: 1, text: {hu: "egy munkavédelmi előadás, amelyen ketten megsérültek", en: "a safety lecture at which two people were injured"}}
 - {id: darka-0557, spice: 3, intimacy: 1, text: {hu: "a családi csoportba küldött intim üzenet", en: "an intimate message sent to the family chat"}}
 - {id: darka-0558, spice: 3, intimacy: 1, text: {hu: "egy esküvőn téves néven emlegetett szerető", en: "a lover mentioned by the wrong name at a wedding"}}
 - {id: darka-0559, spice: 3, intimacy: 1, text: {hu: "a céges bulin nyitva maradt mikrofon", en: "a microphone left on at the work party"}}

@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -34,13 +36,13 @@ class AlibiNet(private val cards: List<Card>) : TableGame<AlibiData>() {
         RuleSetting.Choice(TableRules.SECONDS, listOf(60, 120, 180), 120),
         RuleSetting.Choice(AlibiNetRules.QUESTIONS, listOf(3, 5, 7), 5),
         RuleSetting.Choice(AlibiNetRules.TOLERANCE, listOf(0, 1, 2), 1),
+        Grade.setting,
     )
 
     override fun deal(context: SetupContext): Pair<AlibiData, Int> {
-        val fitting = cards.shuffledFor(context)
-        val case = fitting.firstOrNull { "case" in it.tags }
-        val questions = fitting.filter { "question" in it.tags }
-            .take(context.rules.number(AlibiNetRules.QUESTIONS))
+        val count = context.rules.number(AlibiNetRules.QUESTIONS)
+        val case = cards.filter { "case" in it.tags }.dealt(context, 1).firstOrNull()
+        val questions = cards.filter { "question" in it.tags }.dealt(context, count).take(count)
         val data = AlibiData(
             case,
             questions,

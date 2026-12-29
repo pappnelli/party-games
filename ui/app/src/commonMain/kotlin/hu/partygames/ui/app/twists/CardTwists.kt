@@ -42,9 +42,9 @@ internal val CardTwists: Map<String, List<Twist>> = mapOf(
         funny(
             "conductor",
             "Kalauz",
-            "Aki legutóbb buszozott vagy a legfiatalabb, kalauzként jegyet kér minden tipp előtt: egy bókot.",
+            "A legfiatalabb a kalauz: minden tipp előtt jegyet kér, egy bókot.",
             "Ticket please",
-            "A conductor demands a compliment as your ticket before each guess.",
+            "The youngest is the conductor: before each guess they ask for your ticket, a compliment.",
         ),
         talk(
             "passenger",
@@ -115,10 +115,10 @@ internal val CardTwists: Map<String, List<Twist>> = mapOf(
     "twenty-one" to listOf(
         funny(
             "accent",
-            "Akcentus",
-            "A számokat egy választott akcentussal kell mondani.",
-            "Accent",
-            "Say the numbers in a chosen accent.",
+            "Szerephang",
+            "A számokat egy szerep hangján mondjátok: kisbaba, kapitány, robot. Körönként új szerep.",
+            "In character",
+            "Say the numbers as a character: baby, captain, robot. A new one each round.",
         ),
         thrill(
             "tempo",
@@ -143,10 +143,10 @@ internal val CardTwists: Map<String, List<Twist>> = mapOf(
         ),
         party(
             "stand",
-            "Állva ülve",
-            "Minden ötödik számnál fel kell állni.",
+            "Fel, le!",
+            "Minden öttel osztható számnál állj fel, utána ülj le.",
             "Up you get",
-            "Stand up on every multiple of five.",
+            "Stand up on every multiple of five, then sit down.",
         ),
     ),
     "rummy" to listOf(
@@ -264,14 +264,14 @@ internal val CardTwists: Map<String, List<Twist>> = mapOf(
         funny(
             "title",
             "Megszólítás",
-            "Az elnököt „Elnök Úr/Asszony”-ként kell szólítani, a seggfej pedig kever és oszt.",
+            "Az elnököt „Elnök Úr/Asszony”-ként kell szólítani, a balek pedig kever és oszt.",
             "Titles",
             "Address the president formally; the scum deals.",
         ),
         party(
             "throne",
             "Trónus",
-            "Az elnök választhat széket, a seggfej kapja a legkényelmetlenebbet.",
+            "Az elnök választhat széket, a balek kapja a legkényelmetlenebbet.",
             "Throne",
             "The president picks a seat; the scum gets the worst.",
         ),
@@ -285,7 +285,7 @@ internal val CardTwists: Map<String, List<Twist>> = mapOf(
         thrill(
             "gamble",
             "Puccs",
-            "Körönként egyszer a seggfej kihívhatja az elnököt kő-papír-ollóra. Ha nyer, az elnök fizet.",
+            "Körönként egyszer a balek kihívhatja az elnököt kő-papír-ollóra. Ha nyer, az elnök fizet.",
             "Coup",
             "Once a round the scum challenges the president at rock-paper-scissors; win and the president pays.",
         ),
@@ -301,7 +301,7 @@ internal val CardTwists: Map<String, List<Twist>> = mapOf(
         funny(
             "knock",
             "Kopogás stílussal",
-            "Kopogáskor doboljon ki mindenki saját szignált az asztalon.",
+            "Aki kopog, a saját dobszignálját üti ki az asztalon.",
             "Signature knock",
             "Knock with your own drum signature on the table.",
         ),

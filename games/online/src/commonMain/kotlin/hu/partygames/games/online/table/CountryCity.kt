@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -35,10 +37,11 @@ class CountryCity(private val categories: List<Card>) : TableGame<CountryData>()
     override val rules = schema(
         rounds(3, 5, 8, default = 3),
         RuleSetting.Choice(TableRules.SECONDS, listOf(60, 90, 120), 90),
+        Grade.steady,
     )
 
     override fun deal(context: SetupContext): Pair<CountryData, Int> {
-        val deck = categories.shuffledFor(context)
+        val deck = categories.dealt(context, CATEGORIES)
         val rounds = if (deck.size < CATEGORIES) 0 else context.rules.number(TableRules.ROUNDS)
         return CountryData(deck, context.rules.number(TableRules.SECONDS)) to rounds
     }

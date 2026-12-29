@@ -1,7 +1,8 @@
 package hu.partygames.games.deck
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -55,10 +56,12 @@ class Paranoia(private val cards: List<Card>) :
 
     override val meta = GameMeta(id = "paranoia", minPlayers = 3, maxPlayers = 20)
 
-    override val rules = RuleSchema(listOf(RuleSetting.Choice(ParanoiaRules.ROUNDS, listOf(6, 12, 24), default = 12)))
+    override val rules = RuleSchema(
+        listOf(RuleSetting.Choice(ParanoiaRules.ROUNDS, listOf(6, 12, 24), default = 12), Heat.setting),
+    )
 
     override fun setup(context: SetupContext): ParanoiaState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val deck = cards.dealt(context, context.rules.number(ParanoiaRules.ROUNDS))
         return ParanoiaState(
             players = context.players,
             deck = deck,

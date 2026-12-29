@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -21,10 +23,10 @@ data class JustOneData(
  */
 class JustOne(private val words: List<Card>) : TableGame<JustOneData>() {
     override val meta = meta("just-one", 3, 10)
-    override val rules = schema(rounds(8, 13, default = 8))
+    override val rules = schema(rounds(8, 13, default = 8), Grade.setting)
 
     override fun deal(context: SetupContext): Pair<JustOneData, Int> {
-        val deck = words.shuffledFor(context)
+        val deck = words.dealt(context, context.rules.number(TableRules.ROUNDS))
         return JustOneData(deck) to minOf(context.rules.number(TableRules.ROUNDS), deck.size)
     }
 

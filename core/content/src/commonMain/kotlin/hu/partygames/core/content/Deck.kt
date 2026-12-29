@@ -24,6 +24,8 @@ data class Card(
     val tags: List<String> = emptyList(),
     val spice: Int = 0,
     val intimacy: Int = 0,
+    /** How hard it is: 1 easy, 2 medium, 3 hard; 0 where nobody said. */
+    val level: Int = 0,
 )
 
 object Decks {

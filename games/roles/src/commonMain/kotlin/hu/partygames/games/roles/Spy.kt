@@ -1,6 +1,8 @@
 package hu.partygames.games.roles
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
@@ -73,12 +75,13 @@ class Spy(private val cards: List<Card>) :
         listOf(
             RuleSetting.Choice(SpyRules.ROUNDS, listOf(3, 5, 8), default = 3),
             RuleSetting.Choice(SpyRules.SECONDS, listOf(240, 360, 480), default = 360),
+            Grade.setting,
         ),
     )
 
     override fun setup(context: SetupContext): SpyState {
         val places = cards.fitting(context.profile)
-        val deck = places.shuffled(context.random)
+        val deck = cards.dealt(context, context.rules.number(SpyRules.ROUNDS))
         return SpyState(
             players = context.players,
             deck = deck,

@@ -27,6 +27,9 @@ class ChaosCard(val text: LocalizedText, val another: () -> Unit)
 
 val LocalChaos = staticCompositionLocalOf<ChaosCard?> { null }
 
+/** After this many chaos cards the next level comes in. */
+private const val CARDS_A_LEVEL = 3
+
 /** Global rule cards: the bundled ones plus those the group wrote. */
 @Stable
 class Chaos(private val bundled: () -> List<Card>) {
@@ -35,8 +38,12 @@ class Chaos(private val bundled: () -> List<Card>) {
     var current by mutableStateOf<LocalizedText?>(null)
         private set
 
+    private var drawn = 0
+
+    /** The evening starts with easy rules; every few cards a harder kind joins them. */
     fun next() {
-        val all = bundled().map { it.text } + own.map { LocalizedText(it, it) }
+        val hardest = 1 + drawn++ / CARDS_A_LEVEL
+        val all = bundled().filter { it.level <= hardest }.map { it.text } + own.map { LocalizedText(it, it) }
         current = all.filter { it != current }.randomOrNull(Random)
     }
 }

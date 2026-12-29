@@ -1,7 +1,6 @@
 package hu.partygames.ui.app
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.games.cards.CardRuleType
 import hu.partygames.games.cards.KingsCup
@@ -190,15 +189,6 @@ private fun performanceGames(deck: (String) -> List<Card>) = listOf(
         text("Egy kulcsszóból találjátok el a célt a skálán!", "Hit the target on the scale from one clue!"),
         mapOf(
             FrequencyRules.ROUNDS to Rounds,
-            FrequencyRules.HEAT to RuleText(
-                text("Szint", "Level"),
-                mapOf(
-                    Heat.AS_PARTY to text("A társaság szerint", "As the party is set"),
-                    Heat.LIGHT to text("Könnyed", "Light"),
-                    Heat.PERSONAL to text("Személyes", "Personal"),
-                    Heat.SPICY to text("Pikáns", "Spicy"),
-                ),
-            ),
             FrequencyRules.ZONES to RuleText(
                 text("Pontozási zónák", "Scoring zones"),
                 mapOf(0 to text("szűk", "narrow"), 1 to text("normál", "normal"), 2 to text("tág", "wide")),

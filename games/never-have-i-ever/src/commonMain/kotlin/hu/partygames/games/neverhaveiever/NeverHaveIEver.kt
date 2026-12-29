@@ -1,8 +1,9 @@
 package hu.partygames.games.neverhaveiever
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.Effect
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
@@ -65,11 +66,12 @@ class NeverHaveIEver(private val deck: List<Card>, id: String = "never-have-i-ev
             RuleSetting.Choice(NhieRules.ROUNDS, options = listOf(10, 20, 40), default = 20),
             RuleSetting.Choice(NhieRules.WEIGHT, options = listOf(1, 2, 3), default = 1),
             RuleSetting.Toggle(NhieRules.STORY, enabledByDefault = false),
+            Heat.setting,
         ),
     )
 
     override fun setup(context: SetupContext): NhieState {
-        val cards = deck.fitting(context.profile).shuffled(context.random)
+        val cards = deck.dealt(context, context.rules.number(NhieRules.ROUNDS))
         return NhieState(
             players = context.players,
             upcoming = cards.drop(1),

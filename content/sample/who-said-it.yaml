@@ -20,7 +20,7 @@
 - {id: who-0019, spice: 0, intimacy: 0, text: {hu: "Mi az a reggeli, amelyet bármikor szívesen megennél?", en: "What breakfast would you happily eat any time?"}}
 - {id: who-0020, spice: 0, intimacy: 0, text: {hu: "Melyik könyvre emlékszel különösen szívesen?", en: "Which book do you remember especially fondly?"}}
 - {id: who-0021, spice: 0, intimacy: 0, text: {hu: "Írj egy dolgot, ami vendégségben titkon idegesít!", en: "Write down something that secretly annoys you as a guest!"}}
-- {id: who-0022, spice: 0, intimacy: 0, text: {hu: "Milyen közlekedési eszközzel szeretsz utazni?", en: "How do you like to travel?"}}
+- {id: who-0022, spice: 0, intimacy: 0, text: {hu: "Mivel ütöd el az időt egy végtelenül hosszú úton?", en: "How do you kill time on an endless journey?"}}
 - {id: who-0023, spice: 0, intimacy: 0, text: {hu: "Melyik évszak illik hozzád a legjobban?", en: "Which season suits you best?"}}
 - {id: who-0024, spice: 0, intimacy: 0, text: {hu: "Mit gyűjtöttél szívesen gyerekkorodban?", en: "What did you enjoy collecting as a child?"}}
 - {id: who-0025, spice: 0, intimacy: 0, text: {hu: "Milyen aprósággal teszed hangulatosabbá az otthonodat?", en: "What little thing do you use to make your home cosy?"}}
@@ -28,26 +28,26 @@
 - {id: who-0027, spice: 0, intimacy: 0, text: {hu: "Mi az a készség, amelyet örömmel tanítasz meg másnak?", en: "Which skill do you love teaching others?"}}
 - {id: who-0028, spice: 0, intimacy: 0, text: {hu: "Milyen desszertet választasz egy ünnepi vacsora végén?", en: "What dessert do you choose after a festive dinner?"}}
 - {id: who-0029, spice: 0, intimacy: 0, text: {hu: "Hol szeretsz a legjobban beszélgetni a barátaiddal?", en: "Where do you most like chatting with friends?"}}
-- {id: who-0030, spice: 0, intimacy: 0, text: {hu: "Melyik szín jelenik meg leggyakrabban a ruháid között?", en: "Which colour turns up most often in your wardrobe?"}}
+- {id: who-0030, spice: 0, intimacy: 0, text: {hu: "Milyen állat lennél, és miért?", en: "What animal would you be, and why?"}}
 - {id: who-0031, spice: 0, intimacy: 0, text: {hu: "Mire költenél gondolkodás nélkül egy váratlan kis pénzt?", en: "What would you spend a small windfall on without thinking?"}}
 - {id: who-0032, spice: 0, intimacy: 0, text: {hu: "Milyen feladatot választasz szívesen egy csapatjátékban?", en: "What task do you like taking on in a team game?"}}
 - {id: who-0033, spice: 0, intimacy: 0, text: {hu: "Írj egy mesehőst, akiben gyerekként magadra ismertél!", en: "Write down a story hero you saw yourself in as a child!"}}
 - {id: who-0034, spice: 0, intimacy: 0, text: {hu: "Milyen italt kínálsz szívesen a vendégeidnek?", en: "What drink do you like offering your guests?"}}
-- {id: who-0035, spice: 0, intimacy: 0, text: {hu: "Melyik kézműves tevékenységet próbáltad ki örömmel?", en: "Which craft have you enjoyed trying?"}}
+- {id: who-0035, spice: 0, intimacy: 0, text: {hu: "Mi az, amit rajtad kívül senki sem így csinál?", en: "What do you do in a way that nobody else does?"}}
 - {id: who-0036, spice: 0, intimacy: 0, text: {hu: "Mit nézel meg először egy számodra új városban?", en: "What do you visit first in a city that's new to you?"}}
 - {id: who-0037, spice: 0, intimacy: 0, text: {hu: "Mivel lehet téged öt perc alatt levenni a lábadról?", en: "What wins you over in five minutes?"}}
 - {id: who-0038, spice: 0, intimacy: 0, text: {hu: "Hogyan szoktál dönteni, ha több jó program közül választhatsz?", en: "How do you usually decide when there are several good things on?"}}
-- {id: who-0039, spice: 0, intimacy: 0, text: {hu: "Milyen leves kerülne nálad az ünnepi asztalra?", en: "Which soup would you put on a festive table?"}}
+- {id: who-0039, spice: 0, intimacy: 0, text: {hu: "Mit csinálnál először, ha egy napra láthatatlan lennél?", en: "What would you do first if you were invisible for a day?"}}
 - {id: who-0040, spice: 0, intimacy: 0, text: {hu: "Gyerekként mit mondtál, mi leszel, ha nagy leszel?", en: "As a child, what did you say you'd be when you grew up?"}}
 - {id: who-0041, spice: 0, intimacy: 0, text: {hu: "Mi segít neked összpontosítani munka vagy tanulás közben?", en: "What helps you concentrate while working or studying?"}}
-- {id: who-0042, spice: 0, intimacy: 0, text: {hu: "Milyen virágot látsz legszívesebben egy csokorban?", en: "Which flower do you most like to see in a bouquet?"}}
+- {id: who-0042, spice: 0, intimacy: 0, text: {hu: "Mi az, amiből mindig túl sokat veszel a boltban?", en: "What do you always buy too much of at the shop?"}}
 - {id: who-0043, spice: 0, intimacy: 0, text: {hu: "Melyik közös programot ajánlanád egy esős délutánra?", en: "What would you suggest doing together on a rainy afternoon?"}}
-- {id: who-0044, spice: 0, intimacy: 0, text: {hu: "Mit szeretsz leginkább egy könyvtárban vagy könyvesboltban?", en: "What do you like most about a library or bookshop?"}}
+- {id: who-0044, spice: 0, intimacy: 0, text: {hu: "Mit vinnél ki elsőként egy égő lakásból?", en: "What would you carry out of a burning flat first?"}}
 - {id: who-0045, spice: 0, intimacy: 0, text: {hu: "Milyen kirándulóhelyen érzed magad a legjobban?", en: "What kind of hiking spot do you feel best in?"}}
 - {id: who-0046, spice: 0, intimacy: 0, text: {hu: "Írj egy gyerekkori nassolnivalót, amit ma is megennél!", en: "Write down a childhood snack you would still eat today!"}}
-- {id: who-0047, spice: 0, intimacy: 0, text: {hu: "Melyik hangszert hallgatod a legszívesebben?", en: "Which instrument do you most like listening to?"}}
+- {id: who-0047, spice: 0, intimacy: 0, text: {hu: "Melyik hangtól futkos a hideg a hátadon?", en: "Which sound sends shivers down your spine?"}}
 - {id: who-0048, spice: 0, intimacy: 0, text: {hu: "Mi az első, amit egy rossz nap után csinálsz?", en: "What is the first thing you do after a bad day?"}}
-- {id: who-0049, spice: 0, intimacy: 0, text: {hu: "Milyen friss gyümölcsöt választasz legszívesebben?", en: "Which fresh fruit do you pick first?"}}
+- {id: who-0049, spice: 0, intimacy: 0, text: {hu: "Mit kérnél életed utolsó vacsorájára?", en: "What would you order for the last dinner of your life?"}}
 - {id: who-0050, spice: 0, intimacy: 0, text: {hu: "Melyik dalt énekled a leggyakrabban, amikor azt hiszed, senki sem hallja?", en: "Which song do you sing most when you think nobody can hear?"}}
 - {id: who-0051, spice: 0, intimacy: 0, text: {hu: "Hogyan ünnepelsz meg egy közös sikert?", en: "How do you celebrate a shared success?"}}
 - {id: who-0052, spice: 0, intimacy: 0, text: {hu: "Milyen ruhadarabban érzed magad a legkényelmesebben?", en: "Which piece of clothing do you feel most comfortable in?"}}
@@ -55,7 +55,7 @@
 - {id: who-0054, spice: 0, intimacy: 0, text: {hu: "Írj egy apróságot, ami azonnal felbosszant mások viselkedésében!", en: "Write down a small thing in other people's behaviour that instantly annoys you!"}}
 - {id: who-0055, spice: 0, intimacy: 0, text: {hu: "Milyen ízű fagylaltot kérsz leggyakrabban?", en: "What ice cream flavour do you order most?"}}
 - {id: who-0056, spice: 0, intimacy: 0, text: {hu: "Melyik szabadidős tevékenység kapcsol ki a legjobban?", en: "Which pastime relaxes you the most?"}}
-- {id: who-0057, spice: 0, intimacy: 0, text: {hu: "Mit szeretsz a legjobban előkészíteni egy vendégséghez?", en: "What do you most like preparing before having people over?"}}
+- {id: who-0057, spice: 0, intimacy: 0, text: {hu: "Mi a legfurcsább tárgy a lakásodban?", en: "What is the strangest object in your home?"}}
 - {id: who-0058, spice: 0, intimacy: 0, text: {hu: "Milyen kilátást nézegetnél szívesen egy ablakból?", en: "What view would you love to look at from a window?"}}
 - {id: who-0059, spice: 0, intimacy: 0, text: {hu: "Melyik családi hagyomány áll hozzád a legközelebb?", en: "Which family tradition are you closest to?"}}
 - {id: who-0060, spice: 0, intimacy: 0, text: {hu: "Mi az a kedves gesztus, amellyel könnyen örömet lehet szerezni neked?", en: "What kind gesture easily makes you happy?"}}

@@ -1,241 +1,241 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: song-0001, spice: 0, intimacy: 0, text: {hu: "szerelem", en: "love"}}
-- {id: song-0002, spice: 0, intimacy: 0, text: {hu: "tenger", en: "sea"}}
-- {id: song-0003, spice: 0, intimacy: 0, text: {hu: "eső", en: "rain"}}
-- {id: song-0004, spice: 0, intimacy: 0, text: {hu: "reggel", en: "morning"}}
-- {id: song-0005, spice: 0, intimacy: 0, text: {hu: "kék", en: "blue"}}
-- {id: song-0006, spice: 0, intimacy: 0, text: {hu: "madár", en: "bird"}}
-- {id: song-0007, spice: 0, intimacy: 0, text: {hu: "gitár", en: "guitar"}}
-- {id: song-0008, spice: 0, intimacy: 0, text: {hu: "utazás", en: "journey"}}
-- {id: song-0009, spice: 0, intimacy: 0, text: {hu: "anya", en: "mum"}}
-- {id: song-0010, spice: 0, intimacy: 0, text: {hu: "tavasz", en: "spring"}}
-- {id: song-0011, spice: 0, intimacy: 0, text: {hu: "öröm", en: "joy"}}
-- {id: song-0012, spice: 0, intimacy: 0, text: {hu: "erdő", en: "forest"}}
-- {id: song-0013, spice: 0, intimacy: 0, text: {hu: "szél", en: "wind"}}
-- {id: song-0014, spice: 0, intimacy: 0, text: {hu: "hajnal", en: "dawn"}}
-- {id: song-0015, spice: 0, intimacy: 0, text: {hu: "piros", en: "red"}}
-- {id: song-0016, spice: 0, intimacy: 0, text: {hu: "ló", en: "horse"}}
-- {id: song-0017, spice: 0, intimacy: 0, text: {hu: "zongora", en: "piano"}}
-- {id: song-0018, spice: 0, intimacy: 0, text: {hu: "szárny", en: "wing"}}
-- {id: song-0019, spice: 0, intimacy: 0, text: {hu: "alma", en: "apple"}}
-- {id: song-0020, spice: 0, intimacy: 0, text: {hu: "nyár", en: "summer"}}
-- {id: song-0021, spice: 0, intimacy: 0, text: {hu: "remény", en: "hope"}}
-- {id: song-0022, spice: 0, intimacy: 0, text: {hu: "folyó", en: "river"}}
-- {id: song-0023, spice: 0, intimacy: 0, text: {hu: "hó", en: "snow"}}
-- {id: song-0024, spice: 0, intimacy: 0, text: {hu: "délután", en: "afternoon"}}
-- {id: song-0025, spice: 0, intimacy: 0, text: {hu: "fehér", en: "white"}}
-- {id: song-0026, spice: 0, intimacy: 0, text: {hu: "pillangó", en: "butterfly"}}
-- {id: song-0027, spice: 0, intimacy: 0, text: {hu: "dob", en: "drum"}}
-- {id: song-0028, spice: 0, intimacy: 0, text: {hu: "futás", en: "running"}}
-- {id: song-0029, spice: 0, intimacy: 0, text: {hu: "élet", en: "life"}}
-- {id: song-0030, spice: 0, intimacy: 0, text: {hu: "ősz", en: "autumn"}}
-- {id: song-0031, spice: 0, intimacy: 0, text: {hu: "béke", en: "peace"}}
-- {id: song-0032, spice: 0, intimacy: 0, text: {hu: "hegy", en: "mountain"}}
-- {id: song-0033, spice: 0, intimacy: 0, text: {hu: "vihar", en: "storm"}}
-- {id: song-0034, spice: 0, intimacy: 0, text: {hu: "alkony", en: "dusk"}}
-- {id: song-0035, spice: 0, intimacy: 0, text: {hu: "fekete", en: "black"}}
-- {id: song-0036, spice: 0, intimacy: 0, text: {hu: "mindig", en: "always"}}
-- {id: song-0037, spice: 0, intimacy: 0, text: {hu: "harang", en: "bell"}}
-- {id: song-0038, spice: 0, intimacy: 0, text: {hu: "séta", en: "walk"}}
-- {id: song-0039, spice: 0, intimacy: 0, text: {hu: "csokoládé", en: "chocolate"}}
-- {id: song-0040, spice: 0, intimacy: 0, text: {hu: "tél", en: "winter"}}
-- {id: song-0041, spice: 0, intimacy: 0, text: {hu: "szabadság", en: "freedom"}}
-- {id: song-0042, spice: 0, intimacy: 0, text: {hu: "sziget", en: "island"}}
-- {id: song-0043, spice: 0, intimacy: 0, text: {hu: "felhő", en: "cloud"}}
-- {id: song-0044, spice: 0, intimacy: 0, text: {hu: "éjfél", en: "midnight"}}
-- {id: song-0045, spice: 0, intimacy: 0, text: {hu: "zöld", en: "green"}}
-- {id: song-0046, spice: 0, intimacy: 0, text: {hu: "örökké", en: "forever"}}
-- {id: song-0047, spice: 0, intimacy: 0, text: {hu: "baba", en: "baby"}}
-- {id: song-0048, spice: 0, intimacy: 0, text: {hu: "repülő", en: "airplane"}}
-- {id: song-0049, spice: 0, intimacy: 0, text: {hu: "apa", en: "dad"}}
-- {id: song-0050, spice: 0, intimacy: 0, text: {hu: "virág", en: "flower"}}
-- {id: song-0051, spice: 0, intimacy: 0, text: {hu: "barátság", en: "friendship"}}
-- {id: song-0052, spice: 0, intimacy: 0, text: {hu: "kert", en: "garden"}}
-- {id: song-0053, spice: 0, intimacy: 0, text: {hu: "szivárvány", en: "rainbow"}}
-- {id: song-0054, spice: 0, intimacy: 0, text: {hu: "hétfő", en: "monday"}}
-- {id: song-0055, spice: 0, intimacy: 0, text: {hu: "sárga", en: "yellow"}}
-- {id: song-0056, spice: 0, intimacy: 0, text: {hu: "farkas", en: "wolf"}}
-- {id: song-0057, spice: 0, intimacy: 0, text: {hu: "rádió", en: "radio"}}
-- {id: song-0058, spice: 0, intimacy: 0, text: {hu: "vonat", en: "train"}}
-- {id: song-0059, spice: 0, intimacy: 0, text: {hu: "holnap", en: "tomorrow"}}
-- {id: song-0060, spice: 0, intimacy: 0, text: {hu: "rózsa", en: "rose"}}
-- {id: song-0061, spice: 0, intimacy: 0, text: {hu: "boldogság", en: "happiness"}}
-- {id: song-0062, spice: 0, intimacy: 0, text: {hu: "utca", en: "street"}}
-- {id: song-0063, spice: 0, intimacy: 0, text: {hu: "köd", en: "fog"}}
-- {id: song-0064, spice: 0, intimacy: 0, text: {hu: "péntek", en: "friday"}}
-- {id: song-0065, spice: 0, intimacy: 0, text: {hu: "arany", en: "gold"}}
-- {id: song-0066, spice: 0, intimacy: 0, text: {hu: "soha", en: "never"}}
-- {id: song-0067, spice: 0, intimacy: 0, text: {hu: "telefon", en: "phone"}}
-- {id: song-0068, spice: 0, intimacy: 0, text: {hu: "hajó", en: "ship"}}
-- {id: song-0069, spice: 0, intimacy: 0, text: {hu: "kéz", en: "hand"}}
-- {id: song-0070, spice: 0, intimacy: 0, text: {hu: "fa", en: "tree"}}
-- {id: song-0071, spice: 0, intimacy: 0, text: {hu: "mosoly", en: "smile"}}
-- {id: song-0072, spice: 0, intimacy: 0, text: {hu: "város", en: "city"}}
-- {id: song-0073, spice: 0, intimacy: 0, text: {hu: "villám", en: "lightning"}}
-- {id: song-0074, spice: 0, intimacy: 0, text: {hu: "szombat", en: "saturday"}}
-- {id: song-0075, spice: 0, intimacy: 0, text: {hu: "ezüst", en: "silver"}}
-- {id: song-0076, spice: 0, intimacy: 0, text: {hu: "macska", en: "cat"}}
-- {id: song-0077, spice: 0, intimacy: 0, text: {hu: "kulcs", en: "key"}}
-- {id: song-0078, spice: 0, intimacy: 0, text: {hu: "autó", en: "car"}}
-- {id: song-0079, spice: 0, intimacy: 0, text: {hu: "tegnap", en: "yesterday"}}
-- {id: song-0080, spice: 0, intimacy: 0, text: {hu: "levél", en: "letter"}}
-- {id: song-0081, spice: 0, intimacy: 0, text: {hu: "álom", en: "dream"}}
-- {id: song-0082, spice: 0, intimacy: 0, text: {hu: "otthon", en: "home"}}
-- {id: song-0083, spice: 0, intimacy: 0, text: {hu: "ég", en: "heaven above"}}
-- {id: song-0084, spice: 0, intimacy: 0, text: {hu: "vasárnap", en: "sunday"}}
-- {id: song-0085, spice: 0, intimacy: 0, text: {hu: "lila", en: "purple"}}
-- {id: song-0086, spice: 0, intimacy: 0, text: {hu: "kutya", en: "dog"}}
-- {id: song-0087, spice: 0, intimacy: 0, text: {hu: "ablak", en: "window"}}
-- {id: song-0088, spice: 0, intimacy: 0, text: {hu: "pénz", en: "money"}}
-- {id: song-0089, spice: 0, intimacy: 0, text: {hu: "haza", en: "home again"}}
-- {id: song-0090, spice: 0, intimacy: 0, text: {hu: "fű", en: "grass"}}
-- {id: song-0091, spice: 0, intimacy: 0, text: {hu: "emlék", en: "memory"}}
-- {id: song-0092, spice: 0, intimacy: 0, text: {hu: "út", en: "road"}}
-- {id: song-0093, spice: 0, intimacy: 0, text: {hu: "hold", en: "moon"}}
-- {id: song-0094, spice: 0, intimacy: 0, text: {hu: "ünnep", en: "holiday"}}
-- {id: song-0095, spice: 0, intimacy: 0, text: {hu: "barna", en: "brown"}}
-- {id: song-0096, spice: 0, intimacy: 0, text: {hu: "hal", en: "fish"}}
-- {id: song-0097, spice: 0, intimacy: 0, text: {hu: "ajtó", en: "door"}}
-- {id: song-0098, spice: 0, intimacy: 0, text: {hu: "világ", en: "world"}}
-- {id: song-0099, spice: 0, intimacy: 0, text: {hu: "kávé", en: "coffee"}}
-- {id: song-0100, spice: 0, intimacy: 0, text: {hu: "homok", en: "sand"}}
-- {id: song-0101, spice: 0, intimacy: 0, text: {hu: "csoda", en: "miracle"}}
-- {id: song-0102, spice: 0, intimacy: 0, text: {hu: "iskola", en: "school"}}
-- {id: song-0103, spice: 0, intimacy: 0, text: {hu: "csillag", en: "star"}}
-- {id: song-0104, spice: 0, intimacy: 0, text: {hu: "születésnap", en: "birthday"}}
-- {id: song-0105, spice: 0, intimacy: 0, text: {hu: "angyal", en: "angel"}}
-- {id: song-0106, spice: 0, intimacy: 0, text: {hu: "napfény", en: "sunlight"}}
-- {id: song-0107, spice: 0, intimacy: 0, text: {hu: "óra", en: "clock"}}
-- {id: song-0108, spice: 0, intimacy: 0, text: {hu: "ember", en: "man"}}
-- {id: song-0109, spice: 0, intimacy: 0, text: {hu: "tej", en: "milk"}}
-- {id: song-0110, spice: 0, intimacy: 0, text: {hu: "óceán", en: "ocean"}}
-- {id: song-0111, spice: 0, intimacy: 0, text: {hu: "bátorság", en: "courage"}}
-- {id: song-0112, spice: 0, intimacy: 0, text: {hu: "híd", en: "bridge"}}
-- {id: song-0113, spice: 0, intimacy: 0, text: {hu: "nap", en: "sun"}}
-- {id: song-0114, spice: 0, intimacy: 0, text: {hu: "karácsony", en: "christmas"}}
-- {id: song-0115, spice: 0, intimacy: 0, text: {hu: "szürke", en: "gray"}}
-- {id: song-0116, spice: 0, intimacy: 0, text: {hu: "idő", en: "time"}}
-- {id: song-0117, spice: 0, intimacy: 0, text: {hu: "korona", en: "crown"}}
-- {id: song-0118, spice: 0, intimacy: 0, text: {hu: "gyerek", en: "child"}}
-- {id: song-0119, spice: 0, intimacy: 0, text: {hu: "víz", en: "water"}}
-- {id: song-0120, spice: 0, intimacy: 0, text: {hu: "szív", en: "heart"}}
-- {id: song-0121, spice: 1, intimacy: 1, text: {hu: "házibuli", en: "house party"}}
-- {id: song-0122, spice: 1, intimacy: 1, text: {hu: "szemek", en: "eyes"}}
-- {id: song-0123, spice: 1, intimacy: 1, text: {hu: "diszkó", en: "disco"}}
-- {id: song-0124, spice: 1, intimacy: 1, text: {hu: "hétvége", en: "weekend"}}
-- {id: song-0125, spice: 1, intimacy: 1, text: {hu: "együtt", en: "together"}}
-- {id: song-0126, spice: 1, intimacy: 1, text: {hu: "pezsgő", en: "champagne"}}
-- {id: song-0127, spice: 1, intimacy: 1, text: {hu: "nevetés", en: "laughter"}}
-- {id: song-0128, spice: 1, intimacy: 1, text: {hu: "egyedül", en: "alone"}}
-- {id: song-0129, spice: 1, intimacy: 1, text: {hu: "tánc", en: "dance"}}
-- {id: song-0130, spice: 1, intimacy: 1, text: {hu: "bolond", en: "crazy"}}
-- {id: song-0131, spice: 1, intimacy: 1, text: {hu: "édes", en: "sweet"}}
-- {id: song-0132, spice: 1, intimacy: 1, text: {hu: "randi", en: "date"}}
-- {id: song-0133, spice: 1, intimacy: 1, text: {hu: "ritmus", en: "rhythm"}}
-- {id: song-0134, spice: 1, intimacy: 1, text: {hu: "szép", en: "beautiful"}}
-- {id: song-0135, spice: 1, intimacy: 1, text: {hu: "kaland", en: "adventure"}}
-- {id: song-0136, spice: 1, intimacy: 1, text: {hu: "bor", en: "wine"}}
-- {id: song-0137, spice: 1, intimacy: 1, text: {hu: "nyaralás", en: "vacation"}}
-- {id: song-0138, spice: 1, intimacy: 1, text: {hu: "ölelés", en: "hug"}}
-- {id: song-0139, spice: 1, intimacy: 1, text: {hu: "koncert", en: "concert"}}
-- {id: song-0140, spice: 1, intimacy: 1, text: {hu: "ruha", en: "dress"}}
-- {id: song-0141, spice: 1, intimacy: 1, text: {hu: "dallam", en: "melody"}}
-- {id: song-0142, spice: 1, intimacy: 1, text: {hu: "koccintás", en: "toast"}}
-- {id: song-0143, spice: 1, intimacy: 1, text: {hu: "izgalom", en: "thrill"}}
-- {id: song-0144, spice: 1, intimacy: 1, text: {hu: "fesztivál", en: "festival"}}
-- {id: song-0145, spice: 1, intimacy: 1, text: {hu: "vágy", en: "desire"}}
-- {id: song-0146, spice: 1, intimacy: 1, text: {hu: "színpad", en: "stage"}}
-- {id: song-0147, spice: 1, intimacy: 1, text: {hu: "hiányzol", en: "miss you"}}
-- {id: song-0148, spice: 1, intimacy: 1, text: {hu: "ének", en: "singing"}}
-- {id: song-0149, spice: 1, intimacy: 1, text: {hu: "koktél", en: "cocktail"}}
-- {id: song-0150, spice: 1, intimacy: 1, text: {hu: "meglepetés", en: "surprise"}}
-- {id: song-0151, spice: 1, intimacy: 1, text: {hu: "buli", en: "party"}}
-- {id: song-0152, spice: 1, intimacy: 1, text: {hu: "pillantás", en: "glance"}}
-- {id: song-0153, spice: 1, intimacy: 1, text: {hu: "zene", en: "music"}}
-- {id: song-0154, spice: 1, intimacy: 1, text: {hu: "messze", en: "far away"}}
-- {id: song-0155, spice: 1, intimacy: 1, text: {hu: "ma este", en: "tonight"}}
-- {id: song-0156, spice: 1, intimacy: 1, text: {hu: "pohár", en: "glass"}}
-- {id: song-0157, spice: 1, intimacy: 1, text: {hu: "szikra", en: "spark"}}
-- {id: song-0158, spice: 1, intimacy: 1, text: {hu: "bál", en: "ball"}}
-- {id: song-0159, spice: 1, intimacy: 1, text: {hu: "várni", en: "waiting"}}
-- {id: song-0160, spice: 1, intimacy: 1, text: {hu: "taps", en: "applause"}}
-- {id: song-0161, spice: 1, intimacy: 1, text: {hu: "cipő", en: "shoe"}}
-- {id: song-0162, spice: 1, intimacy: 1, text: {hu: "zenekar", en: "band"}}
-- {id: song-0163, spice: 1, intimacy: 1, text: {hu: "nő", en: "woman"}}
-- {id: song-0164, spice: 1, intimacy: 1, text: {hu: "vidámság", en: "cheerfulness"}}
-- {id: song-0165, spice: 1, intimacy: 1, text: {hu: "újra", en: "again"}}
-- {id: song-0166, spice: 1, intimacy: 1, text: {hu: "csábítás", en: "temptation"}}
-- {id: song-0167, spice: 1, intimacy: 1, text: {hu: "fény", en: "light"}}
-- {id: song-0168, spice: 1, intimacy: 1, text: {hu: "tükör", en: "mirror"}}
-- {id: song-0169, spice: 1, intimacy: 1, text: {hu: "énekes", en: "singer"}}
-- {id: song-0170, spice: 1, intimacy: 1, text: {hu: "forog a világ", en: "round and round"}}
-- {id: song-0171, spice: 1, intimacy: 1, text: {hu: "kívánság", en: "wish"}}
-- {id: song-0172, spice: 1, intimacy: 1, text: {hu: "hullám", en: "wave"}}
-- {id: song-0173, spice: 1, intimacy: 1, text: {hu: "mennyország", en: "heaven"}}
-- {id: song-0174, spice: 1, intimacy: 1, text: {hu: "hang", en: "voice"}}
-- {id: song-0175, spice: 1, intimacy: 1, text: {hu: "férfi", en: "boy and man"}}
-- {id: song-0176, spice: 1, intimacy: 1, text: {hu: "láz", en: "fever"}}
-- {id: song-0177, spice: 1, intimacy: 1, text: {hu: "lány", en: "girl"}}
-- {id: song-0178, spice: 1, intimacy: 1, text: {hu: "ház", en: "house"}}
-- {id: song-0179, spice: 1, intimacy: 1, text: {hu: "fiú", en: "boy"}}
-- {id: song-0180, spice: 1, intimacy: 1, text: {hu: "király", en: "king"}}
-- {id: song-0181, spice: 2, intimacy: 1, text: {hu: "szakítás", en: "breakup"}}
-- {id: song-0182, spice: 2, intimacy: 1, text: {hu: "zuhanás", en: "falling"}}
-- {id: song-0183, spice: 2, intimacy: 1, text: {hu: "sírás", en: "crying"}}
-- {id: song-0184, spice: 2, intimacy: 1, text: {hu: "csalódás", en: "disappointment"}}
-- {id: song-0185, spice: 2, intimacy: 1, text: {hu: "veszekedés", en: "quarrel"}}
-- {id: song-0186, spice: 2, intimacy: 1, text: {hu: "búcsú", en: "goodbye"}}
-- {id: song-0187, spice: 2, intimacy: 1, text: {hu: "fáradtság", en: "tiredness"}}
-- {id: song-0188, spice: 2, intimacy: 1, text: {hu: "hazugság", en: "lie"}}
-- {id: song-0189, spice: 2, intimacy: 1, text: {hu: "könnyek", en: "tears"}}
-- {id: song-0190, spice: 2, intimacy: 1, text: {hu: "börtön", en: "prison"}}
-- {id: song-0191, spice: 2, intimacy: 1, text: {hu: "magány", en: "loneliness"}}
-- {id: song-0192, spice: 2, intimacy: 1, text: {hu: "féltékenység", en: "jealousy"}}
-- {id: song-0193, spice: 2, intimacy: 1, text: {hu: "bocsánat", en: "sorry"}}
-- {id: song-0194, spice: 2, intimacy: 1, text: {hu: "árulás", en: "betrayal"}}
-- {id: song-0195, spice: 2, intimacy: 1, text: {hu: "menni", en: "leaving"}}
-- {id: song-0196, spice: 2, intimacy: 1, text: {hu: "csend", en: "silence"}}
-- {id: song-0197, spice: 2, intimacy: 1, text: {hu: "megbánás", en: "regret"}}
-- {id: song-0198, spice: 2, intimacy: 1, text: {hu: "nélküled", en: "without you"}}
-- {id: song-0199, spice: 2, intimacy: 1, text: {hu: "vissza", en: "come back"}}
-- {id: song-0200, spice: 2, intimacy: 1, text: {hu: "távolság", en: "distance"}}
-- {id: song-0201, spice: 2, intimacy: 1, text: {hu: "félelem", en: "fear"}}
-- {id: song-0202, spice: 2, intimacy: 1, text: {hu: "válás", en: "divorce"}}
-- {id: song-0203, spice: 2, intimacy: 1, text: {hu: "seb", en: "wound"}}
-- {id: song-0204, spice: 2, intimacy: 1, text: {hu: "titok", en: "secret"}}
-- {id: song-0205, spice: 2, intimacy: 1, text: {hu: "ígéret", en: "promise"}}
-- {id: song-0206, spice: 2, intimacy: 1, text: {hu: "törött szív", en: "broken heart"}}
-- {id: song-0207, spice: 2, intimacy: 1, text: {hu: "harag", en: "anger"}}
-- {id: song-0208, spice: 2, intimacy: 1, text: {hu: "harcos", en: "fighter"}}
-- {id: song-0209, spice: 2, intimacy: 1, text: {hu: "vége", en: "the end"}}
-- {id: song-0210, spice: 2, intimacy: 1, text: {hu: "háború", en: "war"}}
-- {id: song-0211, spice: 2, intimacy: 1, text: {hu: "elveszve", en: "lost"}}
-- {id: song-0212, spice: 2, intimacy: 1, text: {hu: "honvágy", en: "homesickness"}}
-- {id: song-0213, spice: 2, intimacy: 1, text: {hu: "bánat", en: "sorrow"}}
-- {id: song-0214, spice: 2, intimacy: 1, text: {hu: "kétség", en: "doubt"}}
-- {id: song-0215, spice: 2, intimacy: 1, text: {hu: "fájdalom", en: "pain"}}
-- {id: song-0216, spice: 2, intimacy: 1, text: {hu: "méreg", en: "poison"}}
-- {id: song-0217, spice: 2, intimacy: 1, text: {hu: "sötétség", en: "darkness"}}
-- {id: song-0218, spice: 2, intimacy: 1, text: {hu: "hiány", en: "absence"}}
-- {id: song-0219, spice: 2, intimacy: 1, text: {hu: "múlt", en: "past"}}
-- {id: song-0220, spice: 2, intimacy: 1, text: {hu: "harc", en: "struggle"}}
-- {id: song-0221, spice: 2, intimacy: 1, text: {hu: "bosszú", en: "revenge"}}
-- {id: song-0222, spice: 2, intimacy: 1, text: {hu: "árnyék", en: "shadow"}}
-- {id: song-0223, spice: 3, intimacy: 1, text: {hu: "csók", en: "kiss"}}
-- {id: song-0224, spice: 3, intimacy: 1, text: {hu: "szenvedély", en: "passion"}}
-- {id: song-0225, spice: 3, intimacy: 1, text: {hu: "szeretők", en: "lovers"}}
-- {id: song-0226, spice: 3, intimacy: 1, text: {hu: "hűtlenség", en: "infidelity"}}
-- {id: song-0227, spice: 3, intimacy: 1, text: {hu: "ajkak", en: "lips"}}
-- {id: song-0228, spice: 3, intimacy: 1, text: {hu: "vad", en: "wild"}}
-- {id: song-0229, spice: 3, intimacy: 1, text: {hu: "ördög", en: "devil"}}
-- {id: song-0230, spice: 3, intimacy: 1, text: {hu: "őrület", en: "madness"}}
-- {id: song-0231, spice: 3, intimacy: 1, text: {hu: "csak te", en: "only you"}}
-- {id: song-0232, spice: 3, intimacy: 1, text: {hu: "tűz", en: "fire"}}
-- {id: song-0233, spice: 3, intimacy: 1, text: {hu: "éjszaka", en: "night"}}
-- {id: song-0234, spice: 3, intimacy: 1, text: {hu: "bűn", en: "sin"}}
-- {id: song-0235, spice: 3, intimacy: 1, text: {hu: "kedves", en: "darling"}}
-- {id: song-0236, spice: 3, intimacy: 1, text: {hu: "bőr", en: "skin"}}
-- {id: song-0237, spice: 3, intimacy: 1, text: {hu: "kicsim", en: "my darling"}}
-- {id: song-0238, spice: 3, intimacy: 1, text: {hu: "veled", en: "with you"}}
-- {id: song-0239, spice: 3, intimacy: 1, text: {hu: "érintés", en: "touch"}}
-- {id: song-0240, spice: 3, intimacy: 1, text: {hu: "meleg", en: "warm"}}
+- {id: song-0001, spice: 0, intimacy: 0, level: 1, text: {hu: "szerelem", en: "love"}}
+- {id: song-0002, spice: 0, intimacy: 0, level: 1, text: {hu: "tenger", en: "sea"}}
+- {id: song-0003, spice: 0, intimacy: 0, level: 1, text: {hu: "eső", en: "rain"}}
+- {id: song-0004, spice: 0, intimacy: 0, level: 1, text: {hu: "reggel", en: "morning"}}
+- {id: song-0005, spice: 0, intimacy: 0, level: 1, text: {hu: "kék", en: "blue"}}
+- {id: song-0006, spice: 0, intimacy: 0, level: 2, text: {hu: "madár", en: "bird"}}
+- {id: song-0007, spice: 0, intimacy: 0, level: 2, text: {hu: "gitár", en: "guitar"}}
+- {id: song-0008, spice: 0, intimacy: 0, level: 2, text: {hu: "utazás", en: "journey"}}
+- {id: song-0009, spice: 0, intimacy: 0, level: 1, text: {hu: "anya", en: "mum"}}
+- {id: song-0010, spice: 0, intimacy: 0, level: 1, text: {hu: "tavasz", en: "spring"}}
+- {id: song-0011, spice: 0, intimacy: 0, level: 2, text: {hu: "öröm", en: "joy"}}
+- {id: song-0012, spice: 0, intimacy: 0, level: 2, text: {hu: "erdő", en: "forest"}}
+- {id: song-0013, spice: 0, intimacy: 0, level: 2, text: {hu: "szél", en: "wind"}}
+- {id: song-0014, spice: 0, intimacy: 0, level: 2, text: {hu: "hajnal", en: "dawn"}}
+- {id: song-0015, spice: 0, intimacy: 0, level: 2, text: {hu: "piros", en: "red"}}
+- {id: song-0016, spice: 0, intimacy: 0, level: 2, text: {hu: "ló", en: "horse"}}
+- {id: song-0017, spice: 0, intimacy: 0, level: 2, text: {hu: "zongora", en: "piano"}}
+- {id: song-0018, spice: 0, intimacy: 0, level: 3, text: {hu: "szárny", en: "wing"}}
+- {id: song-0019, spice: 0, intimacy: 0, level: 3, text: {hu: "alma", en: "apple"}}
+- {id: song-0020, spice: 0, intimacy: 0, level: 1, text: {hu: "nyár", en: "summer"}}
+- {id: song-0021, spice: 0, intimacy: 0, level: 2, text: {hu: "remény", en: "hope"}}
+- {id: song-0022, spice: 0, intimacy: 0, level: 3, text: {hu: "folyó", en: "river"}}
+- {id: song-0023, spice: 0, intimacy: 0, level: 1, text: {hu: "hó", en: "snow"}}
+- {id: song-0024, spice: 0, intimacy: 0, level: 3, text: {hu: "délután", en: "afternoon"}}
+- {id: song-0025, spice: 0, intimacy: 0, level: 1, text: {hu: "fehér", en: "white"}}
+- {id: song-0026, spice: 0, intimacy: 0, level: 2, text: {hu: "pillangó", en: "butterfly"}}
+- {id: song-0027, spice: 0, intimacy: 0, level: 3, text: {hu: "dob", en: "drum"}}
+- {id: song-0028, spice: 0, intimacy: 0, level: 3, text: {hu: "futás", en: "running"}}
+- {id: song-0029, spice: 0, intimacy: 0, level: 1, text: {hu: "élet", en: "life"}}
+- {id: song-0030, spice: 0, intimacy: 0, level: 2, text: {hu: "ősz", en: "autumn"}}
+- {id: song-0031, spice: 0, intimacy: 0, level: 2, text: {hu: "béke", en: "peace"}}
+- {id: song-0032, spice: 0, intimacy: 0, level: 2, text: {hu: "hegy", en: "mountain"}}
+- {id: song-0033, spice: 0, intimacy: 0, level: 2, text: {hu: "vihar", en: "storm"}}
+- {id: song-0034, spice: 0, intimacy: 0, level: 3, text: {hu: "alkony", en: "dusk"}}
+- {id: song-0035, spice: 0, intimacy: 0, level: 1, text: {hu: "fekete", en: "black"}}
+- {id: song-0036, spice: 0, intimacy: 0, level: 2, text: {hu: "mindig", en: "always"}}
+- {id: song-0037, spice: 0, intimacy: 0, level: 3, text: {hu: "harang", en: "bell"}}
+- {id: song-0038, spice: 0, intimacy: 0, level: 3, text: {hu: "séta", en: "walk"}}
+- {id: song-0039, spice: 0, intimacy: 0, level: 3, text: {hu: "csokoládé", en: "chocolate"}}
+- {id: song-0040, spice: 0, intimacy: 0, level: 2, text: {hu: "tél", en: "winter"}}
+- {id: song-0041, spice: 0, intimacy: 0, level: 2, text: {hu: "szabadság", en: "freedom"}}
+- {id: song-0042, spice: 0, intimacy: 0, level: 2, text: {hu: "sziget", en: "island"}}
+- {id: song-0043, spice: 0, intimacy: 0, level: 2, text: {hu: "felhő", en: "cloud"}}
+- {id: song-0044, spice: 0, intimacy: 0, level: 2, text: {hu: "éjfél", en: "midnight"}}
+- {id: song-0045, spice: 0, intimacy: 0, level: 2, text: {hu: "zöld", en: "green"}}
+- {id: song-0046, spice: 0, intimacy: 0, level: 2, text: {hu: "örökké", en: "forever"}}
+- {id: song-0047, spice: 0, intimacy: 0, level: 1, text: {hu: "baba", en: "baby"}}
+- {id: song-0048, spice: 0, intimacy: 0, level: 3, text: {hu: "repülő", en: "airplane"}}
+- {id: song-0049, spice: 0, intimacy: 0, level: 2, text: {hu: "apa", en: "dad"}}
+- {id: song-0050, spice: 0, intimacy: 0, level: 1, text: {hu: "virág", en: "flower"}}
+- {id: song-0051, spice: 0, intimacy: 0, level: 2, text: {hu: "barátság", en: "friendship"}}
+- {id: song-0052, spice: 0, intimacy: 0, level: 3, text: {hu: "kert", en: "garden"}}
+- {id: song-0053, spice: 0, intimacy: 0, level: 2, text: {hu: "szivárvány", en: "rainbow"}}
+- {id: song-0054, spice: 0, intimacy: 0, level: 2, text: {hu: "hétfő", en: "monday"}}
+- {id: song-0055, spice: 0, intimacy: 0, level: 3, text: {hu: "sárga", en: "yellow"}}
+- {id: song-0056, spice: 0, intimacy: 0, level: 3, text: {hu: "farkas", en: "wolf"}}
+- {id: song-0057, spice: 0, intimacy: 0, level: 1, text: {hu: "rádió", en: "radio"}}
+- {id: song-0058, spice: 0, intimacy: 0, level: 2, text: {hu: "vonat", en: "train"}}
+- {id: song-0059, spice: 0, intimacy: 0, level: 2, text: {hu: "holnap", en: "tomorrow"}}
+- {id: song-0060, spice: 0, intimacy: 0, level: 1, text: {hu: "rózsa", en: "rose"}}
+- {id: song-0061, spice: 0, intimacy: 0, level: 2, text: {hu: "boldogság", en: "happiness"}}
+- {id: song-0062, spice: 0, intimacy: 0, level: 2, text: {hu: "utca", en: "street"}}
+- {id: song-0063, spice: 0, intimacy: 0, level: 3, text: {hu: "köd", en: "fog"}}
+- {id: song-0064, spice: 0, intimacy: 0, level: 2, text: {hu: "péntek", en: "friday"}}
+- {id: song-0065, spice: 0, intimacy: 0, level: 2, text: {hu: "arany", en: "gold"}}
+- {id: song-0066, spice: 0, intimacy: 0, level: 2, text: {hu: "soha", en: "never"}}
+- {id: song-0067, spice: 0, intimacy: 0, level: 2, text: {hu: "telefon", en: "phone"}}
+- {id: song-0068, spice: 0, intimacy: 0, level: 2, text: {hu: "hajó", en: "ship"}}
+- {id: song-0069, spice: 0, intimacy: 0, level: 2, text: {hu: "kéz", en: "hand"}}
+- {id: song-0070, spice: 0, intimacy: 0, level: 2, text: {hu: "fa", en: "tree"}}
+- {id: song-0071, spice: 0, intimacy: 0, level: 2, text: {hu: "mosoly", en: "smile"}}
+- {id: song-0072, spice: 0, intimacy: 0, level: 1, text: {hu: "város", en: "city"}}
+- {id: song-0073, spice: 0, intimacy: 0, level: 3, text: {hu: "villám", en: "lightning"}}
+- {id: song-0074, spice: 0, intimacy: 0, level: 2, text: {hu: "szombat", en: "saturday"}}
+- {id: song-0075, spice: 0, intimacy: 0, level: 3, text: {hu: "ezüst", en: "silver"}}
+- {id: song-0076, spice: 0, intimacy: 0, level: 2, text: {hu: "macska", en: "cat"}}
+- {id: song-0077, spice: 0, intimacy: 0, level: 3, text: {hu: "kulcs", en: "key"}}
+- {id: song-0078, spice: 0, intimacy: 0, level: 1, text: {hu: "autó", en: "car"}}
+- {id: song-0079, spice: 0, intimacy: 0, level: 2, text: {hu: "tegnap", en: "yesterday"}}
+- {id: song-0080, spice: 0, intimacy: 0, level: 2, text: {hu: "levél", en: "letter"}}
+- {id: song-0081, spice: 0, intimacy: 0, level: 1, text: {hu: "álom", en: "dream"}}
+- {id: song-0082, spice: 0, intimacy: 0, level: 1, text: {hu: "otthon", en: "home"}}
+- {id: song-0083, spice: 0, intimacy: 0, level: 2, text: {hu: "ég", en: "sky"}}
+- {id: song-0084, spice: 0, intimacy: 0, level: 2, text: {hu: "vasárnap", en: "sunday"}}
+- {id: song-0085, spice: 0, intimacy: 0, level: 3, text: {hu: "lila", en: "purple"}}
+- {id: song-0086, spice: 0, intimacy: 0, level: 2, text: {hu: "kutya", en: "dog"}}
+- {id: song-0087, spice: 0, intimacy: 0, level: 2, text: {hu: "ablak", en: "window"}}
+- {id: song-0088, spice: 0, intimacy: 0, level: 1, text: {hu: "pénz", en: "money"}}
+- {id: song-0089, spice: 0, intimacy: 0, level: 2, text: {hu: "haza", en: "hometown"}}
+- {id: song-0090, spice: 0, intimacy: 0, level: 2, text: {hu: "fű", en: "grass"}}
+- {id: song-0091, spice: 0, intimacy: 0, level: 3, text: {hu: "emlék", en: "memory"}}
+- {id: song-0092, spice: 0, intimacy: 0, level: 2, text: {hu: "út", en: "road"}}
+- {id: song-0093, spice: 0, intimacy: 0, level: 1, text: {hu: "hold", en: "moon"}}
+- {id: song-0094, spice: 0, intimacy: 0, level: 3, text: {hu: "ünnep", en: "holiday"}}
+- {id: song-0095, spice: 0, intimacy: 0, level: 3, text: {hu: "barna", en: "brown"}}
+- {id: song-0096, spice: 0, intimacy: 0, level: 3, text: {hu: "hal", en: "fish"}}
+- {id: song-0097, spice: 0, intimacy: 0, level: 2, text: {hu: "ajtó", en: "door"}}
+- {id: song-0098, spice: 0, intimacy: 0, level: 2, text: {hu: "világ", en: "world"}}
+- {id: song-0099, spice: 0, intimacy: 0, level: 3, text: {hu: "kávé", en: "coffee"}}
+- {id: song-0100, spice: 0, intimacy: 0, level: 3, text: {hu: "homok", en: "sand"}}
+- {id: song-0101, spice: 0, intimacy: 0, level: 2, text: {hu: "csoda", en: "miracle"}}
+- {id: song-0102, spice: 0, intimacy: 0, level: 3, text: {hu: "iskola", en: "school"}}
+- {id: song-0103, spice: 0, intimacy: 0, level: 1, text: {hu: "csillag", en: "star"}}
+- {id: song-0104, spice: 0, intimacy: 0, level: 2, text: {hu: "születésnap", en: "birthday"}}
+- {id: song-0105, spice: 0, intimacy: 0, level: 2, text: {hu: "angyal", en: "angel"}}
+- {id: song-0106, spice: 0, intimacy: 0, level: 1, text: {hu: "napfény", en: "sunlight"}}
+- {id: song-0107, spice: 0, intimacy: 0, level: 3, text: {hu: "óra", en: "clock"}}
+- {id: song-0108, spice: 0, intimacy: 0, level: 2, text: {hu: "ember", en: "human"}}
+- {id: song-0109, spice: 0, intimacy: 0, level: 3, text: {hu: "tej", en: "milk"}}
+- {id: song-0110, spice: 0, intimacy: 0, level: 3, text: {hu: "óceán", en: "ocean"}}
+- {id: song-0111, spice: 0, intimacy: 0, level: 3, text: {hu: "bátor", en: "brave"}}
+- {id: song-0112, spice: 0, intimacy: 0, level: 3, text: {hu: "híd", en: "bridge"}}
+- {id: song-0113, spice: 0, intimacy: 0, level: 1, text: {hu: "nap", en: "sun"}}
+- {id: song-0114, spice: 0, intimacy: 0, level: 1, text: {hu: "karácsony", en: "christmas"}}
+- {id: song-0115, spice: 0, intimacy: 0, level: 3, text: {hu: "szürke", en: "gray"}}
+- {id: song-0116, spice: 0, intimacy: 0, level: 1, text: {hu: "idő", en: "time"}}
+- {id: song-0117, spice: 0, intimacy: 0, level: 3, text: {hu: "korona", en: "crown"}}
+- {id: song-0118, spice: 0, intimacy: 0, level: 2, text: {hu: "gyerek", en: "child"}}
+- {id: song-0119, spice: 0, intimacy: 0, level: 1, text: {hu: "víz", en: "water"}}
+- {id: song-0120, spice: 0, intimacy: 0, level: 1, text: {hu: "szív", en: "heart"}}
+- {id: song-0121, spice: 1, intimacy: 1, level: 2, text: {hu: "házibuli", en: "house party"}}
+- {id: song-0122, spice: 1, intimacy: 1, level: 2, text: {hu: "szemek", en: "eyes"}}
+- {id: song-0123, spice: 1, intimacy: 1, level: 2, text: {hu: "diszkó", en: "disco"}}
+- {id: song-0124, spice: 1, intimacy: 1, level: 2, text: {hu: "hétvége", en: "weekend"}}
+- {id: song-0125, spice: 1, intimacy: 1, level: 2, text: {hu: "együtt", en: "together"}}
+- {id: song-0126, spice: 1, intimacy: 1, level: 2, text: {hu: "pezsgő", en: "champagne"}}
+- {id: song-0127, spice: 1, intimacy: 1, level: 3, text: {hu: "nevetés", en: "laughter"}}
+- {id: song-0128, spice: 1, intimacy: 1, level: 2, text: {hu: "egyedül", en: "alone"}}
+- {id: song-0129, spice: 1, intimacy: 1, level: 1, text: {hu: "tánc", en: "dance"}}
+- {id: song-0130, spice: 1, intimacy: 1, level: 2, text: {hu: "bolond", en: "crazy"}}
+- {id: song-0131, spice: 1, intimacy: 1, level: 1, text: {hu: "édes", en: "sweet"}}
+- {id: song-0132, spice: 1, intimacy: 1, level: 2, text: {hu: "randi", en: "date"}}
+- {id: song-0133, spice: 1, intimacy: 1, level: 3, text: {hu: "ritmus", en: "rhythm"}}
+- {id: song-0134, spice: 1, intimacy: 1, level: 1, text: {hu: "szép", en: "beautiful"}}
+- {id: song-0135, spice: 1, intimacy: 1, level: 3, text: {hu: "kaland", en: "adventure"}}
+- {id: song-0136, spice: 1, intimacy: 1, level: 2, text: {hu: "bor", en: "wine"}}
+- {id: song-0137, spice: 1, intimacy: 1, level: 3, text: {hu: "nyaralás", en: "vacation"}}
+- {id: song-0138, spice: 1, intimacy: 1, level: 2, text: {hu: "ölelés", en: "hug"}}
+- {id: song-0139, spice: 1, intimacy: 1, level: 3, text: {hu: "koncert", en: "concert"}}
+- {id: song-0140, spice: 1, intimacy: 1, level: 2, text: {hu: "ruha", en: "dress"}}
+- {id: song-0141, spice: 1, intimacy: 1, level: 3, text: {hu: "dallam", en: "melody"}}
+- {id: song-0142, spice: 1, intimacy: 1, level: 3, text: {hu: "részeg", en: "drunk"}}
+- {id: song-0143, spice: 1, intimacy: 1, level: 3, text: {hu: "álmatlan", en: "sleepless"}}
+- {id: song-0144, spice: 1, intimacy: 1, level: 3, text: {hu: "fesztivál", en: "festival"}}
+- {id: song-0145, spice: 1, intimacy: 1, level: 3, text: {hu: "vágy", en: "desire"}}
+- {id: song-0146, spice: 1, intimacy: 1, level: 3, text: {hu: "színpad", en: "stage"}}
+- {id: song-0147, spice: 1, intimacy: 1, level: 1, text: {hu: "hiányzol", en: "miss you"}}
+- {id: song-0148, spice: 1, intimacy: 1, level: 2, text: {hu: "ének", en: "singing"}}
+- {id: song-0149, spice: 1, intimacy: 1, level: 3, text: {hu: "koktél", en: "cocktail"}}
+- {id: song-0150, spice: 1, intimacy: 1, level: 3, text: {hu: "meglepetés", en: "surprise"}}
+- {id: song-0151, spice: 1, intimacy: 1, level: 1, text: {hu: "buli", en: "party"}}
+- {id: song-0152, spice: 1, intimacy: 1, level: 3, text: {hu: "nézni", en: "look"}}
+- {id: song-0153, spice: 1, intimacy: 1, level: 1, text: {hu: "zene", en: "music"}}
+- {id: song-0154, spice: 1, intimacy: 1, level: 2, text: {hu: "messze", en: "far away"}}
+- {id: song-0155, spice: 1, intimacy: 1, level: 1, text: {hu: "ma este", en: "tonight"}}
+- {id: song-0156, spice: 1, intimacy: 1, level: 3, text: {hu: "pohár", en: "glass"}}
+- {id: song-0157, spice: 1, intimacy: 1, level: 3, text: {hu: "szikra", en: "spark"}}
+- {id: song-0158, spice: 1, intimacy: 1, level: 3, text: {hu: "bál", en: "ball"}}
+- {id: song-0159, spice: 1, intimacy: 1, level: 2, text: {hu: "várni", en: "waiting"}}
+- {id: song-0160, spice: 1, intimacy: 1, level: 3, text: {hu: "tapsolj", en: "clap"}}
+- {id: song-0161, spice: 1, intimacy: 1, level: 3, text: {hu: "cipő", en: "shoe"}}
+- {id: song-0162, spice: 1, intimacy: 1, level: 3, text: {hu: "zenekar", en: "band"}}
+- {id: song-0163, spice: 1, intimacy: 1, level: 1, text: {hu: "nő", en: "woman"}}
+- {id: song-0164, spice: 1, intimacy: 1, level: 2, text: {hu: "szerencse", en: "lucky"}}
+- {id: song-0165, spice: 1, intimacy: 1, level: 2, text: {hu: "újra", en: "again"}}
+- {id: song-0166, spice: 1, intimacy: 1, level: 3, text: {hu: "csábítás", en: "temptation"}}
+- {id: song-0167, spice: 1, intimacy: 1, level: 1, text: {hu: "fény", en: "light"}}
+- {id: song-0168, spice: 1, intimacy: 1, level: 3, text: {hu: "tükör", en: "mirror"}}
+- {id: song-0169, spice: 1, intimacy: 1, level: 3, text: {hu: "énekes", en: "singer"}}
+- {id: song-0170, spice: 1, intimacy: 1, level: 2, text: {hu: "forog a világ", en: "spinning"}}
+- {id: song-0171, spice: 1, intimacy: 1, level: 2, text: {hu: "kívánság", en: "wish"}}
+- {id: song-0172, spice: 1, intimacy: 1, level: 2, text: {hu: "hullám", en: "wave"}}
+- {id: song-0173, spice: 1, intimacy: 1, level: 2, text: {hu: "mennyország", en: "heaven"}}
+- {id: song-0174, spice: 1, intimacy: 1, level: 2, text: {hu: "hang", en: "voice"}}
+- {id: song-0175, spice: 1, intimacy: 1, level: 2, text: {hu: "férfi", en: "guy"}}
+- {id: song-0176, spice: 1, intimacy: 1, level: 2, text: {hu: "láz", en: "fever"}}
+- {id: song-0177, spice: 1, intimacy: 1, level: 1, text: {hu: "lány", en: "girl"}}
+- {id: song-0178, spice: 1, intimacy: 1, level: 2, text: {hu: "ház", en: "house"}}
+- {id: song-0179, spice: 1, intimacy: 1, level: 1, text: {hu: "fiú", en: "boy"}}
+- {id: song-0180, spice: 1, intimacy: 1, level: 2, text: {hu: "király", en: "king"}}
+- {id: song-0181, spice: 2, intimacy: 1, level: 2, text: {hu: "szakítás", en: "breakup"}}
+- {id: song-0182, spice: 2, intimacy: 1, level: 2, text: {hu: "zuhanás", en: "falling"}}
+- {id: song-0183, spice: 2, intimacy: 1, level: 2, text: {hu: "sírás", en: "crying"}}
+- {id: song-0184, spice: 2, intimacy: 1, level: 3, text: {hu: "csalódás", en: "disappointment"}}
+- {id: song-0185, spice: 2, intimacy: 1, level: 3, text: {hu: "veszekedés", en: "quarrel"}}
+- {id: song-0186, spice: 2, intimacy: 1, level: 1, text: {hu: "búcsú", en: "goodbye"}}
+- {id: song-0187, spice: 2, intimacy: 1, level: 3, text: {hu: "fáradt", en: "tired"}}
+- {id: song-0188, spice: 2, intimacy: 1, level: 2, text: {hu: "hazugság", en: "lie"}}
+- {id: song-0189, spice: 2, intimacy: 1, level: 1, text: {hu: "könnyek", en: "tears"}}
+- {id: song-0190, spice: 2, intimacy: 1, level: 3, text: {hu: "börtön", en: "prison"}}
+- {id: song-0191, spice: 2, intimacy: 1, level: 1, text: {hu: "magány", en: "loneliness"}}
+- {id: song-0192, spice: 2, intimacy: 1, level: 3, text: {hu: "féltékenység", en: "jealousy"}}
+- {id: song-0193, spice: 2, intimacy: 1, level: 1, text: {hu: "bocsánat", en: "sorry"}}
+- {id: song-0194, spice: 2, intimacy: 1, level: 3, text: {hu: "árulás", en: "betrayal"}}
+- {id: song-0195, spice: 2, intimacy: 1, level: 2, text: {hu: "menni", en: "leaving"}}
+- {id: song-0196, spice: 2, intimacy: 1, level: 1, text: {hu: "csend", en: "silence"}}
+- {id: song-0197, spice: 2, intimacy: 1, level: 3, text: {hu: "megbánás", en: "regret"}}
+- {id: song-0198, spice: 2, intimacy: 1, level: 2, text: {hu: "nélküled", en: "without you"}}
+- {id: song-0199, spice: 2, intimacy: 1, level: 2, text: {hu: "vissza", en: "come back"}}
+- {id: song-0200, spice: 2, intimacy: 1, level: 3, text: {hu: "távolság", en: "distance"}}
+- {id: song-0201, spice: 2, intimacy: 1, level: 3, text: {hu: "félelem", en: "fear"}}
+- {id: song-0202, spice: 2, intimacy: 1, level: 3, text: {hu: "válás", en: "divorce"}}
+- {id: song-0203, spice: 2, intimacy: 1, level: 3, text: {hu: "seb", en: "wound"}}
+- {id: song-0204, spice: 2, intimacy: 1, level: 2, text: {hu: "titok", en: "secret"}}
+- {id: song-0205, spice: 2, intimacy: 1, level: 3, text: {hu: "ígéret", en: "promise"}}
+- {id: song-0206, spice: 2, intimacy: 1, level: 1, text: {hu: "törött szív", en: "broken heart"}}
+- {id: song-0207, spice: 2, intimacy: 1, level: 2, text: {hu: "harag", en: "anger"}}
+- {id: song-0208, spice: 2, intimacy: 1, level: 2, text: {hu: "hős", en: "hero"}}
+- {id: song-0209, spice: 2, intimacy: 1, level: 1, text: {hu: "vége", en: "the end"}}
+- {id: song-0210, spice: 2, intimacy: 1, level: 3, text: {hu: "háború", en: "war"}}
+- {id: song-0211, spice: 2, intimacy: 1, level: 2, text: {hu: "elveszve", en: "lost"}}
+- {id: song-0212, spice: 2, intimacy: 1, level: 3, text: {hu: "honvágy", en: "homesickness"}}
+- {id: song-0213, spice: 2, intimacy: 1, level: 2, text: {hu: "bánat", en: "sorrow"}}
+- {id: song-0214, spice: 2, intimacy: 1, level: 2, text: {hu: "talán", en: "maybe"}}
+- {id: song-0215, spice: 2, intimacy: 1, level: 2, text: {hu: "fájdalom", en: "pain"}}
+- {id: song-0216, spice: 2, intimacy: 1, level: 3, text: {hu: "méreg", en: "poison"}}
+- {id: song-0217, spice: 2, intimacy: 1, level: 2, text: {hu: "sötétség", en: "darkness"}}
+- {id: song-0218, spice: 2, intimacy: 1, level: 2, text: {hu: "elmúlt", en: "gone"}}
+- {id: song-0219, spice: 2, intimacy: 1, level: 2, text: {hu: "múlt", en: "past"}}
+- {id: song-0220, spice: 2, intimacy: 1, level: 3, text: {hu: "harc", en: "struggle"}}
+- {id: song-0221, spice: 2, intimacy: 1, level: 3, text: {hu: "bosszú", en: "revenge"}}
+- {id: song-0222, spice: 2, intimacy: 1, level: 2, text: {hu: "árnyék", en: "shadow"}}
+- {id: song-0223, spice: 3, intimacy: 1, level: 1, text: {hu: "csók", en: "kiss"}}
+- {id: song-0224, spice: 3, intimacy: 1, level: 3, text: {hu: "szenvedély", en: "passion"}}
+- {id: song-0225, spice: 3, intimacy: 1, level: 2, text: {hu: "szeretők", en: "lovers"}}
+- {id: song-0226, spice: 3, intimacy: 1, level: 3, text: {hu: "hűtlenség", en: "infidelity"}}
+- {id: song-0227, spice: 3, intimacy: 1, level: 3, text: {hu: "ajkak", en: "lips"}}
+- {id: song-0228, spice: 3, intimacy: 1, level: 2, text: {hu: "vad", en: "wild"}}
+- {id: song-0229, spice: 3, intimacy: 1, level: 2, text: {hu: "ördög", en: "devil"}}
+- {id: song-0230, spice: 3, intimacy: 1, level: 3, text: {hu: "őrület", en: "madness"}}
+- {id: song-0231, spice: 3, intimacy: 1, level: 1, text: {hu: "csak te", en: "only you"}}
+- {id: song-0232, spice: 3, intimacy: 1, level: 1, text: {hu: "tűz", en: "fire"}}
+- {id: song-0233, spice: 3, intimacy: 1, level: 1, text: {hu: "éjszaka", en: "night"}}
+- {id: song-0234, spice: 3, intimacy: 1, level: 3, text: {hu: "bűn", en: "sin"}}
+- {id: song-0235, spice: 3, intimacy: 1, level: 2, text: {hu: "kedvesem", en: "honey"}}
+- {id: song-0236, spice: 3, intimacy: 1, level: 3, text: {hu: "bőr", en: "skin"}}
+- {id: song-0237, spice: 3, intimacy: 1, level: 2, text: {hu: "kicsim", en: "my darling"}}
+- {id: song-0238, spice: 3, intimacy: 1, level: 1, text: {hu: "veled", en: "with you"}}
+- {id: song-0239, spice: 3, intimacy: 1, level: 3, text: {hu: "érintés", en: "touch"}}
+- {id: song-0240, spice: 3, intimacy: 1, level: 2, text: {hu: "meleg", en: "warm"}}

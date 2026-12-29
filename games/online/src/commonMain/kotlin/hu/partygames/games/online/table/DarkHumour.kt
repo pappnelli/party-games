@@ -1,6 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
+import hu.partygames.core.content.dealtEnough
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -21,11 +24,11 @@ data class HumourData(
 /** Answer the prompt with a card from your hand; everyone votes for the best one. */
 class DarkHumour(private val prompts: List<Card>, private val answers: List<Card>) : TableGame<HumourData>() {
     override val meta = meta("dark-humour", 3, 12)
-    override val rules = schema(rounds(5, 8, 12, default = 8))
+    override val rules = schema(rounds(5, 8, 12, default = 8), Heat.setting)
 
     override fun deal(context: SetupContext): Pair<HumourData, Int> {
-        val deck = prompts.shuffledFor(context)
-        val pile = answers.shuffledFor(context)
+        val deck = prompts.dealt(context, context.rules.number(TableRules.ROUNDS))
+        val pile = answers.dealtEnough(context, HAND * context.players.size)
         val enough = pile.size >= HAND * context.players.size
         return HumourData(deck, pile) to if (enough) minOf(context.rules.number(TableRules.ROUNDS), deck.size) else 0
     }

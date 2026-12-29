@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -31,12 +33,13 @@ data class ContextData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class OutOfContext(private val cards: List<Card>) : TableGame<ContextData>() {
     override val meta = meta("out-of-context", 3, 12)
-    override val rules = schema(rounds(1, 3, 5, default = 3))
+    override val rules = schema(rounds(1, 3, 5, default = 3), Heat.setting)
 
     override fun deal(context: SetupContext): Pair<ContextData, Int> {
-        val (frames, questions) = cards.shuffledFor(context).partition { "frame" in it.tags }
+        val (frames, asked) = cards.partition { "frame" in it.tags }
+        val questions = asked.dealt(context, context.rules.number(TableRules.ROUNDS))
         val rounds = minOf(context.rules.number(TableRules.ROUNDS), questions.size)
-        return ContextData(questions, frames) to if (frames.isEmpty()) 0 else rounds
+        return ContextData(questions, frames.shuffledFor(context)) to if (frames.isEmpty()) 0 else rounds
     }
 
     override fun open(state: TableState<ContextData>, context: ReduceContext): Opening<ContextData> {

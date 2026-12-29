@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -40,6 +42,7 @@ abstract class ImpostorGame(private val cards: List<Card>) : TableGame<ImpostorD
     override val rules = schema(
         rounds(3, 5, 8, default = 3),
         RuleSetting.Choice(TableRules.SECONDS, listOf(180, 300, 480), 300),
+        Grade.setting,
     )
 
     protected abstract fun secretOf(state: TableState<ImpostorData>, player: PlayerId): List<LocalizedText>
@@ -50,7 +53,7 @@ abstract class ImpostorGame(private val cards: List<Card>) : TableGame<ImpostorD
     protected abstract fun secretIndex(card: Card, context: ReduceContext): Int
 
     override fun deal(context: SetupContext): Pair<ImpostorData, Int> {
-        val deck = cards.shuffledFor(context)
+        val deck = cards.dealt(context, context.rules.number(TableRules.ROUNDS))
         return ImpostorData(deck, context.rules.number(TableRules.SECONDS)) to
             minOf(context.rules.number(TableRules.ROUNDS), deck.size)
     }

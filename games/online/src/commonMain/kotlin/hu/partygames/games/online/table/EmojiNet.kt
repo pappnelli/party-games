@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -27,10 +29,10 @@ data class EmojiData(
  */
 class EmojiNet(private val cards: List<Card>) : TableGame<EmojiData>() {
     override val meta = meta("emoji-puzzle", 3, 12)
-    override val rules = schema()
+    override val rules = schema(Grade.steady)
 
     override fun deal(context: SetupContext): Pair<EmojiData, Int> {
-        val deck = cards.shuffledFor(context)
+        val deck = cards.dealt(context, context.players.size)
         return EmojiData(deck) to if (deck.size < context.players.size) 0 else 1
     }
 

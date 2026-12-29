@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.dealtEnough
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -28,10 +30,10 @@ data class BingoData(
 @Suppress("TooManyFunctions")
 class Bingo(private val squares: List<Card>) : TableGame<BingoData>() {
     override val meta = meta("bingo", 3)
-    override val rules = schema()
+    override val rules = schema(Grade.steady)
 
     override fun deal(context: SetupContext): Pair<BingoData, Int> {
-        val deck = squares.shuffledFor(context)
+        val deck = squares.dealtEnough(context, CELLS)
         val cards = context.players.associate { player ->
             // Squares about the others' profile cards come first.
             val personal = context.facts.filterKeys { it != player.id }.values.flatMap { facts ->

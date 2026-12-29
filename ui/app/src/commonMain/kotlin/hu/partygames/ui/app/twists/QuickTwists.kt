@@ -26,7 +26,7 @@ internal val QuickTwists: Map<String, List<Twist>> = mapOf(
         party(
             "stand",
             "Álló bombák",
-            "Aki felrobbant, a következő robbanásig állva játszik. Ha újra ő az, tapsot kér mindenkitől.",
+            "Aki felrobbant, a következő robbanásig állva játszik.",
             "On your feet",
             "Whoever blew up plays standing until the next boom.",
         ),
@@ -79,9 +79,9 @@ internal val QuickTwists: Map<String, List<Twist>> = mapOf(
         thrill(
             "letter",
             "Betűbilincs",
-            "A kör elején az első válasz kezdőbetűje tiltott lesz mindenkinek.",
+            "Az első válasz kezdőbetűjével a kör végéig senki sem mondhat szót.",
             "Locked letter",
-            "The first answer's initial is banned for the rest of the round.",
+            "No more words starting with the first answer's initial until the round ends.",
         ),
         flip(
             "back",
@@ -137,8 +137,8 @@ internal val QuickTwists: Map<String, List<Twist>> = mapOf(
         party(
             "target",
             "Vállalás",
-            "A kör előtt mondd meg, hány szót találsz ki. Ha megvan, kioszthatsz annyi büntetést, a fele; ha " +
-                "nincs, fizetsz.",
+            "A kör előtt mondd meg, hány szót találsz ki. Ha megvan, kiosztasz egy büntetést; ha nincs, " +
+                "fizetsz.",
             "Call your number",
             "Say how many you will get. Make it and hand out a penalty, miss and pay.",
         ),

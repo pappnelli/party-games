@@ -19,9 +19,9 @@ internal val PartyTwists: Map<String, List<Twist>> = mapOf(
         thrill(
             "challenge",
             "Kihívás",
-            "Egy mezőn állva egyszer kihívhatod a melletted járót kő-papír-ollóra; a vesztes fizet.",
+            "Játékonként egyszer kihívhatod a legközelebbi bábu gazdáját kő-papír-ollóra; a vesztes fizet.",
             "Challenge",
-            "Once a game challenge a nearby pawn at rock-paper-scissors; loser pays.",
+            "Once a game challenge the owner of the nearest pawn at rock-paper-scissors; loser pays.",
         ),
         funny(
             "pawn",
@@ -56,9 +56,9 @@ internal val PartyTwists: Map<String, List<Twist>> = mapOf(
         thrill(
             "off-hand",
             "Gyenge kéz kör",
-            "A döntő utolsó poharát a nem domináns kézzel kell.",
+            "A döntő utolsó poharát a nem domináns kézzel kell megdobni.",
             "Weak hand",
-            "The last cup of the final with the other hand.",
+            "Throw at the last cup of the final with your weaker hand.",
         ),
         talk(
             "interview",
@@ -93,13 +93,13 @@ internal val PartyTwists: Map<String, List<Twist>> = mapOf(
         flip(
             "secret",
             "Titkos küldetés",
-            "Indulás előtt gondolj ki egy négyzetet, amit kérdés nélkül, beszélgetésből kell megfejtened.",
+            "Indulás előtt gondolj ki egy négyzetet, amit kérdés nélkül, beszélgetésből kell kitöltened.",
             "Undercover",
             "Fill one square by chatting, without ever asking it outright.",
         ),
         thrill(
             "rows",
-            "Lebukás veszélye",
+            "Ne ragadj le",
             "Aki egymás után kétszer ugyanazt az embert kérdezi, fizet.",
             "Spread out",
             "Ask the same person twice running and pay.",

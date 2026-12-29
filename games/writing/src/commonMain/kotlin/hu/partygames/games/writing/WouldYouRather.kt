@@ -1,7 +1,8 @@
 package hu.partygames.games.writing
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -62,11 +63,12 @@ class WouldYouRather(private val cards: List<Card>) :
         listOf(
             RuleSetting.Choice(RatherRules.ROUNDS, listOf(5, 10, 15), default = 5),
             RuleSetting.Toggle(RatherRules.ANONYMOUS, enabledByDefault = false),
+            Heat.setting,
         ),
     )
 
     override fun setup(context: SetupContext): RatherState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val deck = cards.dealt(context, context.rules.number(RatherRules.ROUNDS))
         return RatherState(
             players = context.players,
             deck = deck,

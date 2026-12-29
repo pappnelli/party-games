@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -21,10 +23,11 @@ class FriendingNet(private val questions: List<Card>) : TableGame<FriendingData>
     override val rules = schema(
         rounds(3, 5, 8, default = 5),
         RuleSetting.Choice(TableRules.SECONDS, listOf(120, 180, 300), 180),
+        Heat.setting,
     )
 
     override fun deal(context: SetupContext): Pair<FriendingData, Int> {
-        val deck = questions.shuffledFor(context)
+        val deck = questions.dealt(context, context.rules.number(TableRules.ROUNDS))
         return FriendingData(deck, context.rules.number(TableRules.SECONDS), facts = context.facts) to
             if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
     }

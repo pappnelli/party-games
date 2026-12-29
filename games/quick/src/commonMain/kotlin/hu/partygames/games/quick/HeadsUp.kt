@@ -1,7 +1,8 @@
 package hu.partygames.games.quick
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -46,6 +47,9 @@ sealed interface HeadsUpAction {
     data object End : HeadsUpAction
 }
 
+/** About how many words a player gets through; only for spreading the levels over the game. */
+private const val WORDS_A_TURN = 8
+
 /** The phone is on your forehead; the others describe the word. */
 class HeadsUp(private val cards: List<Card>) : GameDefinition<HeadsUpState, HeadsUpAction, HeadsUpState> {
     override val meta = GameMeta(id = "heads-up", minPlayers = 2, maxPlayers = 20)
@@ -54,15 +58,17 @@ class HeadsUp(private val cards: List<Card>) : GameDefinition<HeadsUpState, Head
         listOf(
             RuleSetting.Choice(HeadsUpRules.SECONDS, listOf(45, 60, 90), default = 60),
             RuleSetting.Choice(HeadsUpRules.ROUNDS, listOf(1, 2, 3), default = 1),
+            Grade.setting,
         ),
     )
 
     override fun setup(context: SetupContext): HeadsUpState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val turns = context.players.size * context.rules.number(HeadsUpRules.ROUNDS)
+        val deck = cards.dealt(context, turns * WORDS_A_TURN)
         return HeadsUpState(
             players = context.players,
             deck = deck,
-            totalTurns = context.players.size * context.rules.number(HeadsUpRules.ROUNDS),
+            totalTurns = turns,
             seconds = context.rules.number(HeadsUpRules.SECONDS),
             finished = deck.isEmpty(),
         )

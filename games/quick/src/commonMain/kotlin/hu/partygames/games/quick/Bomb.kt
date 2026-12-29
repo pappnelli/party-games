@@ -1,7 +1,8 @@
 package hu.partygames.games.quick
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -65,13 +66,14 @@ class Bomb(private val cards: List<Card>) :
             RuleSetting.Choice(BombRules.MODE, listOf(BombRules.CATEGORY, BombRules.SYLLABLE), BombRules.CATEGORY),
             RuleSetting.Choice(BombRules.FUSE, listOf(0, 1, 2), default = 1),
             RuleSetting.Choice(BombRules.ROUNDS, listOf(3, 6, 10), default = 6),
+            Grade.setting,
         ),
     )
 
     override fun setup(context: SetupContext): BombState {
         val mode = context.rules.number(BombRules.MODE)
         val tag = if (mode == BombRules.SYLLABLE) "syllable" else "category"
-        val deck = cards.fitting(context.profile).filter { tag in it.tags }.shuffled(context.random)
+        val deck = cards.filter { tag in it.tags }.dealt(context, context.rules.number(BombRules.ROUNDS))
         return BombState(
             players = context.players,
             deck = deck,

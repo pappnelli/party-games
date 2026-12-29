@@ -25,7 +25,7 @@
 - {id: darkp-0024, spice: 0, intimacy: 0, text: {hu: "A tűzoltók végül ___ miatt vonultak ki hozzánk.", en: "The fire brigade finally came round because of ___."}}
 - {id: darkp-0025, spice: 0, intimacy: 0, text: {hu: "A buszon az útitervet felolvasta ___.", en: "On the bus, the itinerary was read out by ___."}}
 - {id: darkp-0026, spice: 0, intimacy: 0, text: {hu: "A születésnapi meghívón ez állt díszítésként: ___.", en: "The birthday invitation was decorated with: ___."}}
-- {id: darkp-0027, spice: 0, intimacy: 0, text: {hu: "Csapatunk zászlajára ___ került.", en: "Our team flag was given ___."}}
+- {id: darkp-0027, spice: 0, intimacy: 0, text: {hu: "A csapatunk címerállata ___.", en: "Our team's heraldic animal is ___."}}
 - {id: darkp-0028, spice: 0, intimacy: 0, text: {hu: "A konyhában ma ___ osztotta ki a feladatokat.", en: "Today in the kitchen, ___ handed out the jobs."}}
 - {id: darkp-0029, spice: 0, intimacy: 0, text: {hu: "Az évzáró bulin ___ kért elnézést mindenkitől.", en: "At the end-of-year party ___ apologised to everyone."}}
 - {id: darkp-0030, spice: 0, intimacy: 0, text: {hu: "Piknikünkre valaki ezt hozta meglepetésnek: ___.", en: "Someone brought this to our picnic as a surprise: ___."}}
@@ -39,7 +39,7 @@
 - {id: darkp-0038, spice: 0, intimacy: 0, text: {hu: "A mentőautóban ___ tartotta bennem a lelket.", en: "In the ambulance, what kept me going was ___."}}
 - {id: darkp-0039, spice: 0, intimacy: 0, text: {hu: "A kirándulócsapat jelvényét ___ tervezte.", en: "The hiking team's badge was designed by ___."}}
 - {id: darkp-0040, spice: 0, intimacy: 0, text: {hu: "A tanári szoba zárt szekrényében ___ lapul.", en: "Locked in the staff-room cupboard is ___."}}
-- {id: darkp-0041, spice: 0, intimacy: 0, text: {hu: "A társas est végén ezt választottuk győztesnek: ___.", en: "At the end of game night we declared this the winner: ___."}}
+- {id: darkp-0041, spice: 0, intimacy: 0, text: {hu: "A társas estet örökre betiltották ___ miatt.", en: "Game night was banned forever because of ___."}}
 - {id: darkp-0042, spice: 0, intimacy: 0, text: {hu: "Otthon a vendégek fogadását ___ irányította.", en: "At home, the welcoming of guests was run by ___."}}
 - {id: darkp-0043, spice: 0, intimacy: 0, text: {hu: "A rendőrségi jegyzőkönyvbe végül ez került: ___.", en: "What ended up in the police report was: ___."}}
 - {id: darkp-0044, spice: 0, intimacy: 0, text: {hu: "A munkahelyi csapatversenyen a titkos fegyverünk ___ volt.", en: "Our winning weapon in the work contest was ___."}}
@@ -51,7 +51,7 @@
 - {id: darkp-0050, spice: 0, intimacy: 0, text: {hu: "A szállásunk kulcstartóján ez lógott: ___.", en: "Hanging from our room key ring was: ___."}}
 - {id: darkp-0051, spice: 0, intimacy: 0, text: {hu: "A családi vetélkedő utolsó kérdését ___ írta.", en: "The last question of the family quiz was written by ___."}}
 - {id: darkp-0052, spice: 0, intimacy: 0, text: {hu: "Kertészkedés közben ___ lett a segítőnk.", en: "While gardening, ___ became our helper."}}
-- {id: darkp-0053, spice: 0, intimacy: 0, text: {hu: "A telefonos kvíz első helyezettje ___.", en: "The winner of the phone quiz is ___."}}
+- {id: darkp-0053, spice: 0, intimacy: 0, text: {hu: "A világvége előtt még egyszer látni akarom: ___.", en: "Before the world ends I want to see once more: ___."}}
 - {id: darkp-0054, spice: 0, intimacy: 0, text: {hu: "A munkahelyi süteménynapon ___ kapta a fődíjat.", en: "On cake day at work, ___ took first prize."}}
 - {id: darkp-0055, spice: 0, intimacy: 0, text: {hu: "Hazaérve a konyhaasztalnál ___ fogadott.", en: "I got home to find ___ at the kitchen table."}}
 - {id: darkp-0056, spice: 0, intimacy: 0, text: {hu: "A tábor esti programját ___ vezette.", en: "The camp's evening programme was led by ___."}}
@@ -67,12 +67,12 @@
 - {id: darkp-0066, spice: 0, intimacy: 0, text: {hu: "A parkban rendezett verseny bírája ___.", en: "The judge of the contest in the park is ___."}}
 - {id: darkp-0067, spice: 0, intimacy: 0, text: {hu: "A családi filmest választását ___ döntötte el.", en: "The choice for family film night was settled by ___."}}
 - {id: darkp-0068, spice: 0, intimacy: 0, text: {hu: "Az irodai növény halálát ___ okozta.", en: "The office plant was killed by ___."}}
-- {id: darkp-0069, spice: 0, intimacy: 0, text: {hu: "A kirakatban a legfeltűnőbb áru ez volt: ___.", en: "The most eye-catching item in the window was: ___."}}
+- {id: darkp-0069, spice: 0, intimacy: 0, text: {hu: "A leértékelésen már csak ez maradt: ___.", en: "All that was left in the sale was: ___."}}
 - {id: darkp-0070, spice: 0, intimacy: 0, text: {hu: "A játszótéri csapatpróbát ___ nyerte.", en: "The team challenge at the playground was won by ___."}}
 - {id: darkp-0071, spice: 0, intimacy: 0, text: {hu: "A tanú vallomása szerint ___ látta utoljára a tortát.", en: "According to the witness, the last to see the cake was ___."}}
 - {id: darkp-0072, spice: 0, intimacy: 0, text: {hu: "A nyaralás utolsó estéjén ___ lett a műsorvezető.", en: "On the last evening of the holiday, ___ became the host."}}
 - {id: darkp-0073, spice: 0, intimacy: 0, text: {hu: "Az ünnepi terítő mintáját ___ ihlette.", en: "The pattern of the festive tablecloth was inspired by ___."}}
-- {id: darkp-0074, spice: 0, intimacy: 0, text: {hu: "A közös uzsonna után ___ találta ki a következő játékot.", en: "After the snack, ___ came up with the next game."}}
+- {id: darkp-0074, spice: 0, intimacy: 0, text: {hu: "A szomszéd feljelentést tett ___ miatt.", en: "The neighbour called the police over ___."}}
 - {id: darkp-0075, spice: 0, intimacy: 0, text: {hu: "A tanári asztalon ma ___ foglalta el a főhelyet.", en: "Today on the teacher's desk, ___ took pride of place."}}
 - {id: darkp-0076, spice: 0, intimacy: 0, text: {hu: "Negyven év munka után a jutalmam ___.", en: "My reward after forty years of work is ___."}}
 - {id: darkp-0077, spice: 0, intimacy: 0, text: {hu: "A válóperben a legnagyobb vita azon folyt, kié legyen ___.", en: "The biggest fight in the divorce was over who gets ___."}}

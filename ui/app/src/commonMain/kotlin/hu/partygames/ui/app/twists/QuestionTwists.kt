@@ -100,10 +100,9 @@ internal val QuestionTwists: Map<String, List<Twist>> = mapOf(
         thrill(
             "self",
             "Önismeret",
-            "Mutatás előtt, akit sejtesz, hogy rád fognak mutatni, emeld fel a másik kezed. Ha jól érezted, " +
-                "megúsztad.",
+            "Mutatás előtt emeld fel a másik kezed, ha szerinted rád mutatnak majd. Ha eltaláltad, megúsztad.",
             "Saw it coming",
-            "Raise your other hand before the point if you think it is you. Right: you escape.",
+            "Before the pointing, raise your other hand if you expect to be picked. Right: you escape.",
         ),
         funny(
             "award",
@@ -138,14 +137,14 @@ internal val QuestionTwists: Map<String, List<Twist>> = mapOf(
         party(
             "cheer",
             "Közönség",
-            "Mersz közben a többiek drukkolnak és zenét dúdolnak; a legjobb előadás kioszthat egy büntetést.",
+            "Feladat közben a többiek drukkolnak és zenét dúdolnak; a legjobb előadás kioszthat egy büntetést.",
             "Crowd",
             "The others cheer and hum during a dare; a great show earns a penalty to hand out.",
         ),
         funny(
             "narrator",
             "Sportközvetítés",
-            "A bal szomszéd élőben kommentálja a merszt, mint egy döntőt.",
+            "A bal szomszéd élőben kommentálja a feladatot, mint egy döntőt.",
             "Live commentary",
             "The left neighbour commentates the dare like a cup final.",
         ),
@@ -154,10 +153,10 @@ internal val QuestionTwists: Map<String, List<Twist>> = mapOf(
         thrill(
             "oath",
             "Szemtanú",
-            "A megnevezett mellett ülő is kíváncsi: ha az érme eltakarta a kérdést, mindketten fizettek " +
-                "egyet, és a kérdező megsúgja neki.",
+            "Ha a kérdés titokban marad, a megnevezett bal szomszédja egy büntetésért megkérdezheti a " +
+                "kérdezőtől. Továbbadni tilos.",
             "Witness",
-            "When the coin hides it, the neighbour of the named one may pay to hear it, and keeps it to themselves.",
+            "If the question stays secret, the named one's left neighbour may pay to hear it. No passing it on.",
         ),
         talk(
             "theory",
@@ -183,9 +182,9 @@ internal val QuestionTwists: Map<String, List<Twist>> = mapOf(
         party(
             "chain",
             "Láncreakció",
-            "Akit megneveztek, a következő körben ő kérdez a bal szomszédjától suttogva még egyet, saját ötletből.",
+            "Akit megneveztek, kitalál egy saját kérdést, és azt súgja a bal szomszédjának.",
             "Chain reaction",
-            "The named one whispers one extra question of their own to the left neighbour.",
+            "Whoever was named makes up a question and whispers it to their left neighbour.",
         ),
     ),
     "provocateur" to listOf(
@@ -251,7 +250,7 @@ internal val QuestionTwists: Map<String, List<Twist>> = mapOf(
         flip(
             "guess",
             "Előbb tippelj",
-            "A válaszadó előtt a másik megtippeli, mit fog mondani. Utána jön az igazság.",
+            "Válasz előtt a párod megtippeli, mit fogsz mondani. Utána jön az igazság.",
             "Guess first",
             "Your partner guesses your answer before you give it.",
         ),

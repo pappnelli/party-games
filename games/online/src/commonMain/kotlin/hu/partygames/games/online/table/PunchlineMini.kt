@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -22,10 +24,10 @@ data class PunchData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class PunchlineMini(private val cards: List<Card>) : TableGame<PunchData>() {
     override val meta = meta("punchline", 3)
-    override val rules = schema()
+    override val rules = schema(Heat.steady)
 
     override fun deal(context: SetupContext): Pair<PunchData, Int> {
-        val deck = cards.shuffledFor(context)
+        val deck = cards.dealt(context, 1)
         return PunchData(deck) to if (deck.isEmpty()) 0 else 1
     }
 

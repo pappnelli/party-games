@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -30,7 +32,7 @@ data class GuessData(
  */
 @Suppress("TooManyFunctions") // One function per hook of the template.
 abstract class GuessWritten(private val cards: List<Card>) : TableGame<GuessData>() {
-    override val rules = schema(rounds(1, 2, 3, default = 1))
+    override val rules = schema(rounds(1, 2, 3, default = 1), Heat.setting)
 
     protected abstract val fields: Task.Write
     protected abstract val ask: LocalizedText
@@ -45,7 +47,7 @@ abstract class GuessWritten(private val cards: List<Card>) : TableGame<GuessData
     protected abstract fun shown(state: TableState<GuessData>, view: TableView): TableView
 
     override fun deal(context: SetupContext): Pair<GuessData, Int> {
-        val deck = cards.shuffledFor(context)
+        val deck = cards.dealt(context, context.rules.number(TableRules.ROUNDS))
         return GuessData(deck, facts = context.facts) to
             if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
     }

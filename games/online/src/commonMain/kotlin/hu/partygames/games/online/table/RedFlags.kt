@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.dealtEnough
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -27,11 +29,11 @@ data class FlagData(
 /** Build a date from two good traits, add a red flag to your neighbour's, and the single one picks. */
 class RedFlags(private val greens: List<Card>, private val reds: List<Card>) : TableGame<FlagData>() {
     override val meta = meta("red-flags", 3, 10)
-    override val rules = schema(rounds(3, 5, 8, default = 5))
+    override val rules = schema(rounds(3, 5, 8, default = 5), Heat.setting)
 
     override fun deal(context: SetupContext): Pair<FlagData, Int> {
-        val green = greens.shuffledFor(context)
-        val red = reds.shuffledFor(context)
+        val green = greens.dealtEnough(context, GREEN_HAND * context.players.size)
+        val red = reds.dealtEnough(context, RED_HAND * context.players.size)
         val players = context.players.size
         val enough = green.size >= GREEN_HAND * players && red.size >= RED_HAND * players
         return FlagData(green, red) to if (enough) context.rules.number(TableRules.ROUNDS) else 0

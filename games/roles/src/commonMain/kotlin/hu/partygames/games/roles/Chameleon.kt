@@ -1,7 +1,8 @@
 package hu.partygames.games.roles
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -69,10 +70,12 @@ class Chameleon(private val cards: List<Card>) :
 
     override val meta = GameMeta(id = "chameleon", minPlayers = 3, maxPlayers = 12)
 
-    override val rules = RuleSchema(listOf(RuleSetting.Choice(ChameleonRules.ROUNDS, listOf(3, 5, 8), default = 5)))
+    override val rules = RuleSchema(
+        listOf(RuleSetting.Choice(ChameleonRules.ROUNDS, listOf(3, 5, 8), default = 5), Grade.setting),
+    )
 
     override fun setup(context: SetupContext): ChameleonState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val deck = cards.dealt(context, context.rules.number(ChameleonRules.ROUNDS))
         return ChameleonState(
             players = context.players,
             deck = deck,

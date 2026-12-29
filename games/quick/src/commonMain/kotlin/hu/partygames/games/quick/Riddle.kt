@@ -1,7 +1,8 @@
 package hu.partygames.games.quick
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -67,6 +68,7 @@ class Riddle(
         listOfNotNull(
             RuleSetting.Choice(RiddleRules.ROUNDS, listOf(5, 10, 15), default = 10),
             RuleSetting.Choice(RiddleRules.PACK, (0..packs.size).toList(), default = 0).takeIf { packs.isNotEmpty() },
+            Grade.setting,
         ),
     )
 
@@ -75,8 +77,7 @@ class Riddle(
     override fun setup(context: SetupContext): RiddleState {
         val pack = if (packs.isEmpty()) null else packs.getOrNull(context.rules.number(RiddleRules.PACK) - 1)
         val deck = cards.filter { pack == null || pack in it.tags }
-            .fitting(context.profile)
-            .shuffled(context.random)
+            .dealt(context, context.rules.number(RiddleRules.ROUNDS))
         return RiddleState(
             players = context.players,
             deck = deck,

@@ -1,201 +1,201 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: bomb-0001, spice: 0, intimacy: 0, tags: [category], text: {hu: "Gyümölcsök", en: "Fruits"}}
-- {id: bomb-0002, spice: 0, intimacy: 0, tags: [category], text: {hu: "Hegységek", en: "Mountain ranges"}}
-- {id: bomb-0003, spice: 0, intimacy: 0, tags: [category], text: {hu: "Házimadarak", en: "Poultry and pet birds"}}
-- {id: bomb-0004, spice: 0, intimacy: 0, tags: [category], text: {hu: "Hangszerek", en: "Musical instruments"}}
-- {id: bomb-0005, spice: 0, intimacy: 0, tags: [category], text: {hu: "Sportágak", en: "Sports"}}
-- {id: bomb-0006, spice: 0, intimacy: 0, tags: [category], text: {hu: "Virágok", en: "Flowers"}}
-- {id: bomb-0007, spice: 0, intimacy: 0, tags: [category], text: {hu: "Édességek", en: "Sweets"}}
-- {id: bomb-0008, spice: 0, intimacy: 0, tags: [category], text: {hu: "Ruhadarabok", en: "Items of clothing"}}
-- {id: bomb-0009, spice: 0, intimacy: 0, tags: [category], text: {hu: "Táncok", en: "Dances"}}
-- {id: bomb-0010, spice: 0, intimacy: 0, tags: [category], text: {hu: "Levesek", en: "Soups"}}
-- {id: bomb-0011, spice: 0, intimacy: 0, tags: [category], text: {hu: "Halak", en: "Fish"}}
-- {id: bomb-0012, spice: 0, intimacy: 0, tags: [category], text: {hu: "Foglalkozások", en: "Professions"}}
-- {id: bomb-0013, spice: 0, intimacy: 0, tags: [category], text: {hu: "Fafajták", en: "Tree species"}}
-- {id: bomb-0014, spice: 0, intimacy: 0, tags: [category], text: {hu: "Járművek", en: "Vehicles"}}
-- {id: bomb-0015, spice: 0, intimacy: 0, tags: [category], text: {hu: "Színek", en: "Colours"}}
-- {id: bomb-0016, spice: 0, intimacy: 0, tags: [category], text: {hu: "Szigetek", en: "Islands"}}
-- {id: bomb-0017, spice: 0, intimacy: 0, tags: [category], text: {hu: "Sütemények", en: "Cakes"}}
-- {id: bomb-0018, spice: 0, intimacy: 0, tags: [category], text: {hu: "Hangulatok", en: "Moods"}}
-- {id: bomb-0019, spice: 0, intimacy: 0, tags: [category], text: {hu: "Rovarok", en: "Insects"}}
-- {id: bomb-0020, spice: 0, intimacy: 0, tags: [category], text: {hu: "Épülettípusok", en: "Types of building"}}
-- {id: bomb-0021, spice: 0, intimacy: 0, tags: [category], text: {hu: "Fűszernövények", en: "Herbs"}}
-- {id: bomb-0022, spice: 0, intimacy: 0, tags: [category], text: {hu: "Mesebeli lények", en: "Fairy-tale creatures"}}
-- {id: bomb-0023, spice: 0, intimacy: 0, tags: [category], text: {hu: "Tengerek", en: "Seas"}}
-- {id: bomb-0024, spice: 0, intimacy: 0, tags: [category], text: {hu: "Társasjátékok", en: "Board games"}}
-- {id: bomb-0025, spice: 0, intimacy: 0, tags: [category], text: {hu: "Sajttal készült ételek", en: "Dishes made with cheese"}}
-- {id: bomb-0026, spice: 0, intimacy: 0, tags: [category], text: {hu: "Időjárási jelenségek", en: "Weather phenomena"}}
-- {id: bomb-0027, spice: 0, intimacy: 0, tags: [category], text: {hu: "Híres festők", en: "Famous painters"}}
-- {id: bomb-0028, spice: 0, intimacy: 0, tags: [category], text: {hu: "Kéziszerszámok", en: "Hand tools"}}
-- {id: bomb-0029, spice: 0, intimacy: 0, tags: [category], text: {hu: "Vadon élő emlősök", en: "Wild mammals"}}
-- {id: bomb-0030, spice: 0, intimacy: 0, tags: [category], text: {hu: "Kenyérfélék", en: "Types of bread"}}
-- {id: bomb-0031, spice: 0, intimacy: 0, tags: [category], text: {hu: "Márkanevek", en: "Brand names"}}
-- {id: bomb-0032, spice: 0, intimacy: 0, tags: [category], text: {hu: "Folyók", en: "Rivers"}}
-- {id: bomb-0033, spice: 0, intimacy: 0, tags: [category], text: {hu: "Iskolai tantárgyak", en: "School subjects"}}
-- {id: bomb-0034, spice: 0, intimacy: 0, tags: [category], text: {hu: "Tésztaételek", en: "Pasta dishes"}}
-- {id: bomb-0035, spice: 0, intimacy: 0, tags: [category], text: {hu: "Csillagképek", en: "Constellations"}}
-- {id: bomb-0036, spice: 0, intimacy: 0, tags: [category], text: {hu: "Házi kedvencek", en: "Pets"}}
-- {id: bomb-0037, spice: 0, intimacy: 0, tags: [category], text: {hu: "Italok", en: "Drinks"}}
-- {id: bomb-0038, spice: 0, intimacy: 0, tags: [category], text: {hu: "Játékok", en: "Games and toys"}}
-- {id: bomb-0039, spice: 0, intimacy: 0, tags: [category], text: {hu: "Nyelvek", en: "Languages"}}
-- {id: bomb-0040, spice: 0, intimacy: 0, tags: [category], text: {hu: "Zöldségek", en: "Vegetables"}}
-- {id: bomb-0041, spice: 0, intimacy: 0, tags: [category], text: {hu: "Zenei műfajok", en: "Music genres"}}
-- {id: bomb-0042, spice: 0, intimacy: 0, tags: [category], text: {hu: "Női keresztnevek", en: "Women's first names"}}
-- {id: bomb-0043, spice: 0, intimacy: 0, tags: [category], text: {hu: "Autómárkák", en: "Car brands"}}
-- {id: bomb-0044, spice: 0, intimacy: 0, tags: [category], text: {hu: "Tengeri állatok", en: "Sea animals"}}
-- {id: bomb-0045, spice: 0, intimacy: 0, tags: [category], text: {hu: "Ünnepek", en: "Holidays and celebrations"}}
-- {id: bomb-0046, spice: 0, intimacy: 0, tags: [category], text: {hu: "Mértékegységek", en: "Units of measurement"}}
-- {id: bomb-0047, spice: 0, intimacy: 0, tags: [category], text: {hu: "Fővárosok", en: "Capital cities"}}
-- {id: bomb-0048, spice: 0, intimacy: 0, tags: [category], text: {hu: "Bútorok", en: "Pieces of furniture"}}
-- {id: bomb-0049, spice: 0, intimacy: 0, tags: [category], text: {hu: "Pékáruk", en: "Baked goods"}}
-- {id: bomb-0050, spice: 0, intimacy: 0, tags: [category], text: {hu: "Magyar városok", en: "Hungarian towns"}}
-- {id: bomb-0051, spice: 0, intimacy: 0, tags: [category], text: {hu: "Kerti munkák", en: "Gardening jobs"}}
-- {id: bomb-0052, spice: 0, intimacy: 0, tags: [category], text: {hu: "Filmműfajok", en: "Film genres"}}
-- {id: bomb-0053, spice: 0, intimacy: 0, tags: [category], text: {hu: "Hüllők", en: "Reptiles"}}
-- {id: bomb-0054, spice: 0, intimacy: 0, tags: [category], text: {hu: "Természeti katasztrófák", en: "Natural disasters"}}
-- {id: bomb-0055, spice: 0, intimacy: 0, tags: [category], text: {hu: "Múzeumban látható tárgyak", en: "Things on show in a museum"}}
-- {id: bomb-0056, spice: 0, intimacy: 0, tags: [category], text: {hu: "Kézműves technikák", en: "Craft techniques"}}
-- {id: bomb-0057, spice: 0, intimacy: 0, tags: [category], text: {hu: "Gombafajták", en: "Types of mushroom"}}
-- {id: bomb-0058, spice: 0, intimacy: 0, tags: [category], text: {hu: "Férfi keresztnevek", en: "Men's first names"}}
-- {id: bomb-0059, spice: 0, intimacy: 0, tags: [category], text: {hu: "Geometriai alakzatok", en: "Geometric shapes"}}
-- {id: bomb-0060, spice: 0, intimacy: 0, tags: [category], text: {hu: "Állathangok", en: "Animal sounds"}}
-- {id: bomb-0061, spice: 1, intimacy: 1, tags: [category], text: {hu: "Kellemetlen becenevek", en: "Embarrassing nicknames"}}
-- {id: bomb-0062, spice: 1, intimacy: 1, tags: [category], text: {hu: "Bulis táncmozdulatok", en: "Party dance moves"}}
-- {id: bomb-0063, spice: 1, intimacy: 1, tags: [category], text: {hu: "Rosszul sikerült ajándékok", en: "Gifts that went wrong"}}
-- {id: bomb-0064, spice: 1, intimacy: 1, tags: [category], text: {hu: "Túlzó bókok", en: "Over-the-top compliments"}}
-- {id: bomb-0065, spice: 1, intimacy: 1, tags: [category], text: {hu: "Halogatott házimunkák", en: "Postponed chores"}}
-- {id: bomb-0066, spice: 1, intimacy: 1, tags: [category], text: {hu: "Furcsa ételpárosítások", en: "Strange food pairings"}}
-- {id: bomb-0067, spice: 1, intimacy: 1, tags: [category], text: {hu: "Nevetséges kifogások", en: "Ridiculous excuses"}}
-- {id: bomb-0068, spice: 1, intimacy: 1, tags: [category], text: {hu: "Elhibázott frizurák", en: "Haircuts gone wrong"}}
-- {id: bomb-0069, spice: 1, intimacy: 1, tags: [category], text: {hu: "Randiprogramok", en: "Date ideas"}}
-- {id: bomb-0070, spice: 1, intimacy: 1, tags: [category], text: {hu: "Kínos vendégváró fogások", en: "Awkward party snacks"}}
-- {id: bomb-0071, spice: 1, intimacy: 1, tags: [category], text: {hu: "Gyorséttermi ételek", en: "Fast food dishes"}}
-- {id: bomb-0072, spice: 1, intimacy: 1, tags: [category], text: {hu: "Hivalkodó kiegészítők", en: "Flashy accessories"}}
-- {id: bomb-0073, spice: 1, intimacy: 1, tags: [category], text: {hu: "Kifogások késésre", en: "Excuses for being late"}}
-- {id: bomb-0074, spice: 1, intimacy: 1, tags: [category], text: {hu: "Buli-slágerek", en: "Party hits"}}
-- {id: bomb-0075, spice: 1, intimacy: 1, tags: [category], text: {hu: "Koktélok", en: "Cocktails"}}
-- {id: bomb-0076, spice: 1, intimacy: 1, tags: [category], text: {hu: "Idegesítő szokások", en: "Annoying habits"}}
-- {id: bomb-0077, spice: 1, intimacy: 1, tags: [category], text: {hu: "Rossz csevegésindítók", en: "Bad conversation starters"}}
-- {id: bomb-0078, spice: 1, intimacy: 1, tags: [category], text: {hu: "Elrontott sütemények", en: "Cakes that went wrong"}}
-- {id: bomb-0079, spice: 1, intimacy: 1, tags: [category], text: {hu: "Rossz ötletek bulira", en: "Bad party ideas"}}
-- {id: bomb-0080, spice: 1, intimacy: 1, tags: [category], text: {hu: "Felesleges konyhai kütyük", en: "Pointless kitchen gadgets"}}
-- {id: bomb-0081, spice: 1, intimacy: 1, tags: [category], text: {hu: "Vitás pizzafeltétek", en: "Disputed pizza toppings"}}
-- {id: bomb-0082, spice: 1, intimacy: 1, tags: [category], text: {hu: "Túl hangos szomszédtevékenységek", en: "Noisy neighbour activities"}}
-- {id: bomb-0083, spice: 1, intimacy: 1, tags: [category], text: {hu: "Divatjamúlt ruhadarabok", en: "Outdated items of clothing"}}
-- {id: bomb-0084, spice: 1, intimacy: 1, tags: [category], text: {hu: "Fura ébresztési módszerek", en: "Odd ways to wake someone"}}
-- {id: bomb-0085, spice: 1, intimacy: 1, tags: [category], text: {hu: "Kellemetlen randihelyszínek", en: "Awkward places for a date"}}
-- {id: bomb-0086, spice: 1, intimacy: 1, tags: [category], text: {hu: "Furcsa sportágak", en: "Strange sports"}}
-- {id: bomb-0087, spice: 1, intimacy: 1, tags: [category], text: {hu: "Karaoke-dalok", en: "Karaoke songs"}}
-- {id: bomb-0088, spice: 1, intimacy: 1, tags: [category], text: {hu: "Szleng szavak", en: "Slang words"}}
-- {id: bomb-0089, spice: 1, intimacy: 1, tags: [category], text: {hu: "Furcsa gyűjtemények", en: "Strange collections"}}
-- {id: bomb-0090, spice: 1, intimacy: 1, tags: [category], text: {hu: "Rosszul megválasztott jelmezek", en: "Badly chosen costumes"}}
-- {id: bomb-0091, spice: 2, intimacy: 1, tags: [category], text: {hu: "Másnaposság elleni praktikák", en: "Hangover remedies"}}
-- {id: bomb-0092, spice: 2, intimacy: 1, tags: [category], text: {hu: "Pénzügyi gondok", en: "Money troubles"}}
-- {id: bomb-0093, spice: 2, intimacy: 1, tags: [category], text: {hu: "Szakítási okok", en: "Reasons for a breakup"}}
-- {id: bomb-0094, spice: 2, intimacy: 1, tags: [category], text: {hu: "Munkahelyi konfliktusok", en: "Conflicts at work"}}
-- {id: bomb-0095, spice: 2, intimacy: 1, tags: [category], text: {hu: "Lakótársi viták", en: "Flatmate arguments"}}
-- {id: bomb-0096, spice: 2, intimacy: 1, tags: [category], text: {hu: "Dolgok a fogorvosnál", en: "Things at the dentist"}}
-- {id: bomb-0097, spice: 2, intimacy: 1, tags: [category], text: {hu: "Felnőttkori félelmek", en: "Grown-up fears"}}
-- {id: bomb-0098, spice: 2, intimacy: 1, tags: [category], text: {hu: "Internetes átverések", en: "Online scams"}}
-- {id: bomb-0099, spice: 2, intimacy: 1, tags: [category], text: {hu: "Titkok, amiket szülők elől rejtünk", en: "Secrets hidden from parents"}}
-- {id: bomb-0100, spice: 2, intimacy: 1, tags: [category], text: {hu: "Kölcsönadott dolgok", en: "Things lent out"}}
-- {id: bomb-0101, spice: 2, intimacy: 1, tags: [category], text: {hu: "Hétfő reggeli panaszok", en: "Monday morning complaints"}}
-- {id: bomb-0102, spice: 2, intimacy: 1, tags: [category], text: {hu: "Fizetendő számlák", en: "Bills to pay"}}
-- {id: bomb-0103, spice: 2, intimacy: 1, tags: [category], text: {hu: "Testvérekkel vitatott dolgok", en: "Things siblings argue about"}}
-- {id: bomb-0104, spice: 2, intimacy: 1, tags: [category], text: {hu: "Okok a felmondásra", en: "Reasons to resign"}}
-- {id: bomb-0105, spice: 2, intimacy: 1, tags: [category], text: {hu: "Kellemetlen állásinterjús kérdések", en: "Awkward job interview questions"}}
-- {id: bomb-0106, spice: 2, intimacy: 1, tags: [category], text: {hu: "Randin kerülendő témák", en: "Topics to avoid on a date"}}
-- {id: bomb-0107, spice: 2, intimacy: 1, tags: [category], text: {hu: "Irodában utált kifejezések", en: "Office phrases we hate"}}
-- {id: bomb-0108, spice: 2, intimacy: 1, tags: [category], text: {hu: "Nyomasztó felnőtt döntések", en: "Daunting adult decisions"}}
-- {id: bomb-0109, spice: 2, intimacy: 1, tags: [category], text: {hu: "Utazáson elveszíthető dolgok", en: "Things you can lose while travelling"}}
-- {id: bomb-0110, spice: 2, intimacy: 1, tags: [category], text: {hu: "Titkolt vásárlások", en: "Secret purchases"}}
-- {id: bomb-0111, spice: 3, intimacy: 1, tags: [category], text: {hu: "Csajozós és pasizós szövegek", en: "Chat-up lines"}}
-- {id: bomb-0112, spice: 3, intimacy: 1, tags: [category], text: {hu: "Hálószobai hangulatrontók", en: "Bedroom mood killers"}}
-- {id: bomb-0113, spice: 3, intimacy: 1, tags: [category], text: {hu: "Csábítási trükkök", en: "Seduction tricks"}}
-- {id: bomb-0114, spice: 3, intimacy: 1, tags: [category], text: {hu: "Legénybúcsús programok", en: "Stag and hen party activities"}}
-- {id: bomb-0115, spice: 3, intimacy: 1, tags: [category], text: {hu: "Dolgok a nászéjszakán", en: "Things on a wedding night"}}
-- {id: bomb-0116, spice: 3, intimacy: 1, tags: [category], text: {hu: "Véletlenül megtalált intim tárgyak", en: "Intimate items found by accident"}}
-- {id: bomb-0117, spice: 3, intimacy: 1, tags: [category], text: {hu: "Szállodában kínos kérések", en: "Awkward requests at a hotel"}}
-- {id: bomb-0118, spice: 3, intimacy: 1, tags: [category], text: {hu: "Romantikus gesztusok", en: "Romantic gestures"}}
-- {id: bomb-0119, spice: 3, intimacy: 1, tags: [category], text: {hu: "Alkalmi kapcsolat utáni mondatok", en: "Things said after a casual fling"}}
-- {id: bomb-0120, spice: 3, intimacy: 1, tags: [category], text: {hu: "Féltékenységre okot adó dolgok", en: "Reasons to get jealous"}}
-- {id: bomb-0121, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "KA", en: "KA"}}
-- {id: bomb-0122, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "KE", en: "KE"}}
-- {id: bomb-0123, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "KI", en: "KI"}}
-- {id: bomb-0124, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "KO", en: "KO"}}
-- {id: bomb-0125, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "KU", en: "KU"}}
-- {id: bomb-0126, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "LA", en: "LA"}}
-- {id: bomb-0127, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "LE", en: "LE"}}
-- {id: bomb-0128, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "LI", en: "LI"}}
-- {id: bomb-0129, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "LO", en: "LO"}}
-- {id: bomb-0130, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "LU", en: "LU"}}
-- {id: bomb-0131, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "MA", en: "MA"}}
-- {id: bomb-0132, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "ME", en: "ME"}}
-- {id: bomb-0133, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "MI", en: "MI"}}
-- {id: bomb-0134, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "MO", en: "MO"}}
-- {id: bomb-0135, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "MU", en: "MU"}}
-- {id: bomb-0136, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "NA", en: "NA"}}
-- {id: bomb-0137, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "NE", en: "NE"}}
-- {id: bomb-0138, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "NI", en: "NI"}}
-- {id: bomb-0139, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "NO", en: "NO"}}
-- {id: bomb-0140, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "NU", en: "NU"}}
-- {id: bomb-0141, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "PA", en: "PA"}}
-- {id: bomb-0142, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "PE", en: "PE"}}
-- {id: bomb-0143, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "PI", en: "PI"}}
-- {id: bomb-0144, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "PO", en: "PO"}}
-- {id: bomb-0145, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "PU", en: "PU"}}
-- {id: bomb-0146, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "RA", en: "RA"}}
-- {id: bomb-0147, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "RE", en: "RE"}}
-- {id: bomb-0148, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "RI", en: "RI"}}
-- {id: bomb-0149, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "RO", en: "RO"}}
-- {id: bomb-0150, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "RU", en: "RU"}}
-- {id: bomb-0151, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "TA", en: "TA"}}
-- {id: bomb-0152, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "TE", en: "TE"}}
-- {id: bomb-0153, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "TI", en: "TI"}}
-- {id: bomb-0154, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "TO", en: "TO"}}
-- {id: bomb-0155, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "TU", en: "TU"}}
-- {id: bomb-0156, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "VA", en: "VA"}}
-- {id: bomb-0157, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "VE", en: "VE"}}
-- {id: bomb-0158, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "VI", en: "VI"}}
-- {id: bomb-0159, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "VO", en: "VO"}}
-- {id: bomb-0160, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "BA", en: "BA"}}
-- {id: bomb-0161, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "BE", en: "BE"}}
-- {id: bomb-0162, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "BI", en: "BI"}}
-- {id: bomb-0163, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "BO", en: "BO"}}
-- {id: bomb-0164, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "BU", en: "BU"}}
-- {id: bomb-0165, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "DA", en: "DA"}}
-- {id: bomb-0166, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "DE", en: "DE"}}
-- {id: bomb-0167, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "DI", en: "DI"}}
-- {id: bomb-0168, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "DO", en: "DO"}}
-- {id: bomb-0169, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "DU", en: "DU"}}
-- {id: bomb-0170, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "SA", en: "SA"}}
-- {id: bomb-0171, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "SE", en: "SE"}}
-- {id: bomb-0172, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "SI", en: "SI"}}
-- {id: bomb-0173, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "SO", en: "SO"}}
-- {id: bomb-0174, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "SU", en: "SU"}}
-- {id: bomb-0175, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "HA", en: "HA"}}
-- {id: bomb-0176, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "HE", en: "HE"}}
-- {id: bomb-0177, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "HI", en: "HI"}}
-- {id: bomb-0178, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "HO", en: "HO"}}
-- {id: bomb-0179, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "HU", en: "HU"}}
-- {id: bomb-0180, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "GA", en: "GA"}}
-- {id: bomb-0181, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "GE", en: "GE"}}
-- {id: bomb-0182, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "GI", en: "GI"}}
-- {id: bomb-0183, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "GO", en: "GO"}}
-- {id: bomb-0184, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "GU", en: "GU"}}
-- {id: bomb-0185, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "FA", en: "FA"}}
-- {id: bomb-0186, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "FE", en: "FE"}}
-- {id: bomb-0187, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "FI", en: "FI"}}
-- {id: bomb-0188, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "FO", en: "FO"}}
-- {id: bomb-0189, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "FU", en: "FU"}}
-- {id: bomb-0190, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "ZA", en: "ZA"}}
-- {id: bomb-0191, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "ZE", en: "ZE"}}
-- {id: bomb-0192, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "ZI", en: "ZI"}}
-- {id: bomb-0193, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "ZO", en: "ZO"}}
-- {id: bomb-0194, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "ZU", en: "ZU"}}
-- {id: bomb-0195, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "AL", en: "AL"}}
-- {id: bomb-0196, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "EL", en: "EL"}}
-- {id: bomb-0197, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "ER", en: "ER"}}
-- {id: bomb-0198, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "IS", en: "IS"}}
-- {id: bomb-0199, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "OS", en: "OS"}}
-- {id: bomb-0200, spice: 0, intimacy: 0, tags: [syllable], text: {hu: "UT", en: "UT"}}
+- {id: bomb-0001, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Gyümölcsök", en: "Fruits"}}
+- {id: bomb-0002, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Hegységek", en: "Mountain ranges"}}
+- {id: bomb-0003, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Állatok", en: "Animals"}}
+- {id: bomb-0004, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Hangszerek", en: "Musical instruments"}}
+- {id: bomb-0005, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Sportágak", en: "Sports"}}
+- {id: bomb-0006, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Virágok", en: "Flowers"}}
+- {id: bomb-0007, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Édességek", en: "Sweets"}}
+- {id: bomb-0008, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Ruhadarabok", en: "Items of clothing"}}
+- {id: bomb-0009, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Táncok", en: "Dances"}}
+- {id: bomb-0010, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Levesek", en: "Soups"}}
+- {id: bomb-0011, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Halak", en: "Fish"}}
+- {id: bomb-0012, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Foglalkozások", en: "Professions"}}
+- {id: bomb-0013, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Fafajták", en: "Tree species"}}
+- {id: bomb-0014, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Járművek", en: "Vehicles"}}
+- {id: bomb-0015, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Színek", en: "Colours"}}
+- {id: bomb-0016, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Szigetek", en: "Islands"}}
+- {id: bomb-0017, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Sütemények", en: "Cakes"}}
+- {id: bomb-0018, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Érzések", en: "Feelings"}}
+- {id: bomb-0019, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Rovarok", en: "Insects"}}
+- {id: bomb-0020, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Épülettípusok", en: "Types of building"}}
+- {id: bomb-0021, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Fűszernövények", en: "Herbs"}}
+- {id: bomb-0022, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Mesebeli lények", en: "Fairy-tale creatures"}}
+- {id: bomb-0023, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Tengerek", en: "Seas"}}
+- {id: bomb-0024, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Társasjátékok", en: "Board games"}}
+- {id: bomb-0025, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Sajttal készült ételek", en: "Dishes made with cheese"}}
+- {id: bomb-0026, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Időjárási jelenségek", en: "Weather phenomena"}}
+- {id: bomb-0027, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Híres festők", en: "Famous painters"}}
+- {id: bomb-0028, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Kéziszerszámok", en: "Hand tools"}}
+- {id: bomb-0029, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Vadon élő emlősök", en: "Wild mammals"}}
+- {id: bomb-0030, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Kenyérfélék", en: "Types of bread"}}
+- {id: bomb-0031, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Márkanevek", en: "Brand names"}}
+- {id: bomb-0032, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Folyók", en: "Rivers"}}
+- {id: bomb-0033, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Iskolai tantárgyak", en: "School subjects"}}
+- {id: bomb-0034, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Tésztaételek", en: "Pasta dishes"}}
+- {id: bomb-0035, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Csillagképek", en: "Constellations"}}
+- {id: bomb-0036, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Házi kedvencek", en: "Pets"}}
+- {id: bomb-0037, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Italok", en: "Drinks"}}
+- {id: bomb-0038, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Játékok", en: "Games and toys"}}
+- {id: bomb-0039, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Nyelvek", en: "Languages"}}
+- {id: bomb-0040, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Zöldségek", en: "Vegetables"}}
+- {id: bomb-0041, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Zenei műfajok", en: "Music genres"}}
+- {id: bomb-0042, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Női keresztnevek", en: "Women's first names"}}
+- {id: bomb-0043, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Autómárkák", en: "Car brands"}}
+- {id: bomb-0044, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Tengeri állatok", en: "Sea animals"}}
+- {id: bomb-0045, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Ünnepek", en: "Holidays and celebrations"}}
+- {id: bomb-0046, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Mértékegységek", en: "Units of measurement"}}
+- {id: bomb-0047, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Fővárosok", en: "Capital cities"}}
+- {id: bomb-0048, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Bútorok", en: "Pieces of furniture"}}
+- {id: bomb-0049, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Pékáruk", en: "Baked goods"}}
+- {id: bomb-0050, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Magyar városok", en: "Hungarian towns"}}
+- {id: bomb-0051, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Kerti munkák", en: "Gardening jobs"}}
+- {id: bomb-0052, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Filmműfajok", en: "Film genres"}}
+- {id: bomb-0053, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Hüllők", en: "Reptiles"}}
+- {id: bomb-0054, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Természeti katasztrófák", en: "Natural disasters"}}
+- {id: bomb-0055, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Dolgok az iskolatáskában", en: "Things in a school bag"}}
+- {id: bomb-0056, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Kézműves technikák", en: "Craft techniques"}}
+- {id: bomb-0057, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Gombafajták", en: "Types of mushroom"}}
+- {id: bomb-0058, spice: 0, intimacy: 0, level: 1, tags: [category], text: {hu: "Férfi keresztnevek", en: "Men's first names"}}
+- {id: bomb-0059, spice: 0, intimacy: 0, level: 3, tags: [category], text: {hu: "Geometriai alakzatok", en: "Geometric shapes"}}
+- {id: bomb-0060, spice: 0, intimacy: 0, level: 2, tags: [category], text: {hu: "Állathangok", en: "Animal sounds"}}
+- {id: bomb-0061, spice: 1, intimacy: 1, level: 3, tags: [category], text: {hu: "Kellemetlen becenevek", en: "Embarrassing nicknames"}}
+- {id: bomb-0062, spice: 1, intimacy: 1, level: 3, tags: [category], text: {hu: "Bulis táncmozdulatok", en: "Party dance moves"}}
+- {id: bomb-0063, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Rossz ajándékok", en: "Bad gifts"}}
+- {id: bomb-0064, spice: 1, intimacy: 1, level: 3, tags: [category], text: {hu: "Túlzó bókok", en: "Over-the-top compliments"}}
+- {id: bomb-0065, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Halogatott házimunkák", en: "Postponed chores"}}
+- {id: bomb-0066, spice: 1, intimacy: 1, level: 3, tags: [category], text: {hu: "Furcsa ételpárosítások", en: "Strange food pairings"}}
+- {id: bomb-0067, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Nevetséges kifogások", en: "Ridiculous excuses"}}
+- {id: bomb-0068, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Frizurák", en: "Hairstyles"}}
+- {id: bomb-0069, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Randiprogramok", en: "Date ideas"}}
+- {id: bomb-0070, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Bulikaják", en: "Party snacks"}}
+- {id: bomb-0071, spice: 1, intimacy: 1, level: 1, tags: [category], text: {hu: "Gyorséttermi ételek", en: "Fast food dishes"}}
+- {id: bomb-0072, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Kiegészítők", en: "Accessories"}}
+- {id: bomb-0073, spice: 1, intimacy: 1, level: 1, tags: [category], text: {hu: "Kifogások késésre", en: "Excuses for being late"}}
+- {id: bomb-0074, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Buli-slágerek", en: "Party hits"}}
+- {id: bomb-0075, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Koktélok", en: "Cocktails"}}
+- {id: bomb-0076, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Idegesítő szokások", en: "Annoying habits"}}
+- {id: bomb-0077, spice: 1, intimacy: 1, level: 3, tags: [category], text: {hu: "Rossz csevegésindítók", en: "Bad conversation starters"}}
+- {id: bomb-0078, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Dolgok, amiket oda lehet égetni", en: "Things you can burn"}}
+- {id: bomb-0079, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Rossz ötletek bulira", en: "Bad party ideas"}}
+- {id: bomb-0080, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Konyhai kütyük", en: "Kitchen gadgets"}}
+- {id: bomb-0081, spice: 1, intimacy: 1, level: 1, tags: [category], text: {hu: "Pizzafeltétek", en: "Pizza toppings"}}
+- {id: bomb-0082, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Zajos dolgok", en: "Noisy things"}}
+- {id: bomb-0083, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Divatjamúlt ruhadarabok", en: "Outdated items of clothing"}}
+- {id: bomb-0084, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Dolgok, amik felébresztenek", en: "Things that wake you up"}}
+- {id: bomb-0085, spice: 1, intimacy: 1, level: 3, tags: [category], text: {hu: "Kellemetlen randihelyszínek", en: "Awkward places for a date"}}
+- {id: bomb-0086, spice: 1, intimacy: 1, level: 3, tags: [category], text: {hu: "Furcsa sportágak", en: "Strange sports"}}
+- {id: bomb-0087, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Karaoke-dalok", en: "Karaoke songs"}}
+- {id: bomb-0088, spice: 1, intimacy: 1, level: 3, tags: [category], text: {hu: "Szleng szavak", en: "Slang words"}}
+- {id: bomb-0089, spice: 1, intimacy: 1, level: 2, tags: [category], text: {hu: "Dolgok, amiket gyűjtenek", en: "Things people collect"}}
+- {id: bomb-0090, spice: 1, intimacy: 1, level: 1, tags: [category], text: {hu: "Jelmezek", en: "Costumes"}}
+- {id: bomb-0091, spice: 2, intimacy: 1, level: 3, tags: [category], text: {hu: "Másnaposság elleni praktikák", en: "Hangover remedies"}}
+- {id: bomb-0092, spice: 2, intimacy: 1, level: 3, tags: [category], text: {hu: "Pénzügyi gondok", en: "Money troubles"}}
+- {id: bomb-0093, spice: 2, intimacy: 1, level: 3, tags: [category], text: {hu: "Szakítási okok", en: "Reasons for a breakup"}}
+- {id: bomb-0094, spice: 2, intimacy: 1, level: 2, tags: [category], text: {hu: "Idegesítő dolgok a munkahelyen", en: "Annoying things at work"}}
+- {id: bomb-0095, spice: 2, intimacy: 1, level: 2, tags: [category], text: {hu: "Lakótársi viták", en: "Flatmate arguments"}}
+- {id: bomb-0096, spice: 2, intimacy: 1, level: 1, tags: [category], text: {hu: "Dolgok a fogorvosnál", en: "Things at the dentist"}}
+- {id: bomb-0097, spice: 2, intimacy: 1, level: 2, tags: [category], text: {hu: "Félelmek", en: "Fears"}}
+- {id: bomb-0098, spice: 2, intimacy: 1, level: 3, tags: [category], text: {hu: "Internetes átverések", en: "Online scams"}}
+- {id: bomb-0099, spice: 2, intimacy: 1, level: 2, tags: [category], text: {hu: "Titkok, amiket szülők elől rejtünk", en: "Secrets hidden from parents"}}
+- {id: bomb-0100, spice: 2, intimacy: 1, level: 2, tags: [category], text: {hu: "Kölcsönadott dolgok", en: "Things lent out"}}
+- {id: bomb-0101, spice: 2, intimacy: 1, level: 2, tags: [category], text: {hu: "Hétfő reggeli panaszok", en: "Monday morning complaints"}}
+- {id: bomb-0102, spice: 2, intimacy: 1, level: 1, tags: [category], text: {hu: "Fizetendő számlák", en: "Bills to pay"}}
+- {id: bomb-0103, spice: 2, intimacy: 1, level: 2, tags: [category], text: {hu: "Testvérekkel vitatott dolgok", en: "Things siblings argue about"}}
+- {id: bomb-0104, spice: 2, intimacy: 1, level: 3, tags: [category], text: {hu: "Okok a felmondásra", en: "Reasons to resign"}}
+- {id: bomb-0105, spice: 2, intimacy: 1, level: 3, tags: [category], text: {hu: "Kellemetlen állásinterjús kérdések", en: "Awkward job interview questions"}}
+- {id: bomb-0106, spice: 2, intimacy: 1, level: 2, tags: [category], text: {hu: "Randin kerülendő témák", en: "Topics to avoid on a date"}}
+- {id: bomb-0107, spice: 2, intimacy: 1, level: 3, tags: [category], text: {hu: "Irodában utált kifejezések", en: "Office phrases we hate"}}
+- {id: bomb-0108, spice: 2, intimacy: 1, level: 3, tags: [category], text: {hu: "Felnőtt dolgok, amiket utálunk", en: "Grown-up things we hate"}}
+- {id: bomb-0109, spice: 2, intimacy: 1, level: 1, tags: [category], text: {hu: "Utazáson elveszíthető dolgok", en: "Things you can lose while travelling"}}
+- {id: bomb-0110, spice: 2, intimacy: 1, level: 2, tags: [category], text: {hu: "Titkolt vásárlások", en: "Secret purchases"}}
+- {id: bomb-0111, spice: 3, intimacy: 1, level: 3, tags: [category], text: {hu: "Csajozós és pasizós szövegek", en: "Chat-up lines"}}
+- {id: bomb-0112, spice: 3, intimacy: 1, level: 1, tags: [category], text: {hu: "Hálószobai hangulatrontók", en: "Bedroom mood killers"}}
+- {id: bomb-0113, spice: 3, intimacy: 1, level: 3, tags: [category], text: {hu: "Csábítási trükkök", en: "Seduction tricks"}}
+- {id: bomb-0114, spice: 3, intimacy: 1, level: 2, tags: [category], text: {hu: "Legénybúcsús programok", en: "Stag and hen party activities"}}
+- {id: bomb-0115, spice: 3, intimacy: 1, level: 3, tags: [category], text: {hu: "Dolgok a nászéjszakán", en: "Things on a wedding night"}}
+- {id: bomb-0116, spice: 3, intimacy: 1, level: 2, tags: [category], text: {hu: "Dolgok az éjjeliszekrény mélyén", en: "Things hidden in the nightstand"}}
+- {id: bomb-0117, spice: 3, intimacy: 1, level: 3, tags: [category], text: {hu: "Szállodában kínos kérések", en: "Awkward requests at a hotel"}}
+- {id: bomb-0118, spice: 3, intimacy: 1, level: 1, tags: [category], text: {hu: "Romantikus gesztusok", en: "Romantic gestures"}}
+- {id: bomb-0119, spice: 3, intimacy: 1, level: 3, tags: [category], text: {hu: "Alkalmi kapcsolat utáni mondatok", en: "Things said after a casual fling"}}
+- {id: bomb-0120, spice: 3, intimacy: 1, level: 2, tags: [category], text: {hu: "Féltékenységre okot adó dolgok", en: "Reasons to get jealous"}}
+- {id: bomb-0121, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "KA", en: "KA"}}
+- {id: bomb-0122, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "KE", en: "KE"}}
+- {id: bomb-0123, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "KI", en: "KI"}}
+- {id: bomb-0124, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "KO", en: "KO"}}
+- {id: bomb-0125, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "KU", en: "KU"}}
+- {id: bomb-0126, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "LA", en: "LA"}}
+- {id: bomb-0127, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "LE", en: "LE"}}
+- {id: bomb-0128, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "LI", en: "LI"}}
+- {id: bomb-0129, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "LO", en: "LO"}}
+- {id: bomb-0130, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "LU", en: "LU"}}
+- {id: bomb-0131, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "MA", en: "MA"}}
+- {id: bomb-0132, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "ME", en: "ME"}}
+- {id: bomb-0133, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "MI", en: "MI"}}
+- {id: bomb-0134, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "MO", en: "MO"}}
+- {id: bomb-0135, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "MU", en: "MU"}}
+- {id: bomb-0136, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "NA", en: "NA"}}
+- {id: bomb-0137, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "NE", en: "NE"}}
+- {id: bomb-0138, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "NI", en: "NI"}}
+- {id: bomb-0139, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "NO", en: "NO"}}
+- {id: bomb-0140, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "NU", en: "NU"}}
+- {id: bomb-0141, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "PA", en: "PA"}}
+- {id: bomb-0142, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "PE", en: "PE"}}
+- {id: bomb-0143, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "PI", en: "PI"}}
+- {id: bomb-0144, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "PO", en: "PO"}}
+- {id: bomb-0145, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "PU", en: "PU"}}
+- {id: bomb-0146, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "RA", en: "RA"}}
+- {id: bomb-0147, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "RE", en: "RE"}}
+- {id: bomb-0148, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "RI", en: "RI"}}
+- {id: bomb-0149, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "RO", en: "RO"}}
+- {id: bomb-0150, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "RU", en: "RU"}}
+- {id: bomb-0151, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "TA", en: "TA"}}
+- {id: bomb-0152, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "TE", en: "TE"}}
+- {id: bomb-0153, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "TI", en: "TI"}}
+- {id: bomb-0154, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "TO", en: "TO"}}
+- {id: bomb-0155, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "TU", en: "TU"}}
+- {id: bomb-0156, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "VA", en: "VA"}}
+- {id: bomb-0157, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "VE", en: "VE"}}
+- {id: bomb-0158, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "VI", en: "VI"}}
+- {id: bomb-0159, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "VO", en: "VO"}}
+- {id: bomb-0160, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "BA", en: "BA"}}
+- {id: bomb-0161, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "BE", en: "BE"}}
+- {id: bomb-0162, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "BI", en: "BI"}}
+- {id: bomb-0163, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "BO", en: "BO"}}
+- {id: bomb-0164, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "BU", en: "BU"}}
+- {id: bomb-0165, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "DA", en: "DA"}}
+- {id: bomb-0166, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "DE", en: "DE"}}
+- {id: bomb-0167, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "DI", en: "DI"}}
+- {id: bomb-0168, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "DO", en: "DO"}}
+- {id: bomb-0169, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "DU", en: "DU"}}
+- {id: bomb-0170, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "SA", en: "SA"}}
+- {id: bomb-0171, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "SE", en: "SE"}}
+- {id: bomb-0172, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "SI", en: "SI"}}
+- {id: bomb-0173, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "SO", en: "SO"}}
+- {id: bomb-0174, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "SU", en: "SU"}}
+- {id: bomb-0175, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "HA", en: "HA"}}
+- {id: bomb-0176, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "HE", en: "HE"}}
+- {id: bomb-0177, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "HI", en: "HI"}}
+- {id: bomb-0178, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "HO", en: "HO"}}
+- {id: bomb-0179, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "HU", en: "HU"}}
+- {id: bomb-0180, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "GA", en: "GA"}}
+- {id: bomb-0181, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "GE", en: "GE"}}
+- {id: bomb-0182, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "GI", en: "GI"}}
+- {id: bomb-0183, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "GO", en: "GO"}}
+- {id: bomb-0184, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "GU", en: "GU"}}
+- {id: bomb-0185, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "FA", en: "FA"}}
+- {id: bomb-0186, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "FE", en: "FE"}}
+- {id: bomb-0187, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "FI", en: "FI"}}
+- {id: bomb-0188, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "FO", en: "FO"}}
+- {id: bomb-0189, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "FU", en: "FU"}}
+- {id: bomb-0190, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "ZA", en: "ZA"}}
+- {id: bomb-0191, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "ZE", en: "ZE"}}
+- {id: bomb-0192, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "ZI", en: "ZI"}}
+- {id: bomb-0193, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "ZO", en: "ZO"}}
+- {id: bomb-0194, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "ZU", en: "ZU"}}
+- {id: bomb-0195, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "AL", en: "AL"}}
+- {id: bomb-0196, spice: 0, intimacy: 0, level: 1, tags: [syllable], text: {hu: "EL", en: "EL"}}
+- {id: bomb-0197, spice: 0, intimacy: 0, level: 2, tags: [syllable], text: {hu: "ER", en: "ER"}}
+- {id: bomb-0198, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "IS", en: "IS"}}
+- {id: bomb-0199, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "OS", en: "OS"}}
+- {id: bomb-0200, spice: 0, intimacy: 0, level: 3, tags: [syllable], text: {hu: "UT", en: "UT"}}

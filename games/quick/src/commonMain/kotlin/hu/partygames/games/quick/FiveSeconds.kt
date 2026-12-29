@@ -1,7 +1,8 @@
 package hu.partygames.games.quick
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -76,15 +77,17 @@ class FiveSeconds(
             ).takeIf { canRace },
             RuleSetting.Choice(FiveSecondsRules.SECONDS, times, default = defaultSeconds),
             RuleSetting.Choice(FiveSecondsRules.ROUNDS, listOf(1, 3, 5), default = 3),
+            Grade.setting,
         ),
     )
 
     override fun setup(context: SetupContext): FiveState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val turns = context.players.size * context.rules.number(FiveSecondsRules.ROUNDS)
+        val deck = cards.dealt(context, turns)
         return FiveState(
             players = context.players,
             deck = deck,
-            totalTurns = context.players.size * context.rules.number(FiveSecondsRules.ROUNDS),
+            totalTurns = turns,
             seconds = context.rules.number(FiveSecondsRules.SECONDS),
             finished = deck.isEmpty(),
             race = canRace && context.rules.number(FiveSecondsRules.MODE) == FiveSecondsRules.RACE,

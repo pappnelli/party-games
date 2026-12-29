@@ -1,7 +1,8 @@
 package hu.partygames.games.deck
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -60,11 +61,12 @@ class Provocateur(private val cards: List<Card>) :
         listOf(
             RuleSetting.Choice(ProvocateurRules.ROUNDS, listOf(3, 6, 10), default = 6),
             RuleSetting.Choice(ProvocateurRules.SECONDS, listOf(60, 90, 120), default = 60),
+            Heat.setting,
         ),
     )
 
     override fun setup(context: SetupContext): ProvocateurState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val deck = cards.dealt(context, context.rules.number(ProvocateurRules.ROUNDS))
         return ProvocateurState(
             players = context.players,
             deck = deck,

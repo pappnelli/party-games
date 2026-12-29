@@ -1,7 +1,8 @@
 package hu.partygames.games.deck
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -46,16 +47,20 @@ class TruthOrDare(private val cards: List<Card>) :
     override val meta = GameMeta(id = "truth-or-dare", minPlayers = 2, maxPlayers = 20)
 
     override val rules = RuleSchema(
-        listOf(RuleSetting.Choice(TruthOrDareRules.ROUNDS, listOf(1, 3, 5), default = 3)),
+        listOf(RuleSetting.Choice(TruthOrDareRules.ROUNDS, listOf(1, 3, 5), default = 3), Heat.setting),
     )
 
     override fun setup(context: SetupContext): TruthOrDareState {
-        val (truths, dares) = cards.fitting(context.profile).shuffled(context.random).partition { "truth" in it.tags }
+        val turns = context.players.size * context.rules.number(TruthOrDareRules.ROUNDS)
+        val (truths, dares) = cards.partition { "truth" in it.tags }.toList().map { pile ->
+            // About half of the turns go to each pile.
+            pile.dealt(context, (turns + 1) / 2)
+        }
         return TruthOrDareState(
             players = context.players,
             truths = truths,
             dares = dares,
-            totalTurns = context.players.size * context.rules.number(TruthOrDareRules.ROUNDS),
+            totalTurns = turns,
             finished = truths.isEmpty() || dares.isEmpty(),
         )
     }

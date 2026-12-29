@@ -52,6 +52,7 @@ abstract class GenerateContentTask : DefaultTask() {
                 for (key in listOf("spice", "intimacy")) {
                     if (card[key] !in 0..3) errors += "$where: '$key' must be 0..3"
                 }
+                if ("level" in card && card["level"] !in 1..3) errors += "$where: 'level' must be 1..3"
             }
             checkShape(file.nameWithoutExtension, cards, errors)
             val json = JsonOutput.toJson(cards).toByteArray(Charsets.UTF_8)

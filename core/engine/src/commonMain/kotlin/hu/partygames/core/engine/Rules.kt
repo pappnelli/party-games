@@ -24,6 +24,9 @@ sealed interface RuleSetting {
 
 data class RuleSet(private val values: Map<String, Int>, private val texts: Map<String, String> = emptyMap()) {
     fun number(key: String): Int = requireNotNull(values[key]) { "Unknown rule '$key'" }
+
+    /** Null where the game has no such rule. */
+    fun find(key: String): Int? = values[key]
     fun flag(key: String): Boolean = number(key) == 1
 
     /** The players' own wording of a rule, if they wrote one. */

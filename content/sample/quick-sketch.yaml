@@ -1,301 +1,340 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: qs-0001, spice: 0, intimacy: 0, text: {hu: "Egy macska palacsintát dobál a serpenyőben", en: "A cat tossing pancakes in a pan"}}
-- {id: qs-0002, spice: 0, intimacy: 0, text: {hu: "Görkorcsolyázó zsiráf egy tóparti úton", en: "A giraffe roller-skating on a lakeside path"}}
-- {id: qs-0003, spice: 0, intimacy: 0, text: {hu: "Egy sárkány virágot öntöz locsolókannával", en: "A dragon watering flowers with a watering can"}}
-- {id: qs-0004, spice: 0, intimacy: 0, text: {hu: "Sálat kötő pingvin egy hóember mellett", en: "A penguin knitting a scarf next to a snowman"}}
-- {id: qs-0005, spice: 0, intimacy: 0, text: {hu: "Egy béka koronát visel a tavirózsán", en: "A frog wearing a crown on a water lily"}}
-- {id: qs-0006, spice: 0, intimacy: 0, text: {hu: "Esernyő alatt bicikliző elefánt az esőben", en: "An elephant cycling under an umbrella in the rain"}}
-- {id: qs-0007, spice: 0, intimacy: 0, text: {hu: "Egy kalóz papírsárkányt ereget a hajón", en: "A pirate flying a kite on the ship"}}
-- {id: qs-0008, spice: 0, intimacy: 0, text: {hu: "Lufit fújó sün egy születésnapi tortánál", en: "A hedgehog blowing up balloons at a birthday cake"}}
-- {id: qs-0009, spice: 0, intimacy: 0, text: {hu: "Egy robot répát ültet a kertben", en: "A robot planting carrots in the garden"}}
-- {id: qs-0010, spice: 0, intimacy: 0, text: {hu: "Hátizsákos csiga mászik egy nagy hegyre", en: "A snail with a backpack climbing a big mountain"}}
-- {id: qs-0011, spice: 0, intimacy: 0, text: {hu: "Egy bagoly festőállványon napraforgót fest", en: "An owl painting sunflowers on an easel"}}
-- {id: qs-0012, spice: 0, intimacy: 0, text: {hu: "Bukfencező sellő egy tengeri csillag mellett", en: "A mermaid doing a somersault next to a starfish"}}
-- {id: qs-0013, spice: 0, intimacy: 0, text: {hu: "Egy medve mézet ken egy pirítósra", en: "A bear spreading honey on toast"}}
-- {id: qs-0014, spice: 0, intimacy: 0, text: {hu: "Kötélen egyensúlyozó kacsa egy cirkuszi sátorban", en: "A duck balancing on a rope in a circus tent"}}
-- {id: qs-0015, spice: 0, intimacy: 0, text: {hu: "Egy varázsló nyulat húz elő a kalapjából", en: "A wizard pulling a rabbit out of his hat"}}
-- {id: qs-0016, spice: 0, intimacy: 0, text: {hu: "Havas lejtőn szánkózó róka egy répával", en: "A fox sledding down a snowy slope with a carrot"}}
-- {id: qs-0017, spice: 0, intimacy: 0, text: {hu: "Egy polip egyszerre négy dobon dobol", en: "An octopus drumming on four drums at once"}}
-- {id: qs-0018, spice: 0, intimacy: 0, text: {hu: "Korcsolyázó hóember egy befagyott tavon", en: "A snowman ice-skating on a frozen lake"}}
-- {id: qs-0019, spice: 0, intimacy: 0, text: {hu: "Egy nyuszi hatalmas répát emel súlyzóként", en: "A bunny lifting a huge carrot like a dumbbell"}}
-- {id: qs-0020, spice: 0, intimacy: 0, text: {hu: "Vonatot vezető egér egy sajthegy körül", en: "A mouse driving a train around a mountain of cheese"}}
-- {id: qs-0021, spice: 0, intimacy: 0, text: {hu: "Egy király buborékot fúj a trónon", en: "A king blowing bubbles on his throne"}}
-- {id: qs-0022, spice: 0, intimacy: 0, text: {hu: "Fogat mosó krokodil egy apró tükörnél", en: "A crocodile brushing its teeth at a tiny mirror"}}
-- {id: qs-0023, spice: 0, intimacy: 0, text: {hu: "Egy méhecske piknikkosarat cipel a mezőn", en: "A bee carrying a picnic basket across the field"}}
-- {id: qs-0024, spice: 0, intimacy: 0, text: {hu: "Gombatetőn táncoló manó egy holdfényes éjszakán", en: "A gnome dancing on a mushroom cap on a moonlit night"}}
-- {id: qs-0025, spice: 0, intimacy: 0, text: {hu: "Egy teve fagylaltot nyal a sivatagban", en: "A camel licking ice cream in the desert"}}
-- {id: qs-0026, spice: 0, intimacy: 0, text: {hu: "Kalapot próbáló mókus egy tükör előtt", en: "A squirrel trying on hats in front of a mirror"}}
-- {id: qs-0027, spice: 0, intimacy: 0, text: {hu: "Egy bálna szökőkúttal öntözi a virágokat", en: "A whale watering the flowers with its spout"}}
-- {id: qs-0028, spice: 0, intimacy: 0, text: {hu: "Paplan alatt olvasó denevér egy barlangban", en: "A bat reading under a blanket in a cave"}}
-- {id: qs-0029, spice: 0, intimacy: 0, text: {hu: "Egy lovag gumicsónakban evez egy tavon", en: "A knight rowing an inflatable boat on a lake"}}
-- {id: qs-0030, spice: 0, intimacy: 0, text: {hu: "Távcsővel csillagokat figyelő teknős egy dombon", en: "A turtle watching the stars through a telescope on a hill"}}
-- {id: qs-0031, spice: 0, intimacy: 0, text: {hu: "Egy panda bambuszból épít apró házat", en: "A panda building a tiny house from bamboo"}}
-- {id: qs-0032, spice: 0, intimacy: 0, text: {hu: "Napernyővel pihenő cápa egy homokos parton", en: "A shark relaxing under a parasol on a sandy beach"}}
-- {id: qs-0033, spice: 0, intimacy: 0, text: {hu: "Egy boszorkány seprűvel söpri a felhőket", en: "A witch sweeping the clouds with her broom"}}
-- {id: qs-0034, spice: 0, intimacy: 0, text: {hu: "Rózsaszín tortát díszítő víziló egy konyhában", en: "A hippo decorating a pink cake in a kitchen"}}
-- {id: qs-0035, spice: 0, intimacy: 0, text: {hu: "Egy szarvas színes zoknit húz a lábára", en: "A deer pulling colorful socks onto its feet"}}
-- {id: qs-0036, spice: 0, intimacy: 0, text: {hu: "Léggömbön utazó hercegnő egy kastély felett", en: "A princess traveling by balloon above a castle"}}
-- {id: qs-0037, spice: 0, intimacy: 0, text: {hu: "Egy hangya görögdinnyét tol egy talicskában", en: "An ant pushing a watermelon in a wheelbarrow"}}
-- {id: qs-0038, spice: 0, intimacy: 0, text: {hu: "Körhintán ülő zebra egy vidámparkban", en: "A zebra on a carousel at an amusement park"}}
-- {id: qs-0039, spice: 0, intimacy: 0, text: {hu: "Egy szellem virágcsokrot tart az ablakban", en: "A ghost holding a bouquet at the window"}}
-- {id: qs-0040, spice: 0, intimacy: 0, text: {hu: "Gitározó majom egy hintaágyban", en: "A monkey playing guitar in a hammock"}}
-- {id: qs-0041, spice: 0, intimacy: 0, text: {hu: "Egy bárány felhőket számol a réten", en: "A lamb counting clouds in the meadow"}}
-- {id: qs-0042, spice: 0, intimacy: 0, text: {hu: "Kerek sajton szörföző egér a vízen", en: "A mouse surfing on a round cheese on the water"}}
-- {id: qs-0043, spice: 0, intimacy: 0, text: {hu: "Trombitázó béka egy farönkön", en: "A frog playing trumpet on a log"}}
-- {id: qs-0044, spice: 0, intimacy: 0, text: {hu: "Esőcsizmában ugráló kenguru a pocsolyák között", en: "A kangaroo hopping between puddles in rain boots"}}
-- {id: qs-0045, spice: 0, intimacy: 0, text: {hu: "Egy kalóz homokvárat épít a parton", en: "A pirate building a sandcastle on the beach"}}
-- {id: qs-0046, spice: 0, intimacy: 0, text: {hu: "Fánkot egyensúlyozó fóka az orra hegyén", en: "A seal balancing a doughnut on its nose"}}
-- {id: qs-0047, spice: 0, intimacy: 0, text: {hu: "Egy róka takarót terít egy piknikkosár mellé", en: "A fox spreading a blanket next to a picnic basket"}}
-- {id: qs-0048, spice: 0, intimacy: 0, text: {hu: "Hókupacon síelő kacsa két kanállal", en: "A duck skiing on a snow pile with two spoons"}}
-- {id: qs-0049, spice: 0, intimacy: 0, text: {hu: "Egy óriás apró csészéből teát kortyol", en: "A giant sipping tea from a tiny cup"}}
-- {id: qs-0050, spice: 0, intimacy: 0, text: {hu: "Repülő szőnyegen utazó cica egy hegy felett", en: "A kitten riding a flying carpet over a mountain"}}
-- {id: qs-0051, spice: 0, intimacy: 0, text: {hu: "Egy sün almát gurít egy lejtőn", en: "A hedgehog rolling an apple down a slope"}}
-- {id: qs-0052, spice: 0, intimacy: 0, text: {hu: "Sárkány hátán lovagló apró királylány", en: "A tiny princess riding on a dragon's back"}}
-- {id: qs-0053, spice: 0, intimacy: 0, text: {hu: "Egy bagoly napszemüvegben napozik egy ágon", en: "An owl sunbathing in sunglasses on a branch"}}
-- {id: qs-0054, spice: 0, intimacy: 0, text: {hu: "Pizzát sütő robot egy kemence mellett", en: "A robot baking pizza next to an oven"}}
-- {id: qs-0055, spice: 0, intimacy: 0, text: {hu: "Egy csiga gördeszkán gurul egy rámpán", en: "A snail rolling down a ramp on a skateboard"}}
-- {id: qs-0056, spice: 0, intimacy: 0, text: {hu: "Pöttyös esernyőt tartó oroszlán a réten", en: "A lion holding a polka-dot umbrella in the meadow"}}
-- {id: qs-0057, spice: 0, intimacy: 0, text: {hu: "Egy sellő gyöngyöket fűz egy kagylóban", en: "A mermaid stringing pearls in a shell"}}
-- {id: qs-0058, spice: 0, intimacy: 0, text: {hu: "Hatalmas könyvet lapozó béka egy padon", en: "A frog turning the pages of a huge book on a bench"}}
-- {id: qs-0059, spice: 0, intimacy: 0, text: {hu: "Egy elefánt labdát pattogtat az ormányával", en: "An elephant bouncing a ball with its trunk"}}
-- {id: qs-0060, spice: 0, intimacy: 0, text: {hu: "Fakanalat karmesterként lengető maci a konyhában", en: "A bear conducting with a wooden spoon in the kitchen"}}
-- {id: qs-0061, spice: 0, intimacy: 0, text: {hu: "Egy pingvin hógolyót gurít a dombon", en: "A penguin rolling a snowball down the hill"}}
-- {id: qs-0062, spice: 0, intimacy: 0, text: {hu: "Koronás varangy hintázik egy faágon", en: "A crowned toad swinging on a branch"}}
-- {id: qs-0063, spice: 0, intimacy: 0, text: {hu: "Egy manó gombát cipel a hátán", en: "A gnome carrying a mushroom on his back"}}
-- {id: qs-0064, spice: 0, intimacy: 0, text: {hu: "Zongorázó polip egy víz alatti színpadon", en: "An octopus playing piano on an underwater stage"}}
-- {id: qs-0065, spice: 0, intimacy: 0, text: {hu: "Egy zsiráf felhőből harap ki egy darabot", en: "A giraffe taking a bite out of a cloud"}}
-- {id: qs-0066, spice: 0, intimacy: 0, text: {hu: "Csillag alakú kekszet gyúró boszorkány a konyhában", en: "A witch kneading star-shaped cookies in the kitchen"}}
-- {id: qs-0067, spice: 0, intimacy: 0, text: {hu: "Egy majom banánhéjból készít kalapot", en: "A monkey making a hat out of a banana peel"}}
-- {id: qs-0068, spice: 0, intimacy: 0, text: {hu: "Papírhajón utazó hangya egy patakban", en: "An ant traveling on a paper boat in a stream"}}
-- {id: qs-0069, spice: 0, intimacy: 0, text: {hu: "Egy farkas sálat teker a hóember nyakába", en: "A wolf wrapping a scarf around the snowman's neck"}}
-- {id: qs-0070, spice: 0, intimacy: 0, text: {hu: "Hula-hopp karikával játszó víziló a réten", en: "A hippo playing with a hula hoop in the meadow"}}
-- {id: qs-0071, spice: 0, intimacy: 0, text: {hu: "Egy teknős virágcserepet egyensúlyoz a páncélján", en: "A turtle balancing a flowerpot on its shell"}}
-- {id: qs-0072, spice: 0, intimacy: 0, text: {hu: "Luficsokorral lebegő nyúl egy répa felett", en: "A rabbit floating with a bunch of balloons above a carrot"}}
-- {id: qs-0073, spice: 0, intimacy: 0, text: {hu: "Egy király homokozólapáttal ás a kertben", en: "A king digging in the garden with a sandbox shovel"}}
-- {id: qs-0074, spice: 0, intimacy: 0, text: {hu: "Alvó denevér pöttyös hálósapkában egy ágon", en: "A sleeping bat in a polka-dot nightcap on a branch"}}
-- {id: qs-0075, spice: 0, intimacy: 0, text: {hu: "Egy zebra sakkozik egy kockás terítőn", en: "A zebra playing chess on a checkered cloth"}}
-- {id: qs-0076, spice: 0, intimacy: 0, text: {hu: "Habos kádban fürdő sárkány egy koronával", en: "A dragon bathing in a bubble bath wearing a crown"}}
-- {id: qs-0077, spice: 0, intimacy: 0, text: {hu: "Egy kecske görögdinnyét szeletel a réten", en: "A goat slicing a watermelon in the meadow"}}
-- {id: qs-0078, spice: 0, intimacy: 0, text: {hu: "Csillagokat horgászó varázsló egy felhő szélén", en: "A wizard fishing for stars from the edge of a cloud"}}
-- {id: qs-0079, spice: 0, intimacy: 0, text: {hu: "Egy kacsa süteményt visz egy tálcán", en: "A duck carrying pastries on a tray"}}
-- {id: qs-0080, spice: 0, intimacy: 0, text: {hu: "Öntözőkannával sétáló hold egy virágoskertben", en: "A moon walking with a watering can in a flower garden"}}
-- {id: qs-0081, spice: 0, intimacy: 0, text: {hu: "Egy macska sárkányrepülővel száll a háztetők felett", en: "A cat hang-gliding over the rooftops"}}
-- {id: qs-0082, spice: 0, intimacy: 0, text: {hu: "Labdán egyensúlyozó jegesmedve egy jégtáblán", en: "A polar bear balancing on a ball on an ice floe"}}
-- {id: qs-0083, spice: 0, intimacy: 0, text: {hu: "Egy mókus makkot főz egy üstben", en: "A squirrel cooking acorns in a cauldron"}}
-- {id: qs-0084, spice: 0, intimacy: 0, text: {hu: "Egy méhecske mézesbödönt ölel át", en: "A bee hugging a honey pot"}}
-- {id: qs-0085, spice: 0, intimacy: 0, text: {hu: "Egy királyné görkorcsolyában gurul a kastélyban", en: "A queen roller-skating through the castle"}}
-- {id: qs-0086, spice: 0, intimacy: 0, text: {hu: "Banánhintán pihenő gorilla egy pálma alatt", en: "A gorilla resting on a banana swing under a palm tree"}}
-- {id: qs-0087, spice: 0, intimacy: 0, text: {hu: "Egy cápa úszógumival lebeg a tengerben", en: "A shark floating in the sea with a swim ring"}}
-- {id: qs-0088, spice: 0, intimacy: 0, text: {hu: "Két vidra kézen fogva úszik", en: "Two otters swimming hand in hand"}}
-- {id: qs-0089, spice: 0, intimacy: 0, text: {hu: "Egy hóember hűtőszekrényben pihen", en: "A snowman relaxing in a refrigerator"}}
-- {id: qs-0090, spice: 0, intimacy: 0, text: {hu: "Kalózkalapot viselő papagáj egy kormánykeréknél", en: "A parrot in a pirate hat at the ship's wheel"}}
-- {id: qs-0091, spice: 0, intimacy: 0, text: {hu: "Egy malac sütőtököt tol egy hintában", en: "A pig pushing a pumpkin on a swing"}}
-- {id: qs-0092, spice: 0, intimacy: 0, text: {hu: "Kötőfonallal játszó sárkány egy toronyban", en: "A dragon playing with yarn in a tower"}}
-- {id: qs-0093, spice: 0, intimacy: 0, text: {hu: "Egy róka szappanbuborékot fúj a tisztáson", en: "A fox blowing soap bubbles in the clearing"}}
-- {id: qs-0094, spice: 0, intimacy: 0, text: {hu: "Tányért pörgető manó egy színpadon", en: "A gnome spinning a plate on a stage"}}
-- {id: qs-0095, spice: 0, intimacy: 0, text: {hu: "Egy bagoly fogkefével tisztítja a szemüvegét", en: "An owl cleaning its glasses with a toothbrush"}}
-- {id: qs-0096, spice: 0, intimacy: 0, text: {hu: "Hatalmas virágot szagoló orrszarvú egy kertben", en: "A rhino smelling a huge flower in a garden"}}
-- {id: qs-0097, spice: 0, intimacy: 0, text: {hu: "Egy sellő koronát készít tengeri csillagokból", en: "A mermaid making a crown from starfish"}}
-- {id: qs-0098, spice: 0, intimacy: 0, text: {hu: "Sütőkesztyűben zsonglőrködő robot három almával", en: "A robot juggling three apples in oven mitts"}}
-- {id: qs-0099, spice: 0, intimacy: 0, text: {hu: "Egy teve virágmintás úszógumiban pihen a vízen", en: "A camel resting on the water in a flowery swim ring"}}
-- {id: qs-0100, spice: 0, intimacy: 0, text: {hu: "Apró létrán mászó hangya egy napraforgón", en: "An ant climbing a tiny ladder on a sunflower"}}
-- {id: qs-0101, spice: 0, intimacy: 0, text: {hu: "Egy nyuszi répából farag egy hajót", en: "A bunny carving a boat from a carrot"}}
-- {id: qs-0102, spice: 0, intimacy: 0, text: {hu: "Szivárvány alatt bukfencező bárány egy réten", en: "A lamb doing somersaults under a rainbow in a meadow"}}
-- {id: qs-0103, spice: 0, intimacy: 0, text: {hu: "Egy szellem gördeszkát tol a kastélyban", en: "A ghost pushing a skateboard in the castle"}}
-- {id: qs-0104, spice: 0, intimacy: 0, text: {hu: "Kalapot viselő gomba egy esernyő alatt", en: "A mushroom in a hat under an umbrella"}}
-- {id: qs-0105, spice: 0, intimacy: 0, text: {hu: "Egy elefánt ecsettel fest egy szivárványt", en: "An elephant painting a rainbow with a brush"}}
-- {id: qs-0106, spice: 0, intimacy: 0, text: {hu: "Egy egér ceruzával rajzol egy sajtot", en: "A mouse drawing a cheese with a pencil"}}
-- {id: qs-0107, spice: 0, intimacy: 0, text: {hu: "Egy kalóz távcsővel néz egy pillangót", en: "A pirate looking at a butterfly through a telescope"}}
-- {id: qs-0108, spice: 0, intimacy: 0, text: {hu: "Óriási cipőben lépkedő manó egy ösvényen", en: "A gnome stepping along a path in giant shoes"}}
-- {id: qs-0109, spice: 0, intimacy: 0, text: {hu: "Egy panda nagy kosarat cipel egy hídon", en: "A panda carrying a big basket across a bridge"}}
-- {id: qs-0110, spice: 0, intimacy: 0, text: {hu: "Fésűvel gereblyéző kacsa egy homokozóban", en: "A duck raking a sandbox with a comb"}}
-- {id: qs-0111, spice: 0, intimacy: 0, text: {hu: "Egy varázsló csillagokat szed egy fáról", en: "A wizard picking stars from a tree"}}
-- {id: qs-0112, spice: 0, intimacy: 0, text: {hu: "Két lábon táncoló rák egy kagylón", en: "A crab dancing on two legs on a shell"}}
-- {id: qs-0113, spice: 0, intimacy: 0, text: {hu: "Egy medve virágmintás bögréből teázik", en: "A bear drinking tea from a flowery mug"}}
-- {id: qs-0114, spice: 0, intimacy: 0, text: {hu: "Léggömböt kergető kiskutya egy virágos réten", en: "A puppy chasing a balloon in a flowery meadow"}}
-- {id: qs-0115, spice: 0, intimacy: 0, text: {hu: "Egy béka csónakként használ egy levelet", en: "A frog using a leaf as a boat"}}
-- {id: qs-0116, spice: 0, intimacy: 0, text: {hu: "Sálat viselő nap egy havas hegy felett", en: "A sun wearing a scarf above a snowy mountain"}}
-- {id: qs-0117, spice: 0, intimacy: 0, text: {hu: "Egy zsiráf ugrókötelezik egy pálma mellett", en: "A giraffe jumping rope beside a palm tree"}}
-- {id: qs-0118, spice: 0, intimacy: 0, text: {hu: "Pizsamás lovag alszik egy hintalovon", en: "A knight in pajamas sleeping on a rocking horse"}}
-- {id: qs-0119, spice: 0, intimacy: 0, text: {hu: "Egy csiga apró zászlót tűz a homokvárra", en: "A snail planting a tiny flag on the sandcastle"}}
-- {id: qs-0120, spice: 0, intimacy: 0, text: {hu: "Két fakanállal doboló majom egy fatörzsön", en: "A monkey drumming with two wooden spoons on a log"}}
-- {id: qs-0121, spice: 0, intimacy: 0, text: {hu: "Egy oroszlán virágkoszorút készít egy asztalnál", en: "A lion making a flower wreath at a table"}}
-- {id: qs-0122, spice: 0, intimacy: 0, text: {hu: "Egy pingvin cipőt fényesít egy jégtáblán", en: "A penguin polishing shoes on an ice floe"}}
-- {id: qs-0123, spice: 0, intimacy: 0, text: {hu: "Egy királylány óriási levélen csúszik lefelé", en: "A princess sliding down a giant leaf"}}
-- {id: qs-0124, spice: 0, intimacy: 0, text: {hu: "Távcsöves űrhajós ül egy holdsarlón", en: "An astronaut with a telescope sitting on a crescent moon"}}
-- {id: qs-0125, spice: 0, intimacy: 0, text: {hu: "Egy malac buborékok között olvas egy kádban", en: "A pig reading among bubbles in a bathtub"}}
-- {id: qs-0126, spice: 0, intimacy: 0, text: {hu: "Krumpliból tornyot építő robot egy konyhában", en: "A robot building a tower of potatoes in a kitchen"}}
-- {id: qs-0127, spice: 0, intimacy: 0, text: {hu: "Egy róka esernyővel ejtőernyőzik a felhőkből", en: "A fox parachuting from the clouds with an umbrella"}}
-- {id: qs-0128, spice: 0, intimacy: 0, text: {hu: "Hegedülő szöcske egy nagy levélen", en: "A grasshopper playing violin on a big leaf"}}
-- {id: qs-0129, spice: 0, intimacy: 0, text: {hu: "Egy boszorkány sütőtökből farag lámpást", en: "A witch carving a lantern from a pumpkin"}}
-- {id: qs-0130, spice: 0, intimacy: 0, text: {hu: "Habverővel evező tengerész egy csónakban", en: "A sailor rowing a boat with a whisk"}}
-- {id: qs-0131, spice: 0, intimacy: 0, text: {hu: "Egy sün levelekből készít színes koronát", en: "A hedgehog making a colorful crown from leaves"}}
-- {id: qs-0132, spice: 0, intimacy: 0, text: {hu: "Két palacsintát emelő óriás egy tányérnál", en: "A giant lifting two pancakes at a plate"}}
-- {id: qs-0133, spice: 0, intimacy: 0, text: {hu: "Egy bálna szivárványszínű labdát gurít az orrával", en: "A whale rolling a rainbow ball with its nose"}}
-- {id: qs-0134, spice: 0, intimacy: 0, text: {hu: "Holdfényben piknikező két apró tündér", en: "Two tiny fairies having a picnic in the moonlight"}}
-- {id: qs-0135, spice: 0, intimacy: 0, text: {hu: "Egy kecske csíkos zoknit köt egy széken", en: "A goat knitting striped socks on a chair"}}
-- {id: qs-0136, spice: 0, intimacy: 0, text: {hu: "Papírsárkányba kapaszkodó csibe egy dombon", en: "A chick clinging to a kite on a hill"}}
-- {id: qs-0137, spice: 0, intimacy: 0, text: {hu: "Egy farkas gombákat rendez egy kosárba", en: "A wolf arranging mushrooms in a basket"}}
-- {id: qs-0138, spice: 0, intimacy: 0, text: {hu: "Egy hópehely sapkát próbál egy fenyőfán", en: "A snowflake trying on a hat on a fir tree"}}
-- {id: qs-0139, spice: 0, intimacy: 0, text: {hu: "Egy polip nyolc zoknit húz fel", en: "An octopus pulling on eight socks"}}
-- {id: qs-0140, spice: 0, intimacy: 0, text: {hu: "Esőfelhőt kergető tündér egy pillangóhálóval", en: "A fairy chasing a rain cloud with a butterfly net"}}
-- {id: qs-0141, spice: 0, intimacy: 0, text: {hu: "Egy teknős óriási levelet visz esernyőként", en: "A turtle carrying a giant leaf as an umbrella"}}
-- {id: qs-0142, spice: 0, intimacy: 0, text: {hu: "Mézeskalács házat festő kis manó", en: "A little gnome painting a gingerbread house"}}
-- {id: qs-0143, spice: 0, intimacy: 0, text: {hu: "Egy zebra görögdinnyét görget a dombon", en: "A zebra rolling a watermelon down the hill"}}
-- {id: qs-0144, spice: 0, intimacy: 0, text: {hu: "Csillag alakú lufin repülő apró egér", en: "A tiny mouse flying on a star-shaped balloon"}}
-- {id: qs-0145, spice: 0, intimacy: 0, text: {hu: "Egy víziló óriási szappanbuborékban lebeg", en: "A hippo floating in a giant soap bubble"}}
-- {id: qs-0146, spice: 0, intimacy: 0, text: {hu: "Egy sellő hegedül egy sziklán", en: "A mermaid playing violin on a rock"}}
-- {id: qs-0147, spice: 0, intimacy: 0, text: {hu: "Egy bárány virágot tűz egy szalmakalapra", en: "A lamb sticking a flower on a straw hat"}}
-- {id: qs-0148, spice: 0, intimacy: 0, text: {hu: "Banánhéjon csúszkáló robot egy jégpályán", en: "A robot slipping on a banana peel on an ice rink"}}
-- {id: qs-0149, spice: 0, intimacy: 0, text: {hu: "Egy tündér harmatcseppet cipel egy kanálban", en: "A fairy carrying a dewdrop in a spoon"}}
-- {id: qs-0150, spice: 0, intimacy: 0, text: {hu: "Alvó krokodil egy hintaágyban", en: "A sleeping crocodile in a hammock"}}
-- {id: qs-0151, spice: 1, intimacy: 1, text: {hu: "Egy házigazda tortával az arcán áll", en: "A host standing with a cake on his face"}}
-- {id: qs-0152, spice: 1, intimacy: 1, text: {hu: "Feldőlt bábuk között ülő társasjátékos", en: "A board gamer sitting among knocked-over pawns"}}
-- {id: qs-0153, spice: 1, intimacy: 1, text: {hu: "Egy pincér tálcájáról legurul egy narancs", en: "A waiter whose orange rolls off his tray"}}
-- {id: qs-0154, spice: 1, intimacy: 1, text: {hu: "Szélben kifordult esernyővel küzdő kiránduló", en: "A hiker struggling with an umbrella blown inside out"}}
-- {id: qs-0155, spice: 1, intimacy: 1, text: {hu: "Egy bohóc túl nagy cipőben botladozik", en: "A clown stumbling in shoes that are too big"}}
-- {id: qs-0156, spice: 1, intimacy: 1, text: {hu: "Születésnapi kalapban beragadt macska az ajtóban", en: "A cat stuck in the doorway wearing a birthday hat"}}
-- {id: qs-0157, spice: 1, intimacy: 1, text: {hu: "Egy cukrász lisztes orral díszít tortát", en: "A pastry chef decorating a cake with a floury nose"}}
-- {id: qs-0158, spice: 1, intimacy: 1, text: {hu: "Összegabalyodott sátorban ülő két táborozó", en: "Two campers sitting in a tangled tent"}}
-- {id: qs-0159, spice: 1, intimacy: 1, text: {hu: "Egy táncos cipőtalpa a parketthez tapad", en: "A dancer whose shoe sole sticks to the parquet"}}
-- {id: qs-0160, spice: 1, intimacy: 1, text: {hu: "Virágcserép mögé bújó vízipisztolyos kertész", en: "A gardener hiding behind a flowerpot with a water pistol"}}
-- {id: qs-0161, spice: 1, intimacy: 1, text: {hu: "Egy lovag sisakja a szemére csúszik", en: "A knight whose helmet slips over his eyes"}}
-- {id: qs-0162, spice: 1, intimacy: 1, text: {hu: "Kibomló ajándékpapírba tekeredett kutya a fa alatt", en: "A dog wrapped in unraveling gift paper under the tree"}}
-- {id: qs-0163, spice: 1, intimacy: 1, text: {hu: "Egy kapus fordítva áll a kapuban", en: "A goalkeeper standing backwards in the goal"}}
-- {id: qs-0164, spice: 1, intimacy: 1, text: {hu: "Lekonyult parti kalapot viselő szülinapos", en: "A birthday kid wearing a drooping party hat"}}
-- {id: qs-0165, spice: 1, intimacy: 1, text: {hu: "Egy zenész fordítva tartja a kottát", en: "A musician holding the sheet music upside down"}}
-- {id: qs-0166, spice: 1, intimacy: 1, text: {hu: "Hatalmas hátizsáktól hátrabillenő túrázó a hegyen", en: "A hiker tipping backwards from a huge backpack"}}
-- {id: qs-0167, spice: 1, intimacy: 1, text: {hu: "Egy szakács fazekából kifut a hab", en: "A cook whose pot is foaming over"}}
-- {id: qs-0168, spice: 1, intimacy: 1, text: {hu: "Arcfestés közben tüsszentő bohóc egy tükörnél", en: "A clown sneezing during face painting at a mirror"}}
-- {id: qs-0169, spice: 1, intimacy: 1, text: {hu: "Egy bringás sálja a kormányra tekeredik", en: "A cyclist whose scarf wraps around the handlebar"}}
-- {id: qs-0170, spice: 1, intimacy: 1, text: {hu: "Túlméretes szemüveg mögött hunyorgó bűvész", en: "A magician squinting behind oversized glasses"}}
-- {id: qs-0171, spice: 1, intimacy: 1, text: {hu: "Egy pingvin hasra csúszik a torta mellett", en: "A penguin belly-sliding next to the cake"}}
-- {id: qs-0172, spice: 1, intimacy: 1, text: {hu: "Egy sirály elrabolja egy turista fagylaltját", en: "A seagull snatching a tourist's ice cream"}}
-- {id: qs-0173, spice: 1, intimacy: 1, text: {hu: "Egy kertész locsolócsöve önmagára spriccel", en: "A gardener whose hose sprays himself"}}
-- {id: qs-0174, spice: 1, intimacy: 1, text: {hu: "Összeragadt léggömbökkel táncoló ünnepelt", en: "A birthday person dancing with stuck-together balloons"}}
-- {id: qs-0175, spice: 1, intimacy: 1, text: {hu: "Egy kalóz hintaágyba esik a hajón", en: "A pirate falling into a hammock on the ship"}}
-- {id: qs-0176, spice: 1, intimacy: 1, text: {hu: "Pizzatésztával a fején álló szakácstanonc", en: "A cooking apprentice standing with pizza dough on his head"}}
-- {id: qs-0177, spice: 1, intimacy: 1, text: {hu: "Egy horgász csizmát emel ki a vízből", en: "An angler pulling a boot out of the water"}}
-- {id: qs-0178, spice: 1, intimacy: 1, text: {hu: "Rossz lábra húzott görkorcsolyában tipegő korcsolyázó", en: "A skater tottering in roller skates on the wrong feet"}}
-- {id: qs-0179, spice: 1, intimacy: 1, text: {hu: "Egy varázsló pálcájára rátapad a kalapja", en: "A wizard whose hat sticks to his wand"}}
-- {id: qs-0180, spice: 1, intimacy: 1, text: {hu: "Szétnyíló piknikkosár mellett szaladgáló nyuszi", en: "A bunny running around a burst picnic basket"}}
-- {id: qs-0181, spice: 1, intimacy: 1, text: {hu: "Egy pincér egyensúlyoz a billegő tortával", en: "A waiter balancing a wobbling cake"}}
-- {id: qs-0182, spice: 1, intimacy: 1, text: {hu: "Asztalterítőbe csavarodott házigazda egy zsúron", en: "A host wrapped in a tablecloth at a kids' party"}}
-- {id: qs-0183, spice: 1, intimacy: 1, text: {hu: "Egy fotós fordítva néz a fényképezőgépbe", en: "A photographer looking into the camera backwards"}}
-- {id: qs-0184, spice: 1, intimacy: 1, text: {hu: "Bukósisakban hintalóra ülő nagymama", en: "A grandma in a crash helmet sitting on a rocking horse"}}
-- {id: qs-0185, spice: 1, intimacy: 1, text: {hu: "Egy király koronája a levesébe pottyan", en: "A king whose crown drops into his soup"}}
-- {id: qs-0186, spice: 1, intimacy: 1, text: {hu: "Szétguruló almák után szaladó piaci árus", en: "A market seller chasing rolling apples"}}
-- {id: qs-0187, spice: 1, intimacy: 1, text: {hu: "Egy karmester pálcájára rászáll egy pillangó", en: "A butterfly landing on a conductor's baton"}}
-- {id: qs-0188, spice: 1, intimacy: 1, text: {hu: "Túl hosszú sálban lépcsőző hóember", en: "A snowman climbing the stairs in a too-long scarf"}}
-- {id: qs-0189, spice: 1, intimacy: 1, text: {hu: "Egy táncos forgás közben fellök egy széket", en: "A dancer knocking over a chair mid-spin"}}
-- {id: qs-0190, spice: 1, intimacy: 1, text: {hu: "Felfújt lufival eltakart arcú születésnapos", en: "A birthday person with their face hidden by an inflated balloon"}}
-- {id: qs-0191, spice: 1, intimacy: 1, text: {hu: "Egy festő ecsetje a hajába akad", en: "A painter whose brush gets caught in his hair"}}
-- {id: qs-0192, spice: 1, intimacy: 1, text: {hu: "Sütőtökbe szorult kezű manó egy kertben", en: "A gnome with his hand stuck in a pumpkin in the garden"}}
-- {id: qs-0193, spice: 1, intimacy: 1, text: {hu: "Egy turistára rácsukódik a strandnyugágy", en: "A tourist trapped by a folding beach chair"}}
-- {id: qs-0194, spice: 1, intimacy: 1, text: {hu: "Két különböző méretű papucsban sétáló királyné", en: "A queen walking in two different sized slippers"}}
-- {id: qs-0195, spice: 1, intimacy: 1, text: {hu: "Egy cukrász habzsákjából oldalra fröccsen a krém", en: "A pastry chef whose piping bag squirts cream sideways"}}
-- {id: qs-0196, spice: 1, intimacy: 1, text: {hu: "Egy család fejjel lefelé nézi a térképet egy kereszteződésben", en: "A family reading the map upside down at an intersection"}}
-- {id: qs-0197, spice: 1, intimacy: 1, text: {hu: "Egy zenész vonója belegabalyodik a függönybe", en: "A musician whose bow gets tangled in the curtain"}}
-- {id: qs-0198, spice: 1, intimacy: 1, text: {hu: "Egy postás kiskutya elől menekül fel a fára", en: "A postman escaping up a tree from a tiny dog"}}
-- {id: qs-0199, spice: 1, intimacy: 1, text: {hu: "Egy evezős lapátja fennakad egy faágon", en: "A rower whose oar is stuck in a tree branch"}}
-- {id: qs-0200, spice: 1, intimacy: 1, text: {hu: "Kiborult virágföldön ülő szomszéd", en: "A neighbor sitting in spilled potting soil"}}
-- {id: qs-0201, spice: 1, intimacy: 1, text: {hu: "Egy diák hátizsákjából kilóg egy óriási plüss", en: "A student with a giant plush toy sticking out of his backpack"}}
-- {id: qs-0202, spice: 1, intimacy: 1, text: {hu: "Egymásra borult strandvödrök alatt kuporgó gyerek", en: "A kid crouching under stacked beach buckets"}}
-- {id: qs-0203, spice: 1, intimacy: 1, text: {hu: "Egy pincér kötényére tapad a szalvéta", en: "A waiter with a napkin stuck to his apron"}}
-- {id: qs-0204, spice: 1, intimacy: 1, text: {hu: "Egy szakács palacsintája a plafonra ragad", en: "A cook whose pancake is stuck to the ceiling"}}
-- {id: qs-0205, spice: 1, intimacy: 1, text: {hu: "Egy kertész csizmájába belenő egy virág", en: "A flower growing in a gardener's boot"}}
-- {id: qs-0206, spice: 1, intimacy: 1, text: {hu: "Rakoncátlan papírsárkánytól eltakart arcú kiránduló", en: "A hiker whose face is covered by an unruly kite"}}
-- {id: qs-0207, spice: 1, intimacy: 1, text: {hu: "Egy bűvész cilinderéből kipottyan egy répa", en: "A carrot falling out of a magician's top hat"}}
-- {id: qs-0208, spice: 1, intimacy: 1, text: {hu: "Hátul megkötött köténnyel futó palacsintasütő", en: "A pancake cook running with the apron tied at the back"}}
-- {id: qs-0209, spice: 1, intimacy: 1, text: {hu: "Egy táncos szoknyája a tortába lóg", en: "A dancer whose skirt dangles into the cake"}}
-- {id: qs-0210, spice: 1, intimacy: 1, text: {hu: "Pöttyös terítő alatt rejtőző labdakereső kutya", en: "A dog hiding under a polka-dot tablecloth"}}
-- {id: qs-0211, spice: 1, intimacy: 1, text: {hu: "Egy kalapos a saját kalapjára ül", en: "A hatter sitting on his own hat"}}
-- {id: qs-0212, spice: 1, intimacy: 1, text: {hu: "Eldőlt dominósor mellett döbbenten álló játékos", en: "A player standing stunned beside toppled dominoes"}}
-- {id: qs-0213, spice: 1, intimacy: 1, text: {hu: "Egy nagypapa a sapkáját keresi a fején", en: "A grandpa searching for the cap on his own head"}}
-- {id: qs-0214, spice: 1, intimacy: 1, text: {hu: "Krémes orrú bohóc egy születésnapi asztalnál", en: "A clown with a creamy nose at a birthday table"}}
-- {id: qs-0215, spice: 1, intimacy: 1, text: {hu: "Egy túrázó sapkájára ráül egy madár", en: "A bird landing on a hiker's cap"}}
-- {id: qs-0216, spice: 1, intimacy: 1, text: {hu: "Két összetapadt tányérral bajlódó házigazda", en: "A host struggling with two stuck-together plates"}}
-- {id: qs-0217, spice: 1, intimacy: 1, text: {hu: "Egy robot összekeveri a cipőjét a virágcseréppel", en: "A robot mixing up its shoe with a flowerpot"}}
-- {id: qs-0218, spice: 1, intimacy: 1, text: {hu: "Félrebillent szemüvegben sakkozó nagynéni", en: "An aunt playing chess with crooked glasses"}}
-- {id: qs-0219, spice: 1, intimacy: 1, text: {hu: "Egy csónakos kalapját elviszi a szél", en: "A boatman whose hat blows away in the wind"}}
-- {id: qs-0220, spice: 1, intimacy: 1, text: {hu: "Hatalmas fakanál mögött eltűnő kukta", en: "A cook disappearing behind a huge wooden spoon"}}
-- {id: qs-0221, spice: 1, intimacy: 1, text: {hu: "Egy varázsló szakállába akad a seprűje", en: "A wizard whose broom is caught in his beard"}}
-- {id: qs-0222, spice: 1, intimacy: 1, text: {hu: "Egymásba csúszott papírpoharakat húzó két barát", en: "Two friends pulling nested paper cups apart"}}
-- {id: qs-0223, spice: 1, intimacy: 1, text: {hu: "Egy tengerész kötélcsomóba gabalyodik", en: "A sailor tangled in a rope knot"}}
-- {id: qs-0224, spice: 1, intimacy: 1, text: {hu: "Konfettivel beterített hajóskapitány a fedélzeten", en: "A ship captain covered in confetti on the deck"}}
-- {id: qs-0225, spice: 1, intimacy: 1, text: {hu: "Egy szobrász agyagos kézzel igazítja a kalapját", en: "A sculptor adjusting his hat with clay-covered hands"}}
-- {id: qs-0226, spice: 1, intimacy: 1, text: {hu: "Asztal alá gurult dobókockát kereső csapat", en: "A team searching for a die that rolled under the table"}}
-- {id: qs-0227, spice: 2, intimacy: 1, text: {hu: "Egy álláskereső kávéfolttal az ingén várakozik", en: "A job seeker waiting with a coffee stain on his shirt"}}
-- {id: qs-0228, spice: 2, intimacy: 1, text: {hu: "Kanapén alvó lakótárs körül tornyosuló dobozok", en: "A roommate asleep on the couch surrounded by piled-up boxes"}}
-- {id: qs-0229, spice: 2, intimacy: 1, text: {hu: "Egy másnapos előadó homlokát fogja a dobogón", en: "A hungover presenter holding his forehead on the podium"}}
-- {id: qs-0230, spice: 2, intimacy: 1, text: {hu: "Üres pénztárcáját néző vásárló a pénztárnál", en: "A shopper staring at his empty wallet at the checkout"}}
-- {id: qs-0231, spice: 2, intimacy: 1, text: {hu: "Egy utazó szétszakadt bőrönd mellett térdel", en: "A traveler kneeling beside a burst suitcase"}}
-- {id: qs-0232, spice: 2, intimacy: 1, text: {hu: "Összegyűrt virágcsokorral várakozó randizó egy padon", en: "A date waiting on a bench with a crumpled bouquet"}}
-- {id: qs-0233, spice: 2, intimacy: 1, text: {hu: "Egy fogorvosi váróban körmét rágó páciens", en: "A patient biting his nails in the dentist's waiting room"}}
-- {id: qs-0234, spice: 2, intimacy: 1, text: {hu: "Szétázott cipőben érkező munkatárs az irodában", en: "A colleague arriving at the office in soaked shoes"}}
-- {id: qs-0235, spice: 2, intimacy: 1, text: {hu: "Egy vendéglátó odaégett pecsenyét emel ki", en: "A host lifting out a burnt roast"}}
-- {id: qs-0236, spice: 2, intimacy: 1, text: {hu: "Óriási számlák alatt görnyedő albérlő az asztalnál", en: "A tenant hunched at the table under huge bills"}}
-- {id: qs-0237, spice: 2, intimacy: 1, text: {hu: "Egy randizó a számla láttán az asztal alá bújik", en: "A date hiding under the table at the sight of the bill"}}
-- {id: qs-0238, spice: 2, intimacy: 1, text: {hu: "Ágy alatt rejtőző macskát kereső állatorvos", en: "A vet looking for a cat hiding under the bed"}}
-- {id: qs-0239, spice: 2, intimacy: 1, text: {hu: "Egy pincér leejtett torta mellett dermedten áll", en: "A waiter frozen beside a dropped cake"}}
-- {id: qs-0240, spice: 2, intimacy: 1, text: {hu: "Elaludt utas nyitott szájjal a vonaton", en: "A passenger asleep with his mouth open on the train"}}
-- {id: qs-0241, spice: 2, intimacy: 1, text: {hu: "Egy kolléga a főnök háta mögött utánozza a járását", en: "A colleague imitating the boss's walk behind their back"}}
-- {id: qs-0242, spice: 2, intimacy: 1, text: {hu: "Hűtőben üres polcot néző lakótárs", en: "A roommate staring at an empty shelf in the fridge"}}
-- {id: qs-0243, spice: 2, intimacy: 1, text: {hu: "Egy randizó elszáradt rózsát szorong a kezében", en: "A date clutching a withered rose"}}
-- {id: qs-0244, spice: 2, intimacy: 1, text: {hu: "Fejre borult bevásárlószatyorral álló vásárló", en: "A shopper standing with a shopping bag tipped over his head"}}
-- {id: qs-0245, spice: 2, intimacy: 1, text: {hu: "Egy sofőr pocsolyából tolja a kerékpárját", en: "A cyclist pushing his bike out of a puddle"}}
-- {id: qs-0246, spice: 2, intimacy: 1, text: {hu: "Összedőlt sütemény előtt ülő ünnepelt", en: "A birthday person sitting before a collapsed cake"}}
-- {id: qs-0247, spice: 2, intimacy: 1, text: {hu: "Egy irodista alvó fejjel fekszik a billentyűzeten", en: "An office worker asleep on his keyboard"}}
-- {id: qs-0248, spice: 2, intimacy: 1, text: {hu: "Túl kicsi bőröndön ugráló nyaraló", en: "A vacationer jumping on a suitcase that is too small"}}
-- {id: qs-0249, spice: 2, intimacy: 1, text: {hu: "Egy állásinterjún elszakad a jelentkező nadrágja", en: "An applicant whose trousers rip at a job interview"}}
-- {id: qs-0250, spice: 2, intimacy: 1, text: {hu: "Két hatalmas bőrönddel lépcsőző költöző", en: "A mover climbing the stairs with two huge suitcases"}}
-- {id: qs-0251, spice: 2, intimacy: 1, text: {hu: "Egy felszolgáló ingujja belelóg a levesbe", en: "A server whose shirt sleeve dips into the soup"}}
-- {id: qs-0252, spice: 2, intimacy: 1, text: {hu: "Egy vendég titokban virágcserépbe önti a levest", en: "A guest secretly pouring soup into a flowerpot"}}
-- {id: qs-0253, spice: 2, intimacy: 1, text: {hu: "Egy vendég eltört széken ül egy vacsorán", en: "A guest sitting on a broken chair at a dinner"}}
-- {id: qs-0254, spice: 2, intimacy: 1, text: {hu: "Egy albérlő vödrökkel fogja fel a beázó plafont", en: "A tenant catching a leaking ceiling with buckets"}}
-- {id: qs-0255, spice: 2, intimacy: 1, text: {hu: "Egy utazó elszakadt papucsban áll a strandon", en: "A traveler standing on the beach in a broken slipper"}}
-- {id: qs-0256, spice: 2, intimacy: 1, text: {hu: "Kiborult festékesvödör mellett álló szobafestő", en: "A house painter standing beside a spilled paint bucket"}}
-- {id: qs-0257, spice: 2, intimacy: 1, text: {hu: "Egy esküvői vendég tortába lép a teremben", en: "A wedding guest stepping into the cake in the hall"}}
-- {id: qs-0258, spice: 2, intimacy: 1, text: {hu: "Lecsúszott bicikliláncot vizsgáló munkába igyekvő nő", en: "A woman on her way to work checking a slipped bicycle chain"}}
-- {id: qs-0259, spice: 2, intimacy: 1, text: {hu: "Egy vizsgázó tintás kézzel nézi a ruháját", en: "An examinee looking at his clothes with inky hands"}}
-- {id: qs-0260, spice: 2, intimacy: 1, text: {hu: "Óriási pizzásdobozok közt ülő lakó a kanapén", en: "A tenant sitting on the couch among giant pizza boxes"}}
-- {id: qs-0261, spice: 2, intimacy: 1, text: {hu: "Egy fodrász vendége féloldalas frizurával néz tükörbe", en: "A hairdresser's client looking in the mirror at a lopsided hairdo"}}
-- {id: qs-0262, spice: 2, intimacy: 1, text: {hu: "Esőben szétázott ajándékcsomagot tartó barát", en: "A friend holding a gift package soaked by the rain"}}
-- {id: qs-0263, spice: 2, intimacy: 1, text: {hu: "Egy pincér elszakadt tálcával áll a vendégek előtt", en: "A waiter standing before guests with a broken tray"}}
-- {id: qs-0264, spice: 2, intimacy: 1, text: {hu: "Szétgurult érméket szedegető vevő a kasszánál", en: "A customer picking up scattered coins at the register"}}
-- {id: qs-0265, spice: 2, intimacy: 1, text: {hu: "Egy túrázó beszorult kabáttal küzd a sátorban", en: "A hiker struggling with a stuck coat in the tent"}}
-- {id: qs-0266, spice: 2, intimacy: 1, text: {hu: "Egy irodista festékes kézzel fogja a kilincset", en: "An office worker gripping a door handle with paint-covered hands"}}
-- {id: qs-0267, spice: 2, intimacy: 1, text: {hu: "Egy vendég leborítja a salátástálat az asztalról", en: "A guest knocking a salad bowl off the table"}}
-- {id: qs-0268, spice: 2, intimacy: 1, text: {hu: "Túl magas papírtornyot cipelő diák a folyosón", en: "A student carrying a too-tall tower of paper in the corridor"}}
-- {id: qs-0269, spice: 2, intimacy: 1, text: {hu: "Egy utas fejére borul a nyitott bőrönd", en: "A passenger with an open suitcase tipping over his head"}}
-- {id: qs-0270, spice: 2, intimacy: 1, text: {hu: "Egy nagybácsi kifordított pulóverben ül a váróteremben", en: "An uncle sitting in a waiting room in an inside-out sweater"}}
-- {id: qs-0271, spice: 2, intimacy: 1, text: {hu: "Egy lakó összetört virágcserepet tart a szomszéd előtt", en: "A resident holding a broken flowerpot in front of the neighbor"}}
-- {id: qs-0272, spice: 2, intimacy: 1, text: {hu: "Összecsomósodott nyakkendőjét igazgató álláskereső", en: "A job seeker straightening a tangled tie"}}
-- {id: qs-0273, spice: 2, intimacy: 1, text: {hu: "Egy randizó üres székkel szemben ül az étteremben", en: "A date sitting across an empty chair in a restaurant"}}
-- {id: qs-0274, spice: 2, intimacy: 1, text: {hu: "Szétszakadt esernyőt tartó gyalogos az esőben", en: "A pedestrian holding a torn umbrella in the rain"}}
-- {id: qs-0275, spice: 2, intimacy: 1, text: {hu: "Egy házigazda üres tortatálat mutat a vendégeknek", en: "A host showing guests an empty cake plate"}}
-- {id: qs-0276, spice: 2, intimacy: 1, text: {hu: "Létráról lecsúszó plakáttal küzdő rendezvényszervező", en: "An event organizer sliding off a ladder fighting a poster"}}
-- {id: qs-0277, spice: 2, intimacy: 1, text: {hu: "Egy kiránduló térdig sárban áll a csapat előtt", en: "A hiker standing knee-deep in mud before the group"}}
-- {id: qs-0278, spice: 2, intimacy: 1, text: {hu: "Kávéval leöntött iratok fölött álló könyvelő", en: "An accountant standing over papers soaked with coffee"}}
-- {id: qs-0279, spice: 3, intimacy: 1, text: {hu: "Egy előadó nyitott mikrofonnal alszik az asztalon", en: "A presenter asleep on the table with an open microphone"}}
-- {id: qs-0280, spice: 3, intimacy: 1, text: {hu: "Rúzsfoltos gallérját takargató vőlegény az esküvőn", en: "A groom hiding a lipstick-stained collar at the wedding"}}
-- {id: qs-0281, spice: 3, intimacy: 1, text: {hu: "Egy szállodai folyosón törölközőben kizárt vendég", en: "A guest locked out in a towel in a hotel corridor"}}
-- {id: qs-0282, spice: 3, intimacy: 1, text: {hu: "Egy apuka szerelmeslevelet rejteget a vacsoraasztalnál", en: "A dad hiding a love letter at the dinner table"}}
-- {id: qs-0283, spice: 3, intimacy: 1, text: {hu: "Egy táncos csókolózás közben meglátja a nézőket", en: "A dancer noticing the audience mid-kiss"}}
-- {id: qs-0284, spice: 3, intimacy: 1, text: {hu: "Egy szerető kukucskál a szekrényből, miközben hazaér a férj", en: "A lover peeking out of the wardrobe as the husband comes home"}}
-- {id: qs-0285, spice: 3, intimacy: 1, text: {hu: "Egy szónok nadrágja leszakad a színpadon", en: "A speaker whose trousers rip on stage"}}
-- {id: qs-0286, spice: 3, intimacy: 1, text: {hu: "Egy összebilincselt pár a lakatosnak nyit ajtót", en: "A handcuffed couple opening the door to the locksmith"}}
-- {id: qs-0287, spice: 3, intimacy: 1, text: {hu: "Egy ölelkező párra rányit a szállodai takarító", en: "A hotel cleaner walking in on an embracing couple"}}
-- {id: qs-0288, spice: 3, intimacy: 1, text: {hu: "Csipkés harisnya lóg ki az üzletember aktatáskájából", en: "A lace stocking hanging out of a businessman's briefcase"}}
-- {id: qs-0289, spice: 3, intimacy: 1, text: {hu: "Egy főnök szívecskés pizsamában áll a kollégák előtt", en: "A boss standing before colleagues in heart pajamas"}}
-- {id: qs-0290, spice: 3, intimacy: 1, text: {hu: "Rezgő bőrönd a reptéri szalagon, döbbent utasokkal", en: "A buzzing suitcase on the airport belt with stunned passengers"}}
-- {id: qs-0291, spice: 3, intimacy: 1, text: {hu: "Egy leszakadt ágyon kuporgó pár és a dörömbölő szomszéd", en: "A couple on a collapsed bed and the neighbor banging on the door"}}
-- {id: qs-0292, spice: 3, intimacy: 1, text: {hu: "Egy hódoló köntösben mászik ki az ablakon hajnalban", en: "An admirer climbing out of a window at dawn in a bathrobe"}}
-- {id: qs-0293, spice: 3, intimacy: 1, text: {hu: "Egy bulizó csillámporral borított arccal ébred a kanapén", en: "A partygoer waking up on the couch covered in glitter"}}
-- {id: qs-0294, spice: 3, intimacy: 1, text: {hu: "Egy anyós reggelivel nyit be a hálószobába", en: "A mother-in-law walking into the bedroom with breakfast"}}
-- {id: qs-0295, spice: 3, intimacy: 1, text: {hu: "Egy éttermi vendég nadrágja a székhez ragad", en: "A restaurant guest whose trousers stick to the chair"}}
-- {id: qs-0296, spice: 3, intimacy: 1, text: {hu: "Két csókolózó mögött álló meglepett lakótárs", en: "A surprised roommate standing behind two kissing people"}}
-- {id: qs-0297, spice: 3, intimacy: 1, text: {hu: "Egy lakó cipővel a kezében oson fel hajnalban", en: "A resident sneaking upstairs at dawn with shoes in hand"}}
-- {id: qs-0298, spice: 3, intimacy: 1, text: {hu: "Egy irodista nyáron sállal takarja a kiszívott nyakát", en: "An office worker hiding a hickey under a scarf in summer"}}
-- {id: qs-0299, spice: 3, intimacy: 1, text: {hu: "Egy előadó mögött kivetítőn szívecskés kép villan fel", en: "A presenter with a heart picture flashing on the screen behind him"}}
-- {id: qs-0300, spice: 3, intimacy: 1, text: {hu: "Egy turista csókolózó párral kerül egy képre", en: "A tourist ending up in a photo with a kissing couple"}}
+- {id: qs-0001, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy macska palacsintát dobál a serpenyőben", en: "A cat tossing pancakes in a pan"}}
+- {id: qs-0002, spice: 0, intimacy: 0, level: 2, text: {hu: "Görkorcsolyázó zsiráf egy tóparti úton", en: "A giraffe roller-skating on a lakeside path"}}
+- {id: qs-0003, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy sárkány virágot öntöz locsolókannával", en: "A dragon watering flowers with a watering can"}}
+- {id: qs-0004, spice: 0, intimacy: 0, level: 2, text: {hu: "Sálat kötő pingvin egy hóember mellett", en: "A penguin knitting a scarf next to a snowman"}}
+- {id: qs-0005, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy béka koronát visel a tavirózsán", en: "A frog wearing a crown on a water lily"}}
+- {id: qs-0006, spice: 0, intimacy: 0, level: 2, text: {hu: "Esernyő alatt bicikliző elefánt az esőben", en: "An elephant cycling under an umbrella in the rain"}}
+- {id: qs-0007, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy kalóz papírsárkányt ereget a hajón", en: "A pirate flying a kite on the ship"}}
+- {id: qs-0008, spice: 0, intimacy: 0, level: 2, text: {hu: "Lufit fújó sün egy születésnapi tortánál", en: "A hedgehog blowing up balloons at a birthday cake"}}
+- {id: qs-0009, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy robot répát ültet a kertben", en: "A robot planting carrots in the garden"}}
+- {id: qs-0010, spice: 0, intimacy: 0, level: 2, text: {hu: "Hátizsákos csiga mászik egy nagy hegyre", en: "A snail with a backpack climbing a big mountain"}}
+- {id: qs-0011, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy bagoly festőállványon napraforgót fest", en: "An owl painting sunflowers on an easel"}}
+- {id: qs-0012, spice: 0, intimacy: 0, level: 2, text: {hu: "Bukfencező sellő egy tengeri csillag mellett", en: "A mermaid doing a somersault next to a starfish"}}
+- {id: qs-0013, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy medve mézet ken egy pirítósra", en: "A bear spreading honey on toast"}}
+- {id: qs-0014, spice: 0, intimacy: 0, level: 3, text: {hu: "Kötélen egyensúlyozó kacsa egy cirkuszi sátorban", en: "A duck balancing on a rope in a circus tent"}}
+- {id: qs-0015, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy varázsló nyulat húz elő a kalapjából", en: "A wizard pulling a rabbit out of his hat"}}
+- {id: qs-0016, spice: 0, intimacy: 0, level: 2, text: {hu: "Havas lejtőn szánkózó róka egy répával", en: "A fox sledding down a snowy slope with a carrot"}}
+- {id: qs-0017, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy polip egyszerre négy dobon dobol", en: "An octopus drumming on four drums at once"}}
+- {id: qs-0018, spice: 0, intimacy: 0, level: 1, text: {hu: "Korcsolyázó hóember egy befagyott tavon", en: "A snowman ice-skating on a frozen lake"}}
+- {id: qs-0019, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy nyuszi hatalmas répát emel súlyzóként", en: "A bunny lifting a huge carrot like a dumbbell"}}
+- {id: qs-0020, spice: 0, intimacy: 0, level: 3, text: {hu: "Vonatot vezető egér egy sajthegy körül", en: "A mouse driving a train around a mountain of cheese"}}
+- {id: qs-0021, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy király buborékot fúj a trónon", en: "A king blowing bubbles on his throne"}}
+- {id: qs-0022, spice: 0, intimacy: 0, level: 1, text: {hu: "Fogat mosó krokodil egy apró tükörnél", en: "A crocodile brushing its teeth at a tiny mirror"}}
+- {id: qs-0023, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy méhecske piknikkosarat cipel a mezőn", en: "A bee carrying a picnic basket across the field"}}
+- {id: qs-0024, spice: 0, intimacy: 0, level: 2, text: {hu: "Gombatetőn táncoló manó egy holdfényes éjszakán", en: "A gnome dancing on a mushroom cap on a moonlit night"}}
+- {id: qs-0025, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy teve fagylaltot nyal a sivatagban", en: "A camel licking ice cream in the desert"}}
+- {id: qs-0026, spice: 0, intimacy: 0, level: 2, text: {hu: "Kalapot próbáló mókus egy tükör előtt", en: "A squirrel trying on hats in front of a mirror"}}
+- {id: qs-0027, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy bálna szökőkúttal öntözi a virágokat", en: "A whale watering the flowers with its spout"}}
+- {id: qs-0028, spice: 0, intimacy: 0, level: 2, text: {hu: "Paplan alatt olvasó denevér egy barlangban", en: "A bat reading under a blanket in a cave"}}
+- {id: qs-0029, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy lovag gumicsónakban evez egy tavon", en: "A knight rowing an inflatable boat on a lake"}}
+- {id: qs-0030, spice: 0, intimacy: 0, level: 3, text: {hu: "Távcsővel csillagokat figyelő teknős egy dombon", en: "A turtle watching the stars through a telescope on a hill"}}
+- {id: qs-0031, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy panda bambuszból épít apró házat", en: "A panda building a tiny house from bamboo"}}
+- {id: qs-0032, spice: 0, intimacy: 0, level: 1, text: {hu: "Napernyővel pihenő cápa egy homokos parton", en: "A shark relaxing under a parasol on a sandy beach"}}
+- {id: qs-0033, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy boszorkány seprűvel söpri a felhőket", en: "A witch sweeping the clouds with her broom"}}
+- {id: qs-0034, spice: 0, intimacy: 0, level: 2, text: {hu: "Rózsaszín tortát díszítő víziló egy konyhában", en: "A hippo decorating a pink cake in a kitchen"}}
+- {id: qs-0035, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy szarvas színes zoknit húz a lábára", en: "A deer pulling colorful socks onto its feet"}}
+- {id: qs-0036, spice: 0, intimacy: 0, level: 2, text: {hu: "Léggömbön utazó hercegnő egy kastély felett", en: "A princess traveling by balloon above a castle"}}
+- {id: qs-0037, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy hangya görögdinnyét tol egy talicskában", en: "An ant pushing a watermelon in a wheelbarrow"}}
+- {id: qs-0038, spice: 0, intimacy: 0, level: 2, text: {hu: "Körhintán ülő zebra egy vidámparkban", en: "A zebra on a carousel at an amusement park"}}
+- {id: qs-0039, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy szellem virágcsokrot tart az ablakban", en: "A ghost holding a bouquet at the window"}}
+- {id: qs-0040, spice: 0, intimacy: 0, level: 2, text: {hu: "Gitározó majom egy hintaágyban", en: "A monkey playing guitar in a hammock"}}
+- {id: qs-0041, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy bárány bárányokat számol az ágyban", en: "A lamb counting sheep in bed"}}
+- {id: qs-0042, spice: 0, intimacy: 0, level: 2, text: {hu: "Kerek sajton szörföző egér a vízen", en: "A mouse surfing on a round cheese on the water"}}
+- {id: qs-0043, spice: 0, intimacy: 0, level: 1, text: {hu: "Trombitázó béka egy farönkön", en: "A frog playing trumpet on a log"}}
+- {id: qs-0044, spice: 0, intimacy: 0, level: 2, text: {hu: "Esőcsizmában ugráló kenguru a pocsolyák között", en: "A kangaroo hopping between puddles in rain boots"}}
+- {id: qs-0045, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy kalóz homokvárat épít a parton", en: "A pirate building a sandcastle on the beach"}}
+- {id: qs-0046, spice: 0, intimacy: 0, level: 1, text: {hu: "Fánkot egyensúlyozó fóka az orra hegyén", en: "A seal balancing a doughnut on its nose"}}
+- {id: qs-0047, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy róka takarót terít egy piknikkosár mellé", en: "A fox spreading a blanket next to a picnic basket"}}
+- {id: qs-0048, spice: 0, intimacy: 0, level: 2, text: {hu: "Hókupacon síelő kacsa két kanállal", en: "A duck skiing on a snow pile with two spoons"}}
+- {id: qs-0049, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy óriás apró csészéből teát kortyol", en: "A giant sipping tea from a tiny cup"}}
+- {id: qs-0050, spice: 0, intimacy: 0, level: 2, text: {hu: "Repülő szőnyegen utazó cica egy hegy felett", en: "A kitten riding a flying carpet over a mountain"}}
+- {id: qs-0051, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy sün almát gurít egy lejtőn", en: "A hedgehog rolling an apple down a slope"}}
+- {id: qs-0052, spice: 0, intimacy: 0, level: 2, text: {hu: "Sárkány hátán lovagló apró királylány", en: "A tiny princess riding on a dragon's back"}}
+- {id: qs-0053, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy bagoly napszemüvegben napozik egy ágon", en: "An owl sunbathing in sunglasses on a branch"}}
+- {id: qs-0054, spice: 0, intimacy: 0, level: 2, text: {hu: "Pizzát sütő robot egy kemence mellett", en: "A robot baking pizza next to an oven"}}
+- {id: qs-0055, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy csiga gördeszkán gurul egy rámpán", en: "A snail rolling down a ramp on a skateboard"}}
+- {id: qs-0056, spice: 0, intimacy: 0, level: 2, text: {hu: "Pöttyös esernyőt tartó oroszlán a réten", en: "A lion holding a polka-dot umbrella in the meadow"}}
+- {id: qs-0057, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy sellő gyöngyöket fűz egy kagylóban", en: "A mermaid stringing pearls in a shell"}}
+- {id: qs-0058, spice: 0, intimacy: 0, level: 2, text: {hu: "Hatalmas könyvet lapozó béka egy padon", en: "A frog turning the pages of a huge book on a bench"}}
+- {id: qs-0059, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy elefánt labdát pattogtat az ormányával", en: "An elephant bouncing a ball with its trunk"}}
+- {id: qs-0060, spice: 0, intimacy: 0, level: 3, text: {hu: "Fakanalat karmesterként lengető maci a konyhában", en: "A bear conducting with a wooden spoon in the kitchen"}}
+- {id: qs-0061, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy pingvin hógolyót gurít a dombon", en: "A penguin rolling a snowball down the hill"}}
+- {id: qs-0062, spice: 0, intimacy: 0, level: 1, text: {hu: "Koronás varangy hintázik egy faágon", en: "A crowned toad swinging on a branch"}}
+- {id: qs-0063, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy manó gombát cipel a hátán", en: "A gnome carrying a mushroom on his back"}}
+- {id: qs-0064, spice: 0, intimacy: 0, level: 1, text: {hu: "Zongorázó polip egy víz alatti színpadon", en: "An octopus playing piano on an underwater stage"}}
+- {id: qs-0065, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy zsiráf felhőből harap ki egy darabot", en: "A giraffe taking a bite out of a cloud"}}
+- {id: qs-0066, spice: 0, intimacy: 0, level: 3, text: {hu: "Csillag alakú kekszet gyúró boszorkány a konyhában", en: "A witch kneading star-shaped cookies in the kitchen"}}
+- {id: qs-0067, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy majom banánhéjból készít kalapot", en: "A monkey making a hat out of a banana peel"}}
+- {id: qs-0068, spice: 0, intimacy: 0, level: 2, text: {hu: "Papírhajón utazó hangya egy patakban", en: "An ant traveling on a paper boat in a stream"}}
+- {id: qs-0069, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy farkas sálat teker a hóember nyakába", en: "A wolf wrapping a scarf around the snowman's neck"}}
+- {id: qs-0070, spice: 0, intimacy: 0, level: 2, text: {hu: "Hula-hopp karikával játszó víziló a réten", en: "A hippo playing with a hula hoop in the meadow"}}
+- {id: qs-0071, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy teknős virágcserepet egyensúlyoz a páncélján", en: "A turtle balancing a flowerpot on its shell"}}
+- {id: qs-0072, spice: 0, intimacy: 0, level: 2, text: {hu: "Luficsokorral lebegő nyúl egy répa felett", en: "A rabbit floating with a bunch of balloons above a carrot"}}
+- {id: qs-0073, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy király homokozólapáttal ás a kertben", en: "A king digging in the garden with a sandbox shovel"}}
+- {id: qs-0074, spice: 0, intimacy: 0, level: 3, text: {hu: "Alvó denevér pöttyös hálósapkában egy ágon", en: "A sleeping bat in a polka-dot nightcap on a branch"}}
+- {id: qs-0075, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy zebra sakkozik egy kockás terítőn", en: "A zebra playing chess on a checkered cloth"}}
+- {id: qs-0076, spice: 0, intimacy: 0, level: 2, text: {hu: "Habos kádban fürdő sárkány egy koronával", en: "A dragon bathing in a bubble bath wearing a crown"}}
+- {id: qs-0077, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy kecske görögdinnyét szeletel a réten", en: "A goat slicing a watermelon in the meadow"}}
+- {id: qs-0078, spice: 0, intimacy: 0, level: 3, text: {hu: "Csillagokat horgászó varázsló egy felhő szélén", en: "A wizard fishing for stars from the edge of a cloud"}}
+- {id: qs-0079, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy kacsa süteményt visz egy tálcán", en: "A duck carrying pastries on a tray"}}
+- {id: qs-0080, spice: 0, intimacy: 0, level: 3, text: {hu: "Öntözőkannával sétáló hold egy virágoskertben", en: "A moon walking with a watering can in a flower garden"}}
+- {id: qs-0081, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy macska sárkányrepülővel száll a háztetők felett", en: "A cat hang-gliding over the rooftops"}}
+- {id: qs-0082, spice: 0, intimacy: 0, level: 2, text: {hu: "Labdán egyensúlyozó jegesmedve egy jégtáblán", en: "A polar bear balancing on a ball on an ice floe"}}
+- {id: qs-0083, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy mókus makkot főz egy üstben", en: "A squirrel cooking acorns in a cauldron"}}
+- {id: qs-0084, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy méhecske mézesbödönt ölel át", en: "A bee hugging a honey pot"}}
+- {id: qs-0085, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy királyné görkorcsolyában gurul a kastélyban", en: "A queen roller-skating through the castle"}}
+- {id: qs-0086, spice: 0, intimacy: 0, level: 2, text: {hu: "Banánhintán pihenő gorilla egy pálma alatt", en: "A gorilla resting on a banana swing under a palm tree"}}
+- {id: qs-0087, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy cápa úszógumival lebeg a tengerben", en: "A shark floating in the sea with a swim ring"}}
+- {id: qs-0088, spice: 0, intimacy: 0, level: 1, text: {hu: "Két vidra kézen fogva úszik", en: "Two otters swimming hand in hand"}}
+- {id: qs-0089, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy hóember hűtőszekrényben pihen", en: "A snowman relaxing in a refrigerator"}}
+- {id: qs-0090, spice: 0, intimacy: 0, level: 1, text: {hu: "Kalózkalapot viselő papagáj egy kormánykeréknél", en: "A parrot in a pirate hat at the ship's wheel"}}
+- {id: qs-0091, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy malac sütőtököt tol egy hintában", en: "A pig pushing a pumpkin on a swing"}}
+- {id: qs-0092, spice: 0, intimacy: 0, level: 3, text: {hu: "Kötőfonallal játszó sárkány egy toronyban", en: "A dragon playing with yarn in a tower"}}
+- {id: qs-0093, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy róka szappanbuborékot fúj a tisztáson", en: "A fox blowing soap bubbles in the clearing"}}
+- {id: qs-0094, spice: 0, intimacy: 0, level: 2, text: {hu: "Tányért pörgető manó egy színpadon", en: "A gnome spinning a plate on a stage"}}
+- {id: qs-0095, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy bagoly fogkefével tisztítja a szemüvegét", en: "An owl cleaning its glasses with a toothbrush"}}
+- {id: qs-0096, spice: 0, intimacy: 0, level: 2, text: {hu: "Hatalmas virágot szagoló orrszarvú egy kertben", en: "A rhino smelling a huge flower in a garden"}}
+- {id: qs-0097, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy sellő koronát készít tengeri csillagokból", en: "A mermaid making a crown from starfish"}}
+- {id: qs-0098, spice: 0, intimacy: 0, level: 3, text: {hu: "Sütőkesztyűben zsonglőrködő robot három almával", en: "A robot juggling three apples in oven mitts"}}
+- {id: qs-0099, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy teve virágmintás úszógumiban pihen a vízen", en: "A camel resting on the water in a flowery swim ring"}}
+- {id: qs-0100, spice: 0, intimacy: 0, level: 2, text: {hu: "Apró létrán mászó hangya egy napraforgón", en: "An ant climbing a tiny ladder on a sunflower"}}
+- {id: qs-0101, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy nyuszi répából farag egy hajót", en: "A bunny carving a boat from a carrot"}}
+- {id: qs-0102, spice: 0, intimacy: 0, level: 2, text: {hu: "Szivárvány alatt bukfencező bárány egy réten", en: "A lamb doing somersaults under a rainbow in a meadow"}}
+- {id: qs-0103, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy szellem gördeszkát tol a kastélyban", en: "A ghost pushing a skateboard in the castle"}}
+- {id: qs-0104, spice: 0, intimacy: 0, level: 1, text: {hu: "Kalapot viselő gomba egy esernyő alatt", en: "A mushroom in a hat under an umbrella"}}
+- {id: qs-0105, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy elefánt ecsettel fest egy szivárványt", en: "An elephant painting a rainbow with a brush"}}
+- {id: qs-0106, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy egér ceruzával rajzol egy sajtot", en: "A mouse drawing a cheese with a pencil"}}
+- {id: qs-0107, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy kalóz távcsővel néz egy pillangót", en: "A pirate looking at a butterfly through a telescope"}}
+- {id: qs-0108, spice: 0, intimacy: 0, level: 2, text: {hu: "Óriási cipőben lépkedő manó egy ösvényen", en: "A gnome stepping along a path in giant shoes"}}
+- {id: qs-0109, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy panda nagy kosarat cipel egy hídon", en: "A panda carrying a big basket across a bridge"}}
+- {id: qs-0110, spice: 0, intimacy: 0, level: 3, text: {hu: "Fésűvel gereblyéző kacsa egy homokozóban", en: "A duck raking a sandbox with a comb"}}
+- {id: qs-0111, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy varázsló csillagokat szed egy fáról", en: "A wizard picking stars from a tree"}}
+- {id: qs-0112, spice: 0, intimacy: 0, level: 2, text: {hu: "Két lábon táncoló rák egy kagylón", en: "A crab dancing on two legs on a shell"}}
+- {id: qs-0113, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy medve virágmintás bögréből teázik", en: "A bear drinking tea from a flowery mug"}}
+- {id: qs-0114, spice: 0, intimacy: 0, level: 2, text: {hu: "Léggömböt kergető kiskutya egy virágos réten", en: "A puppy chasing a balloon in a flowery meadow"}}
+- {id: qs-0115, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy béka csónakként használ egy levelet", en: "A frog using a leaf as a boat"}}
+- {id: qs-0116, spice: 0, intimacy: 0, level: 1, text: {hu: "Sálat viselő nap egy havas hegy felett", en: "A sun wearing a scarf above a snowy mountain"}}
+- {id: qs-0117, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy zsiráf ugrókötelezik egy pálma mellett", en: "A giraffe jumping rope beside a palm tree"}}
+- {id: qs-0118, spice: 0, intimacy: 0, level: 3, text: {hu: "Pizsamás lovag alszik egy hintalovon", en: "A knight in pajamas sleeping on a rocking horse"}}
+- {id: qs-0119, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy csiga apró zászlót tűz a homokvárra", en: "A snail planting a tiny flag on the sandcastle"}}
+- {id: qs-0120, spice: 0, intimacy: 0, level: 2, text: {hu: "Két fakanállal doboló majom egy fatörzsön", en: "A monkey drumming with two wooden spoons on a log"}}
+- {id: qs-0121, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy oroszlán virágkoszorút készít egy asztalnál", en: "A lion making a flower wreath at a table"}}
+- {id: qs-0122, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy pingvin cipőt fényesít egy jégtáblán", en: "A penguin polishing shoes on an ice floe"}}
+- {id: qs-0123, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy királylány óriási levélen csúszik lefelé", en: "A princess sliding down a giant leaf"}}
+- {id: qs-0124, spice: 0, intimacy: 0, level: 3, text: {hu: "Távcsöves űrhajós ül egy holdsarlón", en: "An astronaut with a telescope sitting on a crescent moon"}}
+- {id: qs-0125, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy malac buborékok között olvas egy kádban", en: "A pig reading among bubbles in a bathtub"}}
+- {id: qs-0126, spice: 0, intimacy: 0, level: 3, text: {hu: "Krumpliból tornyot építő robot egy konyhában", en: "A robot building a tower of potatoes in a kitchen"}}
+- {id: qs-0127, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy róka esernyővel ejtőernyőzik a felhőkből", en: "A fox parachuting from the clouds with an umbrella"}}
+- {id: qs-0128, spice: 0, intimacy: 0, level: 2, text: {hu: "Hegedülő szöcske egy nagy levélen", en: "A grasshopper playing violin on a big leaf"}}
+- {id: qs-0129, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy boszorkány sütőtökből farag lámpást", en: "A witch carving a lantern from a pumpkin"}}
+- {id: qs-0130, spice: 0, intimacy: 0, level: 3, text: {hu: "Habverővel evező tengerész egy csónakban", en: "A sailor rowing a boat with a whisk"}}
+- {id: qs-0131, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy sün levelekből készít színes koronát", en: "A hedgehog making a colorful crown from leaves"}}
+- {id: qs-0132, spice: 0, intimacy: 0, level: 2, text: {hu: "Két palacsintát emelő óriás egy tányérnál", en: "A giant lifting two pancakes at a plate"}}
+- {id: qs-0133, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy bálna szivárványszínű labdát gurít az orrával", en: "A whale rolling a rainbow ball with its nose"}}
+- {id: qs-0134, spice: 0, intimacy: 0, level: 3, text: {hu: "Holdfényben piknikező két apró tündér", en: "Two tiny fairies having a picnic in the moonlight"}}
+- {id: qs-0135, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy kecske csíkos zoknit köt egy széken", en: "A goat knitting striped socks on a chair"}}
+- {id: qs-0136, spice: 0, intimacy: 0, level: 3, text: {hu: "Papírsárkányba kapaszkodó csibe egy dombon", en: "A chick clinging to a kite on a hill"}}
+- {id: qs-0137, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy farkas gombákat rendez egy kosárba", en: "A wolf arranging mushrooms in a basket"}}
+- {id: qs-0138, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy hópehely sapkát próbál egy fenyőfán", en: "A snowflake trying on a hat on a fir tree"}}
+- {id: qs-0139, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy polip nyolc zoknit húz fel", en: "An octopus pulling on eight socks"}}
+- {id: qs-0140, spice: 0, intimacy: 0, level: 3, text: {hu: "Esőfelhőt kergető tündér egy pillangóhálóval", en: "A fairy chasing a rain cloud with a butterfly net"}}
+- {id: qs-0141, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy teknős óriási levelet visz esernyőként", en: "A turtle carrying a giant leaf as an umbrella"}}
+- {id: qs-0142, spice: 0, intimacy: 0, level: 3, text: {hu: "Mézeskalács házat festő kis manó", en: "A little gnome painting a gingerbread house"}}
+- {id: qs-0143, spice: 0, intimacy: 0, level: 2, text: {hu: "Egy zebra görögdinnyét görget a dombon", en: "A zebra rolling a watermelon down the hill"}}
+- {id: qs-0144, spice: 0, intimacy: 0, level: 3, text: {hu: "Csillag alakú lufin repülő apró egér", en: "A tiny mouse flying on a star-shaped balloon"}}
+- {id: qs-0145, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy víziló óriási szappanbuborékban lebeg", en: "A hippo floating in a giant soap bubble"}}
+- {id: qs-0146, spice: 0, intimacy: 0, level: 1, text: {hu: "Egy sellő hegedül egy sziklán", en: "A mermaid playing violin on a rock"}}
+- {id: qs-0147, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy bárány virágot tűz egy szalmakalapra", en: "A lamb sticking a flower on a straw hat"}}
+- {id: qs-0148, spice: 0, intimacy: 0, level: 3, text: {hu: "Banánhéjon csúszkáló robot egy jégpályán", en: "A robot slipping on a banana peel on an ice rink"}}
+- {id: qs-0149, spice: 0, intimacy: 0, level: 3, text: {hu: "Egy tündér harmatcseppet cipel egy kanálban", en: "A fairy carrying a dewdrop in a spoon"}}
+- {id: qs-0150, spice: 0, intimacy: 0, level: 1, text: {hu: "Alvó krokodil egy hintaágyban", en: "A sleeping crocodile in a hammock"}}
+- {id: qs-0151, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy házigazda tortával az arcán áll", en: "A host standing with a cake on his face"}}
+- {id: qs-0152, spice: 1, intimacy: 1, level: 3, text: {hu: "Feldőlt bábuk között ülő társasjátékos", en: "A board gamer sitting among knocked-over pawns"}}
+- {id: qs-0153, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy pincér tálcájáról legurul egy narancs", en: "A waiter whose orange rolls off his tray"}}
+- {id: qs-0154, spice: 1, intimacy: 1, level: 2, text: {hu: "Szélben kifordult esernyővel küzdő kiránduló", en: "A hiker struggling with an umbrella blown inside out"}}
+- {id: qs-0155, spice: 1, intimacy: 1, level: 1, text: {hu: "Egy bohóc túl nagy cipőben botladozik", en: "A clown stumbling in shoes that are too big"}}
+- {id: qs-0156, spice: 1, intimacy: 1, level: 2, text: {hu: "Szülinapi kalapos macska beragadva a macskaajtóba", en: "A cat in a birthday hat stuck in the cat flap"}}
+- {id: qs-0157, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy cukrász lisztes orral díszít tortát", en: "A pastry chef decorating a cake with a floury nose"}}
+- {id: qs-0158, spice: 1, intimacy: 1, level: 2, text: {hu: "Összegabalyodott sátorban ülő két táborozó", en: "Two campers sitting in a tangled tent"}}
+- {id: qs-0159, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy táncos, akinek a cipője rágógumiba ragadt", en: "A dancer whose shoe is stuck in chewing gum"}}
+- {id: qs-0160, spice: 1, intimacy: 1, level: 2, text: {hu: "Vízipisztolyos kertész egy virágcserép mögött", en: "A gardener with a water pistol behind a flowerpot"}}
+- {id: qs-0161, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy lovag sisakja a szemére csúszik", en: "A knight whose helmet slips over his eyes"}}
+- {id: qs-0162, spice: 1, intimacy: 1, level: 2, text: {hu: "Ajándékpapírba gabalyodott kutya a karácsonyfa alatt", en: "A dog tangled in wrapping paper under the Christmas tree"}}
+- {id: qs-0163, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy kapus fordítva áll a kapuban", en: "A goalkeeper standing backwards in the goal"}}
+- {id: qs-0164, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy szülinapos, aki beletüsszent a tortába", en: "A birthday kid sneezing into the cake"}}
+- {id: qs-0165, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy zenész fordítva tartja a kottát", en: "A musician holding the sheet music upside down"}}
+- {id: qs-0166, spice: 1, intimacy: 1, level: 2, text: {hu: "Hatalmas hátizsáktól hátrabillenő túrázó a hegyen", en: "A hiker tipping backwards from a huge backpack"}}
+- {id: qs-0167, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy szakács fazekából kifut a hab", en: "A cook whose pot is foaming over"}}
+- {id: qs-0168, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy bohóc, aki sminkelés közben tüsszent", en: "A clown sneezing while putting on make-up"}}
+- {id: qs-0169, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy bringás sálja a kormányra tekeredik", en: "A cyclist whose scarf wraps around the handlebar"}}
+- {id: qs-0170, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy bűvész, aki félig eltüntette önmagát", en: "A magician who made half of himself disappear"}}
+- {id: qs-0171, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy pingvin hasra csúszik a torta mellett", en: "A penguin belly-sliding next to the cake"}}
+- {id: qs-0172, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy sirály elrabolja egy turista fagylaltját", en: "A seagull snatching a tourist's ice cream"}}
+- {id: qs-0173, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy kertész locsolócsöve önmagára spriccel", en: "A gardener whose hose sprays himself"}}
+- {id: qs-0174, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy ünnepelt, akit felemelnek a lufik", en: "A birthday person lifted off the ground by balloons"}}
+- {id: qs-0175, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy kalóz hintaágyba esik a hajón", en: "A pirate falling into a hammock on the ship"}}
+- {id: qs-0176, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy szakács, akinek a fejére esik a pizzatészta", en: "A chef with pizza dough landing on his head"}}
+- {id: qs-0177, spice: 1, intimacy: 1, level: 1, text: {hu: "Egy horgász csizmát emel ki a vízből", en: "An angler pulling a boot out of the water"}}
+- {id: qs-0178, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy kezdő korcsolyázó, aki egy pingvinbe kapaszkodik", en: "A beginner skater clinging to a penguin"}}
+- {id: qs-0179, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy varázsló, aki békává változtatta magát", en: "A wizard who turned himself into a frog"}}
+- {id: qs-0180, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy nyuszi, aki kirabolja a piknikkosarat", en: "A bunny raiding a picnic basket"}}
+- {id: qs-0181, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy pincér egyensúlyoz a billegő tortával", en: "A waiter balancing a wobbling cake"}}
+- {id: qs-0182, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy házigazda, aki a terítővel együtt lerántja a vacsorát", en: "A host pulling dinner off the table with the tablecloth"}}
+- {id: qs-0183, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy fotós, aki véletlenül saját magát fényképezi", en: "A photographer accidentally taking a photo of himself"}}
+- {id: qs-0184, spice: 1, intimacy: 1, level: 2, text: {hu: "Bukósisakban hintalóra ülő nagymama", en: "A grandma in a crash helmet sitting on a rocking horse"}}
+- {id: qs-0185, spice: 1, intimacy: 1, level: 1, text: {hu: "Egy király koronája a levesébe pottyan", en: "A king whose crown drops into his soup"}}
+- {id: qs-0186, spice: 1, intimacy: 1, level: 2, text: {hu: "Szétguruló almák után szaladó piaci árus", en: "A market seller chasing rolling apples"}}
+- {id: qs-0187, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy karmester pálcájára rászáll egy pillangó", en: "A butterfly landing on a conductor's baton"}}
+- {id: qs-0188, spice: 1, intimacy: 1, level: 2, text: {hu: "Túl hosszú sálban lépcsőző hóember", en: "A snowman climbing the stairs in a too-long scarf"}}
+- {id: qs-0189, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy táncos forgás közben fellök egy széket", en: "A dancer knocking over a chair mid-spin"}}
+- {id: qs-0190, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy lufi, ami a szülinapos arcába durran", en: "A balloon popping in the birthday kid's face"}}
+- {id: qs-0191, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy festő ecsetje a hajába akad", en: "A painter whose brush gets caught in his hair"}}
+- {id: qs-0192, spice: 1, intimacy: 1, level: 2, text: {hu: "Sütőtökbe szorult kezű manó egy kertben", en: "A gnome with his hand stuck in a pumpkin in the garden"}}
+- {id: qs-0193, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy turistára rácsukódik a strandnyugágy", en: "A tourist trapped by a folding beach chair"}}
+- {id: qs-0194, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy királynő papucsban és hajcsavarókkal", en: "A queen in slippers and hair curlers"}}
+- {id: qs-0195, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy cukrász habzsákjából oldalra fröccsen a krém", en: "A pastry chef whose piping bag squirts cream sideways"}}
+- {id: qs-0196, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy család fejjel lefelé nézi a térképet egy kereszteződésben", en: "A family reading the map upside down at an intersection"}}
+- {id: qs-0197, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy zenész vonója belegabalyodik a függönybe", en: "A musician whose bow gets tangled in the curtain"}}
+- {id: qs-0198, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy postás kiskutya elől menekül fel a fára", en: "A postman escaping up a tree from a tiny dog"}}
+- {id: qs-0199, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy evezős lapátja fennakad egy faágon", en: "A rower whose oar is stuck in a tree branch"}}
+- {id: qs-0200, spice: 1, intimacy: 1, level: 2, text: {hu: "Kiborult virágföldön ülő szomszéd", en: "A neighbor sitting in spilled potting soil"}}
+- {id: qs-0201, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy diák hátizsákjából kilóg egy óriási plüss", en: "A student with a giant plush toy sticking out of his backpack"}}
+- {id: qs-0202, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy gyerek, akinek a fejére szorult a homokozóvödör", en: "A kid with a sand bucket stuck on his head"}}
+- {id: qs-0203, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy pincér, aki a saját kötényére lép", en: "A waiter tripping over his own apron"}}
+- {id: qs-0204, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy szakács palacsintája a plafonra ragad", en: "A cook whose pancake is stuck to the ceiling"}}
+- {id: qs-0205, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy kertész csizmájába belenő egy virág", en: "A flower growing in a gardener's boot"}}
+- {id: qs-0206, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy kiránduló, akit elvisz a papírsárkánya", en: "A hiker carried away by his kite"}}
+- {id: qs-0207, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy bűvész cilinderéből kipottyan egy répa", en: "A carrot falling out of a magician's top hat"}}
+- {id: qs-0208, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy szakács, aki palacsintával teniszezik", en: "A cook playing tennis with a pancake"}}
+- {id: qs-0209, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy táncos szoknyája a tortába lóg", en: "A dancer whose skirt dangles into the cake"}}
+- {id: qs-0210, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy kutya, akinek csak a farka lóg ki a terítő alól", en: "A dog with only its tail showing under the tablecloth"}}
+- {id: qs-0211, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy kalapos a saját kalapjára ül", en: "A hatter sitting on his own hat"}}
+- {id: qs-0212, spice: 1, intimacy: 1, level: 2, text: {hu: "Eldőlt dominósor mellett döbbenten álló játékos", en: "A player standing stunned beside toppled dominoes"}}
+- {id: qs-0213, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy nagypapa a sapkáját keresi a fején", en: "A grandpa searching for the cap on his own head"}}
+- {id: qs-0214, spice: 1, intimacy: 1, level: 2, text: {hu: "Krémes orrú bohóc egy születésnapi asztalnál", en: "A clown with a creamy nose at a birthday table"}}
+- {id: qs-0215, spice: 1, intimacy: 1, level: 1, text: {hu: "Egy túrázó sapkájára ráül egy madár", en: "A bird landing on a hiker's cap"}}
+- {id: qs-0216, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy házigazda toronynyi mosatlan tányérral", en: "A host carrying a tower of dirty plates"}}
+- {id: qs-0217, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy robot, aki virágcserepet húzott cipő helyett", en: "A robot wearing flowerpots instead of shoes"}}
+- {id: qs-0218, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy nagynéni, aki csal a sakkban", en: "An aunt cheating at chess"}}
+- {id: qs-0219, spice: 1, intimacy: 1, level: 1, text: {hu: "Egy csónakos kalapját elviszi a szél", en: "A boatman whose hat blows away in the wind"}}
+- {id: qs-0220, spice: 1, intimacy: 1, level: 2, text: {hu: "Hatalmas fakanál mögött eltűnő kukta", en: "A cook disappearing behind a huge wooden spoon"}}
+- {id: qs-0221, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy varázsló szakállába akad a seprűje", en: "A wizard whose broom is caught in his beard"}}
+- {id: qs-0222, spice: 1, intimacy: 1, level: 2, text: {hu: "Két barát, akik papírpohár-telefonon beszélnek", en: "Two friends talking on a paper-cup phone"}}
+- {id: qs-0223, spice: 1, intimacy: 1, level: 2, text: {hu: "Egy tengerész kötélcsomóba gabalyodik", en: "A sailor tangled in a rope knot"}}
+- {id: qs-0224, spice: 1, intimacy: 1, level: 2, text: {hu: "Konfettivel beterített hajóskapitány a fedélzeten", en: "A ship captain covered in confetti on the deck"}}
+- {id: qs-0225, spice: 1, intimacy: 1, level: 3, text: {hu: "Egy szobrász, akinek a szobra visszanéz rá", en: "A sculptor whose statue is staring back at him"}}
+- {id: qs-0226, spice: 1, intimacy: 1, level: 3, text: {hu: "Asztal alá gurult dobókockát kereső csapat", en: "A team searching for a die that rolled under the table"}}
+- {id: qs-0227, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy álláskereső kávéfolttal az ingén várakozik", en: "A job seeker waiting with a coffee stain on his shirt"}}
+- {id: qs-0228, spice: 2, intimacy: 1, level: 3, text: {hu: "Kanapén alvó lakótárs körül tornyosuló dobozok", en: "A roommate asleep on the couch surrounded by piled-up boxes"}}
+- {id: qs-0229, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy másnapos előadó homlokát fogja a dobogón", en: "A hungover presenter holding his forehead on the podium"}}
+- {id: qs-0230, spice: 2, intimacy: 1, level: 1, text: {hu: "Üres pénztárcáját néző vásárló a pénztárnál", en: "A shopper staring at his empty wallet at the checkout"}}
+- {id: qs-0231, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy utazó szétszakadt bőrönd mellett térdel", en: "A traveler kneeling beside a burst suitcase"}}
+- {id: qs-0232, spice: 2, intimacy: 1, level: 3, text: {hu: "Összegyűrt virágcsokorral várakozó randizó egy padon", en: "A date waiting on a bench with a crumpled bouquet"}}
+- {id: qs-0233, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy fogorvosi váróban körmét rágó páciens", en: "A patient biting his nails in the dentist's waiting room"}}
+- {id: qs-0234, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy munkatárs, aki papucsban ment be dolgozni", en: "A colleague who came to work in slippers"}}
+- {id: qs-0235, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy vendéglátó odaégett pecsenyét emel ki", en: "A host lifting out a burnt roast"}}
+- {id: qs-0236, spice: 2, intimacy: 1, level: 3, text: {hu: "Óriási számlák alatt görnyedő albérlő az asztalnál", en: "A tenant hunched at the table under huge bills"}}
+- {id: qs-0237, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy randizó a számla láttán az asztal alá bújik", en: "A date hiding under the table at the sight of the bill"}}
+- {id: qs-0238, spice: 2, intimacy: 1, level: 3, text: {hu: "Ágy alatt rejtőző macskát kereső állatorvos", en: "A vet looking for a cat hiding under the bed"}}
+- {id: qs-0239, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy pincér leejtett torta mellett dermedten áll", en: "A waiter frozen beside a dropped cake"}}
+- {id: qs-0240, spice: 2, intimacy: 1, level: 1, text: {hu: "Elaludt utas nyitott szájjal a vonaton", en: "A passenger asleep with his mouth open on the train"}}
+- {id: qs-0241, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy kolléga a főnök háta mögött utánozza a járását", en: "A colleague imitating the boss's walk behind their back"}}
+- {id: qs-0242, spice: 2, intimacy: 1, level: 3, text: {hu: "Hűtőben üres polcot néző lakótárs", en: "A roommate staring at an empty shelf in the fridge"}}
+- {id: qs-0243, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy randizó elszáradt rózsát szorong a kezében", en: "A date clutching a withered rose"}}
+- {id: qs-0244, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy elszakadt szatyor, amiből szétgurul a bevásárlás", en: "A torn bag with the groceries rolling out"}}
+- {id: qs-0245, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy autó, ami lefröcsköli a gyalogost", en: "A car splashing a pedestrian"}}
+- {id: qs-0246, spice: 2, intimacy: 1, level: 2, text: {hu: "Összedőlt sütemény előtt ülő ünnepelt", en: "A birthday person sitting before a collapsed cake"}}
+- {id: qs-0247, spice: 2, intimacy: 1, level: 1, text: {hu: "Egy irodista alvó fejjel fekszik a billentyűzeten", en: "An office worker asleep on his keyboard"}}
+- {id: qs-0248, spice: 2, intimacy: 1, level: 3, text: {hu: "Túl kicsi bőröndön ugráló nyaraló", en: "A vacationer jumping on a suitcase that is too small"}}
+- {id: qs-0249, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy állásinterjún elszakad a jelentkező nadrágja", en: "An applicant whose trousers rip at a job interview"}}
+- {id: qs-0250, spice: 2, intimacy: 1, level: 2, text: {hu: "Két hatalmas bőrönddel lépcsőző költöző", en: "A mover climbing the stairs with two huge suitcases"}}
+- {id: qs-0251, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy felszolgáló ingujja belelóg a levesbe", en: "A server whose shirt sleeve dips into the soup"}}
+- {id: qs-0252, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy vendég titokban virágcserépbe önti a levest", en: "A guest secretly pouring soup into a flowerpot"}}
+- {id: qs-0253, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy vendég eltört széken ül egy vacsorán", en: "A guest sitting on a broken chair at a dinner"}}
+- {id: qs-0254, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy albérlő vödrökkel fogja fel a beázó plafont", en: "A tenant catching a leaking ceiling with buckets"}}
+- {id: qs-0255, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy nyaraló, aki rákvörösre égett a strandon", en: "A vacationer burnt lobster red on the beach"}}
+- {id: qs-0256, spice: 2, intimacy: 1, level: 2, text: {hu: "Kiborult festékesvödör mellett álló szobafestő", en: "A house painter standing beside a spilled paint bucket"}}
+- {id: qs-0257, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy esküvői vendég tortába lép a teremben", en: "A wedding guest stepping into the cake in the hall"}}
+- {id: qs-0258, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy biciklis, akinek leesett a lánca", en: "A cyclist whose chain has come off"}}
+- {id: qs-0259, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy vizsgázó, akinek a tenyerére van írva a puska", en: "An examinee with the answers written on his palm"}}
+- {id: qs-0260, spice: 2, intimacy: 1, level: 1, text: {hu: "Óriási pizzásdobozok közt ülő lakó a kanapén", en: "A tenant sitting on the couch among giant pizza boxes"}}
+- {id: qs-0261, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy fodrász vendége féloldalas frizurával néz tükörbe", en: "A hairdresser's client looking in the mirror at a lopsided hairdo"}}
+- {id: qs-0262, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy ajándékdoboz, ami szétázik az esőben", en: "A gift box falling apart in the rain"}}
+- {id: qs-0263, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy pincér, aki a vendég ölébe önti a levest", en: "A waiter spilling soup into a guest's lap"}}
+- {id: qs-0264, spice: 2, intimacy: 1, level: 3, text: {hu: "Szétgurult érméket szedegető vevő a kasszánál", en: "A customer picking up scattered coins at the register"}}
+- {id: qs-0265, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy túrázó, akire rádőlt a sátor", en: "A hiker with the tent collapsed on him"}}
+- {id: qs-0266, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy irodista, aki frissen festett padra ült", en: "An office worker who sat on a freshly painted bench"}}
+- {id: qs-0267, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy vendég leborítja a salátástálat az asztalról", en: "A guest knocking a salad bowl off the table"}}
+- {id: qs-0268, spice: 2, intimacy: 1, level: 2, text: {hu: "Túl magas papírtornyot cipelő diák a folyosón", en: "A student carrying a too-tall tower of paper in the corridor"}}
+- {id: qs-0269, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy utas, akinek a fejére esik egy bőrönd", en: "A passenger with a suitcase falling on his head"}}
+- {id: qs-0270, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy nagybácsi, aki kifordítva vette fel a pulóverét", en: "An uncle wearing his sweater inside out"}}
+- {id: qs-0271, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy lakó összetört virágcserepet tart a szomszéd előtt", en: "A resident holding a broken flowerpot in front of the neighbor"}}
+- {id: qs-0272, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy irodista, akinek a nyakkendője a nyomtatóba szorult", en: "An office worker with his tie caught in the printer"}}
+- {id: qs-0273, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy randizó üres székkel szemben ül az étteremben", en: "A date sitting across an empty chair in a restaurant"}}
+- {id: qs-0274, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy gyalogos, akit elfúj a szél az esernyőjével együtt", en: "A pedestrian blown away along with his umbrella"}}
+- {id: qs-0275, spice: 2, intimacy: 1, level: 3, text: {hu: "Egy házigazda üres tortatálat mutat a vendégeknek", en: "A host showing guests an empty cake plate"}}
+- {id: qs-0276, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy plakátragasztó, aki a létráról lóg", en: "A poster hanger dangling from a ladder"}}
+- {id: qs-0277, spice: 2, intimacy: 1, level: 2, text: {hu: "Egy kiránduló térdig sárban áll a csapat előtt", en: "A hiker standing knee-deep in mud before the group"}}
+- {id: qs-0278, spice: 2, intimacy: 1, level: 3, text: {hu: "Kávéval leöntött iratok fölött álló könyvelő", en: "An accountant standing over papers soaked with coffee"}}
+- {id: qs-0279, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy előadó nyitott mikrofonnal alszik az asztalon", en: "A presenter asleep on the table with an open microphone"}}
+- {id: qs-0280, spice: 3, intimacy: 1, level: 3, text: {hu: "Rúzsfoltos gallérját takargató vőlegény az esküvőn", en: "A groom hiding a lipstick-stained collar at the wedding"}}
+- {id: qs-0281, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy szállodai folyosón törölközőben kizárt vendég", en: "A guest locked out in a towel in a hotel corridor"}}
+- {id: qs-0282, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy apuka szerelmeslevelet rejteget a vacsoraasztalnál", en: "A dad hiding a love letter at the dinner table"}}
+- {id: qs-0283, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy táncos csókolózás közben meglátja a nézőket", en: "A dancer noticing the audience mid-kiss"}}
+- {id: qs-0284, spice: 3, intimacy: 1, level: 2, text: {hu: "Egy szerető kukucskál a szekrényből, miközben hazaér a férj", en: "A lover peeking out of the wardrobe as the husband comes home"}}
+- {id: qs-0285, spice: 3, intimacy: 1, level: 2, text: {hu: "Egy szónok, akinek a színpadon elszakad a nadrágja", en: "A speaker whose trousers rip on stage"}}
+- {id: qs-0286, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy összebilincselt pár a lakatosnak nyit ajtót", en: "A handcuffed couple opening the door to the locksmith"}}
+- {id: qs-0287, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy ölelkező párra rányit a szállodai takarító", en: "A hotel cleaner walking in on an embracing couple"}}
+- {id: qs-0288, spice: 3, intimacy: 1, level: 3, text: {hu: "Csipkés harisnya lóg ki az üzletember aktatáskájából", en: "A lace stocking hanging out of a businessman's briefcase"}}
+- {id: qs-0289, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy főnök szívecskés pizsamában áll a kollégák előtt", en: "A boss standing before colleagues in heart pajamas"}}
+- {id: qs-0290, spice: 3, intimacy: 1, level: 2, text: {hu: "Rezgő bőrönd a reptéri szalagon, döbbent utasokkal", en: "A buzzing suitcase on the airport belt with stunned passengers"}}
+- {id: qs-0291, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy leszakadt ágyon kuporgó pár és a dörömbölő szomszéd", en: "A couple on a collapsed bed and the neighbor banging on the door"}}
+- {id: qs-0292, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy hódoló köntösben mászik ki az ablakon hajnalban", en: "An admirer climbing out of a window at dawn in a bathrobe"}}
+- {id: qs-0293, spice: 3, intimacy: 1, level: 2, text: {hu: "Egy bulizó csillámporral borított arccal ébred a kanapén", en: "A partygoer waking up on the couch covered in glitter"}}
+- {id: qs-0294, spice: 3, intimacy: 1, level: 2, text: {hu: "Egy anyós reggelivel nyit be a hálószobába", en: "A mother-in-law walking into the bedroom with breakfast"}}
+- {id: qs-0295, spice: 3, intimacy: 1, level: 2, text: {hu: "Egy vendég, akinek a nadrágja a székhez ragadt", en: "A guest whose trousers are glued to the chair"}}
+- {id: qs-0296, spice: 3, intimacy: 1, level: 1, text: {hu: "Két csókolózó mögött álló meglepett lakótárs", en: "A surprised roommate standing behind two kissing people"}}
+- {id: qs-0297, spice: 3, intimacy: 1, level: 2, text: {hu: "Egy lakó cipővel a kezében oson fel hajnalban", en: "A resident sneaking upstairs at dawn with shoes in hand"}}
+- {id: qs-0298, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy irodista nyáron sállal takarja a kiszívott nyakát", en: "An office worker hiding a hickey under a scarf in summer"}}
+- {id: qs-0299, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy előadó, akinek a randiprofilja jelent meg a kivetítőn", en: "A presenter with his dating profile showing on the big screen"}}
+- {id: qs-0300, spice: 3, intimacy: 1, level: 3, text: {hu: "Egy turista csókolózó párral kerül egy képre", en: "A tourist ending up in a photo with a kissing couple"}}
+- {id: qs-0301, spice: 0, intimacy: 0, level: 1, text: {hu: "Macska a kádban", en: "Cat in a bathtub"}}
+- {id: qs-0302, spice: 0, intimacy: 0, level: 1, text: {hu: "Kutya napszemüvegben", en: "Dog in sunglasses"}}
+- {id: qs-0303, spice: 0, intimacy: 0, level: 1, text: {hu: "Hal esernyővel", en: "Fish with an umbrella"}}
+- {id: qs-0304, spice: 0, intimacy: 0, level: 1, text: {hu: "Hold hálósapkában", en: "Moon in a nightcap"}}
+- {id: qs-0305, spice: 0, intimacy: 0, level: 1, text: {hu: "Mosolygó tojás", en: "Smiling egg"}}
+- {id: qs-0306, spice: 0, intimacy: 0, level: 1, text: {hu: "Kalapos kaktusz", en: "Cactus in a hat"}}
+- {id: qs-0307, spice: 0, intimacy: 0, level: 1, text: {hu: "Táncoló répa", en: "Dancing carrot"}}
+- {id: qs-0308, spice: 0, intimacy: 0, level: 1, text: {hu: "Szomorú felhő", en: "Sad cloud"}}
+- {id: qs-0309, spice: 0, intimacy: 0, level: 1, text: {hu: "Ház lábakkal", en: "House with legs"}}
+- {id: qs-0310, spice: 0, intimacy: 0, level: 1, text: {hu: "Nyúl egy rakétában", en: "Rabbit in a rocket"}}
+- {id: qs-0311, spice: 0, intimacy: 0, level: 1, text: {hu: "Szuperhős kacsa", en: "Superhero duck"}}
+- {id: qs-0312, spice: 0, intimacy: 0, level: 1, text: {hu: "Hóember a strandon", en: "Snowman on the beach"}}
+- {id: qs-0313, spice: 0, intimacy: 0, level: 1, text: {hu: "Repülő malac", en: "Flying pig"}}
+- {id: qs-0314, spice: 0, intimacy: 0, level: 1, text: {hu: "Tehén ejtőernyővel", en: "Cow with a parachute"}}
+- {id: qs-0315, spice: 0, intimacy: 0, level: 1, text: {hu: "Szakállas nap", en: "Sun with a beard"}}
+- {id: qs-0316, spice: 1, intimacy: 1, level: 1, text: {hu: "Lyukas zokni", en: "Sock with a hole"}}
+- {id: qs-0317, spice: 1, intimacy: 1, level: 1, text: {hu: "Torta, amibe beleültek", en: "Cake somebody sat on"}}
+- {id: qs-0318, spice: 1, intimacy: 1, level: 1, text: {hu: "Bohóc egy liftben", en: "Clown in an elevator"}}
+- {id: qs-0319, spice: 1, intimacy: 1, level: 1, text: {hu: "Óriási műbajusz", en: "Huge fake mustache"}}
+- {id: qs-0320, spice: 1, intimacy: 1, level: 1, text: {hu: "Kócos király", en: "King with messy hair"}}
+- {id: qs-0321, spice: 1, intimacy: 1, level: 1, text: {hu: "Táncoló nagymama", en: "Dancing grandma"}}
+- {id: qs-0322, spice: 1, intimacy: 1, level: 1, text: {hu: "Vendég az asztal alatt", en: "Guest under the table"}}
+- {id: qs-0323, spice: 1, intimacy: 1, level: 1, text: {hu: "Lufi egy kaktuszon", en: "Balloon on a cactus"}}
+- {id: qs-0324, spice: 2, intimacy: 1, level: 1, text: {hu: "Üres hűtő", en: "Empty fridge"}}
+- {id: qs-0325, spice: 2, intimacy: 1, level: 1, text: {hu: "Dühös főnök", en: "Angry boss"}}
+- {id: qs-0326, spice: 2, intimacy: 1, level: 1, text: {hu: "Betört képernyőjű telefon", en: "Phone with a cracked screen"}}
+- {id: qs-0327, spice: 2, intimacy: 1, level: 1, text: {hu: "Fejfájós reggel", en: "Morning headache"}}
+- {id: qs-0328, spice: 2, intimacy: 1, level: 1, text: {hu: "Autók a dugóban", en: "Cars in a traffic jam"}}
+- {id: qs-0329, spice: 2, intimacy: 1, level: 1, text: {hu: "Pénztárca, amiből molylepke száll ki", en: "Moth flying out of a wallet"}}
+- {id: qs-0330, spice: 2, intimacy: 1, level: 1, text: {hu: "Túlcsorduló szemetes", en: "Overflowing bin"}}
+- {id: qs-0331, spice: 2, intimacy: 1, level: 1, text: {hu: "Törött szívű randizó", en: "Date with a broken heart"}}
+- {id: qs-0332, spice: 3, intimacy: 1, level: 1, text: {hu: "Csókolózó pár", en: "Kissing couple"}}
+- {id: qs-0333, spice: 3, intimacy: 1, level: 1, text: {hu: "Rúzsfolt egy ingen", en: "Lipstick on a shirt"}}
+- {id: qs-0334, spice: 3, intimacy: 1, level: 1, text: {hu: "Szekrényből kilógó láb", en: "Foot sticking out of a wardrobe"}}
+- {id: qs-0335, spice: 3, intimacy: 1, level: 1, text: {hu: "Összetört ágy", en: "Broken bed"}}
+- {id: qs-0336, spice: 3, intimacy: 1, level: 1, text: {hu: "Férfi egy szál törölközőben", en: "Man in just a towel"}}
+- {id: qs-0337, spice: 3, intimacy: 1, level: 1, text: {hu: "Bilincs az éjjeliszekrényen", en: "Handcuffs on the nightstand"}}
+- {id: qs-0338, spice: 3, intimacy: 1, level: 1, text: {hu: "Két pár cipő egy ágy előtt", en: "Two pairs of shoes by a bed"}}
+- {id: qs-0339, spice: 3, intimacy: 1, level: 1, text: {hu: "Szerelmeslevél rúzsnyommal", en: "Love letter with a lipstick kiss"}}

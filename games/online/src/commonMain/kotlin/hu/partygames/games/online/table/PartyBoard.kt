@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.Effect
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.ReduceContext
@@ -15,6 +17,9 @@ import hu.partygames.core.model.PlayerId
 private const val DIE = 6
 private const val PRIZE_STEPS = 2
 private const val WIN_POINTS = 3
+
+/** About how many cards a player draws; only for spreading the levels over the game. */
+private const val DARES_EACH = 3
 
 object BoardRules {
     const val LENGTH = "size"
@@ -65,6 +70,7 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
     override val rules = schema(
         RuleSetting.Choice(BoardRules.LENGTH, listOf(20, 30, 40), 30),
         RuleSetting.Toggle(BoardRules.GAMES, true),
+        Heat.setting,
         RuleSetting.Choice(BoardRules.BOARD, listOf(0), 0, allowsText = true),
     )
 
@@ -74,7 +80,7 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
             context = context,
             fields = own.ifEmpty { presetBoard(context.rules.number(BoardRules.LENGTH), context.random) },
             places = context.players.associate { it.id to 0 },
-            dares = cards.shuffledFor(context),
+            dares = cards.dealt(context, DARES_EACH * context.players.size),
             useGames = context.rules.flag(BoardRules.GAMES),
             current = context.players.first().id,
         )
@@ -124,7 +130,7 @@ class PartyBoard(private val cards: List<Card>, private val minis: List<MiniGame
         val moved = state.copy(
             places = state.places + (player to place),
             die = Die(die, (state.die?.number ?: 0) + 1),
-            news = listOf(text("$name $die-t dobott.", "$name rolled $die.")),
+            news = listOf(text("$name dobása: $die.", "$name rolled $die.")),
         )
         val field = moved.field(place)
         return if (field == null) {

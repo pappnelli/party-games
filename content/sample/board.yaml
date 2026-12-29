@@ -1,5 +1,5 @@
 # Dare cards of the party board.
-- {id: board-0001, spice: 0, intimacy: 0, text: {hu: "Mindenki mutassa meg egy mozdulattal, hogyan örül egy jó hírnek!", en: "Everyone show with one gesture how you celebrate good news!"}}
+- {id: board-0001, spice: 0, intimacy: 0, text: {hu: "Mindenki mutassa meg szavak nélkül, milyen napja volt ma!", en: "Everyone show without words what kind of day you have had!"}}
 - {id: board-0002, spice: 0, intimacy: 0, text: {hu: "Dicsérd meg a melletted ülő nevetését!", en: "Compliment the laugh of the person next to you!"}}
 - {id: board-0003, spice: 0, intimacy: 0, text: {hu: "Utánozd egy hangszer hangját a többieknek!", en: "Imitate the sound of an instrument for the others!"}}
 - {id: board-0004, spice: 0, intimacy: 0, text: {hu: "Mindenki mutasson egyszerre arra, aki szerinte elsőként aludna el ma este!", en: "Everyone point at once to who you think will fall asleep first tonight!"}}
@@ -18,7 +18,7 @@
 - {id: board-0017, spice: 0, intimacy: 0, text: {hu: "Mutasd el a körnek, hogyan készítesz egy óriási szendvicset!", en: "Mime for the circle how you make a giant sandwich!"}}
 - {id: board-0018, spice: 0, intimacy: 0, text: {hu: "Álljatok sorba magasság szerint úgy, hogy közben egy szót sem szóltok!", en: "Line up by height without saying a single word!"}}
 - {id: board-0019, spice: 0, intimacy: 0, text: {hu: "A körben ülők egyszerre mutassanak egy kedvenc táncmozdulatot!", en: "Everyone show a favorite dance move at the same time!"}}
-- {id: board-0020, spice: 0, intimacy: 0, text: {hu: "Mondj egy kedves tulajdonságot a veled szemben ülőről!", en: "Name something nice about the person sitting across from you!"}}
+- {id: board-0020, spice: 0, intimacy: 0, text: {hu: "Mondj egy dolgot, amit szívesen ellopnál a veled szemben ülő tudásából!", en: "Name one skill you would happily steal from the person across from you!"}}
 - {id: board-0021, spice: 0, intimacy: 0, text: {hu: "Válassz egy tárgyat, a többiek pedig találják ki a lehető legfurcsább hasznát!", en: "Pick an object and let the others invent the strangest possible use for it!"}}
 - {id: board-0022, spice: 0, intimacy: 0, text: {hu: "Mondj a bal oldali szomszédodnak egy bókot, amelyben szerepel egy zöldség!", en: "Give the person on your left a compliment that includes a vegetable!"}}
 - {id: board-0023, spice: 0, intimacy: 0, text: {hu: "Nevezz meg valakit, akivel szívesen építenél hóembert!", en: "Name someone you'd love to build a snowman with!"}}
@@ -78,7 +78,7 @@
 - {id: board-0077, spice: 0, intimacy: 0, text: {hu: "Köszöntsd a társaságot egy általad kitalált kézmozdulattal!", en: "Greet the group with a hand gesture you just invented!"}}
 - {id: board-0078, spice: 0, intimacy: 0, text: {hu: "Mutogasd el egy film címét, amíg valaki ki nem találja!", en: "Act out a film title until somebody guesses it!"}}
 - {id: board-0079, spice: 0, intimacy: 0, text: {hu: "Találd ki, mit reggelizett ma a jobb oldali szomszédod!", en: "Guess what the person on your right had for breakfast today!"}}
-- {id: board-0080, spice: 0, intimacy: 0, text: {hu: "Legyél a többiek tükre, és utánozd egyszerre a melletted ülő minden mozdulatát fél percig!", en: "Be a mirror and copy every move of the person next to you for thirty seconds!"}}
+- {id: board-0080, spice: 0, intimacy: 0, text: {hu: "Legyél tükör, és utánozd fél percig a melletted ülő minden mozdulatát!", en: "Be a mirror and copy every move of the person next to you for thirty seconds!"}}
 - {id: board-0081, spice: 0, intimacy: 0, text: {hu: "Énekelj el egy mondatot operaénekesként a melletted ülőnek!", en: "Sing a sentence to the person next to you like an opera singer!"}}
 - {id: board-0082, spice: 0, intimacy: 0, text: {hu: "Gondolj egy állatra, a többiek pedig öt eldöntendő kérdésből találják ki!", en: "Think of an animal and let the others guess it with five yes-or-no questions!"}}
 - {id: board-0083, spice: 0, intimacy: 0, text: {hu: "Utánozd a körnek az eső kopogását a kezeddel!", en: "Imitate the patter of rain with your hands for the circle!"}}
@@ -86,7 +86,7 @@
 - {id: board-0085, spice: 0, intimacy: 0, text: {hu: "Rakjatok össze egy mondatot úgy, hogy körben mindenki csak egy szót tesz hozzá!", en: "Build one sentence together, with each person adding a single word!"}}
 - {id: board-0086, spice: 0, intimacy: 0, text: {hu: "Számoljatok el körben tizenötig, de az öttel oszthatók helyett tapsoljatok!", en: "Count to fifteen around the circle, clapping instead of saying multiples of five!"}}
 - {id: board-0087, spice: 0, intimacy: 0, text: {hu: "Indítsatok el egy mexikói hullámot, és küldjétek körbe kétszer, egyre gyorsabban!", en: "Start a Mexican wave and send it around twice, faster each time!"}}
-- {id: board-0088, spice: 0, intimacy: 0, text: {hu: "Mondj egy dolgot, amit szívesen megtanítanál a többieknek!", en: "Name something you'd love to teach the others!"}}
+- {id: board-0088, spice: 0, intimacy: 0, text: {hu: "Taníts meg a többieknek egy mozdulatot, amit eddig csak te tudtál!", en: "Teach the others a move that only you knew until now!"}}
 - {id: board-0089, spice: 0, intimacy: 0, text: {hu: "Merevedjetek bele öt másodpercre, mintha egy borzalmas családi fotóhoz pózolnátok!", en: "Freeze for five seconds together as if you were posing for an awful family photo!"}}
 - {id: board-0090, spice: 0, intimacy: 0, text: {hu: "Mondd el a nevedet úgy, ahogy egy sportcsarnok bemondója harsogná!", en: "Say your own name the way a stadium announcer would boom it!"}}
 - {id: board-0091, spice: 0, intimacy: 0, text: {hu: "Írj le az orroddal a levegőbe egy rövid szót, a többiek pedig olvassák ki!", en: "Trace a short word in the air with your nose and let the others read it!"}}
@@ -97,14 +97,14 @@
 - {id: board-0096, spice: 0, intimacy: 0, text: {hu: "Kérd meg a kört, hogy dúdoljatok együtt egy dalt, amit mindenki ismer!", en: "Get the whole circle humming a song everybody knows!"}}
 - {id: board-0097, spice: 0, intimacy: 0, text: {hu: "Mutass a kör egyik tagjára, ő pedig meséljen el valamit, amit még senki nem tud róla!", en: "Point at someone and have them share something nobody in the circle knows yet!"}}
 - {id: board-0098, spice: 0, intimacy: 0, text: {hu: "Találj ki becenevet a jobb oldali szomszédodnak, és indokold meg!", en: "Invent a nickname for the person on your right and explain it!"}}
-- {id: board-0099, spice: 0, intimacy: 0, text: {hu: "Kacsints körbe mindenkire, és aki elneveti magát, kacsintson tovább!", en: "Wink at everyone around the circle, and whoever laughs takes over the winking!"}}
+- {id: board-0099, spice: 0, intimacy: 0, text: {hu: "Nézz farkasszemet a bal oldali szomszédoddal, amíg valamelyikőtök elneveti magát!", en: "Have a staring contest with your left-hand neighbor until one of you laughs!"}}
 - {id: board-0100, spice: 0, intimacy: 0, text: {hu: "Számoljátok meg közösen, hányan viseltek valami kéket!", en: "Count together how many of you are wearing something blue!"}}
 - {id: board-0101, spice: 0, intimacy: 0, text: {hu: "Találjatok ki egy rövid csatakiáltást a társaság képzeletbeli csapatának!", en: "Come up with a short battle cry for the group's imaginary team!"}}
 - {id: board-0102, spice: 0, intimacy: 0, text: {hu: "Meséld el a melletted ülőnek a mai napodat harminc másodpercben, mint egy trailert!", en: "Tell your neighbor about your day in thirty seconds like a movie trailer!"}}
 - {id: board-0103, spice: 0, intimacy: 0, text: {hu: "Indítsatok városláncot, ahol minden város az előző utolsó betűjével kezdődik!", en: "Start a city chain where each city begins with the last letter of the one before!"}}
 - {id: board-0104, spice: 0, intimacy: 0, text: {hu: "Jósold meg a veled szemben ülőnek, mi fog vele történni holnap!", en: "Predict what will happen tomorrow to the person sitting across from you!"}}
 - {id: board-0105, spice: 0, intimacy: 0, text: {hu: "Mutasd meg a körnek, hogyan nyújtózkodik egy álmos macska!", en: "Show the circle how a sleepy cat stretches!"}}
-- {id: board-0106, spice: 0, intimacy: 0, text: {hu: "Mondjatok körben rímelő szavakat, az első szó az, hogy „ház”, és aki elakad, kiesik!", en: "Take turns naming a word that rhymes with the last one said, starting with “cat”!"}}
+- {id: board-0106, spice: 0, intimacy: 0, text: {hu: "Mondjatok körben rímelő szavakat a „ház” szóra, és aki elakad, kiesik!", en: "Take turns naming words that rhyme with “cat”, and whoever gets stuck is out!"}}
 - {id: board-0107, spice: 0, intimacy: 0, text: {hu: "Mondj egy elismerő mondatot annak, aki szerinted jól mesél!", en: "Say something appreciative to the person you think tells stories well!"}}
 - {id: board-0108, spice: 0, intimacy: 0, text: {hu: "Mondjatok körben egy-egy szót úgy, hogy az egy közös rémmese legyen!", en: "Tell a scary story together, one word each around the circle!"}}
 - {id: board-0109, spice: 0, intimacy: 0, text: {hu: "Mondj az egész körnek egy rövid jókívánságot, rímekben!", en: "Wish the whole circle well in a short rhyme!"}}
@@ -127,7 +127,7 @@
 - {id: board-0126, spice: 1, intimacy: 1, text: {hu: "A körben mindenki mondjon egy szokatlan ételpárosítást, amit megkóstolna!", en: "Everyone in the circle name an unusual food combination you'd try!"}}
 - {id: board-0127, spice: 1, intimacy: 1, text: {hu: "Bókolj egy játékostársadnak úgy, mint egy régi udvarló!", en: "Compliment a player like an old-fashioned suitor!"}}
 - {id: board-0128, spice: 1, intimacy: 1, text: {hu: "Mutasd meg a többieknek, hogyan rejtenél el egy ásítást vendégségben!", en: "Show the others how you'd hide a yawn at someone's house!"}}
-- {id: board-0129, spice: 1, intimacy: 1, text: {hu: "Mindenki nevezzen meg egy ürügyet arra, hogy miért nem táncolna nyilvánosan!", en: "Everyone name an excuse for not dancing in public!"}}
+- {id: board-0129, spice: 1, intimacy: 1, text: {hu: "Mindenki mondja be a legrosszabb kifogását, amellyel valaha lemondott egy programot!", en: "Everyone share the worst excuse you have ever used to cancel a plan!"}}
 - {id: board-0130, spice: 1, intimacy: 1, text: {hu: "Találj ki a társaságnak egy mottót egy kínosan rosszul sikerült kiránduláshoz!", en: "Make up a motto for the group for a hike that went embarrassingly wrong!"}}
 - {id: board-0131, spice: 2, intimacy: 1, text: {hu: "Mondj nemet háromféle kifogással a bal oldali szomszédodnak, aki hétvégi munkát kér tőled!", en: "Turn down the person on your left three different ways as they ask you to work the weekend!"}}
 - {id: board-0132, spice: 2, intimacy: 1, text: {hu: "Mesélj a körnek egy alkalomról, amikor többet költöttél a tervezettnél!", en: "Tell the circle about a time you spent more than you planned!"}}
@@ -151,23 +151,23 @@
 - {id: board-0150, spice: 3, intimacy: 1, text: {hu: "Tarts fél perces sajtótájékoztatót arról, miért láttak hajnalban kijönni valaki lakásából!", en: "Hold a thirty-second press conference on why you were seen leaving someone's apartment at dawn!"}}
 - {id: board-0151, spice: 0, intimacy: 0, text: {hu: "Egyszerre tapsoljatok egyet, vezényszó nélkül!", en: "All clap once at the same time, without anyone counting you in!"}}
 - {id: board-0152, spice: 0, intimacy: 0, text: {hu: "Mindenki utánozza egy kedvenc állata járását!", en: "Everyone imitate the walk of a favorite animal!"}}
-- {id: board-0153, spice: 0, intimacy: 0, text: {hu: "Mutasd meg, hogyan ünnepelnél egy csapatgyőzelmet!", en: "Show how you'd celebrate a team victory!"}}
+- {id: board-0153, spice: 0, intimacy: 0, text: {hu: "Fuss egy tiszteletkört a szobában győztesként!", en: "Run a lap of honor around the room as the winner!"}}
 - {id: board-0154, spice: 0, intimacy: 0, text: {hu: "Táncoljatok ülve tíz másodpercig úgy, hogy mindenki a bal oldali szomszédját utánozza!", en: "Do a ten-second seated dance where everyone copies the person on their left!"}}
 - {id: board-0155, spice: 0, intimacy: 0, text: {hu: "Utánozd egy kávéfőző hangját a többieknek!", en: "Imitate the sound of a coffee machine for the others!"}}
 - {id: board-0156, spice: 0, intimacy: 0, text: {hu: "Mutasd meg, hogyan hívnál táncba egy barátot!", en: "Show how you'd ask a friend to dance!"}}
-- {id: board-0157, spice: 0, intimacy: 0, text: {hu: "Mindenki válasszon egy mozdulatot a közös bemelegítéshez!", en: "Everyone pick one move for a group warm-up!"}}
+- {id: board-0157, spice: 0, intimacy: 0, text: {hu: "Vezess húsz másodperces edzést a körnek a legszigorúbb edző szerepében!", en: "Lead a twenty-second workout for the group as the strictest coach!"}}
 - {id: board-0158, spice: 0, intimacy: 0, text: {hu: "Mutasd be, hogyan jár és beszél valaki a körből, a többiek pedig találják ki, ki az!", en: "Impersonate someone in the circle and let the others guess who it is!"}}
 - {id: board-0159, spice: 0, intimacy: 0, text: {hu: "Mondj gyorsan egy betűt, a bal oldali szomszédod pedig nevezzen meg hozzá egy hírességet!", en: "Say a letter and have the person on your left name a celebrity starting with it!"}}
 - {id: board-0160, spice: 0, intimacy: 0, text: {hu: "Kérdezz a jobb oldali szomszédodtól három gyors dolgot, gondolkodási idő nélkül!", en: "Fire three quick questions at the person on your right, with no time to think!"}}
 - {id: board-0161, spice: 0, intimacy: 0, text: {hu: "Magyarázd el a körnek, mi az a vasaló, a vas és a meleg szó nélkül!", en: "Explain to the circle what an iron is without saying iron, press or hot!"}}
-- {id: board-0162, spice: 0, intimacy: 0, text: {hu: "Mutasd meg, hogyan irányítanál egy vidám zenekart!", en: "Show how you'd conduct a cheerful orchestra!"}}
+- {id: board-0162, spice: 0, intimacy: 0, text: {hu: "Vezényeld el a kört: akire rámutatsz, az ad ki egy hangot!", en: "Conduct the group: whoever you point at must make a sound!"}}
 - {id: board-0163, spice: 0, intimacy: 0, text: {hu: "Mindenki mondja ki egyszerre, mit vacsorázna most; akik egyeznek, pacsizzanak!", en: "Everyone shout what you'd eat right now; whoever matches high-fives!"}}
 - {id: board-0164, spice: 0, intimacy: 0, text: {hu: "Nevezz meg egy állatot, amely a társaság kabalája lehetne!", en: "Name an animal that could be the group's mascot!"}}
 - {id: board-0165, spice: 0, intimacy: 0, text: {hu: "Tippeld meg a veled szemben ülő cipőméretét, és ha tévedsz, bókolj neki!", en: "Guess the shoe size of the person opposite; if you're wrong, compliment them!"}}
 - {id: board-0166, spice: 0, intimacy: 0, text: {hu: "Mondd el a legutóbbi mondatodat még egyszer, három különböző hangulatban!", en: "Repeat your last sentence in three different moods!"}}
 - {id: board-0167, spice: 0, intimacy: 0, text: {hu: "Betűzd visszafelé a jobb oldali szomszédod nevét elsőre, hiba nélkül!", en: "Spell the name of the person on your right backwards on the first try!"}}
 - {id: board-0168, spice: 0, intimacy: 0, text: {hu: "Alkossatok közösen egy négy mozdulatból álló köszönést!", en: "Create a four-move greeting together!"}}
-- {id: board-0169, spice: 0, intimacy: 0, text: {hu: "Mutasd meg, hogyan adnál át egy képzeletbeli díjat!", en: "Show how you'd present an imaginary award!"}}
+- {id: board-0169, spice: 0, intimacy: 0, text: {hu: "Adj át egy képzeletbeli díjat valakinek, és mondd meg, miért kapja!", en: "Present someone with an imaginary award and say what it is for!"}}
 - {id: board-0170, spice: 0, intimacy: 0, text: {hu: "Alkossatok élő szobrot a kör közepén egy perc gondolkodás nélkül!", en: "Build a living statue together in the middle of the circle with no time to plan!"}}
 - {id: board-0171, spice: 0, intimacy: 0, text: {hu: "Dobogjátok el együtt egy ismert dal ritmusát, amíg valaki fel nem ismeri!", en: "Stamp out the rhythm of a famous song together until someone recognizes it!"}}
 - {id: board-0172, spice: 0, intimacy: 0, text: {hu: "Mutass be három tárgyat a szobából úgy, mintha egy aukción árulnád őket!", en: "Present three objects in the room as if you were auctioning them!"}}
@@ -178,22 +178,22 @@
 - {id: board-0177, spice: 1, intimacy: 1, text: {hu: "Mindenki játssza el egyetlen arckifejezéssel, hogy hamisan énekel!", en: "Everyone act out singing off-key, using only your face!"}}
 - {id: board-0178, spice: 1, intimacy: 1, text: {hu: "Magyarázd el a körnek komoly arccal, miért te vagy a legjobb táncos itt!", en: "Explain with a straight face why you're the best dancer here!"}}
 - {id: board-0179, spice: 1, intimacy: 1, text: {hu: "Tapsoljátok meg állva azt, aki ma a legfáradtabbnak tűnik!", en: "Give a standing ovation to whoever looks the most tired today!"}}
-- {id: board-0180, spice: 1, intimacy: 1, text: {hu: "Mutasd meg, hogyan pózolnál egy túl komoly csoportképhez!", en: "Show how you'd pose for a far too serious group photo!"}}
+- {id: board-0180, spice: 1, intimacy: 1, text: {hu: "Álljatok össze egy halálosan komoly családi portréhoz, és fagyjatok meg tíz másodpercre!", en: "Pose for a deadly serious family portrait and freeze for ten seconds!"}}
 - {id: board-0181, spice: 1, intimacy: 1, text: {hu: "Utánozd egy eltúlzott romantikus sóhaj hangját!", en: "Imitate an exaggerated romantic sigh!"}}
 - {id: board-0182, spice: 1, intimacy: 1, text: {hu: "Mutasd be, hogyan vonulna be a társaság legdrámaibb tagja!", en: "Show how the most dramatic person in the group would make an entrance!"}}
-- {id: board-0183, spice: 1, intimacy: 1, text: {hu: "Együtt mutassátok meg, hogyan lepődtök meg egy furcsa ajándékon!", en: "Show together how you'd react to a really weird present!"}}
+- {id: board-0183, spice: 1, intimacy: 1, text: {hu: "Bonts ki egy láthatatlan ajándékot, amit a többiek neveznek meg!", en: "Unwrap an invisible present that the others name for you!"}}
 - {id: board-0184, spice: 1, intimacy: 1, text: {hu: "Mondj győzelmi beszédet, mintha most nyertél volna díjat a kanapén ülésért!", en: "Give a victory speech as if you had just won an award for sitting on the couch!"}}
 - {id: board-0185, spice: 1, intimacy: 1, text: {hu: "Utánozd, hogyan jelentene be egy izgatott bemondó egy közös vacsorát!", en: "Imitate how an excited announcer would introduce a dinner with friends!"}}
 - {id: board-0186, spice: 1, intimacy: 1, text: {hu: "A társaság tagjai egyszerre mutassák meg a legdrámaibb ásításukat!", en: "Everyone show your most dramatic yawn at the same time!"}}
-- {id: board-0187, spice: 1, intimacy: 1, text: {hu: "Együtt utánozzátok egy túl lassú felvonó hangját!", en: "Imitate the sound of a painfully slow elevator together!"}}
+- {id: board-0187, spice: 1, intimacy: 1, text: {hu: "Játsszatok liftet: álljatok össze szorosan, és tíz másodpercig senki se nevessen!", en: "Play elevator: stand close together and nobody laughs for ten seconds!"}}
 - {id: board-0188, spice: 1, intimacy: 1, text: {hu: "Mindenki mutassa meg, hogyan tapsolna egy kínosan hosszú beszéd után!", en: "Everyone show how you'd clap after an excruciatingly long speech!"}}
-- {id: board-0189, spice: 2, intimacy: 1, text: {hu: "Mindenki nevezzen meg egy házimunkát, amin összeveszne egy lakótárssal!", en: "Everyone name a chore you'd fall out with a roommate over!"}}
+- {id: board-0189, spice: 2, intimacy: 1, text: {hu: "Egyszerre mutassatok arra, aki a legrosszabb lakótárs lenne!", en: "On three, point at whoever would be the worst roommate!"}}
 - {id: board-0190, spice: 2, intimacy: 1, text: {hu: "Játsszátok el a melletted ülővel, ahogy ketten osztoztok egy túl drága számlán!", en: "Act out with the person next to you how you'd split a far too expensive bill!"}}
 - {id: board-0191, spice: 2, intimacy: 1, text: {hu: "Számoljátok meg, hányan néztetek már rá egy volt párotok nyilvános profiljára!", en: "Count how many of you have ever looked at an ex's public profile!"}}
 - {id: board-0192, spice: 2, intimacy: 1, text: {hu: "Találj ki címet egy történetnek egy balsikerű felnőtt nyaralásról!", en: "Make up a title for the story of a grown-up holiday gone wrong!"}}
-- {id: board-0193, spice: 2, intimacy: 1, text: {hu: "Mondj egy udvarias mondatot, amivel visszakérnél egy kölcsönt!", en: "Say a polite sentence you'd use to ask for your loan back!"}}
+- {id: board-0193, spice: 2, intimacy: 1, text: {hu: "Kérd vissza a pénzed a jobb oldali szomszédodtól, aki csak kifogásokat mondhat!", en: "Ask your right-hand neighbor for your money back; they may only make excuses!"}}
 - {id: board-0194, spice: 2, intimacy: 1, text: {hu: "Játsszátok el a melletted ülővel egy irodai vitát, amely csak suttogva folyhat!", en: "Act out an office argument with the person next to you, in whispers only!"}}
-- {id: board-0195, spice: 2, intimacy: 1, text: {hu: "Mutasd meg, milyen arcot vágnál, ha kiderülne egy régóta őrzött füllentésed!", en: "Show the face you'd make if a long-kept fib of yours came out!"}}
+- {id: board-0195, spice: 2, intimacy: 1, text: {hu: "Vallj be egy régi füllentést, amiből ma már nem lehet baj!", en: "Confess to an old fib that can no longer get you into trouble!"}}
 - {id: board-0196, spice: 2, intimacy: 1, text: {hu: "Találj ki nevet egy csoportnak, amely mindig az utolsó pillanatban fizet!", en: "Make up a name for a group that always pays at the last minute!"}}
 - {id: board-0197, spice: 3, intimacy: 1, text: {hu: "Számoljátok meg, hányan pirulnátok el, ha a keresési előzményeiteket felolvasnák!", en: "Count how many of you would blush if your search history were read out loud!"}}
 - {id: board-0198, spice: 3, intimacy: 1, text: {hu: "Mondj egy mondatot, amivel reagálnál, ha vendégségben előkerülne a táskádból egy intim játékszer!", en: "Say what you'd say if a sex toy fell out of your bag at someone's house!"}}

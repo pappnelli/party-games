@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -25,10 +27,11 @@ class InsiderNet(private val words: List<Card>) : TableGame<InsiderData>() {
     override val rules = schema(
         rounds(3, 5, 8, default = 3),
         RuleSetting.Choice(TableRules.SECONDS, listOf(180, 300, 480), 300),
+        Grade.setting,
     )
 
     override fun deal(context: SetupContext): Pair<InsiderData, Int> {
-        val deck = words.shuffledFor(context)
+        val deck = words.dealt(context, context.rules.number(TableRules.ROUNDS))
         return InsiderData(deck, context.rules.number(TableRules.SECONDS)) to
             minOf(context.rules.number(TableRules.ROUNDS), deck.size)
     }
@@ -107,7 +110,7 @@ class InsiderNet(private val words: List<Card>) : TableGame<InsiderData>() {
             "read" -> view.copy(title = text("A mester: $master", "The master: $master"), task = Ready)
 
             "talk" -> view.copy(
-                title = text("Kérdezzétek $master-t!", "Question $master!"),
+                title = text("Kérdezzétek a mestert: $master!", "Question $master!"),
                 info = text("Csak igen/nem kérdés.", "Yes or no questions only."),
                 task = Task.Pick(listOf(text("Kitalálták", "They got it"), text("Nem sikerült", "They failed"))),
                 seconds = data.seconds,

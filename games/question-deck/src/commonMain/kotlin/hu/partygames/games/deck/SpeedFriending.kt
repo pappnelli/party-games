@@ -1,7 +1,8 @@
 package hu.partygames.games.deck
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -60,11 +61,12 @@ class SpeedFriending(private val cards: List<Card>) :
         listOf(
             RuleSetting.Choice(SpeedFriendingRules.SECONDS, listOf(120, 180, 300), default = 180),
             RuleSetting.Choice(SpeedFriendingRules.ROUNDS, listOf(3, 5, 8), default = 5),
+            Heat.setting,
         ),
     )
 
     override fun setup(context: SetupContext): FriendingState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val deck = cards.dealt(context, context.rules.number(SpeedFriendingRules.ROUNDS))
         return FriendingState(
             players = context.players,
             deck = deck,

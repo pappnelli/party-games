@@ -64,7 +64,7 @@
 - {id: herd-0063, spice: 0, intimacy: 0, text: {hu: "Mondj egy csokoládémárkát!", en: "Name a chocolate brand!"}}
 - {id: herd-0064, spice: 0, intimacy: 0, text: {hu: "Mondj egy szobát a lakásban!", en: "Name a room in a flat!"}}
 - {id: herd-0065, spice: 0, intimacy: 0, text: {hu: "Mondj egy bulis dalstílust!", en: "Name a style of party music!"}}
-- {id: herd-0066, spice: 0, intimacy: 0, text: {hu: "Mondj egy zöldséget, amelytől sírhatunk szeleteléskor!", en: "Name a vegetable that makes you cry when slicing!"}}
+- {id: herd-0066, spice: 0, intimacy: 0, text: {hu: "Mondj egy dolgot, amitől könnyezni kezdesz!", en: "Name something that makes your eyes water!"}}
 - {id: herd-0067, spice: 0, intimacy: 0, text: {hu: "Mondj egy társasjátékot!", en: "Name a board game!"}}
 - {id: herd-0068, spice: 0, intimacy: 0, text: {hu: "Mondj egy háztartási gépet!", en: "Name a household appliance!"}}
 - {id: herd-0069, spice: 0, intimacy: 0, text: {hu: "Mondj egy természeti csodát!", en: "Name a natural wonder!"}}
@@ -99,103 +99,103 @@
 - {id: herd-0098, spice: 0, intimacy: 0, text: {hu: "Mondj egy dolgot, ami nélkül nem indulsz el otthonról!", en: "Name something you never leave home without!"}}
 - {id: herd-0099, spice: 0, intimacy: 0, text: {hu: "Mondj egy sajtot!", en: "Name a cheese!"}}
 - {id: herd-0100, spice: 0, intimacy: 0, text: {hu: "Mondj egy dolgot, amit lefekvés előtt csinálsz!", en: "Name something you do before bed!"}}
-- {id: herd-0101, spice: 1, intimacy: 1, text: {hu: "Mondj egy ételt, amely könnyen a fogad közé szorul!", en: "Name a food that easily gets stuck in your teeth!"}}
-- {id: herd-0102, spice: 1, intimacy: 1, text: {hu: "Mondj egy ruhadarabot, amelybe beleakadhat a cipzár!", en: "Name a piece of clothing where the zip can get caught!"}}
-- {id: herd-0103, spice: 1, intimacy: 1, text: {hu: "Mondj egy testrészt, amely elpirulhat bókoláskor!", en: "Name a body part that can blush at a compliment!"}}
+- {id: herd-0101, spice: 1, intimacy: 1, text: {hu: "Mondj egy ételt, ami beszorul a fogad közé!", en: "Name a food that gets stuck in your teeth!"}}
+- {id: herd-0102, spice: 1, intimacy: 1, text: {hu: "Mondj egy okot, ami miatt elkésel!", en: "Name a reason you run late!"}}
+- {id: herd-0103, spice: 1, intimacy: 1, text: {hu: "Mondj egy dolgot, amitől elpirulsz!", en: "Name something that makes you blush!"}}
 - {id: herd-0104, spice: 1, intimacy: 1, text: {hu: "Mondj egy műfajt, amire mindenki táncol!", en: "Name a genre everyone dances to!"}}
 - {id: herd-0105, spice: 1, intimacy: 1, text: {hu: "Mondj egy ételt, amit tűzön sütnek!", en: "Name a food you cook over a fire!"}}
 - {id: herd-0106, spice: 1, intimacy: 1, text: {hu: "Mondj egy ételt, amit vendégségbe viszel!", en: "Name a food you bring to a visit!"}}
-- {id: herd-0107, spice: 1, intimacy: 1, text: {hu: "Mondj egy italt, amelyet ünnepi koccintáskor kínálnak!", en: "Name a drink offered at a festive toast!"}}
+- {id: herd-0107, spice: 1, intimacy: 1, text: {hu: "Mondj egy italt, amit egy kocsmában kérsz!", en: "Name a drink you order in a pub!"}}
 - {id: herd-0108, spice: 1, intimacy: 1, text: {hu: "Mondj egy állatot, amitől sokan félnek!", en: "Name an animal many people fear!"}}
 - {id: herd-0109, spice: 1, intimacy: 1, text: {hu: "Mondj egy sportot, amiben könnyű elesni!", en: "Name a sport where it is easy to fall!"}}
-- {id: herd-0110, spice: 1, intimacy: 1, text: {hu: "Mondj egy ajándékot, amelyet gyakran adnak virág mellé!", en: "Name a gift often given along with flowers!"}}
-- {id: herd-0111, spice: 1, intimacy: 1, text: {hu: "Mondj egy ételt, amelyet kézzel esznek buliban!", en: "Name a food eaten by hand at a party!"}}
-- {id: herd-0112, spice: 1, intimacy: 1, text: {hu: "Mondj egy ruhadarabot, amelyet fordítva vehetsz fel!", en: "Name a piece of clothing you can put on backwards!"}}
+- {id: herd-0110, spice: 1, intimacy: 1, text: {hu: "Mondj egy ajándékot, amit az utolsó pillanatban veszel!", en: "Name a gift you buy at the last minute!"}}
+- {id: herd-0111, spice: 1, intimacy: 1, text: {hu: "Mondj egy bulikaját, amit kézzel eszel!", en: "Name a party food you eat with your hands!"}}
+- {id: herd-0112, spice: 1, intimacy: 1, text: {hu: "Mondj egy ruhadarabot, amit véletlenül fordítva veszel fel!", en: "Name something you put on back to front by accident!"}}
 - {id: herd-0113, spice: 1, intimacy: 1, text: {hu: "Mondj egy dolgot, amit unalmadban csinálsz!", en: "Name something you do when bored!"}}
-- {id: herd-0114, spice: 1, intimacy: 1, text: {hu: "Mondj egy helyet, ahol sorban állva összefuthatsz ismerőssel!", en: "Name a place where you might run into an acquaintance in a queue!"}}
-- {id: herd-0115, spice: 1, intimacy: 1, text: {hu: "Mondj egy foglalkozást, akivel szívesen cserélnél egy napra!", en: "Name a job you would swap into for a day!"}}
-- {id: herd-0116, spice: 1, intimacy: 1, text: {hu: "Mondj egy tárgyat, amely hangosan csöröghet előadás közben!", en: "Name an object that can clatter loudly during a lecture!"}}
-- {id: herd-0117, spice: 1, intimacy: 1, text: {hu: "Mondj egy italt, amelyet kiönthetsz a terítőre!", en: "Name a drink you can spill on the tablecloth!"}}
+- {id: herd-0114, spice: 1, intimacy: 1, text: {hu: "Mondj egy helyet, ahol mindig ismerősbe botlasz!", en: "Name a place where you always bump into someone you know!"}}
+- {id: herd-0115, spice: 1, intimacy: 1, text: {hu: "Mondj egy munkát, amit egy napra kipróbálnál!", en: "Name a job you would try for a day!"}}
+- {id: herd-0116, spice: 1, intimacy: 1, text: {hu: "Mondj egy hangot, ami kínos egy csendes teremben!", en: "Name a sound that is awkward in a silent room!"}}
+- {id: herd-0117, spice: 1, intimacy: 1, text: {hu: "Mondj egy foltot, ami sosem jön ki!", en: "Name a stain that never comes out!"}}
 - {id: herd-0118, spice: 1, intimacy: 1, text: {hu: "Mondj egy rovart, amitől sokan visítanak!", en: "Name an insect many people scream at!"}}
 - {id: herd-0119, spice: 1, intimacy: 1, text: {hu: "Mondj egy sportot, amit sokan néznek a tévében!", en: "Name a sport many people watch on TV!"}}
 - {id: herd-0120, spice: 1, intimacy: 1, text: {hu: "Mondj egy üdítőt, amit gyerekek isznak!", en: "Name a soft drink children have!"}}
-- {id: herd-0121, spice: 1, intimacy: 1, text: {hu: "Mondj egy ételt, amelyet nehéz elegánsan enni!", en: "Name a food that is hard to eat elegantly!"}}
-- {id: herd-0122, spice: 1, intimacy: 1, text: {hu: "Mondj egy ruhadarabot, amelynek elszakadhat a varrása!", en: "Name a piece of clothing whose seam can rip!"}}
-- {id: herd-0123, spice: 1, intimacy: 1, text: {hu: "Mondj egy testrészt, amelyet tánc közben megtaposhatnak!", en: "Name a body part that can be stepped on while dancing!"}}
-- {id: herd-0124, spice: 1, intimacy: 1, text: {hu: "Mondj egy helyet, ahová ciki pizsamában menni!", en: "Name a place where it is embarrassing to go in pyjamas!"}}
-- {id: herd-0125, spice: 1, intimacy: 1, text: {hu: "Mondj egy foglalkozást, amelyben sok ember előtt beszélnek!", en: "Name a job where you speak in front of many people!"}}
+- {id: herd-0121, spice: 1, intimacy: 1, text: {hu: "Mondj egy ételt, amit nem lehet elegánsan enni!", en: "Name a food you cannot eat elegantly!"}}
+- {id: herd-0122, spice: 1, intimacy: 1, text: {hu: "Mondj egy ruhadarabot, ami a legrosszabbkor szakad el!", en: "Name a piece of clothing that rips at the worst moment!"}}
+- {id: herd-0123, spice: 1, intimacy: 1, text: {hu: "Mondj egy okot, amiért nem mész táncolni!", en: "Name a reason for not going on the dance floor!"}}
+- {id: herd-0124, spice: 1, intimacy: 1, text: {hu: "Mondj egy helyet, ahová ciki lenne pizsamában menni!", en: "Name a place where turning up in pyjamas would be embarrassing!"}}
+- {id: herd-0125, spice: 1, intimacy: 1, text: {hu: "Mondj egy munkát, amit egy napig sem bírnál!", en: "Name a job you could not stand for a day!"}}
 - {id: herd-0126, spice: 1, intimacy: 1, text: {hu: "Mondj egy dolgot, amit a bulira viszel!", en: "Name something you bring to a party!"}}
-- {id: herd-0127, spice: 1, intimacy: 1, text: {hu: "Mondj egy italt, amelyhez szívószálat adhatnak!", en: "Name a drink served with a straw!"}}
-- {id: herd-0128, spice: 1, intimacy: 1, text: {hu: "Mondj egy állatot, amely híres a lassúságáról!", en: "Name an animal famous for being slow!"}}
+- {id: herd-0127, spice: 1, intimacy: 1, text: {hu: "Mondj egy italt, amit szívószállal iszol!", en: "Name a drink you have with a straw!"}}
+- {id: herd-0128, spice: 1, intimacy: 1, text: {hu: "Mondj egy lassú állatot!", en: "Name a slow animal!"}}
 - {id: herd-0129, spice: 1, intimacy: 1, text: {hu: "Mondj egy strandra való játékot!", en: "Name a beach game!"}}
-- {id: herd-0130, spice: 1, intimacy: 1, text: {hu: "Mondj egy ajándékot, amelyet házavatóra visznek!", en: "Name a gift people bring to a housewarming!"}}
-- {id: herd-0131, spice: 1, intimacy: 1, text: {hu: "Mondj egy frizurát, amelyet szél könnyen összeborzol!", en: "Name a hairstyle the wind easily ruffles!"}}
-- {id: herd-0132, spice: 1, intimacy: 1, text: {hu: "Mondj egy édességet, amely az arcodra kenődhet!", en: "Name a sweet that can smear on your face!"}}
+- {id: herd-0130, spice: 1, intimacy: 1, text: {hu: "Mondj egy ajándékot, amit házavatóra viszel!", en: "Name a gift you take to a housewarming!"}}
+- {id: herd-0131, spice: 1, intimacy: 1, text: {hu: "Mondj egy frizurát, amit mindenki megbán!", en: "Name a hairstyle everyone regrets!"}}
+- {id: herd-0132, spice: 1, intimacy: 1, text: {hu: "Mondj egy édességet, amivel mindig összekened magad!", en: "Name a sweet treat you always get all over yourself!"}}
 - {id: herd-0133, spice: 1, intimacy: 1, text: {hu: "Mondj egy zenei műfajt!", en: "Name a music genre!"}}
-- {id: herd-0134, spice: 1, intimacy: 1, text: {hu: "Mondj egy társasjátékot, amelyben mutogatni kell!", en: "Name a board game where you have to act things out!"}}
-- {id: herd-0135, spice: 1, intimacy: 1, text: {hu: "Mondj egy ünnepet, amelyen jelmezbe öltöznek!", en: "Name a holiday when people wear costumes!"}}
-- {id: herd-0136, spice: 1, intimacy: 1, text: {hu: "Mondj egy közlekedési eszközt, amelyen kapaszkodni kell!", en: "Name a means of transport where you have to hold on!"}}
-- {id: herd-0137, spice: 1, intimacy: 1, text: {hu: "Mondj egy növényt, amelyet csokorban adnak!", en: "Name a plant given in a bouquet!"}}
+- {id: herd-0134, spice: 1, intimacy: 1, text: {hu: "Mondj egy játékot, amiben mindenki csal!", en: "Name a game everyone cheats at!"}}
+- {id: herd-0135, spice: 1, intimacy: 1, text: {hu: "Mondj egy jelmezt, amit minden bulin látsz!", en: "Name a costume you see at every fancy dress party!"}}
+- {id: herd-0136, spice: 1, intimacy: 1, text: {hu: "Mondj egy helyet, ahol mindenki tolakszik!", en: "Name a place where everybody pushes in!"}}
+- {id: herd-0137, spice: 1, intimacy: 1, text: {hu: "Mondj egy növényt, amit könnyű kinyírni!", en: "Name a plant that is easy to kill!"}}
 - {id: herd-0138, spice: 1, intimacy: 1, text: {hu: "Mondj egy italt, amit bulin kevernek!", en: "Name a drink mixed at a party!"}}
 - {id: herd-0139, spice: 1, intimacy: 1, text: {hu: "Mondj egy dolgot, amit udvariasságból mondasz!", en: "Name something you say out of politeness!"}}
-- {id: herd-0140, spice: 1, intimacy: 1, text: {hu: "Mondj egy eszközt, amellyel tortát szeletelnek!", en: "Name a tool for slicing a cake!"}}
-- {id: herd-0141, spice: 1, intimacy: 1, text: {hu: "Mondj egy frizurát, amelyet hajgumival készítenek!", en: "Name a hairstyle made with a hair tie!"}}
+- {id: herd-0140, spice: 1, intimacy: 1, text: {hu: "Mondj egy tortaízt!", en: "Name a cake flavour!"}}
+- {id: herd-0141, spice: 1, intimacy: 1, text: {hu: "Mondj egy hosszú hajból készült frizurát!", en: "Name a hairstyle for long hair!"}}
 - {id: herd-0142, spice: 1, intimacy: 1, text: {hu: "Mondj egy dolgot, amit indulás előtt még megigazítasz!", en: "Name something you fix before heading out!"}}
-- {id: herd-0143, spice: 1, intimacy: 1, text: {hu: "Mondj egy hangszert, amelyen hamis hangot fújhatsz!", en: "Name an instrument you can play a wrong note on by blowing!"}}
+- {id: herd-0143, spice: 1, intimacy: 1, text: {hu: "Mondj egy hangszert, amit a szomszédod inkább ne tanuljon!", en: "Name an instrument you hope your neighbour never learns!"}}
 - {id: herd-0144, spice: 1, intimacy: 1, text: {hu: "Mondj egy játékot, amit autóban játszanak!", en: "Name a game played in the car!"}}
 - {id: herd-0145, spice: 1, intimacy: 1, text: {hu: "Mondj egy ünnepet, amire tortát visznek!", en: "Name an occasion you bring a cake to!"}}
-- {id: herd-0146, spice: 1, intimacy: 1, text: {hu: "Mondj egy közlekedési eszközt, amelyen jegyet kérnek!", en: "Name a means of transport where you are asked for a ticket!"}}
-- {id: herd-0147, spice: 1, intimacy: 1, text: {hu: "Mondj egy növényt, amelyet cserépben ajándékoznak!", en: "Name a plant given as a gift in a pot!"}}
-- {id: herd-0148, spice: 1, intimacy: 1, text: {hu: "Mondj egy alkalmat, amikor pohárköszöntőt mondanak!", en: "Name an occasion with a toast!"}}
+- {id: herd-0146, spice: 1, intimacy: 1, text: {hu: "Mondj egy kifogást, amit a jegyellenőrnek mondanál!", en: "Name an excuse you would give a ticket inspector!"}}
+- {id: herd-0147, spice: 1, intimacy: 1, text: {hu: "Mondj egy dolgot, amit a nagyi mindig rád tukmál!", en: "Name something your grandma always forces on you!"}}
+- {id: herd-0148, spice: 1, intimacy: 1, text: {hu: "Mondj egy alkalmat, amikor mindenki sír!", en: "Name an occasion when everybody cries!"}}
 - {id: herd-0149, spice: 1, intimacy: 1, text: {hu: "Mondj egy kézi szerszámot!", en: "Name a hand tool!"}}
-- {id: herd-0150, spice: 1, intimacy: 1, text: {hu: "Mondj egy eszközt, amellyel ajándékot csomagolnak!", en: "Name a tool for wrapping gifts!"}}
-- {id: herd-0151, spice: 2, intimacy: 1, text: {hu: "Mondj egy italt, amely másnaposságot okozhat!", en: "Name a drink that can cause a hangover!"}}
-- {id: herd-0152, spice: 2, intimacy: 1, text: {hu: "Mondj egy költséget, amelyet havonta fizetnek!", en: "Name a cost paid monthly!"}}
-- {id: herd-0153, spice: 2, intimacy: 1, text: {hu: "Mondj egy beosztást a munkahelyen!", en: "Name a position at work!"}}
+- {id: herd-0150, spice: 1, intimacy: 1, text: {hu: "Mondj egy tárgyat, amit szörnyű becsomagolni!", en: "Name an object that is awful to gift-wrap!"}}
+- {id: herd-0151, spice: 2, intimacy: 1, text: {hu: "Mondj egy italt, amitől másnap fáj a fejed!", en: "Name a drink that gives you a headache the next day!"}}
+- {id: herd-0152, spice: 2, intimacy: 1, text: {hu: "Mondj egy számlát, amit utálsz befizetni!", en: "Name a bill you hate paying!"}}
+- {id: herd-0153, spice: 2, intimacy: 1, text: {hu: "Mondj egy szót, amit minden főnök imád!", en: "Name a word every boss loves!"}}
 - {id: herd-0154, spice: 2, intimacy: 1, text: {hu: "Mondj egy kínos családi kérdést!", en: "Name an awkward family question!"}}
 - {id: herd-0155, spice: 2, intimacy: 1, text: {hu: "Mondj egy helyet, ahová randizni mennek!", en: "Name a place people go on a date!"}}
-- {id: herd-0156, spice: 2, intimacy: 1, text: {hu: "Mondj egy közösségi oldalt, ahol régi ismerősre kereshetsz!", en: "Name a social site where you can look up an old acquaintance!"}}
-- {id: herd-0157, spice: 2, intimacy: 1, text: {hu: "Mondj egy családtagot, akinek nehéz bevallani egy hazugságot!", en: "Name a family member it is hard to confess a lie to!"}}
-- {id: herd-0158, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, amit külföldön kellemetlen elveszíteni!", en: "Name something awful to lose abroad!"}}
-- {id: herd-0159, spice: 2, intimacy: 1, text: {hu: "Mondj egy egészségügyi szakembert, akit sokan halogatva keresnek fel!", en: "Name a health professional many people put off visiting!"}}
-- {id: herd-0160, spice: 2, intimacy: 1, text: {hu: "Mondj egy tantárgyat, amelyből korrepetálásra járhatsz!", en: "Name a school subject you might need tutoring in!"}}
-- {id: herd-0161, spice: 2, intimacy: 1, text: {hu: "Mondj egy pénzzel kapcsolatos tartozást!", en: "Name a debt involving money!"}}
-- {id: herd-0162, spice: 2, intimacy: 1, text: {hu: "Mondj egy munkahelyi eseményt, amelyről betegen maradhatsz távol!", en: "Name a work event you might skip by calling in sick!"}}
+- {id: herd-0156, spice: 2, intimacy: 1, text: {hu: "Mondj egy okot, amiért letiltanál valakit!", en: "Name a reason you would block someone!"}}
+- {id: herd-0157, spice: 2, intimacy: 1, text: {hu: "Mondj egy rokont, akinek a legnehezebb hazudni!", en: "Name the relative who is hardest to lie to!"}}
+- {id: herd-0158, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, amit külföldön elveszíteni rémálom!", en: "Name something that is a nightmare to lose abroad!"}}
+- {id: herd-0159, spice: 2, intimacy: 1, text: {hu: "Mondj egy orvost, akihez senki sem megy szívesen!", en: "Name a doctor nobody likes going to!"}}
+- {id: herd-0160, spice: 2, intimacy: 1, text: {hu: "Mondj egy tantárgyat, amiből mindenki puskázott!", en: "Name a school subject everyone cheated in!"}}
+- {id: herd-0161, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, amire túl sokat költesz!", en: "Name something you spend too much on!"}}
+- {id: herd-0162, spice: 2, intimacy: 1, text: {hu: "Mondj egy céges programot, amit inkább kihagynál!", en: "Name a work event you would rather skip!"}}
 - {id: herd-0163, spice: 2, intimacy: 1, text: {hu: "Mondj egy házimunkát, amin lakótársak összeveszhetnek!", en: "Name a chore flatmates argue about!"}}
-- {id: herd-0164, spice: 2, intimacy: 1, text: {hu: "Mondj egy ajándékot, amelyet szakítás után visszakérhetnek!", en: "Name a gift that may be asked back after a breakup!"}}
+- {id: herd-0164, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, amit szakítás után visszakérsz!", en: "Name something you ask for back after a breakup!"}}
 - {id: herd-0165, spice: 2, intimacy: 1, text: {hu: "Mondj egy ételt, amit betegen kívánsz!", en: "Name a food you crave when sick!"}}
 - {id: herd-0166, spice: 2, intimacy: 1, text: {hu: "Mondj egy társasjátékot, amin összevesznek!", en: "Name a board game people fight over!"}}
-- {id: herd-0167, spice: 2, intimacy: 1, text: {hu: "Mondj egy törékeny tárgyat!", en: "Name a fragile object!"}}
-- {id: herd-0168, spice: 2, intimacy: 1, text: {hu: "Mondj egy közlekedési eszközt, amelyet lekéshetsz nyaraláskor!", en: "Name a means of transport you might miss on holiday!"}}
+- {id: herd-0167, spice: 2, intimacy: 1, text: {hu: "Mondj egy tárgyat, ami mindig eltörik!", en: "Name an object that always gets broken!"}}
+- {id: herd-0168, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, ami tönkretesz egy nyaralást!", en: "Name something that ruins a holiday!"}}
 - {id: herd-0169, spice: 2, intimacy: 1, text: {hu: "Mondj egy kérdést, amit állásinterjún feltesznek!", en: "Name a question asked at a job interview!"}}
-- {id: herd-0170, spice: 2, intimacy: 1, text: {hu: "Mondj egy kiadást, amely váratlanul megterhelheti a családot!", en: "Name an expense that can suddenly strain a family!"}}
-- {id: herd-0171, spice: 2, intimacy: 1, text: {hu: "Mondj egy munkahelyi indokot, amiért valaki felmondhat!", en: "Name a work reason someone might quit for!"}}
-- {id: herd-0172, spice: 2, intimacy: 1, text: {hu: "Mondj egy helyiséget, amelyet lakótársak közösen használnak!", en: "Name a room flatmates share!"}}
-- {id: herd-0173, spice: 2, intimacy: 1, text: {hu: "Mondj egy ételt, amelyet vendégségben udvariasságból megkóstolhatsz!", en: "Name a food you taste out of politeness when visiting!"}}
-- {id: herd-0174, spice: 2, intimacy: 1, text: {hu: "Mondj egy felületet, ahol álláshirdetést kereshetsz!", en: "Name a place to look for job ads!"}}
+- {id: herd-0170, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, ami mindig a legrosszabbkor romlik el!", en: "Name something that always breaks down at the worst time!"}}
+- {id: herd-0171, spice: 2, intimacy: 1, text: {hu: "Mondj egy okot, amiért azonnal felmondanál!", en: "Name a reason you would quit on the spot!"}}
+- {id: herd-0172, spice: 2, intimacy: 1, text: {hu: "Mondj egy szokást, amitől egy lakótárs kiakad!", en: "Name a habit that drives a flatmate mad!"}}
+- {id: herd-0173, spice: 2, intimacy: 1, text: {hu: "Mondj egy ételt, amit csak udvariasságból eszel meg!", en: "Name a food you eat only to be polite!"}}
+- {id: herd-0174, spice: 2, intimacy: 1, text: {hu: "Mondj egy hazugságot, ami sok önéletrajzban ott van!", en: "Name a lie found on many CVs!"}}
 - {id: herd-0175, spice: 2, intimacy: 1, text: {hu: "Mondj egy családi ünnepet, amin összevesznek!", en: "Name a family celebration where people argue!"}}
-- {id: herd-0176, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, amit otthon hagyhatsz utazáskor!", en: "Name something you might leave at home when travelling!"}}
-- {id: herd-0177, spice: 2, intimacy: 1, text: {hu: "Mondj egy szakembert, akit álmatlansággal felkereshetsz!", en: "Name a professional you visit for insomnia!"}}
-- {id: herd-0178, spice: 2, intimacy: 1, text: {hu: "Mondj egy vizsgát, amelyre sokan későn kezdenek készülni!", en: "Name an exam many people start preparing for late!"}}
-- {id: herd-0179, spice: 2, intimacy: 1, text: {hu: "Mondj egy vásárlást, amelyhez részletfizetést választhatsz!", en: "Name a purchase you might pay for in instalments!"}}
-- {id: herd-0180, spice: 2, intimacy: 1, text: {hu: "Mondj egy szót, amellyel főnöködet megszólítod!", en: "Name a word you address your boss with!"}}
+- {id: herd-0176, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, amit mindig halogatsz!", en: "Name something you always put off!"}}
+- {id: herd-0177, spice: 2, intimacy: 1, text: {hu: "Mondj egy gondolatot, ami éjjel nem hagy aludni!", en: "Name a thought that keeps you awake at night!"}}
+- {id: herd-0178, spice: 2, intimacy: 1, text: {hu: "Mondj egy vizsgát, amitől mindenki retteg!", en: "Name an exam everyone dreads!"}}
+- {id: herd-0179, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, amit részletre vennél!", en: "Name something you would buy in instalments!"}}
+- {id: herd-0180, spice: 2, intimacy: 1, text: {hu: "Mondj egy becenevet a főnöködre, ha nem hallja!", en: "Name a nickname for your boss when they cannot hear you!"}}
 - {id: herd-0181, spice: 2, intimacy: 1, text: {hu: "Mondj egy kifogást, amivel lemondasz egy találkozót!", en: "Name an excuse for cancelling a meetup!"}}
-- {id: herd-0182, spice: 2, intimacy: 1, text: {hu: "Mondj egy embert, akinek éjjel szakítás után írhatsz!", en: "Name a person you might text at night after a breakup!"}}
+- {id: herd-0182, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, amit mindenki csinál szakítás után!", en: "Name something everyone does after a breakup!"}}
 - {id: herd-0183, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, amit éjjel nézel a telefonodon!", en: "Name something you watch on your phone at night!"}}
-- {id: herd-0184, spice: 2, intimacy: 1, text: {hu: "Mondj egy tárgyat, amelyet pénzzavarban zálogba adhatsz!", en: "Name an item you might pawn when short of money!"}}
-- {id: herd-0185, spice: 3, intimacy: 1, text: {hu: "Mondj egy intim tárgyat, amelyet valaki rejtegethet a táskájában!", en: "Name an intimate item someone might hide in a bag!"}}
-- {id: herd-0186, spice: 3, intimacy: 1, text: {hu: "Mondj egy családtagot, aki véletlenül intim üzenetet kaphat!", en: "Name a family member who might receive an intimate message by mistake!"}}
-- {id: herd-0187, spice: 3, intimacy: 1, text: {hu: "Mondj egy helyet, ahol félbeszakíthatnak csókolózás közben!", en: "Name a place where you might get interrupted while kissing!"}}
-- {id: herd-0188, spice: 3, intimacy: 1, text: {hu: "Mondj egy eszközt, amely bekapcsolva maradhat bizalmas beszélgetéskor!", en: "Name a device that can stay on during a confidential chat!"}}
-- {id: herd-0189, spice: 3, intimacy: 1, text: {hu: "Mondj egy eseményt, ahol kínos vallomás hangozhat el!", en: "Name an event where an awkward confession might be made!"}}
-- {id: herd-0190, spice: 3, intimacy: 1, text: {hu: "Mondj egy embert, aki rád nyithat szállodai együttlét közben!", en: "Name a person who might walk in on you in a hotel room!"}}
-- {id: herd-0191, spice: 3, intimacy: 1, text: {hu: "Mondj egy testrészt, amelyre csókot adhatnak randin!", en: "Name a body part that might be kissed on a date!"}}
-- {id: herd-0192, spice: 3, intimacy: 1, text: {hu: "Mondj egy helyet, ahol más meghallhat egy pikáns vallomást!", en: "Name a place where someone might overhear a racy confession!"}}
-- {id: herd-0193, spice: 3, intimacy: 1, text: {hu: "Mondj egy kollégát, aki meghallhatja a pletykát!", en: "Name a colleague who might overhear gossip!"}}
-- {id: herd-0194, spice: 3, intimacy: 1, text: {hu: "Mondj egy felületet, ahol keresési előzmények jelenhetnek meg!", en: "Name a place where search history might show up!"}}
-- {id: herd-0195, spice: 3, intimacy: 1, text: {hu: "Mondj egy rokont, aki kínos titkot fecseghet ki!", en: "Name a relative who might blab an awkward secret!"}}
-- {id: herd-0196, spice: 3, intimacy: 1, text: {hu: "Mondj egy helyiséget, ahol lakótársad rád nyithat csókolózáskor!", en: "Name a room where your flatmate might walk in on you kissing!"}}
-- {id: herd-0197, spice: 3, intimacy: 1, text: {hu: "Mondj egy embert, akit kellemetlen véletlenül rossz néven szólítani együttlétkor!", en: "Name a person it is awkward to call by the wrong name in bed!"}}
-- {id: herd-0198, spice: 3, intimacy: 1, text: {hu: "Mondj egy rendezvényt, ahol illetlen beszéd hangozhat el!", en: "Name an event where improper talk might be heard!"}}
+- {id: herd-0184, spice: 2, intimacy: 1, text: {hu: "Mondj egy dolgot, amit eladnál, ha elfogyna a pénzed!", en: "Name something you would sell if you ran out of money!"}}
+- {id: herd-0185, spice: 3, intimacy: 1, text: {hu: "Mondj egy dolgot, amit az éjjeliszekrény fiókjába rejtesz!", en: "Name something you hide in the bedside drawer!"}}
+- {id: herd-0186, spice: 3, intimacy: 1, text: {hu: "Mondj valakit, akinek a legcikibb véletlenül pikáns üzenetet küldeni!", en: "Name the worst person to send a racy message to by mistake!"}}
+- {id: herd-0187, spice: 3, intimacy: 1, text: {hu: "Mondj egy szokatlan helyet egy csókra!", en: "Name an unusual place for a kiss!"}}
+- {id: herd-0188, spice: 3, intimacy: 1, text: {hu: "Mondj egy dolgot, ami az ágyban azonnal elrontja a hangulatot!", en: "Name something that instantly kills the mood in bed!"}}
+- {id: herd-0189, spice: 3, intimacy: 1, text: {hu: "Mondj egy helyet, ahol a legrosszabb összefutni az exeddel!", en: "Name the worst place to run into your ex!"}}
+- {id: herd-0190, spice: 3, intimacy: 1, text: {hu: "Mondj valakit, aki mindig a legrosszabbkor nyit rád!", en: "Name someone who always walks in at the worst moment!"}}
+- {id: herd-0191, spice: 3, intimacy: 1, text: {hu: "Mondj egy testrészt, ahová jólesik egy csók!", en: "Name a part of the body where a kiss feels good!"}}
+- {id: herd-0192, spice: 3, intimacy: 1, text: {hu: "Mondj egy dolgot, amitől valaki azonnal vonzóbb lesz!", en: "Name something that instantly makes a person more attractive!"}}
+- {id: herd-0193, spice: 3, intimacy: 1, text: {hu: "Mondj egy szexi foglalkozást!", en: "Name a sexy job!"}}
+- {id: herd-0194, spice: 3, intimacy: 1, text: {hu: "Mondj egy dolgot, amit kitörölnél a keresési előzményeidből!", en: "Name something you would delete from your search history!"}}
+- {id: herd-0195, spice: 3, intimacy: 1, text: {hu: "Mondj egy rokont, aki minden titkot kifecseg!", en: "Name the relative who blabs every secret!"}}
+- {id: herd-0196, spice: 3, intimacy: 1, text: {hu: "Mondj egy helyiséget egy forró éjszakára, ami nem a hálószoba!", en: "Name a room for a steamy night that is not the bedroom!"}}
+- {id: herd-0197, spice: 3, intimacy: 1, text: {hu: "Mondj egy mondatot, amit nem akarsz hallani az ágyban!", en: "Name a sentence you do not want to hear in bed!"}}
+- {id: herd-0198, spice: 3, intimacy: 1, text: {hu: "Mondj egy dolgot, ami egy egyéjszakás kaland után kínos!", en: "Name something awkward after a one-night stand!"}}
 - {id: herd-0199, spice: 3, intimacy: 1, text: {hu: "Mondj egy embert, akivel nem akarsz összefutni egy randin!", en: "Name a person you do not want to bump into on a date!"}}
 - {id: herd-0200, spice: 3, intimacy: 1, text: {hu: "Mondj egy helyet, ahol vékony a fal!", en: "Name a place with thin walls!"}}

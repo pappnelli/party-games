@@ -1,6 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -24,10 +27,11 @@ class ProvocateurNet(private val cards: List<Card>) : TableGame<ProvokeData>() {
     override val rules = schema(
         rounds(3, 5, 8, default = 5),
         RuleSetting.Choice(TableRules.SECONDS, listOf(60, 90, 180), 90),
+        Heat.setting,
     )
 
     override fun deal(context: SetupContext): Pair<ProvokeData, Int> {
-        val deck = cards.shuffledFor(context)
+        val deck = cards.dealt(context, context.rules.number(TableRules.ROUNDS))
         return ProvokeData(deck, context.rules.number(TableRules.SECONDS)) to
             minOf(context.rules.number(TableRules.ROUNDS), deck.size)
     }
@@ -140,10 +144,14 @@ class LifeboatNet(private val cards: List<Card>) : TableGame<BoatData>() {
     override val rules = schema(
         rounds(1, 3, 5, default = 3),
         RuleSetting.Choice(TableRules.SECONDS, listOf(20, 30, 60), 30),
+        Grade.steady,
     )
 
     override fun deal(context: SetupContext): Pair<BoatData, Int> {
-        val (scenarios, roles) = cards.shuffledFor(context).partition { "scenario" in it.tags }
+        val (scenarios, roles) = cards.dealt(context, context.rules.number(TableRules.ROUNDS)).partition {
+            "scenario" in
+                it.tags
+        }
         val enough = scenarios.isNotEmpty() && roles.size >= context.players.size
         return BoatData(scenarios, roles, context.rules.number(TableRules.SECONDS)) to
             if (enough) context.rules.number(TableRules.ROUNDS) else 0

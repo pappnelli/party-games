@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -32,17 +34,19 @@ class QuickSketchNet(private val cards: List<Card>, private val air: Boolean = f
         schema(
             rounds(1, 2, 3, default = 1),
             RuleSetting.Choice(TableRules.SECONDS, listOf(30, 60, 90), default = 60),
+            Grade.setting,
         )
     } else {
         schema(
             rounds(1, 2, 3, default = 1),
             RuleSetting.Choice(TableRules.SECONDS, listOf(10, 20, 30), default = 20),
             RuleSetting.Choice(LINES, listOf(3, 5, 10), default = 5),
+            Grade.setting,
         )
     }
 
     override fun deal(context: SetupContext): Pair<ScribbleData, Int> {
-        val deck = cards.shuffledFor(context)
+        val deck = cards.dealt(context, context.rules.number(TableRules.ROUNDS) * context.players.size)
         val lines = if (air) AIR_LINES else context.rules.number(LINES)
         val data = ScribbleData(deck, context.rules.number(TableRules.SECONDS), lines)
         return data to if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS) * context.players.size

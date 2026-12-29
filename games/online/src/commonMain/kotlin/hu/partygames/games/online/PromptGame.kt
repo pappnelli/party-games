@@ -1,8 +1,10 @@
 package hu.partygames.games.online
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -141,10 +143,16 @@ class PromptGame(private val id: String, private val mode: PromptMode, private v
     GameDefinition<PromptState, PromptAction, PromptView> {
     override val meta = GameMeta(id = id, minPlayers = 3, maxPlayers = 20)
 
-    override val rules = RuleSchema(listOf(RuleSetting.Choice(PromptRules.ROUNDS, listOf(3, 5, 8), default = 5)))
+    override val rules = RuleSchema(
+        listOf(
+            RuleSetting.Choice(PromptRules.ROUNDS, listOf(3, 5, 8), default = 5),
+            // Facts are easy or hard to fake; the other prompts are mild or daring.
+            if (mode == PromptMode.BLUFF) Grade.setting else Heat.setting,
+        ),
+    )
 
     override fun setup(context: SetupContext): PromptState {
-        val general = cards.fitting(context.profile).shuffled(context.random)
+        val general = cards.dealt(context, context.rules.number(PromptRules.ROUNDS))
         val deck = if (mode == PromptMode.BLUFF) mixed(general, personalCards(context)) else general
         return PromptState(
             players = context.players,

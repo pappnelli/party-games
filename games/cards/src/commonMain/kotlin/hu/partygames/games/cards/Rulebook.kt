@@ -185,7 +185,7 @@ val Canasta = Rulebook(
             "frozen",
             t("A dobott lapok mindig fagyottak", "The discard pile is always frozen"),
             t(
-                "Házi szabály: a dobott paklit csak két természetes párral lehet felvenni.",
+                "Házi szabály: a dobott paklit csak természetes párral (két azonos, nem vad lappal) lehet felvenni.",
                 "House rule: the pile is taken only with a natural pair.",
             ),
         ),

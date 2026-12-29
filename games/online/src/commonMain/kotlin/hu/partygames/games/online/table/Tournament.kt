@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.Bracket
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
@@ -34,10 +36,10 @@ data class TournamentData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class Tournament(private val cards: List<Card>) : TableGame<TournamentData>() {
     override val meta = meta("tournament", 3, 16)
-    override val rules = schema(rounds(1, 3, 5, default = 3))
+    override val rules = schema(rounds(1, 3, 5, default = 3), Heat.setting)
 
     override fun deal(context: SetupContext): Pair<TournamentData, Int> {
-        val questions = cards.shuffledFor(context)
+        val questions = cards.dealt(context, context.rules.number(TableRules.ROUNDS))
         return TournamentData(questions) to minOf(context.rules.number(TableRules.ROUNDS), questions.size)
     }
 

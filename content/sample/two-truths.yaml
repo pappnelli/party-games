@@ -13,21 +13,21 @@
 - {id: two-0012, spice: 0, intimacy: 0, text: {hu: "Gyerekkori becenevek", en: "Childhood nicknames"}}
 - {id: two-0013, spice: 0, intimacy: 0, text: {hu: "Házimunkás bakik", en: "Housework blunders"}}
 - {id: two-0014, spice: 0, intimacy: 0, text: {hu: "Félresikerült receptek", en: "Recipes gone wrong"}}
-- {id: two-0015, spice: 0, intimacy: 0, text: {hu: "Szomszédokkal közös programok", en: "Activities with the neighbours"}}
+- {id: two-0015, spice: 0, intimacy: 0, text: {hu: "Furcsa találkozások", en: "Strange encounters"}}
 - {id: two-0016, spice: 0, intimacy: 0, text: {hu: "Kempingezős kalandok", en: "Camping adventures"}}
 - {id: two-0017, spice: 0, intimacy: 0, text: {hu: "Iskolai előadások", en: "School presentations"}}
 - {id: two-0018, spice: 0, intimacy: 0, text: {hu: "Családi hagyományok", en: "Family traditions"}}
 - {id: two-0019, spice: 0, intimacy: 0, text: {hu: "Kreatív hobbik", en: "Creative hobbies"}}
-- {id: two-0020, spice: 0, intimacy: 0, text: {hu: "Közös utazástervek", en: "Travel plans made together"}}
+- {id: two-0020, spice: 0, intimacy: 0, text: {hu: "Soha meg nem kóstolt ételek", en: "Foods I have never tried"}}
 - {id: two-0021, spice: 0, intimacy: 0, text: {hu: "Első telefonok", en: "First phones"}}
 - {id: two-0022, spice: 0, intimacy: 0, text: {hu: "Ünnepi jelmezek", en: "Festive costumes"}}
 - {id: two-0023, spice: 0, intimacy: 0, text: {hu: "Munkahelyi csapatprogramok", en: "Team-building activities at work"}}
 - {id: two-0024, spice: 0, intimacy: 0, text: {hu: "Kedvenc mesefigurák", en: "Favourite cartoon characters"}}
-- {id: two-0025, spice: 0, intimacy: 0, text: {hu: "Kerti munkák", en: "Garden chores"}}
+- {id: two-0025, spice: 0, intimacy: 0, text: {hu: "Sportos sikerek és kudarcok", en: "Sporting wins and failures"}}
 - {id: two-0026, spice: 0, intimacy: 0, text: {hu: "Közös éneklések", en: "Singing together"}}
 - {id: two-0027, spice: 0, intimacy: 0, text: {hu: "Gyerekkori gyűjtemények", en: "Childhood collections"}}
 - {id: two-0028, spice: 0, intimacy: 0, text: {hu: "Piknikes történetek", en: "Picnic stories"}}
-- {id: two-0029, spice: 0, intimacy: 0, text: {hu: "Iskolai tantárgyak", en: "School subjects"}}
+- {id: two-0029, spice: 0, intimacy: 0, text: {hu: "Rejtett tehetségek", en: "Hidden talents"}}
 - {id: two-0030, spice: 0, intimacy: 0, text: {hu: "Születésnapi játékok", en: "Birthday party games"}}
 - {id: two-0031, spice: 0, intimacy: 0, text: {hu: "Első számítógépes játékok", en: "First computer games"}}
 - {id: two-0032, spice: 0, intimacy: 0, text: {hu: "Kiránduláson látott állatok", en: "Animals seen on trips"}}
@@ -37,7 +37,7 @@
 - {id: two-0036, spice: 0, intimacy: 0, text: {hu: "Vízparti kalandok", en: "Waterside adventures"}}
 - {id: two-0037, spice: 0, intimacy: 0, text: {hu: "Koncertes emlékek", en: "Concert memories"}}
 - {id: two-0038, spice: 0, intimacy: 0, text: {hu: "Gyerekkori félelmek", en: "Childhood fears"}}
-- {id: two-0039, spice: 0, intimacy: 0, text: {hu: "Városnéző séták", en: "Sightseeing walks"}}
+- {id: two-0039, spice: 0, intimacy: 0, text: {hu: "Ártalmatlan balesetek", en: "Harmless accidents"}}
 - {id: two-0040, spice: 0, intimacy: 0, text: {hu: "Gyerekkori álomfoglalkozások", en: "Childhood dream jobs"}}
 - {id: two-0041, spice: 1, intimacy: 1, text: {hu: "Félresikerült frizurák", en: "Hairstyles gone wrong"}}
 - {id: two-0042, spice: 1, intimacy: 1, text: {hu: "Bulis táncmozdulatok", en: "Party dance moves"}}
@@ -45,7 +45,7 @@
 - {id: two-0044, spice: 1, intimacy: 1, text: {hu: "Kínos bemutatkozások", en: "Awkward introductions"}}
 - {id: two-0045, spice: 1, intimacy: 1, text: {hu: "Elhibázott ruhaválasztások", en: "Misjudged outfit choices"}}
 - {id: two-0046, spice: 1, intimacy: 1, text: {hu: "Ügyetlen bókok", en: "Clumsy compliments"}}
-- {id: two-0047, spice: 1, intimacy: 1, text: {hu: "Közös lakásdekorálások", en: "Decorating the flat together"}}
+- {id: two-0047, spice: 1, intimacy: 1, text: {hu: "Találkozások híres emberekkel", en: "Meeting famous people"}}
 - {id: two-0048, spice: 1, intimacy: 1, text: {hu: "Elkapkodott utazási tervek", en: "Hasty travel plans"}}
 - {id: two-0049, spice: 1, intimacy: 1, text: {hu: "Munkahelyi névtévesztések", en: "Name mix-ups at work"}}
 - {id: two-0050, spice: 1, intimacy: 1, text: {hu: "Félreértett játékszabályok", en: "Misunderstood game rules"}}

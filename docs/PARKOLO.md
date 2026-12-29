@@ -2,7 +2,7 @@
 
 > Ide kerül minden, amit **jegeltünk** vagy **későbbre hagytunk**, hogy ne vesszen el. Folyamatosan frissül.
 > A fő terv: [TERV.md](TERV.md)
-> Utolsó frissítés: 2026-12-14
+> Utolsó frissítés: 2026-12-29
 
 ---
 
@@ -65,6 +65,7 @@
 | Egytelefonos játékok böngészőben: kipróbálás iPhone-on | 5 (ellenőrizendő) | Kész: a böngésző a teljes appot futtatja, a paklik a szerverről jönnek. Asztali böngészőben, telefonméretben kipróbálva; iPhone Safari, hang, felolvasás, ébren tartás és a vissza gesztus még nem |
 | Böngészőben: Homlokra! döntéssel, kipróbálás valódi telefonon | 7a (ellenőrizendő) | Kész: a döntés böngészőben is „talált / passz”, iPhone-on előbb engedélyt kér. Asztali böngészőben szimulált mozdulatokkal ment (iPhone-ág is). A képernyőt a böngésző nem tudja elforgatni: forgatási zárral a szó állva marad |
 | Emoji-betűkészlet a webappban: kipróbálás iPhone-on és TV-n | 9c (ellenőrizendő) | Kész: a webapp a saját, 2 MB-os Noto Color Emoji kivonatát tölti be az első képernyő előtt (asztali böngészőben kipróbálva). Új emoji a paklikban a kivonat újragenerálását igényli (apps/web/.../emoji-licence.txt), addig a Google szerveréről jön, ahogy a saját paklik egyéb emojijai és néhány jel is |
+| Ikonrejtvények kipróbálása társasággal (kitalálhatók-e), és az „Emojirejtvény” név felülvizsgálata | új design, 3. csomag (ellenőrizendő) | 65 rejtvény Phosphor-ikonokból, `uj-design` ág, nincs commitolva |
 | Telepíthető webapp: kipróbálás iPhone-on és Androidon | 5 (ellenőrizendő) | Kész: kezdőképernyőre tehető, és az első betöltés után szerver nélkül is indul (asztali Chrome-ban kipróbálva). Csak https címen működik, a telefon saját (LAN) szerverén nem; az iPhone-os telepítés és offline indulás még nincs kipróbálva |
 | Több telefonos mód kipróbálása valódi telefonokkal, wifin | 2a (ellenőrizendő) | Windows tűzfal: a Java engedélyezése magánhálózaton |
 | 2c játékok végigjátszása valódi társasággal | 2c (ellenőrizendő) | Robotjátékosokkal mind a 27 végigfut; élőben csak Árnyalat, Gyorsabb kéz, bingó, kvíz, Ki ismer jobban? volt kipróbálva, azok is csak egy-egy körig |
@@ -126,8 +127,55 @@ Kezdőötletek a saját pakli nélküli játékokhoz (a kóddal még nincsenek �
 | Párbaj (és kísérő) | Meccs elején választott, egyszer használható képesség. |
 | Römi, Kanaszta | Körönkénti bónuszcél a pontozóban, plusz pontért. |
 
+### Csavarok (választható extra szabályok, 2026-12-22)
+
+Kész: 64 játék, 320 csavar, az új stílusban. 2026-12-27: a mentett szabálykészlet megjegyzi őket, és szobában minden telefonon és a TV-n is látszanak (befűzve az `uj-design` ágba: 35b0b44, a `main` is ezen áll, feltöltve). Még hátravan:
+
+- A felhős szerver frissítése, különben felhős szobában csak a házigazda látja a csavart.
+- Kipróbálni élesben, és ami nem működik a társaságban, cserélni (`jatek-csavar` skill). Lista: TESZT_TODO.md.
+
+### Átvett megoldások a NAPI5-ből és a MusicGame-ből (2026-12-22)
+
+Kész és az `uj-design`/`main` ágon van: visszavonás törlés után, „Rossz lap?” jelzés, ujjas sorsoló, 272 ikonos képrejtvény.
+
+2026-12-27, a `main` ágon (853e2e3): hangjelzés sikerre, hibára, győzelemre (a beállítások hangkapcsolója némítja); esti statisztika győzelmekkel és sorozatokkal a díjátadón; kétoszlopos beállítás és játék széles böngészőben; rövidebb szövegek. Még hátravan:
+
+- Hangok, ujjas sorsoló, visszavonás és az új rejtvények kipróbálása valódi telefonon (TESZT_TODO.md).
+- Csapatonkénti statisztika: az appban nincsenek tartós csapatok, ezért csak az együtt nyert játékok összesítése van.
+
+### Új stílus (2026-12-27)
+
+A 0–11. csomag kész, a `main` ágon; részletek a DESIGN-TERV.md-ben. Még hátravan:
+
+- Átnézni a design nélkül készült képernyőket (9 egytelefonos játék, tábla-szerkesztő, mentett szabályok és társaságok, csavarok, statisztika).
+- Kipróbálás valódi telefonon és tévén (felolvasó, TV-távirányító, animációk, hang, rezgés). Virtuális telefonon (emulátor) 2026-12-27-én megvolt.
+
+**Eldöntve 2026-12-27-én** (bármelyik visszanyitható):
+
+- TV-menü (N05–N06): **most nem készül.** A házigazda telefonja a távirányító, a TV közös kijelző. A terv megvan, ha később kell.
+- Online beviteli felületek (bingó, rajzszín, TV-s szavazás): **kész**, a meglévő mintákból.
+- „Népszerű ma este” a weben: **kimarad**, nincs mögötte valódi adat.
+- Bomba a TV-n: **kész díszítésként**; a kanóc nem fogy, hogy ne árulja el a robbanás idejét.
+- Királykupa piros lapjai: a betű sötétebb rózsaszín lett, hogy olvasható legyen.
+- Széles képernyős beállítás (N02): **kész** (két hasáb).
+
+### Új külső (2026-12-29)
+
+A közös elemek, a kezdőlap, a beállítások és a Bomba kész (DESIGN-TERV 27.). Hátravan: a többi játék saját képernyőinek finomítása, a Bulitábla pályája, a Busz és a TV-nézet elrendezése.
+
+---
+
 ## 💡 4. Új ötletek (még nem döntöttünk róluk)
 
 *(Ide kerül minden új ötlet, ami beszélgetés közben felmerül, amíg nem kerül be a tervbe.)*
 
 - **Skill később: „játék-extra”.** Részletek és kezdőötletek a 3. szakasz végén.
+
+---
+
+## 🕐 Lapok teljes átnézése és nehézségi skála (2026-12-29, kész, összefésülésre vár)
+
+Hely: `C:\Users\PappNelli\party-games-lapok`, `wip-lapok` ág, **nincs commitolva**.
+
+- Kész: mind a 45 pakli átolvasva és javítva; új `level: 1–3` mező (könnyű, közepes, nehéz); „Nehézség” és „Merészség” beállítás a paklis játékokban; a csavarok hibás szövegei javítva; a Káosz mód egyre nehezebb lapokat ad; a Blöffölő új tényei a weben ellenőrizve; tesztek, detekt és formázás rendben.
+- Hátravan: összefésülés a fő mappa commitolatlan munkájával (a `frequency.yaml` innen indult), és kipróbálás telefonon, jók-e a szintek.

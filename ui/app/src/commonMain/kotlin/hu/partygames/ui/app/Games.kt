@@ -5,6 +5,8 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.graphics.Color
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameSession
@@ -37,6 +39,30 @@ enum class GameFamily(val title: LocalizedText, val color: Color, val icon: Stri
 /** How a house rule is shown in the editor. */
 data class RuleText(val label: LocalizedText, val options: Map<Int, LocalizedText> = emptyMap())
 
+/** How hard and how daring the cards are, in every game that asks. */
+internal val LevelTexts = mapOf(
+    Grade.KEY to RuleText(
+        LocalizedText("Nehézség", "Difficulty"),
+        mapOf(
+            Grade.MIXED to LocalizedText("Vegyes", "Mixed"),
+            Grade.EASY to LocalizedText("Könnyű", "Easy"),
+            Grade.MEDIUM to LocalizedText("Közepes", "Medium"),
+            Grade.HARD to LocalizedText("Nehéz", "Hard"),
+            Grade.RISING to LocalizedText("Egyre nehezebb", "Getting harder"),
+        ),
+    ),
+    Heat.KEY to RuleText(
+        LocalizedText("Merészség", "Boldness"),
+        mapOf(
+            Heat.AS_PARTY to LocalizedText("Alap", "Default"),
+            Heat.LIGHT to LocalizedText("Könnyed", "Light"),
+            Heat.PERSONAL to LocalizedText("Személyes", "Personal"),
+            Heat.SPICY to LocalizedText("Pikáns", "Spicy"),
+            Heat.RISING to LocalizedText("Egyre merészebb", "Getting bolder"),
+        ),
+    ),
+)
+
 /** Everything a game screen needs. */
 class Play<A : Any, V : Any>(
     val view: V,
@@ -61,9 +87,12 @@ class GameEntry<S : Any, A : Any, V : GameView>(
     val family: GameFamily,
     val name: LocalizedText,
     val summary: LocalizedText,
-    val ruleTexts: Map<String, RuleText>,
+    ownRuleTexts: Map<String, RuleText>,
     private val screen: @Composable (Play<A, V>) -> Unit,
 ) {
+    /** The rules many games share come first; a game may word them its own way. */
+    val ruleTexts: Map<String, RuleText> = LevelTexts + ownRuleTexts
+
     val id: String get() = definition.meta.id
     val minPlayers: Int get() = definition.meta.minPlayers
     val maxPlayers: Int get() = definition.meta.maxPlayers

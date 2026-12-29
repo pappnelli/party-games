@@ -1,81 +1,81 @@
 # Starter deck. Format: see GenerateContentTask in build-logic.
-- {id: tw-0001, spice: 0, intimacy: 0, text: {hu: "A 2 helyett tapsolj egyet.", en: "Clap once instead of saying 2."}}
-- {id: tw-0002, spice: 0, intimacy: 0, text: {hu: "A 3 helyett csettints egyet.", en: "Snap your fingers once instead of saying 3."}}
-- {id: tw-0003, spice: 0, intimacy: 0, text: {hu: "A 4 helyett dobbants egyet.", en: "Stamp your foot once instead of saying 4."}}
-- {id: tw-0004, spice: 0, intimacy: 0, text: {hu: "Az 5 helyett kacsints egyet.", en: "Wink once instead of saying 5."}}
-- {id: tw-0005, spice: 0, intimacy: 0, text: {hu: "A 6 helyett bólogass egyet.", en: "Nod once instead of saying 6."}}
-- {id: tw-0006, spice: 0, intimacy: 0, text: {hu: "A 7 helyett rázd meg a fejed.", en: "Shake your head instead of saying 7."}}
-- {id: tw-0007, spice: 0, intimacy: 0, text: {hu: "A 8 helyett vond meg a vállad.", en: "Shrug instead of saying 8."}}
-- {id: tw-0008, spice: 0, intimacy: 0, text: {hu: "A 9 helyett emeld fel a kezed.", en: "Raise your hand instead of saying 9."}}
-- {id: tw-0009, spice: 0, intimacy: 0, text: {hu: "A 10 helyett mutass felfelé.", en: "Point up instead of saying 10."}}
-- {id: tw-0010, spice: 0, intimacy: 0, text: {hu: "A 11 helyett integess a melletted ülőnek.", en: "Wave at the person next to you instead of saying 11."}}
-- {id: tw-0011, spice: 0, intimacy: 0, text: {hu: "A 12 helyett érintsd meg az orrod.", en: "Touch your nose instead of saying 12."}}
-- {id: tw-0012, spice: 0, intimacy: 0, text: {hu: "A 13 helyett hajolj meg.", en: "Take a bow instead of saying 13."}}
-- {id: tw-0013, spice: 0, intimacy: 0, text: {hu: "A 14 helyett fordulj meg egyszer.", en: "Turn around once instead of saying 14."}}
-- {id: tw-0014, spice: 0, intimacy: 0, text: {hu: "A 15 helyett ugorj egyet.", en: "Jump once instead of saying 15."}}
-- {id: tw-0015, spice: 0, intimacy: 0, text: {hu: "A 16 helyett guggolj le.", en: "Squat down instead of saying 16."}}
-- {id: tw-0016, spice: 0, intimacy: 0, text: {hu: "A 17 helyett nyújtózz egyet.", en: "Stretch instead of saying 17."}}
-- {id: tw-0017, spice: 0, intimacy: 0, text: {hu: "A 18 helyett emeld fel az egyik térded.", en: "Lift one knee instead of saying 18."}}
-- {id: tw-0018, spice: 0, intimacy: 0, text: {hu: "A 19 helyett tedd csípőre a kezed.", en: "Put your hands on your hips instead of saying 19."}}
-- {id: tw-0019, spice: 0, intimacy: 0, text: {hu: "A 20 helyett kulcsold össze a kezed.", en: "Clasp your hands instead of saying 20."}}
-- {id: tw-0020, spice: 0, intimacy: 0, text: {hu: "A 2 helyett füttyents egyet.", en: "Whistle once instead of saying 2."}}
-- {id: tw-0021, spice: 0, intimacy: 0, text: {hu: "A 3 helyett mondj egy állatnevet.", en: "Name an animal instead of saying 3."}}
-- {id: tw-0022, spice: 0, intimacy: 0, text: {hu: "A 4 helyett mutass egy hüvelykujjat felfelé.", en: "Give a thumbs up instead of saying 4."}}
-- {id: tw-0023, spice: 0, intimacy: 0, text: {hu: "Az 5 helyett utánozd egy macska hangját.", en: "Imitate a cat instead of saying 5."}}
-- {id: tw-0024, spice: 0, intimacy: 0, text: {hu: "A 6 helyett érintsd meg a füled.", en: "Touch your ear instead of saying 6."}}
-- {id: tw-0025, spice: 0, intimacy: 0, text: {hu: "A 7 helyett hajtsd oldalra a fejed.", en: "Tilt your head sideways instead of saying 7."}}
-- {id: tw-0026, spice: 0, intimacy: 0, text: {hu: "A 8 helyett rajzolj kört a levegőbe.", en: "Draw a circle in the air instead of saying 8."}}
-- {id: tw-0027, spice: 0, intimacy: 0, text: {hu: "A 9 helyett toppants kettőt.", en: "Stomp twice instead of saying 9."}}
-- {id: tw-0028, spice: 0, intimacy: 0, text: {hu: "A 10 helyett tárd szét a karod.", en: "Spread your arms instead of saying 10."}}
-- {id: tw-0029, spice: 0, intimacy: 0, text: {hu: "A 11 helyett utánozd egy kutya hangját.", en: "Imitate a dog instead of saying 11."}}
-- {id: tw-0030, spice: 0, intimacy: 0, text: {hu: "A 12 helyett mondj egy színt.", en: "Name a colour instead of saying 12."}}
-- {id: tw-0031, spice: 0, intimacy: 0, text: {hu: "A 13 helyett tedd keresztbe a karod.", en: "Cross your arms instead of saying 13."}}
-- {id: tw-0032, spice: 0, intimacy: 0, text: {hu: "A 14 helyett mondj egy várost.", en: "Name a city instead of saying 14."}}
-- {id: tw-0033, spice: 0, intimacy: 0, text: {hu: "A 15 helyett mutass magadra.", en: "Point at yourself instead of saying 15."}}
-- {id: tw-0034, spice: 0, intimacy: 0, text: {hu: "A 16 helyett fújj egy puszit a levegőbe.", en: "Blow a kiss instead of saying 16."}}
-- {id: tw-0035, spice: 0, intimacy: 0, text: {hu: "A 17 helyett dörzsöld össze a tenyered.", en: "Rub your palms together instead of saying 17."}}
-- {id: tw-0036, spice: 0, intimacy: 0, text: {hu: "A 18 helyett érintsd meg a vállad.", en: "Touch your shoulder instead of saying 18."}}
-- {id: tw-0037, spice: 0, intimacy: 0, text: {hu: "A 19 helyett utánozz egy vonatfüttyöt.", en: "Imitate a train whistle instead of saying 19."}}
-- {id: tw-0038, spice: 0, intimacy: 0, text: {hu: "A 20 helyett mondj egy gyümölcsöt.", en: "Name a fruit instead of saying 20."}}
-- {id: tw-0039, spice: 0, intimacy: 0, text: {hu: "A 2 helyett hajolj balra.", en: "Lean left instead of saying 2."}}
-- {id: tw-0040, spice: 0, intimacy: 0, text: {hu: "A 3 helyett mutass lefelé.", en: "Point down instead of saying 3."}}
-- {id: tw-0041, spice: 0, intimacy: 0, text: {hu: "A 4 helyett érintsd össze az ujjaid hegyét.", en: "Touch your fingertips together instead of saying 4."}}
-- {id: tw-0042, spice: 0, intimacy: 0, text: {hu: "Az 5 helyett utánozd egy béka hangját.", en: "Imitate a frog instead of saying 5."}}
-- {id: tw-0043, spice: 0, intimacy: 0, text: {hu: "A 6 helyett emeld magasba mindkét karod.", en: "Raise both arms high instead of saying 6."}}
-- {id: tw-0044, spice: 0, intimacy: 0, text: {hu: "A 7 helyett fordítsd el jobbra a fejed.", en: "Turn your head to the right instead of saying 7."}}
-- {id: tw-0045, spice: 0, intimacy: 0, text: {hu: "A 8 helyett mondj egy zöldséget.", en: "Name a vegetable instead of saying 8."}}
-- {id: tw-0046, spice: 0, intimacy: 0, text: {hu: "A 9 helyett tapsolj a térdeden.", en: "Slap your knees instead of saying 9."}}
-- {id: tw-0047, spice: 0, intimacy: 0, text: {hu: "A 10 helyett mutass békejelet.", en: "Make a peace sign instead of saying 10."}}
-- {id: tw-0048, spice: 0, intimacy: 0, text: {hu: "A 11 helyett tisztelegj.", en: "Salute instead of saying 11."}}
-- {id: tw-0049, spice: 0, intimacy: 0, text: {hu: "A 12 helyett utánozd egy óra ketyegését.", en: "Imitate a ticking clock instead of saying 12."}}
-- {id: tw-0050, spice: 0, intimacy: 0, text: {hu: "A 13 helyett érintsd meg az állad.", en: "Touch your chin instead of saying 13."}}
-- {id: tw-0051, spice: 0, intimacy: 0, text: {hu: "A 14 helyett lépj egyet oldalra.", en: "Step sideways instead of saying 14."}}
-- {id: tw-0052, spice: 0, intimacy: 0, text: {hu: "A 15 helyett fújd fel az arcod.", en: "Puff out your cheeks instead of saying 15."}}
-- {id: tw-0053, spice: 0, intimacy: 0, text: {hu: "A 16 helyett mondj egy keresztnevet.", en: "Say a first name instead of saying 16."}}
-- {id: tw-0054, spice: 0, intimacy: 0, text: {hu: "A 17 helyett rajzolj szívet a levegőbe.", en: "Draw a heart in the air instead of saying 17."}}
-- {id: tw-0055, spice: 0, intimacy: 0, text: {hu: "A 18 helyett emeld fel az egyik könyököd.", en: "Raise one elbow instead of saying 18."}}
-- {id: tw-0056, spice: 0, intimacy: 0, text: {hu: "A 19 helyett utánozd egy kacsa hangját.", en: "Imitate a duck instead of saying 19."}}
-- {id: tw-0057, spice: 0, intimacy: 0, text: {hu: "A 20 helyett énekelj egy hosszú lá hangot.", en: "Sing a long la instead of saying 20."}}
-- {id: tw-0058, spice: 0, intimacy: 0, text: {hu: "A 2 helyett legyints egyet.", en: "Wave it off instead of saying 2."}}
-- {id: tw-0059, spice: 0, intimacy: 0, text: {hu: "A 3 helyett érintsd meg a homlokod.", en: "Touch your forehead instead of saying 3."}}
-- {id: tw-0060, spice: 0, intimacy: 0, text: {hu: "A 4 helyett mondj egy virágnevet.", en: "Name a flower instead of saying 4."}}
-- {id: tw-0061, spice: 0, intimacy: 0, text: {hu: "Az 5 helyett dobolj az ujjaiddal.", en: "Drum with your fingers instead of saying 5."}}
-- {id: tw-0062, spice: 0, intimacy: 0, text: {hu: "A 6 helyett hajolj jobbra.", en: "Lean right instead of saying 6."}}
-- {id: tw-0063, spice: 0, intimacy: 0, text: {hu: "A 7 helyett mutass egy hüvelykujjat lefelé.", en: "Give a thumbs down instead of saying 7."}}
-- {id: tw-0064, spice: 0, intimacy: 0, text: {hu: "A 8 helyett utánozd a szél hangját.", en: "Imitate the wind instead of saying 8."}}
-- {id: tw-0065, spice: 0, intimacy: 0, text: {hu: "A 9 helyett tedd a kezed a fejedre.", en: "Put your hand on your head instead of saying 9."}}
-- {id: tw-0066, spice: 0, intimacy: 0, text: {hu: "A 10 helyett rántsd fel a szemöldököd.", en: "Raise your eyebrows instead of saying 10."}}
-- {id: tw-0067, spice: 0, intimacy: 0, text: {hu: "A 11 helyett rajzolj négyzetet a levegőbe.", en: "Draw a square in the air instead of saying 11."}}
-- {id: tw-0068, spice: 0, intimacy: 0, text: {hu: "A 12 helyett lépj egyet hátra.", en: "Step back instead of saying 12."}}
-- {id: tw-0069, spice: 0, intimacy: 0, text: {hu: "A 13 helyett mondj egy hangszert.", en: "Name an instrument instead of saying 13."}}
-- {id: tw-0070, spice: 0, intimacy: 0, text: {hu: "A 14 helyett érintsd meg a könyököd.", en: "Touch your elbow instead of saying 14."}}
-- {id: tw-0071, spice: 0, intimacy: 0, text: {hu: "A 15 helyett utánozd egy bagoly hangját.", en: "Imitate an owl instead of saying 15."}}
-- {id: tw-0072, spice: 0, intimacy: 0, text: {hu: "A 16 helyett játssz léggitáron.", en: "Play air guitar instead of saying 16."}}
-- {id: tw-0073, spice: 0, intimacy: 0, text: {hu: "A 17 helyett mutass három ujjat.", en: "Hold up three fingers instead of saying 17."}}
-- {id: tw-0074, spice: 0, intimacy: 0, text: {hu: "A 18 helyett tedd a kezed a szívedre.", en: "Put your hand on your heart instead of saying 18."}}
-- {id: tw-0075, spice: 0, intimacy: 0, text: {hu: "A 19 helyett köszörüld meg a torkod.", en: "Clear your throat instead of saying 19."}}
-- {id: tw-0076, spice: 0, intimacy: 0, text: {hu: "A 20 helyett mondj egy évszakot.", en: "Name a season instead of saying 20."}}
-- {id: tw-0077, spice: 0, intimacy: 0, text: {hu: "A 2 helyett simítsd végig a karod.", en: "Stroke your arm instead of saying 2."}}
-- {id: tw-0078, spice: 0, intimacy: 0, text: {hu: "A 3 helyett utánozd az eső kopogását.", en: "Imitate rain tapping instead of saying 3."}}
-- {id: tw-0079, spice: 0, intimacy: 0, text: {hu: "A 4 helyett koppints kettőt az asztalon.", en: "Knock twice on the table instead of saying 4."}}
-- {id: tw-0080, spice: 0, intimacy: 0, text: {hu: "Az 5 helyett rajzolj csillagot a levegőbe.", en: "Draw a star in the air instead of saying 5."}}
+- {id: tw-0001, spice: 0, intimacy: 0, level: 1, text: {hu: "A 2 helyett tapsolj egyet.", en: "Clap once instead of saying 2."}}
+- {id: tw-0002, spice: 0, intimacy: 0, level: 1, text: {hu: "A 3 helyett csettints egyet.", en: "Snap your fingers once instead of saying 3."}}
+- {id: tw-0003, spice: 0, intimacy: 0, level: 1, text: {hu: "A 4 helyett dobbants egyet.", en: "Stamp your foot once instead of saying 4."}}
+- {id: tw-0004, spice: 0, intimacy: 0, level: 1, text: {hu: "Az 5 helyett kacsints egyet.", en: "Wink once instead of saying 5."}}
+- {id: tw-0005, spice: 0, intimacy: 0, level: 1, text: {hu: "A 6 helyett bólogass egyet.", en: "Nod once instead of saying 6."}}
+- {id: tw-0006, spice: 0, intimacy: 0, level: 1, text: {hu: "A 7 helyett rázd meg a fejed.", en: "Shake your head instead of saying 7."}}
+- {id: tw-0007, spice: 0, intimacy: 0, level: 1, text: {hu: "A 8 helyett vond meg a vállad.", en: "Shrug instead of saying 8."}}
+- {id: tw-0008, spice: 0, intimacy: 0, level: 1, text: {hu: "A 9 helyett emeld fel a kezed.", en: "Raise your hand instead of saying 9."}}
+- {id: tw-0009, spice: 0, intimacy: 0, level: 1, text: {hu: "A 10 helyett mutass felfelé.", en: "Point up instead of saying 10."}}
+- {id: tw-0010, spice: 0, intimacy: 0, level: 2, text: {hu: "A 11 helyett integess a melletted ülőnek.", en: "Wave at the person next to you instead of saying 11."}}
+- {id: tw-0011, spice: 0, intimacy: 0, level: 1, text: {hu: "A 12 helyett érintsd meg az orrod.", en: "Touch your nose instead of saying 12."}}
+- {id: tw-0012, spice: 0, intimacy: 0, level: 1, text: {hu: "A 13 helyett hajolj meg.", en: "Take a bow instead of saying 13."}}
+- {id: tw-0013, spice: 0, intimacy: 0, level: 2, text: {hu: "A 14 helyett fordulj meg egyszer.", en: "Turn around once instead of saying 14."}}
+- {id: tw-0014, spice: 0, intimacy: 0, level: 2, text: {hu: "A 15 helyett ugorj egyet.", en: "Jump once instead of saying 15."}}
+- {id: tw-0015, spice: 0, intimacy: 0, level: 2, text: {hu: "A 16 helyett guggolj le.", en: "Squat down instead of saying 16."}}
+- {id: tw-0016, spice: 0, intimacy: 0, level: 1, text: {hu: "A 17 helyett nyújtózz egyet.", en: "Stretch instead of saying 17."}}
+- {id: tw-0017, spice: 0, intimacy: 0, level: 2, text: {hu: "A 18 helyett emeld fel az egyik térded.", en: "Lift one knee instead of saying 18."}}
+- {id: tw-0018, spice: 0, intimacy: 0, level: 1, text: {hu: "A 19 helyett tedd csípőre a kezed.", en: "Put your hands on your hips instead of saying 19."}}
+- {id: tw-0019, spice: 0, intimacy: 0, level: 1, text: {hu: "A 20 helyett kulcsold össze a kezed.", en: "Clasp your hands instead of saying 20."}}
+- {id: tw-0020, spice: 0, intimacy: 0, level: 2, text: {hu: "A 2 helyett füttyents egyet.", en: "Whistle once instead of saying 2."}}
+- {id: tw-0021, spice: 0, intimacy: 0, level: 3, text: {hu: "A 3 helyett mondj egy állatnevet.", en: "Name an animal instead of saying 3."}}
+- {id: tw-0022, spice: 0, intimacy: 0, level: 1, text: {hu: "A 4 helyett mutass egy hüvelykujjat felfelé.", en: "Give a thumbs up instead of saying 4."}}
+- {id: tw-0023, spice: 0, intimacy: 0, level: 2, text: {hu: "Az 5 helyett utánozd egy macska hangját.", en: "Imitate a cat instead of saying 5."}}
+- {id: tw-0024, spice: 0, intimacy: 0, level: 1, text: {hu: "A 6 helyett érintsd meg a füled.", en: "Touch your ear instead of saying 6."}}
+- {id: tw-0025, spice: 0, intimacy: 0, level: 1, text: {hu: "A 7 helyett hajtsd oldalra a fejed.", en: "Tilt your head sideways instead of saying 7."}}
+- {id: tw-0026, spice: 0, intimacy: 0, level: 3, text: {hu: "A 8 helyett rajzolj kört a levegőbe.", en: "Draw a circle in the air instead of saying 8."}}
+- {id: tw-0027, spice: 0, intimacy: 0, level: 2, text: {hu: "A 9 helyett toppants kettőt.", en: "Stomp twice instead of saying 9."}}
+- {id: tw-0028, spice: 0, intimacy: 0, level: 1, text: {hu: "A 10 helyett tárd szét a karod.", en: "Spread your arms instead of saying 10."}}
+- {id: tw-0029, spice: 0, intimacy: 0, level: 2, text: {hu: "A 11 helyett utánozd egy kutya hangját.", en: "Imitate a dog instead of saying 11."}}
+- {id: tw-0030, spice: 0, intimacy: 0, level: 3, text: {hu: "A 12 helyett mondj egy színt.", en: "Name a colour instead of saying 12."}}
+- {id: tw-0031, spice: 0, intimacy: 0, level: 1, text: {hu: "A 13 helyett tedd keresztbe a karod.", en: "Cross your arms instead of saying 13."}}
+- {id: tw-0032, spice: 0, intimacy: 0, level: 3, text: {hu: "A 14 helyett mondj egy várost.", en: "Name a city instead of saying 14."}}
+- {id: tw-0033, spice: 0, intimacy: 0, level: 1, text: {hu: "A 15 helyett mutass magadra.", en: "Point at yourself instead of saying 15."}}
+- {id: tw-0034, spice: 0, intimacy: 0, level: 2, text: {hu: "A 16 helyett fújj egy puszit a levegőbe.", en: "Blow a kiss instead of saying 16."}}
+- {id: tw-0035, spice: 0, intimacy: 0, level: 1, text: {hu: "A 17 helyett dörzsöld össze a tenyered.", en: "Rub your palms together instead of saying 17."}}
+- {id: tw-0036, spice: 0, intimacy: 0, level: 1, text: {hu: "A 18 helyett érintsd meg a vállad.", en: "Touch your shoulder instead of saying 18."}}
+- {id: tw-0037, spice: 0, intimacy: 0, level: 3, text: {hu: "A 19 helyett utánozz egy vonatfüttyöt.", en: "Imitate a train whistle instead of saying 19."}}
+- {id: tw-0038, spice: 0, intimacy: 0, level: 3, text: {hu: "A 20 helyett mondj egy gyümölcsöt.", en: "Name a fruit instead of saying 20."}}
+- {id: tw-0039, spice: 0, intimacy: 0, level: 1, text: {hu: "A 2 helyett hajolj balra.", en: "Lean left instead of saying 2."}}
+- {id: tw-0040, spice: 0, intimacy: 0, level: 1, text: {hu: "A 3 helyett mutass lefelé.", en: "Point down instead of saying 3."}}
+- {id: tw-0041, spice: 0, intimacy: 0, level: 2, text: {hu: "A 4 helyett érintsd össze az ujjaid hegyét.", en: "Touch your fingertips together instead of saying 4."}}
+- {id: tw-0042, spice: 0, intimacy: 0, level: 3, text: {hu: "Az 5 helyett utánozd egy béka hangját.", en: "Imitate a frog instead of saying 5."}}
+- {id: tw-0043, spice: 0, intimacy: 0, level: 1, text: {hu: "A 6 helyett emeld magasba mindkét karod.", en: "Raise both arms high instead of saying 6."}}
+- {id: tw-0044, spice: 0, intimacy: 0, level: 1, text: {hu: "A 7 helyett fordítsd el jobbra a fejed.", en: "Turn your head to the right instead of saying 7."}}
+- {id: tw-0045, spice: 0, intimacy: 0, level: 3, text: {hu: "A 8 helyett mondj egy zöldséget.", en: "Name a vegetable instead of saying 8."}}
+- {id: tw-0046, spice: 0, intimacy: 0, level: 2, text: {hu: "A 9 helyett tapsolj a térdeden.", en: "Slap your knees instead of saying 9."}}
+- {id: tw-0047, spice: 0, intimacy: 0, level: 1, text: {hu: "A 10 helyett mutass békejelet.", en: "Make a peace sign instead of saying 10."}}
+- {id: tw-0048, spice: 0, intimacy: 0, level: 1, text: {hu: "A 11 helyett tisztelegj.", en: "Salute instead of saying 11."}}
+- {id: tw-0049, spice: 0, intimacy: 0, level: 3, text: {hu: "A 12 helyett utánozd egy óra ketyegését.", en: "Imitate a ticking clock instead of saying 12."}}
+- {id: tw-0050, spice: 0, intimacy: 0, level: 1, text: {hu: "A 13 helyett érintsd meg az állad.", en: "Touch your chin instead of saying 13."}}
+- {id: tw-0051, spice: 0, intimacy: 0, level: 2, text: {hu: "A 14 helyett lépj egyet oldalra.", en: "Step sideways instead of saying 14."}}
+- {id: tw-0052, spice: 0, intimacy: 0, level: 2, text: {hu: "A 15 helyett fújd fel az arcod.", en: "Puff out your cheeks instead of saying 15."}}
+- {id: tw-0053, spice: 0, intimacy: 0, level: 3, text: {hu: "A 16 helyett mondj egy keresztnevet.", en: "Say a first name instead of saying 16."}}
+- {id: tw-0054, spice: 0, intimacy: 0, level: 3, text: {hu: "A 17 helyett rajzolj szívet a levegőbe.", en: "Draw a heart in the air instead of saying 17."}}
+- {id: tw-0055, spice: 0, intimacy: 0, level: 1, text: {hu: "A 18 helyett emeld fel az egyik könyököd.", en: "Raise one elbow instead of saying 18."}}
+- {id: tw-0056, spice: 0, intimacy: 0, level: 3, text: {hu: "A 19 helyett utánozd egy kacsa hangját.", en: "Imitate a duck instead of saying 19."}}
+- {id: tw-0057, spice: 0, intimacy: 0, level: 3, text: {hu: "A 20 helyett énekelj egy hosszú lá hangot.", en: "Sing a long la instead of saying 20."}}
+- {id: tw-0058, spice: 0, intimacy: 0, level: 1, text: {hu: "A 2 helyett legyints egyet.", en: "Wave it off instead of saying 2."}}
+- {id: tw-0059, spice: 0, intimacy: 0, level: 1, text: {hu: "A 3 helyett érintsd meg a homlokod.", en: "Touch your forehead instead of saying 3."}}
+- {id: tw-0060, spice: 0, intimacy: 0, level: 3, text: {hu: "A 4 helyett mondj egy virágnevet.", en: "Name a flower instead of saying 4."}}
+- {id: tw-0061, spice: 0, intimacy: 0, level: 2, text: {hu: "Az 5 helyett dobolj az ujjaiddal.", en: "Drum with your fingers instead of saying 5."}}
+- {id: tw-0062, spice: 0, intimacy: 0, level: 1, text: {hu: "A 6 helyett hajolj jobbra.", en: "Lean right instead of saying 6."}}
+- {id: tw-0063, spice: 0, intimacy: 0, level: 1, text: {hu: "A 7 helyett mutass egy hüvelykujjat lefelé.", en: "Give a thumbs down instead of saying 7."}}
+- {id: tw-0064, spice: 0, intimacy: 0, level: 3, text: {hu: "A 8 helyett utánozd a szél hangját.", en: "Imitate the wind instead of saying 8."}}
+- {id: tw-0065, spice: 0, intimacy: 0, level: 1, text: {hu: "A 9 helyett tedd a kezed a fejedre.", en: "Put your hand on your head instead of saying 9."}}
+- {id: tw-0066, spice: 0, intimacy: 0, level: 1, text: {hu: "A 10 helyett rántsd fel a szemöldököd.", en: "Raise your eyebrows instead of saying 10."}}
+- {id: tw-0067, spice: 0, intimacy: 0, level: 3, text: {hu: "A 11 helyett rajzolj négyzetet a levegőbe.", en: "Draw a square in the air instead of saying 11."}}
+- {id: tw-0068, spice: 0, intimacy: 0, level: 2, text: {hu: "A 12 helyett lépj egyet hátra.", en: "Step back instead of saying 12."}}
+- {id: tw-0069, spice: 0, intimacy: 0, level: 3, text: {hu: "A 13 helyett mondj egy hangszert.", en: "Name an instrument instead of saying 13."}}
+- {id: tw-0070, spice: 0, intimacy: 0, level: 1, text: {hu: "A 14 helyett érintsd meg a könyököd.", en: "Touch your elbow instead of saying 14."}}
+- {id: tw-0071, spice: 0, intimacy: 0, level: 3, text: {hu: "A 15 helyett utánozd egy bagoly hangját.", en: "Imitate an owl instead of saying 15."}}
+- {id: tw-0072, spice: 0, intimacy: 0, level: 3, text: {hu: "A 16 helyett játssz léggitáron.", en: "Play air guitar instead of saying 16."}}
+- {id: tw-0073, spice: 0, intimacy: 0, level: 1, text: {hu: "A 17 helyett mutass három ujjat.", en: "Hold up three fingers instead of saying 17."}}
+- {id: tw-0074, spice: 0, intimacy: 0, level: 1, text: {hu: "A 18 helyett tedd a kezed a szívedre.", en: "Put your hand on your heart instead of saying 18."}}
+- {id: tw-0075, spice: 0, intimacy: 0, level: 1, text: {hu: "A 19 helyett köszörüld meg a torkod.", en: "Clear your throat instead of saying 19."}}
+- {id: tw-0076, spice: 0, intimacy: 0, level: 3, text: {hu: "A 20 helyett mondj egy évszakot.", en: "Name a season instead of saying 20."}}
+- {id: tw-0077, spice: 0, intimacy: 0, level: 1, text: {hu: "A 2 helyett simítsd végig a karod.", en: "Stroke your arm instead of saying 2."}}
+- {id: tw-0078, spice: 0, intimacy: 0, level: 3, text: {hu: "A 3 helyett utánozd az eső kopogását.", en: "Imitate rain tapping instead of saying 3."}}
+- {id: tw-0079, spice: 0, intimacy: 0, level: 1, text: {hu: "A 4 helyett koppints kettőt az asztalon.", en: "Knock twice on the table instead of saying 4."}}
+- {id: tw-0080, spice: 0, intimacy: 0, level: 3, text: {hu: "Az 5 helyett rajzolj csillagot a levegőbe.", en: "Draw a star in the air instead of saying 5."}}

@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -24,10 +26,10 @@ data class KnowData(
 /** "What would Anna answer?" Everyone guesses while Anna answers in secret. */
 class KnowMe(private val cards: List<Card>) : TableGame<KnowData>() {
     override val meta = meta("know-me", 2)
-    override val rules = schema(rounds(5, 8, 12, default = 8))
+    override val rules = schema(rounds(5, 8, 12, default = 8), Heat.setting)
 
     override fun deal(context: SetupContext): Pair<KnowData, Int> {
-        val deck = cards.shuffledFor(context)
+        val deck = cards.dealt(context, context.rules.number(TableRules.ROUNDS))
         return KnowData(deck, context.facts) to
             if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
     }

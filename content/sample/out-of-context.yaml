@@ -21,7 +21,7 @@
 - {id: ooc-0020, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hány párnán alszol?", en: "How many pillows do you sleep on?"}}
 - {id: ooc-0021, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mivel kevernéd meg a levest?", en: "What would you stir the soup with?"}}
 - {id: ooc-0022, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen cipőt vennél fel túrához?", en: "Which shoes would you wear for a hike?"}}
-- {id: ooc-0023, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik bolygóra utaznál?", en: "Which planet would you travel to?"}}
+- {id: ooc-0023, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit csinálnál, ha elakadna veled a lift?", en: "What would you do if you got stuck in a lift?"}}
 - {id: ooc-0024, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mennyi sót teszel a tésztába?", en: "How much salt do you put in pasta?"}}
 - {id: ooc-0025, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit hallgatsz főzés közben?", en: "What do you listen to while cooking?"}}
 - {id: ooc-0026, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen formájú sütit készítenél?", en: "What shape of biscuit would you make?"}}
@@ -45,8 +45,8 @@
 - {id: ooc-0044, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen illatú szappant választanál?", en: "What scent of soap would you choose?"}}
 - {id: ooc-0045, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit építenél homokból?", en: "What would you build out of sand?"}}
 - {id: ooc-0046, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hol néznéd meg a naplementét?", en: "Where would you watch the sunset?"}}
-- {id: ooc-0047, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik tantárgyat tanítanád?", en: "Which subject would you teach?"}}
-- {id: ooc-0048, spice: 0, intimacy: 0, tags: [question], text: {hu: "Milyen levest ennél ma?", en: "What soup would you eat today?"}}
+- {id: ooc-0047, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mi az, amit sosem adnál kölcsön?", en: "What would you never lend to anyone?"}}
+- {id: ooc-0048, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit kiabálnál, ha megnyernéd a lottót?", en: "What would you shout if you won the lottery?"}}
 - {id: ooc-0049, spice: 0, intimacy: 0, tags: [question], text: {hu: "Hány körből álljon a verseny?", en: "How many rounds should the contest have?"}}
 - {id: ooc-0050, spice: 0, intimacy: 0, tags: [question], text: {hu: "Mit fogsz meg először reggel?", en: "What is the first thing you grab in the morning?"}}
 - {id: ooc-0051, spice: 0, intimacy: 0, tags: [question], text: {hu: "Melyik mesebeli helyre látogatnál?", en: "Which fairytale place would you visit?"}}
@@ -98,16 +98,16 @@
 - {id: ooc-0097, spice: 2, intimacy: 1, tags: [question], text: {hu: "Mivel kínálnád a váratlan vendéget?", en: "What would you offer an unexpected guest?"}}
 - {id: ooc-0098, spice: 2, intimacy: 1, tags: [question], text: {hu: "Hol pihennél egy hosszú munkanap után?", en: "Where would you rest after a long day at work?"}}
 - {id: ooc-0099, spice: 2, intimacy: 1, tags: [question], text: {hu: "Hány napra csomagolnál egy bőröndbe?", en: "How many days would you pack a suitcase for?"}}
-- {id: ooc-0100, spice: 2, intimacy: 1, tags: [question], text: {hu: "Milyen tanfolyamot választanál?", en: "Which course would you choose?"}}
-- {id: ooc-0101, spice: 2, intimacy: 1, tags: [question], text: {hu: "Mit vennél egy új lakásba először?", en: "What would you buy first for a new flat?"}}
+- {id: ooc-0100, spice: 2, intimacy: 1, tags: [question], text: {hu: "Mitől szoktál felsikítani?", en: "What makes you scream?"}}
+- {id: ooc-0101, spice: 2, intimacy: 1, tags: [question], text: {hu: "Mire mondtad már, hogy soha többé?", en: "What have you sworn never to do again?"}}
 - {id: ooc-0102, spice: 2, intimacy: 1, tags: [question], text: {hu: "Melyik ismerősödet hívnád társasozni?", en: "Which acquaintance would you invite for board games?"}}
 - {id: ooc-0103, spice: 2, intimacy: 1, tags: [question], text: {hu: "Mennyi időt szánsz a reggelire?", en: "How much time do you spend on breakfast?"}}
 - {id: ooc-0104, spice: 2, intimacy: 1, tags: [question], text: {hu: "Milyen zenét tennél be takarításhoz?", en: "What music would you put on for cleaning?"}}
 - {id: ooc-0105, spice: 2, intimacy: 1, tags: [question], text: {hu: "Ki készítse a vacsorát?", en: "Who should make dinner?"}}
-- {id: ooc-0106, spice: 2, intimacy: 1, tags: [question], text: {hu: "Melyik városban töltenél egy hétvégét?", en: "Which city would you spend a weekend in?"}}
+- {id: ooc-0106, spice: 2, intimacy: 1, tags: [question], text: {hu: "Mit mondasz, ha valaki rád nyit a fürdőben?", en: "What do you say when someone walks in on you in the bathroom?"}}
 - {id: ooc-0107, spice: 2, intimacy: 1, tags: [question], text: {hu: "Mit rendelnél egy étteremben?", en: "What would you order at a restaurant?"}}
 - {id: ooc-0108, spice: 2, intimacy: 1, tags: [question], text: {hu: "Hány növényt gondoznál otthon?", en: "How many plants would you look after at home?"}}
-- {id: ooc-0109, spice: 2, intimacy: 1, tags: [question], text: {hu: "Milyen ajándékot választanál egy kollégának?", en: "What present would you pick for a colleague?"}}
+- {id: ooc-0109, spice: 2, intimacy: 1, tags: [question], text: {hu: "Mit csinálsz, ha senki sem segít?", en: "What do you do when nobody helps you?"}}
 - {id: ooc-0110, spice: 2, intimacy: 1, tags: [question], text: {hu: "Hol tartanád a tartalék takarót?", en: "Where would you keep the spare blanket?"}}
 - {id: ooc-0111, spice: 3, intimacy: 1, tags: [question], text: {hu: "Mennyi ideig bírod egyszerre?", en: "How long can you keep it up in one go?"}}
 - {id: ooc-0112, spice: 3, intimacy: 1, tags: [question], text: {hu: "Hol szereted, ha megmasszíroznak?", en: "Where do you like to be massaged?"}}
@@ -190,7 +190,7 @@
 - {id: ooc-0189, spice: 2, intimacy: 1, tags: [frame], text: {hu: "A repülőtéren az ügyintéző az elveszett iratokról ezt kérdezte:", en: "At the airport the clerk asked about the lost documents:"}}
 - {id: ooc-0190, spice: 2, intimacy: 1, tags: [frame], text: {hu: "A közösségi oldalon látott bejegyzésről az ismerős ezt kérdezte:", en: "About a post seen online an acquaintance asked:"}}
 - {id: ooc-0191, spice: 2, intimacy: 1, tags: [frame], text: {hu: "A családi költségvetés átnézésekor a házastárs ezt kérdezte:", en: "While going through the family budget the spouse asked:"}}
-- {id: ooc-0192, spice: 2, intimacy: 1, tags: [frame], text: {hu: "A találkozó végén a randevúpartnere a folytatásról ezt kérdezte:", en: "At the end of the date the date asked about what comes next:"}}
+- {id: ooc-0192, spice: 2, intimacy: 1, tags: [frame], text: {hu: "A találkozó végén a randipartner a folytatásról ezt kérdezte:", en: "At the end of the evening the date asked about what comes next:"}}
 - {id: ooc-0193, spice: 2, intimacy: 1, tags: [frame], text: {hu: "Az iskolai találkozón a régi osztálytárs a bukásról ezt kérdezte:", en: "At the school reunion an old classmate asked about the failed exam:"}}
 - {id: ooc-0194, spice: 2, intimacy: 1, tags: [frame], text: {hu: "A baráti vacsorán a megsértett barát ezt kérdezte:", en: "At dinner with friends the offended friend asked:"}}
 - {id: ooc-0195, spice: 3, intimacy: 1, tags: [frame], text: {hu: "Az esküvőn, a kikotyogott titok után a násznagy ezt kérdezte:", en: "At the wedding, after the secret slipped out, the best man asked:"}}

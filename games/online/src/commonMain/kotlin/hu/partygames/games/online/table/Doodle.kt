@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -28,10 +30,10 @@ data class DoodleData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class DoodleDuel(private val cards: List<Card>) : TableGame<DoodleData>() {
     override val meta = meta("doodle-duel", 3, 12)
-    override val rules = schema(rounds(1, 2, 3, default = 1))
+    override val rules = schema(rounds(1, 2, 3, default = 1), Grade.setting)
 
     override fun deal(context: SetupContext): Pair<DoodleData, Int> {
-        val deck = cards.shuffledFor(context)
+        val deck = cards.dealt(context, context.rules.number(TableRules.ROUNDS) * context.players.size)
         return DoodleData(deck) to if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
     }
 

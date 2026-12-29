@@ -1,7 +1,8 @@
 package hu.partygames.games.roles
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -63,14 +64,14 @@ class Alibi(private val cards: List<Card>) : GameDefinition<AlibiState, AlibiAct
             RuleSetting.Choice(AlibiRules.PREPARE, listOf(60, 120, 180), default = 120),
             RuleSetting.Choice(AlibiRules.QUESTIONS, listOf(5, 8, 10), default = 5),
             RuleSetting.Choice(AlibiRules.TOLERANCE, listOf(0, 1, 2, 3), default = 1),
+            Grade.setting,
         ),
     )
 
     override fun setup(context: SetupContext): AlibiState {
-        val fitting = cards.fitting(context.profile).shuffled(context.random)
-        val case = fitting.firstOrNull { AlibiTags.CASE in it.tags }
-        val questions = fitting.filter { AlibiTags.QUESTION in it.tags }
-            .take(context.rules.number(AlibiRules.QUESTIONS))
+        val count = context.rules.number(AlibiRules.QUESTIONS)
+        val case = cards.filter { AlibiTags.CASE in it.tags }.dealt(context, 1).firstOrNull()
+        val questions = cards.filter { AlibiTags.QUESTION in it.tags }.dealt(context, count).take(count)
         return AlibiState(
             players = context.players,
             case = case,

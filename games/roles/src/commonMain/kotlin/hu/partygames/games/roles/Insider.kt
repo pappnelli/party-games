@@ -1,7 +1,8 @@
 package hu.partygames.games.roles
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -68,11 +69,12 @@ class Insider(private val cards: List<Card>) :
         listOf(
             RuleSetting.Choice(InsiderRules.ROUNDS, listOf(3, 5, 8), default = 3),
             RuleSetting.Choice(InsiderRules.SECONDS, listOf(120, 180, 300), default = 180),
+            Grade.setting,
         ),
     )
 
     override fun setup(context: SetupContext): InsiderState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val deck = cards.dealt(context, context.rules.number(InsiderRules.ROUNDS))
         val order = context.players.shuffled(context.random)
         return InsiderState(
             players = context.players,

@@ -15,6 +15,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import hu.partygames.core.content.Grade
 import hu.partygames.core.content.Heat
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.RuleSetting
@@ -53,7 +54,8 @@ private val NetRuleLabels = mapOf(
     "rounds" to LocalizedText("Körök száma", "Number of rounds"),
     "tasks" to LocalizedText("Feladatok", "Tasks"),
     "level" to LocalizedText("Nehézség", "Difficulty"),
-    Heat.KEY to LocalizedText("Szint", "Level"),
+    Grade.KEY to LevelTexts.getValue(Grade.KEY).label,
+    Heat.KEY to LevelTexts.getValue(Heat.KEY).label,
     "seconds" to LocalizedText("Idő (másodperc)", "Time (seconds)"),
     "lines" to LocalizedText("Vonalak száma", "Number of lines"),
     "team" to LocalizedText("Csapatlétszám", "Team size"),
@@ -94,12 +96,8 @@ private val NetOptionLabels = mapOf(
     "tasks" to listOf(LocalizedText("vegyes", "mixed"), LocalizedText("csak piros-zöld", "red and green only")),
     "level" to
         listOf(LocalizedText("könnyű", "easy"), LocalizedText("közepes", "medium"), LocalizedText("nehéz", "hard")),
-    Heat.KEY to listOf(
-        LocalizedText("a társaság szerint", "as the party is set"),
-        LocalizedText("könnyed", "light"),
-        LocalizedText("személyes", "personal"),
-        LocalizedText("pikáns", "spicy"),
-    ),
+    Grade.KEY to LevelTexts.getValue(Grade.KEY).options.values.toList(),
+    Heat.KEY to LevelTexts.getValue(Heat.KEY).options.values.toList(),
     // Looked up by value: only 0, "until the next rule", needs words.
     "ruleLength" to listOf(LocalizedText("a következő szabályig", "until the next rule")),
     "mode" to listOf(LocalizedText("kategória", "category"), LocalizedText("szótag", "syllable")),
@@ -301,7 +299,7 @@ private fun RuleChips(controller: AppController, game: String, setting: RuleSett
             ChipRow {
                 setting.options.forEach { option ->
                     Chip(
-                        NetOptionLabels[setting.key]?.get(option)?.get(language) ?: "$option",
+                        NetOptionLabels[setting.key]?.getOrNull(option)?.get(language) ?: "$option",
                         onClick = { rules.set(key(game), setting.key, option) },
                         selected = value == option,
                     )

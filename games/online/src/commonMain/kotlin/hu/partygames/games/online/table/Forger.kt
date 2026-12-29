@@ -1,7 +1,9 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Grade
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
@@ -27,10 +29,11 @@ data class ForgerData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class FakeArtistNet(private val cards: List<Card>) : TableGame<ForgerData>() {
     override val meta = meta("fake-artist", 4, 10)
-    override val rules = schema(rounds(1, 2, 3, default = 1), RuleSetting.Choice(LAPS, listOf(1, 2, 3), default = 2))
+    override val rules =
+        schema(rounds(1, 2, 3, default = 1), RuleSetting.Choice(LAPS, listOf(1, 2, 3), default = 2), Grade.setting)
 
     override fun deal(context: SetupContext): Pair<ForgerData, Int> {
-        val deck = cards.shuffledFor(context)
+        val deck = cards.dealt(context, context.rules.number(TableRules.ROUNDS))
         val rounds = if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
         return ForgerData(deck, laps = context.rules.number(LAPS)) to rounds
     }

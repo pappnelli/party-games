@@ -1,7 +1,8 @@
 package hu.partygames.games.drawing
 
 import hu.partygames.core.content.Card
-import hu.partygames.core.content.fitting
+import hu.partygames.core.content.Grade
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
@@ -74,11 +75,12 @@ class FakeArtist(private val cards: List<Card>) :
         listOf(
             RuleSetting.Choice(FakeArtistRules.ROUNDS, listOf(2, 3, 5), default = 3),
             RuleSetting.Choice(FakeArtistRules.LAPS, listOf(1, 2, 3), default = 2),
+            Grade.setting,
         ),
     )
 
     override fun setup(context: SetupContext): FakeArtistState {
-        val deck = cards.fitting(context.profile).shuffled(context.random)
+        val deck = cards.dealt(context, context.rules.number(FakeArtistRules.ROUNDS))
         return FakeArtistState(
             players = context.players,
             deck = deck,

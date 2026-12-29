@@ -1,6 +1,8 @@
 package hu.partygames.games.online.table
 
 import hu.partygames.core.content.Card
+import hu.partygames.core.content.Heat
+import hu.partygames.core.content.dealt
 import hu.partygames.core.engine.Bracket
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSetting
@@ -40,10 +42,10 @@ data class TenData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class TenBut(private val ideas: List<Card>) : TableGame<TenData>() {
     override val meta = meta("ten-but", 3)
-    override val rules = schema(rounds(5, 8, 12, default = 8), RuleSetting.Toggle(TenRules.FINAL, false))
+    override val rules = schema(rounds(5, 8, 12, default = 8), RuleSetting.Toggle(TenRules.FINAL, false), Heat.setting)
 
     override fun deal(context: SetupContext): Pair<TenData, Int> {
-        val deck = ideas.shuffledFor(context)
+        val deck = ideas.dealt(context, context.rules.number(TableRules.ROUNDS))
         return TenData(deck, withFinal = context.rules.flag(TenRules.FINAL)) to
             if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
     }
