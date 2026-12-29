@@ -38,6 +38,7 @@ class LocalGameSession<S : Any, A : Any, V : Any>(
     seed: Long,
     private val clock: () -> Long = { 0 },
     facts: Map<PlayerId, Map<String, String>> = emptyMap(),
+    teams: List<List<PlayerId>> = emptyList(),
 ) : GameSession<A, V> {
     private val random = Random(seed)
     private var state: S
@@ -60,6 +61,7 @@ class LocalGameSession<S : Any, A : Any, V : Any>(
                     random,
                     clock(),
                     facts,
+                    teams,
                 ),
             )
     }

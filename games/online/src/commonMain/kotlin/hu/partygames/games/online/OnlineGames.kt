@@ -77,23 +77,23 @@ private val WriteAndVote = listOf(
     game("dark-humour", "Fekete humor", "Dark Humour") {
         table(DarkHumour(it("dark-prompts"), it("dark-answers")))
     },
-    game("red-flags", "Vörös zászló", "Red Flags") { table(RedFlags(it("green-flags"), it("red-flags"))) },
+    game("red-flags", "Elrontott randi", "Ruined Date") { table(RedFlags(it("green-flags"), it("red-flags"))) },
     game("ten-but", "Tízes, de…", "A Ten, But…") { table(TenBut(it("ten-but"))) },
     game("country-city", "Ország-város", "Categories Race") { table(CountryCity(it("country-city"))) },
-    game("who-said-it", "Ki mondta?", "Who Said It?") { table(WhoSaidNet(it("who-said-it"))) },
+    game("who-said-it", "Ki írta?", "Who Wrote It?") { table(WhoSaidNet(it("who-said-it"))) },
     game("two-truths", "Két igaz, egy kamu", "Two Truths and a Lie") { table(TwoTruthsNet(it("two-truths"))) },
-    game("out-of-context", "Kontextus nélkül", "Out of Context") { table(OutOfContext(it("out-of-context"))) },
-    game("tournament", "Bajnokság", "Knockout") { table(Tournament(it("tournament"))) },
+    game("out-of-context", "Kiforgatott szavak", "Twisted Words") { table(OutOfContext(it("out-of-context"))) },
+    game("tournament", "Válaszok csatája", "Battle of Answers") { table(Tournament(it("tournament"))) },
 )
 
 private val Guessing = listOf(
     game("just-one", "Egyetlen szó", "Just One Word") { table(JustOne(it("just-one"))) },
-    game("shades", "Árnyalat", "Shades") { table(Shades()) },
-    game("frequency", "Frekvencia", "Frequency") { table(DialNet(it("frequency"))) },
+    game("shades", "Találd el a színt!", "Find the Colour!") { table(Shades()) },
+    game("frequency", "Hol a skálán?", "Where on the Scale?") { table(DialNet(it("frequency"))) },
     game("know-me", "Ki ismer jobban?", "Who Knows Me?") { table(KnowMe(it("know-me"))) },
     game("emoji-puzzle", "Emojirejtvény", "Emoji Puzzle") { table(EmojiNet(it("emoji"))) },
     game("quiz", "Bulikvíz", "Party Quiz") { table(Quiz(it("quiz"))) },
-    game("harmony", "Összhang", "In Tune") { table(Harmony()) },
+    game("harmony", "Szó nélkül", "Without a Word") { table(Harmony()) },
 )
 
 private val Voting = listOf(
@@ -109,9 +109,9 @@ private val Roles = listOf(
     game("spy", "Kém", "Spy") { table(SpyNet(it("spy"))) },
     game("insider", "Beépített ember", "Insider") { table(InsiderNet(it("insider"))) },
     game("alibi", "Alibi", "Alibi") { table(AlibiNet(it("alibi"))) },
-    game("one-night", "Egy éjszaka", "One Night") { table(OneNight()) },
-    game("traitors-quest", "Árulók: küldetés", "Traitors: Quests") { table(TraitorsQuest()) },
-    game("traitors-law", "Árulók: törvény", "Traitors: The Map") { table(TraitorsLaw()) },
+    game("one-night", "Vérfarkasok", "Werewolves") { table(OneNight()) },
+    game("traitors-quest", "Árulók a küldetésen", "Traitors on a Quest") { table(TraitorsQuest()) },
+    game("traitors-law", "Árulók a hajón", "Traitors on Board") { table(TraitorsLaw()) },
 )
 
 private val Drawings = listOf(
@@ -129,15 +129,15 @@ private val Photos = listOf(
 
 private val Others = listOf(
     game("bingo", "Ismerkedős bingó", "Icebreaker Bingo") { table(Bingo(it("bingo"))) },
-    game("speed-friending", "Körforgó beszélgetés", "Speed Friending") { table(FriendingNet(it("speed-friending"))) },
-    game("fastest-hand", "Gyorsabb kéz", "Fastest Hand") { table(ReflexNet()) },
+    game("speed-friending", "Villámismerkedés", "Speed Friending") { table(FriendingNet(it("speed-friending"))) },
+    game("fastest-hand", "Csapj le!", "Slam It!") { table(ReflexNet()) },
     game("bomb", "Bomba", "Bomb") { table(BombNet(it("bomb"))) },
     game("horse-race", "Lóverseny", "Horse Race") { table(RaceNet()) },
-    game("cup-night", "Sörpong / flip cup kupa", "Beer Pong Cup") { table(CupNight()) },
+    game("cup-night", "Sörpong-bajnokság", "Beer Pong Cup") { table(CupNight()) },
 )
 
 private val Drinking = listOf(
-    game("spinner", "Pörgő", "Spinner") { table(SpinnerNet(it("spinner"))) },
+    game("spinner", "Te jössz!", "You're Up!") { table(SpinnerNet(it("spinner"))) },
     game("kings-cup", "Királykupa", "King's Cup") { table(KingsCupNet()) },
     game("bus", "Busz", "Bus") { table(BusNet()) },
 )
@@ -146,7 +146,7 @@ private val CardTableGames = listOf(
     game("thirty-one", "Harmincegy", "Thirty-One") { table(ThirtyOne()) },
     game("makao", "Makaó", "Makao") { table(Makao()) },
     game("president", "Elnök", "President") { table(President()) },
-    game("duel", "Párbaj", "Showdown") { table(DuelNet()) },
+    game("duel", "Betyárok", "Outlaws") { table(DuelNet()) },
 )
 
 private val BoardGames = listOf(

@@ -43,14 +43,13 @@ val NightInks = listOf(
 @Composable
 fun SecretWord(label: String, word: String, icon: String = "paint-brush") {
     Row(
-        Modifier.fillMaxWidth().background(Palette.yellow.copy(alpha = 0.06f), Radii.large)
-            .border(1.dp, Palette.yellow.copy(alpha = 0.55f), Radii.large).padding(Spacing.large),
+        Modifier.fillMaxWidth().glass(Radii.large, Palette.gold).padding(Spacing.large),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(Modifier.weight(1f)) {
-            Caption(label, Palette.yellow)
-            WholeWords(word, LocalPartyType.current.titleL.copy(color = Palette.yellow), align = TextAlign.Start)
+            Caption(label)
+            WholeWords(word, LocalPartyType.current.titleL.copy(color = Palette.tx), align = TextAlign.Start)
         }
         PartyIcon(icon, grad = IconGrad.YELLOW, size = 34.dp)
     }
@@ -59,14 +58,14 @@ fun SecretWord(label: String, word: String, icon: String = "paint-brush") {
 /** The ways of showing a word, with the one drawn for this turn lit. Nothing to choose: it only tells. */
 @Composable
 fun WayTiles(ways: List<Pair<String, String>>, current: Int) {
+    val accent = sceneAccent
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
         ways.forEachIndexed { index, (icon, name) ->
             val lit = index == current
             val look = if (lit) {
-                Modifier.glow(Palette.teal, Radii.medium, Glow.HINT).background(Accents.teal.brush, Radii.medium)
+                Modifier.glow(accent.glow, Radii.medium, Glow.HINT).sky(accent, Radii.medium)
             } else {
-                Modifier.background(Palette.shine.copy(alpha = 0.04f), Radii.medium)
-                    .border(1.dp, Palette.line2, Radii.medium)
+                Modifier.glass(Radii.medium)
             }
             Column(
                 Modifier.weight(1f).then(look).heightIn(min = 96.dp).padding(Spacing.small),
@@ -92,7 +91,7 @@ fun SwatchRow(colors: List<Color>, chosen: Int, description: (Int) -> String, on
                 Modifier.size(Heights.touch)
                     .selectable(lit, role = Role.RadioButton) { onChoose(index) }
                     .semantics { contentDescription = description(index) }
-                    .then(if (lit) Modifier.border(2.dp, Palette.teal, CircleShape) else Modifier)
+                    .then(if (lit) Modifier.border(2.dp, Palette.shine, CircleShape) else Modifier)
                     .padding(5.dp).background(color, CircleShape),
             )
         }

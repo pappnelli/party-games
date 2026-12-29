@@ -12,15 +12,78 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
     <style>
         html, body, #app { margin: 0; padding: 0; width: 100%; height: 100%; background: #120E1C; overflow: hidden; }
+        @font-face { font-family: Party; src: url(/composeResources/hu.partygames.ui.designsystem.res/font/playfair_italic.ttf); font-display: swap; }
         #loading {
-            text-align: center; padding-top: 40vh; font: 800 32px sans-serif; color: #F7F1FB;
-            background: linear-gradient(90deg, #FF4FA3, #9D7BFF); -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+            position: relative; height: 100%; display: flex; flex-direction: column; align-items: center;
+            justify-content: center; gap: 18px; color: #F7F1FB; overflow: hidden;
+            background: linear-gradient(#4A1550, #2A0D33 50%, #120E1C);
+        }
+        #city {
+            position: absolute; inset: -4%; background: center top / cover; opacity: 0;
+            transition: opacity 1.2s; animation: breathe 24s ease-in-out infinite alternate;
+        }
+        #loading::before {
+            content: ''; position: absolute; inset: 0; z-index: 1;
+            background: radial-gradient(closest-side, rgba(18, 8, 24, .6), rgba(18, 8, 24, .15));
+        }
+        #loading h1 {
+            z-index: 2; margin: 0; font: italic 800 clamp(44px, 12vw, 84px) Party, Georgia, serif;
+            text-shadow: 0 2px 24px rgba(18, 8, 24, .7);
+        }
+        #lights { z-index: 2; display: flex; gap: 26px; padding: 6px; }
+        #lights i {
+            width: 12px; height: 12px; border-radius: 50%; color: #FF4FA3; background: currentColor;
+            box-shadow: 0 0 18px 5px currentColor; opacity: .22; animation: glow 2s ease-in-out infinite;
+        }
+        #lights i:nth-child(even) { color: #FFC857; transform: translateY(4px); }
+        #lights i:nth-child(3) { color: #38E8D0; transform: translateY(4px); }
+        #lights i:nth-child(2) { animation-delay: .4s; }
+        #lights i:nth-child(3) { animation-delay: .8s; }
+        #lights i:nth-child(4) { animation-delay: 1.2s; }
+        #lights i:nth-child(5) { animation-delay: 1.6s; }
+        #line { z-index: 2; margin: 0; min-height: 1.4em; font: 500 16px Outfit, system-ui, sans-serif; }
+        @keyframes glow { 50% { opacity: 1; } }
+        @keyframes breathe { to { transform: scale(1.06); } }
+        @media (prefers-reduced-motion: reduce) {
+            #city, #lights i { animation: none; }
+            #lights i { opacity: .9; }
         }
     </style>
 </head>
 <body>
-<div id="app"><div id="loading">Party Games…</div></div>
+<div id="app">
+    <div id="loading">
+        <div id="city"></div>
+        <h1>Party Games</h1>
+        <div id="lights"><i></i><i></i><i></i><i></i><i></i></div>
+        <p id="line" role="status"></p>
+    </div>
+</div>
+<script>
+    // Another city each time, and a new line every few seconds until the app takes over the page.
+    (() => {
+        const cities = ['berlin', 'budapest', 'ibiza', 'london', 'mexico', 'miami', 'monaco', 'newyork', 'paris',
+            'rio', 'tokyo', 'vegas'];
+        const lines = navigator.language.startsWith('hu')
+            ? ['Hűtjük az italokat…', 'Keverjük a lapokat…', 'Felkapcsoljuk a fényeket…', 'Elrejtjük a kémet…',
+                'Meggyújtjuk a kanócot…', 'Letagadjuk a tavalyi bulit…']
+            : ['Chilling the drinks…', 'Shuffling the cards…', 'Turning on the lights…', 'Hiding the spy…',
+                'Lighting the fuse…', 'Denying last year\'s party…'];
+        const picture = new Image();
+        const city = document.getElementById('city');
+        const line = document.getElementById('line');
+        picture.onload = () => {
+            city.style.backgroundImage = 'url(' + picture.src + ')';
+            city.style.opacity = 1;
+        };
+        picture.src = '/composeResources/hu.partygames.ui.designsystem.res/drawable/city_'
+            + cities[Math.floor(Math.random() * cities.length)] + '.webp';
+        let at = Math.floor(Math.random() * lines.length);
+        const next = () => { line.textContent = lines[at++ % lines.length]; };
+        next();
+        const timer = setInterval(() => line.isConnected ? next() : clearInterval(timer), 2600);
+    })();
+</script>
 <script src="/web.js"></script>
 <script src="/offline.js"></script>
 </body>

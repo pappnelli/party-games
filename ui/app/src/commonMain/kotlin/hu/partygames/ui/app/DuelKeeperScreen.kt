@@ -30,16 +30,15 @@ internal fun DuelKeeperScreen(play: Play<DuelKeeperAction, DuelKeeperView>) {
     val subtitle = if (peeker == null) play.t("párbaj", "showdown") else play.t("titkos szerep", "secret role")
     GameFrame(
         play = play,
-        title = play.t("Párbaj kísérő", "Showdown companion"),
+        title = play.t("Betyárok: életszámláló", "Outlaws: life counter"),
         end = DuelKeeperAction.End,
-        heading = deckHeading(subtitle, "duel!", "${view.players.size}"),
+        heading = deckHeading(subtitle, "${view.players.size}"),
         moment = subtitle,
         actions = {
             if (peeker != null && view.secret != null) {
                 BigButton(
                     text("Láttam, elrejtem", "Got it, hide")[peeker.language],
                     onClick = { play.send(DuelKeeperAction.Hide) },
-                    accent = Accents.green,
                     icon = "eye-slash",
                 )
             }
@@ -54,10 +53,11 @@ internal fun DuelKeeperScreen(play: Play<DuelKeeperAction, DuelKeeperView>) {
 private fun Deal(play: Play<DuelKeeperAction, DuelKeeperView>, peeker: Player) {
     val role = play.view.secret
     if (role == null) {
-        HandOver(peeker, Accents.violet) { play.send(DuelKeeperAction.Peek) }
+        HandOver(peeker) { play.send(DuelKeeperAction.Peek) }
         return
     }
     val language = peeker.language
+    OnlyFor(peeker)
     RoleReveal("shield", peeker.name, role.label[language], Accents.green)
     Centered(role.goal[language])
 }

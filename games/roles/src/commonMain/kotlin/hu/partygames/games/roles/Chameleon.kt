@@ -78,7 +78,7 @@ class Chameleon(private val cards: List<Card>) :
             deck = deck,
             chameleon = context.players.random(context.random).id,
             secretWord = deck.firstOrNull()?.let { context.random.nextInt(it.text.en.topicWords().size) },
-            starter = context.players.random(context.random),
+            starter = context.players.first(),
             totalRounds = minOf(context.rules.number(ChameleonRules.ROUNDS), deck.size),
             finished = deck.isEmpty(),
         )

@@ -1,10 +1,14 @@
 package hu.partygames.ui.app
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.OwnPack
 import hu.partygames.core.model.SavedGroup
@@ -14,17 +18,17 @@ import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.Chip
 import hu.partygames.ui.designsystem.ChipRow
 import hu.partygames.ui.designsystem.Field
-import hu.partygames.ui.designsystem.Palette
-import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
+import hu.partygames.ui.designsystem.RoundIconButton
 import hu.partygames.ui.designsystem.SectionTitle
-import hu.partygames.ui.designsystem.TextLink
+import hu.partygames.ui.designsystem.SideButton
+import hu.partygames.ui.designsystem.Spacing
 
 private const val SMALLEST_GROUP = 2
 
 /** The names on the screen and the ways of the evening, as they would be saved under [name]. */
 fun AppController.groupNow(name: String) = SavedGroup(
     name.trim(),
-    drafts.filter { it.name.isNotBlank() }.map { SavedPlayer(it.name.trim(), it.language) },
+    drafts.filter { it.name.isNotBlank() }.map { SavedPlayer(it.name.trim(), it.language, it.facts) },
     profile,
     houseRules.allNumbers(),
     houseRules.allTexts(),
@@ -41,14 +45,14 @@ fun AppController.saveGroup(name: String) {
 
 fun AppController.useGroup(group: SavedGroup) {
     drafts.clear()
-    drafts.addAll(group.players.map { PlayerDraft(it.name, it.language) })
+    drafts.addAll(group.players.map { PlayerDraft(it.name, it.language, it.facts) })
     useWays(group)
 }
 
 /** Puts the company on this phone for playing over several phones; who has an own phone can be taken off. */
 fun AppController.seatGroup(group: SavedGroup) {
     online.seats.clear()
-    online.seats.addAll(group.players.map { PlayerDraft(it.name, it.language) })
+    online.seats.addAll(group.players.map { PlayerDraft(it.name, it.language, it.facts) })
     useWays(group)
 }
 
@@ -93,34 +97,39 @@ internal fun Groups(controller: AppController) {
                     selected = controller.shows(group),
                 )
             }
-        }
-        controller.groups.firstOrNull { it.name == picked }?.let { group ->
-            TextLink(
-                "${t("Törlés", "Delete")}: ${group.name}",
-                { controller.undo.remove(controller.groups, group, group.name) },
-                color = Palette.err,
-                icon = "trash",
-            )
+            controller.groups.firstOrNull { it.name == picked }?.let { group ->
+                RoundIconButton(
+                    "trash",
+                    "${t("Törlés", "Delete")}: ${group.name}",
+                    { controller.undo.remove(controller.groups, group, group.name) },
+                )
+            }
         }
     }
-    if (controller.players.size < SMALLEST_GROUP) return
+    if (controller.company.size < SMALLEST_GROUP) return
     BodyText(
         t(
             "Mentődik a névsor, a hangulat, a házi szabályok és a bekapcsolt saját paklik.",
             "Saved: names, mood, house rules and which own packs are on.",
         ),
     )
-    Field(name, { name = it.take(OwnPack.MAX_NAME) }, label = t("Társaság neve", "Group name"))
-    PartySecondaryButton(
-        t("Mentés", "Save"),
-        onClick = {
-            controller.saveGroup(name)
-            picked = name.trim()
-            name = ""
-        },
-        enabled = name.isNotBlank(),
-        icon = "floppy-disk",
-    )
+    Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small), verticalAlignment = Alignment.Bottom) {
+        Field(
+            name,
+            { name = it.take(OwnPack.MAX_NAME) },
+            modifier = Modifier.weight(1f),
+            label = t("Társaság neve", "Group name"),
+        )
+        SideButton(
+            t("Mentés", "Save"),
+            onClick = {
+                controller.saveGroup(name)
+                picked = name.trim()
+                name = ""
+            },
+            enabled = name.isNotBlank(),
+        )
+    }
 }
 
 /** The saved companies on the screen for joining a room. */

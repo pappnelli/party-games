@@ -12,7 +12,7 @@ internal val QuestionTwists: Map<String, List<Twist>> = mapOf(
         flip(
             "shield",
             "Pajzs",
-            "Mindenkinek egy pajzsa van az estére: egy lapot átpasszolhat a bal szomszédjára.",
+            "Mindenkinek egy pajzsa van a bulira: egy lapot átpasszolhat a bal szomszédjára.",
             "Shield",
             "Everyone has one shield a game: pass one card on to the player on your left.",
         ),
@@ -244,9 +244,9 @@ internal val QuestionTwists: Map<String, List<Twist>> = mapOf(
         funny(
             "sign",
             "Titkos kézfogás",
-            "Búcsúzás előtt a pár kitalál egy saját kézjelet. Az este végéig azzal köszöntök egymásnak.",
+            "Búcsúzás előtt a pár kitalál egy saját kézjelet. A buli végéig azzal köszöntök egymásnak.",
             "Secret sign",
-            "Invent a greeting before parting and use it for the rest of the night.",
+            "Invent a greeting before parting and use it for the rest of the party.",
         ),
         flip(
             "guess",

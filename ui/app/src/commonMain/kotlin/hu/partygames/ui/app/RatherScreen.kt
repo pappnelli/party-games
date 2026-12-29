@@ -10,6 +10,7 @@ import hu.partygames.ui.designsystem.Chip
 import hu.partygames.ui.designsystem.ChipRow
 import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.ResultBar
+import hu.partygames.ui.designsystem.SecretSign
 import hu.partygames.ui.designsystem.Shout
 import hu.partygames.ui.designsystem.VersusPicker
 import hu.partygames.ui.designsystem.WarnRow
@@ -27,24 +28,23 @@ internal fun WouldYouRatherScreen(play: Play<RatherAction, RatherState>) {
         end = RatherAction.End,
         heading = deckHeading(
             if (result) play.t("eredmény", "result") else play.t("szavazás", "vote"),
-            if (result) "result" else "vote!",
             round,
         ),
         moment = round,
         actions = {
             if (result) {
-                BigButton(play.t("Következő", "Next"), { play.send(RatherAction.Next) }, accent = Accents.teal)
+                BigButton(play.t("Következő", "Next"), { play.send(RatherAction.Next) })
             }
         },
     ) {
         when (view.phase) {
-            RatherPhase.PASS -> HandOver(view.players[view.voter], Accents.teal) { play.send(RatherAction.Start) }
+            RatherPhase.PASS -> HandOver(view.players[view.voter]) { play.send(RatherAction.Start) }
 
             RatherPhase.CHOOSE -> {
                 val voter = view.players[view.voter]
                 val options = card.text[voter.language].split('|')
                 Shout("shuffle", voter.t("Ezt vagy azt?", "Would you rather?"), Accents.teal, IconGrad.TEAL)
-                Centered(voter.t("Titkosan szavazz, aztán add tovább.", "Vote in secret, then pass it on."))
+                SecretSign(voter.t("Titkosan szavazz, add tovább!", "Vote in secret, pass it on!"))
                 VersusPicker(options[0], options[1], { play.send(RatherAction.Choose(it == 0)) })
                 BadCardButton(card.text, voter.language)
             }

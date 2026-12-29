@@ -27,6 +27,7 @@ import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.ScoreRow
 import hu.partygames.ui.designsystem.SectionCard
 import hu.partygames.ui.designsystem.Segmented
+import hu.partygames.ui.designsystem.SettingGroup
 import hu.partygames.ui.designsystem.Shout
 import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
@@ -45,7 +46,7 @@ internal fun CompanionScreen(book: Rulebook, play: Play<ScoreAction, ScoreState>
         play = play,
         title = book.name[play.language],
         end = ScoreAction.End,
-        heading = deckHeading(subtitle, "score", count),
+        heading = deckHeading(subtitle, count),
         moment = "companion",
     ) {
         Segmented(listOf(play.t("Pontok", "Scores"), play.t("Szabályok", "Rules")), if (rules) 1 else 0) {
@@ -89,14 +90,16 @@ private fun ScorePage(book: Rulebook, play: Play<ScoreAction, ScoreState>) {
 @Composable
 private fun Standings(state: ScoreState) {
     val order = state.sides.indices.sortedBy { if (state.lowestWins) state.totals[it] else -state.totals[it] }
-    order.forEachIndexed { place, side ->
-        ScoreRow(
-            place + 1,
-            state.sideName(side),
-            "${state.totals[side]}",
-            leader =
-                state.rounds.isNotEmpty() && side in state.leaders,
-        )
+    SettingGroup {
+        order.forEachIndexed { place, side ->
+            ScoreRow(
+                place + 1,
+                state.sideName(side),
+                "${state.totals[side]}",
+                Palette.lights[side % Palette.lights.size],
+                leader = state.rounds.isNotEmpty() && side in state.leaders,
+            )
+        }
     }
 }
 
@@ -138,7 +141,6 @@ private fun Entry(book: Rulebook, play: Play<ScoreAction, ScoreState>) {
         play.t("Kör rögzítése", "Write down the round"),
         enabled = typed.value.any { it.toIntOrNull() != null },
         onClick = { play.send(ScoreAction.Enter(typed.value.map { it.toIntOrNull() ?: 0 })) },
-        accent = Accents.green,
     )
 }
 

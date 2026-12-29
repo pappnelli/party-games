@@ -7,6 +7,7 @@ import hu.partygames.core.engine.Effect
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
@@ -57,7 +58,15 @@ data class NhieView(
 
 /** Also drives other "pick the players who..." decks, e.g. "Who is most likely to". */
 class NeverHaveIEver(private val deck: List<Card>, id: String = "never-have-i-ever", minPlayers: Int = 2) :
-    GameDefinition<NhieState, NhieAction, NhieView> {
+    GameDefinition<NhieState, NhieAction, NhieView>,
+    Redraws<NhieState> {
+    override fun redraw(state: NhieState, context: ReduceContext): NhieState? {
+        val card = state.card
+        val next = state.upcoming.firstOrNull()
+        if (card == null || next == null || state.confessed.isNotEmpty()) return null
+        return state.copy(card = next, upcoming = state.upcoming.drop(1) + card)
+    }
+
     override val meta = GameMeta(id = id, minPlayers = minPlayers, maxPlayers = 20)
 
     override val rules = RuleSchema(

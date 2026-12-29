@@ -25,7 +25,6 @@ import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.games.drawing.AirPen
-import hu.partygames.games.drawing.Point
 import hu.partygames.games.drawing.SHEET
 import hu.partygames.games.drawing.Stroke
 import hu.partygames.ui.designsystem.NightInks

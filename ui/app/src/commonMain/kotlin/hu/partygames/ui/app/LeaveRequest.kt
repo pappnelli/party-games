@@ -9,6 +9,9 @@ import androidx.compose.runtime.staticCompositionLocalOf
 class LeaveRequest {
     var asked by mutableStateOf(false)
 
+    /** The game is ending because somebody said so, not by itself. */
+    var confirmed = false
+
     /** Whether a game on the screen can put the question; without one, back just goes back. */
     var listening = false
 

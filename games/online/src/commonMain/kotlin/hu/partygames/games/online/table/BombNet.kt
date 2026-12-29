@@ -33,6 +33,10 @@ data class BombNetData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class BombNet(private val cards: List<Card>) : TableGame<BombNetData>() {
     override val meta = meta("bomb", 2)
+    override fun swap(state: TableState<BombNetData>, context: ReduceContext): BombNetData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "ready" } ?: return null
+        return state.data.copy(deck = cards)
+    }
     override val rules = schema(
         rounds(1, 3, 6, 10, default = 3),
         RuleSetting.Choice(BombRules.MODE, listOf(BombRules.CATEGORY, BombRules.SYLLABLE), BombRules.CATEGORY),

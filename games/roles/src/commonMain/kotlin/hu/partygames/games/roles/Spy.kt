@@ -84,7 +84,7 @@ class Spy(private val cards: List<Card>) :
             deck = deck,
             places = places,
             spy = context.players.random(context.random).id,
-            starter = context.players.random(context.random),
+            starter = context.players.first(),
             seconds = context.rules.number(SpyRules.SECONDS),
             totalRounds = minOf(context.rules.number(SpyRules.ROUNDS), deck.size),
             finished = deck.isEmpty(),

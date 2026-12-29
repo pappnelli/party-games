@@ -5,11 +5,13 @@ import hu.partygames.core.content.fitting
 import hu.partygames.core.engine.GameDefinition
 import hu.partygames.core.engine.GameMeta
 import hu.partygames.core.engine.GameView
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.RuleSchema
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
+import hu.partygames.core.engine.nextCard
 import hu.partygames.core.engine.penalties
 import hu.partygames.core.engine.plusPoints
 import hu.partygames.core.engine.toggle
@@ -53,7 +55,14 @@ sealed interface SpinnerAction {
 }
 
 /** The host screen dictates the pace: drink-ifs, dares, short rules and lightning rounds. */
-class Spinner(private val cards: List<Card>) : GameDefinition<SpinnerState, SpinnerAction, SpinnerState> {
+class Spinner(private val cards: List<Card>) :
+    GameDefinition<SpinnerState, SpinnerAction, SpinnerState>,
+    Redraws<SpinnerState> {
+    override fun redraw(state: SpinnerState, context: ReduceContext): SpinnerState? {
+        if (state.finished || state.deck.size < 2) return null
+        return state.copy(deck = state.deck.nextCard(), selected = emptySet())
+    }
+
     override val meta = GameMeta(id = "spinner", minPlayers = 2, maxPlayers = 20)
 
     override val rules = RuleSchema(

@@ -1,13 +1,13 @@
 package hu.partygames.ui.app
 
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.sp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
@@ -21,6 +21,7 @@ import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.ScaleDial
 import hu.partygames.ui.designsystem.Shout
+import hu.partygames.ui.designsystem.Spacing
 
 @Composable
 internal fun FrequencyScreen(play: Play<FrequencyAction, FrequencyState>) {
@@ -37,16 +38,17 @@ internal fun FrequencyScreen(play: Play<FrequencyAction, FrequencyState>) {
         play = play,
         title = gameName(play.language, round),
         end = FrequencyAction.End,
-        heading = deckHeading(subtitle, "freq", "$round · ${view.teamScore} ${play.t("pont", "points")}"),
+        heading = deckHeading(subtitle, "$round · ${view.teamScore} ${play.t("pont", "points")}"),
         moment = "$round · ${view.teamScore}",
         actions = { FrequencyButtons(play) },
     ) {
         when (view.phase) {
-            FrequencyPhase.PASS -> HandOver(view.psychic, Accents.teal) { play.send(FrequencyAction.ShowTarget) }
+            FrequencyPhase.PASS -> HandOver(view.psychic) { play.send(FrequencyAction.ShowTarget) }
 
             FrequencyPhase.SECRET -> {
                 val language = view.psychic.language
                 fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+                OnlyFor(view.psychic)
                 Ends(play, language)
                 ScaleDial(guess = null, target = view.target, zones = view.zones)
                 Centered(t("Jegyezd meg a célt, és találj ki egy kulcsszót!", "Remember the target, think of a clue!"))
@@ -83,11 +85,10 @@ private fun FrequencyButtons(play: Play<FrequencyAction, FrequencyState>) {
         FrequencyPhase.REVEAL -> play.t("Következő", "Next") to FrequencyAction.Next
         FrequencyPhase.PASS -> return
     }
-    BigButton(text, onClick = { play.send(action) }, accent = Accents.teal)
+    BigButton(text, onClick = { play.send(action) })
 }
 
 /** The two extremes, side by side where they fit, under one another where they do not. */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun Ends(play: Play<FrequencyAction, FrequencyState>, language: Language) {
     val view = play.view
@@ -99,8 +100,9 @@ private fun Ends(play: Play<FrequencyAction, FrequencyState>, language: Language
         (listOf(ends[side]) + others.map { spectrum.text[it].split('|')[side] }).joinToString(" / ")
     }
     val style = LocalPartyType.current.bodyL.copy(fontSize = 18.sp, fontWeight = FontWeight.ExtraBold)
-    FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-        Text("‹ $left", style = style, color = Palette.teal)
-        Text("$right ›", style = style, color = Palette.pink)
+    // Each end has its own half, so that a long one can only break on its own side.
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Spacing.large)) {
+        Text("‹ $left", Modifier.weight(1f), style = style, color = Palette.teal)
+        Text("$right ›", Modifier.weight(1f), style = style.copy(textAlign = TextAlign.End), color = Palette.pink)
     }
 }

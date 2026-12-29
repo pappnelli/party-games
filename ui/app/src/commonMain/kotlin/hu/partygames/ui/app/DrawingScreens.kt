@@ -55,12 +55,12 @@ internal fun SketchScreen(play: Play<SketchAction, SketchState>) {
         play = play,
         title = gameName(play.language, turn),
         end = SketchAction.End,
-        heading = deckHeading(subtitle, tag, turn),
+        heading = deckHeading(subtitle, turn),
         moment = turn,
         actions = { SketchButtons(play) },
     ) {
         when (view.phase) {
-            SketchPhase.PASS -> HandOver(performer, Accents.yellow) { play.send(SketchAction.Show) }
+            SketchPhase.PASS -> HandOver(performer) { play.send(SketchAction.Show) }
             SketchPhase.SECRET -> Secret(play)
             SketchPhase.PERFORM, SketchPhase.JUDGE -> Performing(play, ink) { ink = it }
         }
@@ -73,7 +73,8 @@ private fun Secret(play: Play<SketchAction, SketchState>) {
     val card = view.card ?: return
     val performer = view.performer
     Shout(view.technique.icon, view.technique.title(play), Accents.yellow, IconGrad.YELLOW)
-    SecretWord(performer.t("csak te látod", "only you see this"), card.text[performer.language], view.technique.icon)
+    OnlyFor(performer)
+    SecretWord(performer.t("a szavad", "your word"), card.text[performer.language], view.technique.icon)
     BadCardButton(card.text, performer.language)
     if (view.teams) {
         val ways = listOf(Technique.DRAW, Technique.MIME, Technique.DESCRIBE)
@@ -104,7 +105,7 @@ private fun Performing(play: Play<SketchAction, SketchState>, ink: Int, choose: 
     val sheet = view.technique == Technique.DRAW || view.technique == Technique.AIR
     if (running) {
         // With a sheet to draw on the clock stays small.
-        Countdown(view.seconds, view.turn, ring = Accents.yellow.takeUnless { sheet }) {
+        Countdown(view.seconds, view.turn, ring = !sheet) {
             play.send(SketchAction.TimeUp)
         }
     } else {
@@ -143,7 +144,6 @@ private fun SketchButtons(play: Play<SketchAction, SketchState>) {
         SketchPhase.SECRET -> BigButton(
             view.performer.t("Indulhat az idő", "Start the clock"),
             onClick = { play.send(SketchAction.Start) },
-            accent = Accents.yellow,
             icon = "timer",
         )
 

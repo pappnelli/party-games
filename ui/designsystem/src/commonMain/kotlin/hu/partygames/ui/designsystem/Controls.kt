@@ -6,9 +6,11 @@ import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -16,6 +18,8 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.CircleShape
@@ -24,21 +28,26 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.focus.onFocusChanged
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.SolidColor
-import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.onPlaced
+import androidx.compose.ui.layout.positionInParent
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 
-/** A filter or a name to pick. A chosen one is turquoise unless [accent] says otherwise. */
+/** Words to pick, over a thin line; the line lights up under a chosen one. Without [onClick] it only tells. */
 @Composable
 fun Chip(
     text: String,
@@ -46,99 +55,153 @@ fun Chip(
     selected: Boolean = false,
     enabled: Boolean = true,
     error: Boolean = false,
-    accent: Accent = Accents.teal,
     icon: String? = null,
 ) {
-    val shape = Radii.pill
     val source = remember { MutableInteractionSource() }
     val color = when {
         error -> Palette.err
         !enabled -> Palette.tx3
-        selected -> Palette.ink
-        else -> Palette.tx
+        selected -> Palette.tx
+        else -> Palette.tx2
     }
-    val look = if (selected && enabled) {
-        Modifier.glow(accent.glow, shape).background(accent.brush, shape)
-    } else {
-        Modifier.background(Palette.shine.copy(alpha = 0.05f), shape)
-            .border(1.dp, if (error) Palette.err else Palette.line2, shape)
-    }
-    // Without onClick it only shows something.
     val click = if (onClick == null) {
         Modifier
     } else {
-        Modifier.pressable(source)
-            .selectable(
-                selected,
-                source,
-                indication = FocusRing,
-                enabled = enabled,
-                role = Role.Button,
-                onClick = onClick,
-            )
+        Modifier.pressable(source).selectable(
+            selected,
+            source,
+            indication = FocusRing,
+            enabled = enabled,
+            role = Role.Button,
+            onClick = onClick,
+        )
     }
+    val light = sceneAccent.glow
     Row(
-        click.then(look).heightIn(min = Heights.touch).padding(horizontal = Spacing.large),
-        horizontalArrangement = Arrangement.spacedBy(Spacing.small),
+        click.hairline().then(if (selected && enabled) Modifier.padding(horizontal = 4.dp).tube(light) else Modifier)
+            .heightIn(min = Heights.chip)
+            .padding(horizontal = if (selected && enabled) Spacing.small else Spacing.medium),
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        if (icon != null) PartyIcon(icon, grad = if (selected) IconGrad.INK else gradOf(accent), size = 16.dp)
-        val type = LocalPartyType.current
-        Text(text, style = type.button.copy(fontSize = type.bodyM.fontSize), color = color)
+        if (icon != null) PartyIcon(icon, grad = IconGrad.LIGHT, size = 18.dp)
+        val weight = if (selected) FontWeight.SemiBold else FontWeight.Normal
+        Text(text, style = LocalPartyType.current.bodyM.copy(fontSize = 17.sp, fontWeight = weight), color = color)
     }
 }
 
-/** On is pink. The row that holds its label should be the thing that is toggled, where there is one. */
+/** The row that holds its label should be the thing that is toggled, where there is one. */
 @Composable
 fun PartySwitch(checked: Boolean, onChange: (Boolean) -> Unit, enabled: Boolean = true) {
     val still = LocalReducedMotion.current
     val at by animateDpAsState(
-        if (checked) 30.dp else 4.dp,
+        if (checked) 26.dp else 4.dp,
         if (still) snap() else tween(Motion.TAP, easing = Motion.out),
         label = "switch",
     )
-    val shape = Radii.pill
-    val track = if (checked) {
-        Modifier.glow(Palette.pink, shape, Glow.HINT).background(Accents.pink.brush, shape)
-    } else {
-        Modifier.background(Palette.surf3, shape).border(1.dp, Palette.line2, shape)
-    }
+    val light = sceneAccent.glow
+    val track = if (checked) light.copy(alpha = 0.55f) else Palette.shine.copy(alpha = 0.14f)
     Box(
         Modifier.toggleable(checked, enabled = enabled, role = Role.Switch, onValueChange = onChange)
-            .size(width = 60.dp, height = Heights.touch),
+            .size(width = 52.dp, height = Heights.touch),
         contentAlignment = Alignment.CenterStart,
     ) {
-        Box(Modifier.size(width = 60.dp, height = 34.dp).then(track))
-        Box(Modifier.offset(x = at).size(26.dp).background(if (checked) Palette.shine else Palette.tx3, CircleShape))
+        Box(
+            Modifier.size(width = 52.dp, height = 30.dp).background(track, Radii.pill)
+                .border(1.dp, if (checked) Palette.line2 else Palette.line, Radii.pill),
+        )
+        val glow = if (checked) Modifier.glow(light, CircleShape) else Modifier
+        Box(
+            Modifier.offset(x = at).size(22.dp).then(glow)
+                .background(if (checked) Palette.shine else Palette.tx3, CircleShape),
+        )
     }
 }
 
-/** A few options of which one is chosen. */
+/**
+ * A few options of which one is chosen: words over one thin line, lit under the chosen one. They share the width,
+ * and scroll sideways where they do not fit.
+ */
 @Composable
 fun Segmented(options: List<String>, selected: Int, onSelect: (Int) -> Unit) {
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
-        options.forEachIndexed { index, option ->
-            val on = index == selected
-            val shape = Radii.pill
-            val look = if (on) {
-                Modifier.glow(Palette.teal, shape).background(Accents.teal.brush, shape)
-            } else {
-                Modifier.background(Palette.shine.copy(alpha = 0.04f), shape).border(1.dp, Palette.line2, shape)
-            }
-            Box(
-                Modifier.weight(1f).selectable(on, role = Role.RadioButton) { onSelect(index) }.then(look)
-                    .heightIn(min = Heights.touch).padding(horizontal = Spacing.small),
-                contentAlignment = Alignment.Center,
-            ) {
-                val style = LocalPartyType.current.label
-                WholeWords(option, style.copy(color = if (on) Palette.ink else Palette.tx2))
+    val scroll = rememberScrollState()
+    val light = sceneAccent.glow
+    val places = remember(options) { mutableStateMapOf<Int, IntRange>() }
+    val at = places[selected]
+    LaunchedEffect(at) { if (at != null) scroll.scrollTo((at.first + at.last) / 2 - scroll.viewportSize / 2) }
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val wide = maxWidth
+        Row(
+            Modifier.horizontalScroll(scroll).widthIn(min = wide).padding(bottom = 8.dp).hairline()
+                .drawBehind { if (at != null) tube(light, at.first.toFloat(), at.last.toFloat(), size.height) }
+                .padding(horizontal = 2.dp),
+            horizontalArrangement = Arrangement.SpaceAround,
+        ) {
+            options.forEachIndexed { index, option ->
+                Word(option, index == selected, { onSelect(index) }) { places[index] = it }
             }
         }
     }
 }
 
+@Composable
+private fun Word(text: String, on: Boolean, onClick: () -> Unit, onPlace: (IntRange) -> Unit) {
+    Box(
+        Modifier.onPlaced {
+            val from = it.positionInParent().x.toInt()
+            onPlace(from..from + it.size.width)
+        }.selectable(on, role = Role.RadioButton, onClick = onClick)
+            .heightIn(min = Heights.touch).widthIn(min = Heights.touch).padding(horizontal = 10.dp),
+        contentAlignment = Alignment.Center,
+    ) {
+        val style = LocalPartyType.current.bodyM.copy(
+            fontSize = 17.sp,
+            fontWeight = if (on) FontWeight.SemiBold else FontWeight.Normal,
+        )
+        val color = if (on) Palette.tx else Palette.tx2
+        val shown = text.replaceFirstChar { it.uppercase() }
+        Text(shown, style = style.lit(Palette.shadow), color = color, maxLines = 1, softWrap = false)
+    }
+}
+
+/** As many letters fit beside each other on a narrow phone; more go on two lines. */
+private const val ONE_LINE = 36
+
+/** A line that leads somewhere: its name, what is set there now, and an arrow. */
+@Composable
+fun LinkRow(title: String, onClick: () -> Unit, value: String = "", icon: String? = null) {
+    val type = LocalPartyType.current
+    val source = remember { MutableInteractionSource() }
+    Row(
+        Modifier.fillMaxWidth().pressable(source)
+            .clickable(source, indication = FocusRing, role = Role.Button, onClick = onClick)
+            .hairline().heightIn(min = 50.dp),
+        horizontalArrangement = Arrangement.spacedBy(Spacing.small),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        icon?.let { PartyIcon(it, grad = IconGrad.LIGHT, size = 20.dp) }
+        val name = type.bodyM.copy(fontSize = 17.sp, fontWeight = FontWeight.Medium)
+        if (title.length + value.length > ONE_LINE) {
+            Column(Modifier.weight(1f).padding(vertical = Spacing.small)) {
+                Text(title, style = name, color = Palette.tx)
+                Text(value, style = type.bodyM, color = Palette.tx2)
+            }
+        } else {
+            Text(title, style = name, color = Palette.tx)
+            Text(
+                value,
+                Modifier.weight(1f).padding(vertical = Spacing.small),
+                style = type.bodyM,
+                color = Palette.tx2,
+                textAlign = TextAlign.End,
+            )
+        }
+        PartyIcon("caret-right", grad = IconGrad.LIGHT, size = 16.dp)
+    }
+}
+
 /**
- * A text field: turquoise ring when typing, red with a hint when wrong.
+ * A text field: a line that lights up when typing, red with a hint when wrong.
  *
  * @param placeholder shown while empty.
  */
@@ -153,17 +216,14 @@ fun Field(
     error: Boolean = false,
     enabled: Boolean = true,
     singleLine: Boolean = true,
+    /** Where several longer answers stand under each other, each starts low and grows with its text. */
+    low: Boolean = false,
     keyboard: KeyboardOptions = KeyboardOptions.Default,
     actions: KeyboardActions = KeyboardActions.Default,
 ) {
     var focused by remember { mutableStateOf(false) }
     val type = LocalPartyType.current
-    val shape = Radii.field
-    val frame = when {
-        error -> Palette.err
-        focused -> Palette.teal
-        else -> Palette.fieldLine
-    }
+    val light = if (error) Palette.err else sceneAccent.glow
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Spacing.small)) {
         BasicTextField(
             value,
@@ -173,22 +233,20 @@ fun Field(
             singleLine = singleLine,
             keyboardOptions = keyboard,
             keyboardActions = actions,
-            textStyle = type.bodyM.copy(color = if (enabled) Palette.tx else Palette.tx3),
-            cursorBrush = SolidColor(Palette.teal),
+            textStyle = type.bodyL.copy(color = if (enabled) Palette.tx else Palette.tx3),
+            cursorBrush = SolidColor(Palette.shine),
             // The label belongs to the field: tapping it starts typing, and a screen reader reads it with it.
             decorationBox = { inner ->
-                Column(verticalArrangement = Arrangement.spacedBy(Spacing.small)) {
-                    label?.let { Text(it.uppercase(), style = type.label, color = Palette.tx2) }
+                Column(verticalArrangement = Arrangement.spacedBy(Spacing.tiny)) {
+                    label?.let { Text(it, style = type.label.copy(fontSize = 15.sp), color = Palette.tx2) }
                     Box(
                         Modifier.fillMaxWidth()
-                            .then(if (focused) Modifier.glow(Palette.teal, shape, Glow.HINT) else Modifier)
-                            .background(Palette.fieldFill, shape)
-                            .border(if (focused || error) 2.dp else 1.5.dp, frame, shape)
-                            .heightIn(min = if (singleLine) Heights.field else 110.dp)
-                            .padding(horizontal = Spacing.large, vertical = Spacing.medium),
+                            .then(if (focused || error) Modifier.tube(light) else Modifier.hairline())
+                            .heightIn(min = if (singleLine || low) Heights.touch else 96.dp)
+                            .padding(horizontal = 2.dp, vertical = Spacing.medium),
                         contentAlignment = if (singleLine) Alignment.CenterStart else Alignment.TopStart,
                     ) {
-                        if (value.isEmpty()) placeholder?.let { Text(it, style = type.bodyM, color = Palette.tx3) }
+                        if (value.isEmpty()) placeholder?.let { Text(it, style = type.bodyL, color = Palette.tx3) }
                         inner()
                     }
                 }
@@ -198,30 +256,15 @@ fun Field(
     }
 }
 
-/** Something to look out for (yellow) or something that went wrong (red), always with an icon. */
+/** Something to look out for, or in red something that went wrong, always with an icon. */
 @Composable
 fun Notice(text: String, error: Boolean = false) {
-    val shape = Radii.field
-    val color = if (error) Palette.err else Palette.yellow
     Row(
-        Modifier.fillMaxWidth().background(color.copy(alpha = 0.08f), shape)
-            .border(1.dp, color.copy(alpha = 0.6f), shape).padding(horizontal = 14.dp, vertical = Spacing.medium),
+        Modifier.fillMaxWidth().glass(Radii.field, if (error) Palette.err else Palette.gold)
+            .padding(horizontal = 14.dp, vertical = Spacing.medium),
         horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        PartyIcon("warning", grad = if (error) IconGrad.PINK else IconGrad.YELLOW, size = 20.dp)
-        Text(text, style = LocalPartyType.current.bodyM, color = color)
+        PartyIcon("warning", grad = IconGrad.LIGHT, size = 20.dp)
+        Text(text, style = LocalPartyType.current.bodyM, color = Palette.tx)
     }
-}
-
-/** A stencil label stuck on askew. */
-@Composable
-fun Sticker(text: String, brush: Brush = Accents.yellow.brush) {
-    val type = LocalPartyType.current
-    Text(
-        text.uppercase(),
-        Modifier.graphicsLayer { rotationZ = -4f }.background(brush)
-            .padding(horizontal = Spacing.large, vertical = Spacing.small),
-        style = type.titleM.copy(fontFamily = type.fonts.punk, color = Palette.ink),
-        textAlign = TextAlign.Center,
-    )
 }

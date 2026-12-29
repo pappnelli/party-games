@@ -8,6 +8,7 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.LinearGradientShader
+import androidx.compose.ui.graphics.RadialGradientShader
 import androidx.compose.ui.graphics.Shader
 import androidx.compose.ui.graphics.ShaderBrush
 import androidx.compose.ui.unit.dp
@@ -16,55 +17,52 @@ import kotlin.math.abs
 import kotlin.math.cos
 import kotlin.math.sin
 
-// The one source of every colour, size and timing: design/tokens.json and ds.css.
+// The one source of every colour, size and timing.
 
 /** Surfaces, text and the neon colours. Nothing is pure white or pure black. */
 object Palette {
-    val deep = Color(0xFF0C0914)
-    val bg = Color(0xFF120E1C)
-    val surf = Color(0xFF1B1528)
-    val surf2 = Color(0xFF241C34)
-    val surf3 = Color(0xFF2E2442)
-    val line = Color(0x1FF2EEFA)
-    val line2 = Color(0x3DF2EEFA)
-    val tx = Color(0xFFF7F1FB)
-    val tx2 = Color(0xFFC9C0DC)
-    val tx3 = Color(0xFF9A90B0)
-    val ink = Color(0xFF1A0B24)
-    val err = Color(0xFFFF5A6E)
-    val pink = Color(0xFFFF4FA3)
-    val violet = Color(0xFF9D7BFF)
-    val orange = Color(0xFFFFB03D)
-    val coral = Color(0xFFFF4F7B)
-    val teal = Color(0xFF38E8D0)
-    val blue = Color(0xFF4FA8FF)
-    val yellow = Color(0xFFFFE55C)
-    val amber = Color(0xFFFF8A3D)
-    val green = Color(0xFF9BF26A)
-    val magenta = Color(0xFFE36BFF)
-    val gold = Color(0xFFFFD23F)
-    val peach = Color(0xFFFFC2A8)
-    val lilac = Color(0xFFD9C2FF)
-    val aqua = Color(0xFFA8F5EC)
-    val rose = Color(0xFFFFB8DC)
+    val deep = Color(0xFF100611)
+    val bg = Color(0xFF170A18)
+    val surf = Color(0xFF2A1029)
+    val surf2 = Color(0xFF371737)
+    val surf3 = Color(0xFF47234A)
+    val line = Color(0x29FFF0EB)
+    val line2 = Color(0x52FFF0EB)
+    val tx = Color(0xFFFFF3E8)
+    val tx2 = Color(0xFFECD2D8)
+    val tx3 = Color(0xFFCBA9B8)
+    val ink = Color(0xFF2A0A1E)
+    val err = Color(0xFFFF6A6A)
+    val pink = Color(0xFFFF4F8F)
+    val violet = Color(0xFFA56BFF)
+    val orange = Color(0xFFFFB13D)
+    val coral = Color(0xFFFF5A4D)
+    val teal = Color(0xFF25D6C3)
+    val blue = Color(0xFF4D7DFF)
+    val yellow = Color(0xFFFFE09A)
+    val amber = Color(0xFFFF9A56)
+    val green = Color(0xFFA5DE6B)
+    val magenta = Color(0xFFFF6AD5)
+    val gold = Color(0xFFFFD07A)
 
-    /** The italic subtitle under a screen title. */
-    val blush = Color(0xFFFFD9EC)
+    /** The quiet line under a screen title. */
+    val blush = Color(0xFFFFD9DE)
 
     /** Shade over what a dialog covers. */
-    val scrim = Color(0xBD0C0914)
+    val scrim = Color(0x9E120614)
 
-    /** Highlight and shadow on a jelly button or a card. */
-    val plum = Color(0xFF2B1046)
+    /** The warm shade laid over a picture so that words can be read on it. */
+    val plum = Color(0xFF5A1048)
 
     /** One colour per finger zone; the name in it says who it is too. */
     val zones = listOf(Color(0xFFD6336C), Color(0xFF1C7ED6), Color(0xFF2F9E44), Color(0xFFE8590C))
-    val shine = Color(0xFFFFF4FB)
-    val shadow = Color(0xFF080412)
-    val fieldFill = Color(0xFF150F20)
-    val fieldLine = Color(0xFF6F6588)
-    val panelTop = Color(0xFF1E1730)
-    val panelBottom = Color(0xFF17111F)
+    val shine = Color(0xFFFFF3DD)
+    val shadow = Color(0xFF0C040D)
+    val fieldFill = Color(0xFF2A1029)
+    val fieldLine = Color(0xFFA98795)
+
+    /** Each player's own light, in the order they sit. */
+    val lights = listOf(orange, teal, pink, violet, Color(0xFF6F98FF), green, Color(0xFFFF8566), yellow)
 }
 
 /** A CSS `linear-gradient(<angle>deg, ...)` over whatever size it paints. */
@@ -83,6 +81,20 @@ class CssGradient(private val angle: Float, private val colors: List<Color>, pri
     private companion object {
         const val HALF_TURN = 180f
     }
+}
+
+/** A light in a corner of whatever it paints; [x], [y] and [reach] are shares of its size. */
+internal class SpotLight(
+    private val color: Color,
+    private val x: Float,
+    private val y: Float,
+    private val reach: Float,
+) : ShaderBrush() {
+    override fun createShader(size: Size): Shader = RadialGradientShader(
+        Offset(size.width * x, size.height * y),
+        (size.width * reach).coerceAtLeast(1f),
+        listOf(color, color.copy(alpha = 0f)),
+    )
 }
 
 private const val DIAGONAL = 135f
@@ -114,24 +126,7 @@ object Accents {
     val green = Accent(Palette.green, Palette.teal)
 
     /** Only VIP, awards and jackpots. */
-    val gold = Accent(Color(0xFFFFE27A), Color(0xFFFFB347))
-}
-
-object Gradients {
-    val prism: Brush = CssGradient(
-        angle = 110f,
-        colors = listOf(Palette.pink, Palette.violet, Palette.blue, Palette.teal, Palette.green),
-        stops = listOf(0f, 0.3f, 0.6f, 0.85f, 1f),
-    )
-    val miami: Brush = CssGradient(
-        angle = DIAGONAL,
-        colors = listOf(Palette.rose, Palette.peach, Palette.lilac, Palette.aqua),
-        stops = listOf(0f, 0.35f, 0.65f, 1f),
-    )
-
-    /** Screen titles. */
-    val title: Brush = CssGradient(120f, listOf(Palette.pink, Palette.magenta, Palette.violet))
-    val panel: Brush = CssGradient(165f, listOf(Palette.panelTop, Palette.panelBottom))
+    val gold = Accent(Palette.gold, Palette.orange)
 }
 
 /** Spacing on a 4 dp grid. */
@@ -147,8 +142,9 @@ object Spacing {
 
 object Radii {
     val small = RoundedCornerShape(12.dp)
-    val medium = RoundedCornerShape(20.dp)
+    val medium = RoundedCornerShape(24.dp)
     val large = RoundedCornerShape(28.dp)
+    val sheet = RoundedCornerShape(topStart = 32.dp, topEnd = 32.dp)
     val field = RoundedCornerShape(16.dp)
     val pill = RoundedCornerShape(percent = 50)
 }
@@ -157,8 +153,11 @@ object Radii {
 object Heights {
     val touch = 48.dp
     val field = 56.dp
-    val secondary = 56.dp
-    val button = 64.dp
+    val secondary = 48.dp
+    val button = 56.dp
+
+    /** A chip is drawn this high; Compose still gives the finger 48 dp. */
+    val chip = 44.dp
 }
 
 /** Timings in milliseconds and the three curves. */

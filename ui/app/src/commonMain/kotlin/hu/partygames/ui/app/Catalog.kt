@@ -59,7 +59,7 @@ private fun questionGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         Spinner(deck("spinner")),
         GameFamily.QUESTIONS,
-        text("Pörgő", "Spinner"),
+        text("Te jössz!", "You're Up!"),
         text(
             "A telefon diktál: igyál, ha… csináld meg… új szabály!",
             "The phone calls the shots: drinks, dares, rules!",
@@ -162,7 +162,7 @@ private fun quickGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         HeadsUp(deck("heads-up")),
         GameFamily.QUICK,
-        text("Homlokra!", "Heads Up!"),
+        text("Homlokra!", "On Your Forehead"),
         text("A szó a homlokodon, a többiek körülírják.", "The word is on your forehead, others describe it."),
         mapOf(HeadsUpRules.SECONDS to Seconds, HeadsUpRules.ROUNDS to TurnsEach),
     ) { HeadsUpScreen(it) },
@@ -186,7 +186,7 @@ private fun performanceGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         Frequency(deck("frequency")),
         GameFamily.SCALE,
-        text("Frekvencia", "Frequency"),
+        text("Hol a skálán?", "Where on the Scale?"),
         text("Egy kulcsszóból találjátok el a célt a skálán!", "Hit the target on the scale from one clue!"),
         mapOf(
             FrequencyRules.ROUNDS to Rounds,
@@ -243,7 +243,7 @@ private fun secretGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         Murderer(),
         GameFamily.ROLES,
-        text("Gyilkosos", "Murder in the Dark"),
+        text("Ki a gyilkos?", "Who Is the Murderer?"),
         text("A telefon a mesélő. Ki a gyilkos?", "The phone narrates. Who is the murderer?"),
         mapOf(
             MurdererRules.MURDERERS to RuleText(text("Gyilkosok száma", "Number of murderers")),

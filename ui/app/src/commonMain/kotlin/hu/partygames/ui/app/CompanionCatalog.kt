@@ -23,7 +23,7 @@ private fun scoreCompanions() = Rulebooks.map { book ->
 private fun duelCompanion() = GameEntry(
     DuelKeeper(),
     GameFamily.COMPANION,
-    text("Párbaj kísérő", "Showdown companion"),
+    text("Betyárok: életszámláló", "Outlaws: life counter"),
     text("Titkos oldalakat oszt és számolja az életet.", "Deals the hidden sides and counts the lives."),
     mapOf(DuelKeeperRules.LIFE to RuleText(text("Kezdő élet", "Lives at the start"))),
 ) { DuelKeeperScreen(it) }

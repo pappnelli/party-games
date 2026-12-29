@@ -27,14 +27,12 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.Player
 import hu.partygames.games.quick.FastestAction
 import hu.partygames.games.quick.FastestPhase
 import hu.partygames.games.quick.FastestState
 import hu.partygames.games.quick.Stimulus
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Glow
@@ -54,7 +52,8 @@ internal fun FastestHandScreen(play: Play<FastestAction, FastestState>) {
     val view = play.view
     val send by rememberUpdatedState(play.send)
     val platform = LocalPlatform.current
-    if (view.phase == FastestPhase.WAIT) {
+    val pictures = view.signal?.pictures.orEmpty()
+    if (view.phase == FastestPhase.WAIT || (view.phase == FastestPhase.GO && pictures.isNotEmpty())) {
         LaunchedEffect(view.round, view.step) {
             delay(view.delayMillis)
             platform.tick()
@@ -67,14 +66,14 @@ internal fun FastestHandScreen(play: Play<FastestAction, FastestState>) {
         play = play,
         title = gameName(play.language, round),
         end = FastestAction.End,
-        heading = play.quickHeading("fast!", round),
+        heading = quickHeading(round),
         moment = round,
         actions = {
             if (view.phase == FastestPhase.READY) {
-                BigButton(play.t("Indulhat", "Start"), { send(FastestAction.Arm) }, accent = Accents.orange)
+                BigButton(play.t("Indulhat", "Start"), { send(FastestAction.Arm) })
             }
             if (view.phase == FastestPhase.RESULT) {
-                BigButton(play.t("Következő", "Next"), { send(FastestAction.Next) }, accent = Accents.orange)
+                BigButton(play.t("Következő", "Next"), { send(FastestAction.Next) })
             }
         },
     ) {
@@ -128,7 +127,8 @@ private fun headline(play: Play<FastestAction, FastestState>): Pair<String, Colo
 
         FastestPhase.RESULT -> (
             view.winner?.name
-                ?: play.t("Korán: ${view.falseStart?.name}", "Too early: ${view.falseStart?.name}")
+                ?: view.falseStart?.let { play.t("Elsiette: ${it.name}", "Wrong moment: ${it.name}") }
+                ?: play.t("Lecsúszott!", "Missed it!")
             ) to Palette.gold
     }
 }
@@ -139,7 +139,7 @@ private val Tints = listOf(Palette.err, Palette.teal, Palette.green, Palette.yel
 internal fun Picture(picture: Stimulus, language: Language) {
     val mouse = picture.mouse
     if (mouse != null) {
-        Track(mouse, language)
+        Maze(mouse, language)
         return
     }
     val style = LocalPartyType.current.displayM.copy(textAlign = TextAlign.Center)
@@ -151,29 +151,6 @@ internal fun Picture(picture: Stimulus, language: Language) {
         autoSize = TextAutoSize.StepBased(minFontSize = 14.sp, maxFontSize = 40.sp),
     )
 }
-
-/** The mouse on its way to the cheese. */
-@Composable
-private fun Track(away: Int, language: Language) {
-    val here = LocalizedText("egér", "mouse")[language]
-    val cheese = LocalizedText("sajt", "cheese")[language]
-    Row(horizontalArrangement = Arrangement.spacedBy(Spacing.tiny)) {
-        for (place in STEPS downTo 0) {
-            val mouse = place == away
-            val color = if (place == 0) Palette.yellow else Palette.line2
-            Box(
-                Modifier.size(62.dp).border(2.dp, if (mouse) Palette.tx else color, Radii.field),
-                contentAlignment = Alignment.Center,
-            ) {
-                val word = listOfNotNull(here.takeIf { mouse }, cheese.takeIf { place == 0 }).joinToString("\n")
-                val style = LocalPartyType.current.bodyM.copy(textAlign = TextAlign.Center)
-                Text(word, style = style, color = if (mouse) Palette.tx else Palette.yellow)
-            }
-        }
-    }
-}
-
-private const val STEPS = 4
 
 /** One player's part of the screen. */
 @Composable

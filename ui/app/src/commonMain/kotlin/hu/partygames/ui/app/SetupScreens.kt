@@ -1,40 +1,28 @@
 package hu.partygames.ui.app
 
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.model.Language
 import hu.partygames.games.online.table.BoardRules
-import hu.partygames.ui.designsystem.Accents
+import hu.partygames.games.online.table.CupRules
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.BigTitle
 import hu.partygames.ui.designsystem.BodyText
-import hu.partygames.ui.designsystem.Chip
-import hu.partygames.ui.designsystem.ChipRow
+import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.Field
 import hu.partygames.ui.designsystem.Heading
-import hu.partygames.ui.designsystem.HudPart
-import hu.partygames.ui.designsystem.IconGrad
-import hu.partygames.ui.designsystem.LocalPartyType
+import hu.partygames.ui.designsystem.LinkRow
 import hu.partygames.ui.designsystem.Notice
-import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PartyDialog
-import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
-import hu.partygames.ui.designsystem.SectionCard
-import hu.partygames.ui.designsystem.SectionTitle
-import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.Segmented
 import hu.partygames.ui.designsystem.TextLink
 import hu.partygames.ui.designsystem.ToggleCard
 
@@ -45,25 +33,27 @@ internal fun GameSetupScreen(controller: AppController) {
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val game = controller.game
     var askAge by remember { mutableStateOf(false) }
-    val hasRules = game.definition.rules.settings.isNotEmpty()
-    val hud = listOfNotNull(
-        HudPart(game.family.title[language], Palette.pink),
-        HudPart("${game.minPlayers}–${game.maxPlayers} ${t("fő", "people")}"),
-        Minutes[game.id]?.let { HudPart("~$it ${t("perc", "min")}", Palette.teal) },
-    )
-
+    // Those who already sit in a room are asked to play on their own phones.
+    var apart by remember(game.id) { mutableStateOf(game.forRooms && controller.online.inRoom) }
     PartyScreen(
-        title = game.name[language],
+        title = "",
         heading = Heading(
-            subtitle = t("házi szabályok", "house rules").takeIf { hasRules },
-            tag = "rules",
             onBack = { controller.back() },
             backLabel = s.back,
-            hud = hud,
+            code = Minutes[game.id]?.let { "~$it ${t("perc", "min")}" },
+            small = true,
+            low = true,
         ),
         bottomBar = {
+            if (apart) {
+                BigButton(t("Tovább a szobába", "On to the room"), { controller.playInRoom(game) }, icon = "broadcast")
+                return@PartyScreen
+            }
             if (controller.noCards) Notice(s.noCards)
-            BigButton(s.start, icon = "martini", onClick = {
+            if (!controller.enoughPlayers) {
+                Notice("${s.needPlayers}: ${game.minPlayers}–${game.maxPlayers}")
+            }
+            BigButton(s.start, enabled = controller.enoughPlayers, onClick = {
                 if (controller.profile.drinking > 0 && !controller.adultsConfirmed) {
                     askAge = true
                 } else {
@@ -72,21 +62,42 @@ internal fun GameSetupScreen(controller: AppController) {
             })
         },
     ) {
-        val about = @Composable {
+        Column {
+            BigTitle(game.name[language], if (game.name[language].length > LONG_NAME) 46 else 64)
             BodyText(game.summary[language])
-            TwistPicker(controller, game.id)
         }
-        if (!hasRules) {
-            about()
+        if (game.forRooms) {
+            val ways = listOf(t("Egy telefonon", "On one phone"), t("Mindenki a sajátján", "On your own phones"))
+            Segmented(ways, if (apart) 1 else 0) { apart = it == 1 }
+        }
+        if (apart) {
+            BodyText(
+                t(
+                    "Egy szobában játsszátok, mindenki csak a saját lapjait látja. A szabályokat ott állíthatjátok.",
+                    "Played in a room, where all see only their own cards. The rules are set there.",
+                ),
+            )
             return@PartyScreen
         }
+        // Generated from the game's rule schema: new rules show up without new screens.
+        // How large the teams are is no question once they are put together.
+        val agreed = controller.teamsOf(game.id).isNotEmpty()
+        val settings = game.definition.rules.settings.filterNot { agreed && it.key == CupRules.TEAM }
         TwoColumns(
-            first = { about() },
+            first = { settings.forEach { setting -> RuleEditor(controller, setting) } },
             second = {
-                // Generated from the game's rule schema: new rules show up without new screens.
-                game.definition.rules.settings.forEach { setting -> RuleEditor(controller, setting) }
-                RuleSets(controller, game.id, game.id)
-                TextLink(s.defaults, { controller.houseRules.reset(game.id) }, icon = "arrow-counter-clockwise")
+                WhoPlays(controller)
+                if (game.id in TeamGames) TeamsForGame(controller)
+                StarterRow(t("Ki kezd?", "Who starts?"), controller.players, controller.starter) {
+                    controller.starter = it
+                }
+                Column {
+                    TwistPicker(controller, game.id)
+                    if (settings.isNotEmpty()) SavedRules(controller, game.id, game.id)
+                }
+                if (controller.evening.mixing) {
+                    TextLink(t("Kihagyjuk ezt", "Skip this one"), { controller.playNextInMix() }, icon = "fast-forward")
+                }
             },
         )
     }
@@ -94,18 +105,15 @@ internal fun GameSetupScreen(controller: AppController) {
     if (askAge) {
         PartyDialog(
             onDismiss = { askAge = false },
-            accent = Palette.gold,
-            icon = "champagne",
             title = s.adultTitle,
             body = s.adultBody,
-            sticker = "18+ only",
         ) {
-            BigButton(s.adultYes, accent = Accents.gold, icon = "cheers", onClick = {
+            BigButton(s.adultYes, onClick = {
                 askAge = false
                 controller.adultsConfirmed = true
                 controller.startGame()
             })
-            PartySecondaryButton(s.adultNo, icon = "drop", onClick = {
+            PartySecondaryButton(s.adultNo, onClick = {
                 askAge = false
                 controller.profile = controller.profile.copy(drinking = 0)
                 controller.startGame()
@@ -113,6 +121,8 @@ internal fun GameSetupScreen(controller: AppController) {
         }
     }
 }
+
+private const val LONG_NAME = 12
 
 @Composable
 private fun RuleEditor(controller: AppController, setting: RuleSetting) {
@@ -135,7 +145,7 @@ private fun RuleEditor(controller: AppController, setting: RuleSetting) {
     } else if (choice.allowsText && !open) {
         val own = rules.text(id, setting.key)
         val chosen = info?.options?.get(value)?.get(language).orEmpty()
-        FoldedRule(label, if (own.isEmpty()) chosen else "$chosen · $own") { open = true }
+        LinkRow(label, { open = true }, if (own.isEmpty()) chosen else "$chosen · $own")
     } else {
         ChoiceRule(controller, choice, label)
     }
@@ -148,44 +158,16 @@ private fun ChoiceRule(controller: AppController, choice: RuleSetting.Choice, la
     val id = controller.game.id
     val value = rules.value(id, choice)
     val info = controller.game.ruleTexts[choice.key]
-    SectionCard {
-        RuleName(label)
-        ChipRow {
-            choice.options.forEach { option ->
-                val name = info?.options?.get(option)?.get(language) ?: option.toString()
-                Chip(name, { rules.set(id, choice.key, option) }, selected = value == option)
-            }
-        }
+    Column {
+        Caption(label)
+        val names = choice.options.map { info?.options?.get(it)?.get(language) ?: it.toString() }
+        Segmented(names, choice.options.indexOf(value)) { rules.set(id, choice.key, choice.options[it]) }
         if (choice.allowsText) {
             Field(
                 value = rules.text(id, choice.key),
                 onChange = { rules.setText(id, choice.key, it.take(120)) },
                 label = strings(language).ownWording,
             )
-        }
-    }
-}
-
-@Composable
-private fun RuleName(text: String) {
-    val style = LocalPartyType.current.titleM.copy(fontSize = LocalPartyType.current.bodyM.fontSize * 1.06f)
-    Text(text, style = style, color = Palette.tx)
-}
-
-/** A long rule shown as one line until it is wanted. */
-@Composable
-private fun FoldedRule(label: String, chosen: String, onOpen: () -> Unit) {
-    SectionCard(onClick = onOpen) {
-        Row(
-            horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            PartyIcon("pencil-simple", grad = IconGrad.TEAL, size = 20.dp)
-            Column(Modifier.weight(1f)) {
-                RuleName(label)
-                BodyText(chosen)
-            }
-            PartyIcon("caret-right", grad = IconGrad.TEAL, size = 16.dp)
         }
     }
 }

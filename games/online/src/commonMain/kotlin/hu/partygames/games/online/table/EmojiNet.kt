@@ -25,8 +25,14 @@ data class EmojiData(
  * "Emoji puzzle" over several phones: everyone gets a secret title and spells it in emojis, then the others
  * guess them one by one. Steps "compose", "guess:N", "shown:N".
  */
+// One function for each step the table takes; splitting the game would only hide the rules.
+@Suppress("TooManyFunctions")
 class EmojiNet(private val cards: List<Card>) : TableGame<EmojiData>() {
     override val meta = meta("emoji-puzzle", 3, 12)
+    override fun swap(state: TableState<EmojiData>, context: ReduceContext): EmojiData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "compose" } ?: return null
+        return reopened(state, state.data.copy(deck = cards), context)
+    }
     override val rules = schema()
 
     override fun deal(context: SetupContext): Pair<EmojiData, Int> {

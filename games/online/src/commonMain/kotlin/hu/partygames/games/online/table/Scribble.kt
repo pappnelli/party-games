@@ -28,6 +28,10 @@ data class ScribbleData(
 @Suppress("TooManyFunctions") // One function per hook of the template.
 class QuickSketchNet(private val cards: List<Card>, private val air: Boolean = false) : TableGame<ScribbleData>() {
     override val meta = meta(if (air) "air-draw" else "quick-sketch", 3, 12)
+    override fun swap(state: TableState<ScribbleData>, context: ReduceContext): ScribbleData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "draw" } ?: return null
+        return state.data.copy(deck = cards)
+    }
     override val rules = if (air) {
         schema(
             rounds(1, 2, 3, default = 1),

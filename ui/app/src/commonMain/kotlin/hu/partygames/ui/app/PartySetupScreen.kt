@@ -3,9 +3,9 @@ package hu.partygames.ui.app
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.text.KeyboardOptions
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -16,25 +16,25 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
+import hu.partygames.core.model.EveningStage
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.ProfilePreset
 import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.Chip
 import hu.partygames.ui.designsystem.ChipRow
 import hu.partygames.ui.designsystem.EmptyState
 import hu.partygames.ui.designsystem.Field
 import hu.partygames.ui.designsystem.Heading
-import hu.partygames.ui.designsystem.HudPart
-import hu.partygames.ui.designsystem.IconGrad
-import hu.partygames.ui.designsystem.LocalPartyType
+import hu.partygames.ui.designsystem.LinkRow
 import hu.partygames.ui.designsystem.Notice
+import hu.partygames.ui.designsystem.Orb
 import hu.partygames.ui.designsystem.Palette
-import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.RoundIconButton
-import hu.partygames.ui.designsystem.SectionCard
 import hu.partygames.ui.designsystem.SectionTitle
+import hu.partygames.ui.designsystem.Segmented
 import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
 import hu.partygames.ui.designsystem.ToggleCard
@@ -48,41 +48,61 @@ internal fun PartySetupScreen(controller: AppController) {
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val game = controller.game
     var tooFew by remember { mutableStateOf(false) }
-    if (tooFew && controller.players.size < game.minPlayers) {
+    val waiting = controller.naming
+    if (waiting && tooFew && controller.players.size < game.minPlayers) {
         FewPlayersScreen(controller) { tooFew = false }
         return
     }
     val mixed = controller.drafts.map { it.language }.distinct().size > 1
-    val hud = listOfNotNull(
-        HudPart("${controller.players.size} ${t("játékos", "players")}", Palette.pink),
-        HudPart("${game.minPlayers}–${game.maxPlayers}"),
-        HudPart(t("vegyes nyelv", "mixed languages"), Palette.teal).takeIf { mixed },
-    )
+    val first = !waiting && controller.evening.stage != EveningStage.ON
+    val tabs = if (waiting) null else homeTabs(controller, HomeTab.EVENING)
     PartyScreen(
-        title = s.players,
+        tabs = tabs,
+        title = t("Kik vannak itt?", "Who is here?"),
         heading = Heading(
-            subtitle = t("ki van ma itt?", "who is here tonight?"),
-            tag = "crew",
-            onBack = { controller.back() },
+            code = "${controller.company.size} ${t("fő", "people")}",
+            onBack = if (first && tabs != null) null else ({ controller.back() }),
             backLabel = s.back,
-            hud = hud,
         ),
         bottomBar = {
-            if (!controller.enoughPlayers) {
-                val few = controller.players.size < game.minPlayers
-                Box(if (few) Modifier.clickable { tooFew = true } else Modifier) {
-                    Notice("${game.name[language]}. ${s.needPlayers}: ${game.minPlayers}–${game.maxPlayers}")
+            if (waiting) {
+                if (!controller.enoughPlayers) {
+                    val few = controller.players.size < game.minPlayers
+                    Box(if (few) Modifier.clickable { tooFew = true } else Modifier) {
+                        Notice("${game.name[language]}. ${s.needPlayers}: ${game.minPlayers}–${game.maxPlayers}")
+                    }
                 }
+                BigButton(s.next, { controller.goTo(Screen.GAME_SETUP) }, enabled = controller.enoughPlayers)
+            } else if (first) {
+                BigButton(
+                    t("Kezdődjön a buli!", "Let the party begin!"),
+                    { controller.beginEvening() },
+                    icon = "confetti",
+                    enabled = controller.company.size > 1,
+                )
             }
-            BigButton(s.next, onClick = { controller.goTo(Screen.GAME_SETUP) }, enabled = controller.enoughPlayers)
         },
     ) {
         var fingers by remember { mutableStateOf(false) }
-        SecondaryButton(t("Ujjas sorsoló: ki kezd, ki kivel?", "Finger draw: who starts, who teams up?")) {
-            fingers = true
+        if (fingers) {
+            FingerPicker(
+                controller.language,
+                controller.players,
+                onStarter = {
+                    controller.starter = it
+                    fingers = false
+                },
+                onTeams = {
+                    controller.evening.teams = it
+                    fingers = false
+                },
+                onClose = { fingers = false },
+            )
         }
-        if (fingers) FingerPicker(controller.language) { fingers = false }
         PlayerRows(controller)
+        LinkRow(t("Ujjas sorsoló", "Finger draw"), {
+            fingers = true
+        }, t("ki kezd, ki kivel?", "who starts, who teams up?"))
         Groups(controller)
         if (mixed) {
             ToggleCard(
@@ -93,6 +113,7 @@ internal fun PartySetupScreen(controller: AppController) {
             )
         }
         Mood(controller)
+        EveningLinks(controller)
     }
 }
 
@@ -104,6 +125,7 @@ private fun PlayerRows(controller: AppController) {
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(Spacing.small),
         ) {
+            Orb(draft.name, Palette.lights[index % Palette.lights.size], draft.name.isNotBlank(), 40.dp)
             Field(
                 value = draft.name,
                 onChange = { controller.drafts[index] = draft.copy(name = it.take(20)) },
@@ -120,13 +142,12 @@ private fun PlayerRows(controller: AppController) {
                 selected = draft.language != controller.language,
             )
             RoundIconButton(
-                "x-circle",
+                "x",
                 LocalizedText("Törlés", "Remove")[controller.language],
                 onClick = {
                     controller.undo.remove(controller.drafts, draft, draft.name.ifBlank { "${index + 1}." })
                 },
                 enabled = controller.drafts.size > 2,
-                grad = IconGrad.VIOLET,
             )
         }
     }
@@ -144,38 +165,29 @@ private fun PlayerRows(controller: AppController) {
 private fun Mood(controller: AppController) {
     val s = strings(controller.language)
     SectionTitle(s.tonight)
-    ChipRow {
-        ProfilePreset.entries.forEach { preset ->
-            Chip(
-                s.presets.getValue(preset),
-                onClick = { controller.profile = preset.profile },
-                selected = controller.profile == preset.profile,
-                accent = Accents.pink,
-            )
-        }
+    val presets = ProfilePreset.entries
+    Segmented(presets.map { s.presets.getValue(it) }, presets.indexOfFirst { it.profile == controller.profile }) {
+        controller.profile = presets[it].profile
     }
-    SectionCard {
-        val profile = controller.profile
-        LevelPicker("beer-stein", s.drinking, s.drinkingLevels, profile.drinking) {
+    val profile = controller.profile
+    Column(verticalArrangement = Arrangement.spacedBy(Spacing.medium)) {
+        LevelPicker(s.drinking, s.drinkingLevels, profile.drinking) {
             controller.profile = profile.copy(drinking = it)
         }
-        LevelPicker("handshake", s.intimacy, s.intimacyLevels, profile.intimacy) {
+        LevelPicker(s.intimacy, s.intimacyLevels, profile.intimacy) {
             controller.profile = profile.copy(intimacy = it)
         }
-        LevelPicker("fire", s.spice, s.spiceLevels, profile.spice) {
+        LevelPicker(s.spice, s.spiceLevels, profile.spice) {
             controller.profile = profile.copy(spice = it)
         }
     }
 }
 
 @Composable
-private fun LevelPicker(icon: String, title: String, levels: List<String>, value: Int, onChange: (Int) -> Unit) {
-    Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small), verticalAlignment = Alignment.CenterVertically) {
-        PartyIcon(icon, grad = IconGrad.ORANGE, size = 20.dp)
-        Text(title, style = LocalPartyType.current.titleM, color = Palette.tx)
-    }
-    ChipRow {
-        levels.forEachIndexed { level, name -> Chip(name, { onChange(level) }, selected = value == level) }
+private fun LevelPicker(title: String, levels: List<String>, value: Int, onChange: (Int) -> Unit) {
+    Column {
+        Caption(title)
+        Segmented(levels, value, onChange)
     }
 }
 
@@ -193,7 +205,6 @@ private fun FewPlayersScreen(controller: AppController, onClose: () -> Unit) {
         title = game.name[language],
         heading = Heading(
             subtitle = t("játékosok", "players"),
-            tag = "more!",
             code = "${named.size}/${game.minPlayers}",
             onBack = onClose,
             backLabel = strings(language).back,
@@ -207,7 +218,6 @@ private fun FewPlayersScreen(controller: AppController, onClose: () -> Unit) {
                     }
                     onClose()
                 },
-                accent = Accents.teal,
                 icon = "user-plus",
             )
             TextLink(t("Másik játék", "Another game"), { controller.goTo(Screen.HOME) }, icon = "shuffle")

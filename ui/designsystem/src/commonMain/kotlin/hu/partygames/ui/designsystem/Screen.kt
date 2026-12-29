@@ -1,49 +1,52 @@
 package hu.partygames.ui.designsystem
 
+import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
-import androidx.compose.foundation.clickable
-import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
-import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
-import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.TransformOrigin
-import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.layout
+import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.semantics.clearAndSetSemantics
-import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 
 /** Set on a screen everybody watches and nobody touches: what does not fit there shrinks, as none can scroll. */
@@ -68,68 +71,27 @@ private fun Modifier.shrinkToFit() = layout { measurable, constraints ->
     }
 }
 
-private fun DrawScope.haze(color: Color, alpha: Float, x: Float, y: Float, radius: Float) {
-    val centre = Offset(x, y)
-    drawCircle(
-        Brush.radialGradient(listOf(color.copy(alpha = alpha), Color.Transparent), centre, radius),
-        radius,
-        centre,
-    )
-}
-
-/** The night street behind every screen: coloured fog, a fine grid and dots. */
-private fun Modifier.backdrop(night: Boolean) = background(Palette.bg).drawBehind {
-    if (night) {
-        // Dark and quiet, so nobody can read a choice off a lit face.
-        haze(Palette.blue, 0.18f, size.width / 2, 0f, 420.dp.toPx())
-        return@drawBehind
-    }
-    haze(Palette.violet, 0.3f, size.width * 0.92f, 0f, 380.dp.toPx())
-    haze(Palette.pink, 0.2f, 0f, 90.dp.toPx(), 340.dp.toPx())
-    haze(Palette.coral, 0.12f, size.width / 2, size.height, 420.dp.toPx())
-    val grid = 40.dp.toPx()
-    val line = Palette.tx.copy(alpha = 0.03f)
-    var x = 0f
-    while (x < size.width) {
-        drawLine(line, Offset(x, 0f), Offset(x, size.height))
-        x += grid
-    }
-    var y = 0f
-    while (y < size.height) {
-        drawLine(line, Offset(0f, y), Offset(size.width, y))
-        y += grid
-    }
-    var dotY = grid / 2
-    while (dotY < size.height) {
-        var dotX = grid / 2
-        while (dotX < size.width) {
-            drawCircle(Palette.tx.copy(alpha = 0.18f), 1.dp.toPx(), Offset(dotX, dotY))
-            dotX += grid * 2
-        }
-        dotY += grid * 2
-    }
-}
-
 /** What stands at the top of a screen. */
 data class Heading(
     val subtitle: String? = null,
-    /** A huge faint graffiti word behind the title; decoration only. */
-    val tag: String? = null,
-    /** The chip at the right: a round counter, a room code, a name. */
+    /** A few words at the right: a round counter, a room code, a length. */
     val code: String? = null,
     val onBack: (() -> Unit)? = null,
     val backLabel: String? = null,
     val backIcon: String = "caret-left",
-    /** The thin status line under the title: a few short facts about this screen. */
-    val hud: List<HudPart> = emptyList(),
-    /** What stands at the right of the title, in place of the chip. */
+    /** What stands at the right of the title, in place of the words. */
     val trailing: (@Composable () -> Unit)? = null,
     /** A dimmed background for what happens with eyes closed. */
     val night: Boolean = false,
+    /** The title is only a small reminder in the middle: the page has something larger of its own to say. */
+    val small: Boolean = false,
+    /** The page stands on the bottom of the screen, near the thumb, and leaves the top to the picture. */
+    val low: Boolean = false,
+    /** Changes with every card or round; now and then the figures behind the game change with it. */
+    val beat: String? = null,
+    /** Another scene than that of the screens around. */
+    val scene: Scene? = null,
 )
-
-/** One fact of the status line; [color] makes it stand out. */
-data class HudPart(val text: String, val color: Color = Palette.tx3)
 
 /** Scrollable page with a header and actions pinned to the bottom (one-handed use). */
 @Composable
@@ -137,140 +99,163 @@ fun PartyScreen(
     title: String,
     bottomBar: @Composable ColumnScope.() -> Unit = {},
     heading: Heading = Heading(),
+    /** Held by the caller where the place has to survive leaving the screen. */
+    scroll: ScrollState = rememberScrollState(),
+    /** The tabs of the app, along the very bottom. */
+    tabs: (@Composable () -> Unit)? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
-    CompositionLocalProvider(LocalContentColor provides Palette.tx) {
-        Box(Modifier.fillMaxSize().backdrop(heading.night)) {
-            heading.tag?.let { GraffitiTag(it, Modifier.align(Alignment.TopEnd)) }
-            Box(Modifier.fillMaxSize().safeDrawingPadding(), contentAlignment = Alignment.TopCenter) {
+    val scene = heading.scene ?: LocalScene.current
+    var room by remember { mutableStateOf(0.dp) }
+    val secrets = remember { mutableIntStateOf(0) }
+    CompositionLocalProvider(
+        LocalContentColor provides Palette.tx,
+        LocalScene provides scene,
+        LocalSecrets provides secrets,
+    ) {
+        Box(Modifier.fillMaxSize().background(Palette.bg)) {
+            Backdrop(scene, heading.night, quiet = !heading.low, heading.beat) { room }
+            val edges = Modifier.fillMaxSize().secretEdges(secrets.intValue > 0)
+            Box(edges.safeDrawingPadding(), contentAlignment = Alignment.TopCenter) {
                 val big = LocalBigScreen.current
                 val width = if (big) BIG_SCREEN_WIDTH else LocalContentWidth.current
                 Column(Modifier.widthIn(max = width).fillMaxSize()) {
-                    if (title.isNotEmpty()) Header(title, heading)
-                    if (heading.hud.isNotEmpty()) HudLine(heading.hud)
-                    Column(
-                        Modifier.weight(1f).fillMaxWidth().then(
-                            if (big) {
-                                Modifier.clipToBounds().shrinkToFit()
-                            } else {
-                                Modifier.verticalScroll(rememberScrollState())
-                            },
-                        ).padding(start = Spacing.screen, end = Spacing.screen, top = 6.dp, bottom = Spacing.section),
-                        verticalArrangement = Arrangement.spacedBy(Spacing.medium),
-                        content = content,
-                    )
+                    if (title.isNotEmpty() || heading.onBack != null || heading.trailing != null) Header(title, heading)
+                    val part = Modifier.weight(1f).fillMaxWidth()
+                    if (big) {
+                        Column(part.clipToBounds().shrinkToFit().page(), PageGap, content = content)
+                    } else {
+                        Page(part, heading.low, scroll, { room = it }, content)
+                    }
                     ActionBar(bottomBar)
+                    tabs?.invoke()
                 }
             }
         }
     }
 }
 
+private val PageGap = Arrangement.spacedBy(Spacing.medium)
+
+private fun Modifier.page() = padding(start = Spacing.screen, end = Spacing.screen, top = 6.dp, bottom = Spacing.medium)
+
+/** The part that scrolls. It tells through [onRoom] how much empty space there is over the words. */
 @Composable
-private fun GraffitiTag(text: String, modifier: Modifier) {
-    val type = LocalPartyType.current
-    Text(
-        text,
-        modifier.padding(top = 50.dp).clearAndSetSemantics {}.graphicsLayer { rotationZ = -10f },
-        style = TextStyle(fontFamily = type.fonts.graffiti, fontSize = 130.sp),
-        color = Palette.teal.copy(alpha = 0.08f),
-        maxLines = 1,
-        softWrap = false,
-    )
+private fun Page(
+    modifier: Modifier,
+    low: Boolean,
+    scroll: ScrollState,
+    onRoom: (Dp) -> Unit,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    BoxWithConstraints(modifier) {
+        val high = maxHeight
+        val density = LocalDensity.current
+        Column(
+            Modifier.fillMaxWidth().fadingEdges(scroll).verticalScroll(scroll).heightIn(min = high),
+            if (low) Arrangement.Bottom else Arrangement.Top,
+        ) {
+            val measured = Modifier.onSizeChanged {
+                val left = high - with(density) { it.height.toDp() }
+                onRoom(if (low) left else 0.dp)
+            }
+            Column(measured.page(), PageGap, content = content)
+        }
+    }
+}
+
+/** Words that scroll away melt into the picture instead of being cut off. */
+private fun Modifier.fadingEdges(scroll: ScrollState) = if (Performance.lowPower) {
+    this
+} else {
+    graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }.drawWithContent {
+        drawContent()
+        val edge = 18.dp.toPx()
+        val ends = listOf(Color.Transparent, Color.Black)
+        val top = minOf(edge, scroll.value.toFloat())
+        val bottom = minOf(edge, (scroll.maxValue - scroll.value).toFloat())
+        if (top > 0f) {
+            drawRect(Brush.verticalGradient(ends, 0f, top), size = size.copy(height = top), blendMode = BlendMode.DstIn)
+        }
+        if (bottom > 0f) {
+            val from = size.height - bottom
+            val fade = Brush.verticalGradient(ends.reversed(), from, size.height)
+            drawRect(fade, Offset(0f, from), size.copy(height = bottom), blendMode = BlendMode.DstIn)
+        }
+    }
 }
 
 private const val CROWDED = 1.3f
 
 @Composable
 private fun Header(title: String, heading: Heading) {
-    val type = LocalPartyType.current
+    // With large letters the words at the right would squeeze the title to a letter a line: they go under it.
+    val below = LocalDensity.current.fontScale > CROWDED && !heading.small
     Row(
-        Modifier.fillMaxWidth().padding(start = Spacing.screen, end = Spacing.screen, top = 18.dp, bottom = 10.dp),
+        Modifier.fillMaxWidth().padding(start = Spacing.screen, end = Spacing.screen, top = 10.dp, bottom = 6.dp)
+            .heightIn(min = Heights.touch),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        // With large letters the chips would squeeze the title to a letter a line: they go under it.
-        val below = LocalDensity.current.fontScale > CROWDED
-        heading.onBack?.let { BackButton(it, heading.backLabel, heading.backIcon) }
+        if (heading.onBack != null) {
+            RoundIconButton(heading.backIcon, heading.backLabel.orEmpty(), heading.onBack)
+        } else if (heading.small) {
+            Spacer(Modifier.width(Heights.touch))
+        }
         Column(Modifier.weight(1f)) {
-            val oneLine = 1.takeUnless { below } ?: Int.MAX_VALUE
-            WholeWords(title, type.displayM.copy(brush = Gradients.title), align = TextAlign.Start, lines = oneLine)
-            heading.subtitle?.let { Text(it, style = type.subtitle, color = Palette.blush) }
-            if (below) {
-                heading.code?.let { CodeChip(it) }
-                heading.trailing?.invoke()
-            }
+            if (heading.small) SmallTitle(title, heading.subtitle) else LargeTitle(title, heading.subtitle, below)
+            if (below) Corner(heading)
         }
-        if (!below) {
-            heading.code?.let { CodeChip(it) }
-            heading.trailing?.invoke()
-        }
+        if (!below) Box(Modifier.widthIn(min = Heights.touch), Alignment.CenterEnd) { Corner(heading) }
     }
 }
 
 @Composable
-private fun HudLine(parts: List<HudPart>) {
-    val style = LocalPartyType.current.label.copy(fontSize = 11.sp, letterSpacing = 0.12f.em)
-    Row(
-        Modifier.fillMaxWidth().background(Palette.deep.copy(alpha = 0.35f)).drawBehind {
-            drawLine(Palette.line, Offset.Zero, Offset(size.width, 0f))
-            drawLine(Palette.line, Offset(0f, size.height), Offset(size.width, size.height))
-        }.padding(horizontal = Spacing.screen, vertical = 6.dp).clipToBounds(),
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Box(Modifier.size(7.dp).glow(Palette.green, CircleShape, Glow.HINT).background(Palette.green, CircleShape))
-        parts.forEachIndexed { index, part ->
-            if (index > 0) Text("·", style = style, color = Palette.tx3)
-            Text(part.text.uppercase(), style = style, color = part.color, maxLines = 1)
-        }
+private fun LargeTitle(title: String, subtitle: String?, free: Boolean) {
+    val type = LocalPartyType.current
+    val lines = if (free) Int.MAX_VALUE else 1
+    WholeWords(title, type.displayM.copy(color = Palette.tx), align = TextAlign.Start, lines = lines)
+    subtitle?.let { Text(it, style = type.subtitle.copy(fontSize = 15.sp, lineHeight = 19.sp), color = Palette.tx2) }
+}
+
+@Composable
+private fun SmallTitle(title: String, subtitle: String?) {
+    val type = LocalPartyType.current
+    val style = type.bodyM.copy(fontWeight = FontWeight.Medium, color = Palette.tx)
+    WholeWords(title, style, Modifier.fillMaxWidth(), lines = 1)
+    subtitle?.let {
+        val quiet = type.label.copy(fontWeight = FontWeight.Normal, color = Palette.tx2)
+        WholeWords(it, quiet, Modifier.fillMaxWidth(), lines = 1)
     }
 }
 
 @Composable
-private fun BackButton(onBack: () -> Unit, label: String?, icon: String) {
-    val shape = RoundedCornerShape(16.dp)
-    val source = remember { MutableInteractionSource() }
-    Box(
-        Modifier.size(Heights.touch).pressable(source)
-            .background(Palette.bg.copy(alpha = 0.75f), shape)
-            .border(1.dp, Palette.line2, shape)
-            .clickable(source, indication = FocusRing, role = Role.Button, onClick = onBack),
-        contentAlignment = Alignment.Center,
-    ) {
-        PartyIcon(icon, grad = IconGrad.TEAL, size = 22.dp, description = label)
-    }
+private fun Corner(heading: Heading) {
+    val style = LocalPartyType.current.bodyM.copy(fontWeight = FontWeight.Medium)
+    heading.code?.let { Text(it, style = style, color = Palette.tx, textAlign = TextAlign.End) }
+    heading.trailing?.invoke()
 }
 
-/** The pinned actions under a neon line. */
+/** The pinned actions. */
 @Composable
 private fun ActionBar(content: @Composable ColumnScope.() -> Unit) {
     Column(
-        Modifier.fillMaxWidth().background(
-            Brush.verticalGradient(listOf(Palette.bg.copy(alpha = 0.55f), Palette.deep.copy(alpha = 0.96f))),
-        ).drawBehind {
-            val inset = Spacing.screen.toPx()
-            val neon = Brush.horizontalGradient(
-                listOf(Color.Transparent, Palette.pink, Palette.teal, Color.Transparent),
-                startX = inset,
-                endX = size.width - inset,
-            )
-            drawLine(neon, Offset(inset, 0f), Offset(size.width - inset, 0f), 1.5.dp.toPx())
-        }.padding(horizontal = Spacing.screen, vertical = Spacing.medium),
-        verticalArrangement = Arrangement.spacedBy(6.dp),
+        Modifier.fillMaxWidth().padding(start = Spacing.screen, end = Spacing.screen, top = 4.dp, bottom = 14.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         content = content,
     )
 }
 
-/** The dotted-off little tag at the top right: it only shows something. */
+/** The large words of a page that has a small heading: the name of a game, a winner. */
 @Composable
-private fun CodeChip(text: String) {
-    val shape = Radii.pill
-    Box(
-        Modifier.background(Palette.shine.copy(alpha = 0.05f), shape).border(1.dp, Palette.line2, shape)
-            .padding(horizontal = Spacing.medium, vertical = Spacing.small),
-    ) {
-        Text(text.uppercase(), style = LocalPartyType.current.label.copy(fontSize = 11.sp), color = Palette.tx)
-    }
+fun BigTitle(text: String, size: Int = 64, light: Color? = null, align: TextAlign = TextAlign.Start) {
+    val style = LocalPartyType.current.displayL.copy(
+        fontSize = size.sp,
+        lineHeight = (size * TIGHT).sp,
+        color = Palette.tx,
+    )
+    WholeWords(text, style.lit(light ?: Palette.shadow), Modifier.fillMaxWidth(), align)
 }
+
+private const val TIGHT = 1.08f

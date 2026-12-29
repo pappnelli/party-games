@@ -23,6 +23,10 @@ data class DialData(val deck: List<Card>, val target: Int = 50, val clue: String
 /** Frequency on several phones: everyone turns their own dial, the average counts. */
 class DialNet(private val spectra: List<Card>) : TableGame<DialData>() {
     override val meta = meta("frequency", 2)
+    override fun swap(state: TableState<DialData>, context: ReduceContext): DialData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "clue" } ?: return null
+        return state.data.copy(deck = cards)
+    }
     override val rules = schema(
         rounds(5, 8, 12, default = 8),
         RuleSetting.Choice(

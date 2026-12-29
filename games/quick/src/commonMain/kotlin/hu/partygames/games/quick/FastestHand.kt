@@ -23,9 +23,6 @@ object FastestRules {
     const val CLASSIC = 1
 }
 
-/** How long one picture stays, from the easy level to the hard one. */
-private val Beats = listOf(1900L, 1500L, 1100L)
-
 enum class FastestPhase { READY, WAIT, GO, RESULT }
 
 data class FastestState(
@@ -57,7 +54,7 @@ sealed interface FastestAction {
     data object End : FastestAction
 }
 
-/** Everyone has a corner of the screen; the first tap after the picture that fits the task wins. */
+/** Everyone has a corner of the screen; the first tap while the picture that fits the task is up wins. */
 class FastestHand : GameDefinition<FastestState, FastestAction, FastestState> {
     override val meta = GameMeta(id = "fastest-hand", minPlayers = 2, maxPlayers = 4)
 
@@ -82,25 +79,39 @@ class FastestHand : GameDefinition<FastestState, FastestAction, FastestState> {
         return when {
             action == FastestAction.End -> Transition(state.copy(finished = true))
             action == FastestAction.Arm && phase == FastestPhase.READY -> Transition(arm(state, context))
-            action == FastestAction.Go && phase == FastestPhase.WAIT -> Transition(advance(state))
+            action == FastestAction.Go && state.moves -> Transition(advance(state))
             action is FastestAction.Tap -> tap(state, action.player)
             action == FastestAction.Next && phase == FastestPhase.RESULT -> Transition(next(state))
             else -> Transition(state)
         }
     }
 
+    /** Waiting for green, or with pictures on their way. */
+    private val FastestState.moves: Boolean
+        get() = phase == FastestPhase.WAIT || (phase == FastestPhase.GO && !signal?.pictures.isNullOrEmpty())
+
     private fun arm(state: FastestState, context: ReduceContext): FastestState {
         val signal = signal(state.players, state.level, state.classic, state.signal?.kind, context.random)
-        val delay = if (signal.pictures.isEmpty()) context.random.nextLong(1500, 6000) else Beats[state.level]
+        val delay = if (signal.pictures.isEmpty()) context.random.nextLong(1500, 6000) else PICTURE_MILLIS
         return state.copy(phase = FastestPhase.WAIT, signal = signal, step = 0, delayMillis = delay)
     }
 
-    /** The next picture; green once the one that fits is up. */
+    /** The next picture, or green. A right picture nobody struck goes by, and the row runs out. */
     private fun advance(state: FastestState): FastestState {
-        val last = state.signal?.pictures.orEmpty().lastIndex
-        if (last < 0) return state.copy(phase = FastestPhase.GO)
+        val signal = state.signal ?: return state
         val step = state.step + 1
-        return state.copy(step = step, phase = if (step >= last) FastestPhase.GO else FastestPhase.WAIT)
+        val right = step == signal.fits
+        return when {
+            signal.pictures.isEmpty() -> state.copy(phase = FastestPhase.GO)
+
+            step > signal.pictures.lastIndex -> state.copy(phase = FastestPhase.RESULT)
+
+            else -> state.copy(
+                step = step,
+                phase = if (right) FastestPhase.GO else FastestPhase.WAIT,
+                delayMillis = if (right) PICTURE_MILLIS + GRACE_MILLIS else PICTURE_MILLIS,
+            )
+        }
     }
 
     private fun tap(state: FastestState, id: PlayerId): Transition<FastestState> {

@@ -50,3 +50,12 @@ internal fun <T> Iterable<T>.mostChosen(): Set<T> {
 
 /** Everybody gets the same points. */
 internal fun Iterable<PlayerId>.each(points: Int): Map<PlayerId, Int> = associateWith { points }
+
+/** The same cards with another one in the place of [round]'s; null where there is no other. */
+internal fun <T> List<T>.swapped(round: Int): List<T>? {
+    if (size < 2) return null
+    val at = (round - 1) % size
+    val cards = toMutableList()
+    if (at < lastIndex) cards.add(cards.removeAt(at)) else cards[at] = cards[0].also { cards[0] = cards[at] }
+    return cards
+}

@@ -19,8 +19,10 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
@@ -44,12 +46,15 @@ fun PlayCard(rank: String, suit: Int, big: Boolean = false) {
     // Pink letters on the pale card are too faint to read, so they are darkened; the suit keeps its pink.
     val ink = if (red(suit)) lerp(Palette.pink, Palette.ink, RED_DEPTH) else Palette.ink
     val grad = if (red(suit)) IconGrad.PINK else IconGrad.INK
-    val letters = LocalPartyType.current.displayM.copy(fontSize = if (big) 28.sp else 17.sp, color = ink)
+    val letters = LocalPartyType.current.displayM.copy(
+        fontSize = if (big) 52.sp else 22.sp,
+        lineHeight = if (big) 56.sp else 24.sp,
+        color = ink,
+    )
     Box(
         Modifier.size(if (big) 170.dp else 58.dp, if (big) 244.dp else 84.dp)
             .then(if (big) Modifier.rotate(-3f) else Modifier)
-            .glow(Palette.green, shape, Glow.HINT)
-            .background(Brush.verticalGradient(listOf(Palette.tx, Palette.blush)), shape)
+            .background(Brush.verticalGradient(listOf(Color(0xFFFFF6E6), Color(0xFFFFDCC0))), shape)
             .padding(if (big) Spacing.medium else 6.dp),
     ) {
         FixedLetters {
@@ -65,15 +70,15 @@ fun PlayCard(rank: String, suit: Int, big: Boolean = false) {
     }
 }
 
-private const val RED_DEPTH = 0.35f
+private const val RED_DEPTH = 0.3f
 
 /** A card not yet turned up. */
 @Composable
 fun CardBack() {
     val shape = RoundedCornerShape(10.dp)
     Box(
-        Modifier.size(58.dp, 84.dp).background(Palette.surf2, shape)
-            .border(2.dp, Palette.green.copy(alpha = 0.6f), shape),
+        Modifier.size(58.dp, 84.dp).sky(sceneAccent, shape).background(Palette.plum.copy(alpha = 0.35f), shape)
+            .border(2.dp, Palette.shine.copy(alpha = 0.75f), shape),
     )
 }
 
@@ -81,15 +86,16 @@ fun CardBack() {
 @Composable
 fun StepBar(steps: List<String>, current: Int) {
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
+        val light = sceneAccent.glow
         steps.forEachIndexed { index, step ->
             val look = if (index == current) {
-                Modifier.background(Accents.green.brush, Radii.field)
+                Modifier.tube(light)
             } else {
-                Modifier.border(1.dp, if (index < current) Palette.green else Palette.line2, Radii.field)
+                Modifier.hairline()
             }
             val color = when {
-                index == current -> Palette.ink
-                index < current -> Palette.green
+                index == current -> Palette.tx
+                index < current -> Palette.tx2
                 else -> Palette.tx3
             }
             Box(
@@ -108,11 +114,9 @@ fun PickTiles(choices: List<Pair<String, String>>, onPick: (Int) -> Unit) {
             Row(horizontalArrangement = Arrangement.spacedBy(Spacing.medium)) {
                 pair.forEach { index ->
                     val (icon, name) = choices[index]
-                    val color = if (index % 2 == 0) Palette.green else Palette.teal
                     val grad = if (index % 2 == 0) IconGrad.GREEN else IconGrad.TEAL
                     Column(
-                        Modifier.weight(1f).glow(color, Radii.large, Glow.HINT)
-                            .background(Palette.surf, Radii.large).border(1.5.dp, color, Radii.large)
+                        Modifier.weight(1f).glass(Radii.medium).clip(Radii.medium)
                             .clickable(role = Role.Button) { onPick(index) }
                             .heightIn(min = 112.dp).padding(Spacing.medium),
                         verticalArrangement = Arrangement.spacedBy(Spacing.small, Alignment.CenterVertically),
@@ -137,7 +141,7 @@ fun RaceLane(suit: Int, position: Int, length: Int, backers: String, leading: Bo
     Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
         if (backers.isNotEmpty()) Caption(backers)
         Row(
-            Modifier.fillMaxWidth().border(1.dp, Palette.line2, Radii.field).padding(6.dp),
+            Modifier.fillMaxWidth().glass(Radii.field).padding(6.dp),
             horizontalArrangement = Arrangement.spacedBy(4.dp),
         ) {
             // The start is a field of its own, so there is one more than the steps of the track.
@@ -174,6 +178,6 @@ fun CrownMeter(drawn: Int, of: Int, label: String) {
                 contentAlignment = Alignment.Center,
             ) { if (on) PartyIcon("crown", grad = IconGrad.YELLOW, size = 22.dp) }
         }
-        Caption("$drawn / $of")
+        Caption("$drawn/$of")
     }
 }

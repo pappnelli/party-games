@@ -53,18 +53,17 @@ internal fun KingsCupScreen(play: Play<KingsCupAction, KingsCupState>) {
         play = play,
         title = gameName(play.language, left),
         end = KingsCupAction.End,
-        heading = deckHeading(play.t("húzás", "draw"), "king!", left),
+        heading = deckHeading(play.t("húzás", "draw"), left),
         moment = "${view.turn}",
         actions = {
             if (card == null) {
                 BigButton(
                     play.t("Húzz lapot", "Draw a card"),
                     onClick = { play.send(KingsCupAction.Draw) },
-                    accent = Accents.green,
                     icon = "cards",
                 )
             } else {
-                BigButton(play.t("Következő játékos", "Next player"), accent = Accents.green, onClick = {
+                BigButton(play.t("Következő játékos", "Next player"), onClick = {
                     play.send(KingsCupAction.AddRule(newRule))
                     play.send(KingsCupAction.Next)
                 })
@@ -72,7 +71,7 @@ internal fun KingsCupScreen(play: Play<KingsCupAction, KingsCupState>) {
         },
     ) {
         CrownMeter(view.kings, KINGS, play.t("királyok", "kings"))
-        BigName(play.t("most húz", "drawing now"), view.drawer.name, Accents.green)
+        BigName(play.t("most húz", "drawing now"), view.drawer.name, view.drawer.light)
         if (card != null) {
             CardSpot { PlayCard(PlayingCard.RANKS[card.rank - 1], card.suit, big = true) }
             SectionCard(accent = Palette.green) {

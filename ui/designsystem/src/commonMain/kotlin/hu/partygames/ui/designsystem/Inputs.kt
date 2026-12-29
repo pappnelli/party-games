@@ -1,7 +1,6 @@
 package hu.partygames.ui.designsystem
 
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
@@ -9,10 +8,15 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.CircleShape
@@ -22,13 +26,23 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
 
 /** A vote for one player or answer. */
 @Composable
@@ -41,19 +55,9 @@ fun VoteButton(
 ) {
     val type = LocalPartyType.current
     val shape = Radii.field
-    val look = if (selected) {
-        Modifier.glow(Palette.teal, shape).background(Accents.teal.brush, shape)
-    } else {
-        Modifier.background(Palette.violet.copy(alpha = 0.06f), shape)
-            .border(1.5.dp, Palette.violet.copy(alpha = 0.55f), shape)
-    }
-    val color = if (selected) {
-        Palette.ink
-    } else if (enabled) {
-        Palette.tx
-    } else {
-        Palette.tx3
-    }
+    val light = sceneAccent.glow
+    val look = if (selected) Modifier.glass(shape, light).clip(shape).litSide(light) else Modifier.glass(shape)
+    val color = if (enabled || selected) Palette.tx else Palette.tx3
     val source = remember { MutableInteractionSource() }
     Row(
         Modifier.fillMaxWidth().pressable(source)
@@ -65,14 +69,27 @@ fun VoteButton(
                 role = Role.Button,
                 onClick = onClick,
             )
-            .then(look).heightIn(min = 60.dp).padding(horizontal = Spacing.large, vertical = Spacing.small),
+            .then(look).heightIn(min = 56.dp).padding(horizontal = Spacing.large, vertical = Spacing.small),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        if (selected) PartyIcon("check", grad = IconGrad.INK, size = 20.dp)
-        Text(text, Modifier.weight(1f), style = type.button.copy(fontSize = 16.sp), color = color)
-        note?.let { Text(it.uppercase(), style = type.label.copy(fontSize = 11.sp), color = color) }
+        if (selected) PartyIcon("check", grad = IconGrad.LIGHT, size = 20.dp)
+        Text(
+            text,
+            Modifier.weight(1f),
+            style = type.bodyL.copy(fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium),
+            color = color,
+        )
+        note?.let { Text(it, style = type.label, color = color) }
     }
+}
+
+/** The upright neon tube at the left edge of a chosen answer. */
+private fun Modifier.litSide(light: Color) = drawBehind {
+    val wide = size.width
+    drawRect(Brush.horizontalGradient(listOf(light.copy(alpha = 0.6f), light.copy(alpha = 0.05f)), 0f, wide))
+    val high = size.height - 20.dp.toPx()
+    drawRoundRect(Palette.shine, Offset(6.dp.toPx(), 10.dp.toPx()), Size(4.dp.toPx(), high), CornerRadius(2.dp.toPx()))
 }
 
 /** Keeps the words from under the "VS" between the two sides. */
@@ -93,7 +110,7 @@ fun VersusPicker(first: String, second: String, onPick: (Int) -> Unit, selected:
                 val strength = if (selected == index) Glow.SPOTLIGHT else Glow.LIT
                 Box(
                     side.pressable(source).glow(accent.glow, shape, strength)
-                        .background(accent.brush, shape)
+                        .sky(accent, shape)
                         .selectable(
                             selected == index,
                             source,
@@ -119,7 +136,7 @@ fun VersusPicker(first: String, second: String, onPick: (Int) -> Unit, selected:
             Row(horizontalArrangement = Arrangement.spacedBy(Spacing.medium)) { sides(Modifier.weight(1f)) }
         }
         Box(
-            Modifier.size(58.dp).background(Palette.deep, CircleShape).border(2.dp, Palette.tx, CircleShape),
+            Modifier.size(58.dp).background(Palette.surf, CircleShape),
             contentAlignment = Alignment.Center,
         ) {
             // The circle is a drawing of a fixed size.
@@ -142,20 +159,13 @@ fun Stepper(value: Int, onChange: (Int) -> Unit, range: IntRange, fewer: String,
     }
 }
 
-/** A 48 dp square button with only an icon. */
+/** A round button of glass with only an icon. */
 @Composable
-fun RoundIconButton(
-    icon: String,
-    description: String,
-    onClick: () -> Unit,
-    enabled: Boolean = true,
-    grad: IconGrad = IconGrad.TEAL,
-) {
-    val shape = Radii.field
+fun RoundIconButton(icon: String, description: String, onClick: () -> Unit, enabled: Boolean = true) {
+    val shape = CircleShape
     val source = remember { MutableInteractionSource() }
     Box(
-        Modifier.size(Heights.touch).pressable(source).background(Palette.shine.copy(alpha = 0.04f), shape)
-            .border(1.dp, Palette.line2, shape)
+        Modifier.size(Heights.touch).pressable(source).glass(shape)
             .clickable(
                 source,
                 indication = FocusRing,
@@ -165,78 +175,90 @@ fun RoundIconButton(
             ),
         contentAlignment = Alignment.Center,
     ) {
-        PartyIcon(icon, grad = if (enabled) grad else IconGrad.LIGHT, size = 22.dp, description = description)
+        val shown = Modifier.alpha(if (enabled) 1f else FAINT)
+        PartyIcon(icon, shown, IconGrad.LIGHT, size = 22.dp, description = description)
     }
 }
 
 /**
- * A name and its points; the leader is gold.
+ * A name and its points on one line of a panel; the leader's light is on.
  *
+ * @param light the player's own colour.
  * @param note a second, quieter line under the name.
  */
 @Composable
-fun ScoreRow(place: Int, name: String, points: String, leader: Boolean = place == 1, note: String? = null) {
+fun ScoreRow(
+    place: Int,
+    name: String,
+    points: String,
+    light: Color,
+    leader: Boolean = place == 1,
+    note: String? = null,
+) {
     val type = LocalPartyType.current
-    SectionCard(accent = if (leader) Palette.gold else null) {
-        Row(
-            horizontalArrangement = Arrangement.spacedBy(14.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            val badge = if (leader) {
-                Modifier.glow(Palette.gold, CircleShape, Glow.HINT).background(Accents.gold.brush, CircleShape)
-            } else {
-                Modifier.background(Palette.shine.copy(alpha = 0.08f), CircleShape)
-                    .border(1.dp, Palette.line2, CircleShape)
+    Row(
+        Modifier.fillMaxWidth().drawBehind {
+            if (place >
+                1
+            ) {
+                drawLine(Palette.line, Offset.Zero, Offset(size.width, 0f))
             }
-            Box(Modifier.size(44.dp).then(badge), contentAlignment = Alignment.Center) {
-                val ink = if (leader) Palette.ink else Palette.tx
-                Text("$place", style = type.displayM.copy(fontSize = 18.sp), color = ink)
-            }
-            Column(Modifier.weight(1f)) {
-                WholeWords(name, type.titleM.copy(fontSize = 20.sp, color = Palette.tx), align = TextAlign.Start)
-                note?.let { Text(it, style = type.bodyM.copy(fontSize = 13.5.sp), color = Palette.tx2) }
-            }
-            if (points.isNotEmpty()) {
-                Text(points, style = type.displayM.copy(fontSize = 26.sp), color = Palette.yellow)
-                PartyIcon("star", grad = IconGrad.GOLD, size = 20.dp)
+        }
+            .heightIn(min = 58.dp).padding(horizontal = Spacing.large, vertical = Spacing.small),
+        horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text("$place", Modifier.widthIn(min = 16.dp), style = type.bodyM, color = Palette.tx2)
+        Orb(name, light, leader, 40.dp)
+        Column(Modifier.weight(1f)) {
+            val weight = if (leader) FontWeight.SemiBold else FontWeight.Medium
+            WholeWords(name, type.titleM.copy(fontWeight = weight, color = Palette.tx), align = TextAlign.Start)
+            note?.let { Text(it, style = type.label.copy(fontWeight = FontWeight.Normal), color = Palette.tx2) }
+        }
+        if (points.isNotEmpty()) Text(points, style = type.titleM.copy(fontSize = 22.sp), color = Palette.tx)
+    }
+}
+
+/** A sheet that rises from the bottom over a darkened screen: a question, what it means, and the answers. */
+@Composable
+fun PartyDialog(
+    onDismiss: () -> Unit,
+    title: String? = null,
+    body: String? = null,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    val type = LocalPartyType.current
+    val light = sceneAccent.glow
+    Dialog(onDismissRequest = onDismiss, properties = DialogProperties(usePlatformDefaultWidth = false)) {
+        val outside = remember { MutableInteractionSource() }
+        Box(
+            // Tapping beside the sheet closes it; a screen reader closes it with "back".
+            Modifier.fillMaxSize().clickable(outside, indication = null, onClick = onDismiss)
+                .clearAndSetSemantics {}.safeDrawingPadding(),
+        )
+        Column(Modifier.fillMaxSize().statusBarsPadding(), Arrangement.Bottom, Alignment.CenterHorizontally) {
+            val tint = listOf(light.copy(alpha = 0.34f), light.copy(alpha = 0.1f))
+            Column(
+                Modifier.widthIn(max = 600.dp).fillMaxWidth().glow(light, Radii.sheet, Glow.HINT)
+                    .background(Palette.surf, Radii.sheet).background(Brush.verticalGradient(tint), Radii.sheet)
+                    .clip(Radii.sheet).verticalScroll(rememberScrollState()).navigationBarsPadding()
+                    .padding(
+                        start = Spacing.screen,
+                        end = Spacing.screen,
+                        top = Spacing.section,
+                        bottom = Spacing.large,
+                    ),
+                verticalArrangement = Arrangement.spacedBy(14.dp),
+            ) {
+                title?.let {
+                    val style = type.displayM.copy(fontSize = 34.sp, lineHeight = 38.sp, color = Palette.tx)
+                    WholeWords(it, style, align = TextAlign.Start)
+                }
+                body?.let { BodyText(it) }
+                content()
             }
         }
     }
 }
 
-/**
- * A panel over a darkened screen: an icon, a question, what it means, and the answers.
- *
- * @param accent the colour of its frame and light.
- * @param sticker a stencil label stuck on its corner.
- */
-@Composable
-fun PartyDialog(
-    onDismiss: () -> Unit,
-    accent: Color = Palette.pink,
-    icon: String? = null,
-    title: String? = null,
-    body: String? = null,
-    sticker: String? = null,
-    content: @Composable ColumnScope.() -> Unit,
-) {
-    val type = LocalPartyType.current
-    Dialog(onDismissRequest = onDismiss) {
-        Box(Modifier.padding(Spacing.screen)) {
-            Column(
-                Modifier.fillMaxWidth().glow(accent, Radii.large, Glow.HINT).background(Palette.surf2, Radii.large)
-                    .border(1.dp, accent.copy(alpha = 0.5f), Radii.large).verticalScroll(rememberScrollState())
-                    .padding(Spacing.section),
-                verticalArrangement = Arrangement.spacedBy(Spacing.medium),
-            ) {
-                icon?.let { IconBox(it, grad = gradOf(accentOf(accent)), size = 60.dp) }
-                title?.let { Text(it, style = type.displayM.copy(fontSize = 26.sp), color = Palette.tx) }
-                body?.let { Text(it, style = type.bodyM.copy(fontSize = 15.sp), color = Palette.tx2) }
-                content()
-            }
-            sticker?.let {
-                Box(Modifier.align(Alignment.TopEnd).padding(end = 22.dp)) { Sticker(it, Accents.pink.brush) }
-            }
-        }
-    }
-}
+private const val FAINT = 0.4f

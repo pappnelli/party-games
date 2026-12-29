@@ -47,10 +47,15 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
     PartyScreen(
         title = onlineGameName(snapshot.game)[language],
         heading = Heading(
-            subtitle = if (view.finished) t("online · eredmény", "online · results") else "online",
-            tag = "online",
+            subtitle = when {
+                online.screenOnly -> roomPart(state, language)
+                view.finished -> t("online · eredmény", "online · results")
+                else -> "online"
+            },
             code = count.ifEmpty { null },
-            hud = listOfNotNull(roomPart(state, language).takeIf { online.screenOnly }),
+            small = true,
+            low = !online.screenOnly,
+            scene = playScene(snapshot.game),
         ),
         bottomBar = {
             GameButtons {
@@ -152,6 +157,6 @@ internal fun Standings(
         val sips = board.sips[player.id] ?: 0
         val penalty = if (lost > 0) "−$lost" else t("$sips korty", plural(sips, "sip"))
         val score = scores[player.id] ?: 0
-        ScoreRow(place + 1, player.name, "$score", leader = place == 0 && score > 0, note = penalty)
+        ScoreRow(place + 1, player.name, "$score", player.light, leader = place == 0 && score > 0, note = penalty)
     }
 }

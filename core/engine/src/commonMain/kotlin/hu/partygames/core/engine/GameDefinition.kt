@@ -17,6 +17,8 @@ data class SetupContext(
     val now: Long = 0,
     /** What players wrote on their profile cards: question key to answer. */
     val facts: Map<PlayerId, Map<String, String>> = emptyMap(),
+    /** The teams the company has agreed on; empty when a team game has to draw its own. */
+    val teams: List<List<PlayerId>> = emptyList(),
 )
 
 data class ReduceContext(val random: Random, val now: Long = 0)

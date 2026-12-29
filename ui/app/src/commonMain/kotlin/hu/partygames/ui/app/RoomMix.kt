@@ -4,6 +4,7 @@ import androidx.compose.runtime.Composable
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.RuleSetting
 import hu.partygames.core.model.MixCandidate
+import hu.partygames.core.model.MixWish
 import hu.partygames.core.model.Player
 import hu.partygames.core.model.planMix
 import hu.partygames.core.net.ClientMessage
@@ -36,7 +37,7 @@ private val NetMinutes = mapOf(
 private const val USUAL_MINUTES = 10
 
 /** About three quarters of an hour of several-phone games that this many people can play. */
-private fun roomMix(players: Int, random: Random): List<MixCandidate> = planMix(
+private fun roomMix(players: Int, wish: MixWish, random: Random): List<MixCandidate> = planMix(
     OnlineGroups.flatMap { (group, games) ->
         games.filter { game ->
             val meta = game.create { emptyList() }.definition.meta
@@ -44,6 +45,8 @@ private fun roomMix(players: Int, random: Random): List<MixCandidate> = planMix(
         }.map { MixCandidate(it.id, group.en, NetMinutes[it.id] ?: USUAL_MINUTES) }
     },
     random,
+    // The groups of the room are others than those the mood is made of.
+    wish.copy(mood = emptySet()),
 )
 
 /** The host's party mix: a ready list of games, one button for the next one, and the standings so far. */
@@ -55,7 +58,7 @@ internal fun RoomMix(controller: AppController, players: List<Player>) {
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     fun name(id: String) = OnlineCatalog.first { it.id == id }.name[language]
     fun offer() {
-        evening.offer(roomMix(players.size, Random))
+        evening.offer(roomMix(players.size, evening.wish(controller.tastes.habits), Random))
         online.mixing = evening.plan.isNotEmpty()
     }
 
@@ -84,6 +87,7 @@ internal fun RoomMix(controller: AppController, players: List<Player>) {
             })
         }
         if (evening.step == 0) {
+            MixTime(controller) { offer() }
             TextLink(t("Másik összeállítás", "Shuffle again"), { offer() }, icon = "shuffle")
         }
         TextLink(t("Mix befejezése", "End the mix"), {

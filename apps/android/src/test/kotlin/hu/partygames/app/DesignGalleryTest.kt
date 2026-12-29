@@ -17,6 +17,7 @@ import hu.partygames.ui.designsystem.Heading
 import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.NoteRow
 import hu.partygames.ui.designsystem.Notice
+import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.PartyIconNames
 import hu.partygames.ui.designsystem.PartyScreen
@@ -29,7 +30,6 @@ import hu.partygames.ui.designsystem.SectionCard
 import hu.partygames.ui.designsystem.Segmented
 import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.Stepper
-import hu.partygames.ui.designsystem.Sticker
 import hu.partygames.ui.designsystem.TextLink
 import hu.partygames.ui.designsystem.VersusPicker
 import hu.partygames.ui.designsystem.VoteButton
@@ -47,7 +47,7 @@ class DesignGalleryTest {
         PartyTheme(reducedMotion = true) {
             PartyScreen(
                 "Alap elemek",
-                heading = Heading(subtitle = "őrült űrhajó", tag = "neon!", code = "12/40", onBack = {}),
+                heading = Heading(subtitle = "őrült űrhajó", code = "12/40", onBack = {}),
                 bottomBar = {
                     BigButton("Következő", onClick = {})
                     TextLink("Játék vége", onClick = {}, icon = "x-circle")
@@ -55,7 +55,7 @@ class DesignGalleryTest {
             ) {
                 BigButton("Letiltott", onClick = {}, enabled = false)
                 BigButton("Hiba", onClick = {}, error = true)
-                BigButton("Lapot húzok", onClick = {}, accent = Accents.green, icon = "cards")
+                BigButton("Lapot húzok", onClick = {}, icon = "cards")
                 SecondaryButton("Másodlagos", onClick = {}, icon = "users")
                 SecondaryButton("Letiltott", onClick = {}, enabled = false)
                 FlowRow(
@@ -69,14 +69,13 @@ class DesignGalleryTest {
                     Chip("Csak jelzés", onClick = null, icon = "users")
                     PartySwitch(checked = true, onChange = {})
                     PartySwitch(checked = false, onChange = {})
-                    Sticker("Új!")
                 }
                 Segmented(listOf("Rövid", "Közepes", "Hosszú"), selected = 1, onSelect = {})
                 Field("", onChange = {}, label = "Név", placeholder = "Írd be")
                 Field("Őzgida", onChange = {}, error = true, hint = "Ez a név már foglalt.")
                 Notice("A mixhez előbb írd be a neveket.")
                 Notice("A pakli nem nyitható meg.", error = true)
-                SectionCard(accent = Accents.pink.from, onClick = {}) { Text("Pörgő") }
+                SectionCard(accent = Accents.pink.from, onClick = {}) { Text("Te jössz!") }
                 SectionCard { Text("Sima kártya") }
                 Stepper(3, onChange = {}, range = 1..10, fewer = "Kevesebb", more = "Több")
             }
@@ -91,7 +90,7 @@ class DesignGalleryTest {
                 BigCard(
                     "Dóri és Bence: aki előbb nevet, iszik kettőt.",
                     other = "Dóri and Bence: whoever laughs first, drinks two.",
-                    kicker = "Pörgő · kártya 12",
+                    kicker = "Te jössz! · kártya 12",
                     corner = "HU / EN",
                 )
                 NoteRow("Lili a kocsmáros: ő tölt mindenkinek", trailing = "Még: 3 kör")
@@ -102,8 +101,8 @@ class DesignGalleryTest {
                 VoteButton("Dóri", onClick = {}, note = "2 szavazat")
                 VoteButton("Bence", onClick = {}, selected = true)
                 VersusPicker("Örök nyár", "Örök tél", onPick = {}, selected = 0)
-                ScoreRow(1, "Zsófi", "12")
-                ScoreRow(2, "Ármin", "9")
+                ScoreRow(1, "Zsófi", "12", Palette.lights[0])
+                ScoreRow(2, "Ármin", "9", Palette.lights[1])
             }
         }
     }

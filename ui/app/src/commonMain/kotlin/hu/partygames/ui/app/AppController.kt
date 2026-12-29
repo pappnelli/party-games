@@ -1,5 +1,6 @@
 package hu.partygames.ui.app
 
+import androidx.compose.foundation.ScrollState
 import androidx.compose.runtime.Stable
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
@@ -13,6 +14,7 @@ import hu.partygames.core.content.fresh
 import hu.partygames.core.content.heated
 import hu.partygames.core.content.withOwn
 import hu.partygames.core.engine.RuleSetting
+import hu.partygames.core.model.EveningStage
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.OwnPack
 import hu.partygames.core.model.PartyProfile
@@ -21,6 +23,7 @@ import hu.partygames.core.model.PlayerId
 import hu.partygames.core.model.SavedGroup
 import hu.partygames.core.model.SavedPlayer
 import hu.partygames.core.model.SavedSetup
+import hu.partygames.core.net.deviceNow
 import hu.partygames.games.online.onlineGames
 import kotlin.random.Random
 
@@ -31,6 +34,9 @@ enum class Screen {
     PLAYING,
     RESULTS,
     AWARDS,
+    NEXT,
+    ABOUT,
+    PAST,
     CHAOS,
     MIX,
     ONLINE,
@@ -46,7 +52,12 @@ data class PlayerDraft(
     val language: Language,
     /** The profile card, filled in only for playing over several phones. */
     val facts: Map<String, String> = emptyMap(),
+    /** Not in the next game, but still in the evening. */
+    val resting: Boolean = false,
 )
+
+/** Pages that several others lead to; back returns to the one they were opened from. */
+private val Doors = setOf(Screen.ONLINE, Screen.MIX, Screen.CHAOS, Screen.DECKS, Screen.PAST, Screen.ABOUT)
 
 /** App state and navigation. Survives configuration changes inside the platform's ViewModel. */
 @Stable
@@ -73,17 +84,24 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         if (id == "spy") return games.first { it.id == id }
         val packs = library.packs.toList()
         val seen = badCards.seen.toList()
-        return gameCatalog { name -> cards(name, packs).fresh(seen, party) }.first { it.id == id }
+        return gameCatalog { name ->
+            withAbout(name, cards(name, packs).fresh(seen, party), party)
+        }.first { it.id == id }
     }
 
-    /** Who opens: the winner of the last game, or else the next one round the table. */
+    /** The one picked to open the next game, by name; used once. */
+    var starter by mutableStateOf<String?>(null)
+
+    /** Who opens: the one picked, else the winner of the last game, or else the next one round the table. */
     private var opener = -1
     private var winner: PlayerId? = null
 
     private fun seated(): List<Player> {
         val all = players
-        val won = all.indexOfFirst { it.id == winner }
+        val picked = all.indexOfFirst { it.name == starter }
+        val won = if (picked >= 0) picked else all.indexOfFirst { it.id == winner }
         opener = if (won >= 0) won else (opener + 1) % all.size
+        starter = null
         winner = null
         return all.drop(opener) + all.take(opener)
     }
@@ -92,6 +110,9 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         private set
     var screen by mutableStateOf(Screen.HOME)
         private set
+
+    /** Where the list of games stands, so that leaving a game comes back to it. */
+    val homeScroll = ScrollState(0)
     val leave = LeaveRequest()
     var language by mutableStateOf(deviceLanguage)
         private set
@@ -107,6 +128,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     val houseRules = HouseRules()
     val chaos = Chaos { deck("chaos").withOwn("chaos", library.packs) }
     val evening = Evening()
+    val tastes = Tastes()
 
     var bilingual by mutableStateOf(true)
 
@@ -148,20 +170,30 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
 
     private fun ownCard(text: String) = Card(text, LocalizedText(text, text))
 
-    val players: List<Player>
-        get() = drafts.filter { it.name.isNotBlank() }
-            .mapIndexed { index, draft -> Player(PlayerId("p$index"), draft.name.trim(), draft.language) }
+    /** Everybody of the evening. */
+    val company: List<Player> get() = seats().map { it.second }
+
+    /** Those in the next game. */
+    val players: List<Player> get() = seats().filterNot { it.first.resting }.map { it.second }
+
+    private fun seats() = drafts.filter { it.name.isNotBlank() }
+        .mapIndexed { index, draft -> draft to Player(PlayerId("p$index"), draft.name.trim(), draft.language) }
 
     val enoughPlayers: Boolean get() = players.size in game.minPlayers..game.maxPlayers
 
     fun snapshot() = SavedSetup(
         language = language,
-        players = drafts.map { SavedPlayer(it.name, it.language) },
+        players = drafts.map { SavedPlayer(it.name, it.language, it.facts) },
         profile = profile,
         houseRules = houseRules.allNumbers(),
         houseTexts = houseRules.allTexts(),
         night = evening.night,
         together = evening.together,
+        stage = evening.stage,
+        lastPlayed = evening.lastPlayed,
+        pastNights = evening.past,
+        habits = tastes.habits,
+        teams = evening.teams,
         chaosOn = chaos.on,
         bilingual = bilingual,
         serverAddress = online.address,
@@ -185,8 +217,8 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         language = saved.language
         profile = saved.profile
         houseRules.load(saved.houseRules, saved.houseTexts)
-        evening.night = saved.night
-        evening.together = saved.together
+        evening.load(saved, deviceNow())
+        tastes.habits = saved.habits
         chaos.on = saved.chaosOn
         bilingual = saved.bilingual
         reducedMotion = saved.reducedMotion
@@ -212,7 +244,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         badCards.seen.addAll(saved.seenCards)
         if (saved.players.size >= 2) {
             drafts.clear()
-            drafts.addAll(saved.players.map { PlayerDraft(it.name, it.language) })
+            drafts.addAll(saved.players.map { PlayerDraft(it.name, it.language, it.facts) })
         }
     }
 
@@ -249,7 +281,19 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     fun choose(chosen: GameEntry<*, *, *>) {
         evening.stopMix()
         game = chosen
-        goTo(Screen.PARTY)
+        evening.teamsOnce = null
+        everybodyIn()
+        // Who is here is asked once an evening, not before every game.
+        naming = players.size < 2
+        goTo(if (naming) Screen.PARTY else Screen.GAME_SETUP)
+    }
+
+    /** The names are asked for because a game is waiting for them. */
+    var naming by mutableStateOf(false)
+        private set
+
+    private fun everybodyIn() {
+        drafts.indices.forEach { drafts[it] = drafts[it].copy(resting = false) }
     }
 
     /** The first launch of a fresh install, or the introduction asked for again. */
@@ -266,16 +310,30 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     fun goTo(target: Screen) {
         noCards = false
         if (target == Screen.AWARDS) beforeAwards = screen
+        if (target in Doors && screen != target) openedFrom[target] = screen
+        if (target == Screen.HOME) naming = false
         screen = target
     }
 
     val keys = BrowserKeys()
 
+    var tour = Tour()
+
     /** Where the awards were opened from, so back returns there. */
     private var beforeAwards = Screen.HOME
 
+    private val openedFrom = mutableMapOf<Screen, Screen>()
+
+    /** The page a page of the app was opened from. */
     private val elsewhere: Screen
-        get() = if (screen == Screen.AWARDS && beforeAwards == Screen.RESULTS) Screen.RESULTS else Screen.HOME
+        get() = when (screen) {
+            Screen.GAME_SETUP -> if (naming) Screen.PARTY else Screen.HOME
+            Screen.PARTY -> if (evening.stage == EveningStage.ON) Screen.AWARDS else Screen.HOME
+            Screen.AWARDS -> if (awardsAfterGame) Screen.RESULTS else Screen.HOME
+            else -> openedFrom[screen] ?: Screen.HOME
+        }
+
+    val awardsAfterGame: Boolean get() = beforeAwards == Screen.RESULTS
 
     /** A page within the screen, such as joining a room: back steps out of it first. */
     var pageBack: (() -> Unit)? = null
@@ -297,8 +355,6 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
             // The pack editor is a page on top of the own decks.
             screen == Screen.DECKS && library.closeEditor() -> Screen.DECKS
 
-            screen == Screen.GAME_SETUP -> Screen.PARTY
-
             screen == Screen.PLAYING || screen == Screen.RESULTS -> Screen.GAME_SETUP
 
             else -> elsewhere
@@ -314,15 +370,14 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         // The entry chosen earlier may hold the decks of before the last edit.
         game = games.first { it.id == game.id }
         val party = profile.heated(rules)
-        val started = unseen(
-            game.id,
-            party,
-        ).start(seated(), party, rules, houseRules.textsOf(game.id), Random.nextLong())
+        val started = unseen(game.id, party)
+            .start(seated(), party, rules, houseRules.textsOf(game.id), Random.nextLong(), answers(), teamsOf(game.id))
         if (started.finished) {
             noCards = true
             screen = Screen.GAME_SETUP
         } else {
             running = started
+            tastes.started(game.id)
             if (chaos.on && chaos.current == null) chaos.next()
             goTo(Screen.PLAYING)
         }
@@ -335,7 +390,13 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
 
     /** Adds the game to the evening's tally. */
     fun finishGame() {
-        running?.let { record(it, game.id) }
+        running?.let {
+            record(it, game.id)
+            tastes.finished(game.id, leave.confirmed)
+        }
+        leave.confirmed = false
+        // Another game behind them, another city.
+        tour.next()
         goTo(Screen.RESULTS)
     }
 
@@ -363,7 +424,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
 
     /** Plans a mix for the named players and shows it; false when there is nobody to plan for. */
     fun offerMix(): Boolean {
-        val mix = partyMix(games, players.size, profile, Random)
+        val mix = partyMix(games, company.size, profile, evening.wish(tastes.habits), Random)
         if (mix.isEmpty()) return false
         evening.offer(mix)
         goTo(Screen.MIX)
@@ -378,6 +439,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
             goTo(Screen.AWARDS)
         } else {
             game = next
+            everybodyIn()
             goTo(Screen.GAME_SETUP)
         }
     }

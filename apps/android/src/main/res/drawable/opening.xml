@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The evening sky behind the app until its first picture is drawn. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:angle="270" android:startColor="#4A1550" android:centerColor="#2A0D33" android:endColor="#120E1C" />
+</shape>

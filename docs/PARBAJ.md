@@ -1,4 +1,4 @@
-# Párbaj – szabályok
+# Betyárok – szabályok (korábbi nevén Párbaj)
 
 Rejtett oldalas kártyacsata 4–8 játékosnak. Több telefonon (vagy TV-vel) játszható: a lapjaidat csak te látod.
 
@@ -49,4 +49,4 @@ Aki a Betyárt ejti ki, három lapot húz. Ha a Kapitány a saját Testőrét ej
 
 ## Kísérő mód (valódi kártyákkal)
 
-A „Párbaj kísérő” egy telefonon fut, 4–8 játékosra. A telefon körbejár, mindenki megnézi a saját oldalát, utána a közös képernyő számolja az életet (3, 4 vagy 5 a kezdő érték, a Kapitánynak eggyel több). Aki kiesik, annak az oldala kiderül, és a program jelzi, ha valamelyik oldal nyert.
+A „Betyárok: életszámláló” egy telefonon fut, 4–8 játékosra. A telefon körbejár, mindenki megnézi a saját oldalát, utána a közös képernyő számolja az életet (3, 4 vagy 5 a kezdő érték, a Kapitánynak eggyel több). Aki kiesik, annak az oldala kiderül, és a program jelzi, ha valamelyik oldal nyert.

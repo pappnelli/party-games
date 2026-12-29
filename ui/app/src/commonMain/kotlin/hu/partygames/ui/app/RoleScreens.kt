@@ -38,12 +38,12 @@ internal fun ChameleonScreen(play: Play<ChameleonAction, ChameleonState>) {
         play = play,
         title = gameName(play.language, round),
         end = ChameleonAction.End,
-        heading = deckHeading(subtitle, tag, round),
+        heading = deckHeading(subtitle, round),
         moment = round,
         actions = { ChameleonButtons(play) },
     ) {
         when (view.phase) {
-            ChameleonPhase.PASS -> HandOver(view.peeker, Accents.violet) { play.send(ChameleonAction.Peek) }
+            ChameleonPhase.PASS -> HandOver(view.peeker) { play.send(ChameleonAction.Peek) }
 
             ChameleonPhase.SECRET -> ChameleonSecret(play)
 
@@ -93,27 +93,23 @@ private fun ChameleonButtons(play: Play<ChameleonAction, ChameleonState>) {
         ChameleonPhase.SECRET -> BigButton(
             play.view.peeker.t("Láttam, elrejtem", "Got it, hide"),
             onClick = { play.send(ChameleonAction.Hide) },
-            accent = violet,
             icon = "eye-slash",
         )
 
         ChameleonPhase.DISCUSS -> BigButton(
             play.t("Szavazzunk", "Let's vote"),
             onClick = { play.send(ChameleonAction.GoVote) },
-            accent = violet,
         )
 
         ChameleonPhase.GUESS -> {
             BigButton(
                 play.t("Eltalálta", "Guessed it"),
                 onClick = { play.send(ChameleonAction.Guess(true)) },
-                accent = Accents.green,
                 icon = "check-circle",
             )
             PartySecondaryButton(
                 play.t("Nem találta el", "Missed"),
                 { play.send(ChameleonAction.Guess(false)) },
-                accent = violet,
                 icon = "x-circle",
             )
         }
@@ -121,7 +117,6 @@ private fun ChameleonButtons(play: Play<ChameleonAction, ChameleonState>) {
         ChameleonPhase.RESULT -> BigButton(
             play.t("Következő", "Next"),
             onClick = { play.send(ChameleonAction.Next) },
-            accent = violet,
         )
 
         ChameleonPhase.PASS, ChameleonPhase.VOTE -> Unit
@@ -134,6 +129,7 @@ private fun ChameleonSecret(play: Play<ChameleonAction, ChameleonState>) {
     val topic = view.topic ?: return
     val peeker = view.peeker
     val kicker = peeker.t("titkos szereped", "your secret role")
+    OnlyFor(peeker)
     if (view.chameleon == peeker.id) {
         RoleReveal("ghost", kicker, peeker.t("Te vagy a kakukktojás!", "You are the chameleon!"))
         Centered(peeker.t("Nem tudod a szót. Blöffölj!", "You don't know the word. Bluff!"))
@@ -176,12 +172,12 @@ internal fun LifeboatScreen(play: Play<LifeboatAction, LifeboatState>) {
         play = play,
         title = gameName(play.language, round),
         end = LifeboatAction.End,
-        heading = deckHeading(subtitle, "save me", round),
+        heading = deckHeading(subtitle, round),
         moment = round,
         actions = { LifeboatButtons(play) },
     ) {
         if (view.phase != LifeboatPhase.VOTE) {
-            DeckCard(view.players, play.language, play.t("Szcenárió", "Scenario"), accent = Accents.violet) {
+            DeckCard(view.players, play.language, play.t("Szcenárió", "Scenario")) {
                 scenario.text[it]
             }
         }
@@ -213,14 +209,14 @@ internal fun LifeboatScreen(play: Play<LifeboatAction, LifeboatState>) {
 private fun Speech(play: Play<LifeboatAction, LifeboatState>) {
     val view = play.view
     val speaker = view.speakingPlayer
-    BigName(play.t("most beszél", "speaking now"), speaker.name, Accents.violet)
-    DeckCard(view.players, speaker.language, speaker.t("Szerepe", "Role"), accent = Accents.violet) {
+    BigName(play.t("most beszél", "speaking now"), speaker.name, speaker.light)
+    DeckCard(view.players, speaker.language, speaker.t("Szerepe", "Role")) {
         view.roleOf(view.speaker).text[it]
     }
     if (play.profile.intimacy >= 2) {
         Caption(play.t("Mondj egy valódi képességedet is!", "Mention one real skill of yours too!"))
     }
-    Countdown(view.seconds, view.round to view.speaker, ring = Accents.violet) {}
+    Countdown(view.seconds, view.round to view.speaker, ring = true) {}
 }
 
 @Composable
@@ -231,5 +227,5 @@ private fun LifeboatButtons(play: Play<LifeboatAction, LifeboatState>) {
         LifeboatPhase.RESULT -> play.t("Következő", "Next") to LifeboatAction.Next
         LifeboatPhase.VOTE -> return
     }
-    BigButton(text, onClick = { play.send(action) }, accent = Accents.violet)
+    BigButton(text, onClick = { play.send(action) })
 }

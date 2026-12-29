@@ -35,6 +35,10 @@ data class QuizData(
 /** Four answers, one is right, and the faster you are the more it is worth. */
 class Quiz(private val cards: List<Card>) : TableGame<QuizData>() {
     override val meta = meta("quiz", 2)
+    override fun swap(state: TableState<QuizData>, context: ReduceContext): QuizData? {
+        val cards = state.data.questions.swapped(state.round)?.takeIf { state.step == "ask" } ?: return null
+        return state.data.copy(questions = cards)
+    }
     override val rules = schema(rounds(5, 8, 12, default = 8), RuleSetting.Toggle(QuizRules.OWN, false))
 
     override fun deal(context: SetupContext): Pair<QuizData, Int> {

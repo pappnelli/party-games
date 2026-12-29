@@ -14,7 +14,16 @@ class EveningTest {
             .plusGame("spy", listOf(anna, bob), board, mapOf(anna.id to 2))
             .plusGame("spy", listOf(anna, bob), board, emptyMap())
 
-        assertEquals(NightRecord(lasts = 1, blanks = 1, sips = 6, games = 2), night["Bob"])
+        val bobs = NightRecord(
+            lasts = 1,
+            blanks = 1,
+            sips = 6,
+            games = 2,
+            history = listOf(0, 0),
+            played = listOf("spy", "spy"),
+            drinks = listOf(3, 3),
+        )
+        assertEquals(bobs, night["Bob"])
         val awards = night.awards().associateBy { it.kind }
         assertEquals(listOf("Anna"), awards.getValue(AwardKind.CHAMPION).names)
         assertEquals(listOf("Bob"), awards.getValue(AwardKind.THIRSTIEST).names)

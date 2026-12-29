@@ -40,6 +40,8 @@ import kotlinx.coroutines.flow.emptyFlow
 // One class answers everything the shared UI asks of the phone.
 @Suppress("TooManyFunctions")
 class AndroidPlatform(private val activity: ComponentActivity) : PartyPlatform {
+    override val opening = true
+
     private val vibrator = activity.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
     private val sensors = activity.getSystemService(Context.SENSOR_SERVICE) as? SensorManager
 

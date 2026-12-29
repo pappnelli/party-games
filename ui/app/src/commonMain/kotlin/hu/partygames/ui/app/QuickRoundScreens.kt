@@ -15,7 +15,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
@@ -42,7 +46,9 @@ import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.Radii
 import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
+import hu.partygames.ui.designsystem.Shout
 import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.TextLink
 import hu.partygames.ui.designsystem.WholeWords
 import kotlin.math.abs
 
@@ -51,25 +57,28 @@ internal fun CategoriesScreen(play: Play<CategoriesAction, CategoriesState>) {
     val view = play.view
     val topic = view.topic ?: return
     val round = "${view.round}/${view.totalRounds}"
+    val turn = view.round to view.turn
+    var started by remember(turn) { mutableStateOf(view.seconds == 0) }
+    var over by remember(turn) { mutableStateOf(false) }
 
     GameFrame(
         play = play,
         title = gameName(play.language, round),
         end = CategoriesAction.End,
-        heading = play.quickHeading("go!", round),
+        heading = quickHeading(round),
         moment = round,
-        actions = { CategoriesButtons(play) },
+        actions = { CategoriesButtons(play, started) { started = true } },
     ) {
-        DeckCard(view.players, play.language, play.t("Téma", "Topic"), accent = Accents.orange) { topic.text[it] }
+        DeckCard(view.players, play.language, play.t("Téma", "Topic")) { topic.text[it] }
         when (view.phase) {
-            CategoriesPhase.READY -> BigName(play.t("kezd", "starts"), view.current.name)
+            CategoriesPhase.READY -> BigName(play.t("kezd", "starts"), view.current.name, view.current.light)
 
             CategoriesPhase.PLAYING -> {
-                BigName(play.t("most", "now"), view.current.name)
-                if (view.seconds > 0) {
-                    Countdown(view.seconds, view.round to view.turn, ring = Accents.yellow) {
-                        play.send(CategoriesAction.Out)
-                    }
+                BigName(play.t("most", "now"), view.current.name, view.current.light)
+                if (over) {
+                    Shout("alarm", play.t("Lejárt az idő! Mondta?", "Time is up! Did they say one?"), Accents.yellow)
+                } else if (view.seconds > 0 && started) {
+                    Countdown(view.seconds, turn, ring = true) { over = true }
                 }
                 Caption(play.t("Még játékban", "Still in"))
                 ChipRow {
@@ -79,7 +88,6 @@ internal fun CategoriesScreen(play: Play<CategoriesAction, CategoriesState>) {
                             onClick = null,
                             selected = player.id == view.current.id,
                             enabled = view.alive.any { it.id == player.id },
-                            accent = Accents.orange,
                         )
                     }
                 }
@@ -89,32 +97,33 @@ internal fun CategoriesScreen(play: Play<CategoriesAction, CategoriesState>) {
                 Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
                     PartyIcon("trophy", grad = IconGrad.GOLD, size = 80.dp, glow = true)
                 }
-                BigName(play.t("a kört nyerte", "round winner"), view.current.name)
+                BigName(play.t("a kört nyerte", "round winner"), view.current.name, view.current.light)
             }
         }
     }
 }
 
 @Composable
-private fun CategoriesButtons(play: Play<CategoriesAction, CategoriesState>) {
+private fun CategoriesButtons(play: Play<CategoriesAction, CategoriesState>, started: Boolean, onStart: () -> Unit) {
+    if (play.view.phase == CategoriesPhase.PLAYING && !started) {
+        BigButton(play.t("Indul az idő", "Start the clock"), onClick = onStart)
+        return
+    }
     when (play.view.phase) {
         CategoriesPhase.READY -> BigButton(
             play.t("Indulhat", "Go"),
             onClick = { play.send(CategoriesAction.Start) },
-            accent = Accents.orange,
         )
 
         CategoriesPhase.PLAYING -> {
             BigButton(
                 play.t("Mondta", "Said one"),
                 onClick = { play.send(CategoriesAction.Said) },
-                accent = Accents.green,
                 icon = "check-circle",
             )
             PartySecondaryButton(
                 play.t("Elakadt vagy ismételt", "Stuck or repeated"),
                 { play.send(CategoriesAction.Out) },
-                accent = Accents.orange,
                 icon = "x-circle",
             )
         }
@@ -122,7 +131,6 @@ private fun CategoriesButtons(play: Play<CategoriesAction, CategoriesState>) {
         CategoriesPhase.ROUND_OVER -> BigButton(
             play.t("Következő téma", "Next topic"),
             onClick = { play.send(CategoriesAction.Next) },
-            accent = Accents.orange,
         )
     }
 }
@@ -155,35 +163,35 @@ internal fun HeadsUpScreen(play: Play<HeadsUpAction, HeadsUpState>) {
     val language = view.guesser.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val playing = view.phase == HeadsUpPhase.PLAYING
+    val leave = LocalLeave.current
 
     // While playing, the word needs the whole of a phone held sideways, so the header goes.
     GameFrame(
         play = play,
         title = if (playing) "" else gameName(play.language, view.guesser.name),
         end = HeadsUpAction.End,
-        heading = play.quickHeading("guess!", view.guesser.name),
+        heading = quickHeading(view.guesser.name),
         moment = view.guesser.name,
         actions = {
             when (view.phase) {
                 HeadsUpPhase.READY -> BigButton(
                     t("Indulhat", "Go"),
                     onClick = { play.send(HeadsUpAction.Start) },
-                    accent = Accents.orange,
                 )
 
                 HeadsUpPhase.SUMMARY -> BigButton(
                     t("Következő játékos", "Next player"),
                     onClick = { play.send(HeadsUpAction.Next) },
-                    accent = Accents.orange,
                 )
 
-                HeadsUpPhase.PLAYING -> Unit
+                // Without the header this is the only way out.
+                HeadsUpPhase.PLAYING -> TextLink(t("Játék vége", "End game"), { leave.asked = true }, icon = "x-circle")
             }
         },
     ) {
         when (view.phase) {
             HeadsUpPhase.READY -> {
-                BigName(t("most te jössz", "your turn"), view.guesser.name)
+                BigName(t("most te jössz", "your turn"), view.guesser.name, view.guesser.light)
                 BodyText(
                     t(
                         "Tedd a telefont a homlokodra, kijelzővel kifelé. Dönts előre, ha talált, hátra a passzhoz.",
@@ -197,17 +205,16 @@ internal fun HeadsUpScreen(play: Play<HeadsUpAction, HeadsUpState>) {
             HeadsUpPhase.PLAYING -> Sideways(
                 { Word(play, language) { word.text[it] } },
                 {
-                    Countdown(view.seconds, view.turn, ring = Accents.orange) { play.send(HeadsUpAction.TimeUp) }
+                    Countdown(view.seconds, view.turn, ring = true) { play.send(HeadsUpAction.TimeUp) }
                     BigButton(
                         t("Talált (${view.guessed})", "Got it (${view.guessed})"),
                         onClick = {
                             platform.cue(Cue.SUCCESS)
                             play.send(HeadsUpAction.Correct)
                         },
-                        accent = Accents.green,
                         icon = "check-circle",
                     )
-                    PartySecondaryButton(t("Passz", "Pass"), { play.send(HeadsUpAction.Pass) }, accent = Accents.orange)
+                    PartySecondaryButton(t("Passz", "Pass"), { play.send(HeadsUpAction.Pass) })
                 },
             )
 

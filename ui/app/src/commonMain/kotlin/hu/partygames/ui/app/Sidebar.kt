@@ -1,7 +1,6 @@
 package hu.partygames.ui.app
 
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -23,7 +22,6 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.ui.designsystem.Caption
-import hu.partygames.ui.designsystem.Gradients
 import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
@@ -51,8 +49,8 @@ internal fun Sidebar(controller: AppController, shelf: MutableState<GameFamily?>
             .padding(Spacing.large),
         verticalArrangement = Arrangement.spacedBy(Spacing.small),
     ) {
-        Text("PARTY GAMES", style = LocalPartyType.current.titleL.copy(brush = Gradients.title))
-        Caption(t("böngésző · ma este nyitva", "browser · open tonight"))
+        Text("Party Games", style = LocalPartyType.current.displayM, color = Palette.tx)
+        Caption(t("böngésző · mindig nyitva", "browser · always open"))
         Entry(
             t("Összes játék", "All games"),
             "house",
@@ -80,10 +78,9 @@ internal fun Sidebar(controller: AppController, shelf: MutableState<GameFamily?>
 @Composable
 private fun Entry(name: String, icon: String, grad: IconGrad, count: String, on: Boolean, onClick: (() -> Unit)?) {
     val click = if (onClick == null) Modifier else Modifier.clickable(role = Role.Button, onClick = onClick)
-    val fill = if (on) Palette.teal.copy(alpha = 0.12f) else Color.Transparent
+    val fill = if (on) Palette.pink.copy(alpha = 0.22f) else Color.Transparent
     Row(
         Modifier.fillMaxWidth().heightIn(min = 48.dp).background(fill, Radii.field)
-            .border(1.dp, if (on) Palette.teal else Color.Transparent, Radii.field)
             .then(click).padding(horizontal = Spacing.medium),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,

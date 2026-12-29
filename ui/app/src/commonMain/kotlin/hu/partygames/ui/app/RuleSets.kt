@@ -13,13 +13,40 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.OwnPack
 import hu.partygames.core.model.RuleBundle
 import hu.partygames.core.model.Shared
-import hu.partygames.ui.designsystem.Caption
+import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.Chip
 import hu.partygames.ui.designsystem.ChipRow
 import hu.partygames.ui.designsystem.Field
+import hu.partygames.ui.designsystem.LinkRow
 import hu.partygames.ui.designsystem.Palette
+import hu.partygames.ui.designsystem.PartyDialog
 import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
+
+/** The line that opens the saved rule sets of a game, on a sheet of their own. */
+@Composable
+internal fun SavedRules(controller: AppController, game: String, key: String) {
+    val language = controller.language
+    fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    var open by remember(game) { mutableStateOf(false) }
+    val title = if (game ==
+        "party-board"
+    ) {
+        t("Mentett táblák", "Saved boards")
+    } else {
+        t("Mentett szabályok", "Saved rules")
+    }
+    val current = controller.library.ruleSets.firstOrNull {
+        it.game == game && controller.houseRules.matches(key, it)
+    }
+    LinkRow(title, { open = true }, current?.name.orEmpty())
+    if (!open) return
+    PartyDialog(onDismiss = { open = false }, title = title) {
+        RuleSets(controller, game, key)
+        TextLink(strings(language).defaults, { controller.houseRules.reset(key) }, icon = "arrow-counter-clockwise")
+        BigButton(t("Kész", "Done"), onClick = { open = false })
+    }
+}
 
 /**
  * The saved rule sets of a game: tap one to use it, or save what is set now under a name.
@@ -37,13 +64,6 @@ internal fun RuleSets(controller: AppController, game: String, key: String) {
     val rules = controller.houseRules
 
     if (saved.isNotEmpty()) {
-        // The party board keeps its own board among the rules.
-        val title = if (game == "party-board") {
-            t("Mentett táblák", "Saved boards")
-        } else {
-            t("Mentett szabálykészletek", "Saved rule sets")
-        }
-        Caption(title)
         ChipRow {
             saved.forEach { bundle ->
                 Chip(

@@ -10,7 +10,6 @@ import hu.partygames.games.quick.FiveState
 import hu.partygames.games.quick.RiddleAction
 import hu.partygames.games.quick.RiddlePhase
 import hu.partygames.games.quick.RiddleState
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Caption
@@ -32,14 +31,13 @@ internal fun SongScreen(play: Play<FiveAction, FiveState>) {
         play = play,
         title = gameName(play.language, view.current.name),
         end = FiveAction.End,
-        heading = deckHeading(play.t("zene", "music"), "sing!", "${view.turn + 1}/${view.totalTurns}"),
+        heading = deckHeading(play.t("zene", "music"), "${view.turn + 1}/${view.totalTurns}"),
         moment = view.current.name,
         actions = {
             if (ready) {
                 BigButton(
                     play.t("Mutasd a szót", "Show the word"),
                     onClick = { play.send(FiveAction.Start) },
-                    accent = Accents.orange,
                     icon = "microphone-stage",
                 )
             } else if (view.race) {
@@ -49,7 +47,7 @@ internal fun SongScreen(play: Play<FiveAction, FiveState>) {
             }
         },
     ) {
-        if (!view.race) BigName(play.t("most te jössz", "your turn"), view.current.name)
+        if (!view.race) BigName(play.t("most te jössz", "your turn"), view.current.name, view.current.light)
         if (ready) {
             BodyText(
                 play.t(
@@ -61,7 +59,7 @@ internal fun SongScreen(play: Play<FiveAction, FiveState>) {
             )
             Wave()
         } else {
-            DeckCard(view.players, view.current.language, play.t("A szó", "The word"), accent = Accents.orange) {
+            DeckCard(view.players, view.current.language, play.t("A szó", "The word")) {
                 word.text[it]
             }
             TimeOrUp(play)
@@ -93,10 +91,10 @@ internal fun RiddleScreen(play: Play<RiddleAction, RiddleState>) {
     val count = "${view.turn + 1}/${view.totalTurns}"
     val solving = view.phase == RiddlePhase.SOLVE
     val heading = if (view.hasPerformer) {
-        deckHeading(play.t("dúdolás", "humming"), "hum", count)
+        deckHeading(play.t("dúdolás", "humming"), count)
     } else {
         val what = if (solving) play.t("megoldás", "answer") else play.t("rejtvény", "puzzle")
-        deckHeading(what, if (solving) "solved" else "riddle", count)
+        deckHeading(what, count)
     }
 
     GameFrame(
@@ -129,7 +127,7 @@ private fun RiddleButtons(play: Play<RiddleAction, RiddleState>) {
     } else {
         play.t("Mutasd a megoldást", "Show the answer")
     }
-    BigButton(text, onClick = { play.send(RiddleAction.Solve) }, accent = Accents.orange, icon = "eye")
+    BigButton(text, onClick = { play.send(RiddleAction.Solve) }, icon = "eye")
 }
 
 /** What the performer hums, or the puzzle everyone sees. */
@@ -139,13 +137,13 @@ private fun Shown(play: Play<RiddleAction, RiddleState>) {
     val card = view.card ?: return
     val performer = view.performer
     if (view.hasPerformer) {
+        OnlyFor(performer)
         BodyText(
             performer.t("Dúdold el, szöveg nélkül!", "Hum it, no words!"),
             Modifier.fillMaxWidth(),
             TextAlign.Center,
         )
-        val only = performer.t("csak te látod", "only you see this")
-        DeckCard(listOf(performer), performer.language, performer.t("A dal", "The song"), only, Accents.orange) {
+        DeckCard(listOf(performer), performer.language, performer.t("A dal", "The song")) {
             card.text[it]
         }
         Wave()
@@ -168,7 +166,7 @@ private fun Solved(play: Play<RiddleAction, RiddleState>) {
     val puzzle = card.text[play.language].substringBefore('|')
     if (!view.hasPerformer) Puzzle(puzzle, play, small = true)
     val same = view.players.filter { view.hasPerformer || card.text[it.language].substringBefore('|') == puzzle }
-    DeckCard(same, play.language, play.t("Megoldás", "Answer"), accent = Accents.orange, card = card.text) {
+    DeckCard(same, play.language, play.t("Megoldás", "Answer"), card = card.text) {
         card.text[it].substringAfter('|')
     }
     SectionTitle(play.t("Ki találta ki először?", "Who got it first?"))

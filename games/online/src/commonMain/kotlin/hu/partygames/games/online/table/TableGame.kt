@@ -3,6 +3,7 @@ package hu.partygames.games.online.table
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.engine.Effect
 import hu.partygames.core.engine.GameDefinition
+import hu.partygames.core.engine.Redraws
 import hu.partygames.core.engine.ReduceContext
 import hu.partygames.core.engine.SetupContext
 import hu.partygames.core.engine.Transition
@@ -56,7 +57,22 @@ data class Opening<D : Any>(val data: D, val step: String)
  */
 // The functions are the steps of the template; every game overrides only a few of them.
 @Suppress("TooManyFunctions")
-abstract class TableGame<D : Any> : GameDefinition<TableState<D>, TableAction, TableView> {
+abstract class TableGame<D : Any> :
+    GameDefinition<TableState<D>, TableAction, TableView>,
+    Redraws<TableState<D>> {
+    /** The data with another card; null where the game has none to trade at this step. */
+    protected open fun swap(state: TableState<D>, context: ReduceContext): D? = null
+
+    /** A step opened afresh around [data], for games that work something out from the card. */
+    protected fun reopened(state: TableState<D>, data: D, context: ReduceContext): D =
+        open(state.copy(data = data), context).data
+
+    /** Only while nobody has answered or drawn yet. */
+    override fun redraw(state: TableState<D>, context: ReduceContext): TableState<D>? {
+        if (state.finished || state.inputs.isNotEmpty() || state.sheets.isNotEmpty()) return null
+        return swap(state, context)?.let { state.copy(data = it) }
+    }
+
     /** The game's data and number of rounds; zero rounds if no cards fit the party. */
     protected abstract fun deal(context: SetupContext): Pair<D, Int>
 

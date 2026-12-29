@@ -13,7 +13,7 @@ import hu.partygames.ui.designsystem.FixedLetters
 @Composable
 internal fun GameButtons(content: @Composable () -> Unit) {
     // With the largest system letters three buttons would take two rows from the game.
-    FixedLetters(most = 1.2f) {
+    FixedLetters(most = 1f) {
         FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) { content() }
     }
 }

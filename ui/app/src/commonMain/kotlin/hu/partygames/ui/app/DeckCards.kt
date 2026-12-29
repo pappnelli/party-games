@@ -14,8 +14,6 @@ import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.Player
-import hu.partygames.ui.designsystem.Accent
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigCard
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Heading
@@ -24,14 +22,14 @@ import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.Spacing
+import hu.partygames.ui.designsystem.TextLink
 
 /** The name of the running game, for its header; [fallback] where no game is known. */
 @Composable
 internal fun gameName(language: Language, fallback: String): String = LocalGame.current?.name?.get(language) ?: fallback
 
-/** The header of a question game: what it is, how far it got, and its word on the wall. */
-internal fun deckHeading(subtitle: String, tag: String, count: String) =
-    Heading(subtitle = subtitle, tag = tag, code = count.ifEmpty { null })
+/** The header of a game: what happens now and how far it got. */
+internal fun deckHeading(subtitle: String?, count: String) = Heading(subtitle = subtitle, code = count.ifEmpty { null })
 
 /** The big card of a question game, with the table's other languages under the main text. */
 @Composable
@@ -40,7 +38,6 @@ internal fun DeckCard(
     main: Language,
     kicker: String,
     corner: String? = null,
-    accent: Accent = Accents.pink,
     /** Where [text] is only a part of the card. */
     card: LocalizedText? = null,
     text: (Language) -> String,
@@ -49,14 +46,16 @@ internal fun DeckCard(
     // What a player typed is the same in every language and is shown once.
     val more = others.map(text).distinct().filterNot { it == text(main) }
     val languages = (listOf(main) + others).joinToString(" / ") { it.name }
+    val shown = card ?: LocalizedText(text(Language.HU), text(Language.EN))
+    val markable = LocalBadCards.current.find(shown.hu) != null
+    val tools = @Composable { CardTools(shown, main) { label, icon, onClick -> TextLink(label, onClick, icon = icon) } }
     BigCard(
         text(main),
-        accent = accent,
         other = more.joinToString("\n").ifEmpty { null },
         kicker = kicker,
         corner = corner ?: languages.takeIf { more.isNotEmpty() },
+        tools = tools.takeIf { markable },
     )
-    BadCardButton(card ?: LocalizedText(text(Language.HU), text(Language.EN)), main)
 }
 
 /** Who has a part in this round, on a centred line with its sign. */
@@ -69,7 +68,7 @@ internal fun RoleLine(icon: String, text: String, grad: IconGrad = IconGrad.PINK
     ) {
         PartyIcon(icon, grad = grad, size = 20.dp)
         val style = LocalPartyType.current.bodyL.copy(fontWeight = FontWeight.Bold)
-        Text(text, style = style, color = if (grad == IconGrad.TEAL) Palette.teal else Palette.pink)
+        Text(text, style = style, color = Palette.tx)
     }
 }
 

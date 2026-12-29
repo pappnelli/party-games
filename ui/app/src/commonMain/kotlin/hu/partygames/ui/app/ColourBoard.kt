@@ -10,6 +10,8 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -19,11 +21,13 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.zIndex
 import hu.partygames.games.online.table.ColourGrid
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.FixedLetters
@@ -57,6 +61,13 @@ private fun shade(grid: ColourGrid, index: Int): Color {
     val (saturation, value) = Shading[index / grid.columns % Shading.size]
     return Color.hsv(index % grid.columns * HUE_CIRCLE / grid.columns, saturation, value)
 }
+
+private val CORNER = 6.dp
+
+/** How much larger the chosen cell is drawn. */
+private const val LIFT = 1.4f
+
+private fun isMarked(grid: ColourGrid, index: Int, picked: Int?) = index == grid.target || index == picked
 
 private fun cellName(grid: ColourGrid, index: Int) = "${'A' + index % grid.columns}${index / grid.columns + 1}"
 
@@ -113,13 +124,30 @@ private fun Cells(
 ) {
     Column(verticalArrangement = Arrangement.spacedBy(gap)) {
         rows.forEach { row ->
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(gap)) {
+            // The row with the chosen cell lies over its neighbours, so the lifted cell is whole.
+            val lifted = columns.any { isMarked(grid, row * grid.columns + it, picked) }
+            Row(
+                Modifier.fillMaxWidth().zIndex(if (lifted) 1f else 0f),
+                horizontalArrangement = Arrangement.spacedBy(gap),
+            ) {
                 columns.forEach { column ->
                     val index = row * grid.columns + column
-                    val marked = index == grid.target || index == picked
-                    val framed = if (marked) Modifier.border(gap + 1.dp, Palette.tx) else Modifier
+                    val marked = isMarked(grid, index, picked)
+                    val shape = RoundedCornerShape(CORNER)
+                    // A dark ring and a light one: one of them shows on any colour.
+                    val framed = if (marked) {
+                        Modifier.border(3.dp, Palette.ink, shape).padding(3.dp).border(2.dp, Palette.tx, shape)
+                    } else {
+                        Modifier
+                    }
                     Box(
-                        Modifier.weight(1f).aspectRatio(1f).background(shade(grid, index)).then(framed)
+                        Modifier.weight(1f).aspectRatio(1f)
+                            .zIndex(if (marked) 1f else 0f)
+                            .graphicsLayer {
+                                scaleX = if (marked) LIFT else 1f
+                                scaleY = scaleX
+                            }
+                            .background(shade(grid, index), shape).then(framed)
                             .clickable { onTap(index) },
                         contentAlignment = Alignment.Center,
                     ) {
@@ -153,7 +181,7 @@ internal fun ColourBoard(grid: ColourGrid, confirm: String = "", onPick: ((Int) 
             0 until grid.columns,
             0 until grid.rows,
             picked,
-            1.dp,
+            2.dp,
             { index -> grid.marks[index]?.let(::initial) },
         ) {
             centre = it
@@ -165,7 +193,7 @@ internal fun ColourBoard(grid: ColourGrid, confirm: String = "", onPick: ((Int) 
                 window(middle % grid.columns, ZOOM_COLUMNS, grid.columns),
                 window(middle / grid.columns, ZOOM_ROWS, grid.rows),
                 picked,
-                2.dp,
+                4.dp,
                 { index -> grid.marks[index]?.let(::short) ?: cellName(grid, index).takeIf { grid.labels } },
             ) { picked = it }
         }

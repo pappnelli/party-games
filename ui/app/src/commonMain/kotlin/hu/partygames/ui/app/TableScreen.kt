@@ -95,14 +95,15 @@ private fun Passed(seats: Seats, waiting: List<Player>) {
         if (seats.viewFor(player.id).task is Task.Bingo) {
             PlayerChips(waiting, setOf(player.id)) { chosen = it }
         }
-        Own(seats, player)
+        OnlyFor(player)
+        Own(seats, player, signed = true)
     } else {
-        HandOver(player, familyAccent()) { shown = true }
+        HandOver(player) { shown = true }
     }
 }
 
 @Composable
-private fun Own(seats: Seats, player: Player) {
+private fun Own(seats: Seats, player: Player, signed: Boolean = false) {
     val view = seats.viewFor(player.id).bare()
     val language = player.language
     val players = listOf(player)
@@ -110,7 +111,7 @@ private fun Own(seats: Seats, player: Player) {
     view.info?.let { Centered(it[language]) }
     view.info?.let { BadCardButton(it, language) }
     view.status?.let { Centered(it[language]) }
-    Secret(view.secret, language)
+    Secret(view.secret, language, signed)
     view.grid?.let { ColourBoard(it) }
     CardRow(view.cards, language, thrown = true)
     CardRow(view.hand, language) { seats.send(TableAction.Send(player.id, listOf(it), seats.now())) }
@@ -125,6 +126,8 @@ private fun Own(seats: Seats, player: Player) {
         if (view.expected.isNotEmpty()) Progress(view, seats.language)
         BoardLines(view, players, language)
     } else {
+        // What the others wrote is what the answer is about. A list of options would only say it twice.
+        if (task is Task.Write || task is Task.Rate) BoardLines(view, players, language)
         TaskInput(task, view, player, seats)
     }
     Translations(view.typed, language)

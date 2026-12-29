@@ -12,7 +12,6 @@ import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.Heading
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
-import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.SectionCard
 import hu.partygames.ui.designsystem.SettingGroup
@@ -50,7 +49,6 @@ internal fun HelpScreen(controller: AppController) {
         title = t("Súgó", "Help"),
         heading = Heading(
             subtitle = t("és névjegy", "and about"),
-            tag = "help",
             onBack = { controller.back() },
             backLabel = strings(language).back,
         ),
@@ -111,8 +109,7 @@ private fun About(language: hu.partygames.core.model.Language) {
     SectionCard {
         BodyText(
             t("Ikonok: ", "Icons: ") + "Phosphor Icons (MIT). " + t("Betűk: ", "Fonts: ") +
-                "Unbounded, Bricolage Grotesque, Chakra Petch, Big Shoulders, Sedgwick Ave Display, " +
-                "Cormorant Garamond (SIL Open Font License).",
+                "Outfit, Playfair Display (SIL Open Font License).",
         )
     }
     Caption(t("adatok", "your data"))

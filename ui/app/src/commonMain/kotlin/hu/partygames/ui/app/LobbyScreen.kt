@@ -124,9 +124,12 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
     val online = controller.online
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    var chosen by remember { mutableStateOf<String?>(null) }
+    var chosen by remember { mutableStateOf(online.wanted) }
     val players = room.members.map { it.player }
-    LaunchedEffect(Unit) { online.recorded = false }
+    LaunchedEffect(Unit) {
+        online.recorded = false
+        online.wanted = null
+    }
 
     val code = state.welcome?.code.orEmpty()
     PartyScreen(
@@ -137,7 +140,6 @@ internal fun LobbyScreen(controller: AppController, state: ClientState, room: Se
                 room.host -> t("házigazda", "host")
                 else -> t("vendég", "guest")
             },
-            tag = "lobby",
             code = "${players.size}",
         ),
         bottomBar = {

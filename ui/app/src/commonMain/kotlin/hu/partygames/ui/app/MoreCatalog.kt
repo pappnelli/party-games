@@ -27,7 +27,7 @@ internal fun writingGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         WritingGame("who-said-it", deck("who-said-it"), lines = 1),
         GameFamily.WRITING,
-        text("Ki mondta?", "Who Said It?"),
+        text("Ki írta?", "Who Wrote It?"),
         text("Titokban írtok, aztán kitaláljátok, melyik kié.", "Write in secret, then guess whose is whose."),
         emptyMap(),
     ) { WritingScreen(it, listOf(text("A te mondatod", "Your line"))) },
@@ -127,14 +127,14 @@ internal fun socialGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         SpeedFriending(deck("speed-friending")),
         GameFamily.SOCIAL,
-        text("Körforgó beszélgetés", "Speed Friending"),
+        text("Villámismerkedés", "Speed Friending"),
         text("Új pár, új kérdés, pár percenként.", "New partner, new question, every few minutes."),
         mapOf(SpeedFriendingRules.SECONDS to Seconds, SpeedFriendingRules.ROUNDS to Rounds),
     ) { SpeedFriendingScreen(it) },
     GameEntry(
         FastestHand(),
         GameFamily.QUICK,
-        text("Gyorsabb kéz", "Fastest Hand"),
+        text("Csapj le!", "Slam It!"),
         text("Figyeld a feladatot, és csapj le elsőként!", "Watch for your moment, then tap first!"),
         mapOf(
             FastestRules.ROUNDS to Rounds,
@@ -177,7 +177,7 @@ internal fun tableGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         TwentyOne(deck("twenty-one")),
         GameFamily.CARDS,
-        text("Huszonegy", "21"),
+        text("Számolj 21-ig!", "Count to 21"),
         text("Számoljatok 21-ig; az app őrzi a szabályokat.", "Count to 21; the app keeps the rules."),
         emptyMap(),
     ) { TwentyOneScreen(it) },
@@ -210,7 +210,7 @@ internal fun drawingGames(deck: (String) -> List<Card>) = listOf(
     GameEntry(
         Sketch(deck("activity"), teams = true),
         GameFamily.DRAWING,
-        text("Activity-mód", "Activity"),
+        text("Mutasd meg!", "Show Me!"),
         text("Rajzolj, mutogass vagy írd körül a csapatodnak!", "Draw, mime or describe it for your team!"),
         SketchRuleTexts,
     ) { SketchScreen(it) },

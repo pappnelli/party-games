@@ -7,7 +7,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import hu.partygames.games.cards.TwentyOneAction
 import hu.partygames.games.cards.TwentyOneState
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Caption
@@ -34,7 +33,7 @@ internal fun TwentyOneScreen(play: Play<TwentyOneAction, TwentyOneState>) {
         play = play,
         title = gameName(play.language, subtitle),
         end = TwentyOneAction.End,
-        heading = deckHeading(subtitle, "21!", rules),
+        heading = deckHeading(subtitle, rules),
         moment = rules,
         actions = {
             if (inventor != null) {
@@ -42,7 +41,6 @@ internal fun TwentyOneScreen(play: Play<TwentyOneAction, TwentyOneState>) {
                     inventor.t("Hozzáadom", "Add it"),
                     onClick = { play.send(TwentyOneAction.AddRule(rule)) },
                     enabled = rule.isNotBlank(),
-                    accent = Accents.green,
                 )
                 if (view.idea != null) {
                     SecondaryButton(inventor.t("Másik ötlet", "Another idea")) {
@@ -53,7 +51,7 @@ internal fun TwentyOneScreen(play: Play<TwentyOneAction, TwentyOneState>) {
         },
     ) {
         if (inventor != null) {
-            BigName(inventor.t("szabályt hoz", "makes a rule"), inventor.name, Accents.green)
+            BigName(inventor.t("szabályt hoz", "makes a rule"), inventor.name, inventor.light)
             view.idea?.let { idea ->
                 SectionCard(accent = Palette.green, onClick = { rule = idea.text[inventor.language] }) {
                     Caption(inventor.t("Ötlet · koppints, ha tetszik", "Idea · tap to take it"), Palette.green)

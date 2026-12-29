@@ -51,10 +51,10 @@ class MiniGame(val id: String, val name: LocalizedText, private val create: () -
 
 /** The games a square of the board can start. */
 fun miniGames(deck: (String) -> List<Card>): List<MiniGame> = listOf(
-    MiniGame("fastest-hand", text("Gyorsabb kéz", "Fastest Hand")) { ReflexNet() },
+    MiniGame("fastest-hand", text("Csapj le!", "Slam It!")) { ReflexNet() },
     MiniGame("quiz", text("Bulikvíz", "Party Quiz")) { Quiz(deck("quiz")) },
-    MiniGame("frequency", text("Frekvencia", "Frequency")) { DialNet(deck("frequency")) },
-    MiniGame("shades", text("Árnyalat", "Shades")) { Shades() },
+    MiniGame("frequency", text("Hol a skálán?", "Where on the Scale?")) { DialNet(deck("frequency")) },
+    MiniGame("shades", text("Találd el a színt!", "Find the Colour!")) { Shades() },
     MiniGame("just-one", text("Egyetlen szó", "Just One Word")) { JustOne(deck("just-one")) },
     MiniGame("most-likely", text("Ki a legvalószínűbb?", "Most Likely To")) { MostLikelyNet(deck("most-likely")) },
     MiniGame("never-have-i-ever", text("Én még soha", "Never Have I Ever")) { NeverNet(deck("never-have-i-ever")) },

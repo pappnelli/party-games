@@ -17,6 +17,7 @@ import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.CardBack
 import hu.partygames.ui.designsystem.IconGrad
+import hu.partygames.ui.designsystem.Palette
 import hu.partygames.ui.designsystem.PickTiles
 import hu.partygames.ui.designsystem.PlayCard
 import hu.partygames.ui.designsystem.Shout
@@ -39,7 +40,7 @@ internal fun BusScreen(play: Play<BusAction, BusState>) {
         play = play,
         title = gameName(play.language, subtitle),
         end = BusAction.End,
-        heading = deckHeading(subtitle, "bus!", who),
+        heading = deckHeading(subtitle, who),
         moment = "${view.phase}",
         actions = { BusButtons(play) },
     ) {
@@ -51,7 +52,11 @@ internal fun BusScreen(play: Play<BusAction, BusState>) {
             BusPhase.PYRAMID -> Pyramid(play)
 
             BusPhase.BUS -> {
-                BigName(play.t("a buszon ül", "on the bus"), view.rider?.name.orEmpty(), Accents.green)
+                BigName(
+                    play.t("a buszon ül", "on the bus"),
+                    view.rider?.name.orEmpty(),
+                    view.rider?.light ?: Palette.pink,
+                )
                 view.card?.let { Turned(it) }
                 Centered("${view.streak} / ${view.busLength}")
                 HigherLower(play)
@@ -91,7 +96,7 @@ private fun Guessing(play: Play<BusAction, BusState>) {
         hand.forEach { PlayCard(PlayingCard.RANKS[it.rank - 1], it.suit) }
         repeat(QUESTIONS - hand.size) { CardBack() }
     }
-    BigName(play.t("tippel", "guesses"), view.player.name, Accents.green)
+    BigName(play.t("tippel", "guesses"), view.player.name, view.player.light)
     fun guess(options: List<BusGuess>, choices: List<Pair<String, String>>): @Composable () -> Unit =
         { PickTiles(choices) { play.send(BusAction.Guess(options[it])) } }
     when (view.question) {
@@ -170,5 +175,5 @@ private fun BusButtons(play: Play<BusAction, BusState>) {
         BusPhase.PYRAMID -> play.t("Következő lap", "Next card")
         BusPhase.ARRIVED -> play.t("Vége", "Finish")
     }
-    BigButton(text, onClick = { play.send(BusAction.Next) }, accent = Accents.green)
+    BigButton(text, onClick = { play.send(BusAction.Next) })
 }

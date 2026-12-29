@@ -9,20 +9,31 @@ import kotlinx.serialization.Serializable
 enum class SignalKind { CLASSIC, COLOUR_NAME, ALPHABET, PLUS_MINUS, SAD_FACE, ZERO, SUM, CAPITAL, INITIAL, MOUSE }
 
 /**
- * One picture of the row. [tint] colours the text (0 red, 1 blue, 2 green, 3 yellow); [mouse] is how many
- * steps the mouse still is from the cheese.
+ * One picture of the row. [tint] colours the text (0 red, 1 blue, 2 green, 3 yellow); [mouse] is the place
+ * of the mouse in the maze, 0 being the cheese.
  */
 @Serializable
 data class Stimulus(val text: LocalizedText, val tint: Int? = null, val mouse: Int? = null)
 
-/** The task of a round and its pictures; only the last one fits the task. */
-data class Signal(val kind: SignalKind, val task: LocalizedText, val pictures: List<Stimulus>)
+/** The task of a round and its pictures; only the one at [fits] fits the task. */
+data class Signal(
+    val kind: SignalKind,
+    val task: LocalizedText,
+    val pictures: List<Stimulus>,
+    val fits: Int = pictures.lastIndex,
+)
+
+/** How long one picture stays. */
+const val PICTURE_MILLIS = 3_000L
+
+/** How much longer a press still counts for the right picture. */
+const val GRACE_MILLIS = 500L
 
 private const val EASY = 0
 private const val HARD = 2
 private const val FEWEST = 2
 private const val MOST = 6
-private const val TRACK = 4
+private const val MOST_AFTER = 2
 
 private typealias Both = LocalizedText
 
@@ -65,7 +76,7 @@ fun signal(players: List<Player>, level: Int, classic: Boolean, last: SignalKind
     }
     if (kind == SignalKind.CLASSIC) return Signal(kind, Both("Csapj le a zöldre!", "Strike on green!"), emptyList())
     val count = random.nextInt(FEWEST, MOST + 1)
-    return when (kind) {
+    val row = when (kind) {
         SignalKind.COLOUR_NAME -> colourName(count, random)
         SignalKind.ALPHABET -> alphabet(count, level, random)
         SignalKind.PLUS_MINUS -> plusMinus(count, level, random)
@@ -74,8 +85,21 @@ fun signal(players: List<Player>, level: Int, classic: Boolean, last: SignalKind
         SignalKind.SUM -> sum(count, level, random)
         SignalKind.CAPITAL -> capital(count, level, random)
         SignalKind.INITIAL -> initial(players, count, random)
-        else -> mouse(count)
+        else -> mouse(count, random)
     }
+    // Counting down and the walk to the cheese end where they end; elsewhere the row goes on.
+    val goesOn = kind != SignalKind.ZERO && kind != SignalKind.MOUSE
+    return if (goesOn) row.followedBy(random.nextInt(MOST_AFTER + 1)) else row
+}
+
+/** The same pictures with up to [after] of the wrong ones moved behind the right one. */
+private fun Signal.followedBy(after: Int): Signal {
+    val wrong = pictures.dropLast(1)
+    val moved = after.coerceAtMost(wrong.size - 1).coerceAtLeast(0)
+    return copy(
+        pictures = wrong.dropLast(moved) + pictures.last() + wrong.takeLast(moved),
+        fits = wrong.size - moved,
+    )
 }
 
 private fun colourName(count: Int, random: Random): Signal {
@@ -164,11 +188,4 @@ private fun initial(players: List<Player>, count: Int, random: Random): Signal {
     }
     val task = Both("Csapj le, ha a név ezzel a betűvel kezdődik!", "Strike when the name starts with that letter!")
     return Signal(SignalKind.INITIAL, task, List(count - 1) { picture(false) } + picture(true))
-}
-
-private fun mouse(count: Int): Signal {
-    // The mouse walks up to the cheese, one step a picture.
-    val steps = minOf(count, TRACK + 1)
-    val task = Both("Csapj le, amikor az egér a sajthoz ér!", "Strike when the mouse reaches the cheese!")
-    return Signal(SignalKind.MOUSE, task, (steps - 1 downTo 0).map { Stimulus(Both("", ""), mouse = it) })
 }

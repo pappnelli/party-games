@@ -6,7 +6,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -18,11 +17,10 @@ import hu.partygames.games.deck.ParanoiaState
 import hu.partygames.games.deck.ProvocateurAction
 import hu.partygames.games.deck.ProvocateurPhase
 import hu.partygames.games.deck.ProvocateurState
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
+import hu.partygames.ui.designsystem.BigTitle
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Caption
-import hu.partygames.ui.designsystem.Gradients
 import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
@@ -30,7 +28,6 @@ import hu.partygames.ui.designsystem.PartyIcon
 import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
 import hu.partygames.ui.designsystem.SectionCard
 import hu.partygames.ui.designsystem.Spacing
-import hu.partygames.ui.designsystem.WholeWords
 
 @Composable
 internal fun ParanoiaScreen(play: Play<ParanoiaAction, ParanoiaState>) {
@@ -41,7 +38,7 @@ internal fun ParanoiaScreen(play: Play<ParanoiaAction, ParanoiaState>) {
         play = play,
         title = gameName(play.language, round),
         end = ParanoiaAction.End,
-        heading = deckHeading(play.t("titkos kérdés", "secret question"), "psst", "${play.t("Kör", "Round")} $round"),
+        heading = deckHeading(play.t("titkos kérdés", "secret question"), "${play.t("Kör", "Round")} $round"),
         moment = round,
         actions = {
             if (view.phase == ParanoiaPhase.RESULT) {
@@ -64,12 +61,9 @@ private fun Secret(play: Play<ParanoiaAction, ParanoiaState>) {
     val view = play.view
     val language = view.asker.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
+    OnlyFor(view.asker)
     view.question?.let {
         SectionCard(accent = Palette.pink) {
-            Row(horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
-                PartyIcon("eye-slash", grad = IconGrad.PINK, size = 20.dp)
-                Caption(t("csak te látod", "only you can see this"), Palette.pink)
-            }
             val style = LocalPartyType.current.titleL.copy(fontSize = 24.sp, lineHeight = 29.sp)
             Text(it.text[language], style = style, color = Palette.tx)
         }
@@ -89,14 +83,13 @@ private fun Secret(play: Play<ParanoiaAction, ParanoiaState>) {
 @Composable
 private fun Coin(play: Play<ParanoiaAction, ParanoiaState>) {
     val named = play.view.named?.name.orEmpty()
-    Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+    Column {
         Caption(play.t("a válasz", "the answer"))
-        WholeWords(named, LocalPartyType.current.displayL.copy(brush = Gradients.title))
+        BigTitle(named, 84, play.view.named?.light)
     }
     BigButton(
         play.t("Pénzfeldobás", "Flip the coin"),
         onClick = { play.send(ParanoiaAction.FlipCoin) },
-        accent = Accents.gold,
         icon = "coin",
     )
     BodyText(
@@ -136,7 +129,7 @@ internal fun ProvocateurScreen(play: Play<ProvocateurAction, ProvocateurState>) 
         play = play,
         title = gameName(play.language, round),
         end = ProvocateurAction.End,
-        heading = deckHeading(play.t("vita", "debate"), "fight!", "${play.t("Kör", "Round")} $round"),
+        heading = deckHeading(play.t("vita", "debate"), "${play.t("Kör", "Round")} $round"),
         moment = round,
         actions = {
             when (view.phase) {
@@ -176,7 +169,7 @@ private fun Debate(play: Play<ProvocateurAction, ProvocateurState>) {
         )
 
         ProvocateurPhase.DEBATE ->
-            Countdown(view.seconds, view.round, ring = Accents.pink, caption = note("vita", "debate")) {
+            Countdown(view.seconds, view.round, ring = true, caption = note("vita", "debate")) {
                 play.send(ProvocateurAction.EndDebate)
             }
 

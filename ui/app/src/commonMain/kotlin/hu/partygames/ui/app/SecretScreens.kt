@@ -11,7 +11,6 @@ import hu.partygames.games.roles.SpyPhase
 import hu.partygames.games.roles.SpyState
 import hu.partygames.games.roles.topicName
 import hu.partygames.games.roles.topicWords
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.IconGrad
@@ -19,7 +18,6 @@ import hu.partygames.ui.designsystem.RoleReveal
 import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
 import hu.partygames.ui.designsystem.SectionCard
 import hu.partygames.ui.designsystem.Shout
-import hu.partygames.ui.designsystem.Sticker
 import hu.partygames.ui.designsystem.WordGrid
 
 /** Text in one player's own language. */
@@ -31,7 +29,6 @@ internal fun HideButton(reader: Player, onClick: () -> Unit) {
     BigButton(
         reader.t("Láttam, elrejtem", "Got it, hide"),
         onClick = onClick,
-        accent = Accents.violet,
         icon = "eye-slash",
     )
 }
@@ -52,7 +49,7 @@ internal fun InsiderScreen(play: Play<InsiderAction, InsiderState>) {
         play = play,
         title = gameName(play.language, round),
         end = InsiderAction.End,
-        heading = deckHeading(subtitle, "mole", round),
+        heading = deckHeading(subtitle, round),
         moment = round,
         actions = { InsiderButtons(play) },
     ) {
@@ -62,7 +59,7 @@ internal fun InsiderScreen(play: Play<InsiderAction, InsiderState>) {
                 if (view.dealing.showing) {
                     InsiderRole(play, peeker)
                 } else {
-                    HandOver(peeker, Accents.violet) { play.send(InsiderAction.Peek) }
+                    HandOver(peeker) { play.send(InsiderAction.Peek) }
                 }
             }
 
@@ -74,7 +71,7 @@ internal fun InsiderScreen(play: Play<InsiderAction, InsiderState>) {
                         "Ask yes/no questions, the master answers. Find the word!",
                     ),
                 )
-                Countdown(view.seconds, view.round, ring = Accents.violet) { play.send(InsiderAction.TimeUp) }
+                Countdown(view.seconds, view.round, ring = true) { play.send(InsiderAction.TimeUp) }
             }
 
             InsiderPhase.VOTE -> {
@@ -98,6 +95,7 @@ private fun InsiderRole(play: Play<InsiderAction, InsiderState>, peeker: Player)
         insider -> "detective" to peeker.t("Te vagy a beépített ember!", "You are the insider!")
         else -> "smiley" to peeker.t("Egyszerű játékos vagy", "You are a regular player")
     }
+    OnlyFor(peeker)
     RoleReveal(icon, peeker.t("titkos szereped", "your secret role"), title)
     if (insider) {
         Centered(
@@ -105,7 +103,7 @@ private fun InsiderRole(play: Play<InsiderAction, InsiderState>, peeker: Player)
         )
     }
     if (view.wordVisible) {
-        DeckCard(listOf(peeker), peeker.language, peeker.t("A szó", "The word"), accent = Accents.violet) {
+        DeckCard(listOf(peeker), peeker.language, peeker.t("A szó", "The word")) {
             word.text[it]
         }
     }
@@ -115,7 +113,7 @@ private fun InsiderRole(play: Play<InsiderAction, InsiderState>, peeker: Player)
 private fun InsiderResult(play: Play<InsiderAction, InsiderState>) {
     val view = play.view
     val word = view.word ?: return
-    DeckCard(view.players, play.language, play.t("A szó", "The word"), accent = Accents.violet) { word.text[it] }
+    DeckCard(view.players, play.language, play.t("A szó", "The word")) { word.text[it] }
     val insider = view.players.firstOrNull { it.id == view.insider }
     RoleReveal("detective", play.t("a beépített ember", "the insider"), insider?.name.orEmpty())
     val verdict = when {
@@ -137,14 +135,12 @@ private fun InsiderButtons(play: Play<InsiderAction, InsiderState>) {
         InsiderPhase.QUESTIONS -> BigButton(
             play.t("Kitaláltuk!", "We got it!"),
             onClick = { play.send(InsiderAction.Found) },
-            accent = Accents.green,
             icon = "check-circle",
         )
 
         InsiderPhase.RESULT -> BigButton(
             play.t("Következő", "Next"),
             onClick = { play.send(InsiderAction.Next) },
-            accent = Accents.violet,
         )
 
         InsiderPhase.VOTE -> Unit
@@ -168,7 +164,7 @@ internal fun SpyScreen(play: Play<SpyAction, SpyState>) {
         play = play,
         title = gameName(play.language, round),
         end = SpyAction.End,
-        heading = deckHeading(subtitle, "spy", round),
+        heading = deckHeading(subtitle, round),
         moment = round,
         actions = { SpyButtons(play) },
     ) {
@@ -178,12 +174,12 @@ internal fun SpyScreen(play: Play<SpyAction, SpyState>) {
                 if (view.dealing.showing) {
                     SpyRole(play, peeker)
                 } else {
-                    HandOver(peeker, Accents.violet) { play.send(SpyAction.Peek) }
+                    HandOver(peeker) { play.send(SpyAction.Peek) }
                 }
             }
 
             SpyPhase.TALK -> {
-                Countdown(view.seconds, view.round, Accents.violet, play.t("kérdezzetek", "ask away")) {
+                Countdown(view.seconds, view.round, true, play.t("kérdezzetek", "ask away")) {
                     play.send(SpyAction.GoVote)
                 }
                 Centered(
@@ -215,6 +211,7 @@ internal fun SpyScreen(play: Play<SpyAction, SpyState>) {
 private fun SpyRole(play: Play<SpyAction, SpyState>, peeker: Player) {
     val view = play.view
     val place = view.place ?: return
+    OnlyFor(peeker)
     if (view.spy == peeker.id) {
         val kicker = peeker.t("titkos szereped", "your secret role")
         RoleReveal("detective", kicker, peeker.t("Te vagy a kém!", "You are the spy!"))
@@ -226,7 +223,6 @@ private fun SpyRole(play: Play<SpyAction, SpyState>, peeker: Player) {
         RoleLine("user", "${peeker.t("A szereped", "Your role")}: $role", IconGrad.TEAL)
         BadCardButton(place.text, peeker.language)
     }
-    Sticker("top secret")
 }
 
 @Composable
@@ -239,7 +235,6 @@ private fun SpyResult(play: Play<SpyAction, SpyState>) {
         view.players,
         play.language,
         play.t("A helyszín", "The place"),
-        accent = Accents.violet,
         card = place.text,
     ) {
         place.text[it].topicName()
@@ -266,11 +261,10 @@ private fun SpyButtons(play: Play<SpyAction, SpyState>) {
         }
 
         SpyPhase.TALK -> {
-            BigButton(play.t("Szavazzunk", "Let's vote"), { play.send(SpyAction.GoVote) }, accent = Accents.violet)
+            BigButton(play.t("Szavazzunk", "Let's vote"), { play.send(SpyAction.GoVote) })
             PartySecondaryButton(
                 play.t("A kém felfedi magát és tippel", "The spy reveals and guesses"),
                 { play.send(SpyAction.SpyGuesses) },
-                accent = Accents.violet,
             )
         }
 
@@ -278,19 +272,17 @@ private fun SpyButtons(play: Play<SpyAction, SpyState>) {
             BigButton(
                 play.t("Eltalálta", "Guessed it"),
                 onClick = { play.send(SpyAction.Guess(true)) },
-                accent = Accents.green,
                 icon = "check-circle",
             )
             PartySecondaryButton(
                 play.t("Nem találta el", "Missed"),
                 { play.send(SpyAction.Guess(false)) },
-                accent = Accents.violet,
                 icon = "x-circle",
             )
         }
 
         SpyPhase.RESULT ->
-            BigButton(play.t("Következő", "Next"), { play.send(SpyAction.Next) }, accent = Accents.violet)
+            BigButton(play.t("Következő", "Next"), { play.send(SpyAction.Next) })
 
         SpyPhase.VOTE -> Unit
     }

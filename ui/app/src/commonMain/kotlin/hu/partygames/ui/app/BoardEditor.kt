@@ -15,7 +15,6 @@ import hu.partygames.games.online.table.BoardCode
 import hu.partygames.games.online.table.Field
 import hu.partygames.games.online.table.FieldKind
 import hu.partygames.games.online.table.presetBoard
-import hu.partygames.ui.designsystem.Accents
 import hu.partygames.ui.designsystem.BodyText
 import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.Chip
@@ -81,7 +80,6 @@ private fun FieldRow(index: Int, field: Field, language: Language, onChange: (Fi
                 "${index + 1}. ${field.kind.title[language]}",
                 onClick = { menu = !menu },
                 selected = menu,
-                accent = Accents.orange,
                 icon = field.kind.icon,
             )
             if (field.kind.amount) {
@@ -98,7 +96,7 @@ private fun FieldRow(index: Int, field: Field, language: Language, onChange: (Fi
                 Chip(kind.title[language], onClick = {
                     menu = false
                     onChange(field.copy(kind = kind))
-                }, selected = kind == field.kind, accent = Accents.orange, icon = kind.icon)
+                }, selected = kind == field.kind, icon = kind.icon)
             }
         }
     }

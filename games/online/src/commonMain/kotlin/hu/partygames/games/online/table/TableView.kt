@@ -46,6 +46,8 @@ sealed interface Task {
         val ask: LocalizedText? = null,
         val pictures: List<Stimulus> = emptyList(),
         val beat: Long = 0,
+        /** Which picture comes at [goAt]; the later ones follow it. */
+        val fits: Int = 0,
     ) : Task
 
     /**

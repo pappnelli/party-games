@@ -72,7 +72,7 @@ class Categories(private val cards: List<Card>) :
         return CategoriesState(
             players = context.players,
             deck = deck,
-            alive = context.players.shuffled(context.random),
+            alive = context.players,
             totalRounds = minOf(context.rules.number(CategoriesRules.ROUNDS), deck.size),
             seconds = context.rules.number(CategoriesRules.SECONDS),
             finished = deck.isEmpty(),

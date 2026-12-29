@@ -41,18 +41,19 @@ class MoreQuickGamesTest {
     }
 
     @Test
-    fun onlyTheLastPictureTurnsTheLightGreen() {
+    fun onlyThePictureThatFitsTurnsTheLightGreen() {
         val game = session(FastestHand())
         repeat(40) {
             if (game.view.value.finished) return
             game.send(FastestAction.Arm)
-            val pictures = game.view.value.signal!!.pictures
-            repeat(maxOf(pictures.lastIndex, 1)) {
+            val signal = game.view.value.signal!!
+            // Plain red and green has no pictures, and one step brings the green.
+            repeat(if (signal.pictures.isEmpty()) 1 else signal.fits) {
                 assertEquals(FastestPhase.WAIT, game.view.value.phase)
                 game.send(FastestAction.Go)
             }
             assertEquals(FastestPhase.GO, game.view.value.phase)
-            assertEquals(pictures.lastOrNull(), game.view.value.picture)
+            assertEquals(signal.pictures.getOrNull(signal.fits), game.view.value.picture)
             game.send(FastestAction.Tap(ids[0]))
             game.send(FastestAction.Next)
         }

@@ -83,10 +83,11 @@ internal fun OnlineGameScreen(controller: AppController, state: ClientState, roo
     PartyScreen(
         title = title,
         heading = Heading(
-            subtitle = subtitle,
-            tag = "online",
+            subtitle = if (table.online.screenOnly) roomPart(state, table.language) else subtitle,
             code = round,
-            hud = listOfNotNull(roomPart(state, table.language).takeIf { table.online.screenOnly }),
+            small = true,
+            low = !table.online.screenOnly,
+            scene = playScene(table.snapshot.game),
         ),
         bottomBar = { HostButtons(table) },
     ) {

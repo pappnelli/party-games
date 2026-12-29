@@ -30,6 +30,11 @@ data class GuessData(
  */
 @Suppress("TooManyFunctions") // One function per hook of the template.
 abstract class GuessWritten(private val cards: List<Card>) : TableGame<GuessData>() {
+    override fun swap(state: TableState<GuessData>, context: ReduceContext): GuessData? {
+        val cards = state.data.deck.swapped(state.round)?.takeIf { state.step == "write" } ?: return null
+        return state.data.copy(deck = cards)
+    }
+
     override val rules = schema(rounds(1, 2, 3, default = 1))
 
     protected abstract val fields: Task.Write
@@ -46,7 +51,7 @@ abstract class GuessWritten(private val cards: List<Card>) : TableGame<GuessData
 
     override fun deal(context: SetupContext): Pair<GuessData, Int> {
         val deck = cards.shuffledFor(context)
-        return GuessData(deck, facts = context.facts) to
+        return GuessData(deck, facts = context.answers()) to
             if (deck.isEmpty()) 0 else context.rules.number(TableRules.ROUNDS)
     }
 
@@ -128,8 +133,8 @@ class TwoTruthsNet(private val topics: List<Card>) : GuessWritten(topics) {
         return ProfileQuestions.mapNotNull { question ->
             known[question.key]?.let { answer ->
                 text(
-                    "Ötlet a profilodból. ${question.ask.hu}: $answer",
-                    "From your profile. ${question.ask.en}: $answer",
+                    "Ötlet a profilodból. ${question.ask.hu} $answer",
+                    "From your profile. ${question.ask.en} $answer",
                 )
             }
         }
