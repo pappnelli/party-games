@@ -54,8 +54,7 @@ fun SectionTitle(text: String) {
 @Composable
 fun ChipRow(content: @Composable () -> Unit) {
     FlowRow(
-        // The lines under the words join into one.
-        horizontalArrangement = Arrangement.Start,
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
         verticalArrangement = Arrangement.spacedBy(Spacing.small),
     ) { content() }
 }

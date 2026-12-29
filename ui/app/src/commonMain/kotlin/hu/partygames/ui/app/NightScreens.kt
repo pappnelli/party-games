@@ -27,6 +27,7 @@ import hu.partygames.ui.designsystem.SectionCard
 import hu.partygames.ui.designsystem.Shout
 import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
+import hu.partygames.ui.designsystem.VoteButton
 import hu.partygames.ui.designsystem.VoteRow
 import hu.partygames.ui.designsystem.WarnRow
 
@@ -240,7 +241,7 @@ internal fun AlibiScreen(play: Play<AlibiAction, AlibiState>) {
                 Centered(play.t("Koppintsatok, ahol eltért a két válasz:", "Tap where the answers differed:"))
                 view.questions.forEachIndexed { index, question ->
                     val text = shared(view.players, play.language) { question.text[it] }
-                    Answer(text, index in view.mismatches) { play.send(AlibiAction.Mismatch(index)) }
+                    VoteButton(text, { play.send(AlibiAction.Mismatch(index)) }, selected = index in view.mismatches)
                 }
             }
 
@@ -268,20 +269,6 @@ private fun Questioning(play: Play<AlibiAction, AlibiState>) {
 }
 
 /** One question of the verdict, marked where the two stories differ. */
-@Composable
-private fun Answer(question: String, differs: Boolean, onClick: () -> Unit) {
-    SectionCard(accent = if (differs) Palette.pink else null, onClick = onClick) {
-        Row(
-            horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(question, Modifier.weight(1f), style = LocalPartyType.current.bodyL, color = Palette.tx)
-            val grad = if (differs) IconGrad.PINK else IconGrad.GREEN
-            PartyIcon(if (differs) "x-circle" else "check-circle", grad = grad, size = 24.dp)
-        }
-    }
-}
-
 @Composable
 private fun AlibiButtons(play: Play<AlibiAction, AlibiState>) {
     val view = play.view

@@ -29,7 +29,7 @@ appId: hu.partygames.app
 - tapOn: "Anna"
 - repeat:
     while:
-      notVisible: "Results"
+      notVisible: "Over"
     commands:
       - tapOn: "Next"
 - takeScreenshot: results

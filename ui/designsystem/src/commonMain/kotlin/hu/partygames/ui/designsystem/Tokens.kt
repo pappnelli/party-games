@@ -146,6 +146,7 @@ object Radii {
     val large = RoundedCornerShape(28.dp)
     val sheet = RoundedCornerShape(topStart = 32.dp, topEnd = 32.dp)
     val field = RoundedCornerShape(16.dp)
+    val link = RoundedCornerShape(20.dp)
     val pill = RoundedCornerShape(percent = 50)
 }
 

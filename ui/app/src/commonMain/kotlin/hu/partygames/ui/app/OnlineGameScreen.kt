@@ -251,11 +251,11 @@ private fun HostButtons(table: Table) = GameButtons {
 
             else -> TextLink(table.t("Nem várunk", "Skip waiting"), {
                 table.online.act(PromptAction.Close)
-            }, icon = "clock")
+            })
         }
     }
     if (table.room.host && !view.finished) {
-        TextLink(table.t("Játék vége", "End game"), { table.online.act(PromptAction.End) }, icon = "x-circle")
+        TextLink(table.t("Játék vége", "End game"), { table.online.act(PromptAction.End) })
     }
-    TextLink(table.t("Kilépés", "Leave"), { table.online.leave() }, icon = "sign-out")
+    TextLink(table.t("Kilépés", "Leave"), { table.online.leave() })
 }

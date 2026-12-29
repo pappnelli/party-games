@@ -55,7 +55,6 @@ internal fun PickDeckScreen(play: Play<NhieAction, NhieView>, question: Localize
             TextLink(
                 play.t("Passz", "Pass"),
                 { play.send(NhieAction.SkipCard) },
-                color = Palette.pink,
                 icon = "caret-right",
             )
         },
@@ -100,7 +99,6 @@ internal fun SpinnerScreen(play: Play<SpinnerAction, SpinnerState>) {
             TextLink(
                 play.t("Passz", "Pass"),
                 { play.send(SpinnerAction.Skip) },
-                color = Palette.pink,
                 icon = "caret-right",
             )
         },

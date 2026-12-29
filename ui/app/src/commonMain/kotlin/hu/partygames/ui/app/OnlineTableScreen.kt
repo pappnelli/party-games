@@ -62,10 +62,10 @@ internal fun OnlineTableScreen(controller: AppController, state: ClientState, ro
                 if (room.host) {
                     TableButtons(view, ::t, online::act) { online.client.send(ClientMessage.EndGame) }
                     if (!view.finished) {
-                        TextLink(t("Játék vége", "End game"), { online.act(TableAction.End) }, icon = "x-circle")
+                        TextLink(t("Játék vége", "End game"), { online.act(TableAction.End) })
                     }
                 }
-                TextLink(t("Kilépés", "Leave"), { online.leave() }, icon = "sign-out")
+                TextLink(t("Kilépés", "Leave"), { online.leave() })
             }
         },
     ) {
@@ -110,7 +110,7 @@ internal fun TableButtons(
         // A tap on the screen is what moves these on.
         view.choices.isNotEmpty() -> Unit
 
-        else -> TextLink(t("Nem várunk", "Skip waiting"), { send(TableAction.Close) }, icon = "clock")
+        else -> TextLink(t("Nem várunk", "Skip waiting"), { send(TableAction.Close) })
     }
 }
 

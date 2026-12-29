@@ -1,6 +1,7 @@
 package hu.partygames.ui.designsystem
 
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -14,6 +15,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import kotlin.math.PI
@@ -53,10 +55,10 @@ fun Waiting(text: String) {
     }
 }
 
-/** The first thing to be seen: tonight's city, the name of the app and its lights. */
+/** The first thing to be seen: a city, the name of the app and its lights. A tap goes on at once. */
 @Composable
-fun Opening(city: City, line: String) {
-    Box(Modifier.fillMaxSize(), Alignment.Center) {
+fun Opening(city: City, line: String, onTap: () -> Unit) {
+    Box(Modifier.fillMaxSize().pointerInput(onTap) { detectTapGestures { onTap() } }, Alignment.Center) {
         Backdrop(Scene(city), night = false, quiet = false, beat = null) { 0.dp }
         Column(
             verticalArrangement = Arrangement.spacedBy(Spacing.medium),

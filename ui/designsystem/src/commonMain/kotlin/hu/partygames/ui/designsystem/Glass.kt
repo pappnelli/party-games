@@ -29,6 +29,16 @@ fun Modifier.glass(shape: Shape, tint: Color = Color.Transparent): Modifier =
 
 private const val TINT = 0.24f
 
+/** What every quiet button is made of: glass, but with an edge that says it can be pressed. */
+fun Modifier.ghost(shape: Shape, edge: Color = Palette.tx, tint: Color = Color.Transparent): Modifier =
+    background(Smoke, shape).background(Pane, shape).background(tint.copy(alpha = tint.alpha * TINT), shape)
+        .border(1.25.dp, edge.copy(alpha = GHOST_EDGE), shape)
+
+private const val GHOST_EDGE = 0.55f
+
+/** What is chosen is light, everywhere in the app; the words on it are [Palette.ink]. */
+fun Modifier.chosen(shape: Shape): Modifier = background(Palette.shine, shape)
+
 /** A slice of evening sky, which fills the main buttons. */
 internal fun Modifier.sky(accent: Accent, shape: Shape): Modifier = background(accent.to, shape)
     .background(SpotLight(accent.from, x = 0.08f, y = -0.3f, reach = 0.8f), shape)

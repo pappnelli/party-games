@@ -36,6 +36,8 @@ import hu.partygames.ui.designsystem.SettingGroup
 import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TextLink
 import hu.partygames.ui.designsystem.WholeWords
+import hu.partygames.ui.designsystem.chosen
+import hu.partygames.ui.designsystem.ghost
 import hu.partygames.ui.designsystem.glass
 import hu.partygames.ui.designsystem.lit
 
@@ -94,11 +96,11 @@ internal fun LanguageScreen(controller: AppController) {
 private fun LanguageCard(code: String, name: String, note: String, selected: Boolean, onClick: () -> Unit) {
     val type = LocalPartyType.current
     val look = if (selected) {
-        Modifier.glass(Radii.large, Palette.pink)
+        Modifier.chosen(Radii.large)
     } else {
-        Modifier.glass(Radii.large)
+        Modifier.ghost(Radii.large)
     }
-    val ink = Palette.tx
+    val ink = if (selected) Palette.ink else Palette.tx
     Row(
         Modifier.fillMaxWidth().selectable(selected, role = Role.RadioButton, onClick = onClick).then(look)
             .heightIn(min = 84.dp).padding(horizontal = Spacing.screen, vertical = Spacing.medium),
@@ -108,14 +110,14 @@ private fun LanguageCard(code: String, name: String, note: String, selected: Boo
         Box(
             Modifier.size(
                 48.dp,
-            ).border(1.dp, Palette.line2, Radii.small),
+            ).border(1.dp, ink.copy(alpha = 0.4f), Radii.small),
             contentAlignment = Alignment.Center,
         ) {
             Text(code, style = type.label, color = ink)
         }
         Column {
             Text(name, style = type.titleM.copy(fontSize = 22.sp), color = ink)
-            Text(note, style = type.subtitle.copy(fontSize = 18.sp), color = Palette.tx2)
+            Text(note, style = type.subtitle.copy(fontSize = 18.sp), color = if (selected) ink else Palette.tx2)
         }
     }
 }

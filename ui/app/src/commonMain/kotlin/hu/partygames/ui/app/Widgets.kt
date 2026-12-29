@@ -89,7 +89,7 @@ internal fun <A : Any, V : GameView> GameFrame(
                 horizontalArrangement = Arrangement.spacedBy(Spacing.medium, Alignment.CenterHorizontally),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Column(Modifier.weight(1f, fill = false)) { actions() }
+                Column(Modifier.weight(1f, fill = false), Arrangement.spacedBy(Spacing.small)) { actions() }
                 aside()
             }
         },

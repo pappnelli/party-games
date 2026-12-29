@@ -14,9 +14,6 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -25,7 +22,6 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.layer.GraphicsLayer
 import androidx.compose.ui.graphics.layer.drawLayer
-import androidx.compose.ui.graphics.rememberGraphicsLayer
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -33,27 +29,18 @@ import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Award
 import hu.partygames.core.model.AwardKind
 import hu.partygames.core.model.Language
-import hu.partygames.core.model.Together
 import hu.partygames.core.model.awards
 import hu.partygames.games.online.table.ProfileQuestions
-import hu.partygames.ui.designsystem.Accents
-import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.Caption
-import hu.partygames.ui.designsystem.EmptyState
-import hu.partygames.ui.designsystem.Heading
 import hu.partygames.ui.designsystem.IconGrad
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
-import hu.partygames.ui.designsystem.PartyDialog
 import hu.partygames.ui.designsystem.PartyIcon
-import hu.partygames.ui.designsystem.PartyScreen
 import hu.partygames.ui.designsystem.Radii
 import hu.partygames.ui.designsystem.SecondaryButton as PartySecondaryButton
 import hu.partygames.ui.designsystem.SectionCard
 import hu.partygames.ui.designsystem.SectionTitle
 import hu.partygames.ui.designsystem.Spacing
-import hu.partygames.ui.designsystem.TextLink
-import kotlinx.coroutines.launch
 
 private fun Award.title(language: Language): String = when (kind) {
     AwardKind.CHAMPION -> LocalizedText("A buli bajnoka", "Champion of the party")
@@ -150,7 +137,7 @@ private fun Seal() {
         contentAlignment = Alignment.Center,
     ) {
         Text(
-            "VIP\nNIGHT",
+            "VIP\nPARTY",
             style = type.displayM.copy(fontSize = 11.sp, lineHeight = 12.sp),
             color = Palette.gold,
             textAlign = TextAlign.Center,

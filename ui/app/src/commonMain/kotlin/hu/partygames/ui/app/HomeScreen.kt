@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -18,15 +19,11 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.drawBehind
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.favourites
-import hu.partygames.ui.designsystem.BigButton
 import hu.partygames.ui.designsystem.BigTitle
 import hu.partygames.ui.designsystem.GameTile
 import hu.partygames.ui.designsystem.Heading
@@ -40,7 +37,6 @@ import hu.partygames.ui.designsystem.SectionTitle
 import hu.partygames.ui.designsystem.Segmented
 import hu.partygames.ui.designsystem.Spacing
 import hu.partygames.ui.designsystem.TabBar
-import hu.partygames.ui.designsystem.TextLink
 
 /** The first shelf: what a new group is best started with. */
 private val Favourites = listOf(
@@ -72,16 +68,9 @@ private fun PhoneHome(controller: AppController) {
         }
         EveningButtons(controller)
         val families = GameFamily.entries
-        Box(Modifier.dusk()) {
-            Segmented(listOf(t("Kedvencek", "Favourites")) + families.map { it.short[language] }, shelf) { shelf = it }
-        }
+        Segmented(listOf(t("Kedvencek", "Favourites")) + families.map { it.short[language] }, shelf) { shelf = it }
         val games = if (shelf == 0) {
-            controller.tastes.habits.favourites(Favourites).take(ON_SHELF).mapNotNull { id ->
-                controller.games.firstOrNull {
-                    it.id ==
-                        id
-                }
-            }
+            controller.favourites(ON_SHELF)
         } else {
             controller.games.filter { it.family == families[shelf - 1] }
         }
@@ -92,18 +81,10 @@ private fun PhoneHome(controller: AppController) {
 
 private const val NAME_SIZE = 54
 private const val ON_SHELF = 16
+private val ACTION_WIDTH = 340.dp
 
-/** A soft dark band from edge to edge, so words can be read even in front of a low sun. */
-internal fun Modifier.dusk() = drawBehind {
-    val side = Spacing.screen.toPx()
-    val over = Spacing.medium.toPx()
-    val shade = listOf(0f, 0.6f, 0.6f, 0f).map { Palette.bg.copy(alpha = it) }
-    drawRect(
-        Brush.verticalGradient(shade, startY = -over, endY = size.height + over),
-        Offset(-side, -over),
-        Size(size.width + 2 * side, size.height + 2 * over),
-    )
-}
+private fun AppController.favourites(most: Int) =
+    tastes.habits.favourites(Favourites).take(most).mapNotNull { id -> games.firstOrNull { it.id == id } }
 
 @Composable
 private fun WideHome(controller: AppController) {
@@ -112,15 +93,21 @@ private fun WideHome(controller: AppController) {
     var typed by remember { mutableStateOf("") }
     val heading = Heading(trailing = { SettingsButton(controller) })
     PartyScreen(strings(language).whatShallWePlay, heading = heading, scroll = controller.homeScroll) {
-        SearchField(typed, { typed = it }, controller)
         KeyHelp(controller)
-        EveningButtons(controller)
         Row(horizontalArrangement = Arrangement.spacedBy(Spacing.section)) {
-            homePages(language).forEach { page -> TextLink(page.name, { page.open(controller) }, icon = page.icon) }
+            Box(Modifier.weight(1f)) { SearchField(typed, { typed = it }, controller) }
+            Column(Modifier.width(ACTION_WIDTH), verticalArrangement = Arrangement.spacedBy(Spacing.small)) {
+                EveningButtons(controller)
+            }
         }
         // A search looks through every family, whichever the sidebar shows.
         val found = controller.games.filter { matches(it, typed, language) }
         if (found.isEmpty()) Notice(LocalizedText("Nincs ilyen játék.", "No such game.")[language])
+        if (typed.isBlank() && shelf.family == null) {
+            val loved = controller.favourites(shelf.columns * 2)
+            SectionTitle(LocalizedText("Kedvencek", "Favourites")[language])
+            Tiles(loved, shelf.columns, controller)
+        }
         GameFamily.entries.filter {
             typed.isNotBlank() || shelf.family == null || it == shelf.family
         }.forEach { family ->

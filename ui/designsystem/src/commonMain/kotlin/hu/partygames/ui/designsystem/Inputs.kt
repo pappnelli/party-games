@@ -1,6 +1,7 @@
 package hu.partygames.ui.designsystem
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
@@ -29,9 +30,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
-import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
@@ -55,9 +54,12 @@ fun VoteButton(
 ) {
     val type = LocalPartyType.current
     val shape = Radii.field
-    val light = sceneAccent.glow
-    val look = if (selected) Modifier.glass(shape, light).clip(shape).litSide(light) else Modifier.glass(shape)
-    val color = if (enabled || selected) Palette.tx else Palette.tx3
+    val look = if (selected) Modifier.chosen(shape) else Modifier.ghost(shape)
+    val color = when {
+        selected -> Palette.ink
+        enabled -> Palette.tx
+        else -> Palette.tx3
+    }
     val source = remember { MutableInteractionSource() }
     Row(
         Modifier.fillMaxWidth().pressable(source)
@@ -73,7 +75,7 @@ fun VoteButton(
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        if (selected) PartyIcon("check", grad = IconGrad.LIGHT, size = 20.dp)
+        if (selected) PartyIcon("check", grad = IconGrad.INK, size = 20.dp)
         Text(
             text,
             Modifier.weight(1f),
@@ -84,13 +86,8 @@ fun VoteButton(
     }
 }
 
-/** The upright neon tube at the left edge of a chosen answer. */
-private fun Modifier.litSide(light: Color) = drawBehind {
-    val wide = size.width
-    drawRect(Brush.horizontalGradient(listOf(light.copy(alpha = 0.6f), light.copy(alpha = 0.05f)), 0f, wide))
-    val high = size.height - 20.dp.toPx()
-    drawRoundRect(Palette.shine, Offset(6.dp.toPx(), 10.dp.toPx()), Size(4.dp.toPx(), high), CornerRadius(2.dp.toPx()))
-}
+/** The side that was not picked steps back. */
+private const val PASSED_OVER = 0.45f
 
 /** Keeps the words from under the "VS" between the two sides. */
 private val CLEAR_OF_VS = 26.dp
@@ -107,12 +104,14 @@ fun VersusPicker(first: String, second: String, onPick: (Int) -> Unit, selected:
             listOf(first to Accents.teal, second to Accents.pink).forEachIndexed { index, (text, accent) ->
                 val shape = Radii.large
                 val source = remember { MutableInteractionSource() }
-                val strength = if (selected == index) Glow.SPOTLIGHT else Glow.LIT
+                val on = selected == index
+                val strength = if (on) Glow.SPOTLIGHT else Glow.LIT
+                val frame = if (on) Modifier.border(4.dp, Palette.shine, shape) else Modifier
                 Box(
-                    side.pressable(source).glow(accent.glow, shape, strength)
-                        .sky(accent, shape)
+                    side.alpha(if (on || selected == null) 1f else PASSED_OVER).pressable(source)
+                        .glow(accent.glow, shape, strength).sky(accent, shape).then(frame)
                         .selectable(
-                            selected == index,
+                            on,
                             source,
                             indication = FocusRing,
                             role = Role.Button,
@@ -124,7 +123,7 @@ fun VersusPicker(first: String, second: String, onPick: (Int) -> Unit, selected:
                     contentAlignment = Alignment.Center,
                 ) {
                     WholeWords(text, type.titleM.copy(fontSize = 20.sp, color = Palette.ink))
-                    if (selected == index) {
+                    if (on) {
                         PartyIcon("check-circle", Modifier.align(Alignment.BottomCenter), IconGrad.INK)
                     }
                 }
@@ -165,7 +164,7 @@ fun RoundIconButton(icon: String, description: String, onClick: () -> Unit, enab
     val shape = CircleShape
     val source = remember { MutableInteractionSource() }
     Box(
-        Modifier.size(Heights.touch).pressable(source).glass(shape)
+        Modifier.size(Heights.touch).pressable(source).ghost(shape)
             .clickable(
                 source,
                 indication = FocusRing,

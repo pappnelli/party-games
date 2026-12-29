@@ -58,12 +58,11 @@ fun SecretWord(label: String, word: String, icon: String = "paint-brush") {
 /** The ways of showing a word, with the one drawn for this turn lit. Nothing to choose: it only tells. */
 @Composable
 fun WayTiles(ways: List<Pair<String, String>>, current: Int) {
-    val accent = sceneAccent
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Spacing.small)) {
         ways.forEachIndexed { index, (icon, name) ->
             val lit = index == current
             val look = if (lit) {
-                Modifier.glow(accent.glow, Radii.medium, Glow.HINT).sky(accent, Radii.medium)
+                Modifier.chosen(Radii.medium)
             } else {
                 Modifier.glass(Radii.medium)
             }

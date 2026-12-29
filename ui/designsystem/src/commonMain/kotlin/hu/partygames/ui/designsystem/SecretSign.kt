@@ -13,6 +13,7 @@ import androidx.compose.runtime.MutableIntState
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -43,9 +44,10 @@ fun SecretSign(text: String, open: Boolean = true) {
         if (open) secrets?.let { it.intValue++ }
         onDispose { if (open) secrets?.let { it.intValue-- } }
     }
+    val tape = Brush.horizontalGradient(listOf(Palette.gold, Palette.yellow, Palette.gold))
+    val reach = if (LocalRoomy.current) Modifier.clip(Radii.medium) else Modifier.edgeToEdge(Spacing.screen)
     Row(
-        Modifier.edgeToEdge(Spacing.screen).fillMaxWidth()
-            .background(Brush.horizontalGradient(listOf(Palette.gold, Palette.yellow, Palette.gold)))
+        reach.fillMaxWidth().background(tape)
             .heightIn(min = Heights.touch).padding(horizontal = Spacing.screen, vertical = Spacing.small),
         horizontalArrangement = Arrangement.spacedBy(Spacing.medium, Alignment.CenterHorizontally),
         verticalAlignment = Alignment.CenterVertically,

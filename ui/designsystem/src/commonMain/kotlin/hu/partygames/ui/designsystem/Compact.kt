@@ -19,7 +19,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.font.FontWeight
@@ -67,6 +69,11 @@ fun Orb(name: String, light: Color, lit: Boolean = true, size: Dp = 42.dp) {
 
 private const val LETTER = 0.4f
 
+/** The light ring around somebody who is chosen. */
+private fun Modifier.ring() = drawBehind {
+    drawCircle(Palette.shine, size.minDimension / 2 + 3.dp.toPx(), style = Stroke(3.dp.toPx()))
+}
+
 /** A person's light with the name under it, to tap; without [onClick] it only shows who is meant. */
 @Composable
 fun PersonLight(
@@ -89,7 +96,7 @@ fun PersonLight(
         verticalArrangement = Arrangement.spacedBy(6.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Orb(name, light, lit, size)
+        Box(if (lit && onClick != null) Modifier.ring() else Modifier) { Orb(name, light, lit, size) }
         val style = LocalPartyType.current.bodyM.copy(
             fontWeight = if (lit) FontWeight.SemiBold else FontWeight.Normal,
             color = if (lit) Palette.tx else Palette.tx2,
