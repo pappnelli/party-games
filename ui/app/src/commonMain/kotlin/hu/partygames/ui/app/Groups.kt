@@ -14,7 +14,6 @@ import hu.partygames.core.model.OwnPack
 import hu.partygames.core.model.SavedGroup
 import hu.partygames.core.model.SavedPlayer
 import hu.partygames.ui.designsystem.BodyText
-import hu.partygames.ui.designsystem.Caption
 import hu.partygames.ui.designsystem.Chip
 import hu.partygames.ui.designsystem.ChipRow
 import hu.partygames.ui.designsystem.Field
@@ -28,7 +27,7 @@ private const val SMALLEST_GROUP = 2
 /** The names on the screen and the ways of the evening, as they would be saved under [name]. */
 fun AppController.groupNow(name: String) = SavedGroup(
     name.trim(),
-    drafts.filter { it.name.isNotBlank() }.map { SavedPlayer(it.name.trim(), it.language, it.facts) },
+    (own + online.guests).filter { it.name.isNotBlank() }.map { SavedPlayer(it.name.trim(), it.language, it.facts) },
     profile,
     houseRules.allNumbers(),
     houseRules.allTexts(),
@@ -45,14 +44,10 @@ fun AppController.saveGroup(name: String) {
 
 fun AppController.useGroup(group: SavedGroup) {
     drafts.clear()
-    drafts.addAll(group.players.map { PlayerDraft(it.name, it.language, it.facts) })
-    useWays(group)
-}
-
-/** Puts the company on this phone for playing over several phones; who has an own phone can be taken off. */
-fun AppController.seatGroup(group: SavedGroup) {
-    online.seats.clear()
-    online.seats.addAll(group.players.map { PlayerDraft(it.name, it.language, it.facts) })
+    // Whoever is here with a phone of their own is on the list already.
+    val here = online.guests.map { it.name }
+    drafts.addAll(group.players.filter { it.name !in here }.map { PlayerDraft(it.name, it.language, it.facts) })
+    if (drafts.isEmpty()) drafts.add(PlayerDraft(language = language))
     useWays(group)
 }
 
@@ -129,18 +124,5 @@ internal fun Groups(controller: AppController) {
             },
             enabled = name.isNotBlank(),
         )
-    }
-}
-
-/** The saved companies on the screen for joining a room. */
-@Composable
-internal fun GroupSeats(controller: AppController) {
-    if (controller.groups.isEmpty()) return
-    Caption(LocalizedText("Mentett társaság erre a telefonra", "A saved group on this phone")[controller.language])
-    ChipRow {
-        controller.groups.forEach { group ->
-            val seated = controller.online.seats.map { it.name } == group.players.map { it.name }
-            Chip(group.name, onClick = { controller.seatGroup(group) }, selected = seated)
-        }
     }
 }

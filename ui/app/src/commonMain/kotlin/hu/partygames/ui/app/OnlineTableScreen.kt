@@ -103,7 +103,7 @@ internal fun TableButtons(
     leaveGame: () -> Unit,
 ) {
     when {
-        view.finished -> BigButton(t("Vissza a váróba", "Back to the lobby"), onClick = leaveGame)
+        view.finished -> BigButton(t("Vissza a játékokhoz", "Back to the games"), onClick = leaveGame)
 
         view.resting -> BigButton(t("Tovább", "Next"), onClick = { send(TableAction.Next) })
 

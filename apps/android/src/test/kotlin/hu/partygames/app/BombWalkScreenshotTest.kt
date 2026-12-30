@@ -141,10 +141,8 @@ class BombWalkScreenshotTest {
         assertEquals(controller.evening.teamsOnce, controller.evening.teams)
         tap("Mindenki a sajátján")
         shot("teams-apart")
-        tap("Tovább a szobába")
-        shot("teams-room")
-        tap("Dóri")
-        assertEquals("Dóri", controller.online.seats[0].name)
+        // The room is opened right there, with the names already written down.
+        compose.onNodeWithText("Szobát nyitok").assertExists()
     }
 
     /** Two people answer the questions about themselves, and their answers are kept. */

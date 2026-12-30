@@ -32,7 +32,8 @@ Előbb a saját paklikat add át QR-kóddal vagy linkkel, mert **az eltávolít�
 **iPhone és számítógép:** telepíteni nem kell, a [webes változat](https://party-games-by-nelli.onrender.com) fut a
 böngészőben. iPhone-on a *Megosztás → Főképernyőhöz adás* után appként indul, az első betöltés után internet nélkül is.
 
-**TV:** a TV böngészőjében a `/tv` cím a közös képernyő.
+**TV vagy számítógép közös képernyőnek:** a böngészőben a `/tv` cím. Beírhatod egy meglévő szoba kódját, vagy nyithatsz
+ott egyet; ilyenkor a telefonok a képernyőn látható QR-kóddal lépnek be, és az első vezeti a játékot.
 
 ## Engedélyek
 

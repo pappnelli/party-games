@@ -34,7 +34,7 @@ internal fun GameSetupScreen(controller: AppController) {
     val game = controller.game
     var askAge by remember { mutableStateOf(false) }
     // Those who already sit in a room are asked to play on their own phones.
-    var apart by remember(game.id) { mutableStateOf(game.forRooms && controller.online.inRoom) }
+    var apart by remember(game.id) { mutableStateOf(game.forRooms && controller.online.leads) }
     PartyScreen(
         title = "",
         heading = Heading(
@@ -46,7 +46,7 @@ internal fun GameSetupScreen(controller: AppController) {
         ),
         bottomBar = {
             if (apart) {
-                BigButton(t("Tovább a szobába", "On to the room"), { controller.playInRoom(game) }, icon = "broadcast")
+                RoomStart(controller, game.roomId)
                 return@PartyScreen
             }
             if (controller.noCards) Notice(s.noCards)
@@ -71,12 +71,7 @@ internal fun GameSetupScreen(controller: AppController) {
             Segmented(ways, if (apart) 1 else 0) { apart = it == 1 }
         }
         if (apart) {
-            BodyText(
-                t(
-                    "Egy szobában játsszátok, mindenki csak a saját lapjait látja. A szabályokat ott állíthatjátok.",
-                    "Played in a room, where all see only their own cards. The rules are set there.",
-                ),
-            )
+            RoomSetup(controller, game.roomId)
             return@PartyScreen
         }
         // Generated from the game's rule schema: new rules show up without new screens.
@@ -102,27 +97,28 @@ internal fun GameSetupScreen(controller: AppController) {
         )
     }
 
-    if (askAge) {
-        PartyDialog(
-            onDismiss = { askAge = false },
-            title = s.adultTitle,
-            body = s.adultBody,
-        ) {
-            BigButton(s.adultYes, onClick = {
-                askAge = false
-                controller.adultsConfirmed = true
-                controller.startGame()
-            })
-            PartySecondaryButton(s.adultNo, onClick = {
-                askAge = false
-                controller.profile = controller.profile.copy(drinking = 0)
-                controller.startGame()
-            })
-        }
+    if (askAge) AdultsOnly(controller, { askAge = false }) { controller.startGame() }
+}
+
+/** Asked once, before the first game with drinks in it. */
+@Composable
+internal fun AdultsOnly(controller: AppController, onClose: () -> Unit, onStart: () -> Unit) {
+    val s = strings(controller.language)
+    PartyDialog(onDismiss = onClose, title = s.adultTitle, body = s.adultBody) {
+        BigButton(s.adultYes, onClick = {
+            onClose()
+            controller.adultsConfirmed = true
+            onStart()
+        })
+        PartySecondaryButton(s.adultNo, onClick = {
+            onClose()
+            controller.profile = controller.profile.copy(drinking = 0)
+            onStart()
+        })
     }
 }
 
-private const val LONG_NAME = 12
+internal const val LONG_NAME = 12
 
 @Composable
 private fun RuleEditor(controller: AppController, setting: RuleSetting) {

@@ -57,7 +57,7 @@ class Connection internal constructor(
     fun close() = hub.closed(this)
 }
 
-internal class Device(val token: String, val players: List<Player>) {
+internal class Device(val token: String, var players: List<Player>) {
     var connection: Connection? = null
     val seats: Set<PlayerId> get() = players.map { it.id }.toSet()
 }
@@ -73,6 +73,9 @@ internal class Room(val code: String) {
     val seen = LinkedHashSet<Int>()
     val facts = mutableMapOf<PlayerId, Map<String, String>>()
     var emptySince: Long? = null
+
+    /** The device that opened the room; only that one may close it. */
+    var opener: Device? = null
 
     /** The first connected device with players runs the room, so it survives the creator leaving. */
     val host: Device?
@@ -116,7 +119,7 @@ class Hub(
     internal fun handle(from: Connection, message: ClientMessage) {
         val error = when (message) {
             is ClientMessage.Create -> entrance(from, message.version, message.keepsPhotos) {
-                create(from, message.seats)
+                create(from, message.seats, message.replaces)
             }
 
             is ClientMessage.Join -> entrance(from, message.version, message.keepsPhotos) {
@@ -154,12 +157,32 @@ class Hub(
         }
     }
 
-    private fun create(from: Connection, seats: List<Seat>): NetError? {
+    private fun create(from: Connection, seats: List<Seat>, replaces: String?): NetError? {
+        rooms.values.firstOrNull { replaces != null && it.opener?.token == replaces }?.let(::shut)
         rooms.values.removeAll { room -> room.emptySince?.let { now() - it > IDLE_MILLIS } == true }
         if (rooms.size >= MAX_ROOMS) return NetError.ROOM_FULL
         val room = Room(generateSequence { newCode() }.first { it !in rooms })
         rooms[room.code] = room
-        return enter(from, room, seats)
+        return enter(from, room, seats).also { room.opener = from.device }
+    }
+
+    private fun close(room: Room, by: Device): NetError? {
+        if (room.opener !== by) return NetError.NOT_ALLOWED
+        shut(room)
+        return null
+    }
+
+    /** Everybody hears that it is over, and the code is free again. */
+    private fun shut(room: Room) {
+        rooms -= room.code
+        room.devices.forEach { device ->
+            device.connection?.let {
+                it.room = null
+                it.device = null
+                it.push(ServerMessage.Failed(NetError.ROOM_CLOSED))
+            }
+            device.connection = null
+        }
     }
 
     private fun newCode() = (1..CODE_LENGTH).map { CODE_LETTERS[random.nextInt(CODE_LETTERS.length)] }.joinToString("")
@@ -189,14 +212,42 @@ class Hub(
         val seated = room.devices.sumOf { it.players.size }
         if (room.devices.size >= MAX_DEVICES || seated + named.size > MAX_PLAYERS) return NetError.ROOM_FULL
         leave(from)
-        val players = named.map { seat ->
-            val player = Player(PlayerId("p${room.nextPlayer++}"), seat.name.trim().take(MAX_NAME), seat.language)
-            room.facts[player.id] = card(seat)
-            player
-        }
-        val device = Device(UUID.randomUUID().toString(), players)
+        val device = Device(UUID.randomUUID().toString(), named.map { newPlayer(room, it) })
         room.devices += device
         attach(from, room, device)
+        return null
+    }
+
+    private fun newPlayer(room: Room, seat: Seat): Player {
+        val player = Player(PlayerId("p${room.nextPlayer++}"), seat.name.trim().take(MAX_NAME), seat.language)
+        room.facts[player.id] = card(seat)
+        return player
+    }
+
+    /** Somebody sat down at a device, got up, or answered a question. A running game keeps its players. */
+    private fun reseat(from: Connection, room: Room, device: Device, seats: List<Seat>): NetError? {
+        val named = seats.filter { it.name.isNotBlank() }
+        val gone = device.players.toMutableList()
+        val known = named.map { seat ->
+            gone.firstOrNull { it.name == seat.name.trim().take(MAX_NAME) }?.also(gone::remove)
+        }
+        val others = room.devices.filter { it !== device }.sumOf { it.players.size }
+        when {
+            room.match != null -> named.zip(known).forEach { (seat, player) ->
+                if (player != null) room.facts[player.id] = card(seat)
+            }
+
+            others + named.size > MAX_PLAYERS -> return NetError.ROOM_FULL
+
+            else -> {
+                device.players = named.zip(known).map { (seat, player) ->
+                    player?.copy(language = seat.language)?.also { room.facts[it.id] = card(seat) }
+                        ?: newPlayer(room, seat)
+                }
+                gone.forEach { room.facts -= it.id }
+                welcome(from, room, device)
+            }
+        }
         return null
     }
 
@@ -220,8 +271,15 @@ class Hub(
         from.device = device
         device.connection = from
         room.emptySince = null
-        from.push(ServerMessage.Welcome(room.code, device.token, device.players.map { it.id }, relaysTwists = true))
+        welcome(from, room, device)
         publish(room)
+    }
+
+    private fun welcome(to: Connection, room: Room, device: Device) {
+        // A client starts afresh with every welcome.
+        to.sentPhotos?.forget()
+        val seats = device.players.map { it.id }
+        to.push(ServerMessage.Welcome(room.code, device.token, seats, relaysTwists = true, takesSeats = true))
     }
 
     private fun inRoom(from: Connection, message: ClientMessage): NetError? {
@@ -231,22 +289,26 @@ class Hub(
         val host = room.host === device
         val error = when {
             message is ClientMessage.Leave -> null.also { leave(from) }
-
+            message is ClientMessage.Close -> close(room, device)
+            message is ClientMessage.Seats -> reseat(from, room, device, message.seats)
             message is ClientMessage.Act -> act(room, device, message, host)
-
             !host -> NetError.NOT_ALLOWED
-
-            message is ClientMessage.Start -> start(room, message)
-
-            message is ClientMessage.Twists -> twists(room, message)
-
-            else -> null.also {
-                room.match = null
-                room.twists = emptyList()
-            }
+            else -> lead(room, message)
         }
         if (error == null) publish(room)
         return error
+    }
+
+    /** What only the host may ask for. */
+    private fun lead(room: Room, message: ClientMessage): NetError? = when (message) {
+        is ClientMessage.Start -> start(room, message)
+
+        is ClientMessage.Twists -> twists(room, message)
+
+        else -> null.also {
+            room.match = null
+            room.twists = emptyList()
+        }
     }
 
     private fun act(room: Room, device: Device, message: ClientMessage.Act, host: Boolean): NetError? {
@@ -330,8 +392,23 @@ class Hub(
         }
         val host = room.host
         room.devices.forEach { device ->
+            val leads = device === host
+            // What the others said comes up in the games on the host's phone too.
+            val facts = if (leads) {
+                room.facts.filter {
+                    it.key !in device.seats && it.value.isNotEmpty()
+                }
+            } else {
+                emptyMap()
+            }
             device.connection?.send(
-                ServerMessage.Room(members, device === host, room.match?.snapshot(device.seats), twists = room.twists),
+                ServerMessage.Room(
+                    members,
+                    leads,
+                    room.match?.snapshot(device.seats),
+                    twists = room.twists,
+                    facts = facts,
+                ),
             )
         }
     }

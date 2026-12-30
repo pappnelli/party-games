@@ -40,6 +40,8 @@ sealed interface ClientMessage {
         @EncodeDefault val version: Int = PROTOCOL_VERSION,
         /** The device keeps pictures, so they need to be sent only once; see [PhotoCache]. */
         val keepsPhotos: Boolean = false,
+        /** The token of the room this device opened before: a device has one room, so that one closes. */
+        val replaces: String? = null,
     ) : ClientMessage
 
     @Serializable
@@ -93,6 +95,19 @@ sealed interface ClientMessage {
     @SerialName("leave")
     data object Leave : ClientMessage
 
+    /** The one who opened the room closes it for everybody. */
+    @Serializable
+    @SerialName("close")
+    data object Close : ClientMessage
+
+    /**
+     * Who plays on this device now, and what they said about themselves. Send it only to a server that said it
+     * [ServerMessage.Welcome.takesSeats].
+     */
+    @Serializable
+    @SerialName("seats")
+    data class Seats(val seats: List<Seat>) : ClientMessage
+
     /** Asks for the server's time; [sent] comes back so the round trip can be measured. */
     @Serializable
     @SerialName("ping")
@@ -121,6 +136,7 @@ enum class NetError {
     BAD_MESSAGE,
     OUTDATED,
     TOO_MANY,
+    ROOM_CLOSED,
 }
 
 @Serializable
@@ -133,6 +149,8 @@ sealed interface ServerMessage {
         val seats: List<PlayerId>,
         /** False from a server older than [ClientMessage.Twists]. */
         val relaysTwists: Boolean = false,
+        /** False from a server older than [ClientMessage.Seats]. */
+        val takesSeats: Boolean = false,
     ) : ServerMessage
 
     /** The whole state of the room, sent after every change, so a late or returning device needs nothing else. */
@@ -146,6 +164,8 @@ sealed interface ServerMessage {
         val newPhotos: Map<String, String> = emptyMap(),
         /** Keys of the host's extra rules for the running game. */
         val twists: List<String> = emptyList(),
+        /** Only for the host: what the others said about themselves, for the games on one phone. */
+        val facts: Map<PlayerId, Map<String, String>> = emptyMap(),
     ) : ServerMessage
 
     @Serializable

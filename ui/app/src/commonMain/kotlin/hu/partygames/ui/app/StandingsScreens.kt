@@ -79,9 +79,9 @@ private fun Standings(controller: AppController) {
             People(controller)
         }
         LinkRow(
-            t("Névsor és hangulat", "Names and mood"),
+            t("Névsor, szoba, hangulat", "Names, room and mood"),
             { controller.goTo(Screen.PARTY) },
-            t("${controller.company.size} fő", "${controller.company.size} people"),
+            controller.crowd(),
         )
         EveningLinks(controller)
         NightTrivia(controller)
@@ -147,7 +147,7 @@ private fun Ceremony(controller: AppController, evening: PastNight, onBack: (() 
             }
         },
     ) {
-        val profiles = (controller.online.seats + controller.drafts).filter { it.facts.isNotEmpty() }
+        val profiles = (controller.own + controller.online.guests).filter { it.facts.isNotEmpty() }
             .associate { it.name.trim() to it.facts }
         AwardCard(awards, nicknames, profiles, language, layer)
         TeamTable(controller, night, evening.teams)

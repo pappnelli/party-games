@@ -209,18 +209,21 @@ internal fun suitable(games: List<GameEntry<*, *, *>>, players: Int, profile: Pa
     .filterNot { profile.intimacy == 0 && it.family == GameFamily.SOCIAL }
 
 /** The games of a mix that suit this group and what they wish for. */
-fun partyMix(
-    games: List<GameEntry<*, *, *>>,
-    players: Int,
+internal fun partyMix(
+    games: List<MixCandidate>,
     profile: PartyProfile,
     wish: MixWish,
     random: Random,
 ): List<MixCandidate> {
     // People who want to get to know each other start with exactly that.
     val opening = if (profile.intimacy >= 2) setOf(GameFamily.SOCIAL.name) else emptySet()
-    return planMix(mixCandidates(games, players, profile), random, wish.copy(opening = opening))
+    return planMix(games, random, wish.copy(opening = opening))
 }
 
-internal fun mixCandidates(games: List<GameEntry<*, *, *>>, players: Int, profile: PartyProfile) =
-    suitable(games, players, profile)
+/** What a mix can be made of now; with a room open also the games that need everybody's own phone. */
+internal fun AppController.mixable(): List<MixCandidate> {
+    val here = suitable(games, company.size, profile)
         .mapNotNull { game -> Minutes[game.id]?.let { MixCandidate(game.id, game.family.name, it) } }
+    if (!online.leads) return here
+    return here + roomGames.filter { it.fits(online.members.size) }.map { it.candidate() }
+}

@@ -135,7 +135,7 @@ class Tour(cities: List<City> = City.entries.shuffled()) {
 
 /** What a page stands in: around a game its own figures, everywhere else a city of the tour. */
 internal fun Tour.sceneOf(screen: Screen, game: String): Scene = when (screen) {
-    Screen.GAME_SETUP, Screen.PLAYING, Screen.RESULTS -> playScene(game)
+    Screen.GAME_SETUP, Screen.ROOM_GAME, Screen.PLAYING, Screen.RESULTS -> playScene(game)
     else -> Scene(city)
 }
 

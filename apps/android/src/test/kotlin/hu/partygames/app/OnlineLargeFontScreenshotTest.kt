@@ -14,6 +14,7 @@ import hu.partygames.core.model.Language
 import hu.partygames.core.model.PartyProfile
 import hu.partygames.core.net.ClientMessage
 import hu.partygames.core.net.GameSnapshot
+import hu.partygames.core.net.Seat
 import hu.partygames.games.online.OnlineCatalog
 import hu.partygames.server.partyHub
 import hu.partygames.server.partyServer
@@ -74,9 +75,9 @@ class OnlineLargeFontScreenshotTest {
             compose.runOnUiThread {
                 controller.goTo(Screen.ONLINE)
                 online.address = "127.0.0.1:$port"
-                online.seats.clear()
-                online.seats.addAll(NAMES.map { PlayerDraft(it, Language.HU) })
-                online.create()
+                controller.drafts.clear()
+                controller.drafts.addAll(NAMES.map { PlayerDraft(it, Language.HU) })
+                online.create(NAMES.map { Seat(it, Language.HU) })
             }
             check(waitFor(FIRST) { online.client.state.value.room != null }) { "no room" }
             settle()

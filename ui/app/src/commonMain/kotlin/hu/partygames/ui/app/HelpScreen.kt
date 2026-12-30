@@ -21,12 +21,16 @@ private enum class HelpPart { NONE, RULES, QUESTIONS }
 
 private val Questions = listOf(
     LocalizedText("Hogy játszunk több telefonon?", "How do we play on several phones?") to LocalizedText(
-        "Nyiss szobát a „Több telefon” gombbal; a többiek kóddal vagy QR-rel jönnek be.",
-        "Open a room with “Several phones” on the home screen; the others join with the code or the QR code.",
+        "A Buli fülön nyiss szobát. A többiek a telefonjuk kamerájával beolvassák a QR-kódot, beírják a nevüket, " +
+            "és felkerülnek a listádra. App nem kell hozzá.",
+        "Open a room on the Party tab. The others scan the QR code with their phone's camera, type their name and " +
+            "appear on your list. They need no app.",
     ),
     LocalizedText("Hogy lesz tévén is?", "How do we use a TV?") to LocalizedText(
-        "A tévé böngészőjében a szoba szerverének /tv oldalát nyisd meg: az csak nézi a játékot.",
-        "Open the /tv page of the room server in the TV's browser: it only watches the game.",
+        "A tévé vagy a gép böngészőjében nyisd meg: $CLOUD_SERVER/tv, és írd be a szoba kódját. Ha még nincs szoba, " +
+            "ott is nyithatsz egyet, és a telefonok a tévéről olvassák be a kódot.",
+        "In the browser of the TV or a computer open $CLOUD_SERVER/tv and type the code of the room. Without a room " +
+            "you can open one there, and the phones scan the code from the TV.",
     ),
     LocalizedText("Mi a kétnyelvű mód?", "What is bilingual mode?") to LocalizedText(
         "Ha a játékosok nyelve eltér, a közös kártyák magyarul és angolul is megjelennek.",

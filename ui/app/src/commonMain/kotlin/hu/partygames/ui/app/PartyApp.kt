@@ -54,9 +54,9 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
             LocalSideGame provides controller::startSide,
             LocalBadCards provides controller.badCards,
             LocalUndo provides controller.undo,
-            LocalAbout provides controller.aboutQuestions(),
-            LocalScene provides controller.tour.sceneOf(controller.screen, controller.game.id),
+            LocalScene provides controller.tour.sceneOf(controller.screen, controller.setUp),
         ) {
+            RoomKeeper(controller, platform.server)
             // Remembers each screen's scroll position, so "back" returns to where you were in the list.
             val screens = rememberSaveableStateHolder()
             Box {
@@ -65,6 +65,7 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
                         Screen.HOME -> HomeScreen(controller)
                         Screen.PARTY -> PartySetupScreen(controller)
                         Screen.GAME_SETUP -> GameSetupScreen(controller)
+                        Screen.ROOM_GAME -> RoomGameScreen(controller)
                         Screen.PLAYING -> Playing(controller)
                         Screen.RESULTS -> ResultsScreen(controller)
                         Screen.AWARDS -> AwardsScreen(controller)

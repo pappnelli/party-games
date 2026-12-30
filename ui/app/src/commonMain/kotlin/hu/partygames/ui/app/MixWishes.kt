@@ -43,7 +43,7 @@ internal fun AppController.swapInMix(index: Int) {
     val plan = evening.plan
     val out = plan[index]
     val wish = evening.wish(tastes.habits)
-    val others = mixCandidates(games, company.size, profile).filter { it !in plan }
+    val others = mixable().filter { it !in plan }
     val inMood = others.filter { wish.mood.isEmpty() || it.family in wish.mood }.ifEmpty { others }
     // The luck is drawn once for each game: a comparison must always give the same answer.
     val distance = inMood.associateWith { abs(it.minutes - out.minutes) - wish.taste(it.id) + Random.nextInt(LUCK) }

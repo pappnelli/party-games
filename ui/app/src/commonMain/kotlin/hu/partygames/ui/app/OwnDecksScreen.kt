@@ -187,7 +187,9 @@ private fun Import(controller: AppController) {
 
     SectionTitle(t("Kaptál paklit vagy szabálykészletet?", "Got a deck or a rule set?"))
     if (platform.canScan) {
-        PartySecondaryButton(t("QR-kód beolvasása", "Scan a QR code"), { platform.scan(::take) }, icon = "qr-code")
+        PartySecondaryButton(t("Pakli beolvasása QR-kódról", "Scan a deck's QR code"), {
+            platform.scan(::take)
+        }, icon = "qr-code")
     }
     Field(
         value = code,

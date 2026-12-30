@@ -54,7 +54,8 @@ internal fun PartySetupScreen(controller: AppController) {
         return
     }
     val mixed = controller.drafts.map { it.language }.distinct().size > 1
-    val first = !waiting && controller.evening.stage != EveningStage.ON
+    val gameWaits = controller.gameWaits
+    val first = !waiting && !gameWaits && controller.evening.stage != EveningStage.ON
     val tabs = if (waiting) null else homeTabs(controller, HomeTab.EVENING)
     PartyScreen(
         tabs = tabs,
@@ -73,6 +74,8 @@ internal fun PartySetupScreen(controller: AppController) {
                     }
                 }
                 BigButton(s.next, { controller.goTo(Screen.GAME_SETUP) }, enabled = controller.enoughPlayers)
+            } else if (gameWaits) {
+                BigButton(t("Vissza a játékhoz", "Back to the game"), { controller.back() }, icon = "caret-left")
             } else if (first) {
                 BigButton(
                     t("Kezdődjön a buli!", "Let the party begin!"),
@@ -100,6 +103,8 @@ internal fun PartySetupScreen(controller: AppController) {
             )
         }
         PlayerRows(controller)
+        Guests(controller)
+        RoomCard(controller)
         LinkRow(t("Ujjas sorsoló", "Finger draw"), {
             fingers = true
         }, t("ki kezd, ki kivel?", "who starts, who teams up?"))
@@ -120,6 +125,9 @@ internal fun PartySetupScreen(controller: AppController) {
 @Composable
 private fun PlayerRows(controller: AppController) {
     val s = strings(controller.language)
+    if (controller.online.inRoom) {
+        Caption(LocalizedText("Ezen a telefonon játszanak", "Playing on this phone")[controller.language])
+    }
     controller.drafts.forEachIndexed { index, draft ->
         Row(
             verticalAlignment = Alignment.CenterVertically,
@@ -147,7 +155,7 @@ private fun PlayerRows(controller: AppController) {
                 onClick = {
                     controller.undo.remove(controller.drafts, draft, draft.name.ifBlank { "${index + 1}." })
                 },
-                enabled = controller.drafts.size > 2,
+                enabled = controller.drafts.size > 1,
             )
         }
     }

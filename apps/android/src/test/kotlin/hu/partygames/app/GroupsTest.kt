@@ -7,7 +7,6 @@ import hu.partygames.core.model.SavedSetup
 import hu.partygames.ui.app.AppController
 import hu.partygames.ui.app.PlayerDraft
 import hu.partygames.ui.app.saveGroup
-import hu.partygames.ui.app.seatGroup
 import hu.partygames.ui.app.useGroup
 import org.junit.Assert.assertEquals
 import org.junit.Test
@@ -52,16 +51,15 @@ class GroupsTest {
     }
 
     @Test
-    fun aCompanyBringsItsRulesAndCanSitDownAtAPhone() {
+    fun aCompanyBringsItsRules() {
         val controller = controller()
         controller.write("Anna", "Béla")
         controller.houseRules.set("spinner", "rounds", 40)
         controller.saveGroup("Kolesz")
         controller.houseRules.set("spinner", "rounds", 10)
 
-        controller.seatGroup(controller.groups.single())
+        controller.useGroup(controller.groups.single())
 
-        assertEquals(listOf("Anna", "Béla"), controller.online.seats.map { it.name })
         assertEquals(mapOf("rounds" to 40), controller.houseRules.numbersOf("spinner"))
     }
 

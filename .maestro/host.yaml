@@ -10,51 +10,29 @@ appId: hu.partygames.app
 # The first launch: the language, then light and motion.
 - tapOn: "Next"
 - tapOn: "Next"
-- scrollUntilVisible:
-    element: "Join a room"
-- tapOn: "Join a room"
-- tapOn: "Open a room"
-- scrollUntilVisible:
-    element: "Host on this phone"
-- tapOn: "Host on this phone"
-- extendedWaitUntil:
-    visible: "Your phone is the server.*"
-    timeout: 30000
-- scrollUntilVisible:
-    element: "Add player"
-- tapOn: "Add player"
-# The link below the new field: with it on the screen, both fields are.
-- scrollUntilVisible:
-    element: "Add player"
-- scrollUntilVisible:
-    element: "New room"
-# The second field first: a filled field may no longer be found by its label.
-- tapOn:
-    text: "Name"
-    index: 1
+- tapOn: "Start the party"
+# The second field first: a filled field may no longer be found by its placeholder.
+- tapOn: "Name 2…"
 - inputText: "Bela"
 - hideKeyboard
-- tapOn:
-    text: "Name"
-    index: 0
+- tapOn: "Name 1…"
 - inputText: "Anna"
 - hideKeyboard
 - scrollUntilVisible:
-    element: "New room"
-# The page is headed "new room" too; the button is the second.
-- tapOn:
-    text: "New room"
-    index: 1
+    element: "No internet?"
+- tapOn: "No internet?"
+- tapOn: "Open it this way"
 # Unpacking the browser client and starting the server takes a moment on the first run.
 - extendedWaitUntil:
-    visible: "Room: [A-Z0-9]{4}"
+    visible: "Your room"
     timeout: 90000
 - takeScreenshot: lobby
+- tapOn: "Games"
 - scrollUntilVisible:
     element: "Never Have I Ever"
     timeout: 60000
 - tapOn: "Never Have I Ever"
-- tapOn: "Start: Never Have I Ever"
+- tapOn: "Let's play!"
 - extendedWaitUntil:
     visible: "End game"
     timeout: 30000
@@ -75,8 +53,8 @@ appId: hu.partygames.app
 - takeScreenshot: reveal
 - tapOn: "Next"
 - tapOn: "End game"
-# The standings of the game first, then everybody back to the room.
-- tapOn: "Back to the lobby"
+# The standings of the game first, then the list of games again.
+- tapOn: "Back to the games"
 - extendedWaitUntil:
-    visible: "Room: [A-Z0-9]{4}"
+    visible: "Favourites"
     timeout: 30000

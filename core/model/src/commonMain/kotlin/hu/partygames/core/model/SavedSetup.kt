@@ -8,7 +8,14 @@ data class SavedPlayer(val name: String, val language: Language, val facts: Map<
 
 /** A seat in a room: [token] proves to [server] that it is this device's; [at] is when it was taken. */
 @Serializable
-data class SavedRoom(val server: String, val code: String, val token: String, val at: Long)
+data class SavedRoom(
+    val server: String,
+    val code: String,
+    val token: String,
+    val at: Long,
+    /** This device opened it, rather than coming into somebody else's. */
+    val opened: Boolean = false,
+)
 
 /** A company that plays together again, saved under a name with the mood it likes. */
 @Serializable
@@ -36,7 +43,6 @@ data class SavedSetup(
     val chaosOn: Boolean = false,
     val ownChaos: List<String> = emptyList(),
     val bilingual: Boolean = true,
-    val serverAddress: String = "",
     val onlineSeats: List<SavedPlayer> = emptyList(),
     val packs: List<OwnPack> = emptyList(),
     val ruleSets: List<RuleBundle> = emptyList(),

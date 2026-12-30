@@ -49,7 +49,8 @@ internal fun MixScreen(controller: AppController) {
         MixTime(controller) { controller.offerMix() }
         MixMoods(controller) { controller.offerMix() }
         plan.forEachIndexed { index, candidate ->
-            val game = controller.games.first { it.id == candidate.id }
+            val game = controller.games.firstOrNull { it.id == candidate.id }
+            val name = game?.name ?: onlineGameName(candidate.id)
             SectionCard {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
@@ -62,9 +63,9 @@ internal fun MixScreen(controller: AppController) {
                         style = type.displayM.copy(fontSize = type.titleL.fontSize),
                         color = Palette.tx2,
                     )
-                    PartyIcon(gameIcon(game), size = 26.dp)
+                    PartyIcon(game?.let(::gameIcon) ?: onlineIcon(candidate.id), size = 26.dp)
                     Column(Modifier.weight(1f)) {
-                        Text(game.name[language], style = type.titleM, color = Palette.tx)
+                        Text(name[language], style = type.titleM, color = Palette.tx)
                         BodyText("~${candidate.minutes} ${t("perc", "min")}")
                     }
                     RoundIconButton("arrows-clockwise", t("Másik játék ide", "Another game here"), {

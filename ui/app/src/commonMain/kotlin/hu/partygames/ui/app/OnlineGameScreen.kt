@@ -240,7 +240,7 @@ private fun HostButtons(table: Table) = GameButtons {
     val view = table.view
     if (table.room.host) {
         when {
-            view.finished -> BigButton(table.t("Vissza a váróba", "Back to the lobby"), onClick = {
+            view.finished -> BigButton(table.t("Vissza a játékokhoz", "Back to the games"), onClick = {
                 table.online.client.send(ClientMessage.EndGame)
             })
 

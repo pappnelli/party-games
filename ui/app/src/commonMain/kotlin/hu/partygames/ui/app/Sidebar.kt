@@ -44,6 +44,7 @@ private val PartyPages = setOf(
     Screen.DECKS,
     Screen.CHAOS,
     Screen.PAST,
+    Screen.ONLINE,
 )
 
 /** The wide browser's list: the party, then the game families. */
@@ -73,14 +74,6 @@ internal fun Sidebar(controller: AppController, shelf: MutableState<GameFamily?>
             if (people > 0) "$people" else "",
             controller.screen in PartyPages,
             { controller.openEvening() }.takeIf { free },
-        )
-        Entry(
-            t("Szoba", "Room"),
-            "broadcast",
-            IconGrad.PINK,
-            "",
-            controller.screen == Screen.ONLINE,
-            { controller.openRoom() }.takeIf { free },
         )
         Spacer(Modifier.height(Spacing.medium))
         Entry(

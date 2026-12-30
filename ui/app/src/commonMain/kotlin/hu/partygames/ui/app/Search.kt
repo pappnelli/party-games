@@ -11,6 +11,7 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
+import hu.partygames.games.online.OnlineGame
 import hu.partygames.ui.designsystem.Field
 import hu.partygames.ui.designsystem.LocalPartyType
 import hu.partygames.ui.designsystem.Palette
@@ -26,6 +27,11 @@ private fun String.folded() = lowercase().map { PLAIN.getOrNull(ACCENTED.indexOf
 internal fun matches(game: GameEntry<*, *, *>, typed: String, language: Language): Boolean {
     val text = listOf(game.name[language], game.summary[language], game.family.title[language])
         .joinToString(" ").folded()
+    return typed.trim().folded().split(' ').all { it in text }
+}
+
+internal fun matches(game: OnlineGame, typed: String, language: Language): Boolean {
+    val text = "${game.name[language]} ${hookOf(game.id)[language]}".folded()
     return typed.trim().folded().split(' ').all { it in text }
 }
 

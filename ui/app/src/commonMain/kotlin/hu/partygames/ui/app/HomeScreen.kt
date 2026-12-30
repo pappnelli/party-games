@@ -24,6 +24,7 @@ import androidx.compose.ui.unit.dp
 import hu.partygames.core.content.LocalizedText
 import hu.partygames.core.model.Language
 import hu.partygames.core.model.favourites
+import hu.partygames.games.online.OnlineGame
 import hu.partygames.ui.designsystem.BigTitle
 import hu.partygames.ui.designsystem.GameTile
 import hu.partygames.ui.designsystem.Heading
@@ -68,13 +69,13 @@ private fun PhoneHome(controller: AppController) {
         }
         EveningButtons(controller)
         val families = GameFamily.entries
-        Segmented(listOf(t("Kedvencek", "Favourites")) + families.map { it.short[language] }, shelf) { shelf = it }
-        val games = if (shelf == 0) {
-            controller.favourites(ON_SHELF)
-        } else {
-            controller.games.filter { it.family == families[shelf - 1] }
+        val shelves = listOf(t("Kedvencek", "Favourites"), t("Csak több telefonnal", "Phones for all"))
+        Segmented(shelves + families.map { it.short[language] }, shelf) { shelf = it }
+        when (shelf) {
+            0 -> Tiles(controller.favourites(ON_SHELF), 2, controller)
+            1 -> RoomTiles(controller.roomGames, 2, controller)
+            else -> Tiles(controller.games.filter { it.family == families[shelf - shelves.size] }, 2, controller)
         }
-        Tiles(games, 2, controller)
         ToReview(controller)
     }
 }
@@ -102,7 +103,8 @@ private fun WideHome(controller: AppController) {
         }
         // A search looks through every family, whichever the sidebar shows.
         val found = controller.games.filter { matches(it, typed, language) }
-        if (found.isEmpty()) Notice(LocalizedText("Nincs ilyen játék.", "No such game.")[language])
+        val apart = controller.roomGames.filter { matches(it, typed, language) }
+        if (found.isEmpty() && apart.isEmpty()) Notice(LocalizedText("Nincs ilyen játék.", "No such game.")[language])
         if (typed.isBlank() && shelf.family == null) {
             val loved = controller.favourites(shelf.columns * 2)
             SectionTitle(LocalizedText("Kedvencek", "Favourites")[language])
@@ -116,12 +118,37 @@ private fun WideHome(controller: AppController) {
             SectionTitle(family.title[language])
             Tiles(games, shelf.columns, controller)
         }
+        if (apart.isNotEmpty() && (typed.isNotBlank() || shelf.family == null)) {
+            SectionTitle(LocalizedText("Csak több telefonnal", "Everybody needs a phone")[language])
+            RoomTiles(apart, shelf.columns, controller)
+        }
         ToReview(controller)
     }
 }
 
+/** What stands on a tile, and what a tap on it does. */
+private class Shown(val id: String, val name: LocalizedText, val hook: LocalizedText, val open: () -> Unit)
+
 @Composable
-private fun Tiles(games: List<GameEntry<*, *, *>>, columns: Int, controller: AppController) {
+private fun Tiles(games: List<GameEntry<*, *, *>>, columns: Int, controller: AppController) = Shelf(
+    games.map { game ->
+        Shown(game.id, game.name, hookOf(game)) { controller.choose(game) }
+    },
+    columns,
+    controller,
+)
+
+@Composable
+private fun RoomTiles(games: List<OnlineGame>, columns: Int, controller: AppController) = Shelf(
+    games.map { game ->
+        Shown(game.id, game.name, hookOf(game.id)) { controller.choose(game) }
+    },
+    columns,
+    controller,
+)
+
+@Composable
+private fun Shelf(games: List<Shown>, columns: Int, controller: AppController) {
     val language = controller.language
     games.chunked(columns).forEach { row ->
         Row(
@@ -131,9 +158,9 @@ private fun Tiles(games: List<GameEntry<*, *, *>>, columns: Int, controller: App
             row.forEach { game ->
                 GameTile(
                     game.name[language],
-                    hookOf(game)[language],
+                    game.hook[language],
                     playScene(game.id).picture.orEmpty(),
-                    { controller.choose(game) },
+                    game.open,
                     Modifier.weight(1f).fillMaxHeight(),
                 )
             }

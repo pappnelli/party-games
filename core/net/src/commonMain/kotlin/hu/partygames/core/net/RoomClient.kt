@@ -5,6 +5,7 @@ import io.ktor.client.plugins.websocket.DefaultClientWebSocketSession
 import io.ktor.client.plugins.websocket.WebSockets
 import io.ktor.client.plugins.websocket.webSocket
 import io.ktor.websocket.Frame
+import io.ktor.websocket.close
 import io.ktor.websocket.readText
 import kotlin.coroutines.cancellation.CancellationException
 import kotlin.time.Clock
@@ -17,9 +18,13 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
 
 private const val RETRY_MILLIS = 2000L
 private const val PINGS = 5
+
+/** How long a goodbye may take before the line is cut anyway. */
+private const val GOODBYE_MILLIS = 2000L
 
 /** A sleeping cloud server needs about a minute to wake up. */
 private const val WAKE_MILLIS = 100_000L
@@ -75,6 +80,9 @@ fun parseJoinLink(link: String): Pair<String, String>? {
     return address to code.uppercase()
 }
 
+/** The room is no more. */
+private val Gone = setOf(NetError.NO_SUCH_ROOM, NetError.ROOM_CLOSED)
+
 /** Keeps one device in one room, and gets it back there when the connection drops. */
 class RoomClient(private val scope: CoroutineScope, client: HttpClient = HttpClient()) {
     private val http = client.config { install(WebSockets) }
@@ -85,25 +93,30 @@ class RoomClient(private val scope: CoroutineScope, client: HttpClient = HttpCli
     private var job: Job? = null
     private val photos = PhotoCache()
 
+    /** Counts the connections, so that one still saying goodbye no longer changes the [state]. */
+    private var turn = 0
+
     fun connect(address: String, first: ClientMessage) {
         disconnect()
         outbox = Channel(Channel.BUFFERED)
         _state.value = ClientState(connecting = true)
         val url = serverUrl(address)
+        val mine = turn
         val giveUp = deviceNow() + if (url.startsWith("wss")) WAKE_MILLIS else 0
         job = scope.launch {
             var opening = first
             while (true) {
                 try {
-                    http.webSocket(url) { converse(opening) }
+                    http.webSocket(url) { converse(opening, mine) }
                 } catch (e: CancellationException) {
                     throw e
                 } catch (
                     // Every network failure ends the same way: show "offline" and try again.
                     @Suppress("TooGenericExceptionCaught", "SwallowedException") e: Exception,
                 ) {
-                    _state.update { it.copy(online = false) }
+                    if (mine == turn) _state.update { it.copy(online = false) }
                 }
+                if (mine != turn) return@launch
                 _state.update { it.copy(online = false) }
                 val welcome = _state.value.welcome
                 if (welcome != null) {
@@ -120,13 +133,24 @@ class RoomClient(private val scope: CoroutineScope, client: HttpClient = HttpCli
         }
     }
 
-    private suspend fun DefaultClientWebSocketSession.converse(opening: ClientMessage) {
+    private suspend fun DefaultClientWebSocketSession.converse(opening: ClientMessage, mine: Int) {
         transmit(opening)
         repeat(PINGS) { transmit(ClientMessage.Ping(deviceNow())) }
-        val writer = launch { for (message in outbox) transmit(message) }
+        val waiting = outbox
+        val writer = launch {
+            for (message in waiting) {
+                transmit(message)
+                // After the goodbye nothing more is said.
+                if (mine != turn) close()
+            }
+        }
         try {
             for (frame in incoming) {
-                if (frame is Frame.Text) handle(NetJson.decodeFromString(ServerMessage.serializer(), frame.readText()))
+                if (frame is Frame.Text &&
+                    mine == turn
+                ) {
+                    handle(NetJson.decodeFromString(ServerMessage.serializer(), frame.readText()))
+                }
             }
         } finally {
             writer.cancel()
@@ -156,7 +180,7 @@ class RoomClient(private val scope: CoroutineScope, client: HttpClient = HttpCli
                 // A vanished room cannot be rejoined.
                 is ServerMessage.Pong -> it.synchronised(message, deviceNow())
 
-                is ServerMessage.Failed -> if (message.reason == NetError.NO_SUCH_ROOM) {
+                is ServerMessage.Failed -> if (message.reason in Gone) {
                     ClientState(error = message.reason)
                 } else {
                     it.copy(error = message.reason)
@@ -182,8 +206,24 @@ class RoomClient(private val scope: CoroutineScope, client: HttpClient = HttpCli
         outbox.trySend(message)
     }
 
+    /** Lets go of the room at once, while [message] still makes its way to the server. */
+    fun part(message: ClientMessage) {
+        val last = job
+        release()
+        outbox.trySend(message)
+        scope.launch {
+            withTimeoutOrNull(GOODBYE_MILLIS) { last?.join() }
+            last?.cancel()
+        }
+    }
+
     fun disconnect() {
         job?.cancel()
+        release()
+    }
+
+    private fun release() {
+        turn++
         job = null
         _state.value = ClientState()
     }

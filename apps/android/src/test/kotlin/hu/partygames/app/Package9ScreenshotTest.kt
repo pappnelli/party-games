@@ -1,8 +1,6 @@
 package hu.partygames.app
 
 import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.performClick
 import com.github.takahirom.roborazzi.ExperimentalRoborazziApi
 import com.github.takahirom.roborazzi.captureScreenRoboImage
 import hu.partygames.core.model.Language
@@ -23,38 +21,40 @@ class Package9ScreenshotTest {
     @get:Rule
     val compose = createComposeRule()
 
-    private fun open() {
+    private fun open(screen: Screen, setUp: AppController.() -> Unit = {}) {
         val controller = AppController(Language.HU) { emptyList() }
-        controller.goTo(Screen.ONLINE)
+        controller.setUp()
+        controller.goTo(screen)
         compose.mainClock.autoAdvance = false
         compose.setContent { PartyApp(controller, StillPlatform) }
-        compose.mainClock.advanceTimeBy(1_000)
-    }
-
-    private fun tap(text: String) {
-        compose.onNodeWithText(text).performClick()
         compose.mainClock.advanceTimeBy(1_000)
     }
 
     private fun shot(name: String) = captureScreenRoboImage("build/screenshots/p9/$name.png")
 
     @Test
-    fun start() {
-        open()
-        shot("start")
-    }
-
-    @Test
-    fun host() {
-        open()
-        tap("Szobát nyitok")
-        shot("host")
+    fun party() {
+        open(Screen.PARTY) { drafts[0] = drafts[0].copy(name = "Dóri") }
+        shot("party")
     }
 
     @Test
     fun join() {
-        open()
-        tap("Csatlakozom")
+        open(Screen.ONLINE)
         shot("join")
+    }
+
+    @Test
+    fun television() {
+        open(Screen.ONLINE) { online.screenOnly = true }
+        shot("tv")
+    }
+
+    @Test
+    fun roomGame() {
+        open(Screen.ROOM_GAME) {
+            drafts[0] = drafts[0].copy(name = "Dóri")
+        }
+        shot("room-game")
     }
 }

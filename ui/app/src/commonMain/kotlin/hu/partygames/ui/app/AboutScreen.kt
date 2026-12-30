@@ -7,7 +7,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import hu.partygames.core.content.Card
 import hu.partygames.core.content.LocalizedText
@@ -37,9 +36,6 @@ private const val LONGEST = 40
 /** So many ordinary cards stay beside those about the company, so that they come up about every fourth time. */
 private const val OTHERS_BESIDE = 24
 
-/** Tonight's questions, for the room's page that knows only its own seats. */
-internal val LocalAbout = staticCompositionLocalOf<List<ProfileQuestion>> { emptyList() }
-
 /** The same four for everybody tonight, as bold as the party likes them. */
 fun AppController.aboutQuestions() = questionsOf((deviceNow() - NOON) / DAY, profile.spice)
 
@@ -47,12 +43,19 @@ private fun PlayerDraft.answered(questions: List<ProfileQuestion>) = questions.a
 
 internal fun AppController.answeredAbout(): Int {
     val questions = aboutQuestions()
-    return drafts.count { it.name.isNotBlank() && it.answered(questions) }
+    return own.count { it.name.isNotBlank() && it.answered(questions) }
+}
+
+/** How many of those on this phone have answered; empty while nobody has. */
+internal fun AppController.aboutCount(): String {
+    val here = own.count { it.name.isNotBlank() }
+    return answeredAbout().takeIf { it > 0 }?.let { "$it/$here" }.orEmpty()
 }
 
 /** What those at the table said about themselves, by their seats in the next game. */
-internal fun AppController.answers(): Map<PlayerId, Map<String, String>> =
-    players.associate { player -> player.id to drafts.first { it.name.trim() == player.name }.facts }
+internal fun AppController.answers(): Map<PlayerId, Map<String, String>> = players.associate { player ->
+    player.id to (own + online.guests).first { it.name.trim() == player.name }.facts
+}
 
 /** The deck with cards about the company in it, where the game can use them. */
 internal fun AppController.withAbout(deck: String, cards: List<Card>, party: PartyProfile): List<Card> {
@@ -68,13 +71,15 @@ internal fun AboutScreen(controller: AppController) {
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
     val questions = remember(controller.profile.spice) { controller.aboutQuestions() }
     var writing by remember { mutableStateOf<String?>(null) }
-    val company = controller.company
+    // Those who came with a phone of their own answer there.
+    val here = controller.own.map { it.name.trim() }
+    val company = controller.company.filter { it.name in here }
     val writer = company.firstOrNull { it.name == writing }
     if (writer != null) {
         Writing(controller, writer, questions) { writing = null }
         return
     }
-    fun draftOf(player: Player) = controller.drafts.first { it.name.trim() == player.name }
+    fun draftOf(player: Player) = controller.own.first { it.name.trim() == player.name }
     val next = company.firstOrNull { !draftOf(it).answered(questions) }
     PartyScreen(
         title = t("Rólunk", "About us"),
@@ -82,6 +87,8 @@ internal fun AboutScreen(controller: AppController) {
         bottomBar = {
             if (next != null) {
                 BigButton(t("${next.name} jön", "${next.name}'s turn"), { writing = next.name })
+            } else if (controller.online.visiting) {
+                BigButton(t("Kész", "Done"), { controller.back() })
             } else if (company.isNotEmpty()) {
                 BigButton(t("Kész, mehet a játék", "Done, let's play"), { controller.goTo(Screen.NEXT) })
             }
@@ -105,25 +112,33 @@ internal fun AboutScreen(controller: AppController) {
             val count = questions.count { !draftOf(player).facts[it.key].isNullOrBlank() }
             LinkRow(player.name, { writing = player.name }, "$count/${questions.size}")
         }
+        if (controller.online.guests.isNotEmpty() && !controller.online.visiting) {
+            Note(
+                t(
+                    "Aki saját telefonnal van itt, az ott válaszol: Buli fül, Rólunk.",
+                    "Those with their own phone answer there: Party tab, About us.",
+                ),
+            )
+        }
     }
 }
 
 @Composable
 private fun Writing(controller: AppController, writer: Player, questions: List<ProfileQuestion>, onDone: () -> Unit) {
-    val at = controller.drafts.indexOfFirst { it.name.trim() == writer.name }
+    val at = controller.own.indexOfFirst { it.name.trim() == writer.name }
     PartyScreen(
         title = writer.name,
         heading = Heading(onBack = onDone, backLabel = strings(controller.language).back),
         bottomBar = { BigButton(writer.t("Kész", "Done"), onDone) },
     ) {
         OnlyFor(writer)
-        AboutFields(questions, controller.drafts[at], writer.language) { controller.drafts[at] = it }
+        AboutFields(questions, controller.own[at], writer.language) { controller.own[at] = it }
     }
 }
 
 /** One line for each question; an empty one is simply not asked about. */
 @Composable
-internal fun AboutFields(
+private fun AboutFields(
     questions: List<ProfileQuestion>,
     draft: PlayerDraft,
     language: Language,

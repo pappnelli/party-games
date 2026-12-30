@@ -15,17 +15,13 @@ import hu.partygames.ui.designsystem.SecondaryButton
 import kotlin.random.Random
 
 /** The tab of the evening shows what matters now: who is here, or how they stand. */
-internal fun AppController.openEvening() =
-    goTo(if (evening.stage == EveningStage.BEFORE) Screen.PARTY else Screen.AWARDS)
-
-/** What somebody has already answered on this phone need not be typed again in the room. */
-internal fun AppController.openRoom() {
-    online.seats.forEachIndexed { index, seat ->
-        val same = drafts.firstOrNull { it.name.isNotBlank() && it.name.trim() == seat.name.trim() }
-        if (same != null) online.seats[index] = seat.copy(facts = same.facts + seat.facts)
-    }
-    goTo(Screen.ONLINE)
-}
+internal fun AppController.openEvening() = goTo(
+    when {
+        online.visiting -> Screen.ONLINE
+        evening.stage == EveningStage.BEFORE -> Screen.PARTY
+        else -> Screen.AWARDS
+    },
+)
 
 internal fun AppController.beginEvening() {
     evening.begin()
@@ -78,17 +74,22 @@ internal fun AppController.headline(): String {
 internal fun EveningButtons(controller: AppController) {
     val language = controller.language
     fun t(hu: String, en: String) = LocalizedText(hu, en)[language]
-    controller.online.returnable()?.let { room ->
-        LinkRow(t("Vissza a szobába", "Back to room"), {
-            controller.goTo(Screen.ONLINE)
-            controller.online.comeBack()
-        }, room.code, icon = "broadcast")
+    val online = controller.online
+    online.returnable()?.let { room ->
+        LinkRow(t("Vissza a szobába", "Back to room"), { controller.returnToRoom() }, room.code, icon = "broadcast")
+    }
+    if (online.playing || online.visiting) {
+        val back = if (online.playing) t("Vissza a játékba", "Back to the game") else t("A szobátok", "Your room")
+        BigButton(back, { controller.goTo(Screen.ONLINE) }, icon = "broadcast")
+        return
     }
     when (controller.evening.stage) {
         EveningStage.BEFORE -> {
             BigButton(t("Buli indítása", "Start the party"), { controller.goTo(Screen.PARTY) }, icon = "confetti")
             // A guest with a code should not have to look for the way in.
-            SecondaryButton(t("Csatlakozás szobához", "Join a room"), { controller.openRoom() }, icon = "broadcast")
+            if (!online.inRoom) {
+                SecondaryButton(t("Belépek egy szobába", "Join a room"), { controller.joinRoom() }, icon = "broadcast")
+            }
         }
 
         EveningStage.ON ->
@@ -110,12 +111,6 @@ internal fun EveningButtons(controller: AppController) {
 internal fun EveningLinks(controller: AppController) {
     fun t(hu: String, en: String) = LocalizedText(hu, en)[controller.language]
     val packs = controller.library.packs.size
-    val room = controller.online.lastRoom?.code.takeIf { controller.online.inRoom }
-    LinkRow(
-        t("Szoba", "Room"),
-        { controller.openRoom() },
-        room ?: t("mindenki a saját telefonján", "all on their own phones"),
-    )
     TeamsForEvening(controller)
     if (controller.company.size > 1) {
         LinkRow(
@@ -124,11 +119,10 @@ internal fun EveningLinks(controller: AppController) {
             t("összeállítom a sorrendet", "a whole line-up for you"),
         )
     }
-    val answered = controller.answeredAbout().takeIf { it > 0 }?.let { "$it/${controller.company.size}" }
     LinkRow(
         t("Rólunk", "About us"),
         { controller.goTo(Screen.ABOUT) },
-        answered ?: t("belőletek lesznek a lapok", "cards made of you"),
+        controller.aboutCount().ifEmpty { t("belőletek lesznek a lapok", "cards made of you") },
     )
     LinkRow(t("Saját lapok", "Own cards"), {
         controller.library.editing = null

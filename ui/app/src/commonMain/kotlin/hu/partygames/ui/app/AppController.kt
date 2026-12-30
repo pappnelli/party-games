@@ -7,6 +7,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshots.SnapshotStateList
 import hu.partygames.core.content.Card
 import hu.partygames.core.content.CardIndex
 import hu.partygames.core.content.LocalizedText
@@ -24,6 +25,8 @@ import hu.partygames.core.model.SavedGroup
 import hu.partygames.core.model.SavedPlayer
 import hu.partygames.core.model.SavedSetup
 import hu.partygames.core.net.deviceNow
+import hu.partygames.games.online.OnlineCatalog
+import hu.partygames.games.online.OnlineGame
 import hu.partygames.games.online.onlineGames
 import kotlin.random.Random
 
@@ -31,6 +34,7 @@ enum class Screen {
     HOME,
     PARTY,
     GAME_SETUP,
+    ROOM_GAME,
     PLAYING,
     RESULTS,
     AWARDS,
@@ -59,6 +63,9 @@ data class PlayerDraft(
 /** Pages that several others lead to; back returns to the one they were opened from. */
 private val Doors = setOf(Screen.ONLINE, Screen.MIX, Screen.CHAOS, Screen.DECKS, Screen.PAST, Screen.ABOUT)
 
+/** Setting up a game: a look at the names from here leads back here. */
+private val Setups = setOf(Screen.GAME_SETUP, Screen.ROOM_GAME)
+
 /** App state and navigation. Survives configuration changes inside the platform's ViewModel. */
 @Stable
 // The one place where navigation happens; its pieces live in HouseRules, Chaos and Evening.
@@ -75,6 +82,9 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         gameCatalog { name -> cards(name, packs) }
     }
     val games: List<GameEntry<*, *, *>> get() = catalog.value
+
+    /** Those that need every player to hold a phone of their own, so they are played in the room only. */
+    val roomGames: List<OnlineGame> by lazy { OnlineCatalog.filter { room -> games.none { it.roomId == room.id } } }
 
     private fun cards(name: String, packs: List<OwnPack>) = builtIn.getOrPut(name) { deck(name) }.withOwn(name, packs)
 
@@ -107,6 +117,10 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     }
 
     var game by mutableStateOf(games.first())
+        private set
+
+    /** The one of [roomGames] being set up. */
+    var roomGame by mutableStateOf(roomGames.first())
         private set
     var screen by mutableStateOf(Screen.HOME)
         private set
@@ -176,7 +190,11 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     /** Those in the next game. */
     val players: List<Player> get() = seats().filterNot { it.first.resting }.map { it.second }
 
-    private fun seats() = drafts.filter { it.name.isNotBlank() }
+    /** Who plays on this phone. */
+    val own: SnapshotStateList<PlayerDraft> get() = if (online.visiting) online.seats else drafts
+
+    /** Those on this phone, then those who came into the room on their own. */
+    private fun seats() = (own + online.guests).filter { it.name.isNotBlank() }
         .mapIndexed { index, draft -> draft to Player(PlayerId("p$index"), draft.name.trim(), draft.language) }
 
     val enoughPlayers: Boolean get() = players.size in game.minPlayers..game.maxPlayers
@@ -196,7 +214,6 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         teams = evening.teams,
         chaosOn = chaos.on,
         bilingual = bilingual,
-        serverAddress = online.address,
         onlineSeats = online.seats.map { SavedPlayer(it.name, it.language, it.facts) },
         ownChaos = chaos.own.toList(),
         packs = library.packs.toList(),
@@ -228,7 +245,6 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         waterReminder = saved.waterReminder
         onboarded = saved.onboarded
         if (!onboarded) screen = Screen.LANGUAGE
-        online.address = saved.serverAddress.ifBlank { CLOUD_SERVER }
         if (saved.onlineSeats.isNotEmpty()) {
             online.seats.clear()
             online.seats.addAll(saved.onlineSeats.map { PlayerDraft(it.name, it.language, it.facts) })
@@ -242,7 +258,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         badCards.load(saved.badCards)
         badCards.seen.clear()
         badCards.seen.addAll(saved.seenCards)
-        if (saved.players.size >= 2) {
+        if (saved.players.isNotEmpty()) {
             drafts.clear()
             drafts.addAll(saved.players.map { PlayerDraft(it.name, it.language, it.facts) })
         }
@@ -288,12 +304,21 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         goTo(if (naming) Screen.PARTY else Screen.GAME_SETUP)
     }
 
+    fun choose(chosen: OnlineGame) {
+        evening.stopMix()
+        roomGame = chosen
+        goTo(Screen.ROOM_GAME)
+    }
+
+    /** The names were opened from the page of a game, which waits for them. */
+    val gameWaits: Boolean get() = !naming && openedFrom[Screen.PARTY] in Setups
+
     /** The names are asked for because a game is waiting for them. */
     var naming by mutableStateOf(false)
         private set
 
-    private fun everybodyIn() {
-        drafts.indices.forEach { drafts[it] = drafts[it].copy(resting = false) }
+    private fun everybodyIn() = listOf(own, online.guests).forEach { people ->
+        people.indices.forEach { people[it] = people[it].copy(resting = false) }
     }
 
     /** The first launch of a fresh install, or the introduction asked for again. */
@@ -307,8 +332,11 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
         goTo(Screen.HOME)
     }
 
-    fun goTo(target: Screen) {
+    fun goTo(page: Screen) {
+        // In somebody else's room its own page has the list of names.
+        val target = if (page == Screen.PARTY && online.visiting) Screen.ONLINE else page
         noCards = false
+        if (target == Screen.PARTY && screen != Screen.PARTY) openedFrom[target] = screen
         if (target == Screen.AWARDS) beforeAwards = screen
         if (target in Doors && screen != target) openedFrom[target] = screen
         if (target == Screen.HOME) naming = false
@@ -328,10 +356,13 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     private val elsewhere: Screen
         get() = when (screen) {
             Screen.GAME_SETUP -> if (naming) Screen.PARTY else Screen.HOME
-            Screen.PARTY -> if (evening.stage == EveningStage.ON) Screen.AWARDS else Screen.HOME
             Screen.AWARDS -> if (awardsAfterGame) Screen.RESULTS else Screen.HOME
+            Screen.ROOM_GAME -> Screen.HOME
+            Screen.PARTY -> if (gameWaits) openedFrom.getValue(Screen.PARTY) else partyDoor
             else -> openedFrom[screen] ?: Screen.HOME
         }
+
+    private val partyDoor get() = if (evening.stage == EveningStage.ON) Screen.AWARDS else Screen.HOME
 
     val awardsAfterGame: Boolean get() = beforeAwards == Screen.RESULTS
 
@@ -424,7 +455,7 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
 
     /** Plans a mix for the named players and shows it; false when there is nobody to plan for. */
     fun offerMix(): Boolean {
-        val mix = partyMix(games, company.size, profile, evening.wish(tastes.habits), Random)
+        val mix = partyMix(mixable(), profile, evening.wish(tastes.habits), Random)
         if (mix.isEmpty()) return false
         evening.offer(mix)
         goTo(Screen.MIX)
@@ -435,12 +466,20 @@ class AppController(deviceLanguage: Language, private val deck: (String) -> List
     fun playNextInMix() {
         val id = evening.advance()
         val next = games.firstOrNull { it.id == id }
-        if (next == null) {
-            goTo(Screen.AWARDS)
-        } else {
-            game = next
-            everybodyIn()
-            goTo(Screen.GAME_SETUP)
+        val inRoom = roomGames.firstOrNull { it.id == id }
+        everybodyIn()
+        when {
+            next != null -> {
+                game = next
+                goTo(Screen.GAME_SETUP)
+            }
+
+            inRoom != null -> {
+                roomGame = inRoom
+                goTo(Screen.ROOM_GAME)
+            }
+
+            else -> goTo(Screen.AWARDS)
         }
     }
 }

@@ -73,8 +73,10 @@ internal fun WhoPlays(controller: AppController) {
 }
 
 private fun AppController.toggleResting(name: String) {
-    val at = drafts.indexOfFirst { it.name.trim() == name }
-    if (at >= 0) drafts[at] = drafts[at].copy(resting = !drafts[at].resting)
+    listOf(own, online.guests).forEach { people ->
+        val at = people.indexOfFirst { it.name.trim() == name }
+        if (at >= 0) people[at] = people[at].copy(resting = !people[at].resting)
+    }
 }
 
 private val NARROWEST = 76.dp

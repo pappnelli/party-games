@@ -183,6 +183,99 @@ class ServerTest {
     }
 
     @Test
+    fun whoeverLeavesDisappearsFromTheList() = party {
+        val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")))) }
+        val code = host.await { it.welcome != null }.welcome!!.code
+        val guest = device().apply { connect(address, ClientMessage.Join(code, listOf(seat("Bob")))) }
+        host.await { it.room?.members?.size == 2 }
+
+        guest.part(ClientMessage.Leave)
+
+        assertNull(guest.state.value.welcome)
+        assertEquals(listOf("Ann"), host.await { it.room?.members?.size == 1 }.names())
+    }
+
+    @Test
+    fun aSecondRoomClosesTheFirst() = party {
+        val first = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")))) }
+        val old = first.await { it.welcome != null }.welcome!!
+        val guest = device().apply { connect(address, ClientMessage.Join(old.code, listOf(seat("Bob")))) }
+        guest.await { it.room != null }
+        // The app was closed in between, so only the token tells whose room it was.
+        first.disconnect()
+
+        val again = device().apply {
+            connect(address, ClientMessage.Create(listOf(seat("Ann")), replaces = old.token))
+        }
+
+        assertEquals(NetError.ROOM_CLOSED, guest.await { it.error != null }.error)
+        assertNull(guest.state.value.welcome)
+        val new = again.await { it.room != null }
+        assertTrue(new.welcome!!.code != old.code)
+        assertEquals(listOf("Ann"), new.names())
+        val late = device().apply { connect(address, ClientMessage.Join(old.code, listOf(seat("Cid")))) }
+        assertEquals(NetError.NO_SUCH_ROOM, late.await { it.error != null }.error)
+    }
+
+    @Test
+    fun onlyTheOneWhoOpenedTheRoomClosesIt() = party {
+        val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")))) }
+        val opened = host.await { it.welcome != null }.welcome!!
+        val guest = device().apply { connect(address, ClientMessage.Join(opened.code, listOf(seat("Bob")))) }
+        guest.await { it.room != null }
+        guest.send(ClientMessage.Close)
+        assertEquals(NetError.NOT_ALLOWED, guest.await { it.error != null }.error)
+
+        host.part(ClientMessage.Close)
+
+        assertEquals(NetError.ROOM_CLOSED, guest.await { it.welcome == null }.error)
+    }
+
+    @Test
+    fun theListOfADeviceCanChangeWhileTheRoomIsOpen() = party {
+        val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann"), seat("Bob")))) }
+        val before = host.await { it.room != null }
+        val guest = device().apply {
+            connect(address, ClientMessage.Join(before.welcome!!.code, listOf(seat("Dan"))))
+        }
+        host.await { it.room?.members?.size == 3 }
+
+        host.send(ClientMessage.Seats(listOf(seat("Bob"), seat("Cid"))))
+
+        val after = guest.await { state -> state.names() == listOf("Bob", "Cid", "Dan") }
+        assertEquals(before.room!!.members[1].player.id, after.room!!.members[0].player.id)
+        assertEquals(2, host.await { it.names().size == 3 && "Cid" in it.names() }.welcome!!.seats.size)
+
+        // The answers of the others reach the host only.
+        guest.send(ClientMessage.Seats(listOf(Seat("Dan", Language.EN, mapOf("food" to "pizza")))))
+        assertEquals(
+            listOf("pizza"),
+            host.await {
+                it.room!!.facts.isNotEmpty()
+            }.room!!.facts.values.flatMap { it.values },
+        )
+        assertTrue(guest.state.value.room!!.facts.isEmpty())
+
+        // A running game keeps its players.
+        host.send(ClientMessage.Start("herd", PartyProfile()))
+        host.await { it.view() != null }
+        host.send(ClientMessage.Seats(listOf(seat("Bob"))))
+        host.send(ClientMessage.EndGame)
+        assertEquals(3, host.await { it.room?.game == null }.names().size)
+    }
+
+    @Test
+    fun aTvCanOpenTheRoomAndTheFirstPhoneLeadsIt() = party {
+        val tv = device().apply { connect(address, ClientMessage.Create(emptyList())) }
+        val code = tv.await { it.room != null }.welcome!!.code
+        val phone = device().apply { connect(address, ClientMessage.Join(code, listOf(seat("Ann"), seat("Bob")))) }
+        assertTrue(phone.await { it.room != null }.room!!.host)
+        assertTrue(!tv.await { it.names().size == 2 }.room!!.host)
+    }
+
+    private fun ClientState.names() = room?.members.orEmpty().map { it.player.name }
+
+    @Test
     fun theSameNameTakesAnAbandonedSeat() = party {
         val host = device().apply { connect(address, ClientMessage.Create(listOf(seat("Ann")))) }
         val code = host.await { it.welcome != null }.welcome!!.code

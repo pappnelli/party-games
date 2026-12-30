@@ -49,7 +49,12 @@ internal fun ShareDialog(shared: Shared, language: Language, onClose: () -> Unit
                 modifier = Modifier.background(Palette.tx, Radii.field).padding(Spacing.medium).size(240.dp),
             )
         }
-        BodyText(t("A másik telefonon: Saját paklik, Beolvasás.", "On the other phone: Own decks, then Scan."))
+        BodyText(
+            t(
+                "A másik telefonon: Buli fül, Saját lapok, Pakli beolvasása.",
+                "On the other phone: Party tab, Own cards, then scan it.",
+            ),
+        )
         val link = ShareCode.link(shared, CLOUD_SERVER)
         if (link.length <= ShareCode.LONGEST_LINK) {
             TextLink(t("Küldés linkként", "Send as a link"), { platform.shareText(link) }, icon = "link")

@@ -56,6 +56,19 @@ private val Hooks: Map<String, LocalizedText> = mapOf(
     "president" to LocalizedText("Ki lesz az elnök?", "Who will be president?"),
     "makao" to LocalizedText("Szabadulj a lapoktól!", "Get rid of your cards!"),
     "thirty-one" to LocalizedText("Gyűjts harmincegyet!", "Collect thirty-one!"),
+    "punchline" to LocalizedText("Kié a jobb poén?", "Whose joke is better?"),
+    "bluff" to LocalizedText("Írj hihető kamut!", "Write a believable lie!"),
+    "herd" to LocalizedText("Írd azt, amit a többség!", "Write what the others write!"),
+    "quiz" to LocalizedText("Az nyer, aki tudja", "Knowing it wins it"),
+    "doodle-duel" to LocalizedText("Melyik cím az igazi?", "Which title is the real one?"),
+    "telephone" to LocalizedText("Mondat, rajz, mondat, rajz", "Words, drawing, words, drawing"),
+    "whose-photo" to LocalizedText("Kinek a telefonjáról?", "From whose phone?"),
+    "photo-challenge" to LocalizedText("Fotózd le elsőre!", "Snap it, then vote!"),
+    "bingo" to LocalizedText("Keress valakit, aki…", "Find somebody who…"),
+    "traitors-quest" to LocalizedText("Ki buktatja el a küldetést?", "Who is ruining the quest?"),
+    "traitors-law" to LocalizedText("Kinek a szavazata árulás?", "Whose vote is treason?"),
 )
+
+internal fun hookOf(id: String): LocalizedText = Hooks[baseName(id)] ?: onlineGameName(id)
 
 internal fun hookOf(game: GameEntry<*, *, *>): LocalizedText = Hooks[baseName(game.id)] ?: game.summary
