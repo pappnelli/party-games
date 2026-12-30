@@ -1,5 +1,5 @@
 <resources>
-    <color name="party_sky">#2A0D33</color>
+    <color name="party_sky">#35205A</color>
     <style name="Theme.PartyGames" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@drawable/opening</item>
     </style>

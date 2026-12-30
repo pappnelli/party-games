@@ -159,6 +159,10 @@ A 0–11. csomag kész, a `main` ágon; részletek a DESIGN-TERV.md-ben. Még h�
 - Királykupa piros lapjai: a betű sötétebb rózsaszín lett, hogy olvasható legyen.
 - Széles képernyős beállítás (N02): **kész** (két hasáb).
 
+### Új ikon és töltőképernyő (2026-12-30)
+
+Kész: a K2e logó (neonszáj, koktél, kockák három lapon, homályos város előtt) Android- és webikonként, a töltőképernyő ugyanebből a képből. Rajzok: `scripts/icon`, újragenerálás: `node scripts/app-icon.js`. „Egyelőre” ez a választás, később még változhat.
+
 ### Este menete és Rólunk (2026-12-29)
 
 Kész: két fül (Játékok, Buli), új töltőképernyő és ikon, az este állapotai, ajánló, kihagyás egy játékra, Rólunk-kérdések, új játéknevek, csapatok, játékonként egy vagy több telefon, új buli-mix (DESIGN-TERV 28.). Hátravan: az este csapatai a szobában játszott Sörpong-bajnokságban (ott még az app sorsol).

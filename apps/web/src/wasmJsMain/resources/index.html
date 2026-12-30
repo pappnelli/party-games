@@ -13,57 +13,47 @@
     <style>
         html, body, #app { margin: 0; padding: 0; width: 100%; height: 100%; background: #120E1C; overflow: hidden; }
         @font-face { font-family: Party; src: url(/composeResources/hu.partygames.ui.designsystem.res/font/playfair_italic.ttf); font-display: swap; }
+        /* The app icon grown to the whole page; --u is one unit of its drawing. */
         #loading {
+            --u: min(.92vw, .62vh, 4.4px);
             position: relative; height: 100%; display: flex; flex-direction: column; align-items: center;
             justify-content: center; gap: 18px; color: #F7F1FB; overflow: hidden;
-            background: linear-gradient(#4A1550, #2A0D33 50%, #120E1C);
+            background: linear-gradient(#35205A, #74397C 50%, #2A1438);
         }
-        #city {
-            position: absolute; inset: -4%; background: center top / cover; opacity: 0;
-            transition: opacity 1.2s; animation: breathe 24s ease-in-out infinite alternate;
+        #city { position: absolute; inset: 0; background: center / cover; opacity: 0; transition: opacity .6s; }
+        #cards { z-index: 1; position: relative; width: calc(100 * var(--u)); height: calc(80 * var(--u)); transform: rotate(-15deg); }
+        #cards img {
+            position: absolute; top: calc(6 * var(--u)); width: calc(44 * var(--u)); height: calc(68 * var(--u));
+            animation: lift 3.6s ease-in-out infinite;
         }
-        #loading::before {
-            content: ''; position: absolute; inset: 0; z-index: 1;
-            background: radial-gradient(closest-side, rgba(18, 8, 24, .6), rgba(18, 8, 24, .15));
-        }
+        #cards img:nth-child(1) { left: calc(-3.2 * var(--u)); }
+        #cards img:nth-child(2) { left: calc(28 * var(--u)); animation-delay: .9s; }
+        #cards img:nth-child(3) { left: calc(59.2 * var(--u)); animation-delay: 1.8s; }
         #loading h1 {
             z-index: 2; margin: 0; font: italic 800 clamp(44px, 12vw, 84px) Party, Georgia, serif;
             text-shadow: 0 2px 24px rgba(18, 8, 24, .7);
         }
-        #lights { z-index: 2; display: flex; gap: 26px; padding: 6px; }
-        #lights i {
-            width: 12px; height: 12px; border-radius: 50%; color: #FF4FA3; background: currentColor;
-            box-shadow: 0 0 18px 5px currentColor; opacity: .22; animation: glow 2s ease-in-out infinite;
-        }
-        #lights i:nth-child(even) { color: #FFC857; transform: translateY(4px); }
-        #lights i:nth-child(3) { color: #38E8D0; transform: translateY(4px); }
-        #lights i:nth-child(2) { animation-delay: .4s; }
-        #lights i:nth-child(3) { animation-delay: .8s; }
-        #lights i:nth-child(4) { animation-delay: 1.2s; }
-        #lights i:nth-child(5) { animation-delay: 1.6s; }
         #line { z-index: 2; margin: 0; min-height: 1.4em; font: 500 16px Outfit, system-ui, sans-serif; }
-        @keyframes glow { 50% { opacity: 1; } }
-        @keyframes breathe { to { transform: scale(1.06); } }
-        @media (prefers-reduced-motion: reduce) {
-            #city, #lights i { animation: none; }
-            #lights i { opacity: .9; }
-        }
+        @keyframes lift { 0%, 50%, 100% { transform: none; } 25% { transform: translateY(calc(-3 * var(--u))); } }
+        @media (prefers-reduced-motion: reduce) { #cards img { animation: none; } }
     </style>
 </head>
 <body>
 <div id="app">
     <div id="loading">
         <div id="city"></div>
+        <div id="cards">
+            <img src="/composeResources/hu.partygames.ui.designsystem.res/drawable/card_lips.webp" alt="">
+            <img src="/composeResources/hu.partygames.ui.designsystem.res/drawable/card_cocktail.webp" alt="">
+            <img src="/composeResources/hu.partygames.ui.designsystem.res/drawable/card_dice.webp" alt="">
+        </div>
         <h1>Party Games</h1>
-        <div id="lights"><i></i><i></i><i></i><i></i><i></i></div>
         <p id="line" role="status"></p>
     </div>
 </div>
 <script>
-    // Another city each time, and a new line every few seconds until the app takes over the page.
+    // A new line every few seconds until the app takes over the page.
     (() => {
-        const cities = ['berlin', 'budapest', 'ibiza', 'london', 'mexico', 'miami', 'monaco', 'newyork', 'paris',
-            'rio', 'tokyo', 'vegas'];
         const lines = navigator.language.startsWith('hu')
             ? ['Hűtjük az italokat…', 'Keverjük a lapokat…', 'Felkapcsoljuk a fényeket…', 'Elrejtjük a kémet…',
                 'Meggyújtjuk a kanócot…', 'Letagadjuk a tavalyi bulit…']
@@ -76,8 +66,7 @@
             city.style.backgroundImage = 'url(' + picture.src + ')';
             city.style.opacity = 1;
         };
-        picture.src = '/composeResources/hu.partygames.ui.designsystem.res/drawable/city_'
-            + cities[Math.floor(Math.random() * cities.length)] + '.webp';
+        picture.src = '/composeResources/hu.partygames.ui.designsystem.res/drawable/opening_city.webp';
         let at = Math.floor(Math.random() * lines.length);
         const next = () => { line.textContent = lines[at++ % lines.length]; };
         next();

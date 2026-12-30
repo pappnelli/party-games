@@ -82,7 +82,7 @@ fun PartyApp(controller: AppController, platform: PartyPlatform = object : Party
                         Screen.WELCOME -> WelcomeScreen(controller)
                     }
                 }
-                if (platform.opening) OpeningScreen(controller, controller.tour.city)
+                if (platform.opening) OpeningScreen(controller)
                 UndoBar(controller.undo, controller.language, Modifier.align(Alignment.TopCenter))
             }
         }

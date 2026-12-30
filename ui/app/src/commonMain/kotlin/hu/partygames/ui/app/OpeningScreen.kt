@@ -12,7 +12,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import hu.partygames.core.content.LocalizedText
-import hu.partygames.ui.designsystem.City
 import hu.partygames.ui.designsystem.Opening
 import kotlinx.coroutines.delay
 
@@ -28,9 +27,9 @@ private val Preparations = listOf(
     LocalizedText("Letagadjuk a tavalyi bulit…", "Denying last year's party…"),
 )
 
-/** A short welcome over the home page of the same city, once for each start of the app. */
+/** A short welcome over the home page, once for each start of the app. */
 @Composable
-internal fun OpeningScreen(controller: AppController, city: City) {
+internal fun OpeningScreen(controller: AppController) {
     var shown by rememberSaveable { mutableStateOf(true) }
     val line = remember { Preparations.random() }
     LaunchedEffect(Unit) {
@@ -38,6 +37,6 @@ internal fun OpeningScreen(controller: AppController, city: City) {
         shown = false
     }
     AnimatedVisibility(shown, enter = EnterTransition.None, exit = fadeOut(tween(FADE_MILLIS))) {
-        Opening(city, line[controller.language]) { shown = false }
+        Opening(line[controller.language]) { shown = false }
     }
 }
